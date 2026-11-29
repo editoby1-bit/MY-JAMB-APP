@@ -934,3 +934,657 @@ window.CHEMISTRY_PREVIEW_FIGURES['chemistry-separation'].push({
     <figcaption>All lanes share one pencil baseline and one solvent front. Compare how far each spot travelled from the baseline.</figcaption>
   </figure>`
 });
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-redox',
+    title: 'Oxidation, Reduction and Oxidation Numbers',
+    body: `1. ONE REACTION CAN DO TWO THINGS
+Copper(II) oxide is a black solid. In the reaction below, hydrogen changes it to reddish-brown copper. Water forms at the same time.
+CuO + H₂ → Cu + H₂O.
+Follow the oxygen atom. It leaves copper(II) oxide and ends up in water. Copper(II) oxide is reduced because it loses oxygen. Hydrogen is oxidised because it gains oxygen. The two changes occur together. A reaction in which oxidation and reduction occur together is called a redox reaction.
+
+For oxygen-containing reactions, gaining oxygen is a sign of oxidation and losing oxygen is a sign of reduction. Losing hydrogen can also indicate oxidation, and gaining hydrogen can indicate reduction. Some redox reactions contain neither oxygen nor hydrogen. To recognise those, follow the electrons.
+
+Example (i)
+In 2Mg + O₂ → 2MgO, which reactant is oxidised? Explain using oxygen.
+Solution
+Magnesium combines with oxygen from O₂ to form magnesium oxide. It gains oxygen, so magnesium is oxidised.
+
+Example (ii)
+In Fe₂O₃ + 3CO → 2Fe + 3CO₂, trace the oxygen and identify both changes.
+Solution
+Fe₂O₃ loses oxygen and gives Fe. It is reduced.
+CO gains oxygen and becomes CO₂. It is oxidised. Each of the three CO molecules gains one oxygen atom, accounting for the three oxygen atoms removed from Fe₂O₃.
+
+2. FOLLOWING ELECTRONS AND NAMING THE AGENTS
+Put a zinc strip into a copper(II) solution in a demonstration. Copper can appear on the strip even though no solid copper was added. Zinc atoms give up electrons and enter solution as Zn²⁺. Copper ions gain those electrons and become copper atoms.
+Zn → Zn²⁺ + 2e⁻.
+Cu²⁺ + 2e⁻ → Cu.
+Each line is a half-equation because it shows only one part of the redox reaction. Oxidation is loss of electrons. Reduction is gain of electrons. Remember OIL RIG: Oxidation Is Loss, Reduction Is Gain.
+
+A reducing agent gives electrons to another substance and is itself oxidised. An oxidising agent accepts electrons from another substance and is itself reduced. The agent's name tells you what it does to the other substance.
+
+The two half-equations show how the same two electrons are accounted for.
+
+Example (iii)
+In Zn + Cu²⁺ → Zn²⁺ + Cu, identify the oxidising agent and reducing agent.
+Solution
+Zn loses two electrons. It gives electrons to Cu²⁺, so Zn is the reducing agent.
+Cu²⁺ accepts the electrons from Zn. It makes Zn lose electrons, so Cu²⁺ is the oxidising agent.
+
+Example (iv)
+Write the half-equation for Fe³⁺ becoming Fe²⁺. Classify the change.
+Solution
+Fe³⁺ + e⁻ → Fe²⁺. The electron belongs on the left because Fe³⁺ gains it. The total charge is +2 on both sides, and the change is reduction.
+
+Example (v)
+Write the half-equation for chloride ions forming chlorine molecules. How many electrons are lost per chlorine molecule?
+Solution
+Chlorine molecules are Cl₂, so start with two chloride ions: 2Cl⁻ → Cl₂ + 2e⁻.
+Two electrons are lost for each Cl₂ formed. Total charge is −2 on both sides. Electron loss makes this oxidation.
+
+3. OXIDATION NUMBERS AND COMPOUND NAMES
+An oxidation number is a bookkeeping number used to follow electrons through a reaction. In a simple ion it equals the charge. In a covalent compound it is assigned by rules and need not be an actual charge on the atom.
+
+An uncombined element has oxidation number zero, including O₂ and Cl₂. Group 1 metals usually have +1, Group 2 metals have +2, and fluorine in its compounds has −1. Oxygen normally has −2, but in peroxides it has −1. Hydrogen normally has +1, but it is −1 in metal hydrides such as NaH. The oxidation numbers add to zero in a neutral compound and to the ion's charge in a compound ion.
+
+A Roman numeral in iron(III) chloride gives iron's oxidation number. It says iron is +3. In the systematic names used in some JAMB questions, tetraoxosulfate(VI) also tells you sulfur is +6, and tetraoxo tells you there are four oxygens.
+
+Example (vi)
+Find the oxidation numbers of manganese in KMnO₄ and sulfur in SO₄²⁻.
+Solution
+For KMnO₄ the sum is zero. K is +1 and four O atoms contribute 4(−2) = −8. Therefore 1 + Mn − 8 = 0, so Mn is +7.
+For SO₄²⁻ the sum is −2. Therefore S − 8 = −2, so S is +6. Use the ion's charge for the sum.
+
+Example (vii)
+Name FeCl₂ and FeCl₃ using Roman numerals.
+Solution
+Each chloride contributes −1. In FeCl₂, two chlorides give −2, so Fe is +2: iron(II) chloride.
+In FeCl₃, three chlorides give −3, so Fe is +3: iron(III) chloride.
+
+Example (viii)
+Find the oxidation number of oxygen in H₂O₂ and hydrogen in NaH.
+Solution
+In H₂O₂ the two H atoms contribute +2. The two O atoms must together give −2, so each is −1. H₂O₂ is a peroxide.
+In NaH, Na contributes +1. The compound is neutral, so the H is −1. NaH is a metal hydride.
+
+4. RECOGNISING REDOX AND BALANCING ELECTRONS
+Oxidation number increasing means oxidation. Oxidation number decreasing means reduction. This works even when the equation contains molecules and gives no separate electrons.
+
+To balance with half-equations, first balance atoms and charge within each half-equation. Multiply the entire equations until electrons lost equal electrons gained. Add the equations and cancel electrons and any identical terms on opposite sides. In acidic solution you can use H₂O to balance oxygen and H⁺ to balance hydrogen. Always check both atoms and total charge in the final equation.
+
+Example (ix)
+Is HCl + NaOH → NaCl + H₂O a redox reaction?
+Solution
+Check the oxidation numbers. H stays +1, Cl stays −1, Na stays +1 and O stays −2. No oxidation numbers change. The reaction is neutralisation.
+
+Example (x)
+Combine Al → Al³⁺ + 3e⁻ and Cu²⁺ + 2e⁻ → Cu. How many electrons are transferred per balanced reaction as written?
+Solution
+The smallest common number is six electrons. Multiply aluminium's equation by 2 and copper's equation by 3.
+Add and cancel the six electrons to get 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.
+Two aluminium atoms lose six electrons altogether. Three copper ions gain all six. Both sides have a total charge of +6.
+
+Example (xi)
+Balance MnO₄⁻ → Mn²⁺ as a reduction half-equation in acidic solution.
+Solution
+Start with one Mn on both sides. Add 4H₂O to the right to balance the four oxygens, then 8H⁺ to the left to balance the eight hydrogens.
+The left now has charge −1 + 8 = +7, while the right has charge +2. Add 5e⁻ to the left to give +2.
+The result is MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. The five electrons also match the fall in Mn oxidation number from +7 to +2.
+
+5. TESTS FOR OXIDISING AND REDUCING AGENTS
+A suitable reducing agent removes the purple colour of acidified potassium manganate(VII) solution in a reaction that forms the much paler Mn²⁺ ion. The coloured reagent is reduced because it accepts electrons. With starch and iodide, a suitable oxidising agent can produce iodine. Iodine gives the characteristic blue-black colour with starch. The iodide is oxidised because it loses electrons.
+
+Use the identity of the reagent and the expected product to interpret a test. A colour change by itself does not prove oxidation or reduction. An acid–base indicator can change colour without a change in oxidation number.
+
+Example (xii)
+A test solution turns starch–iodide paper blue-black. Which species was oxidised and what does the test solution contain?
+Solution
+Iodide ions lost electrons to give iodine: 2I⁻ → I₂ + 2e⁻. The iodine gives the blue-black colour with starch. The test solution supplied an oxidising agent that accepted those electrons.
+
+Example (xiii)
+Fe²⁺ decolourises acidified manganate(VII) as Fe²⁺ becomes Fe³⁺. Explain why Fe²⁺ is a reducing agent even though it is oxidised.
+Solution
+Fe²⁺ loses an electron to form Fe³⁺. Losing electrons is oxidation. It supplies electrons to manganate(VII), allowing Mn to go from +7 to +2. Fe²⁺ reduces the other species, so it is a reducing agent.
+
+CHALLENGE EXAMPLES
+
+Example (xiv)
+Combine the acidic manganate(VII) half-equation from Example (xi) with Fe²⁺ → Fe³⁺. Write the balanced ionic equation, identify both agents and find the moles of Fe²⁺ oxidised by 0.0040 mol of MnO₄⁻.
+Solution
+First make the electron loss explicit: Fe²⁺ → Fe³⁺ + e⁻. One MnO₄⁻ gains five electrons, so five Fe²⁺ ions must each lose one.
+Add the half-equations and cancel five electrons. MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.
+Check charge: −1 + 8 + 10 = +17 on the left, and +2 + 15 = +17 on the right. Atoms balance too.
+MnO₄⁻ accepts electrons, making it the oxidising agent. Fe²⁺ provides electrons, making it the reducing agent.
+Amount of Fe²⁺ = amount of MnO₄⁻ × 5 = 0.0040 × 5 = 0.020 mol.
+
+Example (xv)
+Hydrogen peroxide can decompose as 2H₂O₂ → 2H₂O + O₂. Show that this is a redox reaction and explain how the same substance supplies both changes. Count the oxygen atoms that go through each change.
+Solution
+Oxygen in H₂O₂ has oxidation number −1. In H₂O it is −2, so oxygen that ends up in water is reduced. In O₂ it is 0, so oxygen that ends up in the gas is oxidised.
+There are four oxygen atoms in the two H₂O₂ molecules. Two finish in water and fall by one oxidation unit each. Two finish in O₂ and rise by one unit each. The total decrease of two matches the total increase of two.
+Hydrogen stays at +1. Different oxygen atoms from the same starting substance are oxidised and reduced. This type of redox reaction is called disproportionation.
+
+QUICK UNDERSTANDING CHECK
+1. What does reduction mean in terms of electrons? Answer: Gain of electrons.
+2. What is the oxidation number of an atom in O₂? Answer: Zero, because the oxygen is in its elemental form.
+3. What happens to the oxidising agent itself? Answer: It gains electrons and is reduced.
+4. What is the oxidation number of Fe in Fe₂O₃? Answer: +3. Two Fe atoms balance the −6 from three O atoms.
+5. How many electrons does one MnO₄⁻ accept when its manganese changes from +7 to +2? Answer: Five electrons.
+
+PRACTICE CONNECTION
+Mark changing oxidation numbers before naming either agent. When balancing, tick off both atom counts and total charge.`
+  },
+  {
+    id: 'chemistry-electrolysis',
+    title: 'Electrolysis, Faraday’s Laws and Electrochemical Cells',
+    body: `1. WHAT CARRIES CHARGE IN AN ELECTROLYTE?
+A piece of solid sodium chloride hardly conducts electricity. Melt it or dissolve it in water, and the ions can move. The same ions that were locked in the crystal now carry charge through the liquid. An electrolyte is a substance that conducts by moving ions when molten or in solution. A non-electrolyte, such as sugar dissolved in water, provides essentially no mobile ions.
+
+Electrolysis uses a direct electric current to drive a chemical change. The conductors touching the electrolyte are electrodes. Reduction always happens at the cathode, and oxidation always happens at the anode. In electrolysis the external power supply makes the cathode negative and the anode positive. Cations go to the cathode and anions go to the anode. Ions carry charge through the liquid, while electrons carry charge through the metal conductors outside it.
+
+Follow the labels from the power supply to the molten electrolyte.
+
+Example (i)
+Where will Mg²⁺ and Cl⁻ move during electrolysis of molten magnesium chloride?
+Solution
+Mg²⁺ is positive, so it moves to the negative cathode. Cl⁻ is negative, so it moves to the positive anode.
+
+Example (ii)
+Why does sodium chloride solution conduct better than sugar solution?
+Solution
+Dissolved sodium chloride supplies Na⁺ and Cl⁻. Those mobile ions carry charge. Dissolved sugar consists mainly of uncharged molecules.
+
+2. PREDICTING PRODUCTS IN MOLTEN AND AQUEOUS ELECTROLYTES
+Discharge means an ion gains or loses electrons at an electrode to form a product. In a molten salt, only the ions from the salt are available. For molten sodium chloride the cathode reaction is Na⁺ + e⁻ → Na. The anode reaction is 2Cl⁻ → Cl₂ + 2e⁻.
+
+In water the choice changes. At the cathode, hydrogen from water or H⁺ often forms instead of metals high in the reactivity series such as sodium and magnesium. Copper and silver ions can deposit their metals under the usual school conditions. At an inert anode, oxygen often forms from water or OH⁻ if the dissolved anion is sulfate or nitrate. Concentrated chloride solution can give chlorine, whereas oxygen is favoured in sufficiently dilute chloride solution in the standard school comparison. For these questions check the state, concentration, and electrode material before predicting products.
+
+Compare two more aqueous examples with inert electrodes. In dilute sulfuric acid, hydrogen forms at the cathode and oxygen at the anode. Two moles of H₂ form per mole of O₂ because producing H₂ uses two electrons and producing O₂ releases four. In typical aqueous copper(II) chloride, copper deposits at the cathode and chlorine can form at the anode when chloride is sufficiently concentrated. Aqueous sodium chloride gives hydrogen at the cathode and leaves OH⁻ in solution, which is why industrial electrolysis of brine can produce sodium hydroxide along with chlorine and hydrogen.
+
+Inert electrodes, such as platinum in the standard illustrations, mainly conduct without being consumed. An active metal anode can itself oxidise into solution. That changes the expected anode product even when the solution has the same ions.
+
+Example (iii)
+Write both electrode equations for molten magnesium chloride. Find the mole ratio of metal to gas.
+Solution
+At the cathode, Mg²⁺ + 2e⁻ → Mg. At the anode, 2Cl⁻ → Cl₂ + 2e⁻.
+Each equation uses or releases two electrons for one mole of product. The ratio Mg:Cl₂ is 1:1.
+
+Example (iv)
+Aqueous copper(II) sulfate is electrolysed with inert electrodes. Predict the products and explain where they form.
+Solution
+At the cathode Cu²⁺ gains electrons: Cu²⁺ + 2e⁻ → Cu. Copper metal deposits.
+At the inert anode oxygen forms from water: 2H₂O → O₂ + 4H⁺ + 4e⁻. Sulfate usually remains in the solution in this example. H⁺ is produced at the anode, so the solution can become more acidic.
+
+Example (v)
+Why can molten sodium chloride produce sodium at the cathode while aqueous sodium chloride produces hydrogen there?
+Solution
+The melt supplies Na⁺ as its only cation. The aqueous solution also contains water. In aqueous sodium chloride, water is reduced more readily than Na⁺ under the usual conditions: 2H₂O + 2e⁻ → H₂ + 2OH⁻.
+
+3. ELECTROPLATING AND COPPER REFINING
+Electroplating coats one object with another metal. The object to be coated is the cathode, where metal ions gain electrons and form a solid layer. The electrolyte supplies ions of the coating metal. When a suitable piece of the coating metal is the anode, it dissolves to replenish those ions.
+
+In copper refining the impure copper is the anode and the pure copper starter sheet is the cathode. Copper atoms at the anode lose electrons and enter the electrolyte. Copper ions at the cathode gain electrons and deposit as purer copper. Some less reactive impurities fall below the anode as sludge. More reactive impurities can dissolve and remain in the electrolyte under controlled conditions.
+
+Example (vi)
+What electrode should a spoon be if it is to be coated with copper?
+Solution
+The spoon must be the cathode. Cu²⁺ gains electrons on its surface and deposits as solid copper: Cu²⁺ + 2e⁻ → Cu.
+
+Example (vii)
+In copper refining, why does the impure strip become thinner while the pure strip becomes thicker?
+Solution
+The impure strip is the anode. Its Cu atoms lose electrons and enter the electrolyte as Cu²⁺. The pure strip is the cathode. Cu²⁺ gains electrons there and forms copper metal. Copper moves through the liquid as ions.
+
+4. FARADAY’S LAWS AND ELECTROLYSIS CALCULATIONS
+With a steady current, longer time sends more electric charge through a cell. Charge = current × time, or Q = It. Use amperes and seconds to get coulombs. The Faraday constant F is about 96,500 C/mol of electrons. Therefore moles of electrons = Q ÷ F.
+
+Faraday's first law says the mass deposited or liberated is proportional to the charge passed for a particular product. The second law compares different substances for the same charge. Their deposited masses are proportional to M ÷ z, where M is molar mass and z is the number of electrons used or released per formula amount of product in the half-equation. Read z from the equation, since Cu uses two electrons per atom while Ag uses one.
+
+For a product, moles of product = Q ÷ (zF). Mass of product = MIt ÷ (zF). These formulae assume the current goes entirely to the stated reaction unless the question gives an efficiency.
+
+Example (viii)
+A steady current of 2.00 A flows for 8.00 minutes. How much charge passes?
+Solution
+Q = It. Convert 8.00 minutes to 8.00 × 60 = 480 s.
+Q = 2.00 × 480 = 960 C.
+
+Example (ix)
+A charge of 9,650 C passes through a copper(II) electrolyte. Find the mass of copper deposited. Use Cu = 63.5 g/mol and F = 96,500 C/mol.
+Solution
+Moles of electrons = Q ÷ F = 9,650 ÷ 96,500 = 0.100 mol.
+Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.100 ÷ 2 = 0.0500 mol. The ion needs two moles of electrons for each mole of Cu.
+Mass = amount × molar mass = 0.0500 × 63.5 = 3.175 g, or about 3.18 g.
+
+Example (x)
+What mass of silver does 9,650 C deposit from Ag⁺? Use Ag = 108 g/mol and F = 96,500 C/mol.
+Solution
+Ag⁺ + e⁻ → Ag, so z = 1. Moles of Ag = Q ÷ (zF) = 9,650 ÷ 96,500 = 0.100 mol.
+Mass = 0.100 × 108 = 10.8 g. The same charge gave only 0.0500 mol Cu in Example (ix) because Cu²⁺ needs twice as many electrons per atom.
+
+5. CELLS THAT GENERATE ELECTRICITY
+A galvanic cell uses a spontaneous redox reaction to generate electricity. A zinc–copper cell keeps the two half-reactions apart so electrons travel through an outside wire. Zinc oxidises at the anode: Zn → Zn²⁺ + 2e⁻. Copper ions reduce at the cathode: Cu²⁺ + 2e⁻ → Cu. The zinc anode is negative in this cell and the copper cathode is positive. Remember the reactions first: anode means oxidation in both kinds of cell. The electrode signs depend on whether the cell supplies electricity or uses it.
+
+A salt bridge completes the circuit by allowing ions to move and limiting the build-up of charge in either part of the cell. The wire carries electrons from anode to cathode. A primary cell, such as the ordinary zinc–carbon dry cell, is designed for single use. A secondary cell, such as a lead–acid accumulator, is designed to be recharged by applying electrical energy in the reverse direction.
+
+Trace the electrons through the wire and the ions through the salt bridge.
+
+Example (xi)
+In a zinc–copper cell, which metal loses mass and which gains mass?
+Solution
+Zinc loses mass because Zn atoms leave the electrode as Zn²⁺. Copper gains mass because Cu²⁺ ions become solid Cu at the cathode. The electron flow through the wire is from zinc to copper.
+
+Example (xii)
+Why can the current fall rapidly when the salt bridge is removed?
+Solution
+Zinc ions accumulate in the zinc half-cell as it operates. In the copper half-cell, Cu²⁺ is removed from solution. Without ions moving to offset the charge differences, charge builds up and sustained electron flow stops.
+
+Example (xiii)
+Compare the cathode of an electrolytic cell with the cathode of the zinc–copper galvanic cell.
+Solution
+Reduction occurs at both cathodes. The external supply makes the electrolytic cathode negative. The galvanic copper cathode is positive relative to its zinc anode.
+
+6. ELECTRODE POTENTIALS AND CORROSION
+The electrochemical series ranks half-reactions by their standard reduction potentials. A more positive E° means a greater tendency for the half-reaction, written as a reduction, to go forward under standard conditions. The standard hydrogen electrode is the zero reference. When choosing between two given half-cells, the one with the more positive reduction potential is the cathode in a spontaneous cell under standard conditions.
+
+Use E°cell = E°cathode − E°anode, with both numbers taken from the table as reduction potentials. Balance electron counts when writing the overall reaction. The voltage is a potential difference, so its values are not multiplied by those coefficients.
+
+Corrosion can involve tiny electrochemical cells on a metal surface. On wet iron, some regions lose electrons as Fe → Fe²⁺ + 2e⁻. At other spots, dissolved oxygen can gain electrons in the presence of water. The products can undergo further changes and form rust. Paint or grease blocks contact with water and oxygen. Zinc can protect iron even at a small scratch when both remain electrically connected, since zinc oxidises in preference to iron. Attaching a more readily oxidised metal to keep iron as the cathode is a form of cathodic protection.
+
+Example (xiv)
+The standard reduction potentials are E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. Which half-cell is the cathode and what is the standard voltage?
+Solution
+The Cu²⁺/Cu value is more positive, so reduction occurs there and it is the cathode. Zinc is the anode.
+Use E°cell = E°cathode − E°anode = +0.34 − (−0.76) = +1.10 V. Subtract the tabulated anode reduction potential.
+
+Example (xv)
+Why can a zinc coating protect scratched iron while a scratch through paint leaves the underlying iron exposed?
+Solution
+Paint works as a barrier, so a scratch opens a path for water and oxygen to reach the iron. A zinc coating is a barrier too, but if nearby zinc is still electrically connected and there is an electrolyte, the zinc tends to oxidise instead of the exposed iron.
+
+CHALLENGE EXAMPLES
+
+Example (xvi)
+Two cells are connected in series, so the same charge flows through both. A current of 1.93 A passes for 50.0 minutes through Cu²⁺ and Ag⁺ solutions. Calculate each mass deposited. Use F = 96,500 C/mol, Cu = 63.5 g/mol and Ag = 108 g/mol.
+Solution
+Charge = It = 1.93 × (50.0 × 60) = 5,790 C. The same charge passes through each solution.
+Amount of electrons = Q ÷ F = 5,790 ÷ 96,500 = 0.0600 mol in each cell.
+Cu²⁺ + 2e⁻ → Cu, giving 0.0600 ÷ 2 = 0.0300 mol Cu. Its mass = 0.0300 × 63.5 = 1.905 g, about 1.91 g.
+Ag⁺ + e⁻ → Ag, giving 0.0600 mol Ag. Its mass = 0.0600 × 108 = 6.48 g. Same charge does not imply same mass because z and molar mass can both differ.
+
+Example (xvii)
+During electrolysis of aqueous copper(II) sulfate with inert electrodes, 3.175 g of Cu is deposited. Find the volume of oxygen produced at conditions where molar gas volume is 24.0 dm³/mol. Assume no competing reactions. Use Cu = 63.5 g/mol.
+Solution
+Amount of Cu = mass ÷ molar mass = 3.175 ÷ 63.5 = 0.05000 mol.
+At the cathode each Cu²⁺ uses two electrons, so the amount transferred is 2 × 0.05000 = 0.1000 mol e⁻.
+The anode reaction 2H₂O → O₂ + 4H⁺ + 4e⁻ gives one O₂ for every four electrons. Amount of O₂ = 0.1000 ÷ 4 = 0.02500 mol.
+Volume = amount × molar gas volume = 0.02500 × 24.0 = 0.600 dm³. The oxygen comes from water at the inert anode.
+
+QUICK UNDERSTANDING CHECK
+1. What particles carry charge through the electrolyte? Answer: Mobile ions.
+2. Which reaction always occurs at the cathode? Answer: Reduction.
+3. Why does solid sodium chloride conduct poorly? Answer: Its ions cannot move freely through the solid lattice.
+4. What charge passes when 3.0 A flows for 30 s? Answer: Q = It = 3.0 × 30 = 90 C.
+5. Which way do electrons move in a zinc–copper galvanic cell? Answer: From the zinc anode to the copper cathode through the outside wire.
+
+PRACTICE CONNECTION
+Before doing any electrolysis calculation, identify the product and write its half-equation. That gives the electron ratio for the next step.`
+  },
+  {
+    id: 'chemistry-energetics',
+    title: 'Energy Changes, Enthalpy, Entropy and Spontaneity',
+    body: `1. WHERE THE HEAT GOES
+A cold pack can get cold when a solid dissolves in water inside it. The dissolving process takes in heat from the mixture and nearby surroundings. A reaction that warms its surroundings sends heat in the opposite direction. Begin by naming the system, which is the process or substances you are studying. Everything around it is the surroundings.
+
+At constant pressure, the enthalpy change ΔH is the heat transferred to or from the system. An exothermic process releases heat to the surroundings, so ΔH is negative. An endothermic process absorbs heat from the surroundings, so ΔH is positive. Both physical changes, such as melting, and chemical reactions can involve an energy change. Dissolving NaOH in water is exothermic, whereas dissolving ammonium chloride in water is endothermic under ordinary conditions.
+
+Example (i)
+Ice melts in a glass and the surrounding drink cools. Classify melting and state the sign of ΔH for the ice.
+Solution
+The ice absorbs heat from the drink as it melts, so the system gains energy. Melting is an endothermic physical change, and ΔH is positive.
+
+Example (ii)
+What does ΔH = −56 kJ/mol tell you if the value is quoted per mole of water formed in neutralisation?
+Solution
+The minus sign shows that the reacting system releases heat. For each mole of water formed, 56 kJ is transferred from the system to the surroundings.
+
+2. READING AN ENERGY PROFILE
+An energy profile follows the progress of a reaction from reactants to products. A hill on the profile shows that the reacting particles must first reach a high-energy arrangement. The activation energy, Eₐ, is the difference between that peak and the starting energy of the reactants for the forward reaction. ΔH is the energy of the products minus that of the reactants. The horizontal axis is reaction progress. It does not measure seconds.
+
+If products finish below reactants, ΔH is negative. If they finish above, ΔH is positive. For the reverse reaction, the products of the forward reaction become the starting level. Measure the reverse activation energy from that level up to the same peak.
+
+Read the three marked levels on the energy profile.
+
+Example (iii)
+Use the energy profile above to find the forward activation energy and ΔH.
+Solution
+Forward Eₐ = peak energy − reactant energy = 145 − 80 = 65 kJ/mol.
+ΔH = product energy − reactant energy = 35 − 80 = −45 kJ/mol. The products are lower, so the forward reaction is exothermic.
+
+Example (iv)
+For the same profile, find the reverse activation energy and the reverse ΔH.
+Solution
+The reverse starts at the forward product level, 35 kJ/mol. Reverse Eₐ = 145 − 35 = 110 kJ/mol.
+Reverse ΔH = 80 − 35 = +45 kJ/mol. The reverse reaction is endothermic.
+
+Example (v)
+Can an exothermic reaction still need an initial input of energy?
+Solution
+Yes. The negative ΔH compares final and initial levels. Particles still need enough energy to reach the peak. In the graph, the forward reaction releases 45 kJ/mol overall but has an activation energy of 65 kJ/mol.
+
+3. ESTIMATING HEAT TRANSFER FROM A TEMPERATURE CHANGE
+When a liquid warms, the thermal energy it gains depends on how much liquid there is and what it is made of. For a substance of mass m, q = mcΔT, where c is the specific heat capacity and ΔT = final temperature − initial temperature. With mass in grams and c in J/(g·K), q is in joules. A temperature difference of 1°C is a change of 1 K.
+
+If the solution warms in a well-insulated calorimeter and other heat transfers are negligible, the reaction has lost approximately as much heat as the solution gained. Therefore q of reaction ≈ −q of solution. If a question asks for an enthalpy change per mole of product, divide the reaction heat by the moles produced, and convert joules to kilojoules.
+
+Example (vi)
+A 50.0 g solution warms by 6.0°C. Estimate the heat gained by the solution. Use c = 4.20 J/(g·K).
+Solution
+q = mcΔT = 50.0 × 4.20 × 6.0 = 1,260 J, or 1.26 kJ. The solution gains heat, so its q is positive.
+
+Example (vii)
+A reaction warms 100.0 g of solution from 24.0 to 29.0°C and forms 0.0400 mol of product. Estimate the enthalpy change per mole of product. Use c = 4.20 J/(g·K) and ignore other heat transfers.
+Solution
+Temperature rise = 29.0 − 24.0 = 5.0 K.
+Heat gained by solution = mcΔT = 100.0 × 4.20 × 5.0 = 2,100 J = +2.10 kJ. Heat change of the reaction is approximately −2.10 kJ.
+ΔH per mole of product = −2.10 ÷ 0.0400 = −52.5 kJ/mol. Match the negative sign to the observed warming.
+
+Example (viii)
+The solution cools from 26°C to 23°C as a salt dissolves. What are the signs of q for the solution and ΔH for dissolving, assuming heat exchange with the room is negligible?
+Solution
+The solution temperature falls, so ΔT is negative and q for the solution is negative. The dissolving process takes in heat from the solution, so ΔH for dissolving is positive.
+
+4. COMBINING ENERGY CHANGES
+Hess's law says the total enthalpy change depends on the starting and final states. When the same overall change can be reached in steps, add the enthalpy changes of the steps. Reverse an equation and its ΔH changes sign. Multiply an equation and its ΔH must be multiplied by the same amount.
+
+One way to estimate reaction enthalpy is from bond energies. Breaking bonds requires energy. Forming bonds releases energy. Therefore ΔH ≈ total energy needed to break bonds − total energy released in forming bonds. Bond energies are often averages for gases, so this is an estimate.
+
+Example (ix)
+A can change to B with ΔH = +20 kJ/mol, and B can change to C with ΔH = −65 kJ/mol. Find the enthalpy changes for A → C and C → A.
+Solution
+For A → C add the two steps: ΔH = +20 − 65 = −45 kJ/mol. B cancels as an intermediate.
+Reverse the overall change to get C → A. Its ΔH is +45 kJ/mol.
+
+Example (x)
+For H₂(g) + Cl₂(g) → 2HCl(g), use bond energies H–H = 436, Cl–Cl = 243 and H–Cl = 431 kJ/mol to estimate ΔH.
+Solution
+The bonds broken are one H–H and one Cl–Cl, requiring 436 + 243 = 679 kJ per mole of reaction as written.
+Two H–Cl bonds form, releasing 2 × 431 = 862 kJ per mole of reaction.
+ΔH ≈ energy to break − energy released by forming = 679 − 862 = −183 kJ/mol for the reaction as written. That corresponds to the production of two moles of HCl.
+
+5. ENTROPY AND WHETHER A CHANGE IS FAVOURED
+When two gases mix in a larger space, their particles have more possible arrangements. Entropy, S, measures how widely energy and particles can be distributed. Gas usually has greater entropy than liquid or solid forms of the same substance. Mixing gases, and many cases of dissolving a solid, give particles more freedom to spread out. The word disorder is a useful first picture, but the key idea is how many arrangements are possible.
+
+At fixed temperature and pressure, ΔG = ΔH − TΔS. Use temperature in kelvin and put ΔH and TΔS in matching units. For the actual conditions, a negative ΔG favours the forward reaction, a positive ΔG favours the reverse, and ΔG = 0 at equilibrium. When a question gives standard-state values, use ΔG° = ΔH° − TΔS°. A negative ΔG tells you a change is thermodynamically favourable. Activation energy still affects how quickly it occurs.
+
+Example (xi)
+Does entropy usually rise or fall when liquid water becomes steam? Explain in terms of particles.
+Solution
+It rises. In the gas, the particles can spread through much more space, giving many more possible arrangements than in the liquid.
+
+Example (xii)
+At 300 K a change has ΔH = +20.0 kJ/mol and ΔS = +100 J/(mol·K). Is the forward change favoured under those conditions?
+Solution
+Convert ΔS to 0.100 kJ/(mol·K). Then TΔS = 300 × 0.100 = 30.0 kJ/mol.
+ΔG = ΔH − TΔS = 20.0 − 30.0 = −10.0 kJ/mol. The forward change is favoured at 300 K even though it absorbs heat.
+
+Example (xiii)
+Can a reaction with negative ΔG remain slow at room temperature?
+Solution
+Yes. ΔG describes whether the forward change is favoured. If the activation energy is high, few collisions may have enough energy to react, so the reaction can still be slow.
+
+CHALLENGE EXAMPLES
+
+Example (xiv)
+A process has ΔH = +36.0 kJ/mol and ΔS = +120 J/(mol·K). Assuming both are constant over the temperature range, find the temperature at which ΔG = 0. Then decide which direction is favoured at 250 K and 350 K.
+Solution
+Convert entropy to 0.120 kJ/(mol·K). Set ΔG = ΔH − TΔS = 0, so T = ΔH ÷ ΔS = 36.0 ÷ 0.120 = 300 K.
+At 250 K, ΔG = 36.0 − 250(0.120) = +6.0 kJ/mol. The reverse direction is favoured.
+At 350 K, ΔG = 36.0 − 350(0.120) = −6.0 kJ/mol. The forward direction is favoured.
+Above 300 K, the favourable entropy term is large enough to outweigh the positive enthalpy change under the stated assumptions.
+
+Example (xv)
+A reaction X → Y warms 120 g of solution by 4.0 K when 0.030 mol Y forms. Use c = 4.20 J/(g·K). Ignore other heat transfers. If Y → Z has ΔH = +15.0 kJ/mol, find ΔH for X → Z. Assume the quoted amounts use the same mole basis.
+Solution
+The solution gains q = mcΔT = 120 × 4.20 × 4.0 = 2,016 J, or 2.016 kJ. The X → Y reaction therefore loses about 2.016 kJ for the 0.030 mol that reacts.
+Per mole, ΔH for X → Y ≈ −2.016 ÷ 0.030 = −67.2 kJ/mol. Keep the unrounded result in the calculation.
+Use Hess's law to add the second step. ΔH for X → Z ≈ −67.2 + 15.0 = −52.2 kJ/mol, approximately −52 kJ/mol. The overall change releases heat even though the second step absorbs it.
+
+QUICK UNDERSTANDING CHECK
+1. What is the sign of ΔH for an exothermic change? Answer: Negative.
+2. What two levels do you subtract to find forward activation energy? Answer: Peak energy minus reactant energy.
+3. What is the sign of q for a liquid whose temperature falls? Answer: Negative, since the liquid loses heat.
+4. What happens to ΔH when the same reaction is written in reverse? Answer: Its sign reverses.
+5. If actual ΔG is zero at fixed temperature and pressure, what condition holds? Answer: The system is at equilibrium for that reaction.
+
+PRACTICE CONNECTION
+Name the system before choosing a sign. On a profile, read the peak for activation energy and the two endpoints for ΔH.`
+  },
+  {
+    id: 'chemistry-reaction-rates',
+    title: 'Rates of Reaction, Collision Theory and Catalysts',
+    body: `1. WHAT A REACTION RATE TELLS YOU
+A piece of chalk fizzes when it reacts with acid. At first you can see many bubbles. After a while the bubbling slows. Carbon dioxide is still forming while the mixture fizzes, but it forms at a different rate at different times. The rate of reaction describes how fast a reactant is used up or how fast a product is formed.
+
+Average rate = change in measured quantity ÷ time taken. For gas volume the unit may be cm³/s. For concentration it may be mol/(dm³·s). A decreasing reactant concentration gives a negative change in concentration. If a question asks for the rate of disappearance, use the amount lost per second and report it as positive. Always identify the quantity and interval before dividing.
+
+Example (i)
+A reaction produces 36 cm³ of gas in its first 20 s. Find the average rate over that interval.
+Solution
+Average rate = volume produced ÷ elapsed time = 36 ÷ 20 = 1.8 cm³/s. This gives one rate for the whole interval.
+
+Example (ii)
+A reactant decreases from 0.80 to 0.50 mol/dm³ over 15 s. Find its average rate of disappearance.
+Solution
+Concentration lost = initial − final = 0.80 − 0.50 = 0.30 mol/dm³.
+Average rate of disappearance = concentration lost ÷ time = 0.30 ÷ 15 = 0.020 mol/(dm³·s).
+
+2. CHOOSING WHAT TO MEASURE
+Choose a quantity that changes as the reaction proceeds. A gas syringe can measure the volume of gas collected over time. If gas escapes from a flask on a balance, the mass reading falls. Measure mass lost when the escaping gas is the main source of the change. Some reactions form a cloudy solid. A disappearing-cross comparison measures the time for enough solid to block a marked cross.
+
+In the disappearing-cross method, keep the visible endpoint comparable. Use the same cross, container and viewing depth. Under those conditions 1 ÷ time can compare how quickly different mixtures reach that endpoint. It is a relative measure with unit s⁻¹. It does not directly give mol/(dm³·s).
+
+Example (iii)
+Which measurement suits a reaction that steadily releases CO₂ if the aim is to draw a product-volume graph?
+Solution
+Collect the gas in a gas syringe and record its volume at regular intervals. Time goes on the horizontal axis and gas volume on the vertical axis.
+
+Example (iv)
+Two mixtures reach the same cloudiness in 20 s and 50 s. Compare their relative rates.
+Solution
+Relative rate is proportional to 1 ÷ time for this fixed endpoint. The values are 1 ÷ 20 = 0.050 s⁻¹ and 1 ÷ 50 = 0.020 s⁻¹.
+The first relative rate divided by the second is 0.050 ÷ 0.020 = 2.5. It reaches the common endpoint 2.5 times as fast by this measure.
+
+3. WHY CONCENTRATION, PRESSURE, SURFACE AREA AND TEMPERATURE MATTER
+A collision is a meeting between particles. For a collision to lead to reaction, the particles need sufficient energy and, for many reactions, suitable orientation. Increasing concentration packs more reacting particles into the same volume, so they collide more often. Increasing gas pressure by compressing the same gas mixture puts more molecules in each unit of volume and can increase the collision frequency. Powdering a solid exposes more of its surface to the other reactant, so collisions can occur at more places.
+
+Heating makes particles move faster, so collisions can become more frequent. More importantly, a larger fraction of collisions has energy at least equal to the activation energy. The qualitative Arrhenius relationship says that, for an ordinary reaction with positive activation energy, the rate constant increases as temperature rises. This fits the collision picture. To compare one factor fairly, keep other relevant conditions fixed. Some reactions are also light-sensitive. For example, light can start the decomposition of silver chloride, which darkens as silver forms.
+
+Example (v)
+Equal masses of powdered and lump calcium carbonate react completely with the same excess dilute acid. Which gives gas faster at first? Which gives more gas altogether?
+Solution
+The powder has more exposed surface, so the acid can meet solid particles at more places. Gas forms faster at first.
+Both samples contain the same amount of calcium carbonate and both react fully. The final amount of CO₂ is the same. The powder reaches that total sooner.
+
+Example (vi)
+Why does a modest temperature rise sometimes increase rate much more than it increases collision frequency?
+Solution
+Heating increases the fraction of collisions with enough energy to react. Many collisions that were previously below the activation energy now contribute. That can have a larger effect than the change in how often particles meet.
+
+Example (vii)
+A gas reaction speeds up after the mixture is compressed at constant temperature. Explain the increase without using a temperature change.
+Solution
+The same reacting particles occupy less volume. They collide more frequently, giving more successful collisions per second. The temperature is fixed, so the rate increase comes from the change in particle density.
+
+4. CATALYSTS AND ENZYMES
+A catalyst increases the rate of a reaction and is regenerated overall. It offers another route with a lower activation energy. At the same temperature, more collisions can then reach the energy threshold. The route changes the peak height on an energy diagram. It leaves the reactant and product energy levels, and therefore ΔH, the same.
+
+Manganese(IV) oxide speeds the decomposition of hydrogen peroxide into water and oxygen. Enzymes are biological catalysts. An enzyme can be selective about the substance it acts on and may lose activity if high temperature changes its shape. A catalyst helps a reversible reaction reach equilibrium faster by speeding both directions. The equilibrium position remains the same at fixed conditions.
+
+Compare the two paths between the same reactant and product levels.
+
+Example (viii)
+Hydrogen peroxide decomposes faster after a catalyst is added. If equal amounts of peroxide decompose fully in two trials, what happens to the final amount of oxygen?
+Solution
+The catalysed trial produces oxygen faster. Equal amounts of peroxide undergoing the same complete reaction give the same final amount of oxygen.
+
+Example (ix)
+A diagram shows reactants at 50 kJ/mol, products at 20 kJ/mol and peaks at 120 and 85 kJ/mol. Find both forward activation energies and ΔH.
+Solution
+Activation energy = peak − reactants. The higher path gives 120 − 50 = 70 kJ/mol. The lower path gives 85 − 50 = 35 kJ/mol.
+ΔH = products − reactants = 20 − 50 = −30 kJ/mol for both paths. The lower peak represents the catalysed route.
+
+Example (x)
+An enzyme reaction is faster at 35°C than at 20°C but becomes slow after the enzyme is held at a much higher temperature. Explain both observations.
+Solution
+At 35°C, more collisions can supply enough energy for reaction. At very high temperature, the enzyme may lose its working shape. Fewer substrate molecules can fit its active site, lowering the rate.
+
+5. READING GRAPHS OF REACTION RATE
+On a product-volume graph, the slope tells you how quickly gas is being produced. A steeper slope means a faster rate. Between two points, average rate is change in gas volume divided by change in time. For the rate at one instant, draw a tangent at the chosen point and find the slope of that straight line.
+
+A curve often flattens as reactants are used up. A horizontal section means the measured quantity has stopped changing. For a reaction that runs to completion, a final flat gas-volume reading gives the total gas collected. Two reactions can have different rates and the same total. Compare slopes for rate and final heights for yield.
+
+Use the labelled points on the gas-volume graph to compare the runs.
+
+Example (xi)
+Which run from the graph above is faster at the start, and how can you tell that both give the same amount of gas?
+Solution
+Run A climbs more steeply near zero, so its initial rate is greater. Both finish at a final reading of 40 cm³. This is the same gas yield even though the faster run reaches it sooner.
+
+Example (xii)
+Find the average rate from 10 to 30 s for both runs using the graph above.
+Solution
+Average rate = change in volume ÷ change in time. The time interval is 30 − 10 = 20 s.
+Run A rises from 24 to 40 cm³, giving (40 − 24) ÷ 20 = 0.80 cm³/s.
+Run B rises from 12 to 30 cm³, giving (30 − 12) ÷ 20 = 0.90 cm³/s. Run A started faster, but Run B has a larger average over this later interval because A is already flattening.
+
+Example (xiii)
+A tangent drawn at 12 s passes through (6 s, 14 cm³) and (18 s, 32 cm³). Estimate the rate at 12 s.
+Solution
+Instantaneous rate ≈ slope of tangent = change in volume ÷ change in time.
+Rate ≈ (32 − 14) ÷ (18 − 6) = 18 ÷ 12 = 1.5 cm³/s. Use two points on the tangent so the calculated slope describes the chosen instant.
+
+CHALLENGE EXAMPLES
+
+Example (xiv)
+Using the gas-volume graph above, a student claims Run A remains faster at every instant because its graph is always above Run B's. Compare the average rates from 0 to 10 s, then from 30 to 50 s, and use the results to assess that claim.
+Solution
+For 0–10 s, Run A gives 24 ÷ 10 = 2.4 cm³/s and Run B gives 12 ÷ 10 = 1.2 cm³/s. Run A has the larger average at the start.
+From 30–50 s, A stays at 40 cm³, so its average rate is zero. B rises from 30 to 39 cm³, giving (39 − 30) ÷ 20 = 0.45 cm³/s.
+Run A is still higher at 50 s because it already collected more gas earlier. In the later interval, Run B is the one still producing gas. Height shows accumulated gas, while slope shows rate.
+
+Example (xv)
+Two trials each use 2.00 g of the same powdered calcium carbonate, which reacts fully. In Trial X the acid is 0.50 mol/dm³ at 25°C. In Trial Y it is 1.00 mol/dm³ at 35°C. Both use the same volume of acid in excess. Trial Y reaches the same final gas-volume reading sooner, with gas volumes compared at the same measuring temperature and pressure. Can you conclude that doubling the concentration alone caused the faster reaction? Design a comparison that answers that question and predict its curves.
+Solution
+Two conditions changed together. Trial Y used both a stronger concentration and a higher temperature. Either change can increase the rate, so these trials cannot isolate concentration.
+Repeat with the two acid concentrations at the same temperature. Keep acid volume, carbonate mass and particle size, gas collection and apparatus the same. Keep the acid in excess in both trials.
+The higher-concentration trial should give a steeper initial curve because more acid particles meet the carbonate surface per second. Equal masses of carbonate react fully in both trials, so both curves should finish at the same gas volume at the same measuring conditions.
+
+QUICK UNDERSTANDING CHECK
+1. What does the slope of a product-volume graph show? Answer: The rate of formation of the measured gas.
+2. How does powdering a solid usually increase its reaction rate? Answer: More surface is exposed for collisions.
+3. Why does heating increase the fraction of successful collisions? Answer: More particles can collide with at least the activation energy.
+4. Does a catalyst change the difference in energy between reactants and products? Answer: No. It gives another route with a lower activation energy.
+5. A mixture produces 15 cm³ of gas in 6 s. What is its average rate? Answer: 15 ÷ 6 = 2.5 cm³/s.
+
+PRACTICE CONNECTION
+On a rate graph, mark the interval before choosing a calculation. Compare slope for speed and final height for total gas.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 290" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="17" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-redox': [
+      diagram('The two half-equations show how the same two electrons are accounted for.',
+        'Zinc loses two electrons and becomes a zinc ion. A copper ion gains two electrons and becomes copper metal.',
+        'The two electrons appear among the products of oxidation and among the reactants of reduction. They cancel when the half-equations are added.', `
+        <rect x="24" y="36" width="432" height="82" rx="12" fill="#e8f2fc" stroke="#9fbad2"/>
+        <rect x="24" y="172" width="432" height="82" rx="12" fill="#eaf6ee" stroke="#a4c7b2"/>
+        <text x="46" y="66" font-weight="700">Oxidation</text>
+        <text x="46" y="97" font-size="22">Zn → Zn²⁺ + 2e⁻</text>
+        <path d="M88 121V163l-7-8m7 8 7-8" fill="none" stroke="#266193" stroke-width="3"/>
+        <text x="107" y="150">Two electrons transferred</text>
+        <text x="46" y="202" font-weight="700">Reduction</text>
+        <text x="46" y="233" font-size="22">Cu²⁺ + 2e⁻ → Cu</text>`),
+    ],
+    'chemistry-electrolysis': [
+      diagram('Follow the labels from the power supply to the molten electrolyte.',
+        'In electrolysis, a direct-current supply connects its negative terminal to the cathode and its positive terminal to the anode. Cations move toward the cathode and anions toward the anode.',
+        'The power supply drives the change. In the melt, positive and negative ions move in opposite directions.', `
+        <rect x="145" y="13" width="190" height="52" rx="8" fill="#e8f2fc" stroke="#829db5"/>
+        <text x="240" y="44" text-anchor="middle" font-weight="700">DC supply</text>
+        <path d="M145 39H83V158 M335 39H397V158" fill="none" stroke="#17334f" stroke-width="3"/>
+        <text x="117" y="31">−</text><text x="351" y="31">+</text>
+        <path d="M44 150V246Q44 258 56 258H424Q436 258 436 246V150" fill="#ecf5fc" stroke="#829db5" stroke-width="2"/>
+        <path d="M83 118V224 M397 118V224" stroke="#17334f" stroke-width="9"/>
+        <text x="91" y="100" text-anchor="middle">Cathode (−)</text><text x="390" y="100" text-anchor="middle">Anode (+)</text>
+        <text x="233" y="169" text-anchor="middle">Mg²⁺</text><text x="236" y="210" text-anchor="middle">Cl⁻</text>
+        <path d="M191 162H114l9-7m-9 7 9 7 M276 204H366l-9-7m9 7-9 7" fill="none" stroke="#266193" stroke-width="2.5"/>
+        <text x="240" y="244" text-anchor="middle" font-weight="650">Molten magnesium chloride</text>`),
+      diagram('Trace the electrons through the wire and the ions through the salt bridge.',
+        'In a zinc–copper galvanic cell, electrons move through the wire from negative zinc to positive copper. Ions move through a salt bridge linking the two solutions.',
+        'The wire carries electrons from zinc to copper. The salt bridge lets ions move so neither solution builds up excess charge.', `
+        <path d="M91 153V42H390V153" fill="none" stroke="#17334f" stroke-width="3"/>
+        <path d="M180 42H300l-10-7m10 7-10 7" fill="none" stroke="#266193" stroke-width="3"/>
+        <text x="240" y="27" text-anchor="middle">Electron flow</text>
+        <path d="M29 144V224Q29 235 40 235H188Q199 235 199 224V144 M281 144V224Q281 235 292 235H440Q451 235 451 224V144" fill="#ebf5fd" stroke="#829db5" stroke-width="2"/>
+        <path d="M91 96V202 M390 96V202" stroke-width="8" stroke="#17334f"/>
+        <path d="M155 181V138Q155 116 176 116H305Q325 116 325 138V181" fill="none" stroke="#829db5" stroke-width="12"/>
+        <path d="M155 181V138Q155 116 176 116H305Q325 116 325 138V181" fill="none" stroke="#f3f8fc" stroke-width="6"/>
+        <text x="240" y="99" text-anchor="middle">Salt bridge</text>
+        <text x="110" y="221" text-anchor="middle">Zn²⁺ solution</text><text x="367" y="221" text-anchor="middle">Cu²⁺ solution</text>
+        <text x="110" y="266" text-anchor="middle">Zn anode (−)</text><text x="367" y="266" text-anchor="middle">Cu cathode (+)</text>`),
+    ],
+    'chemistry-energetics': [
+      diagram('Read the three marked levels on the energy profile.',
+        'An energy profile starts at 80 kilojoules per mole, reaches a peak of 145, and ends at 35.',
+        'For activation energy, measure from the starting level to the peak. For ΔH, subtract the reactant level from the product level.', `
+        <path d="M75 26V235H453" fill="none" stroke="#17334f" stroke-width="2"/>
+        <path d="M75 55H239 M75 133H164 M75 187H453" fill="none" stroke="#9aabbb" stroke-dasharray="5 5"/>
+        <path d="M81 133H142C188 133 186 55 239 55C291 55 301 187 380 187H454" fill="none" stroke="#1e6398" stroke-width="4"/>
+        <g text-anchor="end"><text x="65" y="61">145</text><text x="65" y="139">80</text><text x="65" y="193">35</text></g>
+        <text x="250" y="44">Peak</text><text x="87" y="158">Reactants</text><text x="371" y="213">Products</text>
+        <text x="22" y="132" text-anchor="middle" transform="rotate(-90 22 132)">Energy (kJ/mol)</text>
+        <text x="257" y="269" text-anchor="middle">Reaction progress</text>`),
+    ],
+    'chemistry-reaction-rates': [
+      diagram('Compare the two paths between the same reactant and product levels.',
+        'A reaction diagram compares two routes from 50 to 20 kilojoules per mole. The uncatalysed route peaks at 120 and the catalysed route at 85.',
+        'The catalyst lowers the peak. Both routes start at 50 and end at 20 kJ/mol, so they have the same ΔH.', `
+        <path d="M75 26V236H452" fill="none" stroke="#17334f" stroke-width="2"/>
+        <path d="M75 52H232 M75 102H248 M75 152H152 M75 195H448" fill="none" stroke="#9aabbb" stroke-dasharray="4 5"/>
+        <path d="M80 152H145C179 152 188 52 232 52C280 52 309 195 391 195H452" fill="none" stroke="#1e6398" stroke-width="4"/>
+        <path d="M80 152H145C182 152 203 102 248 102C298 102 327 195 391 195H452" fill="none" stroke="#137355" stroke-width="4" stroke-dasharray="8 4"/>
+        <g text-anchor="end"><text x="64" y="58">120</text><text x="64" y="108">85</text><text x="64" y="158">50</text><text x="64" y="201">20</text></g>
+        <text x="262" y="48" fill="#1e6398">Uncatalysed</text><text x="274" y="102" fill="#137355">Catalysed</text>
+        <text x="20" y="132" text-anchor="middle" transform="rotate(-90 20 132)">Energy (kJ/mol)</text>
+        <text x="257" y="270" text-anchor="middle">Reaction progress</text>`),
+      diagram('Use the labelled points on the gas-volume graph to compare the runs.',
+        'Run A rises from zero to 24 cubic centimetres at 10 seconds and 40 at 30 seconds. Run B rises to 12 at 10 seconds, 30 at 30 seconds and 39 at 50 seconds. Both end at 40.',
+        'Blue solid line: Run A. Green dashed line: Run B. The numbers beside marked points give volume in cm³. Both runs finish at 40 cm³.', `
+        <path d="M65 39V220H443 M65 60H425" fill="none" stroke="#8293a4" stroke-width="1.6"/>
+        <path d="M125 220V124 M245 220V60 M365 220V64" fill="none" stroke="#aab9c5" stroke-dasharray="4 5"/>
+        <path d="M65 220C88 177 107 145 125 124C144 102 161 85 185 76C202 69 223 60 245 60H425" fill="none" stroke="#1e6398" stroke-width="3.5"/>
+        <path d="M65 220C86 202 106 185 125 172C147 157 164 144 185 132C205 121 225 108 245 100C272 88 284 81 305 76C323 70 344 65 365 64C385 62 407 60 425 60" fill="none" stroke="#137355" stroke-width="3.5" stroke-dasharray="8 4"/>
+        <g fill="#1e6398"><circle cx="125" cy="124" r="4"/><circle cx="245" cy="60" r="4"/><text x="97" y="115">24</text><text x="168" y="51">Run A</text></g>
+        <g fill="#137355"><circle cx="125" cy="172" r="4"/><circle cx="245" cy="100" r="4"/><circle cx="365" cy="64" r="4"/><text x="130" y="194">12</text><text x="252" y="121">30</text><text x="364" y="88">39</text><text x="269" y="152">Run B</text></g>
+        <g text-anchor="middle"><text x="65" y="244">0</text><text x="125" y="244">10</text><text x="245" y="244">30</text><text x="365" y="244">50</text><text x="425" y="244">60</text><text x="248" y="274">Time (s)</text></g>
+        <text x="56" y="66" text-anchor="end">40</text>
+        <text x="19" y="133" text-anchor="middle" transform="rotate(-90 19 133)">Gas volume (cm³)</text>`),
+    ]
+  });
+}
