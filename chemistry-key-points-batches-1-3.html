@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{%- capture review -%}{% include_relative key-points-review-v2.html %}{%- endcapture -%}
+{%- assign before_chemistry = review | split: '<!-- chemistry-data-start -->' | first -%}
+{%- assign after_chemistry = review | split: '<!-- chemistry-data-end -->' | last -%}
+{{- before_chemistry -}}
+<script>{% include_relative key-points-review-chemistry.js %}</script>
+{{- after_chemistry -}}

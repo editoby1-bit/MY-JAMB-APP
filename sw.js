@@ -73,10 +73,10 @@ self.addEventListener('fetch', event => {
   // The Key Points preview is a large standalone review page. Do not apply
   // the app shell's 8-second body timeout or substitute index.html for it.
   // A slow preview navigation must not silently open the main app instead.
-  if (/\/key-points-review-v2\.html$/.test(url.pathname)) {
+  if (/\/(?:key-points-review-v2|chemistry-key-points-batches-1-3)\.html$/.test(url.pathname)) {
     event.respondWith((async () => {
       const storage = await caches.open(CACHE);
-      const canonical = new Request(new URL('./key-points-review-v2.html', self.location));
+      const canonical = new Request(url.origin + url.pathname);
       const deepLink = url.searchParams.has('batch') || url.searchParams.has('lesson');
       async function savePreview(response) {
         await storage.put(deepLink ? req : canonical, response.clone()).catch(() => {});
