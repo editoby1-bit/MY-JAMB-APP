@@ -76,31 +76,33 @@ self.addEventListener('fetch', event => {
   if (/\/key-points-review-v2\.html$/.test(url.pathname)) {
     event.respondWith((async () => {
       const storage = await caches.open(CACHE);
-      // All subject/batch query strings point to the same preview document.
-      // Cache by pathname so a new batch link can use the last saved page
-      // even when the network briefly fails.
       const canonical = new Request(new URL('./key-points-review-v2.html', self.location));
-      const cached = await storage.match(canonical) || await storage.match(req, { ignoreSearch: true });
+      const deepLink = url.searchParams.has('batch') || url.searchParams.has('lesson');
+      async function savePreview(response) {
+        await storage.put(deepLink ? req : canonical, response.clone()).catch(() => {});
+        return response;
+      }
       try {
         const fresh = await fetch(new Request(req, { cache: 'no-cache' }));
-        if (!fresh.ok) throw new Error('Preview unavailable: ' + fresh.status);
-        await storage.put(canonical, fresh.clone()).catch(() => {});
-        return fresh;
-      } catch (error) {
+        if (fresh.ok) return await savePreview(fresh);
+      } catch (_) {}
+      // A previously saved generic preview can belong to an earlier batch.
+      // Try the canonical URL online before falling back for a deep link.
+      if (!deepLink) {
+        const cached = await storage.match(canonical) || await storage.match(req, { ignoreSearch: true });
         if (cached) return cached;
-        // Retry without the cache-busting query, which some mobile network
-        // intermediaries mishandle, before showing an offline message.
-        try {
-          const retry = await fetch(new Request(canonical, { cache: 'reload' }));
-          if (retry.ok) {
-            await storage.put(canonical, retry.clone()).catch(() => {});
-            return retry;
-          }
-        } catch (_) {}
-        return new Response('Key Points preview is temporarily unreachable. Check your connection and retry.', {
-          status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' }
-        });
       }
+      try {
+        const retry = await fetch(new Request(canonical, { cache: 'reload' }));
+        if (retry.ok) return await savePreview(retry);
+      } catch (_) {}
+      if (deepLink) {
+        const cached = await storage.match(req);
+        if (cached) return cached;
+      }
+      return new Response('Key Points preview is temporarily unreachable. Check your connection and retry.', {
+        status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+      });
     })());
     return;
   }
