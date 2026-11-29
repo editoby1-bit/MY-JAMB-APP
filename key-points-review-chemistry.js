@@ -1588,3 +1588,638 @@ On a rate graph, mark the interval before choosing a calculation. Compare slope 
     ]
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-equilibrium',
+    title: 'Reversible Reactions, Dynamic Equilibrium and Le Chatelier’s Principle',
+    body: `1. WHAT BALANCES AT EQUILIBRIUM?
+Imagine two rooms with a doorway between them. In one minute, eight people move from the first room to the second and eight move back. The crowd in each room stays the same size, although people are still moving. A reversible chemical reaction works in both directions. A double arrow, ⇌, shows that the products can also turn back into reactants.
+
+In a closed system at constant conditions, dynamic equilibrium is reached when the forward and reverse reactions have equal rates. The concentrations then stay constant. Their actual values may differ greatly. If you start with reactants only, the forward rate starts high and the reverse rate is initially zero. As products build up, the reverse reaction becomes faster. The two rates eventually meet.
+
+Read where the forward- and reverse-rate curves meet.
+
+Example (i)
+A sealed vessel contains a red gas and a colourless gas that can turn into each other. The red colour becomes steady. What would make this evidence of dynamic equilibrium?
+Solution
+Under unchanged conditions, both gases continue to turn into each other at equal rates. The amount of red gas stays steady because it is formed as quickly as it is used. A steady appearance alone would also be possible if both changes stopped, so the continuing reactions matter.
+
+Example (ii)
+Use the graph above to explain whether the amount of product must equal the amount of reactant at the point where the lines meet.
+Solution
+The vertical axis shows rate. Meeting means the rates are equal. The graph gives no reactant or product concentration values. The amounts can be very different even when the two rates match.
+
+2. CHANGING CONCENTRATION AND READING A SHIFT
+Le Chatelier's principle says that when conditions at equilibrium change, the balance shifts in the direction that tends to oppose the change. A shift is a period when one reaction takes place faster than the other. At the new equilibrium the rates are equal again.
+
+Adding a reactant generally favours the direction that uses it. Removing a product favours the direction that makes more. Only part of the disturbance may be offset. Suppose the concentration of a substance is raised suddenly. On a concentration-time graph, only the substance added has a sudden jump. Concentrations affected by the reaction then change over time.
+
+Example (iii)
+For A(aq) + B(aq) ⇌ C(aq), extra A is added without a significant volume change. Which direction is favoured? What happens to B as the new equilibrium is approached?
+Solution
+The forward reaction uses A, so the balance shifts right. Producing more C also consumes B. B decreases during this adjustment, even though no B was removed directly.
+
+Example (iv)
+Iron reacts with steam according to 3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g). At the same temperature, steam is added at fixed volume. Then compare this with adding more solid Fe when both solids are already present.
+Solution
+Adding steam raises the partial pressure of a gaseous reactant. The forward reaction consumes some of it, so more H₂ and Fe₃O₄ form.
+Adding pure Fe increases how much solid is present but leaves its effective concentration in the equilibrium expression unchanged. With both solid phases still present, extra solid Fe alone does not change the equilibrium gas composition. A change in exposed surface area may change how fast the system adjusts.
+
+3. PRESSURE AND TEMPERATURE
+For gas equilibria, count the gaseous coefficients on each side before predicting the effect of changing volume. Compression raises pressure and favours the side with fewer moles of gas. Expansion favours the side with more. Equal totals give no shift from compression alone under the usual ideal-gas assumption. Leave solids and liquids out of the count.
+
+Heating favours the endothermic direction. Cooling favours the exothermic direction. Establish the heat direction from the sign of ΔH or the position of heat in the equation before predicting a shift. Pressure can help you decide which side is favoured only when gas volumes or partial pressures actually change.
+
+For the colour equilibrium, compare the gas counts and the heat direction shown.
+
+Example (v)
+For the equilibrium shown above, N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. What happens when the mixture is warmed at constant volume? What happens when a fresh sample is compressed at constant temperature?
+Solution
+Heating favours the endothermic forward change. More brown NO₂ is formed, so the mixture becomes browner at equilibrium.
+Compression favours one mole of gas over two, so it shifts the balance towards N₂O₄. Immediately on compression the colour can darken because the same gas occupies less volume. As equilibrium adjusts, some brown NO₂ is used up. The immediate colour change and the later adjustment are different events.
+
+Example (vi)
+Predict the equilibrium effect of reducing volume for 3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g) at constant temperature. Explain why counting seven particles on the left and five on the right gives the wrong prediction.
+Solution
+Count only gases. The left has four gaseous moles and the right also has four. The solid iron and solid oxide do not contribute to the gas count.
+Both gas partial pressures rise during compression, but neither side has a smaller gas mole total. There is no equilibrium shift due to compression alone.
+
+4. WHAT THE EQUILIBRIUM CONSTANT TELLS YOU
+The equilibrium constant, K, links the equilibrium composition to a particular balanced equation and temperature. In a concentration expression, Kc, put products over reactants and use coefficients as powers. Include dissolved or gaseous substances in the expression, leaving out pure solids and pure liquids. A large K indicates that the products are favoured in the sense of the expression for the reaction as written. A large K gives no information about how long the reaction takes to reach equilibrium.
+
+For a fixed equation, temperature changes K. Changing concentrations or pressure at fixed temperature can change the equilibrium composition while K keeps the same value. A catalyst makes both reactions faster and helps the system reach equilibrium sooner. The composition and K are the same once equilibrium is reached at the same temperature.
+
+Example (vii)
+Write the Kc expression for N₂(g) + 3H₂(g) ⇌ 2NH₃(g). What happens to Kc when pressure is raised by compression at constant temperature?
+Solution
+Use product concentration over the reactant concentrations, with powers from the equation. Kc = [NH₃]² ÷ ([N₂][H₂]³).
+Compression favours the side with fewer gas moles, so the mixture adjusts towards the right. Kc remains the same because temperature is fixed.
+
+Example (viii)
+A reaction has a very large K at room temperature. A student claims a catalyst will increase K and make the equilibrium product amount bigger. Explain the error.
+Solution
+The large K indicates the equilibrium favours products for the equation as written. A catalyst opens a faster route both ways, leaving the same equilibrium balance at the same temperature. It may help a slow mixture reach that balance sooner, while K and the equilibrium yield stay the same.
+
+Example (ix)
+The forward reaction is exothermic. Compare the effect of raising temperature on K with the effect of removing some product at the original temperature.
+Solution
+Heating favours the reverse, endothermic reaction. In the new equilibrium, the product-to-reactant expression has a lower value, so K decreases.
+Removing product at the original temperature favours the forward reaction until the original value of K is restored. The composition changes while K keeps its original value.
+
+5. APPLYING THE PRINCIPLE TO INDUSTRY
+The Haber process makes ammonia from nitrogen and hydrogen: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The forward reaction is exothermic. Higher pressure favours making ammonia because four gaseous moles on the left become two on the right. A lower temperature favours the equilibrium yield, but the reaction then takes longer. Industry chooses a compromise temperature and uses a catalyst. Ammonia is separated from the mixture and remaining gases can be recycled.
+
+Look at the amount produced per unit time as well as the fraction that could be present at equilibrium. This helps explain why the conditions giving the largest possible equilibrium fraction might not suit an operating plant.
+
+Example (x)
+Why would a very low temperature be unattractive in the Haber process even though it favours the equilibrium yield?
+Solution
+Low temperature favours the exothermic forward reaction, so the equilibrium fraction of ammonia can be larger. However, fewer collisions have enough energy to react. The process reaches equilibrium slowly and may produce too little ammonia per hour.
+
+Example (xi)
+A plant increases pressure and adds more catalyst while keeping the temperature fixed. Which change shifts the Haber equilibrium? What does each change do?
+Solution
+Compression favours the right-hand side because it has fewer gas moles. The new equilibrium can contain a larger fraction of ammonia.
+More catalyst can shorten the time needed to approach the equilibrium. The catalyst leaves the equilibrium composition unchanged for those conditions. Neither change alters K at the same temperature.
+
+Example (xii)
+Ammonia is removed while the system continues to react. Explain what this does to the reaction balance and why the removed product can still increase total production.
+Solution
+Removing ammonia lowers the product concentration. The forward reaction is favoured as the system responds by making more ammonia. The plant collects the product already removed plus some of the new product formed. The principle explains the direction of adjustment while separation and recycling affect total output.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Mixture M contains N₂O₄ and NO₂ at equilibrium. First heat it at fixed volume. Once it settles, compress it without changing its new temperature. Predict the direction of each change, what happens to K at each step, and whether the final colour must equal the starting colour.
+Solution
+The forward step N₂O₄ ⇌ 2NO₂ is endothermic, so heating favours the forward step. The equilibrium favours more NO₂ and K increases.
+Compression then favours fewer gas moles, so the balance moves towards N₂O₄ relative to the heated mixture. Since this step stays at the new temperature, it leaves K at the heated value.
+The two shifts oppose each other, but their sizes are not given. Compression also changes gas concentrations directly. We cannot conclude that the final colour matches the original.
+
+Example (xiv)
+For iron and steam at equilibrium, a student proposes adding Fe, removing H₂ and heating all at once to produce more hydrogen. The forward reaction is exothermic. Predict each effect separately, state which operation changes K, then decide what you can conclude about the combined result.
+Solution
+Extra Fe by itself leaves the position unchanged when the solid phases are already present.
+Removing H₂ favours the forward reaction that replaces some of it. At fixed temperature K stays the same.
+Heating favours the reverse, endothermic change, so the forward equilibrium constant decreases.
+Removing hydrogen and heating favour opposite directions. The direction of the net composition change depends on the sizes of the disturbances. The change of K comes from heating.
+
+QUICK UNDERSTANDING CHECK
+1. What two rates are equal at dynamic equilibrium? Answer: The forward and reverse rates.
+2. Which direction is favoured when a product is removed? Answer: The direction that forms more of that product.
+3. Which side is favoured by compression for a gas reaction with unequal gaseous coefficients? Answer: The side with fewer moles of gas.
+4. What happens to K if you add a catalyst at fixed temperature? Answer: It remains the same.
+5. What direction does heating favour? Answer: The endothermic direction.
+
+PRACTICE CONNECTION
+Name the change, count only gaseous moles for compression, and decide separately whether temperature changed K.`
+  },
+  {
+    id: 'chemistry-hydrogen-oxygen',
+    title: 'Hydrogen, Oxygen, Oxides and Ozone',
+    body: `1. HYDROGEN AND OXYGEN BEHAVE DIFFERENTLY
+A glowing splint relights in oxygen. Hydrogen gives a characteristic squeaky pop when a tiny sample meets a lighted splint in the standard school identification test. Both gases are colourless and odourless. These two different test results are more useful for identification than appearance.
+
+Hydrogen is the lightest gas. It burns in oxygen to form water: 2H₂(g) + O₂(g) → 2H₂O. Oxygen supports combustion by supplying a reactant for burning. Oxygen itself does not act as the fuel in this reaction. A burning material can burn more strongly in oxygen than in air because air contains much less oxygen per unit volume.
+
+Example (i)
+Gas A relights a glowing splint. Gas B gives a squeaky pop in its standard identification test. Identify both gases.
+Solution
+A is oxygen because it supports combustion strongly enough to relight the splint. B is hydrogen because the pop is its characteristic result with a lighted splint.
+
+Example (ii)
+A dry mixture initially contains 30 cm³ H₂ and 20 cm³ O₂. It reacts completely where possible, and all the water produced is condensed and removed. What gas remains and what is its volume? Compare gas volumes at the same temperature and pressure.
+Solution
+Read the ratio from 2H₂ + O₂ → 2H₂O. At the same temperature and pressure, gas volume ratios follow the mole ratio, so 30 cm³ H₂ requires 30 ÷ 2 = 15 cm³ O₂.
+There are 20 cm³ O₂ available, so hydrogen is used up first. Oxygen left = 20 − 15 = 5 cm³. The water was removed, leaving oxygen as the only gas.
+
+2. WHERE THE GASES COME FROM AND HOW THEY ARE USED
+In textbook preparations, zinc with a suitable dilute acid gives hydrogen. The ionic equation is Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g). Oxygen is commonly illustrated by hydrogen peroxide breaking down into water and oxygen with manganese(IV) oxide acting as a catalyst: 2H₂O₂ → 2H₂O + O₂. In that reaction hydrogen peroxide supplies the oxygen atoms, while MnO₂ speeds up the reaction.
+
+Commercial hydrogen can come from hydrocarbon processing. Water gas is a mixture of carbon monoxide and hydrogen. In the water-gas shift reaction additional hydrogen forms as CO and steam become CO₂ and H₂. Industrial routes also include hydrogen recovered from petroleum refining and from electrolysis. Industrial oxygen can be obtained by distilling liquid air. Fractional distillation separates nitrogen and oxygen because their boiling points differ. Nitrogen boils near −196°C and oxygen near −183°C at ordinary pressure. The lower-boiling nitrogen is more volatile.
+
+Hydrogen is used to make ammonia and as a fuel or industrial reducing agent. Oxygen is used in steelmaking, in oxygen-assisted welding and in medical oxygen systems. These uses depend on its ability to support oxidation or respiration.
+
+Follow the two gas streams in the liquid-air diagram.
+
+Example (iii)
+Using the diagram above, explain which component is enriched in the vapour as liquid air warms, and why this separation counts as a physical change.
+Solution
+Nitrogen has the lower boiling point and vaporises more readily. The vapour is enriched in nitrogen, while oxygen becomes more concentrated in the remaining liquid as separation proceeds.
+The N₂ and O₂ molecules stay the same. The separation uses differences in volatility rather than a reaction between the gases.
+
+Example (iv)
+A student says MnO₂ is used up to supply oxygen in 2H₂O₂ → 2H₂O + O₂. Explain two ways to test that reasoning using the equation and the idea of a catalyst.
+Solution
+Count oxygen atoms on both sides. The two H₂O₂ molecules supply four oxygen atoms, two in water and two in O₂. No other oxygen source is needed.
+A catalyst is regenerated overall. MnO₂ changes the rate, so the same amount of peroxide gives the same theoretical amount of O₂ when decomposition is complete.
+
+Example (v)
+One mole of Zn reacts completely with excess acid. Compare the amount of hydrogen produced with the amount of oxygen formed from one mole of H₂O₂. State the gas-volume comparison at the same conditions.
+Solution
+The zinc equation has one Zn for one H₂, so one mole of Zn gives one mole of H₂.
+The peroxide equation has two H₂O₂ for one O₂, so one mole of peroxide gives half a mole of O₂.
+At the same temperature and pressure, one mole of H₂ occupies twice the volume of half a mole of O₂.
+
+3. HYDROGEN CAN ACT AS A REDUCING AGENT
+In CuO + H₂ → Cu + H₂O, hydrogen removes oxygen from copper(II) oxide. Copper is reduced as it changes from +2 in the oxide to zero in the metal. Hydrogen changes from zero in H₂ to +1 in water. It is oxidised as it reduces the oxide.
+
+A fuel cell uses the reaction between hydrogen and oxygen to supply electricity. It separates the two electrode changes so electrons travel through an external circuit. Water is the overall reaction product for a hydrogen–oxygen fuel cell. Evaluating how hydrogen is made is a separate question from recognising the product made by the cell.
+
+Example (vi)
+Identify both agents in CuO + H₂ → Cu + H₂O and show why hydrogen is called the reducing agent.
+Solution
+Hydrogen takes oxygen away from CuO and is oxidised to water. It makes CuO undergo reduction, so hydrogen is the reducing agent. CuO contains Cu²⁺ in the solid and is itself reduced, making it the oxidising agent in this reaction.
+
+Example (vii)
+A device produces one mole of water from hydrogen and oxygen. Use the balanced equation to find how many moles of each gas reacted, then say which substance was oxidised.
+Solution
+2H₂ + O₂ → 2H₂O. Per mole of water, one mole of H₂ reacts with half a mole of O₂.
+Hydrogen's oxidation number increases from 0 in H₂ to +1 in water. That makes hydrogen the substance oxidised.
+
+4. CLASSIFYING OXIDES BY THEIR REACTIONS
+An oxide is a compound of oxygen with another element. Use chemical behaviour to classify an oxide. Basic oxides react with acids. Acidic oxides react with bases. Amphoteric oxides can do both. Neutral oxides do neither under the usual school test conditions. Na₂O and CuO are basic examples. CO₂ and SO₂ are acidic examples. Al₂O₃ and ZnO are amphoteric. Carbon monoxide and nitrous oxide are commonly treated as neutral oxides.
+
+Some basic oxides, such as sodium oxide, form alkaline solutions with water. Others, such as copper(II) oxide, are nearly insoluble in water but react with acid. Solubility alone does not classify oxides. At this level, many metal oxides are basic and many non-metal oxides are acidic, with important exceptions.
+
+Example (viii)
+An oxide does not dissolve visibly in water. It reacts with hydrochloric acid and with a strong sodium hydroxide solution. Predict its class and name a likely example.
+Solution
+The oxide reacts both with acid and with strong alkali, so it is amphoteric. Aluminium oxide or zinc oxide is a likely example. The result with water only tells you it did not dissolve visibly under those conditions.
+
+Example (ix)
+Explain why CO₂ and CO are classified differently even though both consist of carbon and oxygen.
+Solution
+CO₂ reacts with alkali. With enough aqueous NaOH, CO₂ + 2NaOH → Na₂CO₃ + H₂O. That behaviour makes it an acidic oxide.
+CO does not show the ordinary acid–base behaviour of CO₂. It is usually classified as a neutral oxide at this level. The classification comes from the reactions, rather than the names of the elements present.
+
+Example (x)
+A mixture has CuO and Na₂O. Which oxide can give a strongly alkaline solution by reaction with water? Why can the other oxide still be classed as basic?
+Solution
+Na₂O reacts with water: Na₂O + H₂O → 2NaOH. The NaOH produces an alkaline solution.
+CuO is nearly insoluble in water. It can still consume acid: CuO + 2HCl → CuCl₂ + H₂O. That neutralisation behaviour shows it is a basic oxide.
+
+5. OZONE AS AN ALLOTROPE OF OXYGEN
+O₂ and O₃ are different molecular forms of the same element. They are allotropes. An oxygen molecule has two oxygen atoms. An ozone molecule has three. Different structures give different properties. For example, ozone is a stronger oxidising agent than ordinary molecular oxygen under many conditions.
+
+In the stratosphere, ozone absorbs much of the Sun's harmful ultraviolet radiation. At ground level, ozone in polluted air can irritate the respiratory system. Its location matters. These roles belong to the same O₃ molecule in different environments.
+
+Compare the molecules and the two places where ozone matters.
+
+Example (xi)
+Why is ozone an allotrope and water an oxide?
+Solution
+O₃ contains oxygen alone. It is a different molecular form of the element oxygen. H₂O contains oxygen chemically combined with hydrogen, so it is a compound and is commonly called an oxide of hydrogen.
+
+Example (xii)
+Could a higher level of ozone near a roadside make up for a loss of protective ozone high in the atmosphere?
+Solution
+These situations have different effects. The protective layer works because ozone high in the atmosphere absorbs ultraviolet radiation before it reaches the ground. Ground-level ozone puts the oxidising gas where people breathe it and is a pollutant.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A fuel-cell reaction uses 8.0 g of hydrogen and 48.0 g of oxygen, with conversion continuing until one gas runs out. Find the limiting gas, the theoretical mass of water and the amount of unused gas. Use H = 1 and O = 16.
+Solution
+From 2H₂ + O₂ → 2H₂O, one mole of O₂ needs two moles of H₂. Moles = mass ÷ molar mass. The starting amounts are 8.0 ÷ 2 = 4.0 mol H₂ and 48.0 ÷ 32 = 1.50 mol O₂.
+Using 1.50 mol oxygen requires 3.00 mol hydrogen, so oxygen is limiting. The ratio gives 3.00 mol H₂O. Mass = amount × molar mass = 3.00 × 18 = 54 g.
+Hydrogen left = 4.0 − 3.0 = 1.0 mol, or 2.0 g. The products and leftover gas account for 54 + 2 = 56 g, the starting mass.
+
+Example (xiv)
+In an idealised sample of pure ozone, all O₃ changes to O₂. The sample initially occupies 20 cm³. Find the final volume at the same temperature and pressure, and explain what happens to mass and how the molecular change relates to allotropy.
+Solution
+Balance the oxygen atoms: 2O₃ → 3O₂. Both sides have six oxygen atoms. The number of molecules increases by a factor of 3 ÷ 2.
+At the same temperature and pressure, volume follows mole amount. Final volume = 20 × 3 ÷ 2 = 30 cm³.
+The mass of the closed sample stays constant. The atoms have been rearranged into another molecular form of the same element, an example of changing between allotropes.
+
+QUICK UNDERSTANDING CHECK
+1. Which gas relights a glowing splint? Answer: Oxygen.
+2. What is the product when hydrogen burns in oxygen? Answer: Water.
+3. What part of air is more volatile, nitrogen or oxygen? Answer: Nitrogen, because it has a lower boiling point.
+4. Which oxide class reacts both with acid and strong alkali? Answer: Amphoteric oxides.
+5. Why are O₂ and O₃ allotropes? Answer: They are different molecular forms of the same element.
+
+PRACTICE CONNECTION
+Start gas-quantity problems by balancing the equation. Decide whether the question gives moles, masses or gas volumes at common conditions.`
+  },
+  {
+    id: 'chemistry-halogens',
+    title: 'Halogens, Chlorine, Hydrogen Chloride and Halide Tests',
+    body: `1. RECOGNISING THE HALOGENS
+Look at the second-to-last column of the periodic table. Fluorine, chlorine, bromine and iodine are in Group 17. Their outer shells each have seven electrons. In simple ionic compounds they often gain one electron and form ions with a 1− charge. A halide is a compound or ion containing a halogen in that form. Cl₂ is elemental chlorine and Cl⁻ is chloride. The two behave quite differently.
+
+The common elemental halogens occur as diatomic molecules. At room temperature fluorine is a pale yellow gas, chlorine is a greenish-yellow gas, bromine is a red-brown liquid, and iodine is a dark solid with violet vapour. Down the group, the molecules have more electrons and stronger London dispersion attractions, making their boiling points rise.
+
+Compare the physical states and oxidising trend down Group 17.
+
+Example (i)
+Which is the halide ion, Cl₂ or Cl⁻? How many protons are lost when a chlorine atom becomes chloride?
+Solution
+Cl⁻ is the halide ion. The chlorine atom gains one electron. No proton is lost, so its identity as chlorine stays the same.
+
+Example (ii)
+Iodine has a higher boiling point than chlorine, but chlorine is the stronger oxidising agent. Explain why those two observations fit.
+Solution
+Boiling depends mainly on attractions between molecules. Larger I₂ molecules have stronger dispersion attractions, so more energy is needed to separate them.
+Oxidising ability describes how readily the elemental halogen gains electrons in a reaction. Chlorine accepts electrons more readily than iodine in the standard halogen displacement comparison. Comparing boiling points alone cannot tell you which is the stronger oxidising agent.
+
+2. DISPLACEMENT AND ELECTRON TRANSFER
+A more reactive halogen can displace a less reactive one from its halide solution. For the common examples, chlorine is a stronger oxidising agent than bromine, and bromine is stronger than iodine. Chlorine can therefore oxidise Br⁻ or I⁻. Bromine can oxidise I⁻, but does not ordinarily oxidise Cl⁻ in this test. Write a net ionic equation to show the halogen molecules and halide ions that actually change.
+
+Use the two roles from redox. Elemental chlorine acts as the oxidising agent when it takes electrons and becomes chloride. The halide ion that loses electrons is oxidised to its element. The colour from a displaced halogen depends on the solvent, concentration and conditions. Use the given observations together with the relative reactivity.
+
+Example (iii)
+Write the net ionic equation when chlorine displaces bromide, and identify the oxidising agent.
+Solution
+The equation is Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂. Cl₂ accepts two electrons to give two chloride ions, so it is the oxidising agent. Bromide loses electrons and forms bromine.
+
+Example (iv)
+A solution contains KCl and KI. A limited quantity of bromine is added. Predict which halide reacts, write both half-equations and explain why the other halide stays unchanged in this comparison.
+Solution
+Bromine is between chlorine and iodine in oxidising strength, so it oxidises I⁻ but does not ordinarily displace chlorine from Cl⁻.
+Bromine is reduced: Br₂ + 2e⁻ → 2Br⁻. Iodide is oxidised: 2I⁻ → I₂ + 2e⁻. Add and cancel electrons to get Br₂ + 2I⁻ → 2Br⁻ + I₂.
+K⁺ and Cl⁻ do not appear in the net equation because neither changes. The iodide produces iodine and the added bromine gives bromide.
+
+Example (v)
+Two unknown halogens, X₂ and Y₂, both oxidise iodide, but only X₂ oxidises bromide. If they are chlorine and bromine, identify X₂ and Y₂ and predict what happens when Y₂ is added to chloride.
+Solution
+Chlorine oxidises both bromide and iodide, so X₂ is chlorine. Bromine oxidises iodide, so Y₂ is bromine.
+Bromine is weaker as an oxidising agent than chlorine. It does not oxidise chloride in the standard displacement comparison.
+
+3. CHLORINE IN WATER AND ITS USES
+Chlorine is a reactive, toxic gas. Commercial chlorine is associated with electrolysis of brine, as discussed in Lesson 14. In a textbook reaction scheme, the chlorine atoms begin in chloride ions. Producing Cl₂ from them is oxidation.
+
+Some chlorine reacts with water: Cl₂ + H₂O ⇌ HCl + HOCl. HOCl is hypochlorous acid. It is an oxidising species that helps explain disinfection and bleaching in moist conditions. HCl contributes acidity. In that equation chlorine atoms end up in two different oxidation states. Chlorine chemistry also supplies starting materials for products such as PVC.
+
+Example (vi)
+In Cl₂ + H₂O ⇌ HCl + HOCl, find the chlorine oxidation number in each product. What type of redox change is this?
+Solution
+Chlorine starts at 0. In HCl, H is +1, so Cl is −1. In HOCl, H is +1 and O is −2, so Cl must be +1 to make the sum zero.
+One chlorine atom is reduced and the other is oxidised. This is disproportionation, the same pattern studied with peroxide in Lesson 13.
+
+Example (vii)
+Why can moist blue litmus exposed to chlorine turn red first and then lose colour?
+Solution
+Moisture allows formation of an acidic mixture, so the blue litmus can first turn red. An oxidising chlorine species such as HOCl can then attack the dye and bleach its colour.
+
+4. HYDROGEN CHLORIDE AND HYDROCHLORIC ACID
+Hydrogen chloride gas consists mainly of HCl molecules. When HCl dissolves in water, proton transfer gives H₃O⁺ and Cl⁻. The resulting aqueous solution is hydrochloric acid. Moist litmus provides the water needed for the acidic effect. Dry HCl gas in contact with perfectly dry litmus does not give the usual red acid-indicator change.
+
+Hydrochloric acid reacts with suitable metals to give hydrogen and reacts with carbonates to give carbon dioxide. A test for acidity and a test for the chloride ion answer different questions. Nitric acid, for example, can turn moist blue litmus red without supplying chloride.
+
+Example (viii)
+Give one reason moist blue litmus turns red in hydrogen chloride while perfectly dry blue litmus does not.
+Solution
+Water lets HCl transfer a proton: HCl + H₂O → H₃O⁺ + Cl⁻. The hydronium ions give the indicator its acidic colour. Perfectly dry conditions do not give the same aqueous indicator response.
+
+Example (ix)
+Two colourless acids both turn blue litmus red. One is hydrochloric and the other is nitric acid. Why does adding carbonate fail to distinguish them? Which ion would you test for to identify hydrochloric acid?
+Solution
+Both acids supply H⁺. Both can give CO₂ with carbonate: CO₃²⁻ + 2H⁺ → CO₂ + H₂O. That is a test of the acid reaction, so either sample can give bubbles.
+Hydrochloric acid also supplies Cl⁻. An appropriate chloride test can distinguish it from nitric acid.
+
+5. USING SILVER NITRATE TO DISTINGUISH HALIDES
+In the standard qualitative test, aqueous silver nitrate gives a precipitate with Cl⁻, Br⁻ or I⁻. A precipitate is an insoluble solid formed in the mixture. Dilute nitric acid is used before the silver nitrate to remove interfering carbonate ions without adding halide ions. The standard observations are white AgCl, cream AgBr and yellow AgI. AgCl dissolves in dilute aqueous ammonia. AgBr normally needs concentrated ammonia and AgI remains insoluble in ammonia in the school comparison.
+
+Write the net equation with one Ag⁺ and one halide ion. For chloride it is Ag⁺(aq) + Cl⁻(aq) → AgCl(s). Nitrate stays in solution. Use colour and ammonia behaviour together when two precipitate colours look similar.
+
+Use the test observations in the comparison chart.
+
+Example (x)
+Why is hydrochloric acid a poor choice for acidifying a sample before testing for chloride with silver nitrate?
+Solution
+Hydrochloric acid adds chloride ions. Added Cl⁻ can itself form white AgCl with Ag⁺, giving an apparent positive result even when the original sample had no chloride. Nitric acid does not add chloride, bromide or iodide.
+
+Example (xi)
+Two precipitates look almost white in poor light. One dissolves in dilute ammonia. The other remains in dilute ammonia but dissolves in concentrated ammonia. Identify both and write their formation equations.
+Solution
+The first behaves like silver chloride: Ag⁺ + Cl⁻ → AgCl(s). Silver chloride dissolves in dilute ammonia.
+The second behaves like silver bromide: Ag⁺ + Br⁻ → AgBr(s). It usually needs concentrated ammonia to dissolve. The solubility observations are more useful than relying on nearly indistinguishable colours alone.
+
+Example (xii)
+A sample gives no halide precipitate after correct acidification, yet turns blue litmus red in a separate test. Does this establish that the sample is hydrochloric acid?
+Solution
+Turning blue litmus red indicates acidity. The silver nitrate result gives no evidence of chloride. Another acid, such as nitric acid, could account for the red colour without giving a chloride precipitate.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A solution of a single potassium halide gives a yellow precipitate with acidified silver nitrate. The precipitate does not dissolve in concentrated ammonia. On a fresh sample, chlorine gives a brown solution. Identify the salt, give both net ionic equations and explain why the two tests point to the same ion.
+Solution
+The yellow precipitate insoluble in ammonia is silver iodide. Ag⁺ + I⁻ → AgI(s). That identifies the halide as iodide, so the potassium salt is KI.
+Chlorine oxidises iodide to iodine: Cl₂ + 2I⁻ → 2Cl⁻ + I₂. Iodine in the aqueous iodide-containing mixture accounts for the brown appearance.
+The first reaction detects I⁻ by forming an insoluble salt. The second converts I⁻ to iodine by electron transfer. Both indicate iodide by different reactions.
+
+Example (xiv)
+A student adds hydrochloric acid and then silver nitrate to an unknown sample and gets a white precipitate. A fresh portion reacts with a separate dilute acid to give a gas that turns limewater milky. What can be inferred from each result, and how would you check whether both carbonate and chloride were originally present?
+Solution
+The first test is inconclusive for original chloride. The added hydrochloric acid itself provides Cl⁻, enough to produce AgCl.
+Gas that turns limewater milky is consistent with CO₂. An acid reacting with carbonate in the sample could explain that result.
+Use a fresh portion and apply the standard chloride test with dilute nitric acid before the silver nitrate. The nitric acid removes carbonate interference without adding Cl⁻. A white precipitate that dissolves in dilute ammonia would then support the presence of original chloride as well.
+
+QUICK UNDERSTANDING CHECK
+1. Which halogen is a red-brown liquid at room temperature? Answer: Bromine.
+2. Can bromine normally displace iodine from iodide solution? Answer: Yes, bromine is the stronger oxidising agent in that pair.
+3. What ion makes aqueous HCl acidic? Answer: H₃O⁺, also written H⁺ in many school equations.
+4. What colour is silver chloride precipitate? Answer: White.
+5. Which acid is used to acidify a sample for the silver nitrate halide test? Answer: Dilute nitric acid.
+
+PRACTICE CONNECTION
+In displacement questions, rank the halogens before writing the equation. In qualitative tests, check whether a reagent could itself introduce the ion being tested.`
+  },
+  {
+    id: 'chemistry-nitrogen',
+    title: 'Nitrogen, Ammonia, Nitric Acid and the Nitrogen Cycle',
+    body: `1. WHY AIR'S NITROGEN IS HARD TO USE DIRECTLY
+About four fifths of dry air is nitrogen gas. Two nitrogen atoms are joined by a strong triple bond in N₂. Many reactions need substantial energy to begin breaking that bond, so at ordinary conditions nitrogen is relatively unreactive. This makes it useful as a protective atmosphere in some food packaging and manufacturing. An inert atmosphere displaces oxygen and reduces reactions such as unwanted oxidation.
+
+Nitrogen can be separated from liquid air by fractional distillation. It has a lower boiling point than oxygen and is more volatile. In a textbook preparation equation, ammonium nitrite decomposes to nitrogen and water: NH₄NO₂ → N₂ + 2H₂O. In this case a compound changes into new substances. Separating liquid air is a physical process.
+
+Example (i)
+Why can filling some food packages with nitrogen help slow chemical spoilage?
+Solution
+It lowers the amount of oxygen around the food. Nitrogen is relatively unreactive under storage conditions, so it can limit some oxidation reactions.
+
+Example (ii)
+Compare nitrogen production from NH₄NO₂ with separation from liquid air. How would you tell from the starting material whether a chemical change is involved?
+Solution
+In ammonium nitrite, nitrogen atoms begin in ions as part of a compound. The formation of N₂ and H₂O involves rearranging bonds and gives new products. The change is chemical.
+Liquid air already contains N₂ molecules. Fractional distillation separates them from other air components without changing their chemical identity, so this route is physical.
+
+2. AMMONIA, ITS FORMATION AND ITS TESTS
+Ammonia, NH₃, is a colourless gas. It is very soluble in water and produces an alkaline solution: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. As a weak base, it reacts only partly with water. As a gas in the standard school test, it turns damp red litmus blue. It also gives white fumes of NH₄Cl on contact with hydrogen chloride gas: NH₃(g) + HCl(g) → NH₄Cl(s).
+
+For ammonium ions, the school test relies on a different first step. The ammonium ion gives up H⁺ to hydroxide, so ammonia gas is released when an ammonium salt is warmed with a suitable alkali. The net equation is NH₄⁺ + OH⁻ → NH₃ + H₂O. A common textbook reagent pair is ammonium chloride and calcium hydroxide. For industrial manufacture, the Haber process combines N₂ and H₂, as explained in Lesson 17. Ammonia goes into fertiliser manufacture and is a starting material for nitric acid.
+
+Distinguish the observation for ammonia from the step that releases it from an ammonium salt.
+
+Example (iii)
+Why would collection over water give a poor yield of ammonia gas?
+Solution
+Ammonia dissolves very readily in water. Much of the gas would pass into the water instead of staying in the collecting vessel.
+
+Example (iv)
+A colourless solution gives off a gas when warmed in a school ammonium-ion test. The gas turns damp red litmus blue and forms white fumes with HCl gas. Identify the gas and the original ion, and write the two relevant equations.
+Solution
+The moist indicator reveals an alkaline gas, and the white fumes with HCl support identification as NH₃.
+Ammonium was the original ion. OH⁻ removed a proton from it: NH₄⁺ + OH⁻ → NH₃ + H₂O.
+The gas gave white solid ammonium chloride: NH₃ + HCl → NH₄Cl. The first equation explains how the gas was released. The second helps identify it.
+
+Example (v)
+Why can ordinary ammonium chloride solution be acidic, yet release an alkaline gas when a strong base is added?
+Solution
+By itself, NH₄⁺ can donate a proton to water: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, making the solution acidic.
+Added OH⁻ accepts the proton and forms water, driving more NH₄⁺ to NH₃. The released ammonia forms an alkaline solution in the moisture on red litmus. The starting solution and the gas give different results because different species are being tested.
+
+3. FROM AMMONIA TO NITRIC ACID
+Nitric acid, HNO₃, is also called trioxonitrate(V) acid. It is a strong acid and can act as an oxidising agent. For this reason many metals reacting with nitric acid give oxides of nitrogen rather than hydrogen. Nitric acid is used in making nitrate salts and fertilisers.
+
+In the industrial oxidation route, ammonia is first oxidised to nitrogen monoxide, NO. Further oxidation gives nitrogen dioxide, NO₂. Absorption of the nitrogen oxides with water and oxygen ultimately produces nitric acid. Some school questions describe the sequence as ammonia → NO → NO₂ → HNO₃. Following the nitrogen atom through the sequence links these names to the changes in oxidation number.
+
+Follow nitrogen through the four compounds in the oxidation sequence.
+
+Example (vi)
+Find the oxidation number of nitrogen in NH₃, NO, NO₂ and HNO₃. Does the sequence show net oxidation or net reduction?
+Solution
+Use H as +1 and O as −2 for these compounds. In NH₃, N + 3 = 0, so N is −3.
+In NO the nitrogen is +2. In NO₂ it is +4. In HNO₃, +1 + N − 6 = 0, so N is +5.
+Nitrogen's oxidation number increases along the sequence. The overall change is oxidation.
+
+Example (vii)
+During the sequence, 2NO + O₂ → 2NO₂. A theoretical mixture contains 18 cm³ of NO and 12 cm³ of O₂. If this step runs to completion without other reactions, what volumes of NO₂ and O₂ remain, measured at common conditions before any further changes?
+Solution
+The equation gives a volume ratio NO:O₂:NO₂ of 2:1:2 at the same temperature and pressure for this idealised calculation.
+Using 18 cm³ NO requires 9 cm³ O₂ and gives 18 cm³ NO₂. Oxygen left = 12 − 9 = 3 cm³. The question specifies the products of this step before subsequent reactions or association.
+
+4. NITROGEN OXIDES AND NITRATES
+NO is nitrogen monoxide. It is colourless but reacts with oxygen in the air to give brown NO₂. NO₂ is nitrogen dioxide, an acidic air pollutant that can contribute to acid deposition. N₂O is dinitrogen monoxide, also called nitrous oxide. It is colourless and can support combustion. Those observations help distinguish some nitrogen oxides when several clues are given together.
+
+Nitrates are salts containing NO₃⁻. They are commonly used as fertilisers. The effect of heat depends on the cation. In the usual school comparison, sodium and potassium nitrates form nitrites and oxygen. Copper(II) nitrate forms black copper(II) oxide, brown nitrogen dioxide and oxygen. Lithium nitrate behaves more like many non-Group-1 nitrates, giving an oxide. The brown-ring test is a standard qualitative test for nitrate; a brown ring at the boundary of the two liquid layers is its positive observation.
+
+Example (viii)
+A colourless gas turns brown on mixing with air. Explain why NO is a stronger match than N₂O for this clue.
+Solution
+NO readily reacts with oxygen to form brown NO₂: 2NO + O₂ → 2NO₂. N₂O is colourless but does not turn into brown NO₂ simply by mixing with air under the same conditions.
+
+Example (ix)
+Two solids are sodium nitrate and copper(II) nitrate. One gives oxygen without brown fumes, and the other leaves a black solid and gives brown fumes and oxygen. Assign the observations and write the balanced equations.
+Solution
+Sodium nitrate gives sodium nitrite and oxygen: 2NaNO₃ → 2NaNO₂ + O₂.
+Copper(II) nitrate gives copper(II) oxide, nitrogen dioxide and oxygen: 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂.
+CuO is the black solid and NO₂ is the brown gas. In both cases the equation can give oxygen, so oxygen alone does not distinguish them.
+
+5. THE NITROGEN CYCLE
+Most plants cannot use N₂ from air directly. Nitrogen fixation converts N₂ into compounds living things can use. Some bacteria associated with legume roots carry out biological nitrogen fixation. Plants can take up nitrate and ammonium ions from the soil and build them into substances such as proteins. Animals obtain nitrogen by feeding.
+
+When organisms die or produce waste, decomposers turn some organic nitrogen into ammonium compounds. Nitrifying bacteria convert ammonium compounds through nitrite to nitrate. Denitrifying bacteria return nitrogen to the atmosphere by converting nitrate into gases, including N₂, often in oxygen-poor soils. The processes differ by the form nitrogen starts in and the form it ends in.
+
+Follow each route around the nitrogen cycle.
+
+Example (x)
+Which process increases available soil nitrogen by converting atmospheric N₂ to nitrogen compounds? Which process returns nitrogen to the atmosphere?
+Solution
+Nitrogen fixation converts N₂ into nitrogen compounds. Denitrification returns nitrogen to the atmosphere from nitrate and related compounds.
+
+Example (xi)
+In a waterlogged field, oxygen levels in the soil fall. Predict why some available nitrate may be lost, and explain why that loss is different from plant uptake.
+Solution
+Low-oxygen conditions can favour denitrification. Bacteria use nitrate and convert it into nitrogen gases that can leave the soil. That reduces the nitrate available to roots.
+In uptake, roots absorb nitrate and the nitrogen can become part of the plant. In denitrification, nitrogen can return to the atmosphere.
+
+Example (xii)
+Legume remains are left in an aerated soil. Describe two microbial changes that can make nitrogen from their proteins available as nitrate for the next crop.
+Solution
+Decomposers first break down organic nitrogen and release ammonium compounds. This is ammonification.
+Nitrifying bacteria then convert ammonium through nitrite to nitrate. The next crop can absorb the nitrate. Direct nitrogen fixation is a separate process that starts with atmospheric N₂.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A factory calculation starts with 0.50 mol N₂ and 1.20 mol H₂. Assume only N₂ + 3H₂ → 2NH₃ occurs and the limiting reactant is used up. Find the theoretical moles of ammonia, the moles of nitrogen left and the theoretical moles of HNO₃ from that ammonia if each nitrogen atom becomes one nitric acid molecule.
+Solution
+Compare the reactants using the equation. To use all 0.50 mol N₂ requires 3 × 0.50 = 1.50 mol H₂. Only 1.20 mol is present, so hydrogen is limiting.
+Moles NH₃ = moles H₂ × 2 ÷ 3 = 1.20 × 2 ÷ 3 = 0.80 mol. Moles N₂ consumed = 1.20 ÷ 3 = 0.40 mol, so 0.10 mol N₂ remains.
+Each NH₃ molecule and each HNO₃ molecule contain one nitrogen atom. On the stated assumption, 0.80 mol NH₃ can give 0.80 mol HNO₃. This is a theoretical material balance under the stated conversion assumptions.
+
+Example (xiv)
+A farm applies ammonium fertiliser. Part of the field stays well aerated and part becomes waterlogged. Trace one route by which the fertiliser nitrogen could end up in plant protein and a different route by which it could return to the atmosphere.
+Solution
+In aerated soil, nitrifying bacteria can convert ammonium to nitrite and then nitrate. Roots absorb nitrate and the plant uses its nitrogen to build amino acids and proteins. Some plants also take up ammonium directly.
+If nitrate formed earlier reaches waterlogged, oxygen-poor soil, denitrifying bacteria can convert some of it to N₂ and other nitrogen gases. This route takes nitrogen out of the readily available soil pool.
+Track the changes separately: ammonium → nitrite → nitrate is nitrification, nitrate → plant protein includes uptake and assimilation, and nitrate → gases is denitrification.
+
+QUICK UNDERSTANDING CHECK
+1. What bond helps explain the low reactivity of N₂? Answer: A strong nitrogen–nitrogen triple bond.
+2. What happens to damp red litmus in ammonia gas? Answer: It turns blue.
+3. Which brown gas forms when nitrogen monoxide reacts with oxygen? Answer: Nitrogen dioxide, NO₂.
+4. What is the positive observation in the brown-ring test for nitrate? Answer: A brown ring appears at the boundary of the two liquid layers.
+5. What is the conversion of ammonium compounds through nitrite to nitrate called? Answer: Nitrification.
+
+PRACTICE CONNECTION
+For nitrogen questions, identify its starting and final forms before naming the test, process or change in oxidation number.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 260) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="17" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const arrow = '<defs><marker id="chem-b5-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#315d80"/></marker></defs>';
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-equilibrium': [
+      diagram('Read where the forward- and reverse-rate curves meet.',
+        'The forward rate starts high and falls. The reverse rate starts at zero and rises. Their curves meet and share a horizontal line at equilibrium.',
+        'This graph shows rates. Both reactions continue at the same non-zero rate once equilibrium is reached.', `
+        <path d="M70 23V207H445" fill="none" stroke="#17334f" stroke-width="2"/>
+        <path d="M72 45C135 76 161 111 249 116H435" fill="none" stroke="#24689c" stroke-width="4"/>
+        <path d="M72 207C145 164 169 119 249 116H435" fill="none" stroke="#16775c" stroke-width="4" stroke-dasharray="8 5"/>
+        <path d="M249 120V207" stroke="#8b9bb0" stroke-width="2" stroke-dasharray="4 4"/>
+        <circle cx="249" cy="116" r="5" fill="#17334f"/>
+        <text x="145" y="65" fill="#24689c">Forward</text><text x="158" y="176" fill="#16775c">Reverse</text>
+        <text x="284" y="98">Both rates equal</text><text x="249" y="230" text-anchor="middle">Equilibrium</text>
+        <text x="416" y="230" text-anchor="middle">Time</text><text x="24" y="114" text-anchor="middle" transform="rotate(-90 24 114)">Reaction rate</text>`),
+      diagram('For the colour equilibrium, compare the gas counts and the heat direction shown.',
+        'Colourless N₂O₄ has one gaseous mole in the equation. Brown NO₂ has two. The forward direction is endothermic.',
+        'Heating favours formation of brown NO₂. Compression favours the side with fewer gaseous moles, N₂O₄.', `
+        <rect x="20" y="47" width="178" height="131" rx="12" fill="#eff6fc" stroke="#9cb7ce"/>
+        <rect x="281" y="47" width="179" height="131" rx="12" fill="#f4e2d4" stroke="#ba8f72"/>
+        <text x="109" y="85" text-anchor="middle" font-size="24" font-weight="700">N₂O₄(g)</text>
+        <text x="370" y="85" text-anchor="middle" font-size="24" font-weight="700">2NO₂(g)</text>
+        <text x="109" y="121" text-anchor="middle">Colourless</text><text x="370" y="121" text-anchor="middle">Brown</text>
+        <text x="109" y="151" text-anchor="middle">1 mole of gas</text><text x="370" y="151" text-anchor="middle">2 moles of gas</text>
+        <text x="240" y="117" text-anchor="middle" font-size="30">⇌</text>
+        <text x="240" y="219" text-anchor="middle">Going right absorbs heat.</text>`),
+    ],
+    'chemistry-hydrogen-oxygen': [
+      diagram('Follow the two gas streams in the liquid-air diagram.',
+        'Liquid air enters a fractionating column. A nitrogen-rich stream leaves the upper, cooler region. Oxygen is enriched lower in the column.',
+        'Nitrogen has the lower boiling point. Repeated vaporisation and condensation separate the two gases.', `
+        ${arrow}
+        <path d="M189 44Q189 33 200 33H282Q293 33 293 44V214Q293 225 282 225H200Q189 225 189 214Z" fill="#ebf4fb" stroke="#7795ae" stroke-width="2"/>
+        <path d="M204 69H274 M204 105H274 M204 142H274 M204 178H274" stroke="#a7bdce" stroke-width="4"/>
+        <path d="M34 136H183 M293 57H440 M293 200H440" stroke="#315d80" stroke-width="2.5" fill="none" marker-end="url(#chem-b5-arrow)"/>
+        <text x="35" y="121">Liquid air</text><text x="309" y="38" font-weight="650">Nitrogen-rich</text>
+        <text x="309" y="86">N₂ boils at −196°C</text><text x="309" y="179" font-weight="650">Oxygen-rich</text>
+        <text x="309" y="227">O₂ boils at −183°C</text><text x="241" y="251" text-anchor="middle">Fractionating column</text>`),
+      diagram('Compare the molecules and the two places where ozone matters.',
+        'Oxygen is shown as two joined oxygen atoms. Ozone is shown as three oxygen atoms in a bent arrangement. High ozone absorbs ultraviolet light and ground-level ozone is a pollutant.',
+        'Both molecules contain only oxygen atoms. The drawing compares atom counts and shape, without showing individual bonding electrons.', `
+        <rect x="23" y="24" width="202" height="210" rx="10" fill="#eef5fc" stroke="#a3bcd1"/>
+        <rect x="255" y="24" width="202" height="210" rx="10" fill="#eff8f3" stroke="#9cbca8"/>
+        <text x="124" y="57" text-anchor="middle" font-size="22" font-weight="700">O₂</text>
+        <text x="355" y="57" text-anchor="middle" font-size="22" font-weight="700">O₃</text>
+        <path d="M91 119H157 M315 142L355 111L395 142" stroke="#3a668b" stroke-width="6" fill="none"/>
+        <g fill="#d5e9f8" stroke="#53748d" stroke-width="2"><circle cx="91" cy="119" r="18"/><circle cx="157" cy="119" r="18"/><circle cx="315" cy="142" r="18"/><circle cx="355" cy="111" r="18"/><circle cx="395" cy="142" r="18"/></g>
+        <g text-anchor="middle"><text x="91" y="125">O</text><text x="157" y="125">O</text><text x="315" y="148">O</text><text x="355" y="117">O</text><text x="395" y="148">O</text>
+        <text x="124" y="202">Ordinary oxygen</text><text x="355" y="192">High up: absorbs UV</text><text x="355" y="216">Near ground: pollutant</text></g>`),
+    ],
+    'chemistry-halogens': [
+      diagram('Compare the physical states and oxidising trend down Group 17.',
+        'Down Group 17, fluorine and chlorine are gases, bromine is liquid and iodine is solid at room temperature. Boiling point rises and oxidising strength falls down the group.',
+        'The physical-state trend depends on attractions between molecules. The reaction trend describes the ability to accept electrons.', `
+        <rect x="30" y="36" width="222" height="181" rx="9" fill="#eef5fb" stroke="#a3bcd1"/>
+        <text x="51" y="70">F₂</text><text x="119" y="70">Gas</text>
+        <text x="51" y="109">Cl₂</text><text x="119" y="109">Gas</text>
+        <text x="51" y="148">Br₂</text><text x="119" y="148">Liquid</text>
+        <text x="51" y="187">I₂</text><text x="119" y="187">Solid</text>
+        <path d="M277 52V200l-7-8m7 8 7-8" fill="none" stroke="#315d80" stroke-width="3"/>
+        <text x="304" y="94">Down the group</text><text x="304" y="131">Boiling point rises</text>
+        <text x="304" y="168">Oxidising strength</text><text x="304" y="192">falls</text>
+        <text x="141" y="245" text-anchor="middle">States at room temperature</text>`),
+      diagram('Use the test observations in the comparison chart.',
+        'Silver chloride is white and dissolves in dilute ammonia. Silver bromide is cream and dissolves in concentrated ammonia. Silver iodide is yellow and remains insoluble in ammonia.',
+        'Use the colour alongside behaviour in ammonia, particularly when white and cream look similar.', `
+        <rect x="14" y="17" width="452" height="226" rx="9" fill="#eff5fb" stroke="#a3bcd1"/>
+        <path d="M14 66H466 M14 124H466 M14 182H466 M113 17V243 M234 17V243" stroke="#afc3d3" fill="none"/>
+        <g font-weight="700"><text x="31" y="48">Solid</text><text x="127" y="48">Colour</text><text x="252" y="48">In ammonia</text></g>
+        <g><text x="30" y="102">AgCl</text><text x="151" y="102">White</text><text x="251" y="102">Dissolves in dilute</text>
+        <text x="30" y="160">AgBr</text><text x="151" y="160">Cream</text><text x="251" y="160">Dissolves in concentrated</text>
+        <text x="30" y="218">AgI</text><text x="151" y="218">Yellow</text><text x="251" y="218">Insoluble</text></g>
+        <circle cx="131" cy="96" r="8" fill="#fff" stroke="#657c92"/><circle cx="131" cy="154" r="8" fill="#f5e4b4" stroke="#657c92"/><circle cx="131" cy="212" r="8" fill="#e6be53" stroke="#657c92"/>`),
+    ],
+    'chemistry-nitrogen': [
+      diagram('Distinguish the observation for ammonia from the step that releases it from an ammonium salt.',
+        'Ammonium ions react with hydroxide ions to release ammonia gas. In the identification check, ammonia turns damp red litmus blue.',
+        'Hydroxide first releases NH₃ from the ammonium ion. Damp litmus is then used to recognise the gas.', `
+        <rect x="24" y="26" width="432" height="71" rx="9" fill="#edf5fc" stroke="#a3bcd1"/>
+        <rect x="24" y="155" width="432" height="71" rx="9" fill="#edf7f1" stroke="#a3c6af"/>
+        <text x="240" y="57" text-anchor="middle" font-weight="700">Release the gas</text>
+        <text x="240" y="82" text-anchor="middle">NH₄⁺ + OH⁻ → NH₃ + H₂O</text>
+        <path d="M240 103V147l-7-8m7 8 7-8" stroke="#315d80" stroke-width="3" fill="none"/>
+        <text x="240" y="185" text-anchor="middle" font-weight="700">Recognise the gas</text>
+        <text x="240" y="210" text-anchor="middle">Damp red litmus turns blue</text>`),
+      diagram('Follow nitrogen through the four compounds in the oxidation sequence.',
+        'Ammonia becomes nitrogen monoxide, then nitrogen dioxide, then nitric acid. Nitrogen oxidation numbers increase from minus 3 to plus 2, plus 4 and plus 5.',
+        'Track nitrogen through every stage by calculating its oxidation number.', `
+        <path d="M108 113H129 M223 113H245 M339 113H361" fill="none" stroke="#315d80" stroke-width="2.2"/>
+        <path d="M129 113l-6-5m6 5-6 5 M245 113l-6-5m6 5-6 5 M361 113l-6-5m6 5-6 5" fill="none" stroke="#315d80" stroke-width="2.2"/>
+        <g fill="#edf5fc" stroke="#a3bcd1"><rect x="15" y="76" width="93" height="74" rx="8"/><rect x="130" y="76" width="93" height="74" rx="8"/><rect x="246" y="76" width="93" height="74" rx="8"/><rect x="362" y="76" width="103" height="74" rx="8"/></g>
+        <g font-weight="700" text-anchor="middle" font-size="20"><text x="61" y="107">NH₃</text><text x="176" y="107">NO</text><text x="292" y="107">NO₂</text><text x="413" y="107">HNO₃</text></g>
+        <g text-anchor="middle"><text x="61" y="135">−3</text><text x="176" y="135">+2</text><text x="292" y="135">+4</text><text x="413" y="135">+5</text></g>
+        <text x="240" y="185" text-anchor="middle">Oxidation number of nitrogen</text>`, 215),
+      diagram('Follow each route around the nitrogen cycle.',
+        'Fixation takes atmospheric nitrogen to ammonium compounds. Nitrification leads to nitrate. Plants take up nitrate. Decomposition sends plant nitrogen back to ammonium. Denitrification sends nitrate back to atmospheric nitrogen.',
+        'Nitrification includes a nitrite stage between ammonium and nitrate. The plant route can also begin with uptake of ammonium.', `
+        ${arrow}
+        <g fill="#edf5fc" stroke="#a3bcd1"><rect x="160" y="12" width="160" height="45" rx="9"/><rect x="13" y="129" width="168" height="46" rx="9"/><rect x="301" y="129" width="166" height="46" rx="9"/><rect x="154" y="250" width="172" height="45" rx="9"/></g>
+        <g text-anchor="middle" font-weight="650"><text x="240" y="40">Atmospheric N₂</text><text x="97" y="157">Ammonium (NH₄⁺)</text><text x="384" y="157">Nitrate (NO₃⁻)</text><text x="240" y="278">Plant proteins</text></g>
+        <g fill="none" stroke="#315d80" stroke-width="2" marker-end="url(#chem-b5-arrow)">
+          <path d="M159 36H84V122"/><path d="M181 153H294"/><path d="M389 128V36H326"/><path d="M385 176V272H333"/><path d="M153 272H87V182"/>
+        </g>
+        <text x="20" y="92">Fixation</text><text x="240" y="137" text-anchor="middle">Nitrification</text>
+        <text x="370" y="80" text-anchor="middle">Denitrification</text>
+        <text x="372" y="226">Uptake</text><text x="92" y="221">Decomposition</text>`, 312),
+    ],
+  });
+}
