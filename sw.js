@@ -73,32 +73,39 @@ self.addEventListener('fetch', event => {
   // The Key Points preview is a large standalone review page. Do not apply
   // the app shell's 8-second body timeout or substitute index.html for it.
   // A slow preview navigation must not silently open the main app instead.
-  if (/\/(?:key-points-review-v2|chemistry-key-points-batches-1-3)\.html$/.test(url.pathname)) {
+  const chemistryPreview = url.pathname.endsWith('/chemistry-key-points-batches-1-3.html');
+  if (req.mode === 'navigate' && (chemistryPreview || url.pathname.endsWith('/key-points-review-v2.html'))) {
     event.respondWith((async () => {
       const storage = await caches.open(CACHE);
       const canonical = new Request(url.origin + url.pathname);
       const deepLink = url.searchParams.has('batch') || url.searchParams.has('lesson');
-      async function savePreview(response) {
-        await storage.put(deepLink ? req : canonical, response.clone()).catch(() => {});
-        return response;
+      async function fetchPreview(request) {
+        try {
+          const response = await fetch(request);
+          if (!response.ok || new URL(response.url).pathname !== url.pathname) return null;
+          await storage.put(chemistryPreview || !deepLink ? canonical : req, response.clone()).catch(() => {});
+          return response;
+        } catch (_) {
+          return null;
+        }
       }
-      try {
-        const fresh = await fetch(new Request(req, { cache: 'no-cache' }));
-        if (fresh.ok) return await savePreview(fresh);
-      } catch (_) {}
-      // A previously saved generic preview can belong to an earlier batch.
-      // Try the canonical URL online before falling back for a deep link.
-      if (!deepLink) {
-        const cached = await storage.match(canonical) || await storage.match(req, { ignoreSearch: true });
-        if (cached) return cached;
+
+      const fresh = await fetchPreview(new Request(req, { cache: 'no-cache' }));
+      if (fresh) return fresh;
+      if (url.search) {
+        const retry = await fetchPreview(new Request(canonical, { cache: 'reload' }));
+        if (retry) return retry;
       }
-      try {
-        const retry = await fetch(new Request(canonical, { cache: 'reload' }));
-        if (retry.ok) return await savePreview(retry);
-      } catch (_) {}
-      if (deepLink) {
-        const cached = await storage.match(req);
-        if (cached) return cached;
+
+      // A legacy cache may contain the dashboard under a preview address.
+      // Only reuse a saved page that contains the preview's lesson picker.
+      const cacheKeys = chemistryPreview || !deepLink ? [canonical, req] : [req];
+      for (const key of cacheKeys) {
+        const cached = await storage.match(key);
+        if (!cached) continue;
+        const markup = await cached.clone().text();
+        const complete = !chemistryPreview || markup.includes('chemistry-titration');
+        if (complete && markup.includes('id="lessonSelect"')) return cached;
       }
       return new Response('Key Points preview is temporarily unreachable. Check your connection and retry.', {
         status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' }
@@ -128,8 +135,7 @@ self.addEventListener('fetch', event => {
       }
       return response;
     } catch (err) {
-      const hit = await storage.match(req) || saved
-        || (req.mode === 'navigate' && await storage.match('./index.html'));
+      const hit = await storage.match(req) || saved;
       if (hit) return hit;
       return new Response('This content has not been saved on this device. Reconnect and try again.', { status: 503, headers: { 'Content-Type': 'text/plain' } });
     }
