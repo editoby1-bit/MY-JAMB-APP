@@ -2,8 +2,109 @@
 layout: null
 ---
 {%- capture review -%}{% include_relative key-points-review-v2.html %}{%- endcapture -%}
-{%- assign before_chemistry = review | split: '<!-- chemistry-data-start -->' | first -%}
-{%- assign after_chemistry = review | split: '<!-- chemistry-data-end -->' | last -%}
-{{- before_chemistry -}}
-<script>{% include_relative key-points-review-chemistry.js %}</script>
-{{- after_chemistry -}}
+{%- assign shared_styles = review | split: '<style>' | slice: 1 | first | split: '</style>' | first -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chemistry Key Points · My JAMB App</title>
+  <style>{{ shared_styles }}
+    .switch { flex-wrap: wrap }
+    .panel h2 { border-bottom: 1px solid #dce3ed }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="./index.html">← Back to My JAMB</a>
+    <h1>Chemistry Key Points</h1>
+    <a href="./key-points-review-v2.html">Browse all subjects</a>
+  </header>
+  <main class="wrap">
+    <nav id="chemistryBatchLinks" aria-label="Chemistry batches"></nav>
+    <div class="controls">
+      <label>Choose a lesson<select id="lessonSelect"></select></label>
+      <div class="switch" aria-label="Reading mode">
+        <button type="button" id="compare" aria-pressed="false">Compare both</button>
+        <button type="button" id="revised" aria-pressed="true">New only</button>
+        <button type="button" id="original" aria-pressed="false">Original only</button>
+      </div>
+    </div>
+    <div class="grid" id="grid" style="grid-template-columns:1fr">
+      <article class="panel old hidden" id="oldPanel">
+        <h2>Original lesson</h2>
+        <div class="lesson" id="oldText"></div>
+      </article>
+      <article class="panel new" id="newPanel">
+        <h2 id="lessonHeading">Chemistry lessons</h2>
+        <div class="lesson" id="newText"></div>
+        <div class="kp-practice-preview">
+          <p class="note">Check Your Understanding</p>
+          <div class="kp-practice-actions">
+            <button type="button" id="quickCheckBtn" class="attention-practice">✨ Quick Understanding Check · 5 Questions</button>
+            <button type="button" id="previewPracticeBtn" class="attention-practice attention-secondary">JAMB Past Questions · This Topic</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <section id="practicePanel" class="practice-panel hidden" aria-label="Lesson practice" aria-live="polite"></section>
+  </main>
+  <script>{% include_relative key-points-review-chemistry.js %}</script>
+  <script>{% include_relative key-points-preview-shared.js %}</script>
+  <script>
+    const currentSubject = 'chemistry';
+    const lessons = window.CHEMISTRY_REVIEW_LESSONS;
+    const sel = document.getElementById('lessonSelect');
+    const panel = document.getElementById('practicePanel');
+    const newText = document.getElementById('newText');
+    const oldText = document.getElementById('oldText');
+    const heading = document.getElementById('lessonHeading');
+    const quickCheck = document.getElementById('quickCheckBtn');
+    const pastQuestions = document.getElementById('previewPracticeBtn');
+
+    function render() {
+      markCurrentChemistryBatch();
+      panel.classList.add('hidden');
+      const lesson = lessons[sel.selectedIndex];
+      quickCheck.disabled = pastQuestions.disabled = !lesson;
+      if (!lesson) {
+        heading.textContent = 'Chemistry lessons';
+        oldText.textContent = '';
+        return;
+      }
+      heading.textContent = (sel.selectedIndex + 1) + '. ' + lesson.new.title;
+      oldText.textContent = lesson.old.body;
+      newText.textContent = lesson.new.body;
+      renderLessonFigures(newText, window.CHEMISTRY_PREVIEW_FIGURES[lesson.id] || []);
+      window.renderSharedColourExamples(newText, currentSubject);
+    }
+
+    quickCheck.addEventListener('click', () => {
+      physicsPreviewUnderstandingCheck(lessons[sel.selectedIndex]);
+      panel.classList.remove('hidden');
+      panel.scrollIntoView({block:'start'});
+    });
+    pastQuestions.addEventListener('click', () => {
+      panel.innerHTML = '<h2>Past questions pending mapping</h2><p>Use the Quick Understanding Check to practise this lesson.</p>';
+      panel.classList.remove('hidden');
+      panel.scrollIntoView({block:'start'});
+    });
+    const readingModes = ['compare', 'revised', 'original'];
+    for (const mode of readingModes) {
+      document.getElementById(mode).addEventListener('click', () => {
+        for (const item of readingModes) {
+          document.getElementById(item).setAttribute('aria-pressed', String(item === mode));
+        }
+        document.getElementById('oldPanel').classList.toggle('hidden', mode === 'revised');
+        document.getElementById('newPanel').classList.toggle('hidden', mode === 'original');
+        document.getElementById('grid').style.gridTemplateColumns = mode === 'compare' ? '' : '1fr';
+      });
+    }
+    populateLessonOptions();
+    populateChemistryBatchLinks();
+    selectRequestedLesson();
+    sel.addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>
