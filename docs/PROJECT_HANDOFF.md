@@ -82,6 +82,6 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 10 covers Lessons 37–40 on alkanals and alkanones, alkanoic acids, alkanoates and soaps, and alkanamines. [Batch 10 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch10-20261130&batch=10)
+Chemistry Batch 11 covers Lessons 41–44 on carbohydrates, proteins and enzymes, polymers and rubber, and chemical industries and biotechnology. [Batch 11 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch11-20261130&batch=11)
 
-Resume at Lesson 41 with carbohydrates, then proteins and the remaining polymer and organic chemistry objectives. Check the syllabus and earlier polymer coverage before grouping the next lessons. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
+Resume with Astronomical Chemistry at Lesson 45, then check the entire lesson set against the current syllabus before marking coverage complete. Check the final objectives for the Solar System, Earth's natural satellite and Earth's atmosphere, hydrosphere and lithosphere. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.

@@ -4934,3 +4934,518 @@ Count bonds at nitrogen before applying the primary, secondary or tertiary label
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-carbohydrates',
+    title: 'Carbohydrates, Hydrolysis and Sugar Tests',
+    body: `1. SUGARS AND LONGER CARBOHYDRATES
+Glucose in fruit, starch in cassava and cellulose in cotton all belong to the carbohydrate family. Many carbohydrates contain only carbon, hydrogen and oxygen. The formula Cₓ(H₂O)ᵧ fits many familiar examples, but the atom ratio alone does not identify a carbohydrate. A monosaccharide is one sugar unit, such as glucose or fructose. A disaccharide has two units joined together, as in sucrose or maltose. A polysaccharide, such as starch or cellulose, has many sugar units in a chain.
+
+Compare the number of sugar units in the three classes.
+
+Example (i)
+Classify glucose, sucrose and starch by the number of sugar units.
+Solution
+Glucose is a monosaccharide, sucrose is a disaccharide, and starch is a polysaccharide. The classes count the units in a molecule.
+
+Example (ii)
+Glucose and fructose both have formula C₆H₁₂O₆. Another compound has the empirical formula CH₂O. Explain what you can infer about the three compounds from this information alone.
+Solution
+Glucose and fructose have the same molecular formula. They are different structures with the same atom counts, so they are isomers. CH₂O is the simplest atom ratio of both. An unknown with that ratio could have a different molecular formula or structure. The ratio alone does not identify it as glucose or fructose.
+
+2. DISACCHARIDES AND HYDROLYSIS
+A glycosidic bond joins sugar units. Joining two hexose units by condensation removes one water molecule. Hydrolysis uses water to split the bond. Sucrose gives glucose and fructose, maltose gives two glucose molecules, and lactose gives glucose and galactose. The products depend on the starting units and their bonds.
+
+Example (iii)
+Name the sugars formed by complete hydrolysis of sucrose. What is the role of water?
+Solution
+The products are glucose and fructose. One water molecule is used to split the bond between the two units.
+
+Example (iv)
+A sample contains 0.30 mol maltose and 0.20 mol sucrose. Find the amounts of glucose, fructose and water consumed on complete hydrolysis.
+Solution
+Maltose gives 2 × 0.30 = 0.60 mol glucose. Sucrose gives 0.20 mol glucose and 0.20 mol fructose. Total glucose = 0.80 mol.
+Each disaccharide consumes one mole of water per mole of sugar. Total water consumed = 0.30 + 0.20 = 0.50 mol.
+
+3. STARCH, CELLULOSE AND THEIR SOURCES
+Starch and cellulose are both made of glucose units and are commonly represented as (C₆H₁₀O₅)ₙ. Plants use starch for storage and cellulose for strengthening cell walls. The glucose units have different linkages in the two materials. Starch contains alpha linkages, while cellulose has beta linkages and forms strong fibres. Human digestive enzymes can break down starch. Humans lack the enzyme needed to split cellulose in the same way. Complete hydrolysis of either material under suitable conditions yields glucose. Starch from cassava and cellulose from cotton are familiar sources.
+
+Example (v)
+Predict the final sugar after complete hydrolysis of starch from cassava and of cellulose from cotton.
+Solution
+Both give glucose. Their different linkages affect how readily the chains can be broken, although the final sugar unit is the same.
+
+Example (vi)
+A simplified calculation treats 162 g of dry starch as 1.00 mol of glucose residues, ignoring end groups. Calculate the glucose mass after complete hydrolysis. Use glucose = 180 g/mol.
+Solution
+Each mole of residues gives one mole of glucose after taking up water. Mass = 1.00 × 180 = 180 g. The extra 18 g is accounted for by water added during hydrolysis.
+
+4. REDUCING SUGARS AND THE STARCH TEST
+A reducing sugar can reduce copper(II) ions in the Benedict's or Fehling's test. In the usual school comparison, the warmed blue reagent may give a green, yellow, orange or brick-red result depending on the amount and conditions. Glucose, fructose, maltose and lactose give positive results. Fructose, although a ketose, can rearrange under the alkaline conditions to give reducing forms. Sucrose typically gives a negative result before hydrolysis because both reactive ends are involved in its bond. When sucrose is hydrolysed with acid, the cooled hydrolysate is neutralised before the standard alkaline reducing-sugar test. In a separate test, iodine solution gives a blue-black colour with starch.
+
+Follow the test results before and after complete hydrolysis.
+
+Example (vii)
+An unknown gives a blue-black colour with iodine and is known to be starch or glucose. Which is it?
+Solution
+It is starch. Iodine interacts with the coiled starch component to give the blue-black colour. Glucose does not give this colour in the usual test.
+
+Example (viii)
+Two samples are known to be glucose and sucrose. P gives a positive Benedict's result immediately after the usual test warming. Q is negative, then positive after hydrolysis and neutralisation. Identify both.
+Solution
+P is glucose, which is already reducing. Q is sucrose. The hydrolysis releases glucose and fructose, both of which give a positive result under the test conditions.
+
+5. DEHYDRATION AND CHARRING
+Removing the elements of water is dehydration. In the familiar demonstration, concentrated sulfuric acid dehydrates sugar and leaves a black, carbon-rich mass. The demonstration illustrates the removal of hydrogen and oxygen in the ratio found in water. A simplified atom balance for sucrose is C₁₂H₂₂O₁₁ → 12C + 11H₂O. Real charring can involve additional products. Hydrolysis has a different role because water is used to split the bond between sugar units.
+
+Example (ix)
+In the simplified dehydration equation, how many moles of water correspond to one mole of sucrose?
+Solution
+There are 22 hydrogen atoms and 11 oxygen atoms in one sucrose molecule. Grouping them in pairs of H with one O gives 11 molecules of water per molecule of sucrose.
+
+Example (x)
+Compare the simplified products of dehydrating 0.50 mol sucrose with the products of completely hydrolysing the same amount.
+Solution
+In the dehydration model, carbon = 0.50 × 12 = 6.0 mol, and water formed = 0.50 × 11 = 5.5 mol. Hydrolysis consumes 0.50 mol water and gives 0.50 mol glucose and 0.50 mol fructose. The two changes have different products and opposite uses of water.
+
+6. USES OF SUGARS AND STARCH
+Sugars supply energy and can be fermented to produce ethanol. Yeast uses suitable sugars, while cassava starch first needs to be broken into smaller sugars. Starch can thicken liquids, help hold tablets together and act as a sizing agent on textile yarn. Cellulose from cotton gives strong textile fibres. Keep the property linked to its use.
+
+Example (xi)
+Why can a starch sample require a conversion step before the ordinary fermentation of its glucose units?
+Solution
+The glucose units are held in a polymer. Hydrolysis releases smaller sugars that can be fermented.
+
+Example (xii)
+A process produces 90.0 g glucose after hydrolysis. Fermentation gives 80% of the theoretical ethanol. Find the recovered ethanol mass using glucose = 180 g/mol and ethanol = 46 g/mol.
+Solution
+Glucose amount = 90.0 ÷ 180 = 0.500 mol. Each glucose molecule gives two ethanol molecules, so theoretical ethanol = 1.00 mol or 46.0 g. Recovered mass = 46.0 × 0.80 = 36.8 g.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 50.0 g food sample contains 64.8% dry starch by mass. The starch yields glucose at 75.0% of the theoretical mass. Ignore starch end groups and use residue = 162 g/mol and glucose = 180 g/mol. Find the recovered glucose.
+Solution
+Starch mass = 50.0 × 0.648 = 32.4 g. Residue amount = 32.4 ÷ 162 = 0.200 mol.
+Theoretical glucose = 0.200 × 180 = 36.0 g. Recovered glucose = 36.0 × 0.750 = 27.0 g.
+
+Example (xiv)
+Two matching samples of a mixture are tested. The first is blue-black with iodine and negative with Benedict's solution. The second is tested after complete hydrolysis and neutralisation and gives a positive Benedict's result. Within the possible components starch and sucrose, which must be present and which remains uncertain?
+Solution
+The iodine result establishes starch. A sample of starch can already account for the later positive reducing-sugar result, because hydrolysis releases glucose. Sucrose could also have been present, since it gives a negative result before hydrolysis. The observations do not establish whether sucrose is present.
+
+QUICK UNDERSTANDING CHECK
+1. Which two sugars are produced by hydrolysing sucrose? Answer: Glucose and fructose.
+2. Which test gives a blue-black colour with starch? Answer: The iodine test.
+3. Does untreated sucrose give the usual positive Benedict's test? Answer: No.
+4. What is the final sugar from complete hydrolysis of cellulose? Answer: Glucose.
+5. What gas is produced when glucose is fermented to ethanol? Answer: Carbon dioxide.
+
+PRACTICE CONNECTION
+Check whether the question starts with an intact carbohydrate or with its hydrolysis products. For calculations, count the units released and include the water used.`
+  },
+  {
+    id: 'chemistry-proteins-enzymes',
+    title: 'Proteins, Amino Acids, Enzymes and Their Tests',
+    body: `1. AMINO ACIDS ARE THE BUILDING BLOCKS
+Proteins occur in foods such as eggs and beans and in structures such as hair. They are polymers built from amino acids. In an alpha-amino acid, the same central carbon carries an amino group, a carboxyl group, a hydrogen and a side group R. Different R groups distinguish amino acids. In water around neutral pH, glycine commonly exists with a positive amino end and a negative carboxylate end. A species with both kinds of charge is called a zwitterion.
+
+Example (i)
+Identify the amino and carboxyl groups in H₂NCH₂COOH.
+Solution
+H₂N– is the amino group and –COOH is the carboxyl group. This amino acid is glycine, whose R group is H.
+
+Example (ii)
+Glycine is drawn as H₃N⁺CH₂COO⁻. Explain why the drawing shows a charged group at each end and yet the molecule has zero net charge.
+Solution
+The carboxyl group has lost its proton and the amino group has accepted a proton. The resulting charges are +1 and −1. They add to zero, even though both groups are charged.
+
+2. PEPTIDE BONDS AND PRIMARY STRUCTURE
+Two amino acids can join when the carboxyl group of one links to the amino group of the other. One water molecule is released. The new –CO–NH– bond is called a peptide bond. Two linked residues give a dipeptide. Many residues give a polypeptide. Primary structure means the order of amino acids along the chain. Changing the order can change how the chain folds and works.
+
+Follow the atoms into the peptide bond.
+
+Example (iii)
+How many peptide bonds and water molecules result when three amino acids join to form one linear tripeptide?
+Solution
+Three residues in one chain have two links between neighbours. Each link releases one water molecule, so there are two peptide bonds and two water molecules.
+
+Example (iv)
+The same six residues are arranged into either one straight chain or two straight chains of three residues each. Compare the number of peptide bonds.
+Solution
+One chain of six has 6 − 1 = 5 peptide bonds. Each chain of three has 3 − 1 = 2 bonds. The two chains have four bonds altogether. Dividing a chain into two removes one connection.
+
+3. HYDROLYSIS AND DENATURATION
+Hydrolysis adds water across peptide bonds and breaks the chain. Acid or appropriate enzymes can promote hydrolysis. Complete hydrolysis produces the constituent amino acids. Partial hydrolysis leaves shorter peptides. Denaturation disrupts a protein's normal folded structure, for example when egg white sets on heating. That visible change does not mean the protein has been completely hydrolysed to amino acids.
+
+Example (v)
+What are the final products of complete hydrolysis of a pure protein?
+Solution
+The constituent amino acids are the final products. Hydrolysis has broken the peptide links that joined them.
+
+Example (vi)
+A linear chain of eight residues is cut at two internal peptide bonds. How many fragments form, how many peptide bonds remain altogether and how many water molecules were used per original chain?
+Solution
+Each cut adds one fragment, so two cuts give three fragments. The original chain contains seven peptide bonds. Five remain. Each cut uses one water molecule, so two were used.
+
+4. TESTING FOR PROTEINS AND AMINO ACIDS
+In the Biuret test, a purple or violet colour with alkaline copper(II) ions indicates multiple peptide bonds. An isolated amino acid does not give the standard violet Biuret result. Ninhydrin usually gives a purple or blue-violet colour with free alpha-amino acids, though proline often gives yellow. The xanthoproteic test gives a yellow colour with suitable aromatic residues and the colour can deepen to orange with alkali. Millon's test gives a red result with suitable phenolic groups such as the side chain of tyrosine. These tests report different structural features.
+
+Match each test with the feature it detects.
+
+Example (vii)
+A sample is known to be either egg-white protein or pure glycine. It turns violet in the Biuret test. Which is it?
+Solution
+It is the protein sample. Its chains contain many peptide bonds. Glycine alone does not have peptide bonds.
+
+Example (viii)
+A protein gives a violet Biuret result. After complete hydrolysis, its mixture gives a positive ninhydrin result but loses the violet Biuret result. Explain both changes.
+Solution
+Hydrolysis splits the peptide bonds needed for the violet Biuret result. It also releases amino acids with free amino groups, which account for the positive ninhydrin result.
+
+5. ENZYMES ARE BIOLOGICAL CATALYSTS
+Most enzymes are proteins. An enzyme has a working region called an active site. A substrate binds there and is converted into a product. The enzyme speeds up the reaction and can be used again. Substrate specificity means the site favours particular molecules or bonds. Amylase acts on starch. Proteases act on peptide bonds. Lipases act on fats. The names often give a clue to the substrate.
+
+Example (ix)
+Choose an enzyme to help break down starch and one to help break down a protein.
+Solution
+Use amylase for starch and a protease for protein. Each enzyme attacks bonds appropriate to its substrate.
+
+Example (x)
+A mixture contains both starch and protein. A starch-digesting enzyme gives a positive test for reducing sugars after some time. Does that result establish that the protein was hydrolysed?
+Solution
+No. Starch digestion can produce reducing sugars such as maltose. Protein hydrolysis gives shorter peptides or amino acids. To assess protein breakdown, follow a result linked to peptide bonds or free amino groups.
+
+6. TEMPERATURE, pH AND ENZYME ACTIVITY
+An enzyme often works faster as temperature first increases because particles collide more frequently. At sufficiently high temperature, the protein can denature and lose activity. Different enzymes have different useful pH ranges because pH affects charge and shape at the active site. Low temperature commonly slows the reaction without permanently damaging the enzyme. Compare rates under similar conditions before attributing the difference to one factor.
+
+Example (xi)
+Why can boiling reduce enzyme activity even though particles move faster at higher temperatures?
+Solution
+Heat can change the enzyme's folded shape. If the active site no longer binds the substrate effectively, the reaction slows despite faster motion of the particles.
+
+Example (xii)
+At 20 °C an enzyme makes 12 units of product in four minutes. At 35 °C it makes 28 units in four minutes. At 70 °C it makes 4 units in four minutes. Compare the rates and explain what they establish.
+Solution
+Average rate = product ÷ time. The rates are 3, 7 and 1 unit per minute respectively. Of these three temperatures, 35 °C gives the highest measured rate. The 70 °C result is consistent with loss of enzyme activity. The results do not establish the exact optimum because other temperatures were not tested.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+In a simplified model, 0.25 mol of the same linear tetrapeptide is completely hydrolysed. Find the moles of peptide bonds broken, water consumed and amino acid molecules formed.
+Solution
+Each tetrapeptide has three peptide bonds and four residues. Bonds broken = 0.25 × 3 = 0.75 mol. This uses 0.75 mol water. Amino acid molecules formed = 0.25 × 4 = 1.00 mol in total.
+
+Example (xiv)
+Two identical protein samples are heated. Sample P sets and still gives the Biuret colour when suitably tested. Sample Q, after enzyme treatment, yields small peptides and an increase in free amino groups. Identify the main change supported by each observation and explain the evidence.
+Solution
+P shows denaturation. The protein changed its folded form, and the Biuret result still supports the presence of peptide bonds. Q shows partial hydrolysis. Peptide bonds were split to produce shorter chains and new amino ends. The reported small peptides show that some peptide bonds remain.
+
+QUICK UNDERSTANDING CHECK
+1. What kinds of monomer build proteins? Answer: Amino acids.
+2. What bond links amino acid residues? Answer: A peptide bond.
+3. What does primary structure describe? Answer: The sequence of amino acid residues in the chain.
+4. Which test gives a violet result with suitable peptide bonds? Answer: The Biuret test.
+5. Which enzyme class breaks down proteins? Answer: Proteases.
+
+PRACTICE CONNECTION
+Decide whether the question refers to amino acid order, peptide links or folding. Then choose the test or explanation that tracks that particular feature.`
+  },
+  {
+    id: 'chemistry-polymer-materials',
+    title: 'Polymers, Rubber, Thermoplastics and Thermosets',
+    body: `1. MONOMERS, REPEAT UNITS AND SOURCES
+A small molecule used to build a polymer is a monomer. A polymer contains many units connected in long chains or networks. A repeat unit is the pattern that is repeated along the chain. It can come from one monomer or a combination of monomers. Cellulose, proteins and natural rubber are natural polymers. Poly(ethene), nylon and polyester are common synthetic polymers. Natural or synthetic tells how a material is obtained.
+
+Example (i)
+Classify cotton cellulose and nylon by origin.
+Solution
+Cotton cellulose is a natural polymer made by plants. Nylon is made industrially and is a synthetic polymer.
+
+Example (ii)
+A one-chain poly(ethene) sample is represented as [–CH₂–CH₂–]ₙ. Ignoring end groups, how many carbon atoms are in one chain with n = 250, and what does n count?
+Solution
+Each repeat unit has two carbons. One chain therefore has 250 × 2 = 500 carbon atoms. The number 250 counts the repeat units in that chain, not the carbon atoms.
+
+2. ADDITION POLYMERISATION
+In the common alkene examples, the C=C bond opens and new carbon–carbon bonds join the units. All monomer atoms enter the repeat units. Ethene forms poly(ethene), propene forms poly(propene), and chloroethene forms poly(chloroethene), also called PVC. The side group stays attached to its original carbon. When drawing a repeat unit, run the chain bonds through the brackets to show it continues.
+
+Follow an addition monomer into the repeat unit.
+
+Example (iii)
+Write the repeat unit from chloroethene, CH₂=CHCl.
+Solution
+Open the double bond and extend the chain at both carbons. The unit is [–CH₂–CHCl–]ₙ. The Cl remains on the second carbon.
+
+Example (iv)
+A polymer batch uses 40 kg of propene and converts 85% of it to poly(propene). Ignoring other losses, find the polymer mass and unreacted propene.
+Solution
+Propene used = 40 × 0.85 = 34 kg. No small molecule is lost from the addition units, so the polymer mass is 34 kg. Unreacted propene = 40 − 34 = 6 kg.
+
+3. CONDENSATION POLYMERISATION
+In the syllabus examples, monomers with two reactive groups can join repeatedly, releasing a small molecule such as water for each new linkage. A diol and a dicarboxylic acid form a polyester with ester linkages. A diamine and a dicarboxylic acid form a polyamide with amide linkages. Nylon 6,6 is a polyamide whose usual monomers have six carbons each. In a long chain, the two end groups account for the difference between counting repeat units and counting individual links.
+
+Compare the links in a polyester and a polyamide.
+
+Example (v)
+Which linkage forms when a carboxyl group reacts with a hydroxyl group? Which forms when the carboxyl group reacts with an amino group in the simple condensation model?
+Solution
+Carboxyl plus hydroxyl forms the ester linkage –CO–O–. Carboxyl plus amino forms the amide linkage –CO–NH–. Each reaction releases water in this school model.
+
+Example (vi)
+A model chain is made by linking four diol molecules and four diacid molecules in a single alternating line. How many new links and water molecules are formed? Explain why the count is not eight.
+Solution
+There are eight monomer molecules and seven connections between neighbours. Seven water molecules form. An additional connection would be needed to close the ends into a ring, which the question excludes.
+
+4. PLASTICS THAT SOFTEN AND PLASTICS THAT SET
+A thermoplastic softens when heated and hardens when cooled, within a usable range. Its chains can move past one another when sufficiently warm. Poly(ethene), PVC and some polyesters are examples. A thermosetting plastic forms a permanent cross-linked network during curing. It holds its shape during ordinary reheating and excessive heat causes damage rather than useful remoulding. Phenol–formaldehyde resin, commonly called Bakelite, and many cured epoxy resins are examples.
+
+Example (vii)
+Which material suits a container moulded from melted pellets, a thermoplastic or a cured thermoset?
+Solution
+A thermoplastic suits that process. It can soften or melt for shaping and then set on cooling.
+
+Example (viii)
+One test sample repeatedly softens during moderate reheating. Another retains its moulded shape and eventually chars when heated strongly. Explain how the structures account for the observations.
+Solution
+The first behaves as a thermoplastic: chain segments can move enough for remoulding. The second behaves as a thermoset: permanent crosslinks hold the network together. Strong heating damages that network instead of permitting ordinary flow.
+
+5. NATURAL RUBBER, SYNTHETIC RUBBER AND VULCANISATION
+Natural rubber is obtained from latex and is made largely of cis-polyisoprene. Isoprene is 2-methylbuta-1,3-diene. Synthetic rubbers include polybutadiene and styrene–butadiene rubber. A copolymer contains units derived from two or more monomer species. Vulcanisation forms crosslinks between existing rubber chains, commonly using sulfur. The crosslinks limit permanent chain sliding and help rubber recover its shape. Increasing the crosslink density generally makes a material stiffer and less able to flow.
+
+Example (ix)
+What makes styrene–butadiene rubber a copolymer?
+Solution
+It contains units derived from two different monomers, styrene and butadiene, in the same polymer chains.
+
+Example (x)
+Two otherwise similar rubber samples are stretched repeatedly. One becomes permanently elongated much faster. What difference in structure could explain this?
+Solution
+It may have fewer effective crosslinks. Its chains can slide farther without being pulled back. A suitably vulcanised sample has crosslinks that help restore its shape.
+
+6. CHOOSING A POLYMER FOR A JOB
+A suitable polymer has properties that match its use. Flexible poly(ethene) can make bags. PVC can make pipe or cable insulation, depending on formulation. Nylon and polyester can be drawn into fibres. A cured heat-resistant thermosetting resin can be used for an appliance handle or electrical fitting when repeated softening would be a problem. Polymer origin, link chemistry and response to heat are different ways to classify the same material.
+
+Example (xi)
+Give one useful property of a polymer intended to make strong textile fibre.
+Solution
+It should withstand pulling without breaking. Long chains that align in a fibre can help the material carry tensile loads.
+
+Example (xii)
+A label reads “synthetic polyester”. Which part identifies the bond type, and can that label alone establish how the whole sample responds to reheating?
+Solution
+Polyester identifies ester links in the main chain. Synthetic identifies its origin. Its behaviour on heating depends also on whether the chains are arranged as a melt-processable material or as a permanently cross-linked network. Many commercial polyesters are thermoplastics, while some polyester resins form thermosets after curing.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+An ideal linear condensation chain has 101 monomer molecules connected by 100 ester links, each formed with release of water. A preparation makes 0.020 mol of these chains. Calculate the water released as moles and grams using H₂O = 18 g/mol.
+Solution
+Each mole of chains corresponds to 100 mol new links and water. Amount of water = 0.020 × 100 = 2.0 mol. Mass = 2.0 × 18 = 36 g.
+
+Example (xiv)
+A pipe material has chlorine side groups and can be softened to reshape it. A heat-resistant resin has ester groups, cures into a network and then chars on strong heating. Classify the first by monomer and thermal behaviour, and the second by its thermal behaviour. Explain why an ester group does not settle thermal behaviour on its own.
+Solution
+The first fits poly(chloroethene), PVC, from addition polymerisation of chloroethene. It behaves as a thermoplastic. The second behaves as a thermoset after curing. Ester groups describe the chemical units, while the cross-linked network prevents the cured material from flowing on reheating.
+
+QUICK UNDERSTANDING CHECK
+1. What is a monomer? Answer: A small molecule that can join with others to form a polymer.
+2. What is the repeat unit of poly(ethene)? Answer: –CH₂–CH₂–.
+3. What linkage connects the units of a polyester? Answer: The ester linkage.
+4. Which type of plastic can normally be softened and remoulded repeatedly? Answer: A thermoplastic.
+5. What does vulcanisation add between rubber chains? Answer: Crosslinks.
+
+PRACTICE CONNECTION
+Identify the monomer, the linkage and the behaviour on heating separately. For mass calculations, check whether a small molecule was lost.`
+  },
+  {
+    id: 'chemistry-industry',
+    title: 'Chemical Industries, Raw Materials and Biotechnology',
+    body: `1. FROM RAW MATERIAL TO PRODUCT
+A raw material is a starting substance used to make a product. Chemical industries convert raw materials into useful products or separate useful materials from mixtures. Petroleum refineries produce fuels and feedstocks. Fertiliser plants make materials that supply nutrients. Cement and glass works produce construction materials. Soap, detergent, pharmaceutical and paint factories produce materials for household, medical and industrial use. One industry can supply the starting material of another.
+
+Example (i)
+A plant is described as making cement for buildings. Classify the plant by what it sells and name a main raw material.
+Solution
+It is a construction-material industry, specifically a cement works. Limestone is a main raw material and provides calcium carbonate.
+
+Example (ii)
+A refinery sells naphtha to a petrochemical plant, which makes ethene for a polymer factory. Identify what is a product and a raw material at each connection.
+Solution
+Naphtha is a product of refining and a feedstock for the petrochemical plant. Ethene is a product of the petrochemical plant and a monomer feedstock for the polymer factory. The role depends on the stage being considered.
+
+2. HEAVY AND FINE CHEMICALS
+Heavy or bulk chemicals are usually produced in large amounts to serve many processes. Examples include sulfuric acid, ammonia and sodium carbonate. Fine chemicals are generally made in smaller amounts to tightly controlled specifications and often sell for more per kilogram. Examples include some pharmaceutical ingredients, specialised dyes and high-purity chemical intermediates. These terms describe production scale and product specification, not the mass of one molecule.
+
+Compare the usual scale and purpose of bulk and fine chemicals.
+
+Example (iii)
+Is sulfuric acid made in high volumes for fertiliser production a bulk or a fine chemical in this example?
+Solution
+It is a bulk chemical in this setting. The plant supplies a standard product in large amounts for downstream manufacture.
+
+Example (iv)
+Company A makes thousands of tonnes of ammonia. Company B makes a few kilograms of a high-purity pharmaceutical intermediate. The intermediate has the higher molar mass. Does that change which output is classed as bulk?
+Solution
+No. A's ammonia is bulk because of its production scale and general industrial use. B's intermediate fits fine chemical production because of its smaller volume and tight specifications. A molecule's mass does not set the class.
+
+3. MATCHING RAW MATERIALS, PRODUCTS AND USES
+In the Haber process, nitrogen from air and hydrogen, often obtained from natural gas by processing, combine to make ammonia. Ammonia can be used to make nitrogen fertilisers. For ordinary cement, limestone and clay supply important calcium-, silicon- and aluminium-containing materials. Ordinary soda-lime glass uses silica sand, sodium carbonate and limestone. Soap uses fats or oils and a suitable alkali. Trace the substances that actually enter the chemical change.
+
+Example (v)
+Name the two reactant gases fed directly to the Haber reaction and give one important use of the ammonia.
+Solution
+Nitrogen and hydrogen react to form ammonia. A major use is the production of nitrogen fertilisers.
+
+Example (vi)
+Two plants both use limestone. One also takes silica sand and sodium carbonate. The other takes clay and makes clinker. Identify both outputs and explain why limestone alone does not identify the product.
+Solution
+The first makes soda-lime glass. The second makes cement, using the clinker as an intermediate. Limestone supplies calcium compounds to both processes. The additional feed materials and the process establish the output.
+
+4. YIELD, RECYCLE AND PROCESS CHOICE
+An industrial process may use a catalyst to speed a reaction or recycle unused feed to reduce losses. A catalyst does not increase the equilibrium amount at fixed conditions. Conversion tells how much reactant changed. Recovery tells how much material was actually collected at a particular stage. If the conversion and recovery percentages act in sequence, multiply the corresponding fractions. A by-product is something else formed in addition to the main product.
+
+Example (vii)
+Of 100 kg of feed, 80 kg reacts on a single pass. How much feed remains to recover or recycle, assuming no loss?
+Solution
+Unreacted feed = 100 − 80 = 20 kg. The single-pass feed conversion is 80%.
+
+Example (viii)
+The full reaction of a feed could theoretically make 200 kg of product. A single pass converts 60% of the feed to that product, and collection recovers 90% of the product made. What mass is collected?
+Solution
+Product made = 200 × 0.60 = 120 kg. Product collected = 120 × 0.90 = 108 kg. The second percentage acts on 120 kg because that is what reached the collection stage.
+
+5. BIOTECHNOLOGY IN INDUSTRY
+Biotechnology uses organisms, cells or biological materials such as enzymes to make useful products or carry out a process. Yeast fermentation can make ethanol. Enzymes can convert starch to sugars or help remove food stains. In biological wastewater treatment, microorganisms break down organic matter under managed conditions. The biological step can be followed by physical separation or purification. For example, distillation separates ethanol from a fermentation mixture.
+
+Follow the biological and physical steps in an ethanol process.
+
+Example (ix)
+Which step uses biotechnology in ethanol production: yeast converting sugar or distillation separating ethanol from the mixture?
+Solution
+Yeast converting sugar is the biological step. Distillation is a physical separation that uses differences in boiling behaviour.
+
+Example (x)
+A starch feed is processed so that 0.40 mol glucose is available for fermentation, which gives 75% of the theoretical amount of ethanol. Find the ethanol produced and explain which step sets the starting amount for the calculation.
+Solution
+Fermentation yields two ethanol molecules per glucose molecule. Theoretical ethanol = 2 × 0.40 = 0.80 mol. Actual ethanol = 0.80 × 0.75 = 0.60 mol. The prior breakdown of starch sets the amount of available glucose, so the fermentation calculation starts from 0.40 mol.
+
+6. PRODUCTS, RELEVANCE AND WASTE
+Chemical industries supply building materials, fuels, fertilisers and useful ingredients. Process design must account for the other streams leaving a plant, including unused materials and residues. A process can recycle some material, use a suitable by-product elsewhere, and treat waste before release. Reaction efficiency, stream composition and costs all matter in comparing alternatives.
+
+Example (xi)
+Why can returning a stream of unused feed reduce the amount of fresh material needed?
+Solution
+The returned stream supplies starting material again. For the same overall output, recycled material can replace part of the fresh feed.
+
+Example (xii)
+A process receives 500 kg total material and produces 320 kg saleable product and 120 kg suitable material for recycling. No mass is stored in the equipment. Find the mass of the other streams.
+Solution
+Use mass in = mass out. The two named outputs total 320 + 120 = 440 kg. The remaining streams therefore account for 500 − 440 = 60 kg.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Of a 400 kg feed, 70.0% is suitable for making the target chemical. That portion would make an equal mass of product in a simplified model. Conversion is 80.0% and recovery of the product formed is 90.0%. Find the saleable product mass and the unrecovered product.
+Solution
+Suitable feed = 400 × 0.700 = 280 kg. Product formed = 280 × 0.800 = 224 kg. Saleable product = 224 × 0.900 = 201.6 kg. Unrecovered product = 224 − 201.6 = 22.4 kg. The unsuitable fraction and the unconverted portion are different streams.
+
+Example (xiv)
+A factory converts cassava starch into a sugar solution, ferments it and distils the product. Another company buys the product to make a purified chemical intermediate in small batches to a tight specification. Identify three process stages in the first factory and classify the stated output of the second.
+Solution
+The starch is first hydrolysed to smaller sugars. Fermentation converts suitable sugar into ethanol and carbon dioxide. Distillation separates ethanol from the fermentation mixture. The second company makes a fine chemical in this example because the output is small in volume and has tightly controlled purity.
+
+QUICK UNDERSTANDING CHECK
+1. What is a raw material? Answer: A starting substance used to make a product.
+2. Is ammonia manufactured in high volumes for fertiliser usually classed as a heavy or fine chemical? Answer: A heavy or bulk chemical.
+3. Which material supplies the main source of calcium compounds for ordinary cement? Answer: Limestone.
+4. Which step uses yeast in industrial ethanol production? Answer: Fermentation.
+5. What does recycling unused feed allow a plant to do? Answer: Return unreacted starting material to the process.
+
+PRACTICE CONNECTION
+Trace each named substance from feed to reaction, separation and use. Keep the process purpose, the industry classification and the material balance distinct.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 148) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const panels = entries => {
+    const width = 480 / entries.length;
+    return entries.map(([heading, line1, line2], index) => {
+      const x = index * width;
+      const cx = x + width / 2;
+      return `<rect x="${x+8}" y="21" width="${width-16}" height="103" rx="8" fill="#edf5fb" stroke="#9bbacc"/>
+        <g text-anchor="middle"><text x="${cx}" y="50" font-weight="700">${heading}</text>
+        <text x="${cx}" y="78" font-size="15">${line1}</text><text x="${cx}" y="102" font-size="15">${line2}</text></g>`;
+    }).join('');
+  };
+  const equation = (label, source, product) => `<rect x="15" y="17" width="450" height="115" rx="9" fill="#edf5fb" stroke="#9bbacc"/>
+    <g text-anchor="middle"><text x="240" y="42" font-weight="700">${label}</text><text x="240" y="73">${source}</text>
+    <path d="M240 80v17l-5-5m5 5 5-5" fill="none" stroke="#386885" stroke-width="2"/><text x="240" y="120">${product}</text></g>`;
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-carbohydrates': [
+      diagram('Compare the number of sugar units in the three classes.',
+        'A monosaccharide contains one sugar unit, a disaccharide contains two linked units and a polysaccharide contains many linked units.',
+        'Each circle represents one sugar unit. Short and long chains are classified by how many units are joined.',
+        `<g text-anchor="middle" font-weight="700" font-size="15"><text x="80" y="32">Monosaccharide</text><text x="240" y="32">Disaccharide</text><text x="400" y="32">Polysaccharide</text></g>
+        <g stroke="#407391" stroke-width="2"><path d="M226 74h28M353 74h93" fill="none"/>
+        <g fill="#c0deec"><circle cx="80" cy="74" r="12"/><circle cx="225" cy="74" r="11"/><circle cx="255" cy="74" r="11"/>
+        <circle cx="352" cy="74" r="8"/><circle cx="374" cy="74" r="8"/><circle cx="396" cy="74" r="8"/><circle cx="418" cy="74" r="8"/><circle cx="440" cy="74" r="8"/></g></g>
+        <g text-anchor="middle" font-size="15"><text x="80" y="116">Glucose</text><text x="240" y="116">Sucrose</text><text x="400" y="116">Starch</text></g>`, 134),
+      diagram('Follow the test results before and after complete hydrolysis.',
+        'Glucose gives a positive Benedict result. Sucrose gives a negative result before hydrolysis and a positive result after complete hydrolysis and neutralisation. Iodine on starch is blue-black.',
+        'A negative-to-positive change supports a non-reducing sugar such as sucrose when the other possible sample is glucose.',
+        panels([['Glucose','Benedict: positive','before hydrolysis'],['Sucrose','Benedict: negative','then positive'],['Starch','Iodine:','blue-black']])),
+    ],
+    'chemistry-proteins-enzymes': [
+      diagram('Follow the atoms into the peptide bond.',
+        'Two glycine molecules connect through an amide bond and release one water molecule. The organic product is glycylglycine.',
+        'The –CO–NH– segment links the two residues. Reversing this change by hydrolysis uses water.',
+        equation('Glycine + glycine → dipeptide + water', 'H₂NCH₂COOH  +  H₂NCH₂COOH',
+          'H₂NCH₂<tspan fill="#8b381d" font-weight="700">CONH</tspan>CH₂COOH  +  H₂O')),
+      diagram('Match each test with the feature it detects.',
+        'Biuret reports peptide bonds, ninhydrin usually reports free alpha-amino acids, the xanthoproteic test detects certain aromatic residues, and Millon detects phenolic groups.',
+        'The colours report different features. A peptide-bond result and a free-amino-acid result answer different questions.',
+        panels([['Biuret','Peptide bonds','Violet'],['Ninhydrin','Free amino acids','Usually purple']])
+        + `<g font-size="15" text-anchor="middle"><text x="120" y="153" font-weight="700">Xanthoproteic</text><text x="120" y="178">Aromatic residues · yellow</text>
+        <text x="360" y="153" font-weight="700">Millon’s</text><text x="360" y="178">Phenolic groups · red</text></g>`, 196),
+    ],
+    'chemistry-polymer-materials': [
+      diagram('Follow an addition monomer into the repeat unit.',
+        'The carbon–carbon double bond in chloroethene opens to form single bonds in the polymer backbone. The chlorine side group stays on its carbon.',
+        'The bonds crossing the brackets show the connections to neighbouring repeat units.',
+        equation('Chloroethene → poly(chloroethene)', 'n CH₂=CHCl', '[–CH₂–CHCl–]ₙ')),
+      diagram('Compare the links in a polyester and a polyamide.',
+        'A polyester contains an ester linkage, with oxygen after the carbonyl carbon. A polyamide contains an amide linkage, with nitrogen after it.',
+        'Look immediately after the carbonyl carbon to tell the two linkages apart.',
+        panels([['Polyester','–C(=O)–O–','O after the carbonyl'],['Polyamide','–C(=O)–NH–','N after the carbonyl']])),
+    ],
+    'chemistry-industry': [
+      diagram('Compare the usual scale and purpose of bulk and fine chemicals.',
+        'Bulk chemicals such as ammonia are often made in large quantities. Fine chemicals such as specialised intermediates are generally made in smaller batches to exact specifications.',
+        'Production volume and product specification help distinguish these groups. Molar mass is a separate property.',
+        panels([['Heavy or bulk','High production volume','Example: ammonia'],['Fine','Tightly specified batches','High-purity intermediate']])),
+      diagram('Follow the biological and physical steps in an ethanol process.',
+        'Hydrolysis converts starch to fermentable sugar. Fermentation produces ethanol and carbon dioxide. Distillation separates and concentrates the ethanol.',
+        'The fermentation is the biological conversion. Distillation acts on the products after fermentation.',
+        `<g fill="#edf5fb" stroke="#9bbacc"><rect x="8" y="30" width="139" height="86" rx="8"/><rect x="171" y="30" width="139" height="86" rx="8"/><rect x="334" y="30" width="139" height="86" rx="8"/></g>
+        <path d="M150 73h18l-5-4m5 4-5 4m150-4h18l-5-4m5 4-5 4" stroke="#386885" fill="none" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="77" y="58" font-weight="700">Hydrolysis</text><text x="77" y="86">Starch → sugars</text>
+        <text x="240" y="58" font-weight="700">Fermentation</text><text x="240" y="86">Ethanol + CO₂</text>
+        <text x="403" y="58" font-weight="700">Distillation</text><text x="403" y="86">Separate ethanol</text></g>`, 136),
+    ],
+  });
+}
