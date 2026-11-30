@@ -1,10 +1,10 @@
 # My JAMB App development handoff
 
-Snapshot dated 30 November 2026. Repository: `editoby1-bit/MY-JAMB-APP`. Start by checking `git status --short --branch` and `git log -5 --oneline` in the checkout. Read the relevant files below before editing. The committed lesson arrays and manifest are the current record if a later release overtakes this snapshot.
+Snapshot dated 30 November 2026. Repository: `editoby1-bit/MY-JAMB-APP`. Start by checking `git status --short --branch` and `git log -5 --oneline` in the checkout. Read the relevant files below before editing. For paper uploads, tagging, scoring and links into live Key Points, use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md). The committed lesson arrays and manifest are the current record if a later release overtakes this snapshot.
 
 ## Where to resume
 
-Chemistry is the current Key Points subject. Batch 6 ends at Lesson 24. See the [Batch 6 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch6-20261130&batch=6).
+Chemistry is the current Key Points subject. Batch 7 ends at Lesson 28. See the [Batch 7 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch7-20261130&batch=7).
 
 | Batch | Lessons | Coverage |
 | --- | --- | --- |
@@ -14,10 +14,11 @@ Chemistry is the current Key Points subject. Batch 6 ends at Lesson 24. See the 
 | 4 | 13–16 | Redox, electrolysis and cells, energetics, reaction rates |
 | 5 | 17–20 | Equilibrium, hydrogen and oxygen, halogens, nitrogen |
 | 6 | 21–24 | Sulfur and the Contact process, carbon, metals and sodium, calcium and cement |
+| 7 | 25–28 | Aluminium, tin, first transition series and complexes, iron and steel |
 
-For a request to continue, plan Batch 7 as four lessons beginning at Lesson 25. The next syllabus candidates are aluminium, tin, the first transition series, and iron. Verify that order against the current [JAMB IBASS syllabus](https://www.jamb.gov.ng/) or a dated [syllabus copy used for this batch](https://schoolingng.com/wp-content/uploads/2026/10/JAMB_chemistry_Syllabus.pdf). Copper and later topics still need a coverage pass. A preview batch is one stage of review. It does not establish full Chemistry syllabus coverage or past-question mapping.
+For the next batch, resume at Lesson 29. Start by checking copper and the remaining metals/metal compounds objectives, then plan the move into organic chemistry against [JAMB IBASS](https://www.jamb.gov.ng/) or the [syllabus copy used for this sequence](https://schoolingng.com/wp-content/uploads/2026/10/JAMB_chemistry_Syllabus.pdf). Check earlier coverage first so the next batch builds on the general metals and transition-element lessons. Dated Chemistry papers and live question mappings remain a separate pending task.
 
-The current content manifest reports 20 dated years for Government, Economics, Commerce, Accounting, Mathematics, English, CRS and Literature. It reports zero dated years and zero mapped live lessons for Chemistry and Physics, although the preview contains 24 and 44 lessons respectively. The 55 questions reported for each science subject are a separate existing app pool. Chemistry and Physics preview checks are authored lesson questions. Their past-question buttons show mapping-pending messages until verified links are supplied.
+The current content manifest reports 20 dated years for Government, Economics, Commerce, Accounting, Mathematics, English, CRS and Literature. It reports zero dated years and zero mapped live lessons for Chemistry and Physics, although the preview contains 28 and 44 lessons respectively. The 55 questions reported for each science subject are a separate existing app pool. Chemistry and Physics preview checks are authored lesson questions. Their past-question buttons show mapping-pending messages until verified links are supplied.
 
 Other current comparison counts from the source arrays are Government 17, Economics 20, Commerce 54, Accounting 24 (inline in the comparison page), Mathematics 29, English 21, CRS 36 and Literature 51. Use the topic source and manifest to establish student-app availability. Existing dated coverage and quality audits in [docs](./) include Mathematics, Economics diagrams, CRS and Literature. Check their dates before using them as release status.
 
@@ -47,7 +48,7 @@ Other current comparison counts from the source arrays are Government 17, Econom
 ## How to ship the next Chemistry batch
 
 1. Write the next four objects in `key-points-review-chemistry.js`. Follow the latest batch shape, with `id`, `title`, `body`, derived `new` and `old` entries, and `revised: true`. Add any matching entries under `CHEMISTRY_PREVIEW_FIGURES`. Preserve the earlier lessons and mappings.
-2. In `key-points-review-v2.html`, advance the Chemistry count and banner and give the Chemistry script a new version query. Update the “Chemistry Key Points Preview” card subtitle in `index.html`. The drop-down groups four lessons at a time. `?batch=6` selects the first lesson in that batch, and `?lesson=22` can open a single lesson directly. Changing batches within the page updates the selection without a full reload.
+2. In `key-points-review-v2.html`, advance the Chemistry count and banner and give the Chemistry script a new version query. Update the “Chemistry Key Points Preview” card subtitle in `index.html`. The drop-down groups four lessons at a time. `?batch=7` selects the first lesson in that batch, and `?lesson=26` can open a single lesson directly. Changing batches within the page updates the selection without a full reload.
 3. Run `node tests/chemistry-preview-release.cjs` and `git diff --check`. Serve the repository and open the normal comparison preview at phone and desktop widths. Verify every lesson opens, the examples render as separate cards, the diagrams appear at the intended points, and the five quick answers reveal and advance. Try switching from an older batch and back and using the browser back button. Check that the default selection and dashboard shortcut open the latest batch. The focused static test guards lesson IDs, card structure, quick-check syntax, diagram anchors and selector counts. Read the lesson and recalculate worked answers as a separate review.
 4. Publish the verified Git change to the existing GitHub Pages branch, typically `main` during this preview workflow. Recheck the remote head before updating it so concurrent changes are not overwritten. Wait for the Pages build. Test the public comparison URL with the current version and batch query and confirm the released script matches the checked-in file. The lightweight public preview is built by GitHub Pages from the same lesson data via Jekyll includes. The main app’s regular Key Points page reads its own live topic mappings.
 5. Update the existing private review site as well. Open its existing source checkout with fresh repository access from the hosting service. From this repository, export the exact reviewed source into the separate static checkout:

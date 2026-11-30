@@ -2799,3 +2799,560 @@ Trace the calcium from start to finish. In building-material questions, identify
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-aluminium',
+    title: 'Aluminium, Bauxite and Electrolytic Extraction',
+    body: `1. BAUXITE AND THE PURIFICATION STAGE
+An aluminium pot and a piece of reddish bauxite look nothing alike. Bauxite is an ore that contains hydrated aluminium compounds mixed with impurities. An ore is a material from which a useful substance can be extracted economically. The first job is to obtain purified aluminium oxide, Al₂O₃, also called alumina.
+
+In the Bayer process, hot sodium hydroxide dissolves the aluminium-bearing compounds as soluble aluminate. Much of the iron-rich material stays solid and is removed. Aluminium hydroxide, Al(OH)₃, is then precipitated from the cleaned solution. Heating it produces alumina: 2Al(OH)₃ → Al₂O₃ + 3H₂O. This purification stage supplies a compound of aluminium for the extraction stage.
+
+Follow the aluminium-bearing material from bauxite to the electrolysis cell.
+
+Example (i)
+After treatment with sodium hydroxide, which portion carries the aluminium forward: the iron-rich residue or the filtrate?
+Solution
+The aluminium-bearing material has dissolved as aluminate. It passes through the filter in the filtrate. The iron-rich solid stays on the filter.
+
+Example (ii)
+A purified sample contains 31.2 g of dry Al(OH)₃. How much alumina can complete heating produce? Use molar masses Al(OH)₃ = 78 g/mol and Al₂O₃ = 102 g/mol.
+Solution
+Amount = mass ÷ molar mass = 31.2 ÷ 78 = 0.400 mol Al(OH)₃.
+The equation gives one mole of Al₂O₃ for every two moles of Al(OH)₃. Amount of alumina = 0.400 ÷ 2 = 0.200 mol.
+Mass = amount × molar mass = 0.200 × 102 = 20.4 g. Water leaves the solid during heating.
+
+2. CRYOLITE AND THE ELECTROLYSIS CELL
+Aluminium is high in the reactivity series. Heating its very stable oxide with carbon is unsuitable for ordinary extraction. Industry uses electrolysis in the Hall–Héroult process. Alumina dissolves in molten cryolite, Na₃AlF₆. The mixture operates at a much lower temperature than pure molten alumina and conducts current through moving ions.
+
+The carbon lining acts as the negative cathode. The carbon blocks suspended from above act as positive anodes. Molten aluminium collects at the bottom and is tapped off. The process needs substantial electrical energy.
+
+Trace the current paths and the liquid aluminium in the cell.
+
+Example (iii)
+What does cryolite do, and where does the aluminium in the product come from?
+Solution
+Cryolite is the molten solvent in which purified alumina dissolves. It allows the cell to operate at a lower temperature. The alumina fed into the cell supplies the aluminium recovered as the product.
+
+Example (iv)
+A factory can make liquid baths from either molten pure alumina or alumina dissolved in molten cryolite. A student says that, since both are liquid, the temperature and energy demands must be the same. Explain.
+Solution
+Both baths allow ions to move, but they become usable at different temperatures. The cryolite bath operates at a lower temperature, so it takes less heat to reach and maintain the operating conditions. Electrical energy is still needed to drive the electrode reactions.
+
+3. THE ELECTRODE REACTIONS
+A simple ionic model represents the cathode reaction as Al³⁺ + 3e⁻ → Al. Aluminium ions gain electrons and are reduced. At the anode, 2O²⁻ → O₂ + 4e⁻ represents oxidation of oxide ions. In the cell, oxygen reacts with the hot carbon anodes, forming chiefly carbon dioxide. The anodes gradually wear away and need replacement.
+
+Example (v)
+An electrode reaction produces Al from Al³⁺. State the electrode and explain how you know the reaction is reduction.
+Solution
+The reaction occurs at the negative cathode. Each Al³⁺ gains three electrons and becomes a neutral aluminium atom. Electron gain is reduction.
+
+Example (vi)
+If 0.400 mol of aluminium is collected, how many moles of electrons reach the aluminium ions? How many moles of oxygen would the simple anode half-equation give before reaction with carbon?
+Solution
+Amount of electrons = amount of Al × 3 = 0.400 × 3 = 1.20 mol.
+The external circuit transfers the same amount of charge at each electrode. The anode equation gives one mole of O₂ per four moles of electrons.
+Amount of equivalent O₂ = 1.20 ÷ 4 = 0.300 mol.
+
+4. PROPERTIES AND CHOICE OF USE
+Aluminium has a low density, conducts electricity and heat, and can be shaped. It forms an adherent surface film of aluminium oxide in air. This film slows further attack. A layer that reduces further reaction in this way protects a metal by passivation. Aluminium alloys can offer greater strength while keeping much of the lightness.
+
+Example (vii)
+Why is an aluminium alloy useful for aircraft structures?
+Solution
+Low density helps keep the aircraft light. Alloying can increase strength, allowing the material to support loads while still being relatively light.
+
+Example (viii)
+An overhead cable must be light and carry current, but it must also withstand tension. Give a reason for the aluminium conductor and a reason for reinforcing it with steel.
+Solution
+Aluminium combines electrical conductivity with low density. A steel core supplies tensile strength so the cable can stay suspended across long spans.
+
+5. ALUMINIUM OXIDE, HYDROXIDE AND OTHER COMPOUNDS
+An amphoteric oxide or hydroxide reacts with both acids and strong bases. Al(OH)₃ reacts with acid: Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O. In excess aqueous hydroxide it gives soluble aluminate: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻. Older texts may represent sodium aluminate using NaAlO₂. Alumina is used in abrasives, and aluminium sulfate is used in water treatment to help fine suspended particles form removable clumps.
+
+Example (ix)
+A white precipitate forms when a little sodium hydroxide is added to aluminium ion solution and disappears in excess. Identify the two aluminium-containing products.
+Solution
+A little OH⁻ forms solid Al(OH)₃. Excess OH⁻ reacts with that solid to give soluble [Al(OH)₄]⁻. The precipitate disappears as it becomes a dissolved species.
+
+Example (x)
+Solutions of Al³⁺ and Mg²⁺ both give white precipitates when aqueous NaOH is first added. How would adding more NaOH help distinguish them in the usual school test?
+Solution
+The aluminium precipitate dissolves in excess NaOH because Al(OH)₃ is amphoteric. The Mg(OH)₂ precipitate remains under the usual test conditions. The first white precipitate by itself does not settle the identity.
+
+6. YIELD AND RECYCLING
+An extraction calculation starts with the aluminium content of the purified oxide. Each mole of Al₂O₃ contains two moles of aluminium atoms. Actual yield is what the process collects. Percentage yield = actual yield ÷ theoretical yield × 100%. Recycling clean aluminium generally uses much less energy than extracting more from bauxite, because the metal is already separated from its oxide.
+
+Example (xi)
+What mass of aluminium is theoretically available from 102 g of Al₂O₃? Use Al = 27 g/mol and Al₂O₃ = 102 g/mol.
+Solution
+Amount of alumina = 102 ÷ 102 = 1 mol. Each mole supplies 2 mol Al, so mass of aluminium = 2 × 27 = 54 g.
+
+Example (xii)
+A plant feeds 51.0 kg of alumina and collects 21.6 kg of aluminium. Calculate its percentage yield.
+Solution
+The mass ratio of theoretical aluminium to alumina is 54 ÷ 102. Theoretical aluminium mass = 51.0 × 54 ÷ 102 = 27.0 kg.
+Percentage yield = 21.6 ÷ 27.0 × 100% = 80.0%.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 250 kg consignment of ore contains the equivalent of 48.0% Al₂O₃ by mass. Purification recovers 85.0% of that alumina. Electrolysis gives 90.0% of the aluminium theoretically available from the recovered oxide. Calculate the aluminium produced.
+Solution
+Alumina available in ore = 250 × 0.480 = 120 kg. Recovered alumina = 120 × 0.850 = 102 kg.
+The theoretical aluminium mass from the recovered alumina is 102 × 54 ÷ 102 = 54.0 kg.
+Actual aluminium mass = 54.0 × 0.900 = 48.6 kg. Each percentage refers to a different stage.
+
+Example (xiv)
+A simplified cell produces 108 g of aluminium. Assume that all the oxygen represented by the anode half-equation reacts to form CO₂. Find the mass of carbon consumed. Use Al = 27 g/mol and C = 12 g/mol.
+Solution
+Aluminium amount = 108 ÷ 27 = 4 mol, so the cathode receives 4 × 3 = 12 mol electrons.
+The anode equation gives 12 ÷ 4 = 3 mol O₂. In C + O₂ → CO₂, one mole of carbon reacts with one mole of oxygen.
+Carbon consumed = 3 × 12 = 36 g under the stated assumption.
+
+QUICK UNDERSTANDING CHECK
+1. What is the common ore of aluminium? Answer: Bauxite.
+2. What is the formula of alumina? Answer: Al₂O₃.
+3. Where is aluminium formed in the electrolytic cell? Answer: At the carbon-lined cathode.
+4. Why are the carbon anodes replaced? Answer: They react with oxygen produced at the anode and gradually wear away.
+5. What does amphoteric mean? Answer: Able to react with both acids and strong bases.
+
+PRACTICE CONNECTION
+Identify the stage named in the question. Filtration and heating prepare alumina. Electrolysis produces the metal. Keep their products separate when working with masses or electrode equations.`
+  },
+  {
+    id: 'chemistry-tin',
+    title: 'Tin, Cassiterite and Tin Alloys',
+    body: `1. CASSITERITE AND ORE CONCENTRATION
+Tin is used to coat steel and to make alloys. The main tin ore is cassiterite, which contains tin(IV) oxide, SnO₂. In a mined mixture the useful mineral occurs alongside unwanted rock called gangue. Separating as much gangue as possible before chemical treatment is called concentration or dressing of the ore.
+
+Cassiterite is relatively dense. Gravity separation can enrich it when crushed grains are sorted by how they settle in water. Grain size also affects settling, so similar-sized grains give a better comparison. The concentrate still contains tin mainly as the oxide.
+
+See what changes during concentration and what changes during smelting.
+
+Example (i)
+Is a heavy fraction enriched in cassiterite a sample of metallic tin? Explain.
+Solution
+It is an enriched sample of the tin-containing mineral, chiefly SnO₂. Concentration has separated solid particles. It has not removed oxygen chemically from the oxide.
+
+Example (ii)
+A 200 kg ore sample contains 15% SnO₂. A 50 kg concentrate from it contains 54% SnO₂. Find the percentage of the original oxide recovered in the concentrate.
+Solution
+Oxide in ore = 200 × 0.15 = 30 kg. Oxide in concentrate = 50 × 0.54 = 27 kg.
+Recovery = oxide collected ÷ original oxide × 100% = 27 ÷ 30 × 100% = 90%. The concentrate grade is 54%, while the recovery of the original oxide is 90%.
+
+2. SMELTING AND REDUCTION
+During smelting a hot furnace converts the oxide to tin using a carbon-containing charge. One way to represent reduction by carbon monoxide in the furnace is SnO₂ + 2CO → Sn + 2CO₂. Tin is collected as molten metal. Suitable flux helps combine with some remaining impurities to form slag. The tin concentrate, the molten tin and the slag are three different materials.
+
+Example (iii)
+In SnO₂ + 2CO → Sn + 2CO₂, which substance is reduced and which is the reducing agent?
+Solution
+SnO₂ is reduced. Tin changes from +4 in SnO₂ to 0 in the metal. CO is the reducing agent. Its carbon changes from +2 in CO to +4 in CO₂.
+
+Example (iv)
+A furnace receives 0.75 mol SnO₂ and 1.20 mol CO. Under the simplified equation, find the maximum tin produced and the oxide remaining.
+Solution
+One mole of SnO₂ needs two moles of CO. The available CO can reduce 1.20 ÷ 2 = 0.60 mol SnO₂.
+CO limits the reaction. The tin formed is 0.60 mol. Oxide remaining = 0.75 − 0.60 = 0.15 mol.
+
+3. REFINING AND THE BEHAVIOUR OF TIN
+Crude tin may contain impurities carried through smelting. Tin melts at about 232 °C. Liquation uses its relatively low melting point to separate it from suitable higher-melting impurities: the molten tin can flow away from solid material. Other refining steps can be needed for impurities that stay dissolved in the liquid metal. Tin is silvery, malleable and fairly resistant to corrosion under ordinary conditions.
+
+Example (v)
+A crude metal sample contains tin and a solid impurity that melts at a much higher temperature. How can the different melting points help?
+Solution
+Heat the material to a temperature at which tin is liquid and the impurity remains solid. The molten tin can run off. This is a physical separation after the chemical reduction step.
+
+Example (vi)
+Two impurities are present. P remains as solid grains just above tin’s melting point, while Q dissolves completely in molten tin. Which is more likely to be removed by liquation alone?
+Solution
+P can be separated because it stays in the solid residue when liquid tin drains off. Q follows the liquid tin if it stays dissolved there. Its removal needs a different refining step.
+
+4. TINPLATE AND CORROSION
+Tinplate is steel coated with a thin layer of tin. The steel supplies strength. An unbroken tin coating acts as a barrier to moisture and oxygen. Iron is more reactive than tin. If a scratch exposes the steel and moisture allows the two metals to act as a cell, the exposed iron can corrode. Zinc behaves differently because it is more reactive than iron and can protect scratched steel sacrificially while zinc remains connected.
+
+Compare intact tinplate with scratched tinplate.
+
+Example (vii)
+Which metal gives an ordinary tinplate food can most of its mechanical strength?
+Solution
+Steel forms the bulk of the can and gives it strength. Tin is a thin protective coating.
+
+Example (viii)
+Two identical steel strips are coated, one with tin and one with zinc. Both are scratched through the coating and kept damp. Explain the expected difference near the scratches.
+Solution
+On tinplate, iron is more readily oxidised than tin, so the exposed iron can corrode. On zinc-coated steel, zinc is more readily oxidised than iron. As long as the connected zinc can protect the exposed region, zinc is consumed preferentially.
+
+5. TIN IN ALLOYS
+An alloy is a material containing a metal and one or more other elements. Bronze is traditionally copper mixed with tin. Tin changes the properties of the copper, giving many bronzes useful hardness and wear resistance. Traditional soft solder contains tin and lead. Many modern lead-free solders are mainly tin with metals such as silver and copper. Solder must melt readily enough to join parts without melting the parts themselves.
+
+Example (ix)
+A question asks for the main metals in traditional bronze. Which pair should you select?
+Solution
+Select copper and tin. Copper and zinc form the traditional alloy called brass.
+
+Example (x)
+A repair needs 120 g of lead-free solder containing 96.5% tin. Calculate the mass of tin. If all three components are metallic, explain why calling the material pure tin is still incorrect.
+Solution
+Tin mass = solder mass × tin mass fraction = 120 × 0.965 = 115.8 g. The remaining mass is 4.2 g. Other metals are mixed with the tin, so it is an alloy.
+
+6. TIN COMPOUNDS AND MASS BALANCE
+Tin commonly has oxidation states +2 and +4. SnCl₂ is tin(II) chloride and can act as a reducing agent when Sn²⁺ changes to Sn⁴⁺. Cassiterite contains Sn(IV). With Sn = 119 and O = 16, SnO₂ has a molar mass of 151 g/mol. Only 119 g of each 151 g of oxide is tin.
+
+Example (xi)
+What mass of tin can 302 g of pure SnO₂ give at complete conversion?
+Solution
+Amount of SnO₂ = 302 ÷ 151 = 2 mol. Each mole contains 1 mol tin, so theoretical tin mass = 2 × 119 = 238 g.
+
+Example (xii)
+In acid solution, each Fe³⁺ needs one electron to become Fe²⁺. What amount of Fe³⁺ can 0.075 mol Sn²⁺ reduce when it becomes Sn⁴⁺?
+Solution
+Sn²⁺ → Sn⁴⁺ + 2e⁻. Each mole of Sn²⁺ supplies two moles of electrons, so 0.075 mol supplies 0.150 mol electrons. This reduces 0.150 mol Fe³⁺.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A concentrate of mass 75.5 kg is 80.0% SnO₂. The furnace collects 85.0% of the tin available in the oxide. Find the collected mass of tin.
+Solution
+Oxide mass = 75.5 × 0.800 = 60.4 kg. Theoretical tin mass = 60.4 × 119 ÷ 151 = 47.6 kg.
+Collected tin mass = 47.6 × 0.850 = 40.46 kg, about 40.5 kg.
+
+Example (xiv)
+A foundry melts 400 g of bronze containing 10.0% tin. It adds pure copper without losing tin. How much copper must it add to make the tin content 8.0% by mass?
+Solution
+Tin mass = 400 × 0.100 = 40.0 g. The final alloy must contain 40.0 g tin as 0.080 of its mass.
+Final mass = tin mass ÷ desired fraction = 40.0 ÷ 0.080 = 500 g.
+Copper added = 500 − 400 = 100 g.
+
+QUICK UNDERSTANDING CHECK
+1. What is the formula of the main compound in cassiterite? Answer: SnO₂.
+2. What furnace gas can reduce tin(IV) oxide to tin? Answer: Carbon monoxide.
+3. What property is used during liquation of crude tin? Answer: The relatively low melting point of tin compared with suitable impurities.
+4. Which metals make traditional bronze? Answer: Copper and tin.
+5. What does an intact tin coating do for steel? Answer: It forms a barrier that limits contact with oxygen and moisture.
+
+PRACTICE CONNECTION
+Keep ore grade, percentage recovery, and metal yield separate. In corrosion questions check whether the coating is intact and compare the reactivity of the exposed metals.`
+  },
+  {
+    id: 'chemistry-transition-metals',
+    title: 'First Transition Series, Complexes and Catalysis',
+    body: `1. THE d BLOCK AND TRANSITION ELEMENTS
+Iron and copper sit in the middle of Period 4. The first d-block row runs from scandium, Sc, to zinc, Zn. The 3d subshell is filled across this region. A transition element has an incomplete d subshell in its atom or can form a cation with an incomplete d subshell. An incomplete d subshell in this context has between one and nine electrons.
+
+This definition explains why copper qualifies even though its neutral atom has a full 3d subshell. A common copper ion has 3d⁹. Zinc as an atom and as Zn²⁺ has 3d¹⁰, so zinc is a d-block element commonly excluded from the transition elements under this definition.
+
+Compare the d-electron counts before and after ion formation.
+
+Example (i)
+Zn has [Ar] 3d¹⁰ 4s² and Zn²⁺ has [Ar] 3d¹⁰. Does zinc satisfy the transition-element definition?
+Solution
+Its atom and usual cation have full 3d subshells. Zinc lies in the d block, but it does not meet the stated definition.
+
+Example (ii)
+Cu is [Ar] 3d¹⁰ 4s¹. Explain why using the configuration of the atom alone gives the wrong verdict for copper.
+Solution
+Cu first loses the 4s electron and a second electron leaves 3d when Cu²⁺ forms. Cu²⁺ has [Ar] 3d⁹. This incomplete 3d subshell satisfies the cation part of the definition.
+
+2. ELECTRON CONFIGURATION AND OXIDATION STATES
+When constructing common first-row transition-metal cations from the atom, remove the 4s electrons before removing 3d electrons. The energies of the outer 4s and 3d electrons are close enough that different numbers of electrons may be involved in reaction. Iron commonly occurs at +2 and +3. Manganese can occur at several oxidation states, including +7 in MnO₄⁻.
+
+Example (iii)
+Fe is [Ar] 3d⁶ 4s². Write the configurations of Fe²⁺ and Fe³⁺.
+Solution
+Remove both 4s electrons first to give Fe²⁺ as [Ar] 3d⁶. Remove one more electron from 3d to give Fe³⁺ as [Ar] 3d⁵.
+
+Example (iv)
+Calculate the oxidation states of Mn in MnO₂ and MnO₄⁻. How many electrons would one Mn atom gain formally in going from the second state to the first?
+Solution
+For MnO₂, x + 2(−2) = 0, so x = +4. For MnO₄⁻, x + 4(−2) = −1, so x = +7.
+The oxidation state falls from +7 to +4, a formal gain of three electrons per Mn.
+
+3. COLOUR AND MAGNETIC BEHAVIOUR
+Ligands around a metal ion can change the energies of its d orbitals. In many ions with incomplete d subshells, light of some wavelengths supplies energy to move an electron between these levels. The light left over contributes to the colour observed. The metal, oxidation state, and ligands can all affect the colour. Some strongly coloured compounds, such as permanganate, owe their colour chiefly to charge transfer instead.
+
+An ion with one or more unpaired electrons is paramagnetic and attracted to a magnetic field. An ion with all electrons paired is diamagnetic. A d-electron count helps, but arrangements for some complexes depend on the ligands.
+
+Example (v)
+Many aqueous copper(II) compounds look blue, whereas zinc(II) salts are commonly colourless if their counter-ions are colourless. How does the d count help explain this?
+Solution
+Cu²⁺ is 3d⁹ and has a vacancy in its d subshell, allowing electronic transitions between split d levels. Zn²⁺ is 3d¹⁰. Its filled d subshell does not give a similar d-to-d transition.
+
+Example (vi)
+A Cu²⁺ compound changes from pale blue to deep blue after adding excess ammonia. Must copper have been oxidised? Explain.
+Solution
+The copper can remain at +2. Ammonia replaces water ligands and changes the spacing of the d energy levels. The complex can absorb a different range of light without an electron being removed from copper.
+
+4. COMPLEX IONS AND COORDINATION NUMBER
+A ligand is an ion or molecule that donates a lone pair to a metal centre. A complex contains the metal centre and its attached ligands. The coordination number counts the donor atoms bonded directly to the metal. A one-donor ligand contributes one. A ligand that attaches through two donor atoms contributes two.
+
+Count donor atoms around the central metal ion.
+
+Example (vii)
+Give the central ion, ligand and coordination number in [Cu(H₂O)₆]²⁺.
+Solution
+The centre is Cu²⁺. Each water ligand attaches through one oxygen atom. There are six directly attached donor atoms, giving coordination number 6.
+
+Example (viii)
+In [Fe(C₂O₄)₃]³⁻, each oxalate ligand has charge −2 and binds through two oxygen atoms. Find the iron oxidation state and coordination number.
+Solution
+Let iron have oxidation state x. Charge balance gives x + 3(−2) = −3, so x = +3.
+There are three oxalate ligands, and each contributes two donor atoms. Coordination number = 3 × 2 = 6.
+
+5. NAMING SIMPLE COMPLEXES
+Say the ligands before the central metal. Count ligands with prefixes such as di-, tetra- and hexa-. Water is aqua and ammonia is ammine, with two m letters. Cyanido is the systematic ligand name for CN⁻, with cyano often found in older school questions. Indicate the metal oxidation state in Roman numerals. If the whole complex is negative, the metal name ends in -ate. For iron that name is ferrate. Charge balance determines the Roman numeral.
+
+Example (ix)
+Name [Cu(NH₃)₄]²⁺ in the simplified formula given.
+Solution
+NH₃ is a neutral ammine ligand. Four of them give tetraammine. The charge +2 belongs to copper, giving tetraamminecopper(II) ion.
+
+Example (x)
+An exam gives [Fe(CN)₆]⁴⁻. Name the complex and explain why the Roman numeral is not IV.
+Solution
+Each CN⁻ contributes −1. The total is x − 6 = −4, giving iron at +2. The whole complex is an anion, so use ferrate. Its systematic name is hexacyanidoferrate(II) ion, also called hexacyanoferrate(II). The superscript 4− is the overall charge.
+
+6. TRANSITION METALS AS CATALYSTS
+A catalyst provides a faster reaction pathway and is regenerated in the overall reaction. Some metals provide a surface that holds reacting particles close together and weakens certain bonds. Some transition-metal compounds use changes in oxidation state during intermediate steps. Examples include iron in the Haber process, nickel in hydrogenation and V₂O₅ in the Contact process.
+
+Example (xi)
+Why can a finely divided iron catalyst work more effectively than one solid lump of the same mass?
+Solution
+Small particles expose more surface area. More sites are available for reacting particles to attach and react.
+
+Example (xii)
+A metal ion takes an electron from one reactant and later passes it to another. Its final oxidation state equals its initial state. How can that sequence explain catalysis?
+Solution
+The first step reduces the metal ion and the later step oxidises it back. The metal ion provides intermediate steps for electron transfer. Its restoration lets it repeat the sequence.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A complex [Co(NH₃)₅Cl]Cl₂ gives two moles of AgCl per mole of complex salt in a rapid test that precipitates only free chloride. Find the cobalt oxidation state and the coordination number, and explain why the third chloride does not count in the test.
+Solution
+Two Cl⁻ ions are outside the brackets, so the complex has charge +2. Inside the brackets there are five neutral ammines and one chlorido ligand of charge −1. Charge balance gives x − 1 = +2, so Co is +3.
+Six donor atoms bind to Co, so the coordination number is 6. The inside chloride is bound to cobalt and is excluded by the stated test conditions.
+
+Example (xiv)
+An octahedral iron ion has a d⁶ configuration. In one complex its d electrons are all paired. In a second complex four d electrons are unpaired. Using Fe = [Ar] 3d⁶ 4s², give the oxidation state and compare the magnetic behaviour.
+Solution
+Iron loses the two 4s electrons to give the d⁶ ion Fe²⁺. Both complexes contain iron at +2.
+The first complex is diamagnetic because all electrons are paired. The second is paramagnetic because it has unpaired electrons. Different ligands can change the preferred arrangement without changing d count.
+
+QUICK UNDERSTANDING CHECK
+1. Which subshell fills across the first d-block row? Answer: 3d.
+2. What is the 3d electron count of Fe³⁺? Answer: Five, written 3d⁵.
+3. What does a ligand donate when forming a coordinate bond? Answer: A lone pair of electrons.
+4. What does coordination number count? Answer: Donor atoms directly bonded to the central atom or ion.
+5. Which transition metal is used as the Haber process catalyst? Answer: Iron.
+
+PRACTICE CONNECTION
+For complex-ion questions work out the charge balance first. Keep the metal oxidation state, charge of the whole complex and number of attached donor atoms as three separate quantities.`
+  },
+  {
+    id: 'chemistry-iron',
+    title: 'Iron, the Blast Furnace, Steel and Corrosion',
+    body: `1. IRON ORES AND PREPARING THE CHARGE
+Iron is often obtained from oxide ores such as haematite, Fe₂O₃, and magnetite, Fe₃O₄. An iron sulfide such as iron pyrites, FeS₂, illustrates a different starting composition. In textbook treatment, roasting a sulfide ore in air turns much of the sulfide into oxide before reduction. For pyrite the idealised equation is 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂. The sulfur dioxide must be managed in industrial operations. Most blast-furnace iron comes from oxide-bearing feed.
+
+A blast furnace is charged with iron-bearing material, coke and limestone. Hot air enters low down. Gases rise against the descending solids, transferring heat and reacting along the way.
+
+Use the furnace sketch to follow the charge, gas, slag and iron.
+
+Example (i)
+Which ore here already contains Fe₂O₃, and how would a sulfide starting material be prepared for oxide reduction?
+Solution
+Haematite is Fe₂O₃. Roast a sulfide ore in air to form an oxide before reduction. Sulfur in the ore is released mainly as sulfur dioxide in the idealised roasting equation.
+
+Example (ii)
+From 0.50 mol FeS₂, calculate the theoretical amounts of Fe₂O₃ and SO₂ formed in the stated roasting equation.
+Solution
+Amount of Fe₂O₃ = 0.50 × 2 ÷ 4 = 0.25 mol. Amount of SO₂ = 0.50 × 8 ÷ 4 = 1.00 mol. The same starting amount gives different product amounts because the coefficients differ.
+
+2. COKE, HOT AIR AND REDUCTION
+Coke is carbon-rich. Near the hot air inlet, carbon burns: C + O₂ → CO₂. In hotter regions with more coke, CO₂ + C → 2CO. Carbon monoxide rises and removes oxygen from the iron oxides. A net equation is Fe₂O₃ + 3CO → 2Fe + 3CO₂. The industrial reduction passes through other iron oxides on the way. Hot metal melts in the lower furnace.
+
+Example (iii)
+State one role of coke connected with temperature and one connected with redox.
+Solution
+Burning coke supplies heat. Coke also helps make CO, the gas that reduces much of the iron oxide.
+
+Example (iv)
+A charge contains 3.00 mol Fe₂O₃. Only 7.50 mol CO is available for the net reduction equation. Calculate maximum iron and the Fe₂O₃ left.
+Solution
+The gas can reduce 7.50 ÷ 3 = 2.50 mol Fe₂O₃, so CO limits the reaction.
+Iron produced = 2.50 × 2 = 5.00 mol. Oxide left = 3.00 − 2.50 = 0.50 mol.
+
+3. LIMESTONE, FLUX AND SLAG
+Limestone supplies calcium carbonate. Heat decomposes it: CaCO₃ → CaO + CO₂. Calcium oxide is a basic oxide. It reacts with acidic impurities such as silica: CaO + SiO₂ → CaSiO₃. This equation represents one main component of slag. A flux is a material added to help turn impurities into a separable molten slag. Slag is less dense than molten iron, so it collects above the iron and is tapped separately.
+
+Example (v)
+Identify the impurity and the product in CaO + SiO₂ → CaSiO₃.
+Solution
+SiO₂ is the acidic impurity. Calcium oxide combines with it to form calcium silicate, a slag component.
+
+Example (vi)
+A charge contains 12.0 kg SiO₂ and 15.0 kg pure CaCO₃. Can this limestone remove all the silica in the simplified two-step scheme? Use SiO₂ = 60 g/mol and CaCO₃ = 100 g/mol.
+Solution
+One mole of CaCO₃ gives one mole of CaO, which reacts with one mole of SiO₂. This means 100 mass units of CaCO₃ remove 60 of SiO₂.
+The available 15.0 kg CaCO₃ removes 15.0 × 60 ÷ 100 = 9.0 kg SiO₂. This leaves 3.0 kg silica under the assumptions.
+
+4. PIG IRON, CAST IRON, WROUGHT IRON AND STEEL
+Pig iron is the high-carbon crude iron from the blast furnace. Cast iron is a relatively high-carbon iron alloy that can be poured into moulds. It is hard and strong under compression, but can be brittle. Wrought iron has very little carbon and is readily shaped. Mild steel has a low, controlled carbon content and is used in panels and structural work. Higher-carbon steels can be made harder where wear resistance matters. Other elements can be added for special properties. Stainless steels contain chromium, which helps form a protective film.
+
+Match each iron-based material to the property the job needs.
+
+Example (vii)
+Why can cast iron suit a heavy moulded base but be a poor choice for a thin part subjected to repeated knocks?
+Solution
+Cast iron can be moulded and can carry compressive loads. Its brittleness makes a thin piece more likely to crack under impact. A tougher steel grade is usually more suitable for that duty.
+
+Example (viii)
+Two components need different steels. One must be pressed into a curved vehicle panel. The other is a cutting edge that must retain its shape. Explain the properties sought.
+Solution
+A pressing needs a ductile grade such as mild steel, which can be shaped without cracking. A cutting edge needs greater hardness and wear resistance, which a suitable higher-carbon steel and heat treatment can give.
+
+5. MAKING STEEL AND CONTROLLING COMPOSITION
+In basic oxygen steelmaking, oxygen reacts with excess carbon and other unwanted elements in molten iron. Much of the carbon leaves as gases. Basic flux helps transfer suitable oxidised impurities into slag. The final composition is adjusted to the intended grade. Controlled composition allows manufacturers to choose a combination of strength, ductility, hardness or corrosion resistance.
+
+Example (ix)
+Why is the blast-furnace product refined before making a mild-steel sheet?
+Solution
+It contains much more carbon and more impurities than the intended sheet steel. Refining lowers the carbon content and controls impurities so the sheet can be shaped more easily.
+
+Example (x)
+A simplified refining model starts with 100 kg of iron alloy containing 4.0 kg carbon and removes only carbon. If 3.6 kg carbon is removed, find the final carbon percentage.
+Solution
+Carbon left = 4.0 − 3.6 = 0.4 kg. Final alloy mass = 100 − 3.6 = 96.4 kg.
+Carbon percentage = 0.4 ÷ 96.4 × 100% = about 0.41%. Use the remaining alloy mass for the denominator.
+
+6. RUSTING AND PROTECTION
+Rusting requires water and oxygen. The reddish-brown product is commonly represented as hydrated iron(III) oxide. Salt water can increase corrosion by helping charge move through the moisture. Paint and oil work mainly as barriers. Galvanising coats iron with zinc, which also gives sacrificial protection when water conducts charge and the zinc is electrically connected. Sacrificial protection can also use a suitable connected block of a more reactive metal.
+
+Example (xi)
+One clean iron nail is kept in dry air. Another is kept partly in ordinary water with access to air. Which rusts more readily, and why?
+Solution
+The partly immersed nail has both water and oxygen available. The dry nail has oxygen but lacks water, so it rusts much less under the stated conditions.
+
+Example (xii)
+Painted steel and galvanised steel are scratched to the metal. What protection remains near each scratch in damp conditions?
+Solution
+Paint still protects covered regions, but it supplies no sacrificial action at the exposed steel. In galvanised steel the connected zinc can oxidise preferentially and protect nearby exposed iron while enough zinc remains.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 400 kg furnace feed contains 75.0% Fe₂O₃. Reduction and collection deliver 90.0% of the theoretically available iron. Calculate the mass obtained using Fe₂O₃ = 160 g/mol and Fe = 56 g/mol.
+Solution
+Fe₂O₃ in the feed = 400 × 0.750 = 300 kg.
+One mole of Fe₂O₃ gives two moles of iron. Theoretical iron = 300 × (2 × 56) ÷ 160 = 210 kg.
+Collected iron = 210 × 0.900 = 189 kg.
+
+Example (xiv)
+A furnace receives 24.0 kg SiO₂ and adds limestone that is 80.0% CaCO₃ by mass. Find the minimum limestone mass required in the simplified slag model. How much CO₂ would its carbonate produce on decomposition alone? Use SiO₂ = 60, CaCO₃ = 100 and CO₂ = 44 g/mol.
+Solution
+One mole of SiO₂ needs one mole of CaO, supplied by one mole of CaCO₃. Pure CaCO₃ needed = 24.0 × 100 ÷ 60 = 40.0 kg.
+Limestone needed = 40.0 ÷ 0.800 = 50.0 kg. Only the carbonate portion releases CO₂ in this calculation.
+CO₂ from decomposition = 40.0 × 44 ÷ 100 = 17.6 kg.
+
+QUICK UNDERSTANDING CHECK
+1. What iron oxide is the main compound in haematite? Answer: Fe₂O₃.
+2. Which gas reduces much of the iron oxide in the blast furnace? Answer: Carbon monoxide.
+3. Which compound from heated limestone reacts with silica? Answer: Calcium oxide, CaO.
+4. Why does molten slag collect above the iron? Answer: Slag is less dense than molten iron.
+5. What two substances are needed for rusting in the ordinary test? Answer: Water and oxygen.
+
+PRACTICE CONNECTION
+Track the jobs of coke, air and limestone separately. When a question describes an iron product, use its carbon content, shaping method or required properties to tell pig iron, cast iron and steel apart.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 225) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const stages = (steps, showArrows = true) => steps.map(([title, line1, line2], index) => {
+    const x = 10 + 160 * index;
+    return `<rect x="${x}" y="30" width="140" height="107" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+      <g text-anchor="middle"><text x="${x+70}" y="63" font-weight="700">${title}</text>
+      <text x="${x+70}" y="90">${line1}</text><text x="${x+70}" y="113">${line2}</text></g>
+      ${showArrows && index < steps.length - 1 ? `<path d="M${x+142} 82h15l-5-5m5 5-5 5" fill="none" stroke="#315d80" stroke-width="2"/>` : ''}`;
+  }).join('');
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-aluminium': [
+      diagram('Follow the aluminium-bearing material from bauxite to the electrolysis cell.',
+        'Bauxite is digested and filtered. Aluminium hydroxide is precipitated and heated. The alumina feeds the electrolysis cell.',
+        'Purification delivers alumina. Electrolysis extracts aluminium from it.',
+        stages([['Bauxite', 'Dissolve and', 'filter'], ['Al(OH)₃', 'Precipitate', 'and heat'], ['Al₂O₃', 'Feed to the', 'electrolysis cell']]), 155),
+      diagram('Trace the current paths and the liquid aluminium in the cell.',
+        'Positive carbon anodes project into the cryolite bath. Liquid aluminium collects on the negative carbon lining.',
+        'The carbon lining is the cathode. Molten aluminium collects below the cryolite bath.',
+        `<path d="M50 79v125h380V79" fill="#687a89" stroke="#253f52" stroke-width="3"/>
+        <rect x="66" y="93" width="348" height="87" fill="#e9f3fa"/>
+        <rect x="66" y="164" width="348" height="24" fill="#b8d5aa"/>
+        <g fill="#526472" stroke="#253f52"><rect x="125" y="48" width="32" height="78"/><rect x="223" y="48" width="32" height="78"/><rect x="321" y="48" width="32" height="78"/></g>
+        <path d="M141 48V30h196v18M239 30v18" fill="none" stroke="#315d80" stroke-width="2"/>
+        <g text-anchor="middle"><text x="239" y="20" font-weight="700">+ Carbon anodes</text>
+        <text x="239" y="151">Alumina in molten cryolite</text><text x="239" y="182">Molten aluminium</text>
+        <text x="239" y="222" font-weight="700">− Carbon lining (cathode)</text></g>`, 235),
+    ],
+    'chemistry-tin': [
+      diagram('See what changes during concentration and what changes during smelting.',
+        'Ore containing SnO₂ is concentrated. Chemical reduction in the furnace produces molten tin.',
+        'Concentration enriches the oxide. Reduction changes the oxide into metal.',
+        stages([['Mined ore', 'SnO₂ mixed', 'with rock'], ['Concentrate', 'Higher share', 'of SnO₂'], ['Smelted tin', 'Molten metal', 'and slag']]), 155),
+      diagram('Compare intact tinplate with scratched tinplate.',
+        'An unbroken tin layer covers the steel. A break in the second tin layer exposes the steel to water and oxygen.',
+        'The steel is exposed at the scratch. Where tin remains intact it still acts as a barrier.',
+        `<g text-anchor="middle" font-weight="700"><text x="118" y="27">Intact coating</text><text x="362" y="27">Scratched coating</text></g>
+        <g fill="#d5e5f1" stroke="#a0b6cb"><rect x="22" y="91" width="192" height="57"/><rect x="266" y="91" width="192" height="57"/></g>
+        <g fill="#7b9bb1"><rect x="22" y="74" width="192" height="17"/><rect x="266" y="74" width="78" height="17"/><rect x="380" y="74" width="78" height="17"/></g>
+        <path d="M362 55v31l-5-6m5 6 5-6" fill="none" stroke="#974e2f" stroke-width="2"/>
+        <g text-anchor="middle"><text x="362" y="51">Water and oxygen</text><text x="118" y="126">Steel</text><text x="362" y="126">Steel</text><text x="118" y="173">Tin barrier</text><text x="362" y="173">Exposed iron at break</text></g>`, 190),
+    ],
+    'chemistry-transition-metals': [
+      diagram('Compare the d-electron counts before and after ion formation.',
+        'Copper changes from 3d¹⁰ in its atom to 3d⁹ in Cu²⁺. Zinc retains 3d¹⁰ as an atom and as Zn²⁺.',
+        'Cu²⁺ has an incomplete 3d subshell. Zn²⁺ has a full 3d subshell.',
+        `<rect x="20" y="49" width="440" height="105" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+        <g text-anchor="middle"><text x="130" y="33" font-weight="700">Neutral atom</text><text x="350" y="33" font-weight="700">2+ ion</text>
+        <text x="130" y="84">Cu: 3d¹⁰ 4s¹</text><text x="350" y="84">Cu²⁺: 3d⁹</text>
+        <text x="130" y="130">Zn: 3d¹⁰ 4s²</text><text x="350" y="130">Zn²⁺: 3d¹⁰</text></g>
+        <path d="M204 78h70l-6-5m6 5-6 5M204 124h70l-6-5m6 5-6 5" fill="none" stroke="#315d80" stroke-width="2"/>`, 170),
+      diagram('Count donor atoms around the central metal ion.',
+        'Six water ligands each attach through one oxygen to the central copper ion.',
+        'Each water contributes one donor atom. The coordination number is six.',
+        `<g stroke="#54778f" stroke-width="2"><path d="M240 108V39m0 69v69m0-69L139 63m101 45 101-45m-101 45-101 45m101-45 101 45"/></g>
+        <circle cx="240" cy="108" r="30" fill="#d4e6f6" stroke="#86a9c1"/>
+        <g fill="#edf7f2" stroke="#9dbfae"><circle cx="240" cy="26" r="23"/><circle cx="240" cy="191" r="23"/><circle cx="121" cy="55" r="23"/><circle cx="359" cy="55" r="23"/><circle cx="121" cy="161" r="23"/><circle cx="359" cy="161" r="23"/></g>
+        <g text-anchor="middle"><text x="240" y="114" font-weight="700">Cu²⁺</text><text x="240" y="31">H₂O</text><text x="240" y="196">H₂O</text>
+        <text x="121" y="60">H₂O</text><text x="359" y="60">H₂O</text><text x="121" y="166">H₂O</text><text x="359" y="166">H₂O</text></g>`),
+    ],
+    'chemistry-iron': [
+      diagram('Use the furnace sketch to follow the charge, gas, slag and iron.',
+        'Iron ore, coke and limestone enter at the top. Hot air enters near the bottom and gases rise. Slag is tapped above molten iron.',
+        'The charge descends as gases rise. The slag outlet is above the iron outlet.',
+        `<path d="M192 49h96v28l30 93-24 48v31H186v-31l-24-48 30-93z" fill="#edf5fb" stroke="#56768d" stroke-width="2"/>
+        <path d="M181 212h118l-5 10H186z" fill="#e8bd87"/><path d="M187 223h106v23H187z" fill="#a75940"/>
+        <path d="M192 28v29l-5-7m5 7 5-7M264 174V62l-5 7m5-7 5 7M222 87v92l-5-7m5 7 5-7M91 187h98l-7-5m7 5-7 5M292 217h65l-7-5m7 5-7 5M195 237H113l7-5m-7 5 7 5" fill="none" stroke="#315d80" stroke-width="2"/>
+        <text x="240" y="21" text-anchor="middle" font-weight="700">Ore, coke and limestone in</text>
+        <text x="281" y="111">Gas rises</text><text x="210" y="116" text-anchor="end">Charge descends</text>
+        <text x="14" y="191">Hot air in</text><text x="367" y="223">Slag out</text><text x="14" y="242">Iron out</text>`, 262),
+      diagram('Match each iron-based material to the property the job needs.',
+        'Cast iron suits moulded parts, wrought iron can be shaped, and steel grades offer a range of controlled properties.',
+        'Use the required property to choose a material. Steel grades vary in their composition and uses.',
+        stages([['Cast iron', 'Cast in moulds', 'Can be brittle'], ['Wrought iron', 'Very low carbon', 'Easy to shape'], ['Steel', 'Controlled grade', 'Many uses']], false), 155),
+    ],
+  });
+}

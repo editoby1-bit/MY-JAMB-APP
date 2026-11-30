@@ -2,7 +2,7 @@
 
 A static UTME study app with timed practice, question explanations, Key Points, and offline subject packages.
 
-**Continuing development?** Start with the [project handoff](docs/PROJECT_HANDOFF.md), then read [content loading and offline use](CONTENT-LOADING.md) if the work touches the live app's study content.
+**Continuing development?** Start with the [project handoff](docs/PROJECT_HANDOFF.md). Use the [question content workflow](docs/QUESTION_CONTENT_WORKFLOW.md) for paper imports, tags and Key Points mapping, and [content loading and offline use](CONTENT-LOADING.md) for subject packaging and caching.
 
 - [Student app](https://editoby1-bit.github.io/MY-JAMB-APP/)
 - [Key Points comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html)
