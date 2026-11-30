@@ -4415,3 +4415,522 @@ Circle the carbon that carries –OH before classifying the alcohol. For product
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-alkanals-alkanones',
+    title: 'Alkanals, Alkanones and Carbonyl Tests',
+    body: `1. FINDING THE CARBONYL GROUP
+Ethanal and propanone both have an oxygen atom joined to carbon by a double bond. This C=O unit is called a carbonyl group. In an aldehyde the carbonyl carbon is bonded to at least one H, giving the –CHO group. In a ketone it is bonded to two other carbons. The saturated open-chain members of these families are called alkanals and alkanones. Methanal, HCHO, is the smallest alkanal. Propanone, CH₃COCH₃, is the smallest alkanone.
+
+Compare the groups attached to the two carbonyl carbons.
+
+Example (i)
+Classify CH₃CH₂CHO and CH₃COCH₃.
+Solution
+In CH₃CH₂CHO the carbonyl is at the end of the chain and its carbon bears hydrogen. This is an alkanal. In CH₃COCH₃ the carbonyl carbon is between two methyl groups. This is an alkanone.
+
+Example (ii)
+A learner places a ketone carbonyl in a chain of only two carbons. Explain why a third carbon is required.
+Solution
+A ketone carbonyl carbon must touch a carbon on each side. Counting the carbonyl carbon plus both neighbours gives at least three carbons. With only two carbons, the terminal carbonyl with an attached H belongs to the aldehyde family.
+
+2. NAMING AND STRUCTURAL ISOMERISM
+For an alkanal, count the carbon of –CHO as carbon 1. Use the ending -al. For an alkanone, choose a chain containing C=O and give the carbonyl the lowest position, using the ending -one. Saturated open-chain alkanals and alkanones with one carbonyl have general formula CₙH₂ₙO. When two molecules share a formula but have different functional groups, they are functional-group isomers.
+
+Example (iii)
+Name CH₃CH₂CH₂CHO and CH₃COCH₂CH₃.
+Solution
+The first chain has four carbons including –CHO, giving butanal. The second has four carbons with the carbonyl at position 2, giving butan-2-one. Both have formula C₄H₈O.
+
+Example (iv)
+List the saturated open-chain alkanals and alkanones with formula C₄H₈O. Count branched structures.
+Solution
+The aldehyde carbon needs three other carbons in the attached group. A straight propyl group gives butanal, and a branched group gives 2-methylpropanal. For a ketone, distribute the three carbons between its two sides. The only split is one and two, which gives butan-2-one. There are three structures.
+
+3. MAKING CARBONYL COMPOUNDS FROM ALCOHOLS
+Controlled oxidation of a primary alcohol can stop at an aldehyde. Stronger or prolonged oxidation can produce a carboxylic acid. Oxidation of a secondary alcohol gives a ketone. The carbon carrying –OH becomes the carbonyl carbon. The symbol [O] is a shorthand for oxygen supplied by the oxidising agent, not a formula for the reagent itself.
+
+Example (v)
+What carbonyl compound forms by oxidising propan-2-ol?
+Solution
+CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O. The hydroxyl-bearing carbon is in the middle, so the carbonyl product is the ketone propanone.
+
+Example (vi)
+Two four-carbon alcohols are oxidised. One gives a terminal –CHO group and has an unbranched chain. The other gives butan-2-one. Give the original structures and predict what further ordinary oxidation does to the first product.
+Solution
+The first alcohol is butan-1-ol, CH₃CH₂CH₂CH₂OH. Its first product, butanal, can oxidise further to butanoic acid. The second is butan-2-ol, CH₃CH(OH)CH₂CH₃. Its middle carbon becomes C=O.
+
+4. TESTS THAT DISTINGUISH ALDEHYDES AND KETONES
+Tollens' reagent contains silver(I). A typical alkanal reduces silver(I) to metallic silver, producing a silver mirror or a dark silver deposit. With Fehling's solution, ordinary alkanals reduce blue copper(II) ions to brick-red copper(I) oxide, Cu₂O, on warming in the school test. The alkanal is oxidised in each comparison. Typical simple alkanones such as propanone give neither positive result under these test conditions. Apply these rules within the given set of possible compounds.
+
+Follow the observations for ethanal and propanone.
+
+Example (vii)
+Which of ethanal and propanone gives a silver mirror?
+Solution
+Ethanal gives the mirror because it is an aldehyde and reduces silver(I) ions. Propanone is a simple ketone and gives no silver mirror in the usual test.
+
+Example (viii)
+Two unknowns, each known to be either propanal or propanone, give different results with warmed Fehling's solution. X forms a red solid and Y remains blue. Identify each and state what was reduced.
+Solution
+X is propanal and Y is propanone. The red solid is Cu₂O. Copper changes from +2 to +1, so copper(II) was reduced while the aldehyde was oxidised.
+
+5. REDUCING THE CARBONYL BACK TO AN ALCOHOL
+Reduction of an aldehyde gives a primary alcohol. Reduction of a ketone gives a secondary alcohol. The carbonyl gains hydrogen and becomes a C–OH linkage. In simple equations, adding one molecule of H₂ per carbonyl group accounts for the two new H atoms. Under suitable reaction conditions the carbon skeleton stays the same.
+
+Example (ix)
+Predict the product when butan-2-one is reduced to an alcohol.
+Solution
+Change the C=O at position 2 to CH(OH). The product is CH₃CH(OH)CH₂CH₃, butan-2-ol, a secondary alcohol.
+
+Example (x)
+A mixture contains 0.30 mol propanal and 0.20 mol propanone. Find the theoretical amount of H₂ required for complete carbonyl reduction and the amounts of the alcohols produced.
+Solution
+Each molecule has one carbonyl and needs one H₂. The total hydrogen required is 0.30 + 0.20 = 0.50 mol. Propanal gives 0.30 mol propan-1-ol. Propanone gives 0.20 mol propan-2-ol.
+
+6. USING FORMULA AND TEST EVIDENCE TOGETHER
+Small alkanals and alkanones are polar because oxygen attracts the bonding electrons in C=O. They can accept hydrogen bonds from water. They have no hydroxyl H to donate to neighbouring carbonyl molecules. Propanone is a useful solvent and methanal is used in making resins. A molecular formula narrows the possibilities. A reaction observation can then distinguish structures that have that same formula.
+
+Example (xi)
+Calculate the molar mass of C₃H₆O. Can this mass distinguish propanal from propanone? Use C = 12, H = 1 and O = 16.
+Solution
+Molar mass = 3 × 12 + 6 × 1 + 16 = 58 g/mol. The two isomers have the same formula, so they have the same molar mass.
+
+Example (xii)
+Within the saturated open-chain alkanals and alkanones, an unknown of molar mass 72 g/mol gives a silver mirror. Deduce its molecular formula. Does the mirror establish that its chain is straight?
+Solution
+The mass of CₙH₂ₙO is 12n + 2n + 16 = 14n + 16. Setting this to 72 gives n = 4, so the formula is C₄H₈O. Both butanal and 2-methylpropanal give a positive aldehyde result. The test cannot determine branching.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A C₃H₈O alcohol is oxidised to a carbonyl product at a 75.0% molar yield. The product gives no silver mirror. From 12.0 g of the alcohol, find the product and its mass. Use C₃H₈O = 60 g/mol and C₃H₆O = 58 g/mol.
+Solution
+The product is propanone, so the starting alcohol is propan-2-ol. Alcohol amount = 12.0 ÷ 60 = 0.200 mol. The reaction is 1:1, giving 0.200 × 0.750 = 0.150 mol propanone. Mass = 0.150 × 58 = 8.70 g.
+
+Example (xiv)
+A bottle contains one saturated open-chain C₄H₈O carbonyl compound. It gives a silver mirror. After oxidation to an acid, the product is known to have a methyl branch. Identify the carbonyl compound and acid.
+Solution
+The silver result identifies an aldehyde. The four-carbon aldehydes are butanal and 2-methylpropanal. Oxidation changes –CHO to –COOH while retaining the carbon skeleton. The methyl branch points to 2-methylpropanal, which gives 2-methylpropanoic acid.
+
+QUICK UNDERSTANDING CHECK
+1. What double bond is present in a carbonyl group? Answer: C=O.
+2. Where is the carbonyl in a ketone? Answer: Its carbon is attached to two other carbon atoms.
+3. What does ethanal form with Tollens' reagent? Answer: A silver mirror or deposit of metallic silver.
+4. What is the brick-red solid in the Fehling's test? Answer: Copper(I) oxide, Cu₂O.
+5. What alcohol class is obtained by reducing a simple ketone? Answer: A secondary alcohol.
+
+PRACTICE CONNECTION
+Locate the carbonyl carbon. Use the formula to narrow the choices, then use the reaction and its observation to choose a family or a specific structure.`
+  },
+  {
+    id: 'chemistry-alkanoic-acids',
+    title: 'Alkanoic Acids, Neutralisation and Esterification',
+    body: `1. THE CARBOXYL GROUP
+Vinegar contains dilute ethanoic acid. Its acidic group is –COOH, called carboxyl. The same carbon is double-bonded to one oxygen and single-bonded to an –OH group. When the group loses H⁺, the remaining ion is a carboxylate. Saturated open-chain monocarboxylic acids have one –COOH group and general formula CₙH₂ₙO₂. Count the carboxyl carbon as the first carbon in the name.
+
+Locate both oxygens in the carboxyl group.
+
+Example (i)
+Name CH₃CH₂COOH and give its molecular formula.
+Solution
+The carboxyl carbon is included in the parent chain, so there are three carbons. The name is propanoic acid. Counting all atoms gives C₃H₆O₂.
+
+Example (ii)
+The formula C₂H₄O₂ could fit an acid or an ester. Give one structure from each family and explain the distinction.
+Solution
+Ethanoic acid is CH₃COOH and has a carboxyl group. Methyl methanoate is HCOOCH₃ and has its single-bonded oxygen attached to a methyl group. They have the same atom counts and different connections.
+
+2. WEAK ACID BEHAVIOUR
+Ethanoic acid partly ionises in water: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. An acid is weak when its molecules only partly ionise in solution. Concentration measures how much acid is dissolved per unit volume. Weak acids still react with bases and carbonates. Small carboxylic acids mix well with water, while their solubility tends to decrease as their non-polar carbon chain grows.
+
+Example (iii)
+Write the carboxylate ion formed when methanoic acid loses a proton.
+Solution
+HCOOH loses the H⁺ of –COOH. The ion is HCOO⁻, called methanoate.
+
+Example (iv)
+Equal volumes of 0.10 mol/dm³ hydrochloric acid and 0.10 mol/dm³ ethanoic acid have different pH values. Which initially has the lower pH and which needs more NaOH to reach complete neutralisation?
+Solution
+Hydrochloric acid ionises much more fully, so it initially has more H₃O⁺ and a lower pH. Each acid supplies one acidic proton per molecule as base removes it. The two portions contain equal moles of acid and require equal moles of NaOH for complete neutralisation.
+
+3. NEUTRALISATION AND THE CARBONATE TEST
+A carboxylic acid reacts with a hydroxide to form a carboxylate salt and water. With sodium hydrogencarbonate it also forms carbon dioxide: CH₃COOH + NaHCO₃ → CH₃COONa + CO₂ + H₂O. With sodium carbonate, use two moles of a monocarboxylic acid per mole of carbonate. Bubbles in the hydrogencarbonate test help distinguish a carboxylic acid from an ordinary alkanol.
+
+Example (v)
+What are the products when ethanoic acid reacts with sodium hydroxide?
+Solution
+CH₃COOH + NaOH → CH₃COONa + H₂O. The products are sodium ethanoate and water.
+
+Example (vi)
+An excess of propanoic acid reacts with 0.15 mol sodium carbonate. Find the acid consumed and the volume of CO₂ at a molar gas volume of 24 dm³/mol.
+Solution
+Two acid molecules supply the two protons needed per carbonate ion. Acid consumed = 2 × 0.15 = 0.30 mol. Each carbonate gives one CO₂, so CO₂ amount is 0.15 mol. Volume = 0.15 × 24 = 3.6 dm³.
+
+4. MAKING AN ESTER
+An alkanoic acid and an alkanol can react to give an ester and water. The reaction is reversible and an acid catalyst speeds it up. In the names used at this level, the alcohol supplies the alkyl part and the acid supplies the alkanoate part. Ethanoic acid with ethanol gives ethyl ethanoate. Removing water or using an excess of one reactant can shift the equilibrium towards the products.
+
+Follow the acid part and alcohol part into the ester.
+
+Example (vii)
+Name the ester from propanoic acid and methanol.
+Solution
+Methanol supplies methyl. Propanoic acid supplies propanoate. The ester is methyl propanoate, CH₃CH₂COOCH₃.
+
+Example (viii)
+A mixture initially contains 0.20 mol ethanoic acid and 0.30 mol ethanol. It reaches equilibrium after forming 0.15 mol ethyl ethanoate. Find the amounts of both reactants remaining and the water formed by this reaction.
+Solution
+The equation uses one mole each of acid and alcohol per mole of ester and makes one mole of water. Acid remaining = 0.20 − 0.15 = 0.05 mol. Ethanol remaining = 0.30 − 0.15 = 0.15 mol. Water formed = 0.15 mol.
+
+5. ETHANEDIOIC ACID AND BENZOIC ACID
+Ethanedioic acid, also called oxalic acid, is HOOC–COOH. It is a dicarboxylic acid because it has two –COOH groups. One mole can react with two moles of hydroxide at complete neutralisation. Benzoic acid, also called benzenecarboxylic acid, is C₆H₅COOH. It contains an aromatic ring and one carboxyl group. The six carbons of the ring and the carboxyl carbon are counted separately in its molecular formula.
+
+Example (ix)
+Which requires more base per mole at complete neutralisation, ethanoic acid or ethanedioic acid?
+Solution
+Ethanedioic acid requires two moles of hydroxide per mole because it has two acidic carboxyl protons. Ethanoic acid requires one mole because it has one –COOH group.
+
+Example (x)
+A 25.0 cm³ sample of ethanedioic acid uses 20.0 cm³ of 0.100 mol/dm³ NaOH for complete neutralisation. Find the acid concentration.
+Solution
+Volume of NaOH = 0.0200 dm³. Amount of base = concentration × volume = 0.100 × 0.0200 = 0.00200 mol.
+Acid amount = 0.00200 ÷ 2 = 0.00100 mol. Sample volume = 0.0250 dm³. Acid concentration = 0.00100 ÷ 0.0250 = 0.0400 mol/dm³.
+
+6. PREPARATION, PROPERTIES AND SOURCE CLUES
+A primary alcohol can be oxidised through its aldehyde to a carboxylic acid. In this simple route the carbon count stays the same. Hydrogen bonding helps explain why ethanoic acid has a higher boiling point than many substances of similar molar mass. Benzoic acid and some benzoates are used as preservatives. The acid, its salt and its ester have different structures and should be named separately.
+
+Example (xi)
+Name the acid made by complete ordinary oxidation of butan-1-ol through the aldehyde stage.
+Solution
+Butan-1-ol gives butanal first. Further oxidation gives CH₃CH₂CH₂COOH, butanoic acid. Each molecule still has four carbons.
+
+Example (xii)
+A student has sodium benzoate and sodium ethanoate. Which can yield an acid with a benzene ring when treated with a suitable stronger acid?
+Solution
+Sodium benzoate already contains the benzene ring in its benzoate ion. Adding H⁺ converts the carboxylate to –COOH to give benzoic acid. Sodium ethanoate yields ethanoic acid and contains no ring.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A mixture contains 0.10 mol ethanoic acid and 0.05 mol ethanedioic acid. What volume of 0.50 mol/dm³ NaOH is needed for complete neutralisation?
+Solution
+Ethanoic acid needs 0.10 mol NaOH. Ethanedioic acid needs 2 × 0.05 = 0.10 mol. Total = 0.20 mol NaOH. Volume = amount ÷ concentration = 0.20 ÷ 0.50 = 0.40 dm³.
+
+Example (xiv)
+An unknown saturated open-chain acid bubbles with NaHCO₃. Its ester with methanol has formula C₄H₈O₂. Find the acid and name the ester. Explain the carbon count.
+Solution
+Methanol contributes one carbon and the reaction removes only water. The acid contributes the other three carbons, so it is propanoic acid. The ester is methyl propanoate. The bubbles in the test are CO₂.
+
+QUICK UNDERSTANDING CHECK
+1. Which group makes a compound a carboxylic acid? Answer: The carboxyl group, –COOH.
+2. What gas forms with a carboxylic acid and sodium hydrogencarbonate? Answer: Carbon dioxide.
+3. Which reactant supplies the alkyl part of an ester name? Answer: The alcohol.
+4. How many carboxyl groups does ethanedioic acid have? Answer: Two.
+5. What is the formula of benzoic acid? Answer: C₆H₅COOH.
+
+PRACTICE CONNECTION
+Find each –COOH group before balancing neutralisation. When naming an ester, identify the alcohol and acid contributions separately.`
+  },
+  {
+    id: 'chemistry-alkanoates-soaps',
+    title: 'Alkanoates, Fats, Soaps and Detergents',
+    body: `1. ESTER STRUCTURE AND NAMING
+Ethyl ethanoate has the structure CH₃COOCH₂CH₃. The part containing C=O comes from the acid. The alkyl group joined to the single-bonded oxygen comes from the alcohol. An ester made from an alkanoic acid is an alkanoate. Many small esters are volatile and some have fruity smells. Esters are used in flavourings, fragrances and as solvents.
+
+Example (i)
+Name CH₃COOCH₂CH₂CH₃.
+Solution
+The group on the oxygen side has three carbons and is propyl. The acid side CH₃COO– gives ethanoate. The name is propyl ethanoate.
+
+Example (ii)
+Write two ester structures with formula C₄H₈O₂ that have different acid–alcohol combinations.
+Solution
+Ethyl ethanoate, CH₃COOCH₂CH₃, has two carbons on each side of the ester linkage. Methyl propanoate, CH₃CH₂COOCH₃, has three carbons from the acid and one from the alcohol. Both structures have four carbons altogether.
+
+2. FORMATION AND HYDROLYSIS
+Esterification joins a carboxylic acid and an alcohol, making an ester and water. Hydrolysis uses water to break the ester linkage. Acid-catalysed hydrolysis can yield the acid and the alcohol and is reversible. Alkaline hydrolysis with sodium hydroxide yields the sodium carboxylate and the alcohol. Formation of the carboxylate helps drive that reaction forward.
+
+Follow the different products of acid and alkaline hydrolysis.
+
+Example (iii)
+What forms when ethyl ethanoate is hydrolysed under acidic conditions?
+Solution
+Breaking the ester linkage with water gives ethanoic acid and ethanol: CH₃COOCH₂CH₃ + H₂O ⇌ CH₃COOH + CH₃CH₂OH.
+
+Example (iv)
+A sample contains 0.25 mol methyl propanoate and is fully hydrolysed with excess NaOH. State the two organic products and their amounts.
+Solution
+The acid part yields sodium propanoate and the alcohol part yields methanol. The ester has one linkage, so each mole yields one mole of each product. The amounts are 0.25 mol sodium propanoate and 0.25 mol methanol.
+
+3. FATS, OILS AND MARGARINE
+Fats and oils are rich in triglycerides. A triglyceride is an ester of glycerol and three fatty acids. Glycerol has three –OH groups that can each form an ester linkage. Many plant oils have more unsaturated chains and remain liquid at room temperature. Double bonds, especially cis bonds, can bend chains and make close packing harder. Hydrogenating some double bonds increases saturation and can make an oil firmer. Hydrogenation is a traditional route for making fats suitable for margarine. Modern spreads may also use blends or rearranged fats.
+
+Example (v)
+How many water molecules are formed when one glycerol molecule makes a triglyceride from three fatty acid molecules?
+Solution
+Each ester linkage forms one water molecule. Three linkages therefore produce three water molecules.
+
+Example (vi)
+An oil contains triglycerides with an average of four C=C bonds per molecule. How many moles of H₂ react if 0.20 mol of these triglycerides has 75% of its C=C bonds hydrogenated?
+Solution
+Initial C=C amount = 0.20 × 4 = 0.80 mol. Bonds hydrogenated = 0.80 × 0.75 = 0.60 mol. Each uses one H₂, so 0.60 mol H₂ reacts. The ester linkages remain in this simplified model.
+
+4. SAPONIFICATION MAKES SOAP
+Saponification is alkaline hydrolysis of fats or oils. Each triglyceride has three ester linkages, so one mole uses three moles of NaOH or KOH for complete hydrolysis. It produces one mole of glycerol and three moles of fatty-acid salt. If the three fatty-acid chains are alike, the condensed equation is C₃H₅[O–C(=O)–R]₃ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa, where R stands for the long hydrocarbon chain. The long-chain salt acts as soap. Sodium salts often give firmer soaps and potassium salts often give softer soaps. In traditional soap production, adding common salt can help separate some sodium soaps from the aqueous mixture.
+
+Example (vii)
+What is the small alcohol recovered during saponification of a triglyceride?
+Solution
+Glycerol. All three ester bonds of the original glycerol portion are split and its three hydroxyl groups are restored.
+
+Example (viii)
+A mixture contains 0.20 mol triglyceride and 0.45 mol NaOH. In the simplified total-conversion model, how many moles of fully saponified triglyceride can the alkali support? How many moles of soap does that represent?
+Solution
+Each mole needs three moles NaOH. The available alkali can fully saponify at most 0.45 ÷ 3 = 0.15 mol triglyceride. That amount corresponds to 0.15 × 3 = 0.45 mol fatty-acid salt. The model allocates the alkali to complete reaction of that portion.
+
+5. HOW SOAP LIFTS GREASE
+A soap ion has a long hydrocarbon tail that associates with grease and a charged carboxylate head that interacts with water. Soap molecules arrange around grease in clusters called micelles. Tails extend into or towards the grease and the heads remain in contact with water. The dispersed droplets can be rinsed away.
+
+Follow the water-facing heads and grease-facing tails.
+
+Example (ix)
+Which end of a soap ion is attracted to water?
+Solution
+The charged carboxylate head is attracted to water. The long hydrocarbon tail associates with oily dirt.
+
+Example (x)
+Why can a soap micelle with grease inside remain dispersed in water after agitation?
+Solution
+Its outer surface presents many water-attracting charged heads. The grease is in the tail-rich interior. The water can carry the dispersed droplets away during rinsing.
+
+6. HARD WATER AND SYNTHETIC DETERGENTS
+Hard water contains ions such as Ca²⁺ and Mg²⁺. Soap carboxylate ions can combine with them to form insoluble scum, leaving less soap for washing. Many synthetic detergents have sulfate or sulfonate heads, whose calcium salts tend to stay more dispersed or soluble under usual washing conditions. Synthetic detergents can be made from long-chain starting materials, often petrochemical. For instance, alkylbenzene can be converted to an alkylbenzene sulfonic acid and neutralised to give its detergent salt. Soap comes from fatty-acid salts.
+
+Example (xi)
+Why does soap often lather poorly in hard water?
+Solution
+Calcium and magnesium ions remove some dissolved soap ions as insoluble salts. Less soap is available to form lather and disperse grease.
+
+Example (xii)
+A sample contains 0.0030 mol Ca²⁺ and 0.0020 mol Mg²⁺. Assume both precipitate completely as salts with two soap anions per metal ion. How much soap is consumed before any remains free?
+Solution
+Total metal ion amount = 0.0030 + 0.0020 = 0.0050 mol. Each needs two carboxylate ions to balance its +2 charge. Soap consumed = 2 × 0.0050 = 0.0100 mol.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A batch fully hydrolyses 0.40 mol of a pure triglyceride with NaOH. An 85.0% recovery of the fatty-acid salt is achieved. What amount of base actually reacts and what amount of soap is recovered?
+Solution
+Three moles of NaOH react per mole of triglyceride, so base consumed = 3 × 0.40 = 1.20 mol. Theoretical soap = 1.20 mol. Recovered soap = 1.20 × 0.850 = 1.02 mol. The recovery figure applies after reaction.
+
+Example (xiv)
+An oil is first partly hydrogenated and then fully saponified in a separate reaction. Which bonds change at each stage, and which produces glycerol?
+Solution
+Hydrogenation converts some C=C bonds in the fatty chains to single bonds and usually makes the oil firmer. Saponification splits the three ester linkages and releases glycerol plus fatty-acid salts. Glycerol appears in the second stage.
+
+QUICK UNDERSTANDING CHECK
+1. What two compounds can react to form a simple ester? Answer: A carboxylic acid and an alcohol.
+2. How many ester linkages does a triglyceride contain? Answer: Three.
+3. Which alcohol forms during saponification? Answer: Glycerol.
+4. Which end of a soap ion faces the grease? Answer: Its long hydrocarbon tail.
+5. Which ions commonly form scum with soap in hard water? Answer: Calcium and magnesium ions.
+
+PRACTICE CONNECTION
+Trace the bond the question is about. Hydrogenation changes double bonds in fatty chains, while hydrolysis changes the ester linkages. In washing questions, follow the charged heads and the metal ions.`
+  },
+  {
+    id: 'chemistry-alkanamines',
+    title: 'Alkanamines, Classification and Basicity',
+    body: `1. FROM AMMONIA TO AMINES
+Ammonia is NH₃. An amine can be thought of as ammonia with one or more H atoms replaced by carbon groups. An alkanamine has alkyl groups attached to nitrogen. A simple alkanamine's nitrogen normally forms three single bonds and has one lone pair. The lone pair can accept a proton, which helps explain why amines behave as bases.
+
+Start with ammonia and count the alkyl groups attached to nitrogen.
+
+Example (i)
+Write the formula formed when one H of ammonia is replaced by a methyl group.
+Solution
+The methyl group is CH₃. Replacing one H gives CH₃NH₂, methanamine, commonly called methylamine.
+
+Example (ii)
+An unbranched four-carbon chain ends in –NH₂. What is its molecular formula? What happens to the number of H atoms when an H of butane is replaced by –NH₂?
+Solution
+Butane is C₄H₁₀. Replacing one H by –NH₂ removes one hydrogen and adds two, so the formula becomes C₄H₁₁N. The nitrogen is attached to one alkyl group.
+
+2. PRIMARY, SECONDARY AND TERTIARY AMINES
+Count the carbon groups attached directly to nitrogen. A primary amine has one alkyl group, a secondary amine has two, and a tertiary amine has three. This is a different inspection from classifying alcohols, where we count carbon neighbours of the carbon that bears –OH. The nitrogen in a tertiary amine has no attached H, though it still has a lone pair.
+
+Example (iii)
+Classify CH₃NHCH₃ and (CH₃)₃N.
+Solution
+CH₃NHCH₃ has two methyl groups bonded to N and is secondary. (CH₃)₃N has three and is tertiary.
+
+Example (iv)
+The compound (CH₃)₃CNH₂ has a highly branched carbon chain. Is it a tertiary amine? Explain which atom settles the decision.
+Solution
+It is a primary amine. Nitrogen attaches directly to only one carbon group and to two H atoms. The branching of that group does not add another N–C bond.
+
+3. NAMING AND STRUCTURAL ISOMERS
+Use -amine after numbering a parent chain to locate the amino group. CH₃CH₂NH₂ is ethanamine. CH₃CH(NH₂)CH₃ is propan-2-amine. A methyl group bonded to nitrogen can be named N-methyl. The N locant says the group is on nitrogen. Primary, secondary and tertiary amines may have the same molecular formula but different carbon-to-nitrogen connections.
+
+Example (v)
+Name CH₃CH₂NHCH₃ using the N locant.
+Solution
+The longer alkyl group is ethyl, giving ethanamine as the parent. The other group bonded to nitrogen is methyl. The name is N-methylethanamine.
+
+Example (vi)
+List the open-chain saturated amine structures with formula C₃H₉N and classify them.
+Solution
+Keep all three carbons on one group for primary amines: propan-1-amine, CH₃CH₂CH₂NH₂, and propan-2-amine, CH₃CH(NH₂)CH₃. Split them into ethyl and methyl for secondary N-methylethanamine. Split them into three methyl groups for tertiary trimethylamine. There are four structures.
+
+4. WEAK BASES AND AMMONIUM SALTS
+An amine accepts H⁺ using its lone pair, forming a positively charged ammonium derivative. In water an amine can set up an equilibrium such as CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. Simple alkanamines are weak bases because this change is partial in water. A suitable acid supplies protons directly. CH₃NH₂ + HCl → CH₃NH₃⁺Cl⁻ is a salt-forming reaction.
+
+Trace the proton from the acid to the amine.
+
+Example (vii)
+What ion forms when ethylamine gains one proton?
+Solution
+C₂H₅NH₂ + H⁺ → C₂H₅NH₃⁺. Nitrogen forms a new bond to H and the resulting ethylammonium ion carries +1 charge.
+
+Example (viii)
+How much 0.100 mol/dm³ HCl reacts with 0.00300 mol trimethylamine to form the salt? Explain why the absence of N–H in the starting amine does not stop the reaction.
+Solution
+Trimethylamine has one nitrogen lone pair and accepts one proton per molecule. HCl required = 0.00300 mol. Volume = amount ÷ concentration = 0.00300 ÷ 0.100 = 0.0300 dm³, or 30.0 cm³. The incoming proton forms the N–H bond.
+
+5. POLARITY AND HYDROGEN BONDING
+Primary and secondary amines have an N–H bond and can donate hydrogen bonds. The lone pair can accept hydrogen bonds in simple neutral amines, including tertiary amines. Lower amines tend to mix well with water because of these attractions. A longer hydrocarbon portion generally reduces water solubility. Some small volatile amines have a fishy smell. Amines are used as starting materials in making some medicines, dyes and other chemicals.
+
+Example (ix)
+Can trimethylamine accept a hydrogen bond from water? Can it donate one through an N–H bond?
+Solution
+It can accept a hydrogen bond using the nitrogen lone pair. It has no hydrogen attached to N, so it cannot donate a hydrogen bond through N–H.
+
+Example (x)
+Which generally mixes better with water, ethanamine or a primary amine with a much longer straight carbon chain? Explain why both having –NH₂ is only part of the answer.
+Solution
+Ethanamine generally mixes better. Both have a water-interacting amino group, but the longer chain gives the second amine a much larger non-polar portion.
+
+6. DISTINGUISHING AMINES FROM AMMONIUM SALTS AND AMIDES
+A neutral amine has its nitrogen lone pair available to bind H⁺. The ammonium salt is already protonated and has a positive ion. Adding hydroxide to a suitable ammonium salt can remove a proton and regenerate the neutral amine. In an amide, nitrogen is bonded directly to a carbonyl carbon. Its lone pair partly shares into the carbonyl system, so an amide generally behaves differently from a simple alkanamine.
+
+Example (xi)
+Identify the simple amine in the pair CH₃CH₂NH₂ and CH₃CONH₂.
+Solution
+CH₃CH₂NH₂ is ethanamine. In CH₃CONH₂ the nitrogen is attached directly to C=O, so the compound is an amide, ethanamide.
+
+Example (xii)
+What neutral organic compound forms when methylammonium chloride reacts with NaOH? Give a balanced ionic equation.
+Solution
+Methylammonium loses one proton to hydroxide. CH₃NH₃⁺ + OH⁻ → CH₃NH₂ + H₂O. The neutral compound is methylamine. Sodium and chloride are spectator ions.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 29.5 g sample is one pure open-chain saturated amine with molar mass 59 g/mol. Each molecule has one nitrogen and the formula is CₙH₂ₙ₊₃N. Find the molecular formula and mass of HCl required to form its salt. Use C = 12, H = 1, N = 14 and HCl = 36.5 g/mol.
+Solution
+The formula mass is 12n + 2n + 3 + 14 = 14n + 17. Set this equal to 59 to get n = 3, so the formula is C₃H₉N.
+Amount of amine = 29.5 ÷ 59 = 0.500 mol. One mole accepts one mole HCl, so acid mass = 0.500 × 36.5 = 18.25 g, about 18.3 g.
+
+Example (xiv)
+Two C₃H₉N isomers each use one mole of HCl per mole of amine. Before adding acid, one has no N–H bonds and the other has exactly one. Name the two isomers and explain why the same acid uptake does not identify the structure.
+Solution
+No N–H bonds means three methyl groups on nitrogen, so the first is trimethylamine. One N–H bond means two carbon groups, which must be ethyl and methyl, giving N-methylethanamine. Both have one nitrogen lone pair that accepts one H⁺, so the acid ratio is the same.
+
+QUICK UNDERSTANDING CHECK
+1. What part of an amine accepts a proton? Answer: The nitrogen lone pair.
+2. How many carbon groups are bonded to nitrogen in a secondary amine? Answer: Two.
+3. Which class does (CH₃)₃N belong to? Answer: Tertiary amines.
+4. What does the N in N-methylethanamine tell you? Answer: The methyl group is attached to nitrogen.
+5. What ion forms when CH₃NH₂ accepts a proton? Answer: CH₃NH₃⁺, methylammonium.
+
+PRACTICE CONNECTION
+Count bonds at nitrogen before applying the primary, secondary or tertiary label. For acid calculations, use one proton per available amine nitrogen in these examples.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 152) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const panels = (entries) => {
+    const offset = 480 / entries.length;
+    return entries.map(([title, formula, clue], index) => {
+      const x = index * offset;
+      const cx = x + offset / 2;
+      return `<rect x="${x+8}" y="23" width="${offset-16}" height="105" rx="9" fill="#edf5fb" stroke="#9bbacc"/>
+        <g text-anchor="middle"><text x="${cx}" y="54" font-weight="700">${title}</text>
+        <text x="${cx}" y="83" font-size="18">${formula}</text><text x="${cx}" y="109" font-size="14">${clue}</text></g>`;
+    }).join('');
+  };
+  const rows = (entries) => entries.map(([heading, equation], index) => {
+    const y = 18 + index * 69;
+    return `<rect x="14" y="${y}" width="452" height="58" rx="8" fill="#edf5fb" stroke="#9bbacc"/>
+      <g text-anchor="middle"><text x="240" y="${y+21}" font-weight="700">${heading}</text>
+      <text x="240" y="${y+44}">${equation}</text></g>`;
+  }).join('');
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-alkanals-alkanones': [
+      diagram('Compare the groups attached to the two carbonyl carbons.',
+        'Ethanal has hydrogen and methyl on the carbonyl carbon. Propanone has two methyl groups on the carbonyl carbon.',
+        'Find C=O first. The carbon of C=O has a hydrogen in ethanal and two carbon neighbours in propanone.',
+        panels([['Ethanal', 'CH₃–C(=O)–H', 'H on the carbonyl carbon'], ['Propanone', 'CH₃–C(=O)–CH₃', 'Two carbon neighbours']])),
+      diagram('Follow the observations for ethanal and propanone.',
+        'Ethanal gives a silver deposit with Tollens reagent and red copper(I) oxide with Fehling solution. Propanone gives neither result.',
+        'A deposit of silver or red copper(I) oxide supports the aldehyde in this comparison.',
+        `<g font-weight="700" text-anchor="middle"><text x="202" y="31">Ethanal</text><text x="382" y="31">Propanone</text></g>
+        <path d="M12 43h456m-456 53h456m-350-53v106m176-106v106" fill="none" stroke="#9bbacc"/>
+        <text x="20" y="75">Tollens</text><text x="20" y="129">Fehling</text>
+        <g text-anchor="middle"><text x="202" y="75">Silver deposit</text><text x="382" y="75">No silver deposit</text>
+        <text x="202" y="129" fill="#963c2d">Brick-red Cu₂O</text><text x="382" y="129" fill="#1b5e87">Remains blue</text></g>`, 160),
+    ],
+    'chemistry-alkanoic-acids': [
+      diagram('Locate both oxygens in the carboxyl group.',
+        'The carboxyl carbon in ethanoic acid has a double bond to one oxygen and a single bond to the oxygen of hydroxyl.',
+        'The whole –C(=O)–OH unit is carboxyl. The H on oxygen is the acidic proton.',
+        `<rect x="174" y="15" width="225" height="116" rx="10" fill="#e8f4eb"/>
+        <g stroke="#386885" stroke-width="2"><path d="M143 92h42m41 0h47m49 0h39M201 78V52m7 26V52"/></g>
+        <g text-anchor="middle" font-size="20"><text x="113" y="99">CH₃</text><text x="205" y="99" font-weight="700">C</text>
+        <text x="205" y="47">O</text><text x="297" y="99">O</text><text x="374" y="99">H</text></g>`),
+      diagram('Follow the acid part and alcohol part into the ester.',
+        'Ethanoic acid reacts with ethanol to make ethyl ethanoate and water. The ester has ethanoate on the carbonyl side and ethyl on the oxygen side.',
+        'In ethyl ethanoate, the alcohol supplies the ethyl group and the acid supplies the ethanoate part.',
+        rows([['Acid and alcohol','CH₃COOH  +  HOCH₂CH₃'], ['Ester and water','CH₃COOCH₂CH₃  +  H₂O']]), 158),
+    ],
+    'chemistry-alkanoates-soaps': [
+      diagram('Follow the different products of acid and alkaline hydrolysis.',
+        'Ethyl ethanoate gives ethanoic acid and ethanol under acidic conditions. With sodium hydroxide it gives sodium ethanoate and ethanol.',
+        'The alcohol is ethanol in both cases. The acid side appears as a neutral acid or as its sodium salt, depending on the conditions.',
+        rows([['Acid hydrolysis of ethyl ethanoate','CH₃COOH  +  CH₃CH₂OH'], ['Alkaline hydrolysis of ethyl ethanoate','CH₃COONa  +  CH₃CH₂OH']]), 158),
+      diagram('Follow the water-facing heads and grease-facing tails.',
+        'A grease droplet is surrounded by soap ions. Charged heads point towards water and hydrocarbon tails point towards grease.',
+        'The soap heads face outward into water. The tails point into the grease-rich centre.',
+        `<rect x="12" y="11" width="456" height="208" rx="10" fill="#eaf4fc"/>
+        <circle cx="240" cy="115" r="45" fill="#fae8ad" stroke="#dfbd67" stroke-width="2"/>
+        ${Array.from({length:12}, (_, index) => `<g transform="rotate(${index*30} 240 115)"><path d="M240 48l-4 10 7 9-3 13" stroke="#8b572d" stroke-width="2" fill="none"/><circle cx="240" cy="43" r="5" fill="#347dab"/></g>`).join('')}
+        <g text-anchor="middle"><text x="240" y="120" font-weight="700">Grease</text><text x="68" y="51">Water</text></g>
+        <path d="M115 106l48 9M344 135l-47-15" stroke="#386885" stroke-width="1.5"/>
+        <text x="30" y="106">Soap head</text><text x="348" y="140">Soap tail</text>`, 231),
+    ],
+    'chemistry-alkanamines': [
+      diagram('Start with ammonia and count the alkyl groups attached to nitrogen.',
+        'Methylamine has one methyl group on nitrogen. Dimethylamine has two. Trimethylamine has three.',
+        'Classify an amine by counting the carbon groups bonded directly to nitrogen.',
+        panels([['Primary','CH₃NH₂','One methyl group'],['Secondary','(CH₃)₂NH','Two methyl groups'],['Tertiary','(CH₃)₃N','Three methyl groups']])),
+      diagram('Trace the proton from the acid to the amine.',
+        'Methylamine uses its nitrogen lone pair to bind a proton and forms the methylammonium ion with a positive charge.',
+        'Adding H⁺ gives nitrogen a fourth bond and gives the organic ion a +1 charge.',
+        panels([['Before protonation','CH₃NH₂  +  H⁺','Nitrogen has a lone pair'],['After protonation','CH₃NH₃⁺','New N–H bond']])),
+    ],
+  });
+}

@@ -82,6 +82,6 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 9 covers Lessons 33–36 on petroleum and fuel quality, alkynes, benzene, and alkanols. [Batch 9 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch9-20261130&batch=9)
+Chemistry Batch 10 covers Lessons 37–40 on alkanals and alkanones, alkanoic acids, alkanoates and soaps, and alkanamines. [Batch 10 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch10-20261130&batch=10)
 
-Resume at Lesson 37 with alkanals and alkanones, followed by alkanoic acids and the remaining organic families. Consult the syllabus before grouping the next lessons. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
+Resume at Lesson 41 with carbohydrates, then proteins and the remaining polymer and organic chemistry objectives. Check the syllabus and earlier polymer coverage before grouping the next lessons. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
