@@ -5449,3 +5449,529 @@ Trace each named substance from feed to reaction, separation and use. Keep the p
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-astronomical',
+    title: 'Astronomical Chemistry, the Solar System and the Moon',
+    body: `1. WHAT BELONGS TO THE SOLAR SYSTEM
+The Sun, planets, moons, dwarf planets, asteroids and comets all belong to the Solar System. Gravity holds them in an interacting system. The Sun is the central star and contains most of the system's mass. A planet orbits the Sun, while a natural satellite is a naturally occurring body that orbits a larger body such as a planet. Asteroids are often rocky or metallic. Comets contain frozen materials mixed with dust and rock.
+
+Example (i)
+Classify the Sun, Earth and Moon.
+Solution
+The Sun is a star. Earth is a planet that goes around the Sun. The Moon is Earth's natural satellite and orbits Earth.
+
+Example (ii)
+A small icy body travels around the Sun and develops a dusty cloud and tail as it approaches the Sun. An observer calls it a moon. Explain the better classification.
+Solution
+The cloud and tail fit a comet. Solar heating can release gas and dust from its icy material. It is described as following its own orbit around the Sun, rather than orbiting a planet as a satellite.
+
+2. LISTING THE PLANETS IN ORDER
+From nearest to farthest from the Sun, the eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The first four are the inner planets and the remaining four are the outer planets. The main asteroid belt lies between the orbits of Mars and Jupiter. A diagram can show this order using equal intervals even though the actual spacing is very unequal.
+
+Use the planet-order diagram to locate the inner and outer planets.
+
+Example (iii)
+Name the planets that come immediately before and after Earth in distance from the Sun.
+Solution
+Venus is the second planet and comes just before Earth. Mars is the fourth and comes just after it.
+
+Example (iv)
+A diagram has labelled points 1 through 8 in outward order. A belt is shown between 4 and 5. Identify both planets and the belt. Can the equally spaced labels tell you how long each orbit is?
+Solution
+Position 4 is Mars and position 5 is Jupiter. The main asteroid belt lies between them. The labels show order only. Equal drawing intervals do not give actual distances or orbital lengths.
+
+3. PLANET COMPOSITION
+Mercury, Venus, Earth and Mars are terrestrial, or rocky, planets with solid surfaces. Jupiter and Saturn are gas giants rich in hydrogen and helium. Uranus and Neptune are called ice giants because their interiors contain a greater proportion of materials such as water, ammonia and methane, which planetary scientists call ices. This name describes composition. The material deep inside can be under high pressure and very hot. A planet's surface, interior and atmosphere can have very different compositions.
+
+Example (v)
+Which class fits Mars and which class fits Jupiter?
+Solution
+Mars is a rocky terrestrial planet. Jupiter is a gas giant rich in hydrogen and helium.
+
+Example (vi)
+Two hypothetical results show a planet with a carbon dioxide-rich atmosphere above solid rock and another with a deep interior rich in water, ammonia and methane. Which evidence is more consistent with an ice giant?
+Solution
+The second result fits an ice giant because those materials form an important part of its deep interior. The first result describes an atmosphere and a rocky surface. An atmosphere of gas can surround a rocky planet.
+
+4. SMALLEST PLANET, FARTHEST PLANET AND PLUTO
+Mercury is the smallest of the eight planets by diameter and is the nearest to the Sun. Neptune is the farthest of the eight planets. Pluto is a dwarf planet. Under the modern classification, a planet orbits the Sun, is nearly round under its gravity and has cleared its orbital neighbourhood in the sense of gravitational dominance. Pluto meets the first two conditions but has not cleared its neighbourhood. Read older wording carefully.
+
+Compare the smallest planet with the farthest planet.
+
+Example (vii)
+Which is the smallest planet, Mercury or Neptune?
+Solution
+Mercury is the smallest planet. Neptune is distinguished by being the farthest from the Sun.
+
+Example (viii)
+An old revision card says that the smallest planet is also the most distant. How should you answer if the question uses the current list of eight planets?
+Solution
+Split the clues. Mercury is smallest, while Neptune is farthest. No single one of the eight satisfies both clues. If Pluto appears in older material, recognise it as a dwarf planet in the current classification.
+
+5. THE MOON AND REFLECTED LIGHT
+The Moon is Earth's natural satellite. It is rocky and is visible mainly because its surface reflects sunlight. The Sun produces its own light. As the Moon moves around Earth, we see different portions of its sunlit half. This accounts for ordinary phases. A lunar eclipse is a different event, in which the Moon passes through Earth's shadow. A natural satellite can travel around the Sun along with the planet that it orbits.
+
+Example (ix)
+Why can moonlight be seen although the Moon is not a star?
+Solution
+Light from the Sun strikes the Moon, and some of it is reflected towards Earth. The Moon does not need to produce its own visible light.
+
+Example (x)
+A learner argues that the Moon cannot orbit Earth because it also moves around the Sun. Explain how the two motions fit together.
+Solution
+The Moon orbits Earth. Together the Earth–Moon system travels around the Sun. The answer to what an object orbits depends on which motion or system the question is describing.
+
+6. USING EVIDENCE ABOUT MATERIALS IN SPACE
+Rock samples give direct evidence about their minerals. Scientists can also separate light into a spectrum to look for characteristic lines or bands linked to atoms or molecules. This can provide a clue about a star or a planet's atmosphere without collecting a sample from it. The Sun is mostly hydrogen and helium. Atoms and ions occur in its hot gas. A spectral feature in an atmosphere helps identify that layer and cannot by itself establish the composition of the whole planet.
+
+Example (xi)
+What kind of evidence could suggest that a planet's atmosphere contains methane?
+Solution
+A measured spectrum could show methane's characteristic absorption bands. Matching the pattern, rather than a single arbitrary colour, supports the identification.
+
+Example (xii)
+Rock from a moon contains oxygen bound in silicate minerals. Does this observation establish that the moon has a breathable oxygen atmosphere?
+Solution
+The oxygen detected is part of compounds in the rock. An atmosphere containing free oxygen gas, O₂, would be a separate observation. The two findings describe different materials and different locations.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A planet is the first one beyond the main asteroid belt. Its atmosphere is rich in hydrogen and helium. Identify it and explain why both position and composition matter.
+Solution
+The main belt is between Mars and Jupiter. The first planet beyond it is Jupiter. Hydrogen and helium support the gas-giant classification, but Saturn is also rich in those gases. The orbital position identifies Jupiter within that group.
+
+Example (xiv)
+An observation describes a bright rocky body orbiting a larger rocky body, with both orbiting a hydrogen- and helium-rich star. If the larger rock body is Earth, name the other two and state which supplies the light.
+Solution
+The smaller rocky body orbiting Earth is the Moon. The star is the Sun. The Sun supplies the visible light and the Moon is bright because it reflects some of it. A rocky composition and visible brightness do not make the Moon a star.
+
+QUICK UNDERSTANDING CHECK
+1. Which object is the star of the Solar System? Answer: The Sun.
+2. What is Earth's natural satellite? Answer: The Moon.
+3. Which is the smallest of the eight planets? Answer: Mercury.
+4. Which of the eight planets is farthest from the Sun? Answer: Neptune.
+5. Between which planets is the main asteroid belt? Answer: Mars and Jupiter.
+
+PRACTICE CONNECTION
+Read each clue for what it describes: orbit, size, composition or light. An object can be rocky and bright without being a planet or a star.`
+  },
+  {
+    id: 'chemistry-earth-spheres',
+    title: 'Earth’s Atmosphere, Hydrosphere and Lithosphere',
+    body: `1. THREE CONNECTED PARTS OF EARTH
+Air above the ground, water in a lagoon and the rock below it are three different parts of Earth. The atmosphere is the surrounding envelope of gases. The hydrosphere is Earth's water, including the oceans, rivers, groundwater and ice. Water also circulates through the atmosphere as vapour. The lithosphere is Earth's rigid outer part, which includes the crust and the rigid uppermost mantle. At school level, the land and rocks are familiar examples of this solid part. Materials can move between the three parts.
+
+Locate air, water and solid rock in the cross-section.
+
+Example (i)
+Classify a cloud of air carrying water vapour, a stream and a granite outcrop.
+Solution
+The surrounding air is in the atmosphere. Its water vapour is water circulating through it. The stream belongs to the hydrosphere and the exposed granite belongs to the lithosphere.
+
+Example (ii)
+Rainwater enters cracks and collects underground. Has it ceased to belong to the hydrosphere because it is below ground?
+Solution
+No. It is groundwater, part of the hydrosphere. The surrounding solid rock or sediment is part of the lithosphere. The location shows that the two parts can overlap.
+
+2. WHAT IS IN AIR
+Dry air by volume is roughly 78% nitrogen and 21% oxygen. Most of the remaining one percent is argon. Carbon dioxide and other gases are present in much smaller amounts. Water vapour varies with conditions and is excluded when the figures are stated for dry air. Air is a mixture. Its gases can be separated, for example by cooling air into a liquid and separating its components by fractional distillation at very low temperatures. Nitrogen provides a relatively unreactive atmosphere in some processes. Oxygen supports combustion and is used in steelmaking. Argon can shield hot metal during welding, and neon gives a red-orange glow in discharge signs. The balance of gases can vary locally: evaporation raises water vapour, while combustion can raise carbon dioxide.
+
+Read the dry-air composition by volume.
+
+Example (iii)
+Estimate the nitrogen and oxygen in 200 dm³ of dry air, using 78% and 21% by volume.
+Solution
+Nitrogen volume = 200 × 0.78 = 156 dm³. Oxygen volume = 200 × 0.21 = 42 dm³. The remaining 2 dm³ represents the other constituents in this rounded calculation.
+
+Example (iv)
+A 50 dm³ sample of moist air contains 2.0% water vapour by volume. Estimate the oxygen volume if the dry portion is 21.0% oxygen.
+Solution
+Water vapour occupies 50 × 0.020 = 1.0 dm³. The dry portion is 49.0 dm³. Oxygen volume = 49.0 × 0.210 = 10.29 dm³, about 10.3 dm³. The dry-air percentage is applied only to the dry portion.
+
+3. WATER AND DISSOLVED SUBSTANCES
+Water in oceans, rivers and the ground often contains dissolved ions and gases. Ocean water contains more dissolved salts than most river water. Calcium and magnesium ions cause hardness. Suspended soil is different from dissolved salt. Filtration can hold back larger suspended particles. During distillation, water vaporises and is condensed elsewhere, leaving most dissolved salts behind. The method follows the property that distinguishes the substances.
+
+Example (v)
+Why does water from a clear coastal lagoon count as a mixture even when no particles can be seen?
+Solution
+Water can contain dissolved salts and gases that do not appear as separate particles. Clarity alone does not show that a sample is a pure substance.
+
+Example (vi)
+A sample contains sand and dissolved salt. A learner filters it and calls the filtrate pure water. What should they expect in the filtrate, and how could they separate the water from the dissolved salt?
+Solution
+The sand is largely retained by the filter. Water and dissolved salt pass through together. Distillation lets the water vaporise and condense separately, with the dissolved salt left behind in the original vessel.
+
+4. ROCKS, MINERALS AND THE LITHOSPHERE
+A mineral is a naturally occurring material with a characteristic composition and structure. A rock can contain several minerals. Silicates contain silicon and oxygen in related structures and are common in the crust. Limestone is commonly rich in calcium carbonate. Rocks and minerals can weather through physical breakup or chemical reactions. For example, water containing carbon dioxide can slowly dissolve limestone by converting some carbonate to soluble hydrogencarbonate.
+
+Example (vii)
+Is granite a single element such as silicon? Explain.
+Solution
+Granite is a rock containing several minerals, often including quartz and feldspars. Any silicon in it is largely part of compounds.
+
+Example (viii)
+Carbon dioxide dissolves in rainwater. That water passes through limestone and carries calcium hydrogencarbonate away. Trace the movement between Earth's parts.
+Solution
+Carbon dioxide moves from the atmosphere into hydrosphere water. The water contacts limestone in the lithosphere. Calcium and related ions enter the travelling water. The example links gas, solid rock and dissolved substances.
+
+5. SOLUTION, COLLOID OR SUSPENSION
+A true solution has substances dispersed at the molecular or ionic level. Dissolved salt does not settle out. A suspension has larger particles that may settle or be filtered, such as muddy water. A colloid has dispersed particles between those sizes. It can scatter a beam of light, the Tyndall effect, without settling quickly. Milk is a colloidal emulsion, fog is tiny liquid droplets in air, and Harmattan haze can contain suspended dust particles. Cloudy appearance alone is insufficient for choosing a class.
+
+Example (ix)
+Salt water remains clear and does not settle. Muddy water deposits a layer after standing. Classify each.
+Solution
+Salt water is a true solution. Muddy water is a suspension, and the solid particles can deposit after standing.
+
+Example (x)
+A diluted milk sample scatters a narrow beam without settling quickly. A second sample scatters light but soon leaves a thick sediment. What distinguishes them despite the shared scattering?
+Solution
+The first fits a colloid, where the dispersed droplets are small enough to remain spread for a long time. The second behaves as a suspension. Its settling gives extra evidence beyond light scattering alone.
+
+6. WATER, SOLVENTS AND MATERIAL CHANGES
+Water is a polar solvent and readily dissolves many ionic or polar substances. Oil and grease are mostly non-polar and dissolve poorly in water. A suitable non-polar solvent may dissolve oily material, or a detergent can disperse grease into water. Salts from perspiration are usually water-soluble. Paint formulation matters: an uncured water-based paint and an oil-based paint can call for different cleaning agents. Solubility can also be stated in mol/dm³ of saturated solution at a specified temperature.
+
+Example (xi)
+What solvent property explains why water removes dried perspiration salts more readily than an oily deposit?
+Solution
+Water is polar and can surround many dissolved ions, helping remove the salts. It interacts poorly with much of the non-polar oil.
+
+Example (xii)
+At a specified temperature, 100 cm³ of a saturated solution contains 5.85 g NaCl. Find its solubility in mol/dm³ at that temperature. Use molar mass 58.5 g/mol.
+Solution
+Amount dissolved = 5.85 ÷ 58.5 = 0.100 mol. Solution volume = 0.100 dm³. Solubility = amount ÷ solution volume = 0.100 ÷ 0.100 = 1.00 mol/dm³.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A river sample contains clay that settles, fine particles that scatter light and remain dispersed, and dissolved chloride. Classify the three fractions and explain why ordinary filtration alone cannot remove all three.
+Solution
+Settling clay is suspended. Fine particles that remain dispersed can be colloidal. Dissolved chloride is in true solution. Ordinary filtration separates some or all large suspended particles, but small colloidal particles and dissolved ions can pass through. A different separation or treatment is needed for those fractions.
+
+Example (xiv)
+A volume of 80 dm³ of damp air contains 5.0% water vapour by volume. Use 78.0% nitrogen and 21.0% oxygen in the dry portion. If the water is removed and gas volumes are compared at the stated same temperature and pressure, find the approximate nitrogen and oxygen volumes.
+Solution
+Dry gas volume = 80 × 0.950 = 76 dm³. Nitrogen = 76 × 0.780 = 59.28 dm³, about 59.3 dm³. Oxygen = 76 × 0.210 = 15.96 dm³, about 16.0 dm³. The remaining dry volume represents other gases at this level of rounding.
+
+QUICK UNDERSTANDING CHECK
+1. Which part of Earth contains most rivers and oceans? Answer: The hydrosphere.
+2. What is the most abundant gas by volume in dry air? Answer: Nitrogen.
+3. What is Earth's rigid outer part called? Answer: The lithosphere.
+4. What is the scattering of a light beam by a colloid called? Answer: The Tyndall effect.
+5. Can ordinary filtration remove dissolved sodium chloride from water? Answer: No, the dissolved ions can pass through with the water.
+
+PRACTICE CONNECTION
+Check whether the question describes gases, liquid water or solid materials. If it concerns separation, decide whether the material is suspended or dissolved and use the correct basis for any percentage.`
+  },
+  {
+    id: 'chemistry-nuclear-basics',
+    title: 'Nuclear Chemistry, Radioactivity and Half-Life',
+    body: `1. WHAT CHANGES IN A NUCLEAR REACTION
+Heating iron in air can make iron oxide. The iron atoms have changed their chemical partners, but their nuclei are still iron nuclei. Ordinary chemical reactions rearrange electrons and bonds. A nuclear reaction changes a nucleus. Atomic number Z counts protons and identifies the element. Mass number A counts protons plus neutrons. Isotopes of the same element have the same Z and different A.
+
+Example (i)
+Carbon-12 and carbon-14 each have six protons. How many neutrons does each have?
+Solution
+Neutrons = mass number − atomic number. Carbon-12 has 12 − 6 = 6 neutrons. Carbon-14 has 14 − 6 = 8. Both are carbon because both have six protons.
+
+Example (ii)
+An atom loses one electron in one event. Another atom's nucleus loses two protons and two neutrons. Which event can create an atom of a different element?
+Solution
+Electron loss only changes the charge of an atom or ion. Losing nuclear protons changes Z and therefore the identity of the element. The second event is a nuclear change.
+
+2. STABILITY AND TYPES OF RADIATION
+An unstable nucleus can change spontaneously and release radiation. This is radioactive decay. An alpha particle is a helium nucleus with two protons and two neutrons, carrying charge +2. Beta-minus radiation consists of emitted electrons, carrying charge −1. In beta-minus decay a neutron in the nucleus changes into a proton. Gamma radiation is high-energy electromagnetic radiation. It carries no electric charge and can be released as a nucleus loses excess energy.
+
+Compare the charges, identities and penetration of the three radiations.
+
+Example (iii)
+Which of alpha, beta-minus and gamma is electromagnetic radiation?
+Solution
+Gamma is electromagnetic radiation. Alpha particles are helium nuclei, and beta-minus particles are electrons emitted during nuclear decay.
+
+Example (iv)
+Three narrow beams pass through the same sideways electric field. P bends towards the negative plate, Q towards the positive plate, and R is undeflected. Identify the beams if only alpha, beta-minus and gamma are present.
+Solution
+P is positively charged alpha, so it is attracted to the negative plate. Q is negatively charged beta-minus, so it is attracted to the positive plate. R is uncharged gamma, so it is undeflected.
+
+3. PENETRATION, IONISATION AND DETECTION
+Ionisation removes electrons from atoms or molecules. Alpha particles cause dense ionisation along a short path and are readily stopped by a sheet of paper. Beta particles usually penetrate farther and can be stopped by a suitable thin sheet of metal. Gamma rays generally penetrate farther and are reduced by suitable dense shielding. Their intensity is reduced progressively. A suitable Geiger–Müller counter can register ionising radiation. A background count may remain even when the sample is removed.
+
+Example (v)
+Which radiation can be stopped by paper in the usual simple comparison?
+Solution
+Alpha radiation is stopped by paper because alpha particles lose energy over a short distance in matter.
+
+Example (vi)
+A counter reads 25 counts per minute without a sample and 145 with it. After a screen is introduced it reads 55. Find the net rates. What does the change show?
+Solution
+Before the screen, the net rate is 145 − 25 = 120 counts per minute. After it, the net rate is 55 − 25 = 30. The screen reduces the detected signal. The numbers alone do not uniquely identify a radiation type without details of the screen and the measurement.
+
+4. BALANCING SIMPLE DECAY EQUATIONS
+Write nuclides as, for example, ²³⁸₉₂U. The top number is A and the lower number is Z. Add the top numbers and the lower numbers separately on each side of a nuclear equation. In alpha decay the daughter has A lower by four and Z lower by two. In beta-minus decay its A is unchanged and Z rises by one. Gamma emission changes neither number. Introductory beta-minus equations often omit the antineutrino, which has zero A and zero electric charge.
+
+Follow the mass-number and atomic-number changes.
+
+Example (vii)
+Complete the alpha decay of ²³⁸₉₂U. An element with atomic number 90 is Th.
+Solution
+Subtract four from A and two from Z. The daughter is ²³⁴₉₀Th. The balanced notation is ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He.
+
+Example (viii)
+Carbon-14 undergoes beta-minus decay. Atomic numbers 6 and 7 correspond to C and N. Find the daughter and check both sums.
+Solution
+A stays at 14 and Z increases from 6 to 7, giving ¹⁴₇N. The emitted electron has top number 0 and lower number −1. The sums are 14 = 14 + 0 and 6 = 7 − 1.
+
+5. HALF-LIFE
+Half-life is the time for half the undecayed nuclei in a large sample to decay. Since activity is proportional to the number of undecayed nuclei for the same isotope, activity also halves in that time. Each new half-life acts on what remains. After n half-lives the fraction remaining is (1/2)ⁿ. When a detector records background, use the net count from the sample.
+
+Example (ix)
+A sample starts with 80 mg of a radioactive isotope. Its half-life is four days. How much of that isotope remains after eight days?
+Solution
+Eight days is two half-lives. The mass of the original isotope changes from 80 mg to 40 mg to 20 mg.
+
+Example (x)
+A counter reads 340 counts per minute initially and 60 after 12 hours. The background is constant at 20. Find the half-life.
+Solution
+The net readings are 320 and 40 counts per minute. The change is 320 → 160 → 80 → 40, three halvings. Half-life = 12 ÷ 3 = 4 hours.
+
+6. NATURAL AND ARTIFICIAL RADIOACTIVITY, FISSION AND FUSION
+Some unstable isotopes occur naturally and decay without human intervention. Artificial radioactivity refers to decay from unstable isotopes produced deliberately, such as some medical tracers. Their decay is still spontaneous once the isotopes exist. Nuclear fission is the splitting of a heavy nucleus into lighter nuclei. Fusion joins light nuclei and powers the Sun. Under suitable conditions either process can release energy. Applications of radioactivity include medical imaging, treatment, age estimation and industrial thickness monitoring. The properties of the radiation and isotope matter to the use.
+
+Example (xi)
+Which process joins light nuclei in the Sun, and which process splits a heavy nucleus?
+Solution
+Fusion joins light nuclei. Fission splits a heavy nucleus into lighter nuclei.
+
+Example (xii)
+Two candidate tracers have similar useful radiation and chemistry. One decays so quickly that very little reaches the measuring stage. The other can be detected throughout the intended observation but persists for less time than a very long-lived candidate. What trade-off does the example illustrate?
+Solution
+The half-life should allow a measurable signal during the observation. Afterward, a shorter persistence can be desirable. A useful choice balances the time required to make and observe the measurement with how long the radioactivity lasts.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Background is 15 counts per minute. A sample gives 255 initially and has a half-life of three hours. Predict the displayed reading after nine hours, assuming the same background and geometry.
+Solution
+The initial net rate is 255 − 15 = 240. Nine hours is three half-lives. The net rate becomes 240 ÷ 8 = 30. Add the background back: the expected reading is 45 counts per minute.
+
+Example (xiv)
+In an introductory model a nucleus begins with A = 226 and Z = 88. It emits one alpha particle and then two beta-minus particles. Find the final A and Z and explain how the element can end with the original atomic number.
+Solution
+After alpha emission, A = 222 and Z = 86. Each beta-minus emission increases Z by one without changing A, so the final A = 222 and Z = 88. The final nucleus is the same element as the starting one but has a different mass number.
+
+QUICK UNDERSTANDING CHECK
+1. What does atomic number count? Answer: Protons.
+2. What is an alpha particle? Answer: A helium nucleus containing two protons and two neutrons.
+3. What change in atomic number occurs during beta-minus decay? Answer: It increases by one.
+4. What fraction of the initial radioactive nuclei remains after three half-lives? Answer: One eighth.
+5. What nuclear process powers the Sun? Answer: Fusion.
+
+PRACTICE CONNECTION
+For symbols, balance the two nuclear numbers separately. For count-rate questions, subtract background before counting halvings and add it back only if the displayed reading is requested.`
+  },
+  {
+    id: 'chemistry-environmental-pollution',
+    title: 'Environmental Pollution, Sources, Effects and Control',
+    body: `1. IDENTIFYING A POLLUTANT
+Pollution occurs when matter or energy is introduced into the environment at levels that cause harm or unwanted change. For a chemistry question, identify the source, the material released and the part of the environment affected. A material can be useful in one place and polluting in another. Fertiliser nutrients support crops in a field, for instance, but an excess reaching a pond can disturb its ecosystem.
+
+Example (i)
+After a spill, oil collects on a creek. Name the pollutant and the environment affected first in this description.
+Solution
+The pollutant is the spilled oil. The immediate effect described is water pollution in the creek.
+
+Example (ii)
+Two sites detect the same chemical. One measured amount is small and contained. The other enters a stream and causes harm. Why is the substance name alone insufficient to describe the impact?
+Solution
+The concentration, where the material goes and what it reaches all influence its effect. The second case includes a pathway and observed harm in water. Detecting the name alone does not establish equal pollution impacts.
+
+2. AIR POLLUTANTS AND THEIR SOURCES
+Incomplete combustion can produce carbon monoxide, CO, which interferes with oxygen transport in blood. Sulfur dioxide, SO₂, can come from burning sulfur-containing fuels or processing sulfide ores. Nitrogen oxides can form during high-temperature combustion. Hydrogen sulfide, H₂S, can come from decomposing sulfur-containing materials or certain industrial streams. Dust and smoke contain suspended particles. Identify the actual source in the question before choosing a control.
+
+Example (iii)
+Which gas is associated with incomplete combustion, CO or CO₂?
+Solution
+CO is associated with incomplete combustion. Complete combustion of carbon forms CO₂ when oxygen is sufficient.
+
+Example (iv)
+A workshop identifies exhaust containing both solid particles and CO. A separator catches the particles. Does this confirm that the CO has also been removed?
+Solution
+No. The particles and CO are different kinds of pollutant. A particle separator can trap solids, whereas CO is a gas and requires a control appropriate to the combustion process or gas stream.
+
+3. ACID RAIN, OZONE AND THE GREENHOUSE EFFECT
+Sulfur dioxide and nitrogen oxides can react in the atmosphere to form acids. The acids can reach land and water as wet or dry deposition and can damage carbonate stone or alter the acidity of water. Ozone high in the stratosphere absorbs much ultraviolet radiation. Some chlorofluorocarbons, or CFCs, release chlorine-containing reactive species there that destroy ozone. Near ground level, ozone is an air pollutant. Greenhouse gases such as carbon dioxide absorb outgoing infrared radiation and affect Earth's temperature balance. These three effects have different mechanisms.
+
+Match each atmospheric effect with its main mechanism.
+
+Example (v)
+Which emitted substances are common precursors of acid rain?
+Solution
+Sulfur dioxide and nitrogen oxides. Their reactions in the air can produce acidic compounds, including sulfuric and nitric acids.
+
+Example (vi)
+A diagram links CFCs to acid deposition and sulfur dioxide to stratospheric ozone loss. Correct both links and state what ozone normally does in the stratosphere.
+Solution
+Sulfur dioxide is a precursor of acid deposition. Some CFC breakdown products can destroy stratospheric ozone. Ozone in that layer helps absorb ultraviolet radiation.
+
+4. SEWAGE, NUTRIENTS AND DISSOLVED OXYGEN
+Untreated sewage can introduce organic substances, nutrients and microbes to water. Decomposers use dissolved oxygen as they break down organic material. Excess nutrients can promote heavy algal growth. When the algae die and decompose, oxygen demand can rise. This nutrient enrichment and its effects are called eutrophication. A low dissolved-oxygen level can harm fish and other aquatic life. Oxygen demand and dissolved oxygen measure different things.
+
+Follow the steps from excess nutrients to lower dissolved oxygen.
+
+Example (vii)
+Why can a pond lose dissolved oxygen after a large amount of sewage enters?
+Solution
+Microorganisms use dissolved oxygen while breaking down organic matter. If oxygen is used faster than it is replaced, the dissolved level falls.
+
+Example (viii)
+Dissolved oxygen falls from 8.0 mg/dm³ to 3.0 mg/dm³. Calculate the percentage decrease and explain why this result alone cannot identify the exact pollutant.
+Solution
+Decrease = 8.0 − 3.0 = 5.0 mg/dm³. Percentage decrease = 5.0 ÷ 8.0 × 100% = 62.5%. Several processes can lower dissolved oxygen. Other evidence, such as a nutrient measurement or a known discharge, is needed to identify the source.
+
+5. OIL SPILLS, SOIL AND PERSISTENCE
+Oil can spread as a film on water and coat surfaces or wildlife. In soil it can affect aeration, plant growth and organisms. Different oil components persist or break down at different rates. A biodegradable substance can be broken down by organisms under suitable conditions. A persistent pollutant stays in the environment for a long time. Some plastics and metal-containing wastes remain for long periods. The ability to decay does not make a large release harmless.
+
+Example (ix)
+Classify vegetable peel and a persistent plastic fragment by their usual biodegradation behaviour.
+Solution
+Vegetable peel is normally biodegradable in suitable conditions. The persistent plastic fragment breaks down biologically very slowly, if at all, under ordinary environmental conditions.
+
+Example (x)
+An oil spill stays partly in soil and partly drains into a river. Explain why this is one source with two routes of environmental pollution.
+Solution
+In soil, the oil can coat grains and affect roots and soil organisms. In the river, oil can spread over water and coat aquatic surfaces or wildlife. The release is the same, while the routes and affected environments differ.
+
+6. CHOOSING A CONTROL AND CHECKING THE RESULT
+Prevention reduces what leaves the source. Gas treatment can reduce particular emissions, particle filters capture dust, and treatment plants can reduce the organic and nutrient loads entering water. Containment can limit oil spread before appropriate collection and recovery. Separate waste handling can keep persistent materials out of soil or streams. To check a control, measure a relevant pollutant or effect before and after under comparable conditions. A clearer sample is insufficient evidence that dissolved substances were removed.
+
+Example (xi)
+Which is more directly useful against visible dust in an exhaust stream, a particle filter or a process that only neutralises dissolved acids?
+Solution
+A suitable particle filter addresses the suspended dust. Acid neutralisation addresses a different chemical property and does not directly trap exhaust dust.
+
+Example (xii)
+A treatment lowers a measured pollutant from 50 to 12 mg/dm³. If the flow volume is unchanged, what percentage of the incoming pollutant was removed?
+Solution
+Removed concentration = 50 − 12 = 38 mg/dm³. Percentage removed = 38 ÷ 50 × 100% = 76%. The equal flow-volume assumption lets the concentration ratio track the mass ratio.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 200 dm³ wastewater batch contains 30 mg/dm³ of a pollutant. Stage 1 removes 60% of it. Stage 2 removes 75% of what remains. Calculate the remaining mass in grams.
+Solution
+Initial mass = 200 × 30 = 6000 mg = 6.0 g. Stage 1 leaves 40%: 6.0 × 0.40 = 2.4 g. Stage 2 leaves 25% of that: 2.4 × 0.25 = 0.60 g. The percentages apply to different masses.
+
+Example (xiv)
+Downstream of a farm and a separate fuel leak, a survey finds unusually high nitrate, heavy algal growth and a surface oil film. Explain which clue supports each pollution source and why skimming the film alone cannot solve both problems.
+Solution
+High nitrate and algal growth support nutrient enrichment, consistent with runoff from the farm. The film supports the fuel leak. Skimming targets the floating oil. Dissolved nitrate and its continued input need a separate control.
+
+QUICK UNDERSTANDING CHECK
+1. Which gas from incomplete combustion interferes with oxygen transport in blood? Answer: Carbon monoxide.
+2. Which two groups of emissions commonly cause acid rain? Answer: Sulfur dioxide and nitrogen oxides.
+3. Which layer of ozone helps absorb ultraviolet radiation? Answer: Stratospheric ozone.
+4. What is nutrient enrichment that can lead to algal growth and oxygen loss called? Answer: Eutrophication.
+5. What is a biodegradable pollutant? Answer: A pollutant that organisms can break down under suitable conditions.
+
+PRACTICE CONNECTION
+Connect source, pollutant, effect and control. When using a percentage, check whether it refers to the starting load or the load remaining after an earlier stage.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const figure = (anchor, description, caption, markup, height = 155) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const panels = entries => {
+    const width = 480 / entries.length;
+    return entries.map(([heading, first, second], index) => {
+      const x = index * width;
+      const center = x + width / 2;
+      return `<rect x="${x+7}" y="25" width="${width-14}" height="105" rx="8" fill="#edf5fb" stroke="#9bbacc"/>
+        <g text-anchor="middle"><text x="${center}" y="54" font-weight="700">${heading}</text>
+        <text x="${center}" y="83" font-size="14">${first}</text><text x="${center}" y="108" font-size="14">${second}</text></g>`;
+    }).join('');
+  };
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-astronomical': [
+      figure('Use the planet-order diagram to locate the inner and outer planets.',
+        'The eight planets are shown in outward order. The main asteroid belt is between Mars and Jupiter.',
+        'Read from the top row to the bottom row. Diameter and distance are not drawn to scale.',
+        `<rect x="14" y="20" width="452" height="83" rx="8" fill="#fbf2e6"/>
+        <rect x="14" y="133" width="452" height="83" rx="8" fill="#eaf4fc"/>
+        <g text-anchor="middle" font-weight="700"><text x="240" y="43">Inner planets · nearest to the Sun</text>
+        <text x="240" y="156">Outer planets · beyond the belt</text></g>
+        ${['Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'].map((name,i)=>{
+          const x=68+(i%4)*114;
+          const y=i<4?65:178;
+          return `<circle cx="${x}" cy="${y}" r="7" fill="${i<4?'#c77746':'#508eb6'}"/><text x="${x}" y="${y+26}" text-anchor="middle" font-size="15">${i+1}. ${name}</text>`;
+        }).join('')}
+        <text x="240" y="123" text-anchor="middle" font-size="14">Main asteroid belt is between positions 4 and 5</text>`, 230),
+      figure('Compare the smallest planet with the farthest planet.',
+        'Mercury is the smallest planet and is nearest to the Sun. Neptune is the farthest planet. Pluto is a dwarf planet.',
+        'Size and orbital distance are separate clues. Pluto belongs in the dwarf-planet category.',
+        panels([['Mercury','Smallest planet','Nearest to the Sun'],['Neptune','Farthest planet','An ice giant'],['Pluto','Dwarf planet','Outside the list of eight']])),
+    ],
+    'chemistry-earth-spheres': [
+      figure('Locate air, water and solid rock in the cross-section.',
+        'Air lies above the surface. A river and groundwater occupy parts of the hydrosphere. The solid rocks form part of the lithosphere.',
+        'Groundwater remains part of the hydrosphere while it occupies spaces within solid materials.',
+        `<rect x="14" y="12" width="452" height="192" rx="9" fill="#eaf4fc"/>
+        <path d="M14 94q85-38 168 0t139 0q55-28 145-4v114H14Z" fill="#e8c99c"/>
+        <path d="M183 94q74 36 138 0l-8 14q-60 46-120-1Z" fill="#60a4d0"/>
+        <path d="M115 168q89-32 170 0" stroke="#60a4d0" stroke-width="9" fill="none"/>
+        <text x="28" y="42" font-weight="700">Atmosphere (air)</text>
+        <text x="20" y="141" font-weight="700">Lithosphere (solid rock)</text>
+        <text x="324" y="126">River water</text><path d="M322 121l-24-7" stroke="#386885"/>
+        <text x="294" y="178">Groundwater</text><path d="M290 173l-18-10" stroke="#386885"/>`, 218),
+      figure('Read the dry-air composition by volume.',
+        'Dry air is approximately 78 percent nitrogen, 21 percent oxygen and 1 percent other gases by volume.',
+        'The amounts are rounded. The small remaining portion is mostly argon. Water vapour is excluded.',
+        `<rect x="25" y="64" width="335.4" height="33" fill="#69a7d1"/>
+        <rect x="360.4" y="64" width="90.3" height="33" fill="#8cc39c"/>
+        <rect x="450.7" y="64" width="4.3" height="33" fill="#cb844b"/>
+        <text x="180" y="86" text-anchor="middle" font-weight="700">Nitrogen 78%</text>
+        <text x="406" y="86" text-anchor="middle" font-weight="700">O₂ 21%</text>
+        <path d="M452 63V39h-20" fill="none" stroke="#386885"/>
+        <text x="424" y="44" text-anchor="end">Other gases ≈ 1%</text>
+        <text x="240" y="127" text-anchor="middle">Composition by volume of dry air</text>`),
+    ],
+    'chemistry-nuclear-basics': [
+      figure('Compare the charges, identities and penetration of the three radiations.',
+        'Alpha has charge plus two and low penetration. Beta minus has charge minus one and intermediate penetration. Gamma is neutral and usually penetrates the farthest in this comparison.',
+        'Charge explains deflection in an electric field. Penetration describes how far the radiation can travel through matter.',
+        panels([['Alpha (+2)','Helium nucleus','Low penetration'],['Beta-minus (−1)','Electron','Intermediate'],['Gamma (0)','Electromagnetic ray','Usually highest']])),
+      figure('Follow the mass-number and atomic-number changes.',
+        'Alpha reduces mass number by four and atomic number by two. Beta minus leaves mass number unchanged and raises atomic number by one. Gamma changes neither.',
+        'The two numbers on a nuclide change independently. Check each number when balancing a decay equation.',
+        panels([['Alpha','A decreases by 4','Z decreases by 2'],['Beta-minus','A stays the same','Z increases by 1'],['Gamma','A stays the same','Z stays the same']])),
+    ],
+    'chemistry-environmental-pollution': [
+      figure('Match each atmospheric effect with its main mechanism.',
+        'Sulfur dioxide and nitrogen oxides can cause acidic deposition. Some CFC breakdown products destroy stratospheric ozone. Greenhouse gases absorb outgoing infrared radiation.',
+        'These processes involve different atmospheric reactions or interactions with radiation.',
+        panels([['Acid deposition','SO₂ and nitrogen oxides','form acids'],['Ozone depletion','Some CFC breakdown','products destroy ozone'],['Greenhouse effect','Gases absorb outgoing','infrared radiation']])),
+      figure('Follow the steps from excess nutrients to lower dissolved oxygen.',
+        'Excess nutrients promote algal growth. When algae die and decompose, oxygen demand increases and dissolved oxygen can fall.',
+        'The oxygen loss is linked to decomposition. Compare this pathway with direct organic inputs such as sewage.',
+        `<g fill="#edf5fb" stroke="#9bbacc"><rect x="8" y="30" width="140" height="96" rx="8"/><rect x="170" y="30" width="140" height="96" rx="8"/><rect x="332" y="30" width="140" height="96" rx="8"/></g>
+        <path d="M150 78h18l-5-4m5 4-5 4m149-4h18l-5-4m5 4-5 4" stroke="#386885" fill="none" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="78" y="61" font-weight="700">Excess nutrients</text><text x="78" y="92">Algae grow</text>
+        <text x="240" y="61" font-weight="700">Decomposition</text><text x="240" y="92">Uses more oxygen</text>
+        <text x="402" y="61" font-weight="700">Oxygen falls</text><text x="402" y="92">Aquatic life stressed</text></g>`),
+    ],
+  });
+}

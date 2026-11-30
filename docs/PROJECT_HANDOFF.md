@@ -82,6 +82,31 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 11 covers Lessons 41–44 on carbohydrates, proteins and enzymes, polymers and rubber, and chemical industries and biotechnology. [Batch 11 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch11-20261130&batch=11)
+Chemistry Batch 12 covers Lessons 45–48 on the Solar System and Moon, Earth's three physical spheres, nuclear chemistry, and environmental pollution. [Batch 12 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch12-20261130&batch=12)
 
-Resume with Astronomical Chemistry at Lesson 45, then check the entire lesson set against the current syllabus before marking coverage complete. Check the final objectives for the Solar System, Earth's natural satellite and Earth's atmosphere, hydrosphere and lithosphere. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
+The syllabus cross-check below maps the 48 preview lessons to all 18 topic headings in the linked syllabus copy. Resume by closing the open subtopic items, then run an objective-by-objective verification. Dated Chemistry and Physics paper imports and live lesson mappings remain pending.
+
+### Chemistry syllabus cross-check
+
+This is a topic-level crosswalk against the [syllabus copy used for the review](https://schoolingng.com/wp-content/uploads/2026/10/JAMB_chemistry_Syllabus.pdf). A row identifies where the main teaching lives. Check the individual objectives before treating a row as fully verified.
+
+| Syllabus topic | Preview lessons | Follow-up from this pass |
+| --- | --- | --- |
+| 1. Separation and purification | 1–2, 33, 46 | Add explicit comparisons for column chromatography and fractional crystallisation. |
+| 2. Chemical combination | 4–5 | Add the law of reciprocal proportions and a numerical example. |
+| 3. Kinetic theory and gas laws | 1, 6 | Check the complete gas-law and graphical objective list. |
+| 4. Atomic structure and bonding | 3, 7–8, 27 | Add the four quantum numbers and a named account of the atomic models and experimental contributions, including Millikan and Moseley. Check orbital shapes and intermolecular-force terminology. |
+| 5. Nuclear chemistry | 3, 47 | New dedicated lesson covers types of radiation, decay equations, half-life and applications. |
+| 6. Solubility | 9, 46 | New lesson adds colloids, suspensions, solvent choice and mol/dm³ of saturated solution. |
+| 7. Environmental pollution | 18, 20–21, 46, 48 | New lessons consolidate dry air, sources, effects and controls. |
+| 8. Acids, bases and salts | 10–12, 38 | Verify the detailed hydrolysis examples and nomenclature. |
+| 9. Redox | 13, 21 | Verify each requested qualitative test and reagent role. |
+| 10. Electrolysis | 14, 23, 25, 28–29 | Check named electrolytes and electrode conditions individually. |
+| 11. Energy changes | 15 | Check the sign conventions and graph examples. |
+| 12. Reaction rates | 16, 31 | Add an explicit iodine-clock interpretation example. |
+| 13. Equilibrium | 17, 20–21, 38 | Check industrial applications alongside the general rules. |
+| 14. Non-metals and their compounds | 9, 18–22 | Check each named gas or ion test, laboratory preparation and treatment for town water supply. |
+| 15. Metals and their compounds | 23–29 | Check each named ion test, compound and alloy against the list. |
+| 16. Organic compounds | 30–43 | Check against individual structures, reactions and uses. |
+| 17. Chemistry and Industry | 17, 20–21, 24, 33, 44 | Lesson 44 consolidates raw materials, industrial classifications and biotechnology. |
+| 18. Astronomical Chemistry | 45–46 | The syllabus copy conflates the smallest planet with the farthest. Lesson 45 teaches the current classifications: Mercury is smallest, Neptune is farthest, and Pluto is a dwarf planet. |
