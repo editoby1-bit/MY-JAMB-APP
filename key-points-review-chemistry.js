@@ -3356,3 +3356,532 @@ Track the jobs of coke, air and limestone separately. When a question describes 
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-copper-alloys',
+    title: 'Copper, Copper(II) Salts and Useful Alloys',
+    body: `1. COPPER ORES AND EXTRACTION
+A red-brown copper wire begins as metal-bearing rock. An oxide ore already contains copper bonded to oxygen. An oxide such as CuO can be reduced with carbon monoxide: CuO + CO → Cu + CO₂. The copper loses oxygen and the carbon monoxide gains it. The exact industrial route depends on the ore and its concentration.
+
+A sulphide ore such as chalcopyrite, CuFeS₂, is commonly concentrated by froth flotation. In a simplified smelting route, air helps remove iron and sulphur. Iron oxide can combine with silica and leave as slag. Oxidising part of the copper(I) sulphide makes copper(I) oxide, which reacts with the remaining sulphide: 2Cu₂O + Cu₂S → 6Cu + SO₂. The crude product can then be refined.
+
+Follow the two ore routes to copper metal.
+
+Example (i)
+Which substance is reduced in CuO + CO → Cu + CO₂?
+Solution
+CuO is reduced. Its copper changes from +2 in CuO to 0 in the metal. CO removes oxygen from CuO and is the reducing agent.
+
+Example (ii)
+In the simplified smelting reaction, 0.80 mol Cu₂O and 0.30 mol Cu₂S are available. Find the maximum amount of Cu and the amount of Cu₂O left.
+Solution
+Each mole of Cu₂S needs 2 mol Cu₂O. The available sulphide uses 0.30 × 2 = 0.60 mol Cu₂O, so Cu₂S is the limiting reactant.
+Copper formed = 0.30 × 6 = 1.80 mol. Oxide left = 0.80 − 0.60 = 0.20 mol.
+
+2. ELECTROLYTIC REFINING AND PROPERTIES
+Copper conducts electricity and heat and is ductile, so it can be drawn into wires. For uses that need high conductivity, crude copper is purified by electrolysis. Impure copper is the positive anode, pure copper is the negative cathode, and a copper(II) sulfate solution containing dilute sulfuric acid is the electrolyte. At the anode Cu → Cu²⁺ + 2e⁻. At the cathode Cu²⁺ + 2e⁻ → Cu. Some less reactive impurities fall as anode sludge. Some more reactive impurities can dissolve and remain in solution under the refining conditions.
+
+Example (iii)
+Which plate gets thicker during refining?
+Solution
+The pure copper cathode gets thicker because Cu²⁺ ions gain electrons there and deposit as copper metal.
+
+Example (iv)
+A refinery transfers 4.0 mol of electrons. Assume that all the cathode current deposits copper. What mass is deposited? Can you infer the mass lost by each impurity from this value? Use Cu = 64 g/mol.
+Solution
+Two moles of electrons deposit one mole of copper. Copper deposited = 4.0 ÷ 2 = 2.0 mol. Mass = 2.0 × 64 = 128 g.
+The charge at the cathode tells us the copper deposited in this model. The impurity losses also depend on which elements are in the anode and what happens to them.
+
+3. PREPARING COPPER(II) SULFATE
+Copper(II) sulfate, CuSO₄, is called copper(II) tetraoxosulfate(VI) in many JAMB questions. One school preparation uses excess insoluble copper(II) oxide with dilute sulfuric acid: CuO + H₂SO₄ → CuSO₄ + H₂O. The excess oxide helps ensure the acid is used up. Filter off the remaining black solid, concentrate the blue filtrate by gentle evaporation, and cool it to crystallise blue CuSO₄·5H₂O. Copper metal itself does not release hydrogen from dilute sulfuric acid in this preparation. Copper(II) sulfate is used in copper plating and in some agricultural fungicides.
+
+Trace how the blue crystals are separated.
+
+Example (v)
+After filtration, is the desired substance on the filter paper or in the liquid?
+Solution
+The excess solid CuO stays on the filter paper. The desired copper(II) sulfate is dissolved in the blue filtrate. Concentration and cooling allow it to form crystals.
+
+Example (vi)
+A preparation starts with 0.120 mol acid and excess CuO. Only 0.090 mol of hydrated crystals is recovered. Calculate the recovery as a percentage of the theoretical amount.
+Solution
+One mole of acid gives one mole of CuSO₄. Each mole of CuSO₄ can give one mole of CuSO₄·5H₂O, so the theoretical amount is 0.120 mol.
+Recovery = actual amount ÷ theoretical amount × 100% = 0.090 ÷ 0.120 × 100% = 75%.
+
+4. TESTING FOR COPPER AND IRON IONS
+A few drops of aqueous sodium hydroxide give a blue precipitate of Cu(OH)₂ with Cu²⁺. This precipitate remains in excess NaOH. A little aqueous ammonia gives a pale-blue precipitate, while excess ammonia can dissolve it to give a deep-blue copper(II) complex. Fe²⁺ gives a green Fe(OH)₂ precipitate with NaOH and it may turn brown in air as iron(II) is oxidised. Fe³⁺ gives a reddish-brown Fe(OH)₃ precipitate at once in the usual test. Record the colour when the reagent is first added.
+
+Example (vii)
+A precipitate dissolves to give a deep-blue solution when aqueous ammonia is in excess. Which ion does this support?
+Solution
+It supports Cu²⁺. Ammonia replaces water around the copper(II) centre to give the characteristic deep-blue complex.
+
+Example (viii)
+Two iron samples both look brown after standing. One turned green as soon as NaOH was added and then darkened. The other was reddish-brown immediately. Identify the original ions.
+Solution
+The first contained Fe²⁺. Its green hydroxide underwent oxidation in air. The second contained Fe³⁺ and formed reddish-brown iron(III) hydroxide immediately. The initial observation distinguishes them.
+
+5. ALLOYS FOR CONSTRUCTION AND JOINING
+Brass is mainly copper and zinc. It is used in fittings and musical instruments. Bronze is traditionally copper and tin, and is used for bearings, statues and some bells. Steel is chiefly iron and carbon. Stainless steel contains chromium and may also contain nickel, depending on the grade. Chromium improves resistance to corrosion. Duralumin is mainly aluminium with copper, magnesium and manganese. It is used in applications needing high strength for low mass.
+
+Example (ix)
+A table pairs brass with copper and tin. Correct the pair and name the copper–tin alloy.
+Solution
+Brass is copper with zinc. The traditional copper–tin alloy is bronze.
+
+Example (x)
+Choose a material for a lightweight aircraft bracket and one for a food-preparation bench that is washed frequently. Give a property for each.
+Solution
+Duralumin suits the bracket because it has useful strength for its low mass. Stainless steel suits the bench because it combines strength with resistance to corrosion.
+
+6. LOW-MELTING AND MAGNETIC ALLOYS
+Traditional soft solder contains tin and lead and melts readily for joining metals. Lead-free solders often use tin with other metals. Traditional type metal contains lead, antimony and tin and was cast into printing type. Permalloy is mainly nickel and iron. It is easily magnetised and demagnetised and is used in magnetic shielding and some cores. Alnico is an iron-based alloy containing aluminium, nickel and cobalt. It is used to make permanent magnets.
+
+Example (xi)
+What distinguishes the jobs of soft solder and type metal?
+Solution
+Soft solder melts to make a joint between parts. Type metal is cast to reproduce the shape of a printing character. Both traditional alloys contain lead and tin, while type metal also contains antimony.
+
+Example (xii)
+A sensor needs a magnet that retains its field and a shield that is readily magnetised by an external field. Select an alloy for each job.
+Solution
+Use alnico for the permanent magnet because it retains magnetisation. Use permalloy for the shield because it is easily magnetised and can provide a path for magnetic flux.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 40.0 kg concentrate contains 60.0% CuO. The reduction stage recovers 90.0% of the copper available in that oxide. Find the copper collected. Use CuO = 80 g/mol and Cu = 64 g/mol.
+Solution
+CuO present = 40.0 × 0.600 = 24.0 kg. Each mole of CuO gives one mole of Cu, so theoretical copper = 24.0 × 64 ÷ 80 = 19.2 kg.
+Collected copper = 19.2 × 0.900 = 17.28 kg, about 17.3 kg.
+
+Example (xiv)
+A workshop has 300 g of brass containing 70.0% copper. It adds 50.0 g of pure copper. Find the new copper percentage and identify the alloy if the other metal is still zinc.
+Solution
+Original copper mass = 300 × 0.700 = 210 g. New copper mass = 210 + 50.0 = 260 g. New total mass = 350 g.
+Copper percentage = 260 ÷ 350 × 100% = about 74.3%. The alloy is still brass because its main components are copper and zinc.
+
+QUICK UNDERSTANDING CHECK
+1. Where does pure copper deposit in electrolytic refining? Answer: On the cathode.
+2. What is the formula of copper(II) sulfate? Answer: CuSO₄.
+3. What colour does Cu²⁺ give with excess aqueous ammonia? Answer: Deep blue.
+4. Which two metals make up brass? Answer: Copper and zinc.
+5. Which alloy is used for permanent magnets, alnico or permalloy? Answer: Alnico.
+
+PRACTICE CONNECTION
+When a metal question gives several observations, keep the ore, the compound, the metal ion and the alloy separate. Use the stage of extraction or the reagent in excess to decide which clue applies.`
+  },
+  {
+    id: 'chemistry-organic-foundations',
+    title: 'Organic Chemistry, Functional Groups and Formulae',
+    body: `1. WHY CARBON FORMS SO MANY COMPOUNDS
+A candle wax molecule may contain a long chain of carbon atoms, while methane has only one carbon atom. Carbon usually makes four covalent bonds. This is its tetravalency. It also bonds to other carbon atoms to form chains, branches and rings. This property is called catenation. A single, double or triple bond counts as one, two or three bonds towards the total of four.
+
+A hydrocarbon contains only carbon and hydrogen. Organic compounds can also contain atoms such as oxygen, nitrogen or halogens. Some simple carbon compounds, such as carbon dioxide and carbonates, are conventionally treated as inorganic.
+
+Use the bond sketch to count four bonds around each carbon.
+
+Example (i)
+Why does CH₃–CH₃ have six hydrogen atoms even though two separate methane molecules would have eight?
+Solution
+Each carbon in ethane uses one of its four bonds to attach to the other carbon. Each has three bonds left for hydrogen. The two groups therefore contain six hydrogens altogether.
+
+Example (ii)
+Fill in the hydrogens in an open carbon chain drawn C=C–C.
+Solution
+The first carbon uses two bonds in the double bond and takes two hydrogens. The middle carbon uses three bonds to carbon and takes one hydrogen. The last uses one bond to carbon and takes three hydrogens. The structure is CH₂=CH–CH₃.
+
+2. WHAT DIFFERENT FORMULAE SHOW
+A molecular formula counts atoms per molecule. A structural formula shows how they are connected. A displayed formula draws the bonds. A condensed structural formula writes connected groups in order. The empirical formula gives the simplest whole-number ratio of atoms.
+
+Example (iii)
+Write the molecular and empirical formulae of CH₃CH₂OH.
+Solution
+The molecular formula is C₂H₆O. The subscripts 2, 6 and 1 have no common factor greater than one, so the empirical formula is also C₂H₆O.
+
+Example (iv)
+Two gases have formulae C₂H₄ and C₃H₆. A report shows the empirical formula CH₂ for both. Can the report identify which gas is in an unlabelled bottle?
+Solution
+No. Dividing 2:4 by 2 and 3:6 by 3 gives 1:2 in both cases. The empirical formula tells the ratio. A molar mass or structural information would help distinguish the gases.
+
+3. FUNCTIONAL GROUPS AND HOMOLOGOUS SERIES
+A functional group is a bond or group of atoms that gives a family of compounds much of its characteristic chemistry. An alkene has C=C. An alkanol or alcohol has –OH on a saturated carbon. An aldehyde has a terminal –CHO group, a ketone has a carbonyl group between carbons, and an alkanoic acid has –COOH. An ester has the arrangement –COO– with a carbon group on the oxygen side. A homologous series has a common general formula and related chemistry. Successive members differ by CH₂ and usually show gradual changes in physical properties.
+
+Compare functional groups on the same short carbon chain.
+
+Example (v)
+Are methanol, CH₃OH, and ethanol, CH₃CH₂OH, successive homologues?
+Solution
+Yes. Both are alkanols with an –OH group. Ethanol has one more carbon atom and two more hydrogen atoms, a difference of CH₂.
+
+Example (vi)
+CH₃CH₂CHO and CH₃COCH₃ both have formula C₃H₆O. Classify each.
+Solution
+CH₃CH₂CHO has a terminal –CHO group, so it is an aldehyde. CH₃COCH₃ has its carbonyl carbon bonded to two other carbons, so it is a ketone. The positions and connections of the atoms determine the class.
+
+4. NAMING SIMPLE ORGANIC COMPOUNDS
+The root meth-, eth-, prop-, but-, pent- or hex- gives the number of carbons in the chosen parent chain, from one to six. For simple examples, choose a longest chain containing the main functional group or multiple bond, then number to give the defining group or bond a low position. The suffix tells the family, for example -ane, -ene, -ol or -oic acid. A methyl group, –CH₃, on the parent chain is named as a branch with its position. In an alkanoic acid, the carbon in –COOH is carbon 1.
+
+Example (vii)
+Name CH₃CH(OH)CH₃.
+Solution
+The parent chain has three carbons, so use prop-. The –OH group is on carbon 2, giving propan-2-ol.
+
+Example (viii)
+Name CH₃CH(CH₃)CH₂COOH. Explain where numbering begins.
+Solution
+The main group is –COOH, so its carbon is number 1. The longest chain containing it has four carbons. The extra methyl group is at carbon 3. The name is 3-methylbutanoic acid.
+
+5. EMPIRICAL FORMULA FROM MASSES
+The steps are mass → amount in moles → simplest whole-number ratio. Use amount = mass ÷ molar mass. For percentage composition, take a 100 g sample so each percentage has the same numerical value in grams. Divide the mole values by the smallest. If all quotients are close to simple fractions, multiply all of them by the same small integer.
+
+Example (ix)
+A compound contains 12 g C and 4 g H. Find its empirical formula. Use C = 12 and H = 1.
+Solution
+Carbon amount = 12 ÷ 12 = 1 mol. Hydrogen amount = 4 ÷ 1 = 4 mol. The ratio is 1:4, giving CH₄.
+
+Example (x)
+A compound contains 24.0 g C, 3.0 g H and 16.0 g O. Find its empirical formula. Use O = 16.
+Solution
+Mole amounts are 24.0 ÷ 12 = 2.00 mol C, 3.0 ÷ 1 = 3.0 mol H and 16.0 ÷ 16 = 1.00 mol O.
+The smallest amount is 1.00 mol. The ratio is 2:3:1, giving C₂H₃O. The empirical formula expresses the ratio and does not need to represent a stable molecule by itself.
+
+6. MOLECULAR FORMULA AND ISOMERISM
+The molecular formula is a whole-number multiple of the empirical formula. Find the multiplier by dividing the molar mass by the empirical formula mass, using the same units. Structural isomers have the same molecular formula and different connections. Rotating or reversing a drawing leaves the connections unchanged.
+
+Example (xi)
+The empirical formula is CH₂ and the molar mass is 56 g/mol. Find the molecular formula.
+Solution
+The empirical formula mass is 12 + 2 = 14 g/mol. The multiplier is 56 ÷ 14 = 4. The molecular formula is C₄H₈.
+
+Example (xii)
+Compare CH₃CH₂CH₂CH₃, the same chain drawn from the other end, and (CH₃)₃CH. How many different structures are there?
+Solution
+There are two. Reversing the first chain does not change which atoms are neighbours. In (CH₃)₃CH, a central carbon is joined to three methyl groups, so it is branched. The straight and branched structures are isomers of C₄H₁₀.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A sample has 4.80 g C, 0.80 g H and 3.20 g O. Its molar mass is 88 g/mol. Find its empirical and molecular formulae.
+Solution
+Mole amounts are 4.80 ÷ 12 = 0.400, 0.80 ÷ 1 = 0.800, and 3.20 ÷ 16 = 0.200.
+Divide by 0.200 to obtain 2:4:1. Empirical formula = C₂H₄O, with mass 44 g/mol. The multiplier is 88 ÷ 44 = 2, giving C₄H₈O₂.
+
+Example (xiv)
+One compound with formula C₃H₆O₂ is an acid, and another is an ester. Give a condensed formula for each and identify the differing group.
+Solution
+Propanoic acid is CH₃CH₂COOH. Its group is –COOH.
+Methyl ethanoate is CH₃COOCH₃. In the ester group, the oxygen on the single-bond side is attached to a carbon. Both have three carbons, six hydrogens and two oxygens, but their atoms are connected differently.
+
+QUICK UNDERSTANDING CHECK
+1. What is catenation? Answer: The ability of atoms of an element to bond to each other in chains or rings.
+2. What does an empirical formula show? Answer: The simplest whole-number atom ratio.
+3. By what group do successive homologues differ? Answer: CH₂.
+4. What suffix is used for an alkanoic acid? Answer: -oic acid.
+5. What stays the same between structural isomers? Answer: Their molecular formula.
+
+PRACTICE CONNECTION
+Count and classify before you name. For composition questions convert to moles first. For isomer questions compare which atoms are attached, rather than where they are drawn on the page.`
+  },
+  {
+    id: 'chemistry-alkanes',
+    title: 'Alkanes, Structural Isomerism and Substitution',
+    body: `1. SATURATED OPEN-CHAIN HYDROCARBONS
+Methane, ethane and propane are the first members of the alkanes. Alkanes are saturated hydrocarbons: every carbon–carbon bond is single. For a straight or branched open-chain alkane, the general formula is CₙH₂ₙ₊₂. In a straight chain of two or more carbons, the two end carbons each carry three hydrogens. Each internal carbon carries two. A ring changes the formula because closing the chain removes two end hydrogens.
+
+Example (i)
+Find the molecular formula of an open-chain alkane with six carbons.
+Solution
+Substitute n = 6 in CₙH₂ₙ₊₂. Hydrogen count = 2 × 6 + 2 = 14. The formula is C₆H₁₄.
+
+Example (ii)
+A hydrocarbon is C₅H₁₀ and all of its carbon–carbon bonds are single. What must be true of its carbon skeleton?
+Solution
+An open-chain alkane with five carbons would have twelve hydrogens. The given formula has two fewer. Since there is no double bond and the molecule is a connected hydrocarbon, a single ring accounts for the two missing hydrogens.
+
+2. DRAWING AND NAMING CHAIN ISOMERS
+Alkanes can have the same molecular formula with different carbon skeletons. Choose the longest continuous carbon chain, even when it bends across a drawing. Number it to give the branches the lower set of positions. For two chains drawn in different orientations, compare their connections before counting them as different isomers.
+
+Compare the carbon skeletons of the three pentane isomers.
+
+Example (iii)
+Name CH₃CH(CH₃)CH₂CH₃.
+Solution
+The longest continuous chain contains four carbons. Number from the end nearest the branch. The name is 2-methylbutane.
+
+Example (iv)
+Construct the three distinct open-chain skeletons with formula C₅H₁₂. Explain why a methyl on carbon 3 of butane gives no extra isomer.
+Solution
+The five-carbon chain is pentane. A four-carbon chain with one methyl branch gives 2-methylbutane. A three-carbon chain with two methyl groups on its middle carbon gives 2,2-dimethylpropane.
+Numbering the four-carbon chain from the other end changes position 3 to position 2. Both drawings describe the same connections.
+
+3. PHYSICAL PROPERTIES AND USES
+Alkanes have weak intermolecular attractions and are non-polar, so they mix poorly with water. As molecules in a straight-chain series get larger, intermolecular attractions generally increase and the boiling point rises. Branching usually lowers the boiling point among isomeric alkanes, because the branched molecules are more compact and have less effective surface contact. Lower alkanes are gases at ordinary temperatures. Heavier ones can occur in liquids or waxes.
+
+Use the boiling-point diagram to compare the pentane isomers.
+
+Example (v)
+Which has a higher boiling point, propane or pentane, and why?
+Solution
+Pentane molecules are larger and have stronger intermolecular attractions. More energy is needed to separate them into the gas phase.
+
+Example (vi)
+Two hydrocarbons have the same molecular formula C₅H₁₂. One is straight-chain and the other is the most highly branched isomer. Which is expected to evaporate more readily at the same temperature?
+Solution
+The highly branched isomer generally has the lower boiling point and the higher vapour pressure at the same temperature. Its smaller effective contact area weakens the attractions between molecules.
+
+4. COMPLETE AND INCOMPLETE COMBUSTION
+Complete combustion with sufficient oxygen produces CO₂ and water. With limited oxygen, carbon monoxide or carbon particles can form. Carbon monoxide is poisonous. Balance carbon and hydrogen first, then count the oxygen atoms needed on the product side.
+
+Example (vii)
+Balance complete combustion of propane, C₃H₈.
+Solution
+Three carbons give 3CO₂ and eight hydrogens give 4H₂O. These products contain 10 oxygen atoms. Balanced equation: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+
+Example (viii)
+At the same temperature and pressure, 10 cm³ of ethane is mixed with 30 cm³ oxygen. Can all the ethane burn completely? Use 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.
+Solution
+At the same temperature and pressure, gas-volume ratios follow the mole ratios. 10 cm³ ethane needs 10 × 7 ÷ 2 = 35 cm³ O₂ for complete combustion. The available oxygen is 5 cm³ short. The exact mixture of incomplete combustion products cannot be read from this equation.
+
+5. HALOGEN SUBSTITUTION
+In substitution, one atom or group replaces another. In the school example of methane chlorination, light initiates the reaction. One hydrogen is replaced by chlorine: CH₄ + Cl₂ → CH₃Cl + HCl. Further substitutions can give CH₂Cl₂, CHCl₃ and CCl₄, so more than one organic product can be present. In the equation, the removed hydrogen appears in hydrogen chloride.
+
+Example (ix)
+Name the organic product of the first chlorination of methane.
+Solution
+Replacing one H by Cl gives CH₃Cl, chloromethane. HCl is the other product.
+
+Example (x)
+Write the overall balanced equation from methane to dichloromethane, treating it as two successive replacements.
+Solution
+Two chlorine atoms enter CH₂Cl₂ and two removed hydrogens each form HCl. The equation is CH₄ + 2Cl₂ → CH₂Cl₂ + 2HCl. Four chlorine atoms are present on each side.
+
+6. USING THE FORMULA AND REACTION EVIDENCE
+An alkane’s relatively low reactivity and its combustion make several alkanes useful fuels. Some halogen derivatives have uses as solvents or chemical feedstocks. Reaction conditions matter when distinguishing classes. An alkane generally leaves the orange colour of bromine water unchanged in the usual room-temperature test without strong light. Under suitable light, halogen substitution is possible. A positive test for unsaturation uses different conditions and is treated in the next lesson.
+
+Example (xi)
+An open-chain hydrocarbon has molar mass 58 g/mol and is known to be an alkane. Find its formula using C = 12 and H = 1.
+Solution
+Molar mass of CₙH₂ₙ₊₂ = 12n + 2n + 2 = 14n + 2. Set this equal to 58. Then 14n = 56 and n = 4, so the formula is C₄H₁₀.
+
+Example (xii)
+A gas with formula C₆H₁₄ gives no rapid change with bromine water away from strong light. Does that observation distinguish hexane from its branched alkane isomers?
+Solution
+No. Both the straight chain and the branches are saturated and have the same molecular formula. They give the same general result in this test. A boiling-point measurement or structural evidence is needed to distinguish them.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Complete combustion of 20 cm³ of a gaseous open-chain alkane consumes 100 cm³ of oxygen with both volumes measured at the same temperature and pressure. Identify the alkane and find the CO₂ volume measured under the same conditions.
+Solution
+For CₙH₂ₙ₊₂, complete combustion gives nCO₂ and (n + 1)H₂O per molecule. Oxygen needed = n + (n + 1) ÷ 2 = (3n + 1) ÷ 2.
+The measured volume ratio is 100 ÷ 20 = 5. Thus 3n + 1 = 10 and n = 3. The alkane is propane. CO₂ volume = 3 × 20 = 60 cm³.
+
+Example (xiv)
+Ignoring further substitution and the 3D arrangement, how many distinct monochloro structural products can be made from 2,2-dimethylpropane? Compare with straight-chain pentane.
+Solution
+In 2,2-dimethylpropane the central carbon has no hydrogen. Its four outer methyl groups are equivalent, so replacing any one hydrogen gives the same structure. There is one product.
+In straight-chain pentane, the two end positions are equivalent and positions 2 and 4 are equivalent. Position 3 is a third distinct site. There are three monochloro structural products.
+
+QUICK UNDERSTANDING CHECK
+1. What is the general formula of an open-chain alkane? Answer: CₙH₂ₙ₊₂.
+2. Which alkane has formula C₃H₈? Answer: Propane.
+3. What two compounds form during complete combustion of an alkane? Answer: Carbon dioxide and water.
+4. Which small molecule is formed alongside CH₃Cl in the first chlorination of methane? Answer: Hydrogen chloride, HCl.
+5. What is the name of (CH₃)₄C? Answer: 2,2-Dimethylpropane.
+
+PRACTICE CONNECTION
+Check whether an alkane question asks for a skeleton, a reaction or a physical property. A molecular formula can narrow the family even when a unique structure needs more evidence.`
+  },
+  {
+    id: 'chemistry-alkenes',
+    title: 'Alkenes, Addition Reactions and Polymers',
+    body: `1. THE DOUBLE BOND AND NAMING
+An alkene contains at least one carbon–carbon double bond. It is unsaturated because atoms can be added across that bond. An open-chain alkene with one double bond and no other unsaturation has general formula CₙH₂ₙ. Ethene is CH₂=CH₂. In naming, choose a longest chain containing the double bond and number it from the end that gives the double bond the lower position.
+
+Example (i)
+Name CH₃CH₂CH=CH₂.
+Solution
+The parent chain has four carbons. Number from the right to put the double bond at carbon 1. Its name is but-1-ene.
+
+Example (ii)
+A compound has formula C₄H₈. A student names it but-1-ene from the formula alone. Give two other possible structures and state what information would narrow the choice.
+Solution
+But-2-ene and cyclobutane also fit C₄H₈. The formula alone gives neither the double-bond position nor conclusive proof of a double bond. An unsaturation test can help separate an alkene from a saturated ring and structural evidence can locate the double bond.
+
+2. STRUCTURAL AND GEOMETRIC ISOMERISM
+But-1-ene and but-2-ene differ in where the double bond lies. They are structural isomers. In but-2-ene each double-bond carbon has a hydrogen and a methyl group. Rotation about C=C is restricted, so the methyl groups can remain on the same side (cis) or opposite sides (trans). These geometric isomers have the same atom connections. A double-bond carbon carrying two identical groups prevents this cis/trans pair.
+
+Compare the methyl groups on either side of the double bond.
+
+Example (iii)
+Does propene, CH₂=CHCH₃, form a cis/trans pair?
+Solution
+No. The CH₂ carbon has two identical hydrogen atoms. Swapping the two hydrogens at that end gives no distinct arrangement.
+
+Example (iv)
+Compare cis-but-2-ene, trans-but-2-ene and 2-methylpropene. Which pair shares the same connections?
+Solution
+The cis and trans forms of but-2-ene share the same connections and differ in arrangement across C=C. The branched 2-methylpropene has a different carbon skeleton.
+
+3. ADDITION REACTIONS
+In a simple addition, a C=C bond becomes C–C, and an atom or group joins each of the two carbons. Ethene adds hydrogen to give ethane, using a suitable catalyst such as nickel. Ethene can add water as steam with an acid catalyst to give ethanol. It adds bromine to give 1,2-dibromoethane in the simplified equation CH₂=CH₂ + Br₂ → CH₂BrCH₂Br.
+
+Example (v)
+What product forms when ethene is hydrogenated? Show what happens to the carbon–carbon bond.
+Solution
+CH₂=CH₂ + H₂ → CH₃CH₃. One hydrogen joins each carbon. The double bond becomes single and ethane forms.
+
+Example (vi)
+A gas mixture contains 12 cm³ ethene and 8 cm³ ethane. It reacts completely with excess hydrogen in a hydrogenation model. How much hydrogen is used and how much ethane is present afterwards, at the same temperature and pressure?
+Solution
+One volume ethene uses one volume hydrogen and gives one volume ethane. The 12 cm³ ethene uses 12 cm³ H₂ and produces 12 cm³ ethane.
+The original ethane is already saturated. Total ethane afterwards = 8 + 12 = 20 cm³.
+
+4. TESTING FOR UNSATURATION
+Bromine water is orange to orange-brown. Under usual test conditions an alkene decolourises it because the double bond reacts with bromine. An alkane leaves it coloured in the ordinary test without strong light. Other reactive compounds, including alkynes, can also decolourise bromine water. Use a test result together with other clues when the options include more than one reactive class.
+
+Example (vii)
+One sample is ethane and the other is ethene. Only sample P rapidly decolourises bromine water at room temperature away from strong light. Identify P.
+Solution
+P is ethene. Its double bond reacts with bromine. Ethane has only single carbon–carbon bonds and leaves the test solution coloured under these conditions.
+
+Example (viii)
+Both an unknown gas and a known ethene sample decolourise bromine water. Is that sufficient evidence that both gases are ethene?
+Solution
+It shows that both react with bromine under the conditions. A different alkene or an alkyne can also give the result. An identification needs more evidence, such as the molar mass and the number of moles of hydrogen taken up.
+
+5. ADDITION POLYMERISATION
+A monomer is a small molecule that joins others to make a polymer. In addition polymerisation, many alkene molecules join. The double bonds open to form a chain of single bonds. In the ideal equation all the monomer atoms remain in the polymer; no small molecule is eliminated. Ethene gives poly(ethene), also called polythene, written [–CH₂–CH₂–]ₙ. Bags and containers can be made from suitable grades.
+
+Follow the ethene monomer into the repeating unit.
+
+Example (ix)
+Write the repeating unit of poly(propene).
+Solution
+Propene is CH₂=CHCH₃. The double bond opens and the methyl group stays on the carbon to which it was attached. The unit is [–CH₂–CH(CH₃)–]ₙ.
+
+Example (x)
+A poly(ethene) chain has a molar mass near 14,000 g/mol. Ignoring end groups, estimate its number of repeat units. Use C = 12 and H = 1.
+Solution
+Each C₂H₄ repeat unit has mass 2 × 12 + 4 × 1 = 28 g/mol. Number of units = 14,000 ÷ 28 = about 500.
+
+6. RUBBER, CROSSLINKS AND VULCANISATION
+Some synthetic rubbers are formed from unsaturated monomers. For instance, polybutadiene is made from buta-1,3-diene. In conventional vulcanisation, sulfur forms links between existing rubber chains. These crosslinks help the material recover its shape and reduce the tendency of chains to slide apart. Making the original long chains and crosslinking those chains are separate steps.
+
+Example (xi)
+Why does crosslinked rubber recover its shape more readily after stretching?
+Solution
+The crosslinks restrict permanent sliding between the chains. When the pull is released, the chains can return towards their earlier arrangement.
+
+Example (xii)
+A report says both a new poly(ethene) chain and vulcanised rubber were made by adding sulfur links. Correct its description of the two processes.
+Solution
+In poly(ethene) production, ethene monomers join through new carbon–carbon bonds to make long chains. In conventional rubber vulcanisation, sulfur links already-formed chains. Chain growth and crosslinking describe different changes.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A mixture of ethene and propane has total gas volume 50 cm³. It consumes 18 cm³ of hydrogen in complete selective hydrogenation, measured at the same temperature and pressure. Find the original gas volumes, then calculate the oxygen volume needed to burn the resulting hydrocarbons completely.
+Solution
+Only ethene uses hydrogen. The 1:1 volume ratio gives 18 cm³ ethene. Propane originally occupies 50 − 18 = 32 cm³.
+Hydrogenation gives 18 cm³ ethane. Ethane needs 3.5 volumes O₂ per volume and propane needs 5. Oxygen needed = 18 × 3.5 + 32 × 5 = 63 + 160 = 223 cm³.
+
+Example (xiv)
+List the open-chain alkene structural isomers of C₄H₈. Count the distinct compounds when geometric isomers are included.
+Solution
+The structural possibilities are but-1-ene, but-2-ene and 2-methylpropene. But-1-ene and 2-methylpropene have a CH₂ end on the double bond, so neither gives a cis/trans pair.
+But-2-ene has one H and one methyl on each double-bond carbon and gives cis and trans forms. The total is 1 + 2 + 1 = 4.
+
+QUICK UNDERSTANDING CHECK
+1. What bond identifies an alkene? Answer: A carbon–carbon double bond.
+2. What general formula applies to open-chain alkenes with one double bond? Answer: CₙH₂ₙ.
+3. What organic product forms when ethene adds hydrogen? Answer: Ethane.
+4. What is observed when ethene reacts with bromine water? Answer: Its orange colour disappears.
+5. What does sulfur do in conventional rubber vulcanisation? Answer: It forms crosslinks between rubber chains.
+
+PRACTICE CONNECTION
+Use the same rules in different contexts. Check what the double bond tells you about naming, shape and addition. In polymer questions, draw the short repeating unit before counting atoms.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 180) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const arrow = (x, y) => `<path d="M${x} ${y}h42l-6-5m6 5-6 5" fill="none" stroke="#315d80" stroke-width="2"/>`;
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-copper-alloys': [
+      diagram('Follow the two ore routes to copper metal.',
+        'Copper oxide can be reduced with carbon monoxide. Copper(I) oxide reacts with copper(I) sulfide in a different smelting route.',
+        'Both routes produce copper. The oxide route shown uses carbon monoxide. The sulphide route shown releases sulfur dioxide.',
+        `<g fill="#edf5fb" stroke="#a0baca"><rect x="18" y="25" width="170" height="53" rx="8"/><rect x="18" y="98" width="170" height="53" rx="8"/><rect x="300" y="25" width="162" height="53" rx="8"/><rect x="300" y="98" width="162" height="53" rx="8"/></g>
+        <g text-anchor="middle"><text x="103" y="57">CuO + CO</text><text x="103" y="130">2Cu₂O + Cu₂S</text><text x="381" y="57">Cu + CO₂</text><text x="381" y="130">6Cu + SO₂</text></g>
+        ${arrow(222,51)}${arrow(222,124)}`),
+      diagram('Trace how the blue crystals are separated.',
+        'The mixture is filtered to remove excess black oxide, then the blue filtrate is concentrated and cooled to crystallise.',
+        'The dissolved salt passes through the filter. Cooling the concentrated solution gives blue crystals.',
+        `<g fill="#edf5fb" stroke="#a0baca"><rect x="12" y="44" width="126" height="84" rx="8"/><rect x="177" y="44" width="126" height="84" rx="8"/><rect x="342" y="44" width="126" height="84" rx="8"/></g>
+        <g text-anchor="middle"><text x="75" y="76" font-weight="700">Filter</text><text x="75" y="101">Remove CuO</text><text x="240" y="76" font-weight="700">Concentrate</text><text x="240" y="101">Blue filtrate</text><text x="405" y="76" font-weight="700">Cool</text><text x="405" y="101">Blue crystals</text></g>
+        <path d="M142 86h30l-6-5m6 5-6 5m142-5h30l-6-5m6 5-6 5" fill="none" stroke="#315d80" stroke-width="2"/>`, 153),
+    ],
+    'chemistry-organic-foundations': [
+      diagram('Use the bond sketch to count four bonds around each carbon.',
+        'In ethane there is one carbon–carbon bond and three carbon–hydrogen bonds around each carbon.',
+        'Each carbon shares one bond with the other carbon. Three bonds on each carbon go to hydrogen.',
+        `<g stroke="#527993" stroke-width="2"><path d="M192 88h96m-104-9V46m0 52v33m-10-43h-43m165-9V46m0 52v33m10-43h43"/></g>
+        <g text-anchor="middle" font-size="20"><text x="184" y="95" font-weight="700">C</text><text x="296" y="95" font-weight="700">C</text><text x="123" y="95">H</text><text x="357" y="95">H</text><text x="184" y="43">H</text><text x="184" y="151">H</text><text x="296" y="43">H</text><text x="296" y="151">H</text></g>`),
+      diagram('Compare functional groups on the same short carbon chain.',
+        'Ethanol has a hydroxyl group, ethanal has a terminal aldehyde group, and ethanoic acid has a carboxyl group.',
+        'The highlighted group changes the family, even when each molecule has two carbons.',
+        `<rect x="202" y="22" width="87" height="140" rx="8" fill="#e4f3e9"/>
+        <g font-size="17"><text x="24" y="57">Ethanol</text><text x="24" y="100">Ethanal</text><text x="24" y="143">Ethanoic acid</text>
+        <text x="148" y="57">CH₃CH₂</text><text x="210" y="57" font-weight="700">–OH</text>
+        <text x="169" y="100">CH₃</text><text x="210" y="100" font-weight="700">–CHO</text>
+        <text x="169" y="143">CH₃</text><text x="210" y="143" font-weight="700">–COOH</text>
+        <text x="315" y="57">Alcohol</text><text x="315" y="100">Aldehyde</text><text x="315" y="143">Carboxylic acid</text></g>`),
+    ],
+    'chemistry-alkanes': [
+      diagram('Compare the carbon skeletons of the three pentane isomers.',
+        'Pentane has a straight chain of five carbons. 2-methylbutane has a four-carbon chain with a branch. 2,2-dimethylpropane has four methyl groups around one central carbon.',
+        'Each skeleton has five carbons. The dots represent carbon atoms and the hydrogens are omitted.',
+        `<g fill="none" stroke="#527993" stroke-width="2"><path d="M26 81l27-19 27 19 27-19 27 19M187 81l30-19 30 19 30-19m-60 0V36m134 45h96m-48 0V38m0 43v40"/></g>
+        <g fill="#206485">${[[26,81],[53,62],[80,81],[107,62],[134,81],[187,81],[217,62],[247,81],[277,62],[217,36],[351,81],[399,81],[447,81],[399,38],[399,121]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4"/>`).join('')}</g>
+        <g text-anchor="middle" font-size="15"><text x="80" y="146">Pentane</text><text x="233" y="146">2-Methylbutane</text><text x="399" y="146">2,2-Dimethylpropane</text></g>`, 164),
+      diagram('Use the boiling-point diagram to compare the pentane isomers.',
+        'At standard pressure pentane boils at approximately 36 degrees Celsius, 2-methylbutane at 28, and 2,2-dimethylpropane at 10.',
+        'The three compounds have the same formula. Increasing branching lowers the normal boiling point in this set.',
+        `<g font-size="15"><text x="13" y="51">Pentane</text><text x="13" y="92">2-Methylbutane</text><text x="13" y="133">2,2-Dimethylpropane</text></g>
+        <g fill="#75a9ca"><rect x="180" y="35" width="216" height="20"/><rect x="180" y="76" width="168" height="20"/><rect x="180" y="117" width="60" height="20"/></g>
+        <text x="402" y="51">36 °C</text><text x="354" y="92">28 °C</text><text x="246" y="133">10 °C</text>
+        <path d="M180 27v123h245" fill="none" stroke="#527993" stroke-width="1.5"/>
+        <g font-size="13" text-anchor="middle"><text x="180" y="168">0</text><text x="240" y="168">10</text><text x="300" y="168">20</text><text x="360" y="168">30</text><text x="420" y="168">40</text><text x="300" y="189">Normal boiling point (°C)</text></g>`, 204),
+    ],
+    'chemistry-alkenes': [
+      diagram('Compare the methyl groups on either side of the double bond.',
+        'In cis-but-2-ene both methyl groups sit above the double bond. In trans-but-2-ene one methyl group is above and one below.',
+        'Both diagrams show but-2-ene. The positions of the methyl groups determine cis or trans.',
+        `<path d="M91 84h54m-54 7h54m-65-10-23-25m101 25 22-25m-100 40-23 25m101-25 22 25M335 84h54m-54 7h54m-65-10-23-25m101 25 22-25m-100 40-23 25m101-25 22 25" fill="none" stroke="#527993" stroke-width="2"/>
+        <g text-anchor="middle"><text x="82" y="94">C</text><text x="153" y="94">C</text><text x="326" y="94">C</text><text x="397" y="94">C</text>
+        <text x="44" y="54">CH₃</text><text x="192" y="54">CH₃</text><text x="44" y="135">H</text><text x="192" y="135">H</text>
+        <text x="288" y="54">CH₃</text><text x="436" y="54">H</text><text x="288" y="135">H</text><text x="436" y="135">CH₃</text>
+        <text x="119" y="165" font-weight="700">cis-but-2-ene</text><text x="363" y="165" font-weight="700">trans-but-2-ene</text></g>`),
+      diagram('Follow the ethene monomer into the repeating unit.',
+        'Many ethene molecules with double bonds form a chain represented by the single-bond repeating unit of polyethene.',
+        'The bonds at the ends of the brackets continue to neighbouring units. The subscript n counts the units.',
+        `<g fill="#edf5fb" stroke="#a0baca"><rect x="27" y="42" width="165" height="90" rx="8"/><rect x="286" y="42" width="167" height="90" rx="8"/></g>
+        <g text-anchor="middle"><text x="110" y="70">Ethene molecules</text><text x="370" y="70">Poly(ethene)</text><text x="110" y="109" font-size="21" font-weight="700">n CH₂=CH₂</text><text x="370" y="109" font-size="21" font-weight="700">[–CH₂–CH₂–]ₙ</text></g>${arrow(217,85)}`, 154),
+    ],
+  });
+}
