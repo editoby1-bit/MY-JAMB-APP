@@ -2223,3 +2223,579 @@ For nitrogen questions, identify its starting and final forms before naming the 
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-sulfur',
+    title: 'Sulfur, Its Compounds and the Contact Process',
+    body: `1. ONE ELEMENT, DIFFERENT SOLID FORMS
+Sulfur can form yellow crystals with different shapes. In rhombic and monoclinic sulfur, the molecules are mostly S₈ rings. The difference is how those rings are packed into the crystal. Different forms of one element in the same physical state are called allotropes.
+
+Rhombic sulfur is the stable crystalline form at ordinary room temperature. Monoclinic sulfur is stable over a higher temperature range below melting and gradually changes to rhombic sulfur when kept at room temperature. Plastic sulfur is a less stable form containing long sulfur chains. Sulfur is used in making sulfuric acid and in vulcanisation, which gives rubber useful changes in strength and elasticity.
+
+Example (i)
+Rhombic sulfur and monoclinic sulfur both contain S₈. Explain how they can still be different allotropes.
+Solution
+Their molecules have the same composition, but the S₈ rings pack in different patterns. Different packing gives different crystal structures and shapes.
+
+Example (ii)
+A yellow sample changes its crystal shape in storage, but elemental analysis finds sulfur alone before and after. Another sample burns and gives SO₂. Explain how these two changes differ.
+Solution
+The stored sample can change from one solid allotrope to another by rearranging sulfur molecules. Both forms contain only sulfur. Burning combines sulfur with oxygen and forms a new compound, SO₂. Elemental analysis of that product would find oxygen as well as sulfur.
+
+2. SULFUR DIOXIDE AND SULFITE
+Sulfur burns in oxygen to give sulfur dioxide, also called sulfur(IV) oxide: S + O₂ → SO₂. SO₂ is an acidic oxide. In water it gives an acidic solution, often represented at this level as sulfurous acid, H₂SO₃. With alkali it forms hydrogensulfite or sulfite depending on how much alkali is present. SO₂ + NaOH → NaHSO₃, and with enough alkali SO₂ + 2NaOH → Na₂SO₃ + H₂O.
+
+Sulfite is SO₃²⁻, called trioxosulfate(IV) in many JAMB questions. In a textbook identification reaction, acid converts it to SO₂ and water. Sulfur dioxide can be a reducing agent, as sulfur at +4 can be oxidised to +6 in sulfate. Acidified manganate(VII) loses its purple colour when reduced by a suitable sample containing SO₂. The gas is a harmful air pollutant and has controlled industrial uses in bleaching and preservation.
+
+Example (iii)
+Which salt forms if one mole of SO₂ reacts with one mole of NaOH in the first stage? What is the salt after adding a further mole of NaOH?
+Solution
+The first mole of alkali gives NaHSO₃. One acidic hydrogen remains. The second mole reacts with it: NaHSO₃ + NaOH → Na₂SO₃ + H₂O. The final salt is sodium sulfite.
+
+Example (iv)
+A colourless gas turns an acidified purple manganate(VII) solution pale. Explain why that observation fits SO₂ better than CO₂ and use oxidation numbers.
+Solution
+In SO₂, sulfur is +4. It can be oxidised to +6 in sulfate, passing electrons to manganate(VII). The manganate(VII) is reduced and loses its purple colour.
+Carbon in CO₂ is already +4, its usual highest oxidation state. CO₂ does not give this reduction in the standard comparison. Both gases can behave as acidic oxides, so acidity alone would not separate them.
+
+3. THE CONTACT PROCESS AND SULFURIC ACID
+The Contact process makes sulfuric acid, H₂SO₄, also called tetraoxosulfate(VI) acid. First sulfur dioxide is produced, for example by burning sulfur. Next SO₂ is oxidised to SO₃ over a vanadium(V) oxide catalyst. The reversible step is 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). Its forward direction releases heat. The catalyst helps the gases approach equilibrium quickly. Industry chooses a working temperature that balances rate and yield.
+
+SO₃ is then absorbed in concentrated sulfuric acid to form oleum, which is converted to sulfuric acid by controlled dilution. Direct contact of SO₃ with water can give a fine acid mist, so the industrial process uses the absorption stage. Dilute sulfuric acid behaves as an acid in neutralisation. Concentrated sulfuric acid can also remove water from certain substances and can oxidise some materials. The acid is used in fertiliser manufacture and lead–acid batteries.
+
+Follow the sulfur from SO₂ through the Contact process.
+
+Example (v)
+Why does adding the catalyst increase the amount of SO₃ produced in a short time while leaving the equilibrium yield at a fixed temperature unchanged?
+Solution
+The catalyst provides a faster route for both directions, so more progress is made in a given short time when starting with reactants. At equilibrium the forward and reverse rates match. The catalyst changes how quickly that state is reached, while the equilibrium composition at the chosen temperature stays the same.
+
+Example (vi)
+A student suggests simply heating the converter as much as possible to increase SO₃ yield. Explain how rate and equilibrium lead to different predictions.
+Solution
+A rise in temperature generally speeds reactions, giving more collisions with enough energy. The forward reaction releases heat, so heating favours the reverse direction at equilibrium. The amount made per hour and the fraction present at equilibrium are different quantities. A compromise temperature and a catalyst address the two concerns together.
+
+4. SULFATE, SULFITE AND SULFIDE TESTS
+The formulas look similar, so start with the ion. Sulfate is SO₄²⁻ and sulfur is +6. Sulfite is SO₃²⁻ and sulfur is +4. Sulfide is S²⁻ and sulfur is −2. In the sulfate test, acidification removes interference from carbonate and sulfite. Barium ions then form a persistent white precipitate of barium sulfate: Ba²⁺ + SO₄²⁻ → BaSO₄(s).
+
+Sulfite can form white barium sulfite before acidification, but it dissolves in acid and the sulfite gives SO₂. Hydrogen sulfide, H₂S, is a weak acid and a reducing agent. It can give dark metal sulfide precipitates, for example black PbS in the standard identification observation. Use the stated chemical test in exam questions. Its smell is unreliable for identification. The chemistry of H₂S also explains why metal ions can sometimes be removed from a solution as insoluble sulfides.
+
+Compare what happens to the two white barium precipitates in dilute acid.
+
+Example (vii)
+Why is a white precipitate after adding barium chloride to an untreated sample insufficient evidence for sulfate?
+Solution
+Several ions can give a white barium compound, including carbonate and sulfite. A white precipitate that persists after appropriate dilute acid treatment supports sulfate. Barium sulfate remains under those conditions.
+
+Example (viii)
+Two white precipitates are BaSO₄ and BaSO₃. One disappears when treated with dilute acid and a gas is produced. Identify it and write an ionic equation.
+Solution
+The solid is BaSO₃. Its sulfite component reacts with acid: BaSO₃(s) + 2H⁺(aq) → Ba²⁺(aq) + SO₂(g) + H₂O(l).
+Atoms balance, and the total charge is +2 on both sides. Barium sulfate persists under the same dilute conditions.
+
+Example (ix)
+A sample gives a black lead sulfide result. Write an ionic equation for its formation from dissolved sulfide and explain why a white barium sulfate test assesses a different sulfur ion.
+Solution
+Pb²⁺ + S²⁻ → PbS(s), giving the black solid. Sulfide contains sulfur at −2. Sulfate is SO₄²⁻ with sulfur at +6 and is detected by a different precipitation reaction. Both ions contain sulfur, but their composition and reactions differ.
+
+5. LINKING REDOX, ACID–BASE REACTIONS AND MOLE RATIOS
+Sulfur changes oxidation number in the converter but keeps its oxidation number in many reactions of sulfates. For example, when sulfuric acid neutralises sodium hydroxide, sulfate remains sulfate. Start by deciding whether the question is about electron transfer, acid neutralisation or precipitation. Then follow the appropriate ions and coefficients.
+
+Example (x)
+Write the complete neutralisation equation for sulfuric acid with sodium hydroxide. How much NaOH neutralises 0.125 mol H₂SO₄?
+Solution
+H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Moles of NaOH = 2 × moles of H₂SO₄, giving 2 × 0.125 = 0.250 mol. Sulfur remains at +6, so the equation shows neutralisation without a change in its oxidation number.
+
+Example (xi)
+In SO₂ → SO₃, how many electrons per sulfur atom are accounted for by the oxidation-number change, and what acts as the oxidising agent in the Contact converter?
+Solution
+Sulfur goes from +4 in SO₂ to +6 in SO₃, an increase of two units. Each sulfur atom formally loses two electrons. Oxygen from O₂ goes from 0 to −2, so oxygen accepts the electrons and is the oxidising agent.
+
+Example (xii)
+A process has 0.40 mol SO₂ and excess O₂. Assume complete conversion and no loss. How much SO₃ forms and how much O₂ is consumed?
+Solution
+Use 2SO₂ + O₂ → 2SO₃. Amount of SO₃ = 0.40 × 2 ÷ 2 = 0.40 mol. Amount of O₂ consumed = 0.40 × 1 ÷ 2 = 0.20 mol. The answer follows from the equation rather than the total number of oxygen atoms in the product alone.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A model batch of 6.40 g of sulfur gives SO₂ completely. The converter then changes 75% of that SO₂ into SO₃. Find the mass of SO₃ and the mass of SO₂ left. Use S = 32 and O = 16.
+Solution
+Moles of sulfur = mass ÷ molar mass = 6.40 ÷ 32 = 0.200 mol. This gives 0.200 mol SO₂.
+Converted SO₂ = 0.75 × 0.200 = 0.150 mol. The converter ratio is 1:1 for SO₂:SO₃, so mass of SO₃ = 0.150 × 80 = 12.0 g.
+SO₂ remaining = 0.200 − 0.150 = 0.050 mol. Its mass is 0.050 × 64 = 3.20 g. The products can weigh more than the starting sulfur because oxygen was added.
+
+Example (xiv)
+An unknown contains a sulfite, a sulfate, or both. An acid-treated sample gives a gas that decolourises acidified manganate(VII). After the gas-producing reaction is complete, barium ions give a white solid that persists in dilute acid. Explain what each result supports.
+Solution
+Acid can convert sulfite to SO₂: SO₃²⁻ + 2H⁺ → SO₂ + H₂O. The gas reducing manganate(VII) supports the presence of sulfite among the stated choices.
+The white solid that persists in dilute acid is consistent with BaSO₄. The prior acid treatment removes sulfite interference. Together, the two observations support the presence of both ions.
+
+QUICK UNDERSTANDING CHECK
+1. What differs between rhombic and monoclinic sulfur? Answer: The way the S₈ rings are packed.
+2. What gas forms when sulfite reacts with acid? Answer: Sulfur dioxide, SO₂.
+3. Which catalyst is used in the Contact converter? Answer: Vanadium(V) oxide.
+4. Which white barium precipitate persists in dilute acid? Answer: Barium sulfate, BaSO₄.
+5. What is sulfur’s oxidation number in SO₃? Answer: +6.
+
+PRACTICE CONNECTION
+Use the formula and the test conditions together. In Contact-process questions, separate the effect on rate from the effect on equilibrium.`
+  },
+  {
+    id: 'chemistry-carbon',
+    title: 'Carbon, Its Oxides, Carbonates, Coal and Coke',
+    body: `1. HOW CARBON’S STRUCTURE CHANGES ITS PROPERTIES
+Pencil marks contain graphite. A diamond can scratch many materials. Both contain carbon alone. In diamond each carbon atom bonds to four others in a rigid three-dimensional network. In graphite each carbon bonds to three others in flat sheets. Bonding within a sheet is strong, but forces between the sheets are weaker, so they can slide.
+
+Some electrons are delocalised across graphite's sheets, meaning they can move through the structure and carry charge. Diamond's bonding electrons are held in its covalent bonds, making ordinary diamond an electrical insulator. Graphene is a single sheet of the graphite structure. Fullerenes are molecular forms of carbon, for example the hollow cage C₆₀.
+
+Compare the bonding in one graphite sheet with the network in diamond.
+
+Example (i)
+Why is graphite suitable for pencil marks while diamond is suitable for cutting?
+Solution
+Layers of graphite can slide and some are rubbed onto the paper. Diamond has strong bonds in three dimensions, which makes its structure hard and useful for cutting.
+
+Example (ii)
+A factory needs a carbon electrode. The material must carry electric charge and stay solid at high temperature. Explain why graphite has both properties.
+Solution
+Some electrons can travel along graphite's layers, so it can carry electric current. The atoms within each layer are strongly bonded. Separating those atoms needs much more energy than sliding one layer past another, which is why a soft substance can still withstand high temperatures.
+
+2. CARBON DIOXIDE AND CARBON MONOXIDE
+CO₂ is carbon(IV) oxide and CO is carbon(II) oxide. Complete combustion of carbon forms CO₂. Incomplete combustion can give CO when the oxygen supply is limited. Burning fuels indoors or in poorly ventilated places can expose people to carbon monoxide. It is colourless and odourless and interferes with oxygen transport in the blood by binding to haemoglobin.
+
+Carbon dioxide is used in some extinguishers and in carbonated drinks. Solid CO₂ is called dry ice. A common textbook source of CO₂ is the reaction of a carbonate such as calcium carbonate with a dilute acid. Carbon monoxide is a useful reducing agent in metallurgy. For example, Fe₂O₃ + 3CO → 2Fe + 3CO₂. The carbon monoxide takes oxygen from the ore.
+
+Example (iii)
+Find the oxidation number of carbon in CO and CO₂. Explain the change when CO becomes CO₂ in iron extraction.
+Solution
+Each oxygen contributes −2. In CO, carbon is +2. In CO₂, carbon is +4. Its oxidation number increases, so CO is oxidised. It removes oxygen from the iron oxide, making it the reducing agent.
+
+Example (iv)
+Two fuels both contain carbon. One burns with plenty of air and one has a restricted supply of air. Why is it unreliable to judge the presence of carbon monoxide by smell?
+Solution
+The fuel with restricted oxygen can undergo incomplete combustion and give CO. Carbon monoxide has no smell. A change in how much oxygen is available can change the combustion products without making the gas detectable by smell.
+
+3. CARBONATES, HYDROGENCARBONATES AND LIMEWATER
+Carbonate is CO₃²⁻ and hydrogencarbonate is HCO₃⁻. Both form CO₂ with sufficient acid. One carbonate ion needs two H⁺, while one hydrogencarbonate ion needs one H⁺. Compare CO₃²⁻ + 2H⁺ → CO₂ + H₂O with HCO₃⁻ + H⁺ → CO₂ + H₂O.
+
+Carbon dioxide turns limewater, aqueous calcium hydroxide, milky because insoluble calcium carbonate forms: CO₂ + Ca(OH)₂ → CaCO₃(s) + H₂O. With excess CO₂ and water, the solid changes into soluble calcium hydrogencarbonate: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂(aq). The milkiness can disappear. The sequence of observations matters.
+
+Follow what happens from clear limewater to a precipitate and then back to a clear solution.
+
+Example (v)
+Why can both sodium carbonate and sodium hydrogencarbonate give a gas that turns limewater milky?
+Solution
+Both salts can give CO₂ when they react with acid. The limewater identifies the gas. It cannot by itself tell whether the substance that released the gas contained CO₃²⁻ or HCO₃⁻.
+
+Example (vi)
+Equal amounts of CO₃²⁻ and HCO₃⁻ are treated separately with sufficient H⁺. Which sample consumes more acid? Do the samples give different amounts of gas?
+Solution
+The equations show two H⁺ per CO₃²⁻ and one H⁺ per HCO₃⁻. The carbonate sample uses twice as much H⁺.
+Both ions contain one carbon atom and give one CO₂ per ion when reaction is complete. Equal moles of the ions therefore give equal moles of CO₂.
+
+Example (vii)
+A student's limewater is clear at the end of the gas test, but a partner saw it briefly go cloudy. What sequence of chemical changes could explain both reports?
+Solution
+At first, CO₂ reacts with limewater and produces suspended CaCO₃, causing cloudiness. Excess CO₂ then converts CaCO₃ into soluble calcium hydrogencarbonate in water. The final clear stage can therefore follow a genuine positive observation.
+
+4. HEATING CARBONATE COMPOUNDS
+Many metal carbonates break down on heating into a metal oxide and CO₂. A common example is CaCO₃(s) → CaO(s) + CO₂(g). Sodium and potassium carbonates are more resistant to heat in the standard school comparison. Sodium hydrogencarbonate does decompose into sodium carbonate, water and CO₂: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂.
+
+In a comparison question, distinguish the starting solid, the solid residue and the gases. A loss in mass after heating can be explained by gases leaving. Mass is conserved when all products are counted.
+
+Example (viii)
+Which is more likely to release CO₂ under ordinary school heating conditions, Na₂CO₃ or NaHCO₃? Name the residue from the one that decomposes.
+Solution
+Sodium hydrogencarbonate decomposes under these conditions. It forms sodium carbonate as its solid residue and releases carbon dioxide and water vapour. Sodium carbonate itself is much more thermally stable under these conditions.
+
+Example (ix)
+A 25.0 g sample of pure CaCO₃ decomposes completely. Calculate the mass of CaO left and check the mass balance. Use Ca = 40, C = 12 and O = 16.
+Solution
+Amount = mass ÷ molar mass. CaCO₃ has molar mass 100 g/mol, so 25.0 ÷ 100 = 0.250 mol reacts.
+The equation gives one mole of CaO and one mole of CO₂ per mole of CaCO₃. CaO mass = 0.250 × 56 = 14.0 g. CO₂ mass = 0.250 × 44 = 11.0 g.
+Total mass = 14.0 + 11.0 = 25.0 g, matching the starting mass. The solid alone weighs less because CO₂ leaves it.
+
+5. COAL, COKE AND SYNTHESIS GAS
+Coal ranges from lower-rank types such as lignite through bituminous coal to anthracite, which generally has a higher fixed carbon content. Peat is a precursor in coal formation. Destructive distillation heats a material with little or no air so it breaks down rather than burning completely. Heating suitable coal this way can produce coke, coal gas, coal tar and ammoniacal liquor. Heating wood with little air can leave charcoal and give condensable liquids and gases.
+
+Coke is a carbon-rich solid used as fuel and as a reducing material in ironmaking. A gasification reaction can convert carbon-rich material into a gas mixture. Synthesis gas, or syngas, contains mainly CO and H₂ and can serve as a feedstock for making chemicals such as methanol after suitable treatment. Syngas and coal gas are mixtures. Their names describe how they are obtained or used.
+
+Example (x)
+Why is destructive distillation of coal different from burning it in excess oxygen?
+Solution
+Destructive distillation uses little or no air, so heating decomposes the coal and leaves carbon-rich coke as well as by-products. With excess oxygen, combustion oxidises carbon much further, releasing CO₂ and leaving mineral ash.
+
+Example (xi)
+A report lists coal tar, coal gas and coke. Which product can serve as a solid reducing material? What clue tells you these products came from processing coal and not simply separating one pure compound?
+Solution
+Coke is the solid carbon-rich reducing material. Coal tar, gas and coke have very different compositions. Their formation together indicates thermal breakdown of the source material, not merely sorting identical molecules.
+
+Example (xii)
+A synthesis-gas sample contains 0.40 mol CO and 0.60 mol H₂. In a simplified methanol material balance, CO + 2H₂ → CH₃OH. Find the theoretical amount of methanol and which gas is left.
+Solution
+To use all 0.40 mol CO would take 0.80 mol H₂, but only 0.60 mol is present. Hydrogen limits the idealised conversion.
+Moles of CH₃OH = moles of H₂ ÷ 2 = 0.30 mol. The same 0.30 mol of CO reacts, leaving 0.40 − 0.30 = 0.10 mol CO.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 20.0 g limestone sample gives 6.60 g CO₂ on complete heating. Assume only CaCO₃ makes the gas and the impurity does not change. Calculate the percentage of CaCO₃ and the mass of solid residue. Use Ca = 40, C = 12 and O = 16.
+Solution
+Moles of CO₂ = 6.60 ÷ 44 = 0.150 mol. From CaCO₃ → CaO + CO₂, this came from 0.150 mol CaCO₃.
+Mass of CaCO₃ = 0.150 × 100 = 15.0 g. Percentage purity = 15.0 ÷ 20.0 × 100 = 75.0%.
+The CaO formed weighs 0.150 × 56 = 8.40 g and the unchanged impurity weighs 20.0 − 15.0 = 5.00 g. Total solid residue = 13.40 g, which also equals 20.0 − 6.60.
+
+Example (xiv)
+One mole of sodium carbonate and one mole of sodium hydrogencarbonate are compared. In Test A both receive excess acid, separately. In Test B fresh equal amounts are heated under conditions that decompose only the hydrogencarbonate. Compare the amounts of CO₂ in both tests.
+Solution
+In Test A, each mole of either salt contains one mole of carbonate-form carbon and releases one mole of CO₂ when treated with enough acid.
+In Test B, sodium carbonate does not decompose under the stated conditions. The equation 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ gives 0.50 mol CO₂ per mole of hydrogencarbonate.
+The other half of the carbon from hydrogencarbonate stays in the sodium carbonate residue. Following the carbon atoms explains why the heat test differs from the acid test.
+
+QUICK UNDERSTANDING CHECK
+1. Why can graphite conduct electricity? Answer: It has delocalised electrons that can move along the sheets.
+2. Which carbon oxide is associated with incomplete combustion? Answer: Carbon monoxide, CO.
+3. Why does CO₂ turn limewater milky? Answer: It forms a suspension of solid calcium carbonate.
+4. What solid forms when calcium carbonate decomposes? Answer: Calcium oxide, CaO.
+5. Which two gases are the main components of synthesis gas? Answer: Carbon monoxide and hydrogen.
+
+PRACTICE CONNECTION
+Track which product is solid, which escapes as gas, and how much carbon stays in the residue.`
+  },
+  {
+    id: 'chemistry-metals-sodium',
+    title: 'Metals, the Reactivity Series and Sodium Compounds',
+    body: `1. PROPERTIES THAT MAKE METALS USEFUL
+A copper wire can be drawn thin and still conduct current. A sheet of aluminium can be bent without breaking. Ductile means able to be drawn into wire. Malleable means able to be shaped by pressing or hammering. The metal structure explains both: layers can slide while the attraction between positive metal ions and delocalised electrons still holds the structure together.
+
+Delocalised electrons are electrons that can move through the metal. They help metals conduct electricity and transfer heat. Properties differ even among metals. Sodium is soft and very reactive, aluminium is relatively light, and copper is a good conductor. Choose the property that the use requires.
+
+Example (i)
+Which property lets copper be pulled into thin wire, and which property makes the finished wire useful in a circuit?
+Solution
+Ductility lets copper be drawn into wire. Electrical conductivity lets mobile electrons carry charge through it. The two properties explain different parts of the same use.
+
+Example (ii)
+Sodium and copper both conduct electricity. Explain why knowing this alone is insufficient to choose a metal for everyday wiring.
+Solution
+Conductivity is only one requirement. The metal also needs to remain stable under the conditions of use and be easy to shape and handle. Copper is ductile and much less reactive than sodium. Sodium readily reacts with moisture, so sharing one metallic property does not make it a suitable replacement.
+
+2. USING THE REACTIVITY SERIES TO THINK ABOUT EXTRACTION
+Think of an ore as rock or mineral material containing enough of a useful metal compound for extraction. The metal often begins as positive ions in a compound. Extraction then involves reduction. For example, an oxide can sometimes transfer oxygen to carbon or carbon monoxide. Very reactive metals such as sodium and aluminium are normally extracted from molten electrolytes using electricity. Some less reactive metals, such as iron or tin, can be recovered from suitable ores by reduction with carbon-based substances. Very unreactive metals such as gold can occur native, meaning already in elemental form.
+
+A more reactive metal usually displaces a less reactive one from an aqueous salt solution when conditions permit. Use this rule for metal pairs such as zinc and copper. Metals that react strongly with water can behave differently in an aqueous mixture because water also reacts.
+
+Compare typical extraction choices for metals at different points in the series.
+
+Example (iii)
+Choose a suitable general extraction route for sodium, iron and gold when gold is present as native particles.
+Solution
+Sodium is highly reactive, so its metal is obtained by electrolysis of a suitable molten salt. Iron can be reduced from its oxides with carbon monoxide in a blast furnace. Native gold is already metal, so physical separation and purification can recover it without first reducing a gold oxide.
+
+Example (iv)
+Zinc displaces copper from copper(II) sulfate solution, but copper does not displace zinc from zinc sulfate under the same conditions. Explain the result and write the equation for the reaction that occurs.
+Solution
+Zinc gives up electrons more readily in this comparison. It is oxidised as Zn → Zn²⁺ + 2e⁻. Cu²⁺ gains those electrons and deposits as Cu.
+The net equation is Zn + Cu²⁺ → Zn²⁺ + Cu. Reversing the roles would ask copper to displace the more reactive zinc, which does not occur under these conditions.
+
+3. SODIUM AND SODIUM CHLORIDE
+Sodium is an alkali metal in Group 1. Its 2,8,1 electron arrangement explains why it often loses one outer electron to form Na⁺. In a textbook equation its reaction with water gives an alkaline product and hydrogen: 2Na + 2H₂O → 2NaOH + H₂. Potassium is also a Group 1 metal and is usually more reactive than sodium.
+
+Sodium chloride occurs in seawater and rock salt. Salt can be recovered from seawater by solar evaporation and crystallisation in salt pans. Brine is a concentrated salt solution. It is used as a starting material in industrial electrolysis and in the Solvay process. Sodium chloride also has food uses. In the standard flame test Na⁺ gives a strong yellow colour. Small sodium contamination can mask weaker flame colours.
+
+Example (v)
+Write the formula of the ion formed when sodium loses one electron. What does a strong yellow flame suggest about a clean sample?
+Solution
+Losing one negatively charged electron leaves Na⁺. A strong yellow flame in the standard test suggests sodium is present. A positive result by itself does not identify the negative ion paired with sodium.
+
+Example (vi)
+One sample of sodium chloride comes from evaporating seawater. Another is part of a solution used to make sodium hydroxide industrially. In which case does the chloride undergo a chemical change?
+Solution
+Evaporation removes water and allows dissolved Na⁺ and Cl⁻ to crystallise as sodium chloride. No new substance is made in that separation. In the electrolysis of brine, chloride ions lose electrons to form chlorine. That change is chemical.
+
+4. SODIUM HYDROXIDE AND METAL HYDROXIDE TESTS
+Electrolysis of brine can produce chlorine, hydrogen and sodium hydroxide. In the school model, chloride is oxidised at the anode. Water is reduced at the cathode, giving H₂ and OH⁻. Na⁺ remains in solution with OH⁻. The products are kept separate in the industrial cell. Sodium hydroxide is used in processes such as soap and paper manufacture and as a reagent for precipitating metal hydroxides.
+
+With limited OH⁻, aluminium, zinc and lead(II) ions form white hydroxide precipitates. These are amphoteric hydroxides and can dissolve in excess strong alkali. In the school comparison, adding aqueous ammonia can help further distinguish some metal ions. Interpret any one test with the full set of observations given in the question.
+
+Example (vii)
+In brine electrolysis, why does hydrogen rather than sodium metal form at the cathode?
+Solution
+The electrolyte contains water as well as Na⁺. Water is reduced under the usual brine conditions: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Na⁺ remains in water, where it is accompanied by the hydroxide ions produced.
+
+Example (viii)
+A solution gives a white precipitate with a little NaOH and is clear again in excess. A student identifies Al³⁺ from this result alone. Explain why the result needs another test.
+Solution
+Al³⁺ can give Al(OH)₃, a white precipitate that dissolves in excess NaOH. However, Zn²⁺ and Pb²⁺ can give a similar observation in this comparison. The test supports an amphoteric hydroxide, but the observations given do not uniquely identify the cation.
+
+5. SODIUM CARBONATE, HYDROGENCARBONATE AND THE SOLVAY PROCESS
+Sodium carbonate, Na₂CO₃, is sodium trioxocarbonate(IV). It is used in glassmaking and can remove calcium hardness by precipitation. Sodium hydrogencarbonate, NaHCO₃, is used in baking mixtures because it gives CO₂ on reaction with acid or upon heating. The two compounds contain different anions.
+
+In the Solvay process, ammonia, carbon dioxide and brine are used so sodium hydrogencarbonate crystallises. A useful overall equation for this stage is NaCl + NH₃ + CO₂ + H₂O → NaHCO₃ + NH₄Cl. Sodium hydrogencarbonate is relatively sparingly soluble in that mixture. It can be separated, then decomposed by heating: 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. The process recycles ammonia, and CO₂ from heating the hydrogencarbonate can be reused.
+
+Trace the solid through the main steps of the Solvay process.
+
+Example (ix)
+Which sodium compound is collected as the first solid in the Solvay process, and what solid is obtained after it is heated?
+Solution
+Sodium hydrogencarbonate, NaHCO₃, crystallises from the mixture. Heating it causes decomposition. The new solid is sodium carbonate, Na₂CO₃, while CO₂ and water leave.
+
+Example (x)
+Why can sodium carbonate soften water containing dissolved Ca²⁺? Write the equation for the key change.
+Solution
+When Na₂CO₃ dissolves, it supplies CO₃²⁻. Calcium combines with it to form insoluble calcium carbonate: Ca²⁺ + CO₃²⁻ → CaCO₃(s). The amount of Ca²⁺ remaining in solution is lowered.
+
+Example (xi)
+A 16.8 g mass of pure NaHCO₃ decomposes completely. How much Na₂CO₃ and CO₂ form? Use Na = 23, H = 1, C = 12 and O = 16.
+Solution
+Amount of NaHCO₃ = mass ÷ molar mass = 16.8 ÷ 84 = 0.200 mol.
+From 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O, 0.200 mol gives 0.100 mol each of Na₂CO₃ and CO₂.
+The masses are 0.100 × 106 = 10.6 g Na₂CO₃ and 0.100 × 44 = 4.40 g CO₂. The remaining 1.80 g is water.
+
+Example (xii)
+Two white salts are NaCl and NaHCO₃. They both give yellow flame tests. Which reported reaction with acid distinguishes NaHCO₃, and why is that clue more specific here?
+Solution
+The yellow flame shows sodium in both, so it cannot distinguish the anions. NaHCO₃ gives CO₂ with dilute acid. NaCl does not give that carbonate-type effervescence under the same dilute conditions. The acid reaction tells you about the hydrogencarbonate ion.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A batch contains 25.0 g of impure sodium hydrogencarbonate. Its unchanged impurity forms no gas. Complete heating releases 4.40 g CO₂. Find the percentage of NaHCO₃ and the mass of Na₂CO₃ made. Use the molar masses from Example (xi).
+Solution
+Amount of CO₂ = mass ÷ molar mass = 4.40 ÷ 44 = 0.100 mol.
+The balanced equation uses two moles of NaHCO₃ per mole of CO₂. Therefore 0.200 mol NaHCO₃ decomposed, weighing 0.200 × 84 = 16.8 g.
+Percentage of NaHCO₃ = 16.8 ÷ 25.0 × 100 = 67.2%.
+One mole of Na₂CO₃ forms per mole of CO₂ in this reaction, so the sodium carbonate made is 0.100 × 106 = 10.6 g. This is the mass of new carbonate, separate from the unchanged impurity.
+
+Example (xiv)
+Compare solid sodium chloride, molten sodium chloride and aqueous sodium chloride. Explain conductivity in each case and predict the cathode product in the two conducting states.
+Solution
+In solid NaCl, the ions are held in a lattice and cannot move freely, so it conducts poorly. Molten NaCl conducts because Na⁺ and Cl⁻ can move. Sodium forms at its cathode: Na⁺ + e⁻ → Na.
+Aqueous NaCl conducts because dissolved ions can move. Its water supplies another possible cathode reaction. Under the usual brine conditions, water is reduced and hydrogen forms instead of sodium metal.
+The existence of mobile ions answers the conductivity question. The substances available to react at the electrode answer the product question.
+
+QUICK UNDERSTANDING CHECK
+1. What does ductile mean? Answer: Able to be drawn into wire.
+2. Which method is suitable for extracting sodium from a suitable molten compound? Answer: Electrolysis.
+3. What colour does sodium give in the usual flame test? Answer: Strong yellow.
+4. Which compound crystallises first in the Solvay process? Answer: Sodium hydrogencarbonate, NaHCO₃.
+5. What solid forms when Ca²⁺ meets CO₃²⁻? Answer: Calcium carbonate, CaCO₃.
+
+PRACTICE CONNECTION
+Identify the ion responsible for each observation. For extraction, start with the metal’s reactivity and the form in which it occurs.`
+  },
+  {
+    id: 'chemistry-calcium',
+    title: 'Calcium Compounds, the Lime Cycle and Cement',
+    body: `1. CALCIUM AND ITS COMMON COMPOUNDS
+Limestone, chalk and many seashells contain calcium carbonate. Calcium also occurs in other compounds in rocks and water. In the periodic table calcium is an alkaline-earth metal in Group 2. Its electron arrangement is 2,8,8,2. Losing two outer electrons gives Ca²⁺.
+
+The formulas CaO, Ca(OH)₂ and CaCO₃ contain the same cation with different anions. CaO is calcium oxide, or quicklime. Ca(OH)₂ is calcium hydroxide, or slaked lime. CaCO₃ is calcium carbonate. The names quicklime, slaked lime and limestone refer to different materials in the lime cycle.
+
+Example (i)
+Predict the formulas of calcium oxide and calcium hydroxide using Ca²⁺, O²⁻ and OH⁻.
+Solution
+One Ca²⁺ balances one O²⁻, giving CaO. Two OH⁻ are needed to balance one Ca²⁺, giving Ca(OH)₂. The brackets show that there are two whole hydroxide ions per calcium ion.
+
+Example (ii)
+A sample labelled lime gives a gas with dilute acid, and that gas turns limewater milky. Which of CaO, Ca(OH)₂ and CaCO₃ fits the result?
+Solution
+The gas is consistent with CO₂. Of the three choices, only CaCO₃ supplies carbonate ions that can release CO₂ when treated with acid. The oxide and hydroxide neutralise acid without making CO₂ when pure.
+
+2. MAKING QUICKLIME AND FOLLOWING THE LIME CYCLE
+Heating calcium carbonate strongly breaks it down: CaCO₃(s) → CaO(s) + CO₂(g). This is calcination. Seashells rich in CaCO₃ can serve as a raw material. Quicklime reacts with water to form calcium hydroxide: CaO + H₂O → Ca(OH)₂. This reaction is called slaking and releases heat.
+
+Calcium hydroxide can react with carbon dioxide to remake calcium carbonate: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. These three changes form the lime cycle. The cycle returns the calcium to its original compound. The oxygen and hydrogen atoms from water and the carbon from CO₂ also need to be followed to balance each step.
+
+Follow the calcium compounds around the lime cycle.
+
+Example (iii)
+Which step releases CO₂ and which step takes up CO₂?
+Solution
+Heating CaCO₃ releases CO₂ and leaves CaO. Calcium hydroxide takes up CO₂ and forms CaCO₃ and H₂O. The middle step takes up water to make calcium hydroxide.
+
+Example (iv)
+A 10.0 g sample of pure CaCO₃ is fully converted first to CaO and then to dry Ca(OH)₂. Calculate the theoretical mass at each step. Use Ca = 40, O = 16, H = 1 and C = 12.
+Solution
+Moles of CaCO₃ = mass ÷ molar mass = 10.0 ÷ 100 = 0.100 mol. Each step gives one mole of the next solid per mole of calcium compound.
+CaO mass = 0.100 × 56 = 5.60 g. Mass falls because 0.100 mol CO₂ leaves. Ca(OH)₂ mass = 0.100 × 74 = 7.40 g. Mass rises at this step because 0.100 mol H₂O is added to the compound.
+
+Example (v)
+Quicklime was accidentally left in moist air and its mass rose. Explain two possible changes and say why a mass increase alone cannot identify which compound is present.
+Solution
+Moisture can first convert CaO to Ca(OH)₂. The hydroxide can then react with CO₂ in air to form CaCO₃. Both steps can add mass to the solid compared with the preceding dry calcium compound. A mass increase shows uptake from the surroundings but cannot by itself distinguish a partly slaked sample from one that has also absorbed CO₂.
+
+3. LIMEWATER, AGRICULTURAL LIME AND HARD WATER
+A clear solution of dissolved calcium hydroxide is limewater. A suspension with undissolved calcium hydroxide is sometimes called milk of lime. Ca(OH)₂ is only slightly soluble but the dissolved portion makes a strongly alkaline solution. Limestone or agricultural lime can be used to reduce soil acidity. Carbonate uses up H⁺ and releases CO₂.
+
+Temporary hardness can involve calcium hydrogencarbonate in solution. Heating it gives a scale of calcium carbonate, CO₂ and water. Calcium ions also react with carbonate from washing soda to form insoluble CaCO₃. Use the observation and decide whether calcium is dissolved or present as a solid.
+
+Example (vi)
+Explain why adding limestone to acidic soil can reduce acidity even though limestone is only sparingly soluble in water.
+Solution
+In acidic soil H⁺ reacts with carbonate from the limestone: CaCO₃ + 2H⁺ → Ca²⁺ + CO₂ + H₂O. The reaction uses up acid and allows more solid to react. Solubility in plain water is a different condition.
+
+Example (vii)
+A kettle develops white scale from water containing calcium hydrogencarbonate. What is the scale, and why can appropriate dilute acid remove it?
+Solution
+Heating gives Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O, so the scale is calcium carbonate. Acid reacts with CaCO₃, forming soluble calcium ions, water and CO₂. The bubbling can come from the carbonate reacting with H⁺.
+
+4. CEMENT AND WHY DIFFERENT MORTARS HARDEN
+Portland cement is made from calcium-rich material, often limestone, and materials supplying silica and alumina, often clay. Heating makes clinker containing mainly calcium silicates and some calcium aluminates. The clinker is ground with a small amount of gypsum, which helps control setting. Cement is a binder. Mix it with water and sand to make cement mortar. Add coarse aggregate as well to make concrete.
+
+Cement hardens mainly as its compounds react with water to make solid hydration products. In contrast, a traditional air-lime mortar contains calcium hydroxide, sand and water. It hardens chiefly when the hydroxide slowly reacts with CO₂ from the air to make calcium carbonate. Both processes can make a rigid solid, but the chemistry and the materials differ.
+
+Compare the materials that drive setting in cement mortar and air-lime mortar.
+
+Example (viii)
+Why does wet cement mortar harden even when evaporation is limited?
+Solution
+Cement particles undergo hydration reactions with water. They form solid products that bind the material together. Limiting evaporation does not stop those reactions if enough water remains for hydration.
+
+Example (ix)
+A block of traditional air-lime mortar is stored where little CO₂ can reach it. Predict how this affects hardening and explain why the same prediction does not follow for ordinary cement mortar.
+Solution
+Air-lime mortar needs CO₂ for Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. A limited supply of CO₂ can slow hardening. Cement mortar hardens mainly by reactions with water. The same CO₂ limitation does not control that primary setting process.
+
+Example (x)
+One mixture contains cement, sand and water. A second has the same ingredients plus crushed stone. Name both mixtures and identify the binder in each.
+Solution
+Cement, sand and water make cement mortar. Adding coarse aggregate such as crushed stone gives concrete. Cement is the binder in both, because its hydration products hold the particles together.
+
+5. IDENTIFYING CALCIUM IONS
+In the usual flame test, a suitable calcium salt gives a brick-red or orange-red flame. Sodium gives a strong yellow flame, which can mask weaker colours in a mixed sample. Calcium also forms a white precipitate with carbonate ions. Several metals form white carbonates or hydroxides, so use the combination of test results to narrow the possibilities.
+
+Example (xi)
+A white salt gives a brick-red flame and gives CO₂ with dilute acid. Which clues identify the positive and negative ions if the only choices are calcium carbonate and sodium carbonate?
+Solution
+The flame is consistent with calcium. The acid reaction is consistent with carbonate in either possible salt. Together the two clues fit calcium carbonate.
+
+Example (xii)
+Two clear chloride solutions contain Ca²⁺ and Na⁺ respectively. Both contain chloride, but only one gives a white precipitate when carbonate is added. Identify it and give the net ionic equation.
+Solution
+Calcium carbonate is sparingly soluble, so the calcium sample gives the precipitate. Ca²⁺ + CO₃²⁻ → CaCO₃(s). Sodium carbonate is soluble under the comparison conditions. Chloride is a spectator ion.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 25.0 g batch of seashell is 80.0% CaCO₃ by mass. Assume the impurity does not react. Calculate the theoretical mass of CaO and the mass of water that the CaO takes up during complete slaking. Use the molar masses from Example (iv).
+Solution
+Mass of CaCO₃ = 25.0 × 0.800 = 20.0 g. Moles = mass ÷ molar mass = 20.0 ÷ 100 = 0.200 mol.
+The first equation gives 0.200 mol CaO, with mass 0.200 × 56 = 11.2 g.
+Slaking requires one mole of water per mole of CaO. Water used = 0.200 × 18 = 3.60 g. The reacting material forms 14.8 g of Ca(OH)₂, with the unchanged impurity counted separately.
+
+Example (xiv)
+Two samples each start with 0.15 mol Ca(OH)₂. The first takes up exactly enough CO₂ to form CaCO₃. The second gets enough additional CO₂ and water to convert all its CaCO₃ into soluble Ca(HCO₃)₂. Compare the total CO₂ taken up and the final appearance.
+Solution
+The first equation consumes one mole of CO₂ per mole of hydroxide, so Sample 1 takes up 0.15 mol CO₂. Suspended CaCO₃ produces a cloudy mixture.
+Sample 2 first takes up the same 0.15 mol CO₂. A further 0.15 mol then reacts with the 0.15 mol CaCO₃: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂. Total CO₂ used = 0.30 mol.
+In Sample 2 the final calcium compound is dissolved, so the original cloudiness disappears under the stated conditions.
+
+QUICK UNDERSTANDING CHECK
+1. What is the formula of quicklime? Answer: CaO.
+2. What forms when CaO reacts with water? Answer: Calcium hydroxide, Ca(OH)₂.
+3. What gas is released when limestone is calcined? Answer: Carbon dioxide.
+4. What process chiefly hardens cement mortar? Answer: Hydration of the cement compounds.
+5. What flame colour is associated with calcium in the usual test? Answer: Brick-red or orange-red.
+
+PRACTICE CONNECTION
+Trace the calcium from start to finish. In building-material questions, identify the binder and what it reacts with during hardening.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 260) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="17" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const flow = (steps) => steps.map(([formula, label], i) => {
+    const x = 10 + i * 160;
+    return `<rect x="${x}" y="56" width="140" height="104" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+      <text x="${x+70}" y="96" text-anchor="middle" font-size="20" font-weight="700">${formula}</text>
+      ${label.map((line, j) => `<text x="${x+70}" y="${124+j*20}" text-anchor="middle" font-size="15">${line}</text>`).join('')}
+      ${i < steps.length-1 ? `<path d="M${x+142} 108h15l-5-5m5 5-5 5" fill="none" stroke="#315d80" stroke-width="2"/>` : ''}`;
+  }).join('');
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-sulfur': [
+      diagram('Follow the sulfur from SO₂ through the Contact process.',
+        'Sulfur dioxide is oxidised to sulfur trioxide. Sulfur trioxide is absorbed to form oleum, from which sulfuric acid is obtained.',
+        'Sulfur is +4 in SO₂ and +6 in both SO₃ and H₂SO₄. The oxidation occurs at the converter stage.', flow([
+          ['SO₂', ['Sulfur dioxide']], ['SO₃', ['Oxidation over', 'a catalyst']], ['H₂SO₄', ['Via oleum']],
+        ]), 200),
+      diagram('Compare what happens to the two white barium precipitates in dilute acid.',
+        'White barium sulfate persists in dilute acid. White barium sulfite disappears and gives sulfur dioxide.',
+        'Both solids start white. Their responses to dilute acid help distinguish them.', `
+        <rect x="18" y="40" width="210" height="172" rx="12" fill="#eef5fb" stroke="#9db8cf"/>
+        <rect x="252" y="40" width="210" height="172" rx="12" fill="#edf7f2" stroke="#9dbfae"/>
+        <g text-anchor="middle"><text x="123" y="75" font-size="23" font-weight="700">BaSO₄</text><text x="357" y="75" font-size="23" font-weight="700">BaSO₃</text>
+          <text x="123" y="107">White solid</text><text x="357" y="107">White solid</text>
+          <text x="123" y="151">In dilute acid</text><text x="357" y="151">In dilute acid</text>
+          <text x="123" y="183" font-weight="650">Solid remains</text><text x="357" y="183" font-weight="650">Solid disappears</text>
+        </g>`),
+    ],
+    'chemistry-carbon': [
+      diagram('Compare the bonding in one graphite sheet with the network in diamond.',
+        'Graphite is shown as two separate portions of hexagonal sheets. A central atom in diamond is shown bonded to four neighbours.',
+        'These partial structures show three neighbours within a graphite sheet and four around a carbon atom in diamond. Each drawn corner or circle represents a carbon atom.', `
+        <rect x="12" y="25" width="223" height="211" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+        <rect x="245" y="25" width="223" height="211" rx="10" fill="#eef7f1" stroke="#9dbfae"/>
+        <text x="123" y="57" text-anchor="middle" font-weight="700">Graphite</text><text x="356" y="57" text-anchor="middle" font-weight="700">Diamond</text>
+        <g fill="none" stroke="#315d80" stroke-width="2">
+          <path d="M42 105l20-16 27 8v22l-20 16-27-8z M89 97l20-16 27 8v22l-20 16-27-8 M136 89l20-16 27 8v22l-20 16-27-8"/>
+          <path d="M42 175l20-16 27 8v22l-20 16-27-8z M89 167l20-16 27 8v22l-20 16-27-8 M136 159l20-16 27 8v22l-20 16-27-8"/>
+          <path d="M89 121v45 M136 113v45" stroke="#9bb1c2" stroke-dasharray="4 4"/>
+          <path d="M350 134L317 90 M350 134L397 101 M350 134L301 163" />
+          <path d="M350 134L388 186" stroke-dasharray="5 4"/>
+        </g>
+        <g fill="#b7d9c9" stroke="#315d80" stroke-width="2"><circle cx="350" cy="134" r="9"/><circle cx="317" cy="90" r="8"/><circle cx="397" cy="101" r="8"/><circle cx="301" cy="163" r="8"/><circle cx="388" cy="186" r="8"/></g>
+        <text x="123" y="223" text-anchor="middle">Separate layers</text><text x="356" y="223" text-anchor="middle">Four neighbours</text>`),
+      diagram('Follow what happens from clear limewater to a precipitate and then back to a clear solution.',
+        'Limewater is clear initially. Adding carbon dioxide forms a milky calcium carbonate suspension. Excess carbon dioxide forms soluble calcium hydrogencarbonate and the mixture clears.',
+        'The middle stage is the positive observation. Excess CO₂ can make the mixture clear again.', flow([
+          ['Clear', ['Limewater']], ['Milky', ['CaCO₃ solid', 'forms']], ['Clear again', ['Excess CO₂ gives', 'Ca(HCO₃)₂(aq)']],
+        ]), 200),
+    ],
+    'chemistry-metals-sodium': [
+      diagram('Compare typical extraction choices for metals at different points in the series.',
+        'Sodium needs electrolysis of a suitable molten salt. Iron oxide can be reduced with carbon monoxide. Native gold is already an element.',
+        'The ore and the metal’s reactivity guide the extraction method.', `
+        <rect x="18" y="25" width="444" height="202" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+        <path d="M20 83H460 M20 145H460 M159 25V227" stroke="#adc1d3"/>
+        <g font-weight="650"><text x="36" y="62">Sodium</text><text x="36" y="120">Iron</text><text x="36" y="183">Native gold</text></g>
+        <text x="180" y="62">Electrolysis of a molten salt</text><text x="180" y="120">Reduction from an oxide ore</text><text x="180" y="183">Separation and purification</text>`),
+      diagram('Trace the solid through the main steps of the Solvay process.',
+        'Ammoniated brine reacts with carbon dioxide. Sodium hydrogencarbonate crystallises. Heating it gives solid sodium carbonate.',
+        'The first solid is sodium hydrogencarbonate. Carbon dioxide and water leave when this solid is heated.', flow([
+          ['Brine', ['With NH₃ and CO₂']], ['NaHCO₃', ['Crystallises']], ['Na₂CO₃', ['Solid after heating']],
+        ]), 200),
+    ],
+    'chemistry-calcium': [
+      diagram('Follow the calcium compounds around the lime cycle.',
+        'Calcium carbonate is heated to calcium oxide and releases carbon dioxide. Adding water gives calcium hydroxide. Absorbing carbon dioxide reforms calcium carbonate.',
+        'Heating releases CO₂, slaking takes up water, and carbonation takes up CO₂.', `
+        <g fill="#edf5fb" stroke="#9db8cf"><rect x="20" y="43" width="132" height="65" rx="9"/><rect x="329" y="43" width="132" height="65" rx="9"/><rect x="173" y="181" width="134" height="65" rx="9"/></g>
+        <g text-anchor="middle" font-size="21" font-weight="700"><text x="86" y="83">CaCO₃</text><text x="395" y="83">CaO</text><text x="240" y="221">Ca(OH)₂</text></g>
+        <path d="M155 77H324l-8-6m8 6-8 6 M383 111L313 180l3-10m-3 10 10-3 M167 182L97 112l10 3m-10-3 3 10" fill="none" stroke="#315d80" stroke-width="2.5"/>
+        <text x="240" y="58" text-anchor="middle">Heat, CO₂ leaves</text><text x="353" y="161">Add H₂O</text><text x="36" y="163">Add CO₂</text>`),
+      diagram('Compare the materials that drive setting in cement mortar and air-lime mortar.',
+        'Cement mortar hardens mainly by reaction with water. Traditional air-lime mortar hardens mainly by reaction with carbon dioxide.',
+        'Both mortars can form a solid binder, but the main reactions have different reactants.', `
+        <rect x="17" y="57" width="211" height="145" rx="10" fill="#edf5fb" stroke="#9db8cf"/>
+        <rect x="252" y="57" width="211" height="145" rx="10" fill="#edf7f2" stroke="#9dbfae"/>
+        <g text-anchor="middle"><text x="122" y="91" font-weight="700">Cement mortar</text><text x="357" y="91" font-weight="700">Air-lime mortar</text>
+        <text x="122" y="133">Water reacts with</text><text x="122" y="158">cement compounds</text>
+        <text x="357" y="133">CO₂ reacts with</text><text x="357" y="158">calcium hydroxide</text></g>`),
+    ],
+  });
+}
