@@ -3885,3 +3885,533 @@ Use the same rules in different contexts. Check what the double bond tells you a
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-petroleum',
+    title: 'Petroleum, Fractional Distillation and Fuel Quality',
+    body: `1. CRUDE OIL AND NATURAL GAS
+A refinery can make petrol, diesel and road bitumen from the same supply of crude oil because the supply already contains many different molecules. Crude oil, also called petroleum, is a mixture made up chiefly of hydrocarbons. It also contains smaller amounts of other compounds. A fraction is a portion collected over a boiling range. It normally contains several substances whose boiling points are close. Natural gas consists chiefly of methane. Liquefied petroleum gas, or LPG, contains mainly propane and butane and can be stored as a liquid under pressure.
+
+Example (i)
+Why does a crude oil sample boil over a range of temperatures?
+Solution
+Its different hydrocarbons have different boiling points. The molecules that enter the vapour more readily are released first, so the remaining liquid has a different composition as heating continues.
+
+Example (ii)
+A cylinder contains liquid made chiefly of propane and butane. A pipeline delivers gas made chiefly of methane. Identify each fuel and explain why the name depends on composition.
+Solution
+The cylinder contains LPG. Pressure allows propane and butane to be stored as liquid. The pipeline delivers natural gas, whose main component is methane. The storage phase and the fuel composition describe different things.
+
+2. HOW THE FRACTIONATING COLUMN WORKS
+Heated crude oil enters the lower part of a fractionating column. Some of it vaporises. The column is hot at the bottom and becomes cooler upwards. Vapour rises, cools, and condenses when it reaches a region cool enough for its components to become liquid. Higher-boiling components condense nearer the bottom. Lower-boiling components can rise farther. The least volatile residue remains at the base. Repeated vaporisation and condensation improve the separation.
+
+Follow the temperature change and the outlets in the column.
+
+Example (iii)
+Two fractions have typical boiling ranges of 40–180 °C and 250–350 °C. Which is drawn off higher?
+Solution
+The 40–180 °C fraction is collected higher. Its vapour needs to reach a cooler part of the column before much of it condenses.
+
+Example (iv)
+A refinery draws off two products with overlapping boiling ranges. Does the overlap prove that the column failed? Explain what a fraction represents.
+Solution
+A fraction contains several hydrocarbons and its cut depends on the operating conditions. Some overlap is possible between neighbouring fractions. A fraction therefore has a boiling range rather than the single boiling point of a pure compound.
+
+3. LINKING FRACTIONS TO THEIR USES
+From the top down, common products include refinery gases for fuel, petrol for spark-ignition engines, naphtha for chemical manufacture and blending, kerosene for aviation fuel and some household uses, and gas oil for diesel and heating. Heavy streams can supply lubricants, waxes or fuel oils after further processing. Bitumen from the heaviest residue is used for road surfacing. Names and boiling ranges vary with the refinery.
+
+Example (v)
+Which is generally more volatile, petrol or bitumen? Relate the difference to their uses.
+Solution
+Petrol evaporates much more readily and can mix with air in an engine. Bitumen is thick and much less volatile and can serve as a binder for road aggregate.
+
+Example (vi)
+A 600 kg crude feed gives 18% petrol fraction and 12% kerosene fraction by mass. How much of each is recovered and how much goes to all other streams if none is lost?
+Solution
+Petrol = 600 × 0.18 = 108 kg. Kerosene = 600 × 0.12 = 72 kg. The other streams account for the balance, 600 − 108 − 72 = 420 kg.
+
+4. CRACKING AND REFORMING
+Cracking splits large hydrocarbon molecules into smaller ones. It can increase the supply of useful fuel-sized molecules and provide alkenes as chemical feedstocks. In an equation such as C₁₀H₂₂ → C₈H₁₈ + C₂H₄, atoms are redistributed and the molecules change. Reforming rearranges hydrocarbon structures to produce fuel components with better resistance to knock. It can generate branched, cyclic or aromatic molecules, depending on the reaction. Fractional distillation, cracking and reforming have different jobs.
+
+Compare what happens to the molecules in the three processes.
+
+Example (vii)
+In C₁₂H₂₆ → C₈H₁₈ + X, determine X and identify its hydrocarbon family if it is open-chain with one double bond.
+Solution
+Subtract the atoms in C₈H₁₈ from C₁₂H₂₆. The remaining four carbons and eight hydrogens give C₄H₈. The stated single double bond makes X an alkene.
+
+Example (viii)
+An operator wants more small alkene molecules from a heavy stream. Another wants to change the structure of a petrol component to improve its knock resistance. Match each need to a process.
+Solution
+Cracking makes smaller molecules and can supply alkenes from a heavy feed. Reforming changes molecular structures and can raise the octane rating of a petrol blend.
+
+5. PETROL QUALITY AND OCTANE NUMBER
+In a spark-ignition engine the fuel–air mixture should burn in a controlled way after the spark. If unburnt mixture ahead of the flame ignites on its own, a pressure disturbance called knock can occur. The octane rating measures resistance to knock under a specified test. In the reference scale, n-heptane is assigned 0 and 2,2,4-trimethylpentane, called isooctane, is assigned 100. An octane rating of 95 describes knock behaviour comparable to the 95% isooctane reference blend by volume under the same test.
+
+Example (ix)
+On the same rating scale, which resists knock better, petrol rated 91 or petrol rated 95?
+Solution
+The 95-rated fuel has greater resistance to knock under that test.
+
+Example (x)
+A label states that a petrol blend has octane number 95. Can you conclude that 95% of the real fuel is isooctane or that it contains more energy per litre than a 91-rated fuel?
+Solution
+The number compares knock resistance to a reference blend. A real petrol can reach that rating with several other hydrocarbons. Its energy per litre depends on composition and is a different measurement.
+
+6. PETROCHEMICALS AND MATERIAL BALANCE
+A petrochemical feedstock is a starting material for manufacturing chemicals, often obtained from petroleum or natural gas. Ethene can make poly(ethene) or ethanol. Propene can make poly(propene). Refinery questions can combine a mass balance with a reaction. Start with the portion that actually reacts, then use the balanced equation.
+
+Example (xi)
+What is the difference between burning ethene as a fuel and using it as a petrochemical feedstock?
+Solution
+When burnt, ethene supplies energy by oxidation. As a feedstock its atoms become part of a product, such as the repeat units of poly(ethene).
+
+Example (xii)
+A 100 kg fraction contains 40 kg ethene. A plant converts 75% of that ethene into poly(ethene) by addition polymerisation. Ignoring losses of the ethene that reacts, find the polymer mass.
+Solution
+Ethene converted = 40 × 0.75 = 30 kg. Addition polymerisation keeps the monomer atoms in the polymer, so the polymer mass is 30 kg. The other 10 kg of ethene has not reacted.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A simplified cracker receives 28.4 kg of C₁₀H₂₂. It converts 75.0% according to C₁₀H₂₂ → C₈H₁₈ + C₂H₄. Calculate the mass of ethene and the mass of unreacted feed. Use C₁₀H₂₂ = 142 g/mol and C₂H₄ = 28 g/mol.
+Solution
+Reacting feed = 28.4 × 0.750 = 21.3 kg. The equation gives one mole of ethene per mole of feed consumed. Ethene mass = 21.3 × 28 ÷ 142 = 4.20 kg.
+Unreacted feed = 28.4 − 21.3 = 7.10 kg. The remainder of the reacting feed becomes C₈H₁₈.
+
+Example (xiv)
+A diagram puts bitumen above kerosene and credits a higher octane rating to the distillation column making new branched molecules. Correct both statements.
+Solution
+Bitumen is a heavy residue drawn from the bottom, while kerosene is a higher outlet. Separation is driven by boiling behaviour. Reforming can help make branched components that improve knock resistance. The distillation column separates hydrocarbon molecules already present in the feed.
+
+QUICK UNDERSTANDING CHECK
+1. What is the main component of natural gas? Answer: Methane.
+2. Which part of a fractionating column is hottest? Answer: The lower part.
+3. Why does a petroleum fraction have a boiling range? Answer: It contains several hydrocarbons with similar boiling points.
+4. Which process breaks large hydrocarbons into smaller ones? Answer: Cracking.
+5. What does the octane number measure? Answer: Resistance of petrol to knock under a specified test.
+
+PRACTICE CONNECTION
+First identify the job in the question: separating, breaking, rearranging or measuring fuel quality. Then use the property or equation that explains that job.`
+  },
+  {
+    id: 'chemistry-alkynes',
+    title: 'Alkynes, Ethyne and Tests for Unsaturation',
+    body: `1. THE CARBON–CARBON TRIPLE BOND
+Ethyne, also called acetylene, is the smallest alkyne. Its displayed structure is H–C≡C–H. Each carbon uses three of its four bonds in the triple bond and one bond to hydrogen. The atoms around a simple triple bond lie in a straight line. An open-chain hydrocarbon with one triple bond and no other unsaturation has the formula CₙH₂ₙ₋₂.
+
+Compare the bond counts in ethane, ethene and ethyne.
+
+Example (i)
+Find the formula of an open-chain alkyne with one triple bond and three carbon atoms.
+Solution
+Use CₙH₂ₙ₋₂ with n = 3. Hydrogen count = 2 × 3 − 2 = 4. The formula is C₃H₄.
+
+Example (ii)
+A compound has formula C₄H₆. Could one triple bond account for the formula? Does the formula prove it contains a triple bond?
+Solution
+An open-chain alkyne with four carbons has 2 × 4 − 2 = 6 hydrogens, so it fits. The formula also fits a molecule with two double bonds, such as CH₂=CH–CH=CH₂. Structural or reaction evidence is needed.
+
+2. NAMING AND LOCATING THE TRIPLE BOND
+Choose a longest chain containing the triple bond. Number from the end that gives its first carbon the lower position and use the suffix -yne. A terminal alkyne has a hydrogen directly attached to a triple-bond carbon at the end of a chain. In an internal alkyne, each triple-bond carbon is attached to another carbon outside the triple bond.
+
+Example (iii)
+Name CH₃CH₂C≡CH.
+Solution
+There are four carbons. Numbering from the H–C≡ end puts the bond at position 1, giving but-1-yne.
+
+Example (iv)
+How many open-chain structural alkynes have four carbons? Explain why placing the triple bond at position 3 adds no new compound.
+Solution
+But-1-yne and but-2-yne are the two structures. A bond shown between carbons 3 and 4 becomes a bond between carbons 1 and 2 when the same chain is numbered from the nearer end. The triple-bond carbons cannot support an extra branch because their remaining single bonds are already used.
+
+3. ETHYNE FROM CALCIUM CARBIDE
+In the standard school equation, water reacts with calcium carbide to produce ethyne and calcium hydroxide: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. Both carbon atoms in the carbide appear in the same ethyne molecule. Calcium remains in the hydroxide. This is a chemical preparation, so the products have different compositions from the starting materials.
+
+Example (v)
+What is the gas and what is the calcium-containing product in the carbide reaction?
+Solution
+The gas is ethyne, C₂H₂. The calcium-containing product is calcium hydroxide, Ca(OH)₂.
+
+Example (vi)
+An impure 16.0 g sample contains 80.0% CaC₂ by mass. Water is in excess. What volume of ethyne is theoretically produced at a stated molar gas volume of 24 dm³/mol? Use CaC₂ = 64 g/mol.
+Solution
+Pure CaC₂ mass = 16.0 × 0.800 = 12.8 g. Amount = 12.8 ÷ 64 = 0.200 mol.
+The equation gives 0.200 mol ethyne. Gas volume = amount × molar gas volume = 0.200 × 24 = 4.8 dm³.
+
+4. ADDITION TO ALKYNES
+A triple bond can take up two molecules of hydrogen per triple bond when fully reduced. Ethyne can first give ethene, then ethane. The two stages make a difference to quantities. Alkynes can also add halogens and decolourise bromine water. Both alkenes and alkynes can give that colour change.
+
+Follow the two additions of hydrogen to ethyne.
+
+Example (vii)
+Write the overall equation for full hydrogenation of ethyne.
+Solution
+C₂H₂ + 2H₂ → C₂H₆. Each mole of ethyne needs two moles of hydrogen to produce one mole of ethane.
+
+Example (viii)
+Two 10 cm³ samples, one ethene and one ethyne, are fully hydrogenated. Find the volume of hydrogen used by each at the same temperature and pressure.
+Solution
+Ethene needs one volume H₂ for every volume of ethene, so it uses 10 cm³. Ethyne needs two volumes H₂ per volume of ethyne, so it uses 20 cm³. Both products are ethane.
+
+5. IDENTIFYING TERMINAL ALKYNES
+In textbook qualitative analysis, terminal alkynes give a precipitate with ammoniacal silver(I) solution because the hydrogen on the end of the triple bond can be replaced by silver. Silver acetylide is the precipitate in the ethyne case. Ammoniacal copper(I) chloride gives a reddish precipitate with terminal alkynes such as ethyne. These are supervised laboratory tests. Internal alkynes lack that end hydrogen, although they can still react with bromine water.
+
+Example (ix)
+Which gives the terminal-alkyne test, but-1-yne or but-2-yne?
+Solution
+But-1-yne gives the test because it has a hydrogen bonded directly to an end carbon of the triple bond. But-2-yne has carbon groups at both ends of the triple bond.
+
+Example (x)
+Two separately identified C₄H₆ alkynes both decolourise bromine water. Only P gives a precipitate in the terminal-alkyne test. Identify the pair.
+Solution
+Both react at a triple bond. The precipitate identifies P as terminal, so P is but-1-yne. The other is the internal alkyne, but-2-yne.
+
+6. COMBUSTION AND USES
+With plentiful oxygen, ethyne burns to carbon dioxide and water: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O. In air it can burn with a sooty flame as some carbon is incompletely oxidised. In oxyacetylene equipment, the very hot flame produced with oxygen is used for welding and cutting metals. Ethyne can also act as a starting material in chemical manufacture.
+
+Example (xi)
+What are the products when ethyne burns completely?
+Solution
+Carbon dioxide and water. There is enough oxygen to oxidise all the carbon to CO₂ and all the hydrogen to H₂O.
+
+Example (xii)
+Calculate the oxygen volume required to burn 16 cm³ ethyne completely and the CO₂ volume produced, all gases measured at the same temperature and pressure.
+Solution
+From the balanced equation, each volume of ethyne needs 5 ÷ 2 = 2.5 volumes of O₂ and produces 4 ÷ 2 = 2 volumes of CO₂.
+Oxygen needed = 16 × 2.5 = 40 cm³. Carbon dioxide produced = 16 × 2 = 32 cm³.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A 30 cm³ sample contains only ethene and ethyne. Full hydrogenation uses 42 cm³ H₂. Calculate the original volume of each hydrocarbon and the volume of ethane formed, at the same temperature and pressure.
+Solution
+If all 30 cm³ were ethene, they would use 30 cm³ hydrogen. Each cm³ of ethyne uses one additional cm³ hydrogen. The extra volume is 42 − 30 = 12 cm³, so there were 12 cm³ ethyne and 18 cm³ ethene.
+Each original molecule gives one ethane molecule. The ethane volume is 30 cm³.
+
+Example (xiv)
+Two open-chain hydrocarbons have molar mass 54 g/mol, decolourise bromine water, and each takes up 2 mol H₂ per mole on complete hydrogenation. One is a terminal alkyne and the other has two double bonds. Give a structure for each and a test result that would separate them.
+Solution
+C₄H₆ has molar mass 4 × 12 + 6 = 54 g/mol. But-1-yne, HC≡CCH₂CH₃, and buta-1,3-diene, CH₂=CHCH=CH₂, fit the formula and hydrogen uptake. Only but-1-yne has the end hydrogen attached to a triple-bond carbon and gives the terminal-alkyne precipitate in the standard comparison.
+
+QUICK UNDERSTANDING CHECK
+1. What bond identifies alkynes? Answer: A carbon–carbon triple bond.
+2. What is the common name of ethyne? Answer: Acetylene.
+3. Which solid reacts with water to give ethyne in the school equation? Answer: Calcium carbide, CaC₂.
+4. How many moles of hydrogen fully hydrogenate one mole of ethyne? Answer: Two moles.
+5. What makes an alkyne terminal? Answer: A hydrogen is attached directly to a carbon at the end of the triple bond.
+
+PRACTICE CONNECTION
+Combine formula, hydrogen uptake and the terminal-alkyne test. A single result can narrow the possibilities and a second clue can determine the structure.`
+  },
+  {
+    id: 'chemistry-benzene',
+    title: 'Benzene and Aromatic Hydrocarbons',
+    body: `1. A RING WITH SHARED ELECTRONS
+Benzene, C₆H₆, is the simplest aromatic hydrocarbon. Six carbon atoms form a flat ring with one hydrogen attached to each carbon. The ring has six delocalised electrons. Delocalised means the electrons are spread around the ring instead of being confined between particular pairs of carbon atoms. All six carbon–carbon bonds in benzene have the same length, intermediate between a typical single and double bond.
+
+Compare the two useful ways of drawing the same benzene ring.
+
+Example (i)
+What does the circle inside a benzene hexagon represent?
+Solution
+It represents the six delocalised electrons shared around the carbon ring. The corners represent the six carbon positions.
+
+Example (ii)
+A model shows three long ring bonds and three short ring bonds in benzene. How should it be changed to match the observed bond lengths?
+Solution
+Make all six ring bonds equal. The alternating-bond formula helps count electrons, while the real molecule has electrons delocalised over all six carbons.
+
+2. AROMATIC AND ALIPHATIC STRUCTURES
+Aromatic compounds such as benzene have a stable ring with a suitable set of delocalised electrons. At this level, benzene and its derivatives are the chief examples. Aliphatic hydrocarbons include open chains and non-aromatic rings. A ring by itself does not make a structure aromatic. Cyclohexane, C₆H₁₂, has a ring of six carbon atoms joined by single bonds. Cyclohexene has a localised double bond and is also non-aromatic.
+
+Example (iii)
+Classify hexane, cyclohexane and benzene as aromatic or aliphatic.
+Solution
+Hexane and cyclohexane are aliphatic. Hexane has an open chain and cyclohexane a non-aromatic ring. Benzene is aromatic.
+
+Example (iv)
+Cyclohexene and benzene are both rings. Which property of benzene explains the difference in classification?
+Solution
+Benzene has electrons delocalised around the whole ring. Cyclohexene has a double bond localised in one part of its ring. A cyclic shape alone is insufficient for aromatic classification.
+
+3. PHYSICAL PROPERTIES AND USES
+Benzene is a volatile, flammable liquid that mixes poorly with water. It is used mainly as a chemical feedstock, for example to make compounds used in plastics and synthetic fibres. Toluene is methylbenzene, C₆H₅CH₃. It is used as a solvent and as a feedstock. Benzene exposure is controlled because it is harmful. A petroleum stream can contain aliphatic and aromatic hydrocarbons.
+
+Example (v)
+Why can benzene separate into its own liquid layer when mixed with water?
+Solution
+Benzene is non-polar and mixes poorly with polar water. The two can form separate liquid layers.
+
+Example (vi)
+Find the molecular formula of methylbenzene and explain whether its ring changes class when one hydrogen is replaced by methyl.
+Solution
+Remove one H from C₆H₆ and attach CH₃: C₆H₅CH₃ = C₇H₈. The ring keeps its delocalised electrons and remains aromatic.
+
+4. SUBSTITUTION KEEPS THE AROMATIC RING
+Benzene commonly reacts by substitution. An atom or group replaces a ring hydrogen. With bromine and an appropriate catalyst such as iron(III) bromide, the overall equation is C₆H₆ + Br₂ → C₆H₅Br + HBr. The product ring remains aromatic. In textbook nitration, benzene gives nitrobenzene, C₆H₅NO₂, with nitric acid in the presence of concentrated sulfuric acid.
+
+Track which group replaces the ring hydrogen.
+
+Example (vii)
+What is the organic product of replacing one benzene hydrogen with Br?
+Solution
+The product is bromobenzene, C₆H₅Br. The remaining bromine atom and the removed hydrogen can form HBr in the overall equation.
+
+Example (viii)
+A student proposes C₆H₆Br₂ as the product of ordinary bromination of benzene with a halogen carrier. Use a formula count to correct the product.
+Solution
+C₆H₆Br₂ would keep all six hydrogens and add both bromine atoms. Ring substitution replaces one H by Br, producing C₆H₅Br. The remaining H and Br are accounted for by HBr.
+
+5. COMPARING BENZENE WITH ALKENES
+An alkene readily adds bromine at an ordinary double bond. Benzene generally leaves bromine water coloured in the ordinary unsaturation test without a catalyst. Addition would disrupt its stabilising electron system around the ring. Under stronger and suitable catalytic conditions, benzene can undergo addition, for example complete hydrogenation to cyclohexane: C₆H₆ + 3H₂ → C₆H₁₂.
+
+Example (ix)
+Which quickly decolourises bromine water in the usual test, cyclohexene or benzene?
+Solution
+Cyclohexene. It has a localised carbon–carbon double bond that reacts with bromine in the usual test. Benzene does not behave like an isolated alkene double bond.
+
+Example (x)
+A refinery hydrogenates 0.40 mol benzene fully to cyclohexane. How much H₂ reacts and how much cyclohexane forms?
+Solution
+The balanced equation uses three moles H₂ for each mole of benzene. Hydrogen reacted = 0.40 × 3 = 1.20 mol. Cyclohexane formed = 0.40 mol. These are the amounts for the stated complete reaction.
+
+6. NUMBERING BENZENE DERIVATIVES
+When two identical groups replace hydrogens on benzene, set one at position 1. Number towards the other along the shorter path. Positions 1,2 are adjacent, 1,3 have one ring carbon between them, and 1,4 are opposite. Some questions call these patterns ortho, meta and para respectively. Turning a drawing leaves the positions relative to each other unchanged.
+
+Example (xi)
+What is the systematic name for a benzene ring with Br at positions 1 and 4?
+Solution
+It is 1,4-dibromobenzene. The two bromine atoms occupy opposite ring positions.
+
+Example (xii)
+A class lists 1,2-, 1,3-, 1,4-, 1,5- and 1,6-dichlorobenzene as five distinct compounds. Which entries describe the same connections?
+Solution
+Reverse the numbering direction while keeping the first chlorine at position 1. The 1,5 form becomes 1,3, and the 1,6 form becomes 1,2. Only three distinct relative positions remain.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+A total of 0.50 mol consists of benzene and cyclohexene. Complete hydrogenation gives only cyclohexane and consumes 0.90 mol H₂. Find the original amount of each and the final amount of cyclohexane.
+Solution
+Cyclohexene consumes one mole of H₂ per mole and benzene consumes three. If the entire 0.50 mol were cyclohexene, it would use 0.50 mol H₂. The extra 0.40 mol is two extra moles of H₂ per mole of benzene.
+Benzene amount = 0.40 ÷ 2 = 0.20 mol. Cyclohexene amount = 0.50 − 0.20 = 0.30 mol. Each molecule gives one cyclohexane molecule, so the final amount is 0.50 mol.
+
+Example (xiv)
+A hydrocarbon gives a compound with formula C₆H₅NO₂ on replacing one H by NO₂. Its six ring carbon–carbon bonds have equal lengths. Deduce the starting formula and identify the ring.
+Solution
+Remove NO₂ and put the lost hydrogen back: C₆H₅ + H = C₆H₆. Six equal ring bonds and ordinary substitution are evidence for a delocalised benzene ring.
+
+QUICK UNDERSTANDING CHECK
+1. What is the molecular formula of benzene? Answer: C₆H₆.
+2. How many delocalised electrons are shared around the benzene ring? Answer: Six.
+3. What kind of reaction commonly replaces a benzene ring hydrogen? Answer: Substitution.
+4. What is methylbenzene also called? Answer: Toluene.
+5. In a benzene ring, which numbered positions are opposite? Answer: Positions 1 and 4.
+
+PRACTICE CONNECTION
+Read benzene questions with both structure and reaction conditions in mind. Use equal bonds and delocalisation to explain the ring, then distinguish ordinary substitution from addition under special conditions.`
+  },
+  {
+    id: 'chemistry-alkanols',
+    title: 'Alkanols, Ethanol and Alcohol Tests',
+    body: `1. THE HYDROXYL GROUP
+Ethanol, CH₃CH₂OH, is an alkanol. An alkanol has an –OH group joined to a saturated carbon in an alkane-based structure. This group is called hydroxyl. A neutral ethanol molecule contains a covalent O–H bond. The general formula for an open-chain saturated monohydric alkanol, with one –OH group, is CₙH₂ₙ₊₂O, also written CₙH₂ₙ₊₁OH. Hydroxyl groups can help alcohol molecules attract water through hydrogen bonding.
+
+Example (i)
+Give the condensed formula and molecular formula of propan-1-ol.
+Solution
+The three-carbon chain has –OH on carbon 1, giving CH₃CH₂CH₂OH. Counting all atoms, including the H in –OH, gives C₃H₈O.
+
+Example (ii)
+Two substances with formula C₂H₆O have structures CH₃CH₂OH and CH₃OCH₃. Which is an alkanol? Explain how their family can differ despite their common formula.
+Solution
+CH₃CH₂OH is an alkanol because it has hydroxyl attached to carbon. In CH₃OCH₃ the oxygen joins two carbon groups and has no attached hydrogen. That structure is an ether. They are structural isomers from different families.
+
+2. PRIMARY, SECONDARY AND TERTIARY ALKANOLS
+Find the carbon directly carrying –OH and count the carbon atoms bonded to it. A primary example such as propan-1-ol has one carbon neighbour. A secondary alkanol has two, and a tertiary alkanol has three. Methanol has no carbon neighbour and is commonly grouped with primary alcohols when explaining its oxidation behaviour. The overall length of the chain does not give the class.
+
+Count the carbon neighbours of the carbon bearing –OH.
+
+Example (iii)
+Classify CH₃CH(OH)CH₃.
+Solution
+The middle carbon carries –OH and touches two other carbons. Propan-2-ol is secondary.
+
+Example (iv)
+Classify (CH₃)₂CHCH₂OH and (CH₃)₃COH. Both structures have four carbons.
+Solution
+In (CH₃)₂CHCH₂OH, the CH₂ bearing –OH touches only one other carbon, so it is primary. In (CH₃)₃COH the hydroxyl-bearing carbon touches three methyl groups, so it is tertiary. A branch matters only if it changes the neighbours of the carbon carrying –OH.
+
+3. PRODUCING ETHANOL BY TWO ROUTES
+During fermentation, enzymes in yeast convert suitable sugars into ethanol and carbon dioxide under limited oxygen. For glucose, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Sugar in palm sap can ferment to give palm wine. Distillation of a fermented liquid gives a more concentrated alcoholic distillate, such as in traditional production of local spirits. Distillation separates and concentrates ethanol already formed. In industry, ethene from petrochemical sources can be hydrated with steam using an acid catalyst: C₂H₄ + H₂O → C₂H₅OH.
+
+Compare the starting materials and products of the two ethanol routes.
+
+Example (v)
+Why are bubbles seen when a sugar solution ferments with yeast?
+Solution
+Carbon dioxide is a product of fermentation. It escapes from the liquid as bubbles while ethanol accumulates in the liquid.
+
+Example (vi)
+A process ferments 90.0 g glucose and gives 80.0% of the theoretical ethanol mass. Find the recovered ethanol. Use glucose = 180 g/mol and ethanol = 46 g/mol.
+Solution
+Glucose amount = 90.0 ÷ 180 = 0.500 mol. One mole glucose gives two moles ethanol, so theoretical ethanol = 1.00 mol, or 46.0 g. Actual mass = 46.0 × 0.800 = 36.8 g.
+
+4. OXIDATION AND THE LUCAS TEST
+Under ordinary school oxidation conditions, a primary alkanol gives an aldehyde first and can go on to a carboxylic acid. Ethanol gives ethanal and then ethanoic acid. A secondary alkanol gives a ketone, for example propan-2-ol gives propanone. A tertiary alkanol resists this mild oxidation because the carbon bearing –OH has no attached hydrogen. With acidified dichromate(VI), a reacting primary or secondary alcohol changes the reagent from orange to green.
+
+The Lucas test is a separate substitution test using concentrated hydrochloric acid and zinc chloride. In the usual school comparison of simple alcohols, a tertiary alkanol turns cloudy quickly, a secondary alkanol more slowly, and a primary alkanol remains clear during the usual room-temperature observation. Cloudiness comes from the poorly water-soluble chloroalkane product.
+
+Example (vii)
+What carbonyl compound forms when propan-2-ol is oxidised under ordinary school conditions?
+Solution
+Propan-2-ol is secondary. Oxidation changes the central CHOH to C=O, giving CH₃COCH₃, propanone.
+
+Example (viii)
+An alcohol gives a green colour with acidified dichromate, and its first isolated carbonyl product has a terminal –CHO group. Which alcohol class is indicated? Explain why the colour change alone gives less information.
+Solution
+The terminal –CHO group identifies an aldehyde, so the starting alcohol was primary. Both primary and secondary alcohols can give the orange-to-green change. The aldehyde product distinguishes the primary alcohol here.
+
+5. OTHER REACTIONS OF THE HYDROXYL GROUP
+Sodium metal can react with an alcohol to produce an alkoxide and hydrogen. For ethanol: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Ethanol can also lose water in a dehydration reaction to form ethene. With a carboxylic acid and suitable acid catalysis, an alkanol can form an ester and water. The reagent and conditions decide which change takes place.
+
+Example (ix)
+What product forms when ethanol loses the elements of water?
+Solution
+C₂H₅OH → C₂H₄ + H₂O. The organic product is ethene. The carbon count stays at two and the product gains a carbon–carbon double bond.
+
+Example (x)
+Calculate the maximum H₂ volume from 0.20 mol dry ethanol and excess sodium in the model equation. Use a molar gas volume of 24 dm³/mol.
+Solution
+Two moles of ethanol give one mole of hydrogen. Hydrogen amount = 0.20 ÷ 2 = 0.10 mol. Volume = amount × molar gas volume = 0.10 × 24 = 2.4 dm³.
+
+6. PHYSICAL PROPERTIES, GLYCEROL AND USES
+Small alkanols such as ethanol mix well with water because hydroxyl groups can hydrogen-bond with it. As the hydrocarbon chain gets much longer, that non-polar part reduces water solubility. Glycerol, or propane-1,2,3-triol, has three hydroxyl groups, one on each carbon. It is a polyhydric alcohol and can form many hydrogen bonds. It is thick, mixes with water and helps retain moisture in products such as creams. Ethanol is used as a solvent and in some fuels or fuel blends. Burning ethanol completely produces CO₂ and water.
+
+Example (xi)
+Why does ethanol mix with water more readily than a long-chain alkanol?
+Solution
+Both contain an –OH group, but ethanol has a small non-polar part. In the long-chain alkanol the larger non-polar chain has a greater influence and water solubility usually falls.
+
+Example (xii)
+One molecule of ethanol has one –OH group and one molecule of glycerol has three. How many moles of hydroxyl groups are present in separate 0.20 mol samples? Which sample can form more hydrogen bonds per molecule?
+Solution
+The ethanol sample has 0.20 mol hydroxyl groups. The glycerol sample has 0.20 × 3 = 0.60 mol hydroxyl groups. Each glycerol molecule has more sites for hydrogen bonding.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+An industrial feed contains 84 g ethene. Hydration gives an 80.0% yield of ethanol. The recovered ethanol is dehydrated again with a 75.0% yield of ethene. Find the final ethene mass. Use ethene = 28 g/mol.
+Solution
+Initial ethene amount = 84 ÷ 28 = 3.00 mol. Hydration is 1:1, so ethanol recovered = 3.00 × 0.800 = 2.40 mol.
+Dehydration is also 1:1. Final ethene = 2.40 × 0.750 = 1.80 mol. Its mass is 1.80 × 28 = 50.4 g.
+
+Example (xiv)
+Three four-carbon alkanols give the following results. P makes an aldehyde on controlled oxidation and has a straight chain. Q makes a ketone. R resists mild oxidation and is quickly cloudy in the Lucas test. Give one structure for each and classify it.
+Solution
+P is butan-1-ol, CH₃CH₂CH₂CH₂OH. The hydroxyl-bearing carbon has one carbon neighbour, so it is primary.
+Q can be butan-2-ol, CH₃CH(OH)CH₂CH₃. Its two carbon neighbours make it secondary and the product is butanone.
+R is 2-methylpropan-2-ol, (CH₃)₃COH. The hydroxyl-bearing carbon has three carbon neighbours and no attached H, consistent with its tertiary behaviour.
+
+QUICK UNDERSTANDING CHECK
+1. What group is characteristic of an alkanol? Answer: The hydroxyl group, –OH.
+2. How many carbon neighbours does the hydroxyl-bearing carbon have in a secondary alkanol? Answer: Two.
+3. What gas is released in alcoholic fermentation of glucose? Answer: Carbon dioxide.
+4. What carbonyl family forms on oxidation of a simple secondary alkanol? Answer: Ketones.
+5. How many hydroxyl groups are in one glycerol molecule? Answer: Three.
+
+PRACTICE CONNECTION
+Circle the carbon that carries –OH before classifying the alcohol. For production and yield questions start with the balanced reaction. For identification use both the reagent observation and the product it forms.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const diagram = (anchor, description, caption, markup, height = 155) => ({
+    anchor,
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 480 ${height}" role="img" aria-label="${description}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg>
+      <figcaption>${caption}</figcaption>
+    </figure>`
+  });
+  const cards = (entries) => entries.map(([top, middle, bottom], index) => {
+    const x = 8 + index * 160;
+    const center = x + 72;
+    return `<rect x="${x}" y="25" width="144" height="104" rx="9" fill="#edf5fb" stroke="#9bbacc"/>
+      <g text-anchor="middle"><text x="${center}" y="57" font-weight="700">${top}</text>
+      <text x="${center}" y="85">${middle}</text><text x="${center}" y="108">${bottom}</text></g>`;
+  }).join('');
+  const arrow = (x, y) => `<path d="M${x} ${y}h46l-7-5m7 5-7 5" fill="none" stroke="#386885" stroke-width="2"/>`;
+  const hexagon = (x, y) => `<polygon points="${x},${y-43} ${x+37},${y-22} ${x+37},${y+22} ${x},${y+43} ${x-37},${y+22} ${x-37},${y-22}" fill="none" stroke="#386885" stroke-width="2"/>`;
+  const aromaticRing = (x, y) => hexagon(x, y) + `<circle cx="${x}" cy="${y}" r="24" fill="none" stroke="#386885" stroke-width="2"/>`;
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-petroleum': [
+      diagram('Follow the temperature change and the outlets in the column.',
+        'The fractionating column is cooler at the top and hotter at the base. Typical outlets go from gases and petrol to kerosene, diesel, heavy streams and residue.',
+        'Lower-boiling fractions are collected higher up. The drawings show the relative outlet positions rather than fixed boiling temperatures.',
+        `<defs><linearGradient id="chem-petroleum-heat" x2="0%" y2="100%"><stop stop-color="#dfedf9"/><stop offset="1" stop-color="#f6cdb4"/></linearGradient></defs>
+        <rect x="135" y="30" width="102" height="233" rx="13" fill="url(#chem-petroleum-heat)" stroke="#6b91a8" stroke-width="2"/>
+        <path d="M188 216V67l-5 8m5-8 5 8M96 205h37l-7-5m7 5-7 5" fill="none" stroke="#386885" stroke-width="2"/>
+        <text x="123" y="54" text-anchor="end">Cooler</text><text x="124" y="250" text-anchor="end">Hotter</text>
+        <text x="19" y="187">Heated</text><text x="19" y="208">crude oil</text>
+        ${[[51,'Refinery gases'],[81,'Petrol / naphtha'],[111,'Kerosene'],[141,'Gas oil / diesel'],[181,'Heavy streams'],[246,'Residue for bitumen']].map(([y,name])=>arrow(237,y)+`<text x="294" y="${y+5}">${name}</text>`).join('')}
+        <text x="186" y="178" text-anchor="middle" transform="rotate(-90 186 158)" font-size="13">Vapour rises</text>`, 283),
+      diagram('Compare what happens to the molecules in the three processes.',
+        'Distillation sorts molecules by boiling behaviour. Cracking splits large molecules. Reforming changes the structure of molecules.',
+        'Use the process name to decide whether bonds change or the existing molecules are simply separated.',
+        cards([['Distillation','Separate by','boiling range'],['Cracking','Split larger','molecules'],['Reforming','Rearrange','structures']])),
+    ],
+    'chemistry-alkynes': [
+      diagram('Compare the bond counts in ethane, ethene and ethyne.',
+        'Ethane has a single carbon bond and six hydrogens. Ethene has a double bond and four hydrogens. Ethyne has a triple bond and two hydrogens.',
+        'Each carbon makes four bonds. As the carbon–carbon bond order rises in this series, fewer bonds are left for hydrogen.',
+        cards([['Ethane','CH₃–CH₃','C₂H₆'],['Ethene','CH₂=CH₂','C₂H₄'],['Ethyne','HC≡CH','C₂H₂']])),
+      diagram('Follow the two additions of hydrogen to ethyne.',
+        'Ethyne adds one hydrogen molecule to give ethene. Ethene adds one further hydrogen molecule to give ethane.',
+        'One mole of ethyne needs two moles of hydrogen for complete conversion to ethane.',
+        `<g text-anchor="middle"><text x="65" y="52" font-weight="700">Ethyne</text><text x="240" y="52" font-weight="700">Ethene</text><text x="415" y="52" font-weight="700">Ethane</text>
+        <text x="65" y="93" font-size="22">HC≡CH</text><text x="240" y="93" font-size="22">CH₂=CH₂</text><text x="415" y="93" font-size="22">CH₃–CH₃</text>
+        <text x="151" y="74">+ H₂</text><text x="328" y="74">+ H₂</text></g>${arrow(128,86)}${arrow(305,86)}`, 123),
+    ],
+    'chemistry-benzene': [
+      diagram('Compare the two useful ways of drawing the same benzene ring.',
+        'Both drawings represent benzene. The first has three alternating double bonds and the second uses a circle for delocalised electrons.',
+        'The circle highlights delocalisation. Each corner of either drawing represents a carbon bonded to hydrogen.',
+        `${hexagon(122,66)}${aromaticRing(361,66)}
+        <path d="M124 31l27 16m0 37-27 16M94 48v36" fill="none" stroke="#386885" stroke-width="2"/>
+        <g text-anchor="middle"><text x="122" y="137">Alternating-bond formula</text><text x="361" y="137">Delocalised ring</text></g>`),
+      diagram('Track which group replaces the ring hydrogen.',
+        'Benzene plus bromine gives bromobenzene plus hydrogen bromide. The aromatic ring remains in the organic product.',
+        'Br takes the place of one ring H. The removed H and the second Br form HBr.',
+        `${aromaticRing(63,78)}${aromaticRing(324,78)}
+        <path d="M361 56l26-14" stroke="#386885" stroke-width="2"/>
+        <text x="393" y="45" font-weight="700">Br</text><text x="129" y="84">+ Br₂</text><text x="410" y="84">+ HBr</text>${arrow(205,78)}
+        <g text-anchor="middle"><text x="63" y="145">Benzene</text><text x="324" y="145">Bromobenzene</text></g>`, 168),
+    ],
+    'chemistry-alkanols': [
+      diagram('Count the carbon neighbours of the carbon bearing –OH.',
+        'The carbon bearing hydroxyl is highlighted. It has one carbon neighbour in propan-1-ol, two in propan-2-ol and three in 2-methylpropan-2-ol.',
+        'Count the carbons directly connected to the highlighted carbon. The hydrogen and oxygen of the hydroxyl group do not enter the count.',
+        `<g text-anchor="middle" font-weight="700"><text x="80" y="28">Primary</text><text x="240" y="28">Secondary</text><text x="400" y="28">Tertiary</text></g>
+        <rect x="8" y="44" width="464" height="53" rx="8" fill="#edf5fb"/>
+        <g font-size="14" text-anchor="middle">
+        <text x="80" y="76">CH₃CH₂<tspan fill="#8b381d" font-weight="700">CH₂</tspan>OH</text>
+        <text x="240" y="76">CH₃<tspan fill="#8b381d" font-weight="700">CH</tspan>(OH)CH₃</text>
+        <text x="400" y="76">(CH₃)₃<tspan fill="#8b381d" font-weight="700">C</tspan>OH</text></g>
+        <g text-anchor="middle" font-size="14"><text x="80" y="122">1 carbon neighbour</text><text x="240" y="122">2 carbon neighbours</text><text x="400" y="122">3 carbon neighbours</text></g>`, 141),
+      diagram('Compare the starting materials and products of the two ethanol routes.',
+        'Fermentation turns glucose into ethanol and carbon dioxide. Hydration adds water to ethene to make ethanol.',
+        'The equations give a 1:2 glucose-to-ethanol ratio and a 1:1 ethene-to-ethanol ratio.',
+        `<rect x="14" y="21" width="452" height="130" rx="9" fill="#edf5fb" stroke="#9bbacc"/>
+        <g text-anchor="middle"><text x="240" y="46" font-weight="700">Fermentation</text><text x="240" y="70">C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂</text>
+        <text x="240" y="106" font-weight="700">Hydration</text><text x="240" y="131">C₂H₄ + H₂O → C₂H₅OH</text></g>`, 166),
+    ],
+  });
+}

@@ -82,6 +82,6 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 8 covers Lessons 29–32. It closes the metals section with copper and alloys, then introduces organic formulae, alkanes and alkenes. [Batch 8 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch8-20261130&batch=8)
+Chemistry Batch 9 covers Lessons 33–36 on petroleum and fuel quality, alkynes, benzene, and alkanols. [Batch 9 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch9-20261130&batch=9)
 
-Resume at Lesson 33. Check the outstanding hydrocarbon objectives, including petroleum and its processing, alkynes and aromatic hydrocarbons, before moving into alkanols. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
+Resume at Lesson 37 with alkanals and alkanones, followed by alkanoic acids and the remaining organic families. Consult the syllabus before grouping the next lessons. Dated Chemistry and Physics paper imports and live lesson mappings remain pending. Re-run the checkout coverage check if this checkpoint falls behind the source.
