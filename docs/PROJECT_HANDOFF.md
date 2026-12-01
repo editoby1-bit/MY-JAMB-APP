@@ -82,9 +82,9 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 12 covers Lessons 45–48 on the Solar System and Moon, Earth's three physical spheres, nuclear chemistry, and environmental pollution. [Batch 12 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch12-20261130&batch=12)
+Chemistry Batch 13 covers Lessons 49–52 on column chromatography and fractional crystallisation, reciprocal proportions, atomic models and quantum numbers, and the iodine clock. [Batch 13 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch13-20261201&batch=13)
 
-The syllabus cross-check below maps the 48 preview lessons to all 18 topic headings in the linked syllabus copy. Resume by closing the open subtopic items, then run an objective-by-objective verification. Dated Chemistry and Physics paper imports and live lesson mappings remain pending.
+The cross-check maps the 52 preview lessons to the 18 topic headings in the linked syllabus copy. Resume with the remaining named objectives, including treatment of town water, qualitative tests and the specified electrolysis cases. Dated Chemistry and Physics paper imports and live lesson mappings remain pending.
 
 ### Chemistry syllabus cross-check
 
@@ -92,10 +92,10 @@ This is a topic-level crosswalk against the [syllabus copy used for the review](
 
 | Syllabus topic | Preview lessons | Follow-up from this pass |
 | --- | --- | --- |
-| 1. Separation and purification | 1–2, 33, 46 | Add explicit comparisons for column chromatography and fractional crystallisation. |
-| 2. Chemical combination | 4–5 | Add the law of reciprocal proportions and a numerical example. |
+| 1. Separation and purification | 1–2, 33, 46, 49 | Lesson 49 adds worked comparisons for column chromatography and fractional crystallisation. |
+| 2. Chemical combination | 4–5, 50 | Lesson 50 adds reciprocal proportions and distinguishes it from the other combination laws. |
 | 3. Kinetic theory and gas laws | 1, 6 | Check the complete gas-law and graphical objective list. |
-| 4. Atomic structure and bonding | 3, 7–8, 27 | Add the four quantum numbers and a named account of the atomic models and experimental contributions, including Millikan and Moseley. Check orbital shapes and intermolecular-force terminology. |
+| 4. Atomic structure and bonding | 3, 7–8, 27, 51 | Lesson 51 adds six scientists, the four quantum numbers and s and p orbital shapes. Check intermolecular-force terminology. |
 | 5. Nuclear chemistry | 3, 47 | New dedicated lesson covers types of radiation, decay equations, half-life and applications. |
 | 6. Solubility | 9, 46 | New lesson adds colloids, suspensions, solvent choice and mol/dm³ of saturated solution. |
 | 7. Environmental pollution | 18, 20–21, 46, 48 | New lessons consolidate dry air, sources, effects and controls. |
@@ -103,7 +103,7 @@ This is a topic-level crosswalk against the [syllabus copy used for the review](
 | 9. Redox | 13, 21 | Verify each requested qualitative test and reagent role. |
 | 10. Electrolysis | 14, 23, 25, 28–29 | Check named electrolytes and electrode conditions individually. |
 | 11. Energy changes | 15 | Check the sign conventions and graph examples. |
-| 12. Reaction rates | 16, 31 | Add an explicit iodine-clock interpretation example. |
+| 12. Reaction rates | 16, 31, 52 | Lesson 52 adds iodine-clock data, fair comparisons and worked examples using reciprocal time. |
 | 13. Equilibrium | 17, 20–21, 38 | Check industrial applications alongside the general rules. |
 | 14. Non-metals and their compounds | 9, 18–22 | Check each named gas or ion test, laboratory preparation and treatment for town water supply. |
 | 15. Metals and their compounds | 23–29 | Check each named ion test, compound and alloy against the list. |

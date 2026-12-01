@@ -5975,3 +5975,516 @@ Connect source, pollutant, effect and control. When using a percentage, check wh
     ],
   });
 }
+
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-separation-extension',
+    title: 'Column Chromatography and Fractional Crystallisation',
+    body: `1. SELECTING A SEPARATION METHOD
+A mixture can be separated when its components differ in a useful physical property. Filtration uses particle size, fractional distillation uses differences in boiling behaviour, and crystallisation uses differences in solubility. Chromatography uses differences in how strongly substances interact with a moving phase and a stationary phase. Start by identifying what is mixed and which part you want to collect.
+
+Example (i)
+Which method can separate dissolved salt from water if both components are to be recovered?
+Solution
+Use simple distillation to collect water as the distillate. The salt stays in the original vessel. Under suitable conditions it can then be recovered as crystals.
+
+Example (ii)
+A liquid contains suspended sand, dissolved KNO₃ and a little dissolved NaCl. Why is filtering the starting mixture only the first step towards recovering relatively pure KNO₃?
+Solution
+Filtration holds back the sand, leaving both salts dissolved in the filtrate. A later separation must exploit a difference between the two salts, such as how their solubilities respond to cooling.
+
+2. PAPER CHROMATOGRAPHY AND Rf
+The solvent is the mobile phase. It moves up the paper, carrying parts of the sample. Substances travel different distances according to how strongly they favour the mobile phase compared with the stationary phase. The sample starts on a pencil line above the solvent level. Measure each spot and the solvent front from that same starting line. Rf = distance travelled by the substance ÷ distance travelled by the solvent front. The ratio has no unit.
+
+Example (iii)
+A spot travels 3.0 cm while the solvent front travels 5.0 cm. Find Rf.
+Solution
+Rf = 3.0 ÷ 5.0 = 0.60. Both distances are measured from the sample line.
+
+Example (iv)
+One dye travels 4.0 cm on a sheet with a 5.0 cm solvent front. A reference spot travels 4.8 cm on another sheet with a 6.0 cm front. Do the results prove that the dyes are the same?
+Solution
+Both values are 0.80, so the results are consistent with a match if the conditions were the same. A common Rf is not proof of identity, because different substances can move the same relative distance.
+
+3. HOW A CHROMATOGRAPHY COLUMN WORKS
+A column often contains a stationary solid such as silica. A solvent moves through it and carries the sample downwards. In this model, substances that spend more time on the stationary solid move more slowly. Bands leave through the bottom outlet at different times. The outgoing liquid is called the eluate. Different portions are collected separately. A different solvent can change how strongly the substances are held and therefore their travel speeds.
+
+Follow the bands down the column into separate fractions.
+
+Example (v)
+Two substances move down the same column. X is held more strongly by the solid under the stated conditions. Which should arrive at the outlet first?
+Solution
+Y should arrive first. X spends more time held on the solid and therefore spends less time moving with the solvent.
+
+Example (vi)
+A column gives a pure yellow fraction, then an orange fraction containing both yellow and red compounds, then a pure red fraction. The target is the red compound. Which portions should be used to recover the purest red sample?
+Solution
+Use the final pure red fraction. Adding the orange fraction might recover more red material, but it introduces yellow too. This is a trade-off between the amount recovered and its purity.
+
+4. CRYSTALS, MOTHER LIQUOR AND PURITY
+A hot solution can often hold more dissolved solid than a cold one. When a hot concentrated solution cools, the amount above the lower solubility may crystallise. The liquid left after crystals are removed is called the mother liquor. It still contains dissolved material. Recrystallisation commonly starts with a small amount of suitable hot solvent. Insoluble impurities can be filtered from the hot liquid, while very soluble impurities can remain in the cooled mother liquor.
+
+Example (vii)
+Why can washing recovered crystals with a small amount of cold solvent be more suitable than washing with a large amount of hot solvent?
+Solution
+Cold solvent can remove some mother liquor from the surfaces. Under the stated type of solubility behaviour, a large quantity of hot solvent dissolves more of the desired crystals and lowers recovery.
+
+Example (viii)
+A solid dissolves in water at 80 g per 100 g water when hot and 20 g per 100 g water when cold. What is the maximum mass that crystallises from a hot saturated solution containing 150 g water, with no evaporation?
+Solution
+The hot solution contains 80 × 1.50 = 120 g dissolved solid. The cold solution can retain 20 × 1.50 = 30 g. Crystals formed = 120 − 30 = 90 g.
+
+5. FRACTIONAL CRYSTALLISATION OF TWO SOLUTES
+Fractional crystallisation separates dissolved solids by recovering fractions in stages. Compare what each solute can remain dissolved at the new temperature. If one is in excess of its new solubility while the other is still below its limit, the first set of crystals is enriched in the first solute. Further cooling or evaporation may then recover a different fraction. If both crystallise together, separation by that step is incomplete. In a school calculation, use the given solubilities as independent unless told otherwise.
+
+Read the two solubility curves before deciding what crystallises.
+
+Example (ix)
+At the final temperature, 100 g water can hold 25 g A and 38 g B. The solution originally contains 60 g A and 30 g B in that amount of water. Which forms crystals first in the stated model?
+Solution
+A is above its 25 g limit, so 60 − 25 = 35 g A crystallises. B is below its 38 g limit and remains in solution.
+
+Example (x)
+A mixture holds 55 g A and 41 g B per 100 g water. After cooling, the solubilities are 25 g A and 38 g B per 100 g water. Calculate the composition by mass of the collected dry crystals in the stated model.
+Solution
+A crystallised = 55 − 25 = 30 g. B crystallised = 41 − 38 = 3 g. The collected solids total 33 g. Percentage A = 30 ÷ 33 × 100%, about 91%. Both salts crystallised, so this fraction is not pure A.
+
+6. CHOOSING, SEQUENCING AND CHECKING
+Check each separation against the sample. Chromatography can separate compounds with similar boiling points if they interact differently with the phases. Fractional crystallisation is useful for dissolved solids with sufficiently different solubility behaviour. A narrow melting range consistent with a reference can support the purity of a crystalline product. A chromatogram run with references can help check its composition. No single observation answers every question about purity.
+
+Example (xi)
+A dissolved dye mixture produces one spot with a chosen solvent. What would make a second chromatogram useful?
+Solution
+A different solvent or stationary phase can separate substances that travelled together on the first run. One spot under one set of conditions is limited evidence of purity.
+
+Example (xii)
+A solution contains a dissolved solid and a coloured impurity. Most of the stable solid forms colourless crystals on cooling, while the filtrate remains coloured. Give the best interpretation and one reasonable check.
+Solution
+The impurity appears to have been concentrated in the mother liquor. Colourless crystals are encouraging, but a melting-range check or suitable chromatogram can test whether another material is still present.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+An 80 g water solution contains 56 g A and 24 g B. At the final temperature, 100 g water can hold 25 g A and 38 g B. Assume no evaporation and independent solubilities. Find the mass and identity of the first crystals, and the remaining masses of dissolved salts.
+Solution
+A limit = 25 × 0.80 = 20 g. B limit = 38 × 0.80 = 30.4 g. Only A exceeds its limit, so 56 − 20 = 36 g A crystallises. The mother liquor holds 20 g A and all 24 g B.
+
+Example (xiv)
+A colourless-looking product from a column gives two spots in a paper chromatogram. One matches the target reference. Describe what this proves about the result and what change could improve the separation.
+Solution
+The sample contains at least two substances under the chosen chromatographic conditions. The matching spot supports the presence of the target but does not establish identity by itself. Collecting smaller separate portions near the outlet or choosing conditions with better band separation can reduce overlap.
+
+QUICK UNDERSTANDING CHECK
+1. What is the moving solvent in chromatography called? Answer: The mobile phase.
+2. What is the name of the liquid left behind after crystals are removed? Answer: The mother liquor.
+3. Does Rf have a unit? Answer: No.
+4. Which part of a column holds the stationary phase in a silica column? Answer: The packed silica solid.
+5. What property is compared when separating two dissolved solids by fractional crystallisation? Answer: Their solubilities and how they change with conditions.
+
+PRACTICE CONNECTION
+Track the location of every component after each step. Calculate the mass that can stay dissolved before subtracting it from the starting amount.`
+  },
+  {
+    id: 'chemistry-combination-laws',
+    title: 'Chemical Combination and Reciprocal Proportions',
+    body: `1. WHY MASS COMPARISONS NEED A COMMON BASIS
+Compounds contain elements combined in definite proportions. To compare two different samples, first find which element or mass is being held fixed. Different total masses can give a misleading comparison. Divide or multiply the masses by the same factor within each sample to create a common basis.
+
+Example (i)
+A sample contains 3 g C with 8 g O. How much O would be combined with 6 g C in the same compound?
+Solution
+The carbon mass doubles. The oxygen mass doubles as well, giving 16 g O.
+
+Example (ii)
+P contains 3 g C and 4 g O, and Q contains 6 g C and 16 g O. Compare the masses of oxygen for the same mass of carbon.
+Solution
+Use 6 g C in each sample. Double P to get 8 g O. Q already has 16 g O. The oxygen masses on the common basis are 8:16 or 1:2.
+
+2. CONSERVATION AND DEFINITE PROPORTIONS
+Conservation of mass means that total mass is unchanged in an ordinary chemical reaction in a closed system. The law of definite proportions says that different pure samples of the same compound have the same element mass ratio. A reaction can appear to lose mass when a gas escapes. This observation concerns the boundary of the measurement, while a fixed element ratio concerns a compound's composition.
+
+Compare the questions asked by the combination laws.
+
+Example (iii)
+A pure water sample contains 2 g hydrogen and 16 g oxygen. Predict the mass of oxygen in a portion containing 0.5 g hydrogen.
+Solution
+0.5 g is one quarter of 2 g. Oxygen also scales by one quarter, giving 4 g.
+
+Example (iv)
+A vessel initially contains 53 g of reacting substances. The visible material left after reaction is 49 g, while 4 g of gas is captured outside the vessel. Which law explains the combined result?
+Solution
+The combined products total 49 + 4 = 53 g. Conservation accounts for the mass when the gas is counted. This observation alone does not identify the compounds or their composition ratios.
+
+3. MULTIPLE PROPORTIONS
+When two elements form more than one compound, the masses of one element that combine with a fixed mass of the other are in a simple whole-number ratio. In carbon monoxide and carbon dioxide, 12 g C combines with 16 g and 32 g O respectively. Their oxygen masses are in the ratio 1:2. The same two elements must occur in both compounds being compared.
+
+Example (v)
+A fixed 14 g of nitrogen combines with 8 g oxygen in one compound and 16 g in another. Find the oxygen mass ratio.
+Solution
+The nitrogen mass is already fixed. The oxygen mass ratio is 8:16 = 1:2, consistent with multiple proportions.
+
+Example (vi)
+Two oxides contain 6 g C with 8 g O and 9 g C with 24 g O. Compare the oxygen masses for 18 g C and name the law.
+Solution
+For the first oxide, multiply by three to get 24 g O. For the second, multiply by two to get 48 g O. The ratio 24:48 = 1:2 illustrates multiple proportions.
+
+4. RECIPROCAL PROPORTIONS
+Suppose elements A and B combine separately with the same mass of C. Compare the masses of A and B that combine with that fixed mass. If A and B also combine with one another, their mass ratio in that compound is the same as, or a simple multiple or submultiple of, the ratio found using C. Use three elements and three compound comparisons. The shared element in the first two compounds sets the common basis.
+
+Follow the comparison from a fixed oxygen mass to methane.
+
+Example (vii)
+Use CO₂ and H₂O to find the mass ratio of carbon to hydrogen when both independently combine with 32 g oxygen. Take C = 12, H = 1 and O = 16.
+Solution
+In CO₂, 12 g C combines with 32 g O. In H₂O, 2 g H combines with 16 g O, so 4 g H combines with 32 g O. The C:H ratio on the shared oxygen basis is 12:4 = 3:1.
+
+Example (viii)
+Compare that 3:1 ratio with the C:H ratio in methane, CH₄. What does the comparison illustrate?
+Solution
+CH₄ contains 12 parts carbon and 4 parts hydrogen by mass. The ratio is 3:1, the same as the one found using oxygen as the common element. This illustrates reciprocal proportions.
+
+5. RECOGNISING A SIMPLE MULTIPLE
+The ratio in the direct combination need not be exactly the same. For example, SO₂ contains 32 parts sulfur per 32 parts oxygen. Water contains 4 parts hydrogen per 32 parts oxygen. The corresponding H:S ratio is 4:32 or 1:8. In H₂S, 2 parts hydrogen combine with 32 parts sulfur, giving 1:16. The amount of H per equal mass of S is one half of the first result.
+
+Example (ix)
+In a data set, 4 g A and 8 g B each combine with 16 g C. A compound of A and B contains 2 g A with 8 g B. Compare the A:B ratios.
+Solution
+The shared-element ratio is 4:8 or 1:2. The direct ratio is 2:8 or 1:4. With B fixed at 8 g, the mass of A in the direct combination is one half of the mass inferred using C.
+
+Example (x)
+A student compares H:S = 1:8 and S:H = 16:1 and says there is no simple relationship. What should be done before comparison?
+Solution
+Put the elements in the same order. The second ratio becomes H:S = 1:16. For 16 units of sulfur the first ratio gives 2 units of hydrogen and the second gives 1. The ratio of those hydrogen masses is 2:1.
+
+6. IDENTIFYING THE LAW FROM THE STEM
+A closed system and total mass suggest conservation. Repeated samples of one pure substance suggest definite proportions. Two compounds containing the same pair of elements suggest multiple proportions. A third element used to set a shared basis suggests reciprocal proportions. The same numbers can look alike until the compounds and the comparison are specified.
+
+Example (xi)
+Two pure samples of an oxide are found to contain oxygen and metal in the same ratio. The samples have different masses but are identified as the same oxide. Which law is illustrated?
+Solution
+Definite proportions applies. The composition of a pure compound is fixed even when the sample mass changes.
+
+Example (xii)
+The masses of A that combine with 10 g B are 4 g and 8 g in two compounds. A separate problem compares A and B through their compounds with C. Which law fits each situation?
+Solution
+The first situation illustrates multiple proportions because the same pair forms two compounds, with A in a 1:2 mass ratio for fixed B. The second describes the setup for reciprocal proportions. It also needs the A:B ratio in a direct A–B compound to complete the comparison.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Compound I contains 6 g A with 8 g C. Compound II contains 9 g B with 24 g C. Compound III contains 8 g A with 4 g B. Use a common mass of C to test whether the results agree with reciprocal proportions.
+Solution
+Set C to 24 g. Multiply I by three to get 18 g A. II already gives 9 g B. The inferred A:B ratio is 18:9 = 2:1. The direct compound gives 8:4 = 2:1. These data agree with the law.
+
+Example (xiv)
+Using the school atomic masses C = 12, H = 1 and O = 16, compare C:H through CO and H₂O, then compare with CH₄. Explain why choosing CO instead of CO₂ changes the numerical ratio without contradicting the law.
+Solution
+For 16 g O, CO gives 12 g C and H₂O gives 2 g H, giving C:H = 6:1. CH₄ has C:H = 12:4 = 3:1. For the same hydrogen mass, the direct compound has half the carbon-to-hydrogen ratio inferred through CO. A simple factor is allowed by the law.
+
+QUICK UNDERSTANDING CHECK
+1. Which law concerns total mass in a closed chemical system? Answer: Conservation of mass.
+2. Which law describes the fixed composition of one pure compound? Answer: Definite proportions.
+3. How many different elements appear in the reciprocal proportions comparison? Answer: Three.
+4. What quantity must be fixed before comparing the first two compounds in that comparison? Answer: The mass of the shared third element.
+5. What is the C:H mass ratio in CH₄ using C = 12 and H = 1? Answer: 3:1.
+
+PRACTICE CONNECTION
+Write the element order beside every ratio. Then mark what was held fixed and how many distinct elements appear.`
+  },
+  {
+    id: 'chemistry-atomic-models-quantum',
+    title: 'Atomic Models, Orbitals and Quantum Numbers',
+    body: `1. FROM ATOMS TO ELECTRONS
+Dalton explained chemical mass patterns using atoms and simple ratios. His model treated atoms as indivisible in ordinary chemical changes. Thomson's cathode-ray work showed that the rays contained negatively charged particles found in different materials. We call these particles electrons. Millikan used charged oil drops to measure the size of the electron's charge. The work of different scientists answered different questions about the atom.
+
+Example (i)
+Which work established the electron's charge magnitude, Thomson's cathode-ray work or Millikan's oil-drop work?
+Solution
+Millikan's oil-drop work measured the magnitude of the electron's charge. Thomson's experiments identified negatively charged particles smaller than atoms and measured the charge-to-mass ratio.
+
+Example (ii)
+An explanation says the discovery of an electron made Dalton's whole account of chemical combination useless. What part remained useful and what part needed revision?
+Solution
+Atoms still explain ordinary chemical changes and whole-number combining ratios. The assumption that an atom contains no smaller parts needed revision once subatomic particles were discovered.
+
+2. THE NUCLEUS, ATOMIC NUMBER AND ENERGY LEVELS
+In the thin-foil scattering experiment associated with Rutherford, most alpha particles passed through with little deflection. A small fraction were deflected strongly. This supported a tiny, dense, positively charged nucleus within a largely open atom. Bohr proposed allowed electron energy levels to explain the line spectrum of hydrogen. Moseley showed that characteristic X-ray frequencies track atomic number and supported organising elements by atomic number rather than relative atomic mass alone.
+
+Match each model or measurement to its evidence.
+
+Example (iii)
+What does the rare, sharp deflection of an alpha particle in Rutherford's experiment support?
+Solution
+A strong deflection can occur when a positive alpha particle passes close to a concentrated positive charge. The rarity of such events supports a nucleus that occupies only a small part of the atom.
+
+Example (iv)
+An element has a lower atomic number but a greater average atomic mass than the next element. Which order should the periodic table use? Which scientist's work supports the choice?
+Solution
+Use increasing atomic number. It identifies the element through the proton count. Moseley's characteristic X-ray results supported atomic-number ordering, which can differ from an ordering by average atomic mass.
+
+3. ORBITS, ORBITALS AND SUBSHELLS
+In Bohr's picture an electron has an allowed orbit. In the modern model, an orbital describes the spatial distribution of the probability of finding an electron. Drawings usually show a region where the electron is likely to be found. An s orbital is spherical. A p orbital has two lobes, and a p subshell contains three orbitals with different orientations. Each orbital can hold up to two electrons with opposite spins.
+
+Compare the shapes of an s orbital and a p orbital.
+
+Example (v)
+How many orbitals and how many possible electron places are in a p subshell?
+Solution
+There are three p orbitals. Each can hold two electrons, giving a maximum of six electrons in the subshell.
+
+Example (vi)
+A student draws a circle with an electron on its edge and labels it a 2s orbital. How could the drawing be changed to distinguish an orbital from a path?
+Solution
+Show a spherical probability region around the nucleus. The label 2s describes an orbital in the second shell, not a fixed circular track on which an electron travels.
+
+4. THE FOUR QUANTUM NUMBERS
+The principal number n identifies the shell and takes positive integers. The angular momentum number ℓ identifies the subshell and can run from 0 to n − 1. Its values 0, 1, 2 and 3 correspond to s, p, d and f. The magnetic number mℓ distinguishes orbitals within that subshell and runs from −ℓ to +ℓ in integer steps. The spin number mₛ is either +½ or −½. A complete set must satisfy all four limits at once.
+
+Example (vii)
+List the allowed mℓ values for a 3p electron.
+Solution
+For 3p, n = 3 and ℓ = 1. Therefore mℓ can be −1, 0 or +1. These are the three orbitals within that subshell.
+
+Example (viii)
+Which set is allowed: (n, ℓ, mℓ, mₛ) = (2, 2, 0, +½) or (3, 2, −2, −½)?
+Solution
+The first is invalid because n = 2 allows ℓ only up to 1. The second is valid: n = 3 allows ℓ = 2, the value −2 lies between −2 and +2, and −½ is an allowed spin.
+
+5. FILLING ORBITALS
+In the ground-state configurations considered here, the Aufbau principle fills lower-energy orbitals before higher-energy ones. The Pauli exclusion principle says that no two electrons in an atom have the same four quantum numbers. Two electrons in one orbital therefore have opposite spin. Hund's rule places electrons in separate equal-energy orbitals with parallel spins before pairing them. For the first 20 elements, the familiar filling order reaches 3p before 4s.
+
+Example (ix)
+Write the electron configuration of a neutral oxygen atom with atomic number 8.
+Solution
+Fill 1s and 2s with two electrons each. The remaining four enter 2p. The configuration is 1s² 2s² 2p⁴.
+
+Example (x)
+How many unpaired electrons does oxygen have in its ground state? Explain the filling pattern in 2p.
+Solution
+Place one electron in each of the three 2p orbitals first. The fourth pairs with one of them with opposite spin. Two orbitals are still singly occupied, giving two unpaired electrons.
+
+6. CONFIGURATIONS, IONS AND PERIODS
+A neutral atom has as many electrons as protons. An ion's charge tells you how many electrons were lost or gained. A plus sign means electrons were lost. A minus sign means electrons were gained. For a neutral main-group atom in its ground state, the largest occupied n identifies the period. Identical electron counts or configurations do not make two different nuclei the same element.
+
+Example (xi)
+Give the electron counts and configurations of Na and Na⁺. Sodium has Z = 11.
+Solution
+Neutral Na has 11 electrons: 1s² 2s² 2p⁶ 3s¹. Na⁺ has lost the outer 3s electron and has 10 electrons: 1s² 2s² 2p⁶.
+
+Example (xii)
+P has Z = 8 and charge 2−; Q has Z = 12 and charge 2+. Compare their electrons and explain how you can still identify the elements.
+Solution
+P has 8 + 2 = 10 electrons and is O²⁻. Q has 12 − 2 = 10 electrons and is Mg²⁺. Their ions share the same electron count and configuration. The different proton counts identify the elements.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+For shell n = 3, list the allowed subshells, count the orbitals, and find the maximum electrons with mₛ = +½.
+Solution
+The allowed ℓ values are 0, 1 and 2, giving 3s, 3p and 3d. The numbers of orbitals are 1, 3 and 5. In total there are 9 orbitals. Each orbital can contain at most one electron with spin +½, so the maximum is 9 such electrons.
+
+Example (xiv)
+An unknown neutral atom has a ground-state configuration ending 3p⁵, with all lower subshells filled. Find Z, the period, the number of unpaired electrons and the electron count after forming a 1− ion.
+Solution
+Count 2 + 2 + 6 + 2 + 5 = 17 electrons, so Z = 17. The highest occupied n is 3, so it belongs to Period 3. In 3p⁵, two orbitals are paired and one is singly occupied, giving one unpaired electron. The anion gains an electron and has 18 electrons.
+
+QUICK UNDERSTANDING CHECK
+1. Who used oil drops to measure the electron's charge magnitude? Answer: Millikan.
+2. Who used characteristic X-ray frequencies to establish atomic-number ordering? Answer: Moseley.
+3. Which quantum number identifies the subshell? Answer: The angular momentum quantum number ℓ.
+4. What are the allowed spin values? Answer: +½ and −½.
+5. How many orbitals are in a p subshell? Answer: Three.
+
+PRACTICE CONNECTION
+Identify the scientist from the measurement. For electron questions, check the shell limits, count orbitals and apply the filling rules before choosing an answer.`
+  },
+  {
+    id: 'chemistry-iodine-clock',
+    title: 'Iodine Clock, Reaction Rates and Experimental Data',
+    body: `1. RATE AND A MEASURABLE CHANGE
+A reaction rate measures how quickly the amount or concentration of a reactant or product changes. In a classroom experiment you can follow gas volume, mass, colour or the time to a chosen endpoint. The quantity and its unit matter. For example, gas volume per second and concentration change per second measure different things. An average rate uses changes over a time interval. An initial rate is the rate at the start.
+
+Example (i)
+A reaction gives 30 cm³ gas in the first 15 s. Find the average volume rate for that interval.
+Solution
+Rate = change in volume ÷ time = 30 ÷ 15 = 2.0 cm³/s. This is an average over the first interval.
+
+Example (ii)
+A gas volume rises by 12 cm³ in the first 10 s and by a further 6 cm³ in the next 10 s. Compare the interval rates.
+Solution
+The first rate is 12 ÷ 10 = 1.2 cm³/s. The next rate is 6 ÷ 10 = 0.60 cm³/s. The average rate in the second interval is half the first.
+
+2. HOW THE IODINE CLOCK SHOWS AN ENDPOINT
+In a common iodine-clock model, one reaction produces iodine while another consumes it. Thiosulfate removes the iodine as it forms. Once the available thiosulfate is used up, a small amount of iodine remains available and gives a dark-blue colour with starch. The appearance of that colour is the endpoint. The reactants have already been changing during the colourless period. This lesson uses provided observations and data to compare rates.
+
+Follow the sequence from iodine production to the blue colour.
+
+Example (iii)
+Does a colourless mixture during the first few seconds mean no iodine is being produced?
+Solution
+No. Iodine can be produced and removed by thiosulfate during those seconds. There is too little iodine available to give the dark-blue starch colour.
+
+Example (iv)
+Two runs produce iodine at the same average rate. One starts with a larger amount of thiosulfate and otherwise has the same endpoint conditions. Which can stay colourless longer, and why?
+Solution
+The run with more thiosulfate must produce more iodine before the thiosulfate is used up. It can take longer to turn blue even though the production rates are equal.
+
+3. USING RECIPROCAL TIME
+For matched runs where the same small amount of iodine must form to reach the endpoint, average iodine production rate is that fixed amount divided by the time. The value 1/t is then a relative rate index in s⁻¹ when t is in seconds. It lets you compare runs without calculating the actual concentration rate. If the iodine amount or volume basis changes, do not automatically compare the reciprocal times as if the endpoints were equal.
+
+Compare reciprocal times for runs with the same endpoint.
+
+Example (v)
+A run reaches the endpoint after 25 s. Calculate 1/t.
+Solution
+1/t = 1 ÷ 25 = 0.040 s⁻¹. This is a rate index.
+
+Example (vi)
+Under equal endpoint and volume conditions, runs P and Q take 30 s and 45 s. How many times as fast is P by the relative measure?
+Solution
+Rate ratio P:Q = (1/30) ÷ (1/45) = 45 ÷ 30 = 1.5. P is 1.5 times as fast by this comparison.
+
+4. KEEPING THE COMPARISON FAIR
+Change one variable at a time, such as the concentration of the reactant being investigated. Hold total volume, temperature, the endpoint amount and other relevant reactant concentrations steady. The concentration after mixing depends on dilution. For a simple volume model, mixed concentration = stock concentration × stock volume ÷ total mixed volume. Repeat runs to see whether the timing is consistent.
+
+Example (vii)
+A learner wants to test the effect of iodine-producing reactant concentration. Why should the starting amount of thiosulfate remain the same?
+Solution
+The amount of thiosulfate affects how much iodine has to form before the colour appears. Holding it constant makes the same endpoint more likely, so the times can be compared for the intended concentration change.
+
+Example (viii)
+Two runs use 10 cm³ and 20 cm³ of a 0.20 mol/dm³ stock, each diluted to a total of 50 cm³. Find the mixed concentrations and state why the water adjustment matters.
+Solution
+The mixed concentrations are 0.20 × 10 ÷ 50 = 0.040 and 0.20 × 20 ÷ 50 = 0.080 mol/dm³. Holding total volume constant helps preserve the concentrations of the other fixed additions. The reactant under investigation doubled.
+
+5. INTERPRETING PATTERNS AND GRAPHS
+In a fixed-endpoint comparison, a shorter clock time corresponds to a larger reciprocal time. A plot of 1/t against concentration can make a trend easier to read. A straight line through the origin supports proportionality over the tested range when the other factors are held fixed. Temperature can also affect rate. Higher temperature generally increases the fraction of collisions with enough energy to overcome the activation energy. Different experimental changes can produce a similar time change.
+
+Example (ix)
+Concentration doubles and the time drops from 60 s to 30 s in a matched experiment. What trend does this support?
+Solution
+The reciprocal time doubles from 1/60 to 1/30 s⁻¹. This pair supports a proportional relationship over those two points. More concentrations would be useful for checking the trend.
+
+Example (x)
+One run has both a higher concentration and a higher temperature than a second. It reaches the same endpoint sooner. Can the difference be assigned to concentration alone?
+Solution
+No. Concentration and temperature can both affect rate. Repeat the comparison at the same temperature to isolate the concentration change.
+
+6. REPEATS, ANOMALIES AND THE ACTUAL RATE
+Repeated clock times can vary because of mixing, stopwatch reaction time or judging the first persistent colour. An unusual result is worth checking or repeating. A documented reason is needed before discarding it. If the volume and change in iodine concentration are available, actual average concentration rate = change in concentration ÷ time. The clock usually estimates a rate over a short interval and is closest to the initial rate when little of the iodine-producing reactant is used before the endpoint.
+
+Example (xi)
+Repeated times are 19 s, 20 s and 39 s. What should the learner do with the third run?
+Solution
+Check for a documented problem such as a missed timing start, and repeat if possible. The two closer values help identify the unusual run, but the largest time should not be silently removed.
+
+Example (xii)
+In matched conditions, 0.0020 mol/dm³ iodine must be produced by the endpoint. One run takes 40 s. Find the average concentration rate.
+Solution
+Average rate = 0.0020 ÷ 40 = 0.000050 mol dm⁻³ s⁻¹. The reciprocal time alone would be 0.025 s⁻¹. It gives the relative index without the concentration factor.
+
+CHALLENGE EXAMPLES
+
+Example (xiii)
+Three runs have identical endpoints. A and B have the same temperature. B has double A's concentration. Run C has B's concentration at a higher temperature. The times are 60, 30 and 20 s. Compare A with B and B with C and state what each comparison supports.
+Solution
+B:A = (1/30) ÷ (1/60) = 2. At the same temperature, doubling concentration doubled the relative rate in this pair. C:B = (1/20) ÷ (1/30) = 1.5. At the same concentration, the temperature change raised the relative rate by a factor of 1.5.
+
+Example (xiv)
+P needs 0.0010 mol/dm³ iodine to reach its endpoint in 20 s. Q needs 0.0030 mol/dm³ in 30 s. Which gives the greater average rate? Explain why judging by time alone would reverse the answer.
+Solution
+P rate = 0.0010 ÷ 20 = 0.000050 mol dm⁻³ s⁻¹. Q rate = 0.0030 ÷ 30 = 0.000100 mol dm⁻³ s⁻¹. Q's rate is twice P's, even though Q took longer, because it had to produce three times the concentration change.
+
+QUICK UNDERSTANDING CHECK
+1. What gives the dark-blue clock colour? Answer: Iodine interacting with starch.
+2. What initially removes the iodine in the common clock model? Answer: Thiosulfate.
+3. What relative index is used for a fixed small endpoint? Answer: 1/t.
+4. What unit does 1/t have when time is measured in seconds? Answer: s⁻¹.
+5. What must be held constant to isolate the effect of reactant concentration from temperature? Answer: The temperature.
+
+PRACTICE CONNECTION
+Check the endpoint before using reciprocal time. If the question provides different concentration changes, divide each change by its own time.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  new: { title: lesson.title, body: lesson.body },
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' }
+})));
+
+{
+  const figure = (anchor, label, caption, markup, height = 157) => ({
+    anchor,
+    html: `<figure class="physics-figure"><svg viewBox="0 0 480 ${height}" role="img" aria-label="${label}" font-family="system-ui, sans-serif" font-size="16" fill="#17334f">${markup}</svg><figcaption>${caption}</figcaption></figure>`
+  });
+  const rows = entries => entries.map(([name, detail], i) => {
+    const y = 17 + i * 35;
+    return `<rect x="14" y="${y}" width="452" height="31" rx="6" fill="#edf5fb"/><text x="25" y="${y+21}" font-weight="700">${name}</text><text x="211" y="${y+21}" font-size="15">${detail}</text>`;
+  }).join('');
+  const stages = entries => entries.map(([name, a, b], i) => {
+    const x = 8 + i * 160;
+    return `<rect x="${x}" y="24" width="144" height="99" rx="7" fill="#edf5fb" stroke="#9bbacc"/>
+    <g text-anchor="middle"><text x="${x+72}" y="54" font-weight="700">${name}</text><text x="${x+72}" y="81" font-size="14">${a}</text><text x="${x+72}" y="104" font-size="14">${b}</text></g>`;
+  }).join('');
+
+  Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+    'chemistry-separation-extension': [
+      figure('Follow the bands down the column into separate fractions.',
+        'Solvent moves down packed silica. The yellow band is farther down and reaches the outlet before the red band.',
+        'Collect the liquid leaving the outlet in separate portions. In this example the lower yellow band reaches the outlet first.',
+        `<path d="M165 39v128q0 12 32 19v20h10v-20q32-7 32-19V39" fill="#f3ebd9" stroke="#517a96" stroke-width="2"/>
+        <rect x="166" y="83" width="72" height="13" fill="#bd6555"/><rect x="166" y="135" width="72" height="13" fill="#e6b84c"/>
+        <path d="M202 10v44m-5-8 5 8 5-8M202 207v12" fill="none" stroke="#386885" stroke-width="2"/>
+        <path d="M175 221l6 35h42l6-35" fill="#e8f4fa" stroke="#517a96" stroke-width="2"/>
+        <path d="M240 89h35m-35 53h35M165 65h-38" stroke="#386885"/>
+        <text x="221" y="23">Solvent in</text><text x="118" y="69" text-anchor="end">Silica</text>
+        <text x="283" y="95">Red band</text><text x="283" y="148">Yellow band</text><text x="242" y="245">Fraction at outlet</text>`, 266),
+      figure('Read the two solubility curves before deciding what crystallises.',
+        'At 20 degrees Celsius, A has solubility 25 and B has solubility 38 grams per 100 grams of water. A rises more steeply as temperature increases.',
+        'At 20 °C the limits are 25 g A and 38 g B per 100 g of water. The lines are illustrative rather than measured curves.',
+        `<path d="M80 31v174h351" stroke="#386885" stroke-width="2" fill="none"/>
+        <path d="M80 155h108V205M80 129h108" stroke="#9ab5c7" stroke-dasharray="4 4" fill="none"/>
+        <path d="M188 155Q292 111 401 55" stroke="#236a9c" stroke-width="3" fill="none"/>
+        <path d="M188 129Q286 121 401 107" stroke="#9f5a31" stroke-width="3" fill="none"/>
+        <circle cx="188" cy="155" r="4" fill="#236a9c"/><circle cx="188" cy="129" r="4" fill="#9f5a31"/>
+        <g font-size="14"><text x="24" y="20">Solubility (g per 100 g water)</text><text x="69" y="160" text-anchor="end">25</text>
+        <text x="69" y="134" text-anchor="end">38</text><text x="188" y="226" text-anchor="middle">20</text>
+        <text x="402" y="226" text-anchor="middle">60</text><text x="248" y="250" text-anchor="middle">Temperature (°C)</text>
+        <text x="411" y="60" font-weight="700">A</text><text x="411" y="112" font-weight="700">B</text></g>`, 260),
+    ],
+    'chemistry-combination-laws': [
+      figure('Compare the questions asked by the combination laws.',
+        'Conservation asks about total mass. Definite proportions uses one compound. Multiple proportions uses two elements and two compounds. Reciprocal proportions uses three elements and a fixed third mass.',
+        'Identify what is compared before simplifying the numbers.',
+        rows([['Conservation','Total mass before and after'],['Definite','Element ratio in one compound'],['Multiple','Two elements, two compounds'],['Reciprocal','Three elements, fixed third mass']]), 166),
+      figure('Follow the comparison from a fixed oxygen mass to methane.',
+        'With 32 grams oxygen fixed, carbon dioxide gives 12 grams carbon and water gives 4 grams hydrogen. Methane has the same carbon-to-hydrogen mass ratio, three to one.',
+        'Keep oxygen fixed in the first two compounds. Then compare C:H with the direct ratio in methane.',
+        stages([['Carbon dioxide','32 g oxygen','12 g carbon'],['Water','32 g oxygen','4 g hydrogen'],['Methane','12 g C : 4 g H','C:H = 3:1']])),
+    ],
+    'chemistry-atomic-models-quantum': [
+      figure('Match each model or measurement to its evidence.',
+        'Thomson studied cathode rays, Millikan measured electron charge, Rutherford inferred the nucleus, Bohr explained hydrogen spectral lines, and Moseley connected X-rays with atomic number.',
+        'Each observation addresses a different part of atomic structure.',
+        rows([['Thomson','Cathode rays and electrons'],['Millikan','Electron charge'],['Rutherford','Small, positive nucleus'],['Bohr','Hydrogen energy levels'],['Moseley','X-rays and atomic number']]), 199),
+      figure('Compare the shapes of an s orbital and a p orbital.',
+        'An s orbital is spherical. A p orbital has two lobes on opposite sides of the nucleus in a cross-section.',
+        'The shaded areas show where the electron is likely to be found. The dot marks the nucleus.',
+        `<circle cx="109" cy="79" r="40" fill="#bcdced" stroke="#4e83a6" stroke-width="2"/>
+        <ellipse cx="308" cy="79" rx="37" ry="24" fill="#bcdced" stroke="#4e83a6" stroke-width="2"/>
+        <ellipse cx="392" cy="79" rx="37" ry="24" fill="#bcdced" stroke="#4e83a6" stroke-width="2"/>
+        <g fill="#17334f"><circle cx="109" cy="79" r="4"/><circle cx="350" cy="79" r="4"/></g>
+        <g text-anchor="middle" font-weight="700"><text x="109" y="144">s orbital</text><text x="350" y="144">p orbital</text></g>`, 163),
+    ],
+    'chemistry-iodine-clock': [
+      figure('Follow the sequence from iodine production to the blue colour.',
+        'Iodine forms and is removed while thiosulfate remains. After thiosulfate is used up, iodine gives a blue colour with starch.',
+        'The colour marks a chosen endpoint. The earlier colourless period still includes chemical changes.',
+        stages([['Iodine forms','Reaction is','already running'],['Iodine removed','Thiosulfate is','still present'],['Blue endpoint','Thiosulfate is used','up; iodine remains']])),
+      figure('Compare reciprocal times for runs with the same endpoint.',
+        'Run P takes 30 seconds and has reciprocal time 0.033 per second. Run Q takes 45 seconds and has reciprocal time 0.022 per second.',
+        'The faster run takes less time and has a higher 1/t. This comparison uses the same endpoint for both runs.',
+        rows([['Run P · 30 s','1/30 ≈ 0.033 s⁻¹'],['Run Q · 45 s','1/45 ≈ 0.022 s⁻¹']]), 95),
+    ],
+  });
+}
