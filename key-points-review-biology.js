@@ -375,9 +375,9 @@ Build a comparison with five columns: nucleus, movement structures, feeding, wat
         <path d="M251 119C248 79 285 59 314 71C341 60 363 88 369 118C385 139 366 171 352 183C335 205 298 216 274 192C252 185 243 149 251 119Z" fill="#ffedcf" stroke="#8b5c39" stroke-width="3"/>
         <circle cx="307" cy="121" r="19" fill="#d6b8e8" stroke="#73468d" stroke-width="2"/>
         <ellipse cx="329" cy="172" rx="13" ry="6" fill="#fbc98f" stroke="#a5562d" stroke-width="2"/>
-        <path d="M15 60V38H65 M131 67L152 53H211 M49 83L77 80H160 M121 132H158 M131 161L151 179H217 M40 121L40 241H72 M44 186L25 258H70 M365 106L391 80H450 M307 121L315 50H365 M347 143H451 M329 172L338 234H450" stroke="#29495d" stroke-width="1.7" fill="none"/>
+        <path d="M15 60V38H65 M131 67L152 53H211 M49 83L77 80H160 M121 132H158 M131 161L151 179H217 M29 117H5V241H12 M55 186L91 256H100 M365 106L391 80H450 M307 121L315 50H365 M347 143H451 M329 172L338 234H450" stroke="#29495d" stroke-width="1.7" fill="none"/>
         <text x="69" y="43">Wall</text><text x="155" y="48">Membrane</text><text x="94" y="78" dy="-9">Chloroplast</text><text x="160" y="127">Vacuole</text><text x="155" y="174">Cytoplasm</text>
-        <text x="74" y="246">Nucleus</text><text x="72" y="266">Mitochondrion</text>
+        <text x="14" y="246">Nucleus</text><text x="100" y="266">Mitochondrion</text>
         <text x="365" y="54">Nucleus</text><text x="371" y="76">Membrane</text><text x="370" y="138">Cytoplasm</text><text x="333" y="255">Mitochondrion</text>`,
         'Both cells have a membrane, cytoplasm, a nucleus and mitochondria. The figure shows a green plant cell with chloroplasts and a large vacuole. Shapes and sizes are schematic.')
     ],
