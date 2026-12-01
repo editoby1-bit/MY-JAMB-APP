@@ -1,14 +1,19 @@
-const chemistryBatchSize = 4;
-function populateChemistryBatchLinks() {
+const previewBatchSize = 4;
+const previewBatchSubjects = new Set(['chemistry', 'biology']);
+function populatePreviewBatchLinks() {
   const nav = document.getElementById('chemistryBatchLinks');
-  nav.hidden = currentSubject !== 'chemistry';
+  nav.hidden = !previewBatchSubjects.has(currentSubject);
+  nav.setAttribute('aria-label', currentSubject === 'biology' ? 'Biology batches' : 'Chemistry batches');
   nav.replaceChildren();
   if (nav.hidden) return;
-  const batchCount = Math.ceil(lessons.length / chemistryBatchSize);
+  const batchCount = Math.ceil(lessons.length / previewBatchSize);
   for (let batch = 1; batch <= batchCount; batch++) {
     const link = document.createElement('a');
     const target = new URL(location.href);
     target.searchParams.delete('lesson');
+    if (currentSubject === 'biology' || target.searchParams.has('subject')) {
+      target.searchParams.set('subject', currentSubject);
+    }
     target.searchParams.set('batch', batch);
     link.href = target;
     link.dataset.batch = batch;
@@ -17,7 +22,7 @@ function populateChemistryBatchLinks() {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       if (location.href !== link.href) history.pushState(null, '', link.href);
-      sel.value = String((batch - 1) * chemistryBatchSize);
+      sel.value = String((batch - 1) * previewBatchSize);
       sel.dispatchEvent(new Event('change'));
     });
     nav.appendChild(link);
@@ -25,13 +30,13 @@ function populateChemistryBatchLinks() {
 }
 function populateLessonOptions() {
   sel.replaceChildren();
-  const isChemistry = currentSubject === 'chemistry';
-  const usesLessonNumbers = ['mathematics', 'crs', 'english', 'literature', 'physics', 'chemistry'].includes(currentSubject);
+  const usesBatches = previewBatchSubjects.has(currentSubject);
+  const usesLessonNumbers = ['mathematics', 'crs', 'english', 'literature', 'physics', 'chemistry', 'biology'].includes(currentSubject);
   let group = sel;
   lessons.forEach((lesson, index) => {
-    if (isChemistry && index % chemistryBatchSize === 0) {
-      const batch = index / chemistryBatchSize + 1;
-      const last = Math.min(index + chemistryBatchSize, lessons.length);
+    if (usesBatches && index % previewBatchSize === 0) {
+      const batch = index / previewBatchSize + 1;
+      const last = Math.min(index + previewBatchSize, lessons.length);
       group = document.createElement('optgroup');
       group.label = 'Batch ' + batch + ' · Lessons ' + (index + 1) + '–' + last;
       sel.appendChild(group);
@@ -52,21 +57,21 @@ function selectRequestedLesson() {
     sel.value = String(requestedIndex);
     return;
   }
-  if (currentSubject === 'chemistry') {
-    const lastBatch = Math.ceil(lessons.length / chemistryBatchSize);
+  if (previewBatchSubjects.has(currentSubject)) {
+    const lastBatch = Math.ceil(lessons.length / previewBatchSize);
     const batch = params.get('batch') || String(lastBatch);
-    if (!/^[1-9]\d*$/.test(batch) || Number(batch) > lastBatch || (requested && (requested.startsWith('chemistry-') || /^\d+$/.test(requested)))) {
-      document.getElementById('newText').textContent = 'The requested Chemistry lesson or batch could not load. Reconnect and reload the preview.';
+    if (!/^[1-9]\d*$/.test(batch) || Number(batch) > lastBatch || (requested && (requested.startsWith(currentSubject + '-') || /^\d+$/.test(requested)))) {
+      document.getElementById('newText').textContent = 'The requested lesson or batch could not load. Choose a published batch or reload the preview.';
       sel.selectedIndex = -1;
       return;
     }
-    sel.value = String((Number(batch) - 1) * chemistryBatchSize);
+    sel.value = String((Number(batch) - 1) * previewBatchSize);
     return;
   }
   sel.value = '0';
 }
-function markCurrentChemistryBatch() {
-  const currentBatch = sel.value === '' ? 0 : Math.floor(Number(sel.value) / chemistryBatchSize) + 1;
+function markCurrentPreviewBatch() {
+  const currentBatch = sel.value === '' ? 0 : Math.floor(Number(sel.value) / previewBatchSize) + 1;
   for (const link of document.querySelectorAll('#chemistryBatchLinks a')) {
     if (Number(link.dataset.batch) === currentBatch) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
@@ -74,14 +79,15 @@ function markCurrentChemistryBatch() {
 }
 
 window.addEventListener('popstate', () => {
-  if (currentSubject !== 'chemistry') return;
+  if (!previewBatchSubjects.has(currentSubject)) return;
   selectRequestedLesson();
   sel.dispatchEvent(new Event('change'));
 });
 
-function physicsPreviewUnderstandingCheck(lesson) {
+function sciencePreviewUnderstandingCheck(lesson) {
   const panel = document.getElementById('practicePanel');
-  renderScienceUnderstandingCheck(panel, currentSubject === 'chemistry' ? 'Chemistry' : 'Physics',
+  const subject = currentSubject[0].toUpperCase() + currentSubject.slice(1);
+  renderScienceUnderstandingCheck(panel, subject,
     scienceQuickCheckItems(lesson.new.body), () => panel.classList.add('hidden'));
 }
 

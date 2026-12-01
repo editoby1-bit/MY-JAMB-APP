@@ -82,6 +82,8 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
+Biology Batch 1 is available in the [comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=1). It covers living characteristics, cell structure, levels of organisation and Monera and Protista from [IBASS Section A](https://ibass.jamb.gov.ng/static/media/Biology.0075e70afd357d7a39ae.pdf). Continue with fungi and the plant groups. Append to `key-points-review-biology.js`, retain the lesson IDs, group four lessons per batch and run `node tests/biology-preview-release.cjs`. The Biology student-app packages still need verified dated papers, mappings and the approved Key Points lessons.
+
 Physics has 44 Key Points lessons. Chemistry has 56 lessons across 14 preview batches. Both subjects use their reviewed lesson arrays in the student app. Coverage follows the [Physics and Chemistry syllabus crosswalk](SCIENCE_SYLLABUS_CROSSWALK.md). The dated Physics and Chemistry paper imports and their verified question mappings are pending. Each base bank contains undated practice items.
 
 ### Build and verify a science Key Points release

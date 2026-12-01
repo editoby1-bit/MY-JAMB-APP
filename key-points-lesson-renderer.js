@@ -1,6 +1,6 @@
 /* Non-destructive shared example renderer: only recognised Example (roman numeral) + Solution blocks. */
 window.renderSharedColourExamples=function(root,subject){
- const useSolution=new Set(['mathematics','economics','commerce','physics','chemistry']).has(String(subject||'').toLowerCase());
+ const useSolution=new Set(['mathematics','economics','commerce','physics','chemistry','biology']).has(String(subject||'').toLowerCase());
  const answerLabel=useSolution?'Solution':'Answer';
  if(!root)return;
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
@@ -71,7 +71,7 @@ function renderScienceLesson(root, subject, id, body, { hideQuickCheck = false }
     ? body.replace(/\n\nQUICK UNDERSTANDING CHECK\n[\s\S]*?(?=\n\nPRACTICE CONNECTION|$)/, '')
     : body;
   window.renderSharedColourExamples(root, subject);
-  const figures = subject === 'chemistry' ? window.CHEMISTRY_PREVIEW_FIGURES : window.PHYSICS_PREVIEW_FIGURES;
+  const figures = window[subject.toUpperCase() + '_PREVIEW_FIGURES'];
   renderLessonFigures(root, figures?.[id] || []);
 }
 

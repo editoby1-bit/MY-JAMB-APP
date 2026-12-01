@@ -64,7 +64,7 @@ layout: null
     const pastQuestions = document.getElementById('previewPracticeBtn');
 
     function render() {
-      markCurrentChemistryBatch();
+      markCurrentPreviewBatch();
       panel.classList.add('hidden');
       const lesson = lessons[sel.selectedIndex];
       quickCheck.disabled = pastQuestions.disabled = !lesson;
@@ -79,7 +79,7 @@ layout: null
     }
 
     quickCheck.addEventListener('click', () => {
-      physicsPreviewUnderstandingCheck(lessons[sel.selectedIndex]);
+      sciencePreviewUnderstandingCheck(lessons[sel.selectedIndex]);
       panel.classList.remove('hidden');
       panel.scrollIntoView({block:'start'});
     });
@@ -100,7 +100,7 @@ layout: null
       });
     }
     populateLessonOptions();
-    populateChemistryBatchLinks();
+    populatePreviewBatchLinks();
     selectRequestedLesson();
     sel.addEventListener('change', render);
     render();
