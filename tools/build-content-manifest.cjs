@@ -9,14 +9,25 @@ const context = vm.createContext({ window: {} });
 const read = file => fs.readFileSync(path.join(root, file));
 const digest = data => crypto.createHash('sha256').update(data).digest('hex');
 vm.runInContext(read('questions.js').toString(), context);
-const subjects = JSON.parse(vm.runInContext('JSON.stringify(Object.keys(QUESTION_BANK))', context));
-const manifest = { schema: 1, subjects: {}, files: {} };
+const available = JSON.parse(vm.runInContext('JSON.stringify(Object.keys(QUESTION_BANK))', context));
+const requested = process.argv.slice(2);
+if (requested.some(subject => !available.includes(subject))) throw new Error('Pass only known subject IDs.');
+const subjects = requested.length ? requested : available;
+const manifest = requested.length
+  ? JSON.parse(read('content-manifest.json'))
+  : { schema: 1, subjects: {}, files: {} };
+delete manifest.version;
 for (const subject of subjects) {
   const scripts = fs.readdirSync(path.join(root, 'past-questions'))
     .filter(f => f.startsWith(subject + '-') && f.endsWith('.js')).sort().map(f => 'past-questions/' + f);
+  if (subject === 'physics' || subject === 'chemistry') {
+    scripts.push(`key-points-review-${subject}.js`);
+    if (subject === 'physics') scripts.push('key-points-physics-figures.js');
+  }
   for (const file of [`teach/${subject}.js`, `teach/${subject}-topics.js`]) {
     if (fs.existsSync(path.join(root, file))) scripts.push(file);
   }
+  if (subject === 'literature') scripts.push('key-points-review-literature.js', 'teach/literature-revised-bridge.js');
   for (const file of scripts) vm.runInContext(read(file).toString(), context, { filename: file });
   const raw = JSON.parse(vm.runInContext(`JSON.stringify(QUESTION_BANK[${JSON.stringify(subject)}])`, context));
   const flat = raw.flatMap(q => Array.isArray(q.questions) ? q.questions.map(x => ({ ...x, passage: q.passage, passageId: q.passageId || 'passage', year: x.year ?? q.year })) : [q]);
@@ -50,10 +61,12 @@ for (const subject of subjects) {
 }
 // The booklet annotations span subjects and are shared by every package.
 for (const subject of subjects) manifest.subjects[subject].scripts.push('booklet/errors.js');
-for (const s of Object.values(manifest.subjects)) for (const file of [...s.scripts, ...s.images]) {
+const referenced = new Set(Object.values(manifest.subjects).flatMap(s => [...s.scripts, ...s.images]));
+for (const file of Object.keys(manifest.files)) if (!referenced.has(file)) delete manifest.files[file];
+for (const subject of subjects) for (const file of [...manifest.subjects[subject].scripts, ...manifest.subjects[subject].images]) {
   const data = read(file);
   manifest.files[file] = { sha256: digest(data), bytes: data.length };
 }
 manifest.version = digest(JSON.stringify(manifest)).slice(0, 16);
 fs.writeFileSync(path.join(root, 'content-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-console.log(`Manifest ${manifest.version}: ${subjects.length} subjects, ${Object.keys(manifest.files).length} files`);
+console.log(`Manifest ${manifest.version}: ${Object.keys(manifest.subjects).length} subjects, ${Object.keys(manifest.files).length} files`);

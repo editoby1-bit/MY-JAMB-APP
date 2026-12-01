@@ -50,6 +50,7 @@ layout: null
     <section id="practicePanel" class="practice-panel hidden" aria-label="Lesson practice" aria-live="polite"></section>
   </main>
   <script>{% include_relative key-points-review-chemistry.js %}</script>
+  <script>{% include_relative key-points-lesson-renderer.js %}</script>
   <script>{% include_relative key-points-preview-shared.js %}</script>
   <script>
     const currentSubject = 'chemistry';
@@ -74,9 +75,7 @@ layout: null
       }
       heading.textContent = (sel.selectedIndex + 1) + '. ' + lesson.new.title;
       oldText.textContent = lesson.old.body;
-      newText.textContent = lesson.new.body;
-      renderLessonFigures(newText, window.CHEMISTRY_PREVIEW_FIGURES[lesson.id] || []);
-      window.renderSharedColourExamples(newText, currentSubject);
+      renderScienceLesson(newText, currentSubject, lesson.id, lesson.new.body);
     }
 
     quickCheck.addEventListener('click', () => {

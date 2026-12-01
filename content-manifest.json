@@ -611,13 +611,16 @@
     },
     "physics": {
       "scripts": [
+        "key-points-review-physics.js",
+        "key-points-physics-figures.js",
+        "teach/physics-topics.js",
         "booklet/errors.js"
       ],
       "images": [],
       "years": {},
       "count": 55,
       "repeats": 0,
-      "lessons": 0,
+      "lessons": 44,
       "traps": false,
       "tricky": {
         "multi": 0,
@@ -628,13 +631,15 @@
     },
     "chemistry": {
       "scripts": [
+        "key-points-review-chemistry.js",
+        "teach/chemistry-topics.js",
         "booklet/errors.js"
       ],
       "images": [],
       "years": {},
       "count": 55,
       "repeats": 0,
-      "lessons": 0,
+      "lessons": 56,
       "traps": false,
       "tricky": {
         "multi": 0,
@@ -2121,7 +2126,27 @@
     "teach/literature-revised-bridge.js": {
       "sha256": "4707f5715917a08bb40fb67e56f90c0c0485712bdd9bbec0b18c844bfb9155f4",
       "bytes": 1273
+    },
+    "key-points-review-physics.js": {
+      "sha256": "aa2a9b1a0f883904ff205d384327115f800bb227abea8f1a5395f7c3dbc31610",
+      "bytes": 338175
+    },
+    "key-points-physics-figures.js": {
+      "sha256": "ac9f63c1fe7bad25196ec2dab9a93784b6232a2e42c7910e7e5fbb2e82da4c0f",
+      "bytes": 239072
+    },
+    "teach/physics-topics.js": {
+      "sha256": "bbe46805d3bec99db5902aabb85149672aa83b70eaaa8b021f463259d69df423",
+      "bytes": 333
+    },
+    "key-points-review-chemistry.js": {
+      "sha256": "42b1c9d35851cec5f8c312464ad04cca34b4a3340749865080f1a5a022ee5583",
+      "bytes": 711279
+    },
+    "teach/chemistry-topics.js": {
+      "sha256": "66c2345bb0a8d98893931973b43a1ece708444238af6004b55248945af3dec3d",
+      "bytes": 337
     }
   },
-  "version": "english-mcq-20261117"
+  "version": "778af3722d1de578"
 }

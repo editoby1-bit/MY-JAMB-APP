@@ -23,7 +23,7 @@ if (doctype < 0 || !styles) throw new Error('The Chemistry template or shared pr
 const origin = 'https://editoby1-bit.github.io/MY-JAMB-APP/';
 const html = template.slice(doctype)
   .replace('{{ shared_styles }}', () => styles)
-  .replace(/{% include_relative (key-points-review-chemistry\.js|key-points-preview-shared\.js) %}/g,
+  .replace(/{% include_relative (key-points-review-chemistry\.js|key-points-preview-shared\.js|key-points-lesson-renderer\.js) %}/g,
     (_, name) => read(name))
   .replace(/href="\.\/(index\.html|key-points-review-v2\.html)"/g, (_, name) => `href="${origin}${name}"`);
 if (/{[%{]/.test(html) || !html.includes('window.CHEMISTRY_REVIEW_LESSONS')) {

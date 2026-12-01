@@ -82,31 +82,11 @@ Use the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) for the full p
 
 ## Release checkpoint
 
-Chemistry Batch 13 covers Lessons 49–52 on column chromatography and fractional crystallisation, reciprocal proportions, atomic models and quantum numbers, and the iodine clock. [Batch 13 comparison preview](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?v=chemistry-batch13-20261201&batch=13)
+Physics has 44 Key Points lessons. Chemistry has 56 lessons across 14 preview batches. Both subjects use their reviewed lesson arrays in the student app. Coverage follows the [Physics and Chemistry syllabus crosswalk](SCIENCE_SYLLABUS_CROSSWALK.md). The dated Physics and Chemistry paper imports and their verified question mappings are pending. Each base bank contains undated practice items.
 
-The cross-check maps the 52 preview lessons to the 18 topic headings in the linked syllabus copy. Resume with the remaining named objectives, including treatment of town water, qualitative tests and the specified electrolysis cases. Dated Chemistry and Physics paper imports and live lesson mappings remain pending.
+### Build and verify a science Key Points release
 
-### Chemistry syllabus cross-check
-
-This is a topic-level crosswalk against the [syllabus copy used for the review](https://schoolingng.com/wp-content/uploads/2026/10/JAMB_chemistry_Syllabus.pdf). A row identifies where the main teaching lives. Check the individual objectives before treating a row as fully verified.
-
-| Syllabus topic | Preview lessons | Follow-up from this pass |
-| --- | --- | --- |
-| 1. Separation and purification | 1–2, 33, 46, 49 | Lesson 49 adds worked comparisons for column chromatography and fractional crystallisation. |
-| 2. Chemical combination | 4–5, 50 | Lesson 50 adds reciprocal proportions and distinguishes it from the other combination laws. |
-| 3. Kinetic theory and gas laws | 1, 6 | Check the complete gas-law and graphical objective list. |
-| 4. Atomic structure and bonding | 3, 7–8, 27, 51 | Lesson 51 adds six scientists, the four quantum numbers and s and p orbital shapes. Check intermolecular-force terminology. |
-| 5. Nuclear chemistry | 3, 47 | New dedicated lesson covers types of radiation, decay equations, half-life and applications. |
-| 6. Solubility | 9, 46 | New lesson adds colloids, suspensions, solvent choice and mol/dm³ of saturated solution. |
-| 7. Environmental pollution | 18, 20–21, 46, 48 | New lessons consolidate dry air, sources, effects and controls. |
-| 8. Acids, bases and salts | 10–12, 38 | Verify the detailed hydrolysis examples and nomenclature. |
-| 9. Redox | 13, 21 | Verify each requested qualitative test and reagent role. |
-| 10. Electrolysis | 14, 23, 25, 28–29 | Check named electrolytes and electrode conditions individually. |
-| 11. Energy changes | 15 | Check the sign conventions and graph examples. |
-| 12. Reaction rates | 16, 31, 52 | Lesson 52 adds iodine-clock data, fair comparisons and worked examples using reciprocal time. |
-| 13. Equilibrium | 17, 20–21, 38 | Check industrial applications alongside the general rules. |
-| 14. Non-metals and their compounds | 9, 18–22 | Check each named gas or ion test, laboratory preparation and treatment for town water supply. |
-| 15. Metals and their compounds | 23–29 | Check each named ion test, compound and alloy against the list. |
-| 16. Organic compounds | 30–43 | Check against individual structures, reactions and uses. |
-| 17. Chemistry and Industry | 17, 20–21, 24, 33, 44 | Lesson 44 consolidates raw materials, industrial classifications and biotechnology. |
-| 18. Astronomical Chemistry | 45–46 | The syllabus copy conflates the smallest planet with the farthest. Lesson 45 teaches the current classifications: Mercury is smallest, Neptune is farthest, and Pluto is a dwarf planet. |
+1. Author Chemistry and Physics in the review dataset for that subject. Preserve existing lesson IDs and order. The `teach/physics-topics.js` and `teach/chemistry-topics.js` adapters expose those same bodies and titles to the main app. Their `of` tables take verified links keyed by stable question IDs. The practice card counts and serves verified, dated questions only. Follow the [question content workflow](QUESTION_CONTENT_WORKFLOW.md) before tagging a paper.
+2. Use `key-points-physics-figures.js` for Physics diagrams and `CHEMISTRY_PREVIEW_FIGURES` in the Chemistry source for Chemistry diagrams. Give each figure an exact text anchor in the revised body. The shared lesson renderer places a figure in the question or solution card when its anchor lives there. The app renders the body on opening the lesson and uses the same markup when restoring saved highlights.
+3. Put five authored checks after `QUICK UNDERSTANDING CHECK`, as numbered single lines in the form `Question? Answer: Explanation.` The main app reveals these interactively via the understanding-check card. Keep the app’s two practice cards distinct when importing or revising questions.
+4. From the repo root, run `node tools/build-content-manifest.cjs physics chemistry`. Passing subject IDs preserves the recorded packages for other subjects. Run `node tests/chemistry-preview-release.cjs` and verify both app selectors, reveals, figures and highlights. Check the comparison and public lightweight Chemistry links against the same lesson sources. Regenerate the standalone Chemistry artifact with the existing export script when publishing it to its separate preview site.

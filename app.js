@@ -1943,10 +1943,11 @@
     const t = window.TEACH_TOPICS?.[subject];
     const body = document.getElementById('jambKeyPointsBody');
     if (!t) { body.innerHTML = '<p class="jqc-sub">No lessons for this subject yet.</p>'; if (topicPicker) topicPicker.innerHTML = '<option value="">No lessons available</option>'; return; }
+    const science = subject === 'physics' || subject === 'chemistry';
     // Count only usable, loaded past questions, including new-year repeats.
     const counts = {};
     (QUESTION_BANK[subject] || []).forEach(q => {
-      if (q.reviewPending || !Array.isArray(q.options) || q.options.length < 2) return;
+      if ((science && !q.year) || q.reviewPending || !Array.isArray(q.options) || q.options.length < 2) return;
       const id = mappedKeyPointTopic(subject, q);
       if (id && t.lessons[id]) counts[id] = (counts[id] || 0) + 1;
     });
@@ -1961,7 +1962,7 @@
       if (!paid && i >= KP_FREE_TOPICS) {
         return `<div class="kp-topic kp-locked" data-locked="1"><span>🔒 ${escHtml(L.title)}</span>${meta}</div>`;
       }
-      return `<details class="kp-topic"><summary>${escHtml(L.title)} ${meta}</summary><div class="topic-body"><div class="kp-lesson-content" data-lesson="${escHtml(id)}">${subject === "accounting" ? accountingLessonHtml(id, L.body) : subject === "mathematics" ? mathTopicHtml(L.body, id) : subject === "english" ? englishLessonHtml(L.body) : fuText(L.body)}</div><div class="kp-practice-wrap"><button type="button" class="kp-quick-check-btn" data-topic="${escHtml(id)}">✨ Test Your Knowledge · 5 Questions</button><button type="button" class="kp-practice-btn" data-topic="${escHtml(id)}">📝 Practice JAMB Past Questions on This Topic →</button>${n ? `<p class="kp-practice-note">${n} mapped past question${n === 1 ? "" : "s"} available</p>` : `<p class="kp-practice-note">Tap to check available questions for this lesson</p>`}</div></div></details>`;
+      return `<details class="kp-topic"><summary>${escHtml(L.title)} ${meta}</summary><div class="topic-body"><div class="kp-lesson-content" data-lesson="${escHtml(id)}">${science ? "" : subject === "accounting" ? accountingLessonHtml(id, L.body) : subject === "mathematics" ? mathTopicHtml(L.body, id) : subject === "english" ? englishLessonHtml(L.body) : fuText(L.body)}</div><div class="kp-practice-wrap"><button type="button" class="kp-quick-check-btn" data-topic="${escHtml(id)}">✨ Test Your Knowledge · 5 Questions</button><button type="button" class="kp-practice-btn" data-topic="${escHtml(id)}">📝 Practice JAMB Past Questions on This Topic →</button>${n ? `<p class="kp-practice-note">${n} mapped past question${n === 1 ? "" : "s"} available</p>` : `<p class="kp-practice-note">${science ? "Verified JAMB past questions are pending." : "Tap to check available questions for this lesson"}</p>`}</div></div></details>`;
     }).join('') + (paid ? '' : `<p class="kp-unlock">Unlock all ${ids.length} topics with Full Access. <button type="button" class="kp-unlock-btn">Upgrade →</button></p>`);
     const topicSelect = document.getElementById('kpTopicSelect');
     if (topicSelect) {
@@ -1981,7 +1982,18 @@
     }
     const openTopics = [...body.querySelectorAll('details.kp-topic')];
     openTopics.forEach((details, i) => {
-      details.addEventListener('toggle', () => { if (details.open && topicSelect) topicSelect.value = String(i); });
+      details.addEventListener('toggle', () => {
+        if (!details.open) return;
+        if (topicSelect) topicSelect.value = String(i);
+        if (!science) return;
+        const root = details.querySelector('.kp-lesson-content');
+        if (root.dataset.scienceReady) return;
+        const id = root.dataset.lesson;
+        renderScienceLesson(root, subject, id, t.lessons[id].body, { hideQuickCheck: true });
+        root.classList.add('kp-science-lesson');
+        root.dataset.scienceReady = 'true';
+        kpPaintHighlights(root, subject, id);
+      });
       const nav = document.createElement('div');
       nav.className = 'kp-lesson-nav';
       if (i > 0) {
@@ -2472,7 +2484,23 @@
   function startKeyPointPractice(subject, topic, mode = 'past') {
     if (subject === 'crs' && mode === 'quick') { startCrsUnderstandingCheck(topic); return; }
     if (subject === 'literature' && mode === 'quick') { startLiteratureUnderstandingCheck(topic); return; }
-    const allQuestions = keyPointPool(subject, topic);
+    const science = subject === 'physics' || subject === 'chemistry';
+    if (science && mode === 'quick') {
+      const lesson = window.TEACH_TOPICS[subject].lessons[topic];
+      const items = scienceQuickCheckItems(lesson.body);
+      const root = [...document.querySelectorAll('#jambKeyPointsBody .kp-lesson-content')].find(node => node.dataset.lesson === topic);
+      const wrap = root?.nextElementSibling;
+      if (!wrap || !items.length) return;
+      document.querySelectorAll('#jambKeyPointsBody .kp-inline-practice').forEach(node => node.remove());
+      const panel = document.createElement('section');
+      panel.className = 'kp-inline-practice';
+      panel.setAttribute('aria-live', 'polite');
+      wrap.after(panel);
+      renderScienceUnderstandingCheck(panel, fmt(subject), items, () => panel.remove());
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+    const allQuestions = keyPointPool(subject, topic).filter(q => !science || q.year);
     const questions = mode === 'quick' ? allQuestions.slice(0, 5) : allQuestions;
     if (!questions.length) { showInfoToast('No mapped past questions are available for this lesson yet.'); return; }
     const btn = [...document.querySelectorAll('#jambKeyPointsBody .kp-practice-btn, #jambKeyPointsBody .kp-quick-check-btn')]

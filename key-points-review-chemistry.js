@@ -6488,3 +6488,345 @@ Check the endpoint before using reciprocal time. If the question provides differ
     ],
   });
 }
+
+// Batch 14 completes the detailed syllabus review of gases, water and analytical chemistry.
+window.CHEMISTRY_REVIEW_LESSONS.push(...[
+  {
+    id: 'chemistry-gas-measurements',
+    title: 'Gas Graphs, Vapour Density and Atomicity',
+    body: `1. READING GAS-LAW GRAPHS
+For a fixed amount of gas in the ideal model, P is proportional to 1/V at constant Kelvin temperature. Plot P against V and the curve falls. Plot P against 1/V and the graph is a straight line through the origin, with gradient nRT. At constant pressure, V is proportional to T in kelvin. A volume–Celsius line extrapolates to zero near −273.15 °C. This is an ideal-model extrapolation because a real gas may condense first. At constant volume, P is proportional to Kelvin temperature.
+
+Example (i)
+At constant temperature, a gas has volume 0.50 dm³ at 120 kPa. A graph plots P in kPa against 1/V in dm⁻³. Find its gradient and predict P at V = 0.30 dm³.
+Solution
+Gradient = P/(1/V) = PV = 120 × 0.50 = 60 kPa·dm³. At 0.30 dm³, P = 60/0.30 = 200 kPa.
+
+Example (ii)
+A gas at constant pressure occupies 120 cm³ at 27 °C. Estimate its volume at −23 °C and explain why using Celsius values directly fails.
+Solution
+Convert to 300 K and 250 K. V₂ = 120 × 250/300 = 100 cm³. Proportionality to temperature uses a scale with zero at absolute zero.
+
+2. VAPOUR DENSITY AND MOLECULAR MASS
+Gas density is mass divided by volume. At fixed T and P, ρ = PM/RT for an ideal gas. Compare equal volumes at the same temperature and pressure and their masses are proportional to their molar masses. Vapour density relative to hydrogen means the mass of a volume of gas divided by that of an equal volume of H₂. For school calculations Mᵣ(H₂) = 2, so Mᵣ(gas) = 2 × vapour density. If the comparison gas is air, use its stated relative molar mass, about 29, instead of 2.
+
+Example (iii)
+A vapour is 22 times as dense as hydrogen gas at the same temperature and pressure. Find its relative molecular mass.
+Solution
+Mᵣ = 22 × 2 = 44. A mass of 44 alone cannot uniquely identify an unknown.
+
+Example (iv)
+At the same temperature and pressure, a gas has relative density 1.52 with respect to air. Take air’s average molar mass as 29 g/mol. Find the gas’s approximate molar mass and vapour density relative to hydrogen.
+Solution
+M ≈ 1.52 × 29 = 44.1 g/mol. Relative to hydrogen the vapour density is about 44.1/2 = 22.0.
+
+3. ATOMICITY AND REACTING GAS VOLUMES
+Atomicity is the number of atoms in one molecule of an element. Helium is monatomic, oxygen gas O₂ is diatomic, and ozone O₃ is triatomic. Avogadro’s law gives equal numbers of molecules for equal gas volumes at the same temperature and pressure. At those conditions, balanced gas-phase coefficients therefore give volume ratios. The ratio applies to water if it is measured as vapour. When water condenses, remove it from the total gas volume.
+
+Example (v)
+The relative molecular mass of an elemental vapour is 96 and its relative atomic mass is 32. Find its atomicity.
+Solution
+Atomicity = 96/32 = 3 atoms per molecule. Treat the sample as molecular at the stated conditions.
+
+Example (vi)
+At the same temperature and pressure, 30 cm³ H₂ reacts with 20 cm³ O₂. How much oxygen remains, and what is the total final gas volume if the water stays gaseous?
+Solution
+2H₂ + O₂ → 2H₂O(g). The hydrogen consumes 15 cm³ oxygen and gives 30 cm³ steam. Oxygen remaining = 20 − 15 = 5 cm³. Total final gas volume = 30 + 5 = 35 cm³.
+
+4. REAL GASES AND CHOOSING THE MODEL
+High pressure makes particle volume important. Low temperature makes attraction between particles more important relative to their kinetic energy. The ideal model works best at low pressure and high temperature. A gas law with a constant amount does not directly compare states after gas escapes or reacts. Use PV = nRT separately for different amounts of gas.
+
+Example (vii)
+Two sealed samples are at the same pressure. One is near its condensation temperature and the other is far above it. Which should deviate more from ideal behaviour?
+Solution
+The sample near condensation, because attractions between its particles matter more relative to thermal motion.
+
+Example (viii)
+Two rigid vessels at the same temperature hold the same gas. A has 1.0 mol in 4.0 dm³. B has 0.75 mol in 2.0 dm³. Compare ideal pressures.
+Solution
+At fixed temperature P ∝ n/V. P_B/P_A = (0.75/2.0)/(1.0/4.0) = 1.5.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An elemental gas is twice as dense as O₂ at the same T and P. If its relative atomic mass is 16, estimate its molecular formula.
+Solution
+Mᵣ(O₂) = 32. The unknown has Mᵣ = 2 × 32 = 64. Atomicity = 64/16 = 4, giving X₄ for the hypothetical elemental gas.
+
+Example (x)
+A sealed piston contains 0.20 mol of gas at 300 K and 100 kPa. At 350 K the pressure is 140 kPa. Find the final-to-initial volume ratio. One quarter of the gas then leaks away at the final pressure and temperature. Find the new ratio relative to the original volume.
+Solution
+Before leakage, V₂/V₁ = (350/300) × (100/140) = 5/6. At unchanged final T and P, V ∝ n. The remaining volume ratio is (3/4) × (5/6) = 5/8.
+
+QUICK UNDERSTANDING CHECK
+1. What graph is straight for an ideal gas at constant temperature? Answer: P against 1/V.
+2. Why use kelvin in gas-law ratios? Answer: Kelvin temperature is measured from absolute zero.
+3. What is the atomicity of O₃? Answer: Three.
+4. A gas has vapour density 17 relative to H₂. What is its relative molecular mass? Answer: About 34.
+5. When does a gas tend to behave most ideally? Answer: At low pressure and high temperature.
+
+PRACTICE CONNECTION
+Before comparing gases, write which of pressure, volume, temperature and amount are fixed. For density questions identify the reference gas.`
+  },
+  {
+    id: 'chemistry-town-water',
+    title: 'Town Water Supply and Dissolved Substances',
+    body: `1. WHAT TREATMENT HAS TO REMOVE
+Surface water can contain leaves, grit, fine suspended clay, living microorganisms and dissolved substances. Screening removes large debris. Settling removes particles able to sink in the time available. Fine colloidal material can stay suspended. Coagulation weakens the repulsion between the particles, and gentle flocculation helps them gather into larger flocs that settle more readily. The treatment train depends on the source water.
+
+Example (i)
+A screen removes leaves, yet the water stays cloudy with very fine clay. Why can the next step involve coagulation and flocculation?
+Solution
+Fine dispersed particles stay suspended. Coagulation reduces their stability and gentle mixing lets them form larger flocs, which can then settle.
+
+Example (ii)
+After flocculation and sedimentation, a plant recovers 80% of the original 600 m³ as clarified water in a simplified model. How much reaches filtration?
+Solution
+Clarified volume = 0.80 × 600 = 480 m³.
+
+2. FILTRATION, DISINFECTION AND DISTRIBUTION
+Water passes through filter media such as sand to remove remaining suspended material. Disinfection inactivates disease-causing microorganisms. Chlorine-based treatment can also provide a residual during storage and distribution. Other treatment systems use ultraviolet light or ozone at the plant. Disinfection and physical clarification solve different problems. Operators check pH, turbidity, microbial indicators and any relevant chemical limits before supplying water. A visually clear sample still needs verification.
+
+Example (iii)
+A filter reduces turbidity, but an indicator bacterium remains detectable afterward. Which objective is still unmet?
+Solution
+The sample still needs effective microbial control. Removing turbidity by filtration does not establish successful disinfection.
+
+Example (iv)
+After settling, turbidity is 15 units, compared with 60 before settling. After filtration it is 3 units. Compare the percentage reduction in each stage relative to its own inlet.
+Solution
+Settling reduces turbidity by (60 − 15)/60 × 100 = 75%. Filtration reduces it by (15 − 3)/15 × 100 = 80%. The stages start from different values.
+
+3. DISSOLVED SALTS, HARDNESS AND DISSOLVED GASES
+Filtration of mud does not normally remove dissolved sodium chloride or all hardness ions. Hardness is largely due to calcium and magnesium. Ion exchange can remove hardness ions, while membranes such as those used in reverse osmosis can reduce many dissolved salts. Dissolved oxygen supports aquatic respiration. Water can also contain dissolved carbon dioxide, which contributes to weak acidity and can promote dissolution of calcium carbonate. Nutrient loading can increase algal growth. Decomposition of organic matter can then reduce dissolved oxygen.
+
+Example (v)
+An apparently clear sample has a salty taste and contains elevated dissolved chloride. Why is ordinary sand filtration insufficient?
+Solution
+Dissolved ions pass through the pores with the water. Desalination requires a method that separates dissolved ions from the water.
+
+Example (vi)
+Two ponds have the same temperature. The one receiving more degradable organic waste has lower dissolved oxygen. Explain a likely cause.
+Solution
+Microorganisms consume dissolved oxygen while decomposing organic matter. If demand exceeds replacement, oxygen concentration drops.
+
+4. WATER COMPOSITION AND RECOGNISING WATER IN SOLIDS
+Under the same conditions, two volumes of hydrogen react with one volume of oxygen to give water: 2H₂ + O₂ → 2H₂O. At room temperature most product is liquid, so the gas volume change need not equal the stoichiometric steam volume. Water can be part of a crystal structure, as in CuSO₄·5H₂O. An efflorescent substance loses water of crystallisation to dry air. A hygroscopic material takes up moisture. A deliquescent substance can absorb enough water to dissolve in it.
+
+Example (vii)
+If 36 cm³ of H₂ reacts completely, what volume of O₂ is needed at the same temperature and pressure?
+Solution
+The ratio H₂:O₂ is 2:1, so oxygen required = 36/2 = 18 cm³.
+
+Example (viii)
+One salt loses crystal water in dry air. A second absorbs enough atmospheric moisture to form a solution. Identify the behaviours.
+Solution
+The first shows efflorescence. The second shows deliquescence.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In a town-water process, visible suspended solids decrease from 120 mg/L to 30 mg/L at settling and to 6 mg/L after filtration. Meanwhile chloride stays at 100 mg/L. Explain all three observations and calculate the combined suspended-solids reduction.
+Solution
+Settling removed larger particles and filtration removed further particles. Chloride stayed dissolved and passed through both stages. The combined reduction is (120 − 6)/120 × 100 = 95%.
+
+Example (x)
+A water sample requires 14 mL of soap reagent to lather. After boiling, cooling and restoring its original volume, an equal aliquot needs 8 mL. A distilled-water blank needs 2 mL. Estimate which fraction of original hardness was permanent.
+Solution
+The original excess is 14 − 2 = 12 mL. The permanent excess is 8 − 2 = 6 mL. The estimated permanent fraction is 6/12 = one half, assuming excess reagent is proportional to hardness.
+
+QUICK UNDERSTANDING CHECK
+1. What is the purpose of screening? Answer: Remove large debris.
+2. What does flocculation achieve? Answer: It forms larger flocs from small particles.
+3. Which stage targets disease-causing microorganisms directly? Answer: Disinfection.
+4. Which gas supports aquatic respiration? Answer: Dissolved oxygen.
+5. Why can sand-filtered water still be salty? Answer: Dissolved ions can pass through the filter.
+
+PRACTICE CONNECTION
+For each contaminant decide whether it is large debris, suspended matter, a microorganism or a dissolved substance. Then match it to an appropriate treatment objective.`
+  },
+  {
+    id: 'chemistry-electrode-cases',
+    title: 'Electrode Products in Named Electrolytes',
+    body: `1. DILUTE SULFURIC ACID AND THE WATER BALANCE
+With inert electrodes, dilute aqueous sulfuric acid conducts and water is decomposed. In the acidic description the cathode reaction is 2H⁺ + 2e⁻ → H₂. At the anode 2H₂O → O₂ + 4H⁺ + 4e⁻. Multiply the cathode reaction by two and add. The net reaction is 2H₂O → 2H₂ + O₂. Compare collected gas volumes at the same pressure and temperature.
+
+Example (i)
+A diagram shows 24 cm³ gas collected at the cathode. Predict the anode gas and volume for ideal collection.
+Solution
+The cathode gas is hydrogen. The anode gives oxygen in the mole ratio H₂:O₂ = 2:1. The oxygen volume is 12 cm³.
+
+Example (ii)
+An electrolysis question starts with dilute acid and asks whether sulfuric acid is the net substance decomposed. What does adding the half-equations show?
+Solution
+Equal amounts of H⁺ are consumed and regenerated. Electrons also cancel. The net reactant is water, and sulfate is a spectator in this model.
+
+2. COPPER(II) SULFATE AND COPPER(II) CHLORIDE
+At the cathode under the stated school conditions, Cu²⁺ + 2e⁻ → Cu. In aqueous copper(II) sulfate with inert electrodes, the anode gives O₂ from water. With a copper anode, Cu → Cu²⁺ + 2e⁻ instead, replenishing copper ions removed at the cathode. In aqueous copper(II) chloride under conditions that favour chloride discharge at inert electrodes, 2Cl⁻ → Cl₂ + 2e⁻ at the anode. Anode material and chloride concentration can change the outcome.
+
+Example (iii)
+Two identical copper sulfate cells pass equal charge. A uses an inert anode and B uses a copper anode. Compare their expected copper deposits and changes in dissolved Cu²⁺.
+Solution
+Both cathodes reduce Cu²⁺ using two electrons per atom, so ideal deposits are equal. A consumes Cu²⁺ and produces oxygen at its anode. B replaces the copper ions from its dissolving anode, approximately maintaining Cu²⁺ concentration.
+
+Example (iv)
+A textbook cell contains aqueous copper chloride and uses inert electrodes under conditions favouring chloride discharge. For each 0.040 mol of Cu deposited, what amount of anode gas forms?
+Solution
+Depositing 0.040 mol of Cu requires 0.080 mol of electrons. Forming one mole of Cl₂ releases two moles of electrons. Amount of Cl₂ = 0.080/2 = 0.040 mol.
+
+3. THREE CASES FOR SODIUM CHLORIDE
+In molten sodium chloride, Na⁺ is reduced to Na and Cl⁻ is oxidised to Cl₂. In aqueous sodium chloride, water is reduced at the cathode to H₂ and OH⁻. At the inert anode, sufficiently dilute chloride solution tends to give oxygen in the school comparison, whereas concentrated brine favours chlorine. The industrial membrane process keeps the anodic and cathodic streams distinct. Sodium hydroxide is left in the cathode-side solution as Na⁺ balances OH⁻. These examples describe competing electrode reactions. Exact selectivity depends on concentration, electrode and operating conditions.
+
+Example (v)
+Which cases give hydrogen at the cathode: molten NaCl, dilute aqueous NaCl or concentrated aqueous NaCl?
+Solution
+Both aqueous cases can give hydrogen by reduction of water. The melt contains Na⁺ and Cl⁻ and gives sodium metal at the cathode in the ideal example.
+
+Example (vi)
+Equal charge passes through two ideal cells, one with a dilute NaCl solution giving oxygen and one with brine giving chlorine at the anode. Compare the mole amounts of anode gas.
+Solution
+One mole of O₂ involves four moles of electrons. One mole of Cl₂ involves two. The concentrated case therefore gives twice as many moles of anode gas for the same charge.
+
+4. ELECTROCHEMICAL SERIES AND VOLTAGE
+The textbook electrochemical activity series can be arranged from more readily oxidised metals to less readily oxidised ones as K, Ca, Na, Mg, Al, Zn, Fe, Sn, Pb, H, Cu, Hg, Ag and Au. Hydrogen is a reference. For quantitative comparisons use the supplied standard reduction potentials, taking account of the actual half-reactions named. The more positive reduction potential is the standard-state cathode for a spontaneous cell. Compute E°_cell = E°_cathode − E°_anode using reduction potentials for both. Balancing electrons does not multiply either voltage.
+
+Example (vii)
+E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. Find the standard cell emf and the spontaneous anode.
+Solution
+Copper is reduced at the cathode and zinc is oxidised at the anode. E°_cell = 0.34 − (−0.76) = 1.10 V.
+
+Example (viii)
+E°(Ag⁺/Ag) = +0.80 V and E°(Cu²⁺/Cu) = +0.34 V. Find the cell emf and the balanced reaction.
+Solution
+Cu oxidises: Cu → Cu²⁺ + 2e⁻. Two Ag⁺ ions take the two electrons, so Cu + 2Ag⁺ → Cu²⁺ + 2Ag. E°_cell = 0.80 − 0.34 = 0.46 V.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A copper sulfate cell with inert electrodes received 19,300 C. Use F = 96,500 C/mol and Cu = 63.5 g/mol. Find the cathode deposit and amount of anode gas at 100% current efficiency.
+Solution
+The charge transfers 19,300/96,500 = 0.200 mol of electrons. Cu deposited = 0.200/2 = 0.100 mol, with mass 6.35 g. Anode O₂ = 0.200/4 = 0.0500 mol.
+
+Example (x)
+An unknown cell has inert electrodes. Its cathode gains copper and its anode releases oxygen. Would this be consistent with aqueous CuSO₄, concentrated brine or a CuSO₄ cell with a copper anode? Explain.
+Solution
+Aqueous CuSO₄ with inert electrodes fits both results. Brine has no Cu²⁺ to deposit. A copper anode in the third case would principally dissolve, changing the anode process.
+
+QUICK UNDERSTANDING CHECK
+1. Which electrode is the site of oxidation? Answer: The anode.
+2. What is the gas-volume ratio H₂:O₂ for water electrolysis under identical conditions? Answer: 2:1.
+3. What does a copper anode do in aqueous CuSO₄? Answer: It oxidises to Cu²⁺ and replenishes the electrolyte.
+4. What forms at the cathode in dilute aqueous NaCl? Answer: Hydrogen, with OH⁻ left in solution.
+5. What is the role of the more positive reduction potential in a spontaneous standard cell? Answer: That half-cell is the cathode.
+
+PRACTICE CONNECTION
+Make three annotations before predicting products: molten or aqueous, dilute or concentrated, and inert or active electrodes. Treat any stated products as conditions of the exam question.`
+  },
+  {
+    id: 'chemistry-qualitative-tests',
+    title: 'Qualitative Tests for Gases, Ions and Redox Agents',
+    body: `1. EVIDENCE FROM OXIDATION AND REDUCTION
+An oxidising agent takes electrons and is reduced. Iodide can test some oxidising agents, which turn I⁻ into iodine. Iodine with starch gives a blue-black colour. Acidified permanganate is purple and can be reduced to nearly colourless Mn²⁺ by a reducing agent under the appropriate conditions. Acidified dichromate changes from orange towards green when reduced to Cr³⁺. Use a fresh portion for each test and infer the process from the whole pattern.
+
+Example (i)
+An unknown gives a blue-black colour with iodide and starch. Which ion lost electrons and what does the result indicate about the unknown?
+Solution
+2I⁻ → I₂ + 2e⁻. Iodide is oxidised. The positive result is evidence that the unknown can act as an oxidising agent under the test conditions.
+
+Example (ii)
+Fe²⁺ changes to Fe³⁺ while acidified permanganate loses its purple colour. Find the Fe²⁺:MnO₄⁻ mole ratio if the manganese product is Mn²⁺.
+Solution
+Each Fe²⁺ loses one electron. Mn goes from +7 to +2, gaining five electrons per ion. The ratio is 5:1.
+
+2. INTERPRETING GAS TESTS
+Hydrogen gives the characteristic small pop in a standard test. Oxygen relights a glowing splint. Carbon dioxide turns limewater milky, while excess CO₂ can clear the precipitate through soluble hydrogencarbonate formation. Ammonia turns moist red litmus blue and can give white ammonium chloride fumes with HCl. Hydrogen chloride forms an acidic solution in water; chloride in a properly prepared sample gives a white silver chloride precipitate. Nitrogen dioxide is a brown acidic gas. Sulfur dioxide is a reducing gas and can decolourise acidified permanganate. Sulfide and hydrogen sulfide give dark metal sulfides in traditional tests. Such hazardous gases are interpreted from teacher-provided observations, never by deliberately smelling a sample.
+
+Example (iii)
+A colourless gas turns limewater milky, then the mixture clears as excess gas passes through. Give the likely gas and the two calcium-containing species.
+Solution
+The gas is carbon dioxide. Insoluble CaCO₃ causes milkiness. Excess CO₂ gives soluble Ca(HCO₃)₂ in water.
+
+Example (iv)
+Gas A from a prepared sample turns moist red litmus blue. Gas B gives a dark result with a sulfide indicator strip. Name plausible gases and their different evidence.
+Solution
+A is consistent with ammonia because the wet surface becomes alkaline. B is consistent with hydrogen sulfide forming a dark metal sulfide. The evidence comes from chemical reactions with different test materials.
+
+3. DISTINGUISHING ANIONS WITH FRESH PORTIONS
+An acidified barium-ion test gives a white precipitate with sulfate. Barium sulfite is also white, but dissolves when acidified, while barium sulfate persists under the usual conditions. Carbonate and hydrogencarbonate release CO₂ with acid, so that observation alone cannot distinguish them. With magnesium ions, the traditional textbook test gives a carbonate precipitate in the cold. Hydrogencarbonate may remain clear when cold and precipitate upon heating as carbonate forms. Nitrate can give a brown ring in the classical iron(II) test. Silver ions give a white AgCl precipitate with chloride, cream AgBr with bromide and yellow AgI with iodide.
+
+Example (v)
+One sample gives a white barium precipitate that persists when acidified. Another white precipitate disappears on acidification and the released gas gives evidence of reducing behaviour. Distinguish the anions.
+Solution
+The persistent precipitate supports sulfate. The disappearing precipitate and reducing gas support sulfite because acidifying sulfite can release SO₂.
+
+Example (vi)
+Two fresh portions give different chloride-test results. The portion acidified with nitric acid shows no AgCl. The portion acidified with hydrochloric acid gives a white precipitate. Why should the second result not be used to conclude that the original sample contained chloride?
+Solution
+Hydrochloric acid adds chloride ions. They react with Ag⁺ regardless of the original sample. Use the nitrate-acidified test result for this comparison.
+
+4. DISTINGUISHING COMMON CATIONS
+Sodium gives a yellow flame and calcium a brick-red flame in the standard flame tests. Ammonium can release NH₃ on warming with alkali in the supervised test. With hydroxide, Al³⁺, Zn²⁺ and Pb²⁺ can give white precipitates that dissolve in excess strong alkali through formation of soluble hydroxo species. A white precipitate soluble in excess alkali gives a group clue. Fe²⁺ commonly gives a green precipitate that can turn brown on standing. Fe³⁺ gives a reddish-brown precipitate. Cu²⁺ gives blue Cu(OH)₂ with hydroxide and can form a deep-blue ammine complex in excess aqueous ammonia.
+
+Example (vii)
+A white hydroxide precipitate dissolves in excess NaOH. The question asks whether that observation alone proves Al³⁺. Explain.
+Solution
+Al³⁺ is consistent with the observation, but Zn²⁺ and Pb²⁺ hydroxides are also amphoteric. A further distinguishing test is needed.
+
+Example (viii)
+A fresh iron salt gives a green precipitate that turns brown on exposure to air. Which ion was present initially, and what caused the change?
+Solution
+The green precipitate is consistent with Fe²⁺. Some iron(II) is oxidised by oxygen to iron(III), giving brown products.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A solution gives yellow flame colour. With dilute acid it releases a gas that turns limewater milky. A fresh portion gives a magnesium carbonate precipitate in the cold. Which simple salt best fits?
+Solution
+Yellow indicates sodium. The acid result supports carbonate or hydrogencarbonate. A precipitate in the cold supports carbonate under the stated test conditions. Sodium carbonate, Na₂CO₃, fits all three observations.
+
+Example (x)
+An unknown gives a gas that reduces acidified permanganate and a white barium precipitate that disappears on acidification. A different fresh portion warmed with alkali produces a gas that turns moist red litmus blue. Suggest the ions and identify which part of the evidence supports each.
+Solution
+The disappearing barium precipitate and reducing gas support sulfite, SO₃²⁻. Ammonia from the alkali test supports ammonium, NH₄⁺. The combination is consistent with ammonium sulfite.
+
+QUICK UNDERSTANDING CHECK
+1. What colour does iodine give with starch? Answer: Blue-black.
+2. Which gas relights a glowing splint? Answer: Oxygen.
+3. Which barium precipitate persists after acidification in the usual comparison? Answer: Barium sulfate.
+4. What flame colour is characteristic of sodium? Answer: Yellow.
+5. Why use a fresh portion for each test? Answer: Reagents from a previous test can introduce interfering ions or change the sample.
+
+PRACTICE CONNECTION
+Report the observation first, then the inference. Look for a second test if several species share a colour or precipitate.`
+  }
+].map(lesson => ({
+  ...lesson,
+  revised: true,
+  old: { title: lesson.title, body: 'Curriculum-led Chemistry lesson awaiting past-question mapping.' },
+  new: { title: lesson.title, body: lesson.body }
+})));
+
+Object.assign(window.CHEMISTRY_PREVIEW_FIGURES, {
+  'chemistry-gas-measurements': [{
+    anchor: 'At constant volume, P is proportional to Kelvin temperature.',
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 520 225" role="img" aria-label="For a fixed amount of gas at constant temperature, pressure against volume falls in a curve, while pressure against inverse volume is a straight line through the origin">
+        <g fill="none" stroke="#25475e" stroke-width="2.5"><path d="M45 35V180H240 M305 35V180H490"/></g>
+        <g fill="none" stroke="#176baf" stroke-width="4" stroke-linecap="round"><path d="M65 48C80 110 120 140 225 158 M305 180L475 48"/></g>
+        <g fill="#17364e" font-size="17" font-family="system-ui"><text x="45" y="24">P (kPa)</text><text x="305" y="24">P (kPa)</text><text x="162" y="207">V (dm³)</text><text x="390" y="207">1/V (dm⁻³)</text><text x="34" y="200">0</text><text x="293" y="200">0</text></g>
+      </svg>
+      <figcaption>The same isothermal measurements produce a curve against V and a straight line against 1/V.</figcaption>
+    </figure>`
+  }],
+  'chemistry-town-water': [{
+    anchor: 'A visually clear sample still needs verification.',
+    html: `<figure class="physics-figure">
+      <svg viewBox="0 0 360 254" role="img" aria-label="A typical town-water treatment sequence proceeds from screening through coagulation and flocculation, settling, filtration, then disinfection and controlled distribution">
+        <g fill="#eaf3ff" stroke="#9bb9d7"><rect x="18" y="5" width="324" height="35" rx="8"/><rect x="18" y="57" width="324" height="35" rx="8"/><rect x="18" y="109" width="324" height="35" rx="8"/><rect x="18" y="161" width="324" height="35" rx="8"/><rect x="18" y="213" width="324" height="35" rx="8"/></g>
+        <path d="M180 40v14m-4-4 4 4 4-4 M180 92v14m-4-4 4 4 4-4 M180 144v14m-4-4 4 4 4-4 M180 196v14m-4-4 4 4 4-4" fill="none" stroke="#25475e" stroke-width="2"/>
+        <g text-anchor="middle" fill="#17364e" font-size="16" font-family="system-ui"><text x="180" y="28">Screen large debris</text><text x="180" y="80">Coagulate and form flocs</text><text x="180" y="132">Settle flocs</text><text x="180" y="184">Filter remaining particles</text><text x="180" y="236">Disinfect and monitor distribution</text></g>
+      </svg>
+      <figcaption>Physical removal and disinfection address different kinds of contamination.</figcaption>
+    </figure>`
+  }]
+});
