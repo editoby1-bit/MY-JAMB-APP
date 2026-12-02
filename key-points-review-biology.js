@@ -835,6 +835,406 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Classify by a feature that answers the question. Use the ovary for gymnosperm versus angiosperm, the cotyledons for monocot versus dicot, and the number of growing seasons for life span.`
+  },
+  {
+    id: 'biology-hydra-flatworms-roundworms',
+    title: 'Hydra, Flatworms and Roundworms',
+    body: `1. HYDRA: A BODY BUILT AROUND ONE OPENING
+Imagine a small freshwater animal fixed to a plant stem. Its body is a soft tube with tentacles around the top and an attachment disc at the base. That animal could be Hydra, a cnidarian, also called a coelenterate in school classification. The mouth opens into a digestive cavity and also serves as the route out for undigested food. The tentacles carry stinging structures that help capture small prey.
+
+Hydra has radial symmetry. Imagine slicing lengthwise through its central axis, from the mouth to the attachment disc. More than one plane through that axis can divide the body into similar halves. That arrangement suits an attached animal that can encounter food from several directions. Hydra can also change position. For example, it may bend over, attach briefly by its tentacles, release the basal disc and reattach it elsewhere.
+
+Follow Hydra from its tentacles down to its attachment disc.
+
+Example (i)
+Which part anchors Hydra, and which parts help it capture food?
+Solution
+The basal disc anchors Hydra. The tentacles help capture food using their stinging structures.
+
+Example (ii)
+Food enters an animal through an opening surrounded by tentacles. Undigested material leaves through that same opening. What does this tell you about its digestive cavity?
+Solution
+The cavity has one opening. The animal uses it for intake and egestion. That matches the body plan of Hydra.
+
+2. A BUD IS A NEW INDIVIDUAL TAKING SHAPE
+In asexual reproduction, a small bulge can grow out of Hydra’s body wall. The bulge develops a mouth and tentacles while still attached. When developed, it can detach as a new Hydra. This is budding. A growing bud normally has clear new structures and follows a sequence. A random swelling alone is weak evidence for budding. Hydra can also reproduce sexually. The union of gametes makes a zygote, which can develop into a new animal.
+
+Example (iii)
+A new Hydra grows on the parent’s side and falls away after forming tentacles. What is the process?
+Solution
+Budding. A new individual develops as an outgrowth of one parent and then separates.
+
+Example (iv)
+A student calls every small swelling on a Hydra a bud. What further observations would strengthen that conclusion?
+Solution
+Follow the swelling over time. Development of a mouth and tentacles, followed by separation and independent activity, provides stronger evidence that it is a bud.
+
+3. FLATWORMS: WHY TAENIA HAS A HEAD WITH SUCKERS
+Flatworms belong to Platyhelminthes. They are flattened from back to belly and typically have bilateral symmetry. One main plane divides the body into left and right halves. In a tapeworm such as Taenia, the head-like end is the scolex. It anchors the worm to the host’s intestinal wall using suckers. Some species also have hooks. The body behind it has a chain of reproductive units called proglottids. These units look like segments but have a different organisation from an earthworm’s body rings.
+
+Compare the feeding structures of Taenia and a roundworm.
+
+Taenia gets nutrients by absorbing already-digested material across its outer surface. It lacks a digestive tract of its own. In the life cycle of a beef or pork tapeworm, the adult lives in the human intestine. Eggs leave the human host, larval stages develop in another host, such as cattle or pigs depending on the species, and humans can acquire the adult intestinal stage by eating infected undercooked meat.
+
+Example (v)
+What does the scolex do?
+Solution
+It holds the tapeworm in place on the intestinal wall. That keeps the worm where it can absorb dissolved nutrients.
+
+Example (vi)
+Why can Taenia feed without a mouth while a free-living flatworm often takes food into its body?
+Solution
+Taenia lives in an environment where its host has already digested much of the food. Dissolved nutrients can pass through the tapeworm’s surface. A free-living flatworm has to obtain and digest its own food.
+
+4. ROUNDWORMS: A TUBE WITH A MOUTH AND AN ANUS
+Roundworms belong to Nematoda. Their bodies are usually cylindrical, taper at the ends and show no series of true segments. A roundworm has a complete digestive tract. Food enters a mouth and undigested material leaves through an anus. Different sections of that one-way tube can handle different tasks. The body cavity of a nematode is a pseudocoelom, a fluid-filled space that is only partly lined with tissue derived from the middle embryonic layer.
+
+Ascaris is a textbook example. Adults live in the intestine. Eggs pass out in faeces and develop in the environment. After infective eggs are swallowed, larvae hatch and migrate through the body before returning to the intestine to mature. This life cycle helps explain why sanitation and handwashing matter.
+
+Example (vii)
+A specimen is cylindrical, tapered and unsegmented. Its digestive tract has two openings. Which group fits?
+Solution
+Nematoda fits the combination of a round, unsegmented body and a complete digestive tract.
+
+Example (viii)
+Hydra and a roundworm both digest food. How would the route of undigested food differ?
+Solution
+In Hydra, undigested food leaves through the opening where food entered. In the roundworm, material travels along the gut and leaves through a separate anus.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An attached freshwater animal has tentacles and one digestive opening. A flattened animal in the intestine has suckers and no gut. Identify each and explain why its food-handling method suits its surroundings.
+Solution
+The first is Hydra. Tentacles catch prey and the digestive cavity breaks it down. The second is Taenia. Suckers hold it in place where it can absorb dissolved nutrients from its host’s gut.
+
+Example (x)
+A student assumes that every worm has a one-way gut. Use one flatworm and one roundworm to test the claim.
+Solution
+Taenia is a flatworm with no gut. Ascaris is a roundworm with a separate mouth and anus. The word worm describes a general shape, so it cannot establish how an animal feeds.
+
+DEFINITION OF TERMS
+Invertebrate — An animal without a backbone.
+Cnidarian (coelenterate) — A member of a group of animals with stinging cells, including Hydra.
+Radial symmetry — A body arrangement in which several planes through a central axis can divide it into similar halves.
+Bilateral symmetry — A body arrangement with one main plane separating left and right halves.
+Basal disc and tentacle — The basal disc attaches Hydra. Tentacles project around the mouth and help it capture prey.
+Budding — Asexual reproduction in which a new individual grows as an outgrowth of the parent.
+Scolex and proglottid — The scolex attaches a tapeworm to the host. A proglottid is one reproductive unit in the chain behind it.
+Host and parasite — A host supports another organism. A parasite lives in or on a host and benefits at the host’s expense.
+Larva — An immature stage with a body or way of life different from the adult.
+Complete digestive tract — A digestive tube with a mouth at one end and an anus at the other.
+Pseudocoelom — A fluid-filled body cavity that is not fully lined by tissue from the middle embryonic layer.
+
+QUICK UNDERSTANDING CHECK
+1. What is the attachment structure of Hydra called? Answer: The basal disc.
+2. What is the name of asexual reproduction by an outgrowth? Answer: Budding.
+3. How does Taenia obtain food? Answer: It absorbs already-digested nutrients through its body surface.
+4. Which animal in this lesson has a cylindrical and unsegmented body? Answer: The roundworm, such as Ascaris.
+5. What makes a digestive tract complete? Answer: A separate mouth and anus.
+
+PRACTICE CONNECTION
+When two animals look like worms, compare body shape, openings, segments and feeding method before you classify them.`
+  },
+  {
+    id: 'biology-annelids',
+    title: 'Annelids: The Earthworm',
+    body: `1. RECOGNISING A SEGMENTED WORM
+Run your eyes along a picture of an earthworm. The body has a repeated series of rings from front to back. Many of these external rings correspond to internal divisions. This repeated arrangement is segmentation, a key feature of Annelida. A roundworm may look similar at first because both bodies are long, but a roundworm lacks these repeated segment divisions.
+
+The earthworm has a true body cavity called a coelom. Partitions divide it into compartments through much of the body. Fluid in the cavity supports the body and helps transfer the force of muscles. A closed circulatory system carries blood in vessels. The coelomic fluid helps with support and movement, while the blood transports materials around the body.
+
+Look for the segments, the thicker clitellum and the direction of movement.
+
+Example (i)
+What feature distinguishes an earthworm from an unsegmented roundworm in a diagram?
+Solution
+An earthworm has repeated body segments. A roundworm lacks true segmentation.
+
+Example (ii)
+The body of a tapeworm has many visible units, and an earthworm has many rings. Give another feature you could use to decide which is the earthworm.
+Solution
+Check for a through-gut and a clitellum. An earthworm has a mouth and anus with a gut running through the body, and a mature specimen may show a clitellum. A tapeworm has no gut, and its repeated units are reproductive proglottids.
+
+2. HOW AN EARTHWORM MOVES WITHOUT LEGS
+Two layers of muscle act against the fluid in the body. Circular muscles squeeze a segment around its circumference. The segment gets thinner and longer. Longitudinal muscles run along the body. When they contract, the segment gets shorter and thicker. Tiny bristles called setae grip the soil so that the anchored parts stay in place as other parts move. Watch how contraction changes the shape of a segment.
+
+In forward motion, the rear grips while the front extends. The front then grips while the rear is pulled forward.
+
+Example (iii)
+What happens to a segment when its circular muscles contract?
+Solution
+It lengthens and becomes narrower. The muscles squeeze around the fluid-filled segment, causing it to extend.
+
+Example (iv)
+Suppose the front of a worm has extended but its setae fail to grip before the longitudinal muscles shorten the body. Why might forward movement be less effective?
+Solution
+The front needs an anchor for shortening to pull the rear forward. Without that grip the front can slip backwards, reducing the distance gained.
+
+3. DIGESTION, RESPIRATION AND SOIL
+Food passes through a complete digestive tract. The mouth takes in soil and decaying plant matter. The crop temporarily stores food. The muscular gizzard grinds it. The intestine digests food further and absorbs nutrients. The remaining material leaves through the anus as castings. Follow the food to keep the crop, gizzard and intestine straight: store, grind, then digest and absorb.
+
+Earthworms exchange gases through moist skin. Oxygen dissolves in the surface moisture and diffuses inward to the blood. Carbon dioxide diffuses out. As a worm burrows and releases castings, it mixes organic matter with soil and creates channels that may allow air and water to enter.
+
+Example (v)
+A diagram shows a soft storage chamber followed by a thick-walled grinding chamber. Identify each.
+Solution
+The storage chamber is the crop. The grinding chamber is the gizzard. Their jobs explain the difference in wall structure.
+
+Example (vi)
+Why can a dry surface disrupt the earthworm’s respiration even when oxygen is present in the air?
+Solution
+Oxygen must dissolve in the moisture on the skin before it can diffuse into the body. A dry skin surface makes that transfer less effective.
+
+4. REPRODUCTION AND THE CLITELLUM
+A mature earthworm has a thickened band called the clitellum. Earthworms are hermaphrodites, so each individual has both male and female reproductive organs. They usually mate with another worm and exchange sperm. Later the clitellum produces a mucus ring that becomes a cocoon containing the eggs. Young worms develop inside and emerge resembling small adults.
+
+Think of the sequence as mating and exchange, cocoon formation, development, and hatching. The band you see on the adult and the cocoon the adult leaves behind are different structures.
+
+Example (vii)
+What structure makes the mucus ring that becomes the cocoon?
+Solution
+The clitellum, the thickened band visible on a mature worm.
+
+Example (viii)
+A student thinks hermaphrodite means an earthworm normally reproduces on its own. What does the word actually tell you?
+Solution
+It describes having both male and female reproductive organs. Earthworms usually still mate and exchange sperm with another individual.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A worm has a complete gut, a round cross-section and bristles. Which additional observation would best confirm an annelid body plan?
+Solution
+Look for repeated body segments. A complete gut and a round cross-section are also possible in nematodes. Repeated segments together with bristles support identification as an earthworm.
+
+Example (x)
+A worm is active when soil is moist, and its buried leaf fragments are later found mixed with mineral soil. Explain both observations using different functions.
+Solution
+Moist skin supports gas exchange, helping the worm stay active. Burrowing, swallowing organic material and passing castings help mix the leaf material into the soil.
+
+DEFINITION OF TERMS
+Annelid — A segmented worm, such as an earthworm.
+Segmentation — Division of the body into a series of repeated units.
+Coelom — A fluid-filled body cavity fully lined by tissue from the middle embryonic layer.
+Setae — Small bristles that help an earthworm grip the soil.
+Circular and longitudinal muscles — Circular muscles run around the body and help extend a segment. Longitudinal muscles run lengthwise and help shorten it.
+Closed circulatory system — A system in which blood normally stays within vessels as it moves around the body.
+Crop and gizzard — The crop stores food temporarily. The gizzard grinds it.
+Diffusion — Net movement of particles from a region of higher concentration to one of lower concentration.
+Castings — Material that an earthworm passes out after feeding.
+Clitellum and cocoon — The clitellum is a thick band on the adult that helps form the cocoon. The cocoon holds the eggs as they develop.
+Hermaphrodite — An individual with both male and female reproductive organs.
+
+QUICK UNDERSTANDING CHECK
+1. What body feature gives Annelida its ringed appearance? Answer: Segmentation.
+2. What do setae do? Answer: They grip the soil and anchor parts of the worm during movement.
+3. Which organ grinds food? Answer: The gizzard.
+4. Where does an earthworm exchange gases? Answer: Through its moist skin.
+5. What structure helps form an earthworm’s cocoon? Answer: The clitellum.
+
+PRACTICE CONNECTION
+For a question about movement, identify which part grips, which muscles contract and how the segment changes shape.`
+  },
+  {
+    id: 'biology-arthropods-and-insects',
+    title: 'Arthropods: Insects and Their Life Cycles',
+    body: `1. WHAT MAKES AN ARTHROPOD AN INSECT?
+A cockroach, a spider and a crab all have jointed limbs and an outer skeleton. These features place them among the arthropods. The tough outer skeleton, or exoskeleton, contains chitin. It protects the body and provides a firm surface for muscles to pull against. Because it cannot expand enough to allow continuous growth, a growing arthropod sheds it in a process called moulting.
+
+Insects are one group of arthropods. An adult insect normally has a head, thorax and abdomen, one pair of antennae and three pairs of legs on the thorax. Wings may be present. A spider has four pairs of walking legs and lacks antennae. Count the legs and find where they attach before relying on wings.
+
+Trace the three body regions and the legs of an insect.
+
+Example (i)
+A small animal has jointed legs, antennae and six legs attached to the middle body region. Which group does it most likely belong to?
+Solution
+It is an insect. Six legs make three pairs, and their attachment to the thorax is a strong clue.
+
+Example (ii)
+A wingless animal has eight jointed legs and an exoskeleton. Explain why the evidence can support two different levels of classification.
+Solution
+Jointed legs and the exoskeleton support Arthropoda. Eight walking legs point toward an arachnid, such as a spider, rather than an adult insect.
+
+2. TWO WAYS THE BODY CAN CHANGE DURING GROWTH
+Metamorphosis is a change in body form as an animal develops. Complete metamorphosis has four stages: egg, larva, pupa and adult. Butterfly, bee, housefly and mosquito all follow this pattern. A butterfly larva is a caterpillar. A housefly larva is a maggot. The pupa is the stage in which the body changes into its adult form. During this stage, the insect typically stops feeding.
+
+In incomplete metamorphosis, the stages are egg, nymph and adult. A cockroach nymph resembles a smaller adult, usually without fully developed wings. It moults as it grows and becomes adult without passing through a pupa. A larva and a nymph are both immature stages. To tell them apart, look at the whole development sequence and how closely the young resembles the adult.
+
+Compare the two routes from egg to adult.
+
+Example (iii)
+A caterpillar changes into a chrysalis and then a butterfly. What stage is the chrysalis?
+Solution
+The chrysalis is the pupa. It comes after the caterpillar larva and before the adult butterfly.
+
+Example (iv)
+Young insects resemble small adults and moult several times. No pupal stage is observed. Which pattern fits, and what should the young be called?
+Solution
+This is incomplete metamorphosis. The young stage is a nymph. Its resemblance to the adult and the absence of a pupa support the answer.
+
+3. MOUTHPARTS MATCH THE FOOD
+A cockroach uses strong jaws, called mandibles, to bite and chew solid food. An adult butterfly commonly uncoils a long tube, called a proboscis, to sip nectar. An adult housefly takes up liquid food with sponging mouthparts. In many mosquito species, the female can pierce skin and take a blood meal. Adult mosquitoes can also take plant sugars. A bee uses mouthparts suited to taking up nectar and jaws that help handle materials such as wax.
+
+Compare the action required. To chew a solid piece, mouthparts must grip and break it. To take up nectar, a tube can reach the liquid. To feed from a moist surface, sponging mouthparts can soak up liquid. The shape gives a clue to the job.
+
+Example (v)
+Which adult is better suited to chewing a dry crumb, a cockroach or a butterfly? Why?
+Solution
+The cockroach has mandibles for biting and chewing solids. The butterfly usually uses a proboscis to draw up liquids such as nectar.
+
+Example (vi)
+Two insects use liquid food. One inserts a long tube into a flower and the other takes up liquid from a moist surface. Which insects best fit the clues?
+Solution
+The first fits a butterfly with a siphoning proboscis. The second fits a housefly with sponging mouthparts. Feeding on liquid alone would not distinguish them.
+
+4. WHY INSECTS MATTER TO PEOPLE AND THE ENVIRONMENT
+Bees and butterflies can carry pollen between flowers while visiting them for food. This helps many plants form seeds and fruits. Honey bees also produce honey and wax. Some flies help break down organic matter during their larval stage. Adult houseflies can contaminate exposed food. Some mosquitoes can transmit disease, and their immature stages also form part of freshwater food webs. Cockroaches can spoil stored food, while many wild species help break down dead material.
+
+An insect’s role can change as it develops. A caterpillar may eat leaves and damage a crop. An adult butterfly may help pollinate flowers. When a question asks for economic importance, explain the action and its effect, such as carrying pollen and helping fruit set.
+
+Example (vii)
+Why can a bee visiting flowers benefit a farmer?
+Solution
+The bee can transfer pollen between flowers. Effective pollination can allow more flowers to form seeds or fruits in crops that rely on insect pollination.
+
+Example (viii)
+A caterpillar feeds heavily on leaves, but the adult visits flowers. Why can the same species have different effects on a farm?
+Solution
+Its body and food change during complete metamorphosis. The larva can damage leaves, while the adult can move pollen during visits to flowers.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Specimen P has egg, maggot, pupa and adult stages. Its adult has sponging mouthparts. Specimen Q hatches as a small adult-like form and has chewing jaws. Identify each using development and feeding clues.
+Solution
+P fits the housefly. The maggot and pupa show complete metamorphosis, and the adult sponges up liquids. Q fits the cockroach. It develops through a nymph stage without a pupa and uses jaws to chew.
+
+Example (x)
+A learner says all insects with complete metamorphosis must have adults that feed in the same way. Use two examples to evaluate the claim.
+Solution
+A butterfly and a housefly both develop from egg to larva to pupa to adult. The adult butterfly commonly sips nectar through a tube. The adult housefly takes up liquids with sponging mouthparts. The shared development pattern does not tell you how the adults feed.
+
+DEFINITION OF TERMS
+Arthropod — An invertebrate with jointed limbs and an exoskeleton, such as an insect, spider or crab.
+Exoskeleton and chitin — An exoskeleton supports and protects the animal from the outside. Chitin is one of its main structural materials.
+Moulting — Shedding the old outer covering so the animal can grow.
+Thorax — The middle region of an insect’s body. Its legs and any wings attach here.
+Antennae — Sensory structures on the head that may detect touch, smell and other signals.
+Metamorphosis — A change in an animal’s body form during development.
+Larva and pupa — The larva is the feeding young stage in complete metamorphosis. The pupa is the stage in which it changes into the adult form.
+Nymph — An immature form that resembles the adult in incomplete metamorphosis.
+Mandibles and proboscis — Mandibles are jaws suited to tasks such as biting. A proboscis is an extended mouthpart that can help some insects take up liquids.
+Pollination — Transfer of pollen to a receptive structure. In flowering plants that structure is the stigma.
+
+QUICK UNDERSTANDING CHECK
+1. Which insect body region carries the legs? Answer: The thorax.
+2. What is the shedding of the old exoskeleton called? Answer: Moulting.
+3. Which stage comes after the larva in complete metamorphosis? Answer: The pupa.
+4. What is the immature stage of a cockroach called? Answer: A nymph.
+5. How can an insect help a flowering crop reproduce? Answer: It can carry pollen to a stigma, helping pollination take place.
+
+PRACTICE CONNECTION
+For an insect question, separate the feature you can see from the inference you make. Six legs support insect identification, a pupa tells you the development pattern, and mouthparts give clues to feeding.`
+  },
+  {
+    id: 'biology-molluscs-and-invertebrate-comparison',
+    title: 'Molluscs and Comparing Invertebrates',
+    body: `1. THE BASIC BODY PLAN OF A MOLLUSC
+Watch a land snail glide across a damp surface. The broad surface underneath is a muscular foot. Behind the head, the soft body contains the main organs. A tissue layer called the mantle covers that part of the body and produces the shell in a snail. The shell gives support and protection. Some other molluscs, such as slugs, have a much reduced shell or lack a visible external one.
+
+The snail’s shell is hard, but the animal’s body is soft and unsegmented. When classifying it, the foot and mantle give better clues than a hard outer covering alone. Compare a snail with a cockroach: the snail glides on one broad muscular foot, while the cockroach walks using jointed legs.
+
+Find the muscular foot, shell and head on the snail.
+
+Example (i)
+What structure allows a land snail to glide?
+Solution
+The muscular foot contracts in waves against the surface. Mucus helps reduce friction and gives the foot a surface to grip.
+
+Example (ii)
+A soft-bodied animal has no visible shell, but it has a muscular foot and a mantle. Why can it still be a mollusc?
+Solution
+A foot and mantle are important parts of the mollusc body plan. A visible external shell can be reduced or absent, as in many slugs.
+
+2. HOW A LAND SNAIL FEEDS AND BREATHES
+Many snails scrape food with a radula. It is a ribbon-like feeding structure with rows of tiny teeth. Imagine the surface of a leaf being scraped little by little. The radula prepares material for swallowing. In a typical air-breathing land snail, the mantle cavity acts as a lung. Air enters through a small opening, and exchange occurs over the moist surface inside. Many aquatic molluscs use gills instead.
+
+The foot, radula and mantle cavity solve three different problems: moving, feeding and exchanging gases. A name may sound unfamiliar, but looking at where a structure sits and what it touches makes its job easier to remember.
+
+Example (iii)
+Which structure scrapes soft plant tissue from a surface?
+Solution
+The radula. Its many small teeth scrape food before it is swallowed.
+
+Example (iv)
+A student says that a snail moves on its radula because the radula is rough. Use structure and location to correct the explanation.
+Solution
+The radula is inside the mouth and scrapes food. The muscular foot is beneath the body, where it presses against the surface and moves the animal.
+
+3. LIFE HISTORY AND ECONOMIC IMPORTANCE
+Many land snails have both male and female reproductive organs and usually mate with another individual. Fertilised eggs develop, and hatchlings of common land snails resemble small adults. This is direct development. Some marine molluscs pass through a free-swimming larval stage, so avoid applying the land snail’s life history to every mollusc.
+
+Some snails are reared or collected as food. In other settings, snails may feed on seedlings and damage crops. Some help break down dead plant material. The economic importance depends on the species and what it does in that setting.
+
+Example (v)
+A land snail hatches from an egg looking like a miniature adult. What term describes this development?
+Solution
+Direct development. The young has the main features of the adult and grows without passing through a distinct larval form.
+
+Example (vi)
+A farmer finds snails eating young leaves, while another farmer raises edible snails. Why can both consider the animals economically important?
+Solution
+Feeding damage can reduce the first farmer’s crop yield. Edible snails can provide food or income for the second farmer. The effects depend on the species and how it interacts with each farm.
+
+4. COMPARE BODY PLANS FEATURE BY FEATURE
+A useful comparison asks the same questions of each animal. Is the body radially or bilaterally arranged? Are there segments? How does the animal move and feed? Hydra has tentacles and one digestive opening. Taenia is flattened and absorbs food without a gut. A roundworm has a complete gut and an unsegmented, cylindrical body. An earthworm has true segments and a complete gut. A cockroach combines segmentation with a jointed exoskeleton and appendages. A snail has a mantle and muscular foot.
+
+These features show different ways invertebrates solve problems such as movement or feeding. Some groups have more specialised structures for a particular job. The examples are comparisons of living groups, not a sequence of one named modern animal turning into another.
+
+Compare four invertebrates by the structures they use to move.
+
+Example (vii)
+Two animals have a segmented body. One has jointed legs and a hard outer skeleton, and the other has bristles and no jointed legs. Classify both.
+Solution
+The jointed legs and exoskeleton indicate an arthropod. Repeated true segments and bristles fit an earthworm in Annelida.
+
+Example (viii)
+An animal is unsegmented and has a broad muscular foot. Another is unsegmented and cylindrical with a tapered end. Why does the absence of segments tell you too little?
+Solution
+The first is likely a snail because of its foot. The second is more likely a roundworm given its cylindrical, tapered body. The body shape and method of movement distinguish them.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A specimen has a spiral shell, a soft body and tentacles on its head. Another has tentacles around a single opening but no shell. What further feature would help identify each?
+Solution
+A broad muscular foot and mantle support identification of the shelled specimen as a snail. A basal disc below the body tube and tentacles around the mouth support identification of the second as Hydra. The term tentacle describes a projection and does not by itself show that the animals belong to the same group.
+
+Example (x)
+A test question asks you to distinguish an earthworm, a snail and a cockroach from photographs showing only their undersides. Give one visible clue for each.
+Solution
+Look for repeated body segments and, if clear enough, tiny bristles on the earthworm. Look for the broad muscular foot on the snail. Look for three pairs of jointed legs attached to the thorax on the cockroach.
+
+DEFINITION OF TERMS
+Mollusc — A soft-bodied invertebrate with a mantle and typically a muscular foot, such as a snail.
+Muscular foot — The part a snail uses to grip and glide over surfaces.
+Mantle and mantle cavity — The mantle is a tissue layer covering the main organs and producing the shell in a snail. The space it encloses can serve as a breathing chamber in a land snail.
+Shell — A protective covering produced by the mantle in many molluscs, often containing calcium carbonate.
+Radula — A ribbon-like feeding structure with rows of small teeth that many snails use to scrape food.
+Gill — A structure that exchanges gases with water.
+Direct development — Development in which the young resembles a small adult and has no distinct larval stage.
+Jointed appendage — A movable body projection with joints, such as an insect leg.
+
+QUICK UNDERSTANDING CHECK
+1. Which structure produces a snail’s shell? Answer: The mantle.
+2. What does a snail use to scrape food? Answer: The radula.
+3. What supplies the force for a snail to glide? Answer: Contractions of the muscular foot.
+4. What is it called when a hatchling resembles a small adult? Answer: Direct development.
+5. Which feature best separates a cockroach from an earthworm in a diagram? Answer: The cockroach has jointed legs and an exoskeleton.
+
+PRACTICE CONNECTION
+When faced with unfamiliar specimens, identify the clearest visible clue first. Then confirm it with a second feature from a different part of the body.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -855,6 +1255,101 @@ Classify by a feature that answers the question. Use the ovary for gymnosperm ve
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-hydra-flatworms-roundworms': [
+      figure('Follow Hydra from its tentacles down to its attachment disc.',
+        'Hydra with tentacles around the mouth, one digestive cavity, a young bud on the side and a basal disc at the bottom.',
+        260, `
+        <path d="M74 231H211" fill="none" stroke="#9d8b67" stroke-width="3"/>
+        <path d="M111 218Q105 158 109 82Q118 66 147 66Q175 69 183 82Q187 110 177 136Q202 131 209 114Q216 108 222 115Q229 124 216 143Q202 159 178 163L174 218Q186 225 172 231H103Q92 223 111 218Z" fill="#c3e9d4" stroke="#357453" stroke-width="2.5"/>
+        <path d="M124 85Q118 136 132 200Q145 211 157 191Q172 152 164 86Z" fill="#eff8ed" stroke="#79a888" stroke-width="2"/>
+        <path d="M108 74Q90 51 60 49 M120 68Q111 43 91 31 M135 66Q132 38 138 22 M153 65Q161 46 174 30 M169 69Q191 47 208 49 M211 119Q204 105 211 94 M219 119Q229 103 237 103" fill="none" stroke="#357453" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="146" cy="74" rx="8" ry="3" fill="#357453"/>
+        <path d="M208 49L242 35H268 M154 74H268 M167 180L193 162H268 M218 135H268 M177 227H268" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="278" y="41">Tentacles</text><text x="278" y="80">Mouth</text><text x="278" y="140">Bud</text>
+        <text x="278" y="168">Digestive cavity</text><text x="278" y="232">Basal disc</text>`,
+        'The mouth is the only opening into the digestive cavity. The young bud develops on the side of the parent.'),
+      figure('Compare the feeding structures of Taenia and a roundworm.',
+        'Tapeworm with suckers at the scolex and proglottids behind it. Roundworm with a mouth near the front, gut through the body and anus near the rear.',
+        233, `
+        <text x="14" y="25" font-weight="700">Taenia</text><text x="235" y="25" font-weight="700">Roundworm</text>
+        <path d="M69 114L66 199H108L97 112Z" fill="#edd9be" stroke="#78563e" stroke-width="2"/>
+        <path d="M68 130H99M68 149H101M67 168H104M66 184H106" fill="none" stroke="#78563e" stroke-width="2"/>
+        <ellipse cx="83" cy="93" rx="26" ry="27" fill="#eacdac" stroke="#78563e" stroke-width="2"/>
+        <g fill="#f8eee0" stroke="#78563e"><circle cx="73" cy="85" r="6"/><circle cx="92" cy="85" r="6"/><circle cx="73" cy="103" r="6"/><circle cx="92" cy="103" r="6"/></g>
+        <path d="M106 78L123 60H207 M100 149H197 M282 66Q237 78 252 116Q275 153 347 142Q387 137 406 172Q394 128 348 130Q291 134 269 107Q250 86 282 66Z" fill="#ddedc8" stroke="#5d7a42" stroke-width="2"/>
+        <path d="M277 70Q246 85 259 110Q283 140 347 136Q379 134 397 157 M277 70L318 58H411 M327 138L342 111H400 M397 157L396 194H366" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="123" y="55">Scolex</text><text x="113" y="142">Proglottids</text><text x="332" y="52">Mouth</text>
+        <text x="351" y="106">Gut</text><text x="322" y="200">Anus</text>`,
+        'Taenia absorbs nutrients across its surface. The roundworm has a one-way digestive tract. The specimens are schematic and not to scale.')
+    ],
+    'biology-annelids': [
+      figure('Look for the segments, the thicker clitellum and the direction of movement.',
+        'Earthworm viewed from the side with repeated body rings, thick clitellum nearer the front and front to the left.',
+        173, `
+        <path d="M26 83Q43 59 82 64H137Q140 55 154 55H195Q206 55 210 65H356Q411 66 436 82Q411 98 356 100H210Q207 109 194 109H151Q141 109 135 101H73Q44 101 26 83Z" fill="#efc7ae" stroke="#835640" stroke-width="2.5"/>
+        <rect x="138" y="55" width="71" height="54" rx="15" fill="#c68872" stroke="#835640" stroke-width="2"/>
+        <path d="M51 70V94M67 65V98M83 64V100M99 64V100M115 64V100M131 65V100M223 65V100M242 65V100M261 65V100M280 65V100M299 65V100M318 65V100M337 66V100M356 66V100M375 68V99M394 70V97M413 74V92" fill="none" stroke="#a77258" stroke-width="1.7"/>
+        <path d="M175 55V35H269 M276 97L303 126H401 M99 125H41m7-6-7 6 7 6" fill="none" stroke="#29495d" stroke-width="1.7"/>
+        <text x="269" y="40">Clitellum</text><text x="303" y="147">Segments</text><text x="32" y="150">Towards front</text>`,
+        'Repeated rings mark the segments. The thicker clitellum lies closer to the front than to the rear.'),
+      figure('Watch how contraction changes the shape of a segment.',
+        'Two simplified earthworm segments. When circular muscles contract the segment narrows and lengthens. When longitudinal muscles contract it shortens and thickens.',
+        229, `
+        <text x="19" y="28" font-weight="700">Circular muscles contract</text>
+        <rect x="36" y="53" width="349" height="27" rx="13" fill="#efc7ae" stroke="#835640" stroke-width="2"/>
+        <path d="M207 43v9m-4-5 4 5 4-5 M207 91V81m-4 5 4-5 4 5" fill="none" stroke="#29495d" stroke-width="1.8"/>
+        <text x="37" y="106">Longer and narrower</text>
+        <text x="19" y="150" font-weight="700">Longitudinal muscles contract</text>
+        <rect x="97" y="165" width="224" height="33" rx="16" fill="#efc7ae" stroke="#835640" stroke-width="2"/>
+        <path d="M73 182h23m-5-4 5 4-5 4 M346 182h-23m5-4-5 4 5 4" fill="none" stroke="#29495d" stroke-width="1.8"/>
+        <text x="104" y="215">Shorter and thicker</text>`,
+        'The arrows show the direction of the squeeze or pull. Fluid in the body helps transfer the force.')
+    ],
+    'biology-arthropods-and-insects': [
+      figure('Trace the three body regions and the legs of an insect.',
+        'Schematic top view of an insect with two antennae on its head, six jointed legs attached to the thorax and an abdomen behind the thorax.',
+        231, `
+        <path d="M95 96Q65 76 40 82M95 132Q65 152 40 146 M141 95L128 68L101 56 M158 93L152 58L170 41 M174 99L191 71L222 62 M141 132L128 159L101 171 M158 134L152 170L170 190 M174 128L191 157L222 167" fill="none" stroke="#754e42" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="111" cy="114" rx="28" ry="25" fill="#e9c6a4" stroke="#754e42" stroke-width="2"/>
+        <ellipse cx="157" cy="114" rx="29" ry="28" fill="#dca584" stroke="#754e42" stroke-width="2"/>
+        <path d="M178 95Q250 64 304 113Q250 164 178 133Q190 116 178 95Z" fill="#e9c6a4" stroke="#754e42" stroke-width="2"/>
+        <path d="M218 84L220 144M242 83L244 143M266 89L269 135" stroke="#b78163" stroke-width="2"/>
+        <path d="M54 80L44 56H26 M108 138L100 201H59 M159 123L205 207H249 M290 99L341 73H439" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="20" y="48">Antennae</text><text x="20" y="206">Head</text><text x="256" y="211">Thorax</text><text x="341" y="67">Abdomen</text>`,
+        'All three pairs of legs attach to the thorax. The antennae attach to the head.'),
+      figure('Compare the two routes from egg to adult.',
+        'Complete metamorphosis has egg, larva, pupa and adult stages. Incomplete metamorphosis has egg, nymph and adult stages.',
+        179, `
+        <text x="20" y="23" font-weight="700">Complete · butterfly</text>
+        <text x="20" y="105" font-weight="700">Incomplete · cockroach</text>
+        <g fill="#ecf3dc" stroke="#8da66b"><rect x="20" y="38" width="78" height="33" rx="6"/><rect x="128" y="38" width="78" height="33" rx="6"/><rect x="236" y="38" width="78" height="33" rx="6"/><rect x="344" y="38" width="78" height="33" rx="6"/>
+        <rect x="20" y="120" width="78" height="33" rx="6"/><rect x="128" y="120" width="78" height="33" rx="6"/><rect x="236" y="120" width="78" height="33" rx="6"/></g>
+        <g text-anchor="middle"><text x="59" y="61">Egg</text><text x="167" y="61">Larva</text><text x="275" y="61">Pupa</text><text x="383" y="61">Adult</text>
+        <text x="59" y="143">Egg</text><text x="167" y="143">Nymph</text><text x="275" y="143">Adult</text></g>
+        <path d="M100 55h24m-6-4 6 4-6 4 M208 55h24m-6-4 6 4-6 4 M316 55h24m-6-4 6 4-6 4 M100 137h24m-6-4 6 4-6 4 M208 137h24m-6-4 6 4-6 4" fill="none" stroke="#29495d" stroke-width="1.7"/>`,
+        'The pupa distinguishes complete metamorphosis. In incomplete metamorphosis the nymph moults as it grows into the adult.')
+    ],
+    'biology-molluscs-and-invertebrate-comparison': [
+      figure('Find the muscular foot, shell and head on the snail.',
+        'Side view of a land snail with a coiled shell, raised head with upper tentacles, and a broad muscular foot underneath.',
+        241, `
+        <path d="M28 175Q69 159 110 161Q196 151 228 149Q261 145 272 122L292 94Q301 83 315 95Q334 107 321 130Q305 156 297 183Q259 208 75 194Q40 191 28 175Z" fill="#ded8a7" stroke="#776c42" stroke-width="2.7"/>
+        <path d="M298 94L286 72L271 57 M312 94L322 70L337 57 M319 116L340 109" fill="none" stroke="#776c42" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#3c3b31"><circle cx="270" cy="56" r="3.4"/><circle cx="338" cy="56" r="3.4"/></g>
+        <path d="M99 170C64 132 70 75 108 46C160 12 217 42 231 90C244 134 222 169 198 178Z" fill="#d7aa79" stroke="#835b38" stroke-width="2.7"/>
+        <path d="M169 100Q183 105 172 119Q148 136 133 113Q116 86 143 70Q183 52 206 84Q227 117 196 145Q155 171 112 148" fill="none" stroke="#96623a" stroke-width="2.8"/>
+        <path d="M190 49L222 30H311 M319 131H441 M238 190L270 215H369 M337 56H423" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="320" y="35">Shell</text><text x="349" y="51">Tentacle</text><text x="382" y="126">Head</text><text x="277" y="235">Muscular foot</text>`,
+        'The shell covers the soft body. The wide muscular foot under the snail grips the surface and moves it forward.'),
+      figure('Compare four invertebrates by the structures they use to move.',
+        'Comparison of movement in Hydra, earthworm, cockroach and snail. Hydra can temporarily attach and release, earthworm uses muscles and bristles, cockroach uses jointed legs and snail glides on a muscular foot.',
+        200, `
+        <rect x="15" y="8" width="430" height="180" rx="10" fill="#f3f8eb" stroke="#a4b78c" stroke-width="2"/>
+        <path d="M142 8V188M15 53H445M15 98H445M15 143H445" fill="none" stroke="#a4b78c" stroke-width="1.4"/>
+        <g font-weight="700"><text x="27" y="37">Hydra</text><text x="27" y="82">Earthworm</text><text x="27" y="127">Cockroach</text><text x="27" y="172">Snail</text></g>
+        <text x="155" y="37">Attaches and releases its body</text><text x="155" y="82">Muscles and gripping bristles</text><text x="155" y="127">Jointed legs</text><text x="155" y="172">Broad muscular foot</text>`,
+        'Similar tasks can be performed by different structures. Compare body parts as well as the movement itself.')
+    ],
     'biology-fungi': [
       figure('Follow each structure from the surface to the spore case.',
         'Rhizopus with a round sporangium above and a vertical sporangiophore joining a horizontal stolon on the substrate surface. Rhizoids branch down into the substrate.',
