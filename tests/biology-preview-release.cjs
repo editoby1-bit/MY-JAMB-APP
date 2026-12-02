@@ -30,6 +30,15 @@ for (const lesson of lessons) {
   }
   assert.equal((challenges.match(/^Example /gm) || []).length, 2, lesson.id);
   assert.equal(quickChecks(lesson.body).length, 5, lesson.id);
+  const [glossary] = lesson.body.matchAll(/^DEFINITION OF TERMS\n([\s\S]+?)\n\nQUICK UNDERSTANDING CHECK$/gm);
+  assert(glossary, lesson.id + ' glossary before quick check');
+  const entries = glossary[1].split('\n');
+  assert(entries.length >= 6, lesson.id + ' key terms');
+  for (const entry of entries) {
+    assert.match(entry, /^[^\n]+ — [^\n]+\.$/, lesson.id + ' glossary entry');
+    assert.equal(entry.split(' — ').length, 2, lesson.id + ' glossary separator');
+  }
+  assert.equal(new Set(entries.map(entry => entry.split(' — ')[0])).size, entries.length, lesson.id + ' duplicate terms');
   assert(figures[lesson.id]?.length, lesson.id + ' figure required');
   for (const { anchor, html } of figures[lesson.id]) {
     assert.equal(lesson.body.split(anchor).length, 2, lesson.id + ' figure anchor');

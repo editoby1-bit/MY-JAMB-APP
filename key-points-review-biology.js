@@ -79,6 +79,25 @@ A plant bends towards a lamp. How would you test whether the direction of light 
 Solution
 Use similar seedlings under equal watering and temperature. Light one group from the left and another from the right at the same intensity. Record the direction over several days. A group lit evenly provides a useful comparison. Opposite bends towards the respective lamps support the prediction.
 
+DEFINITION OF TERMS
+Organism — An individual living thing, such as a bean plant, a goat or a single-celled alga.
+Life processes — Activities that keep organisms alive or allow their kind to continue. MRS GREN is a memory aid for movement, respiration, sensitivity, growth, reproduction, excretion and nutrition.
+Viable seed — A seed whose embryo is alive and can germinate when the conditions it needs are met.
+Embryo — A young organism at an early stage of development. In a bean seed, it is the tiny plant inside.
+Germination — The start of growth when a seed begins to develop into a seedling. The first root is often the first visible sign.
+Dormancy — A resting state in which a viable seed does not germinate even when ordinary conditions seem suitable. Some seeds need an extra cue before they can start growing.
+Movement — A change in position of an organism or one of its parts. A bending shoot shows movement even though the plant stays rooted in one place.
+Stimulus and response — A stimulus is a change an organism can detect, such as light from one side. The response is what it does as a result, such as bending towards the light.
+Sensitivity (irritability) — The ability to detect a stimulus and respond to it.
+Growth, dry mass and development — Growth is a lasting increase in size or dry mass through the formation of living material. Dry mass means mass after water is removed. Development is a change in form or ability, such as the appearance of the first leaves.
+Nutrition — Obtaining or making the materials an organism needs for energy, growth and repair.
+Photosynthesis — The process by which green plants use light energy to make sugars from carbon dioxide and water.
+Respiration and breathing — Respiration transfers energy from nutrients to a form cells can use. Breathing is the movement of air into and out of the lungs.
+Metabolism — All the chemical reactions in living cells, including reactions that build materials and release energy.
+Excretion and egestion — Excretion removes wastes made by cell reactions, such as carbon dioxide or urea. Egestion removes undigested material from the gut, such as some food fibre.
+Reproduction, gametes and fertilisation — Reproduction produces new individuals. Gametes are reproductive cells, such as sperm and eggs. Fertilisation happens when gametes join in sexual reproduction. Asexual reproduction takes place without that joining.
+Control — A comparison used in a test. In a seed trial about water, the dry group gives a comparison for the moist group while other conditions are kept alike.
+
 QUICK UNDERSTANDING CHECK
 1. What is the term for detecting a stimulus and responding to it? Answer: Sensitivity or irritability.
 2. Which process releases usable energy from nutrients in cells? Answer: Respiration.
@@ -166,6 +185,24 @@ One structure stops making proteins while another can still package the proteins
 Solution
 The protein-building failure points to ribosomes. The Golgi may still sort and package material made earlier. The observation distinguishes synthesis from packaging.
 
+DEFINITION OF TERMS
+Cell — The smallest unit that makes up a living thing and carries out basic activities of life.
+Cell membrane — The thin layer around the cell that controls what goes in and out.
+Selectively permeable — Allows some substances to pass through more readily than others. The cell membrane has this property.
+Cell wall and cellulose — The wall is a firm layer outside a plant cell’s membrane. Cellulose is the material that gives most plant cell walls much of their strength.
+Cytoplasm — The cell contents outside the nucleus and inside the membrane, including the fluid and the structures in it. Many cell reactions happen here.
+Nucleus and DNA — The nucleus is the part of a typical plant or animal cell that holds most of its DNA. DNA carries instructions used by the cell and passed on when cells divide.
+Organelle — A specialised structure inside a cell with a particular job, such as a chloroplast or a mitochondrion.
+Mitochondrion and aerobic respiration — A mitochondrion (plural mitochondria) is a major site of aerobic respiration, the process that uses oxygen to release energy from nutrients.
+ATP — A molecule that transfers energy to cell activities, such as muscle contraction.
+Ribosome — A tiny structure that joins building blocks together to make a protein.
+Endoplasmic reticulum (ER) — A network of membranes inside the cell. Rough ER has ribosomes on its surface and helps handle proteins. Smooth ER helps make lipids, a group that includes fats and oils.
+Golgi apparatus and vesicle — The Golgi sorts and packages materials. A vesicle is a small membrane-bound sac that carries them, for example to the cell surface.
+Lysosome — A small compartment with enzymes that break down unwanted or worn-out material in the cell.
+Chloroplast and chlorophyll — A chloroplast is where photosynthesis happens. Chlorophyll is the green substance inside it that absorbs light.
+Vacuole and cell sap — A vacuole is a membrane-bound compartment. The large central vacuole in many plant cells contains cell sap, a watery mixture of dissolved substances.
+Turgor — The pressure of a plant cell’s contents against its wall. It helps keep soft leaves and stems firm.
+
 QUICK UNDERSTANDING CHECK
 1. Which plant-cell structure lies outside the membrane and supports the cell? Answer: The cell wall.
 2. What is the main role of ribosomes? Answer: Making proteins.
@@ -249,6 +286,20 @@ Example (x)
 A microscope image shows cells in a lining. The lining is in a muscular chamber. The chamber joins two other organs along the path food takes. Identify the three levels represented.
 Solution
 The organised lining is tissue. The entire muscular chamber is an organ. The connected organs that handle food form an organ system.
+
+DEFINITION OF TERMS
+Cell and organism — A cell is the basic unit of living things. An organism is one complete living individual. A Paramecium is both one cell and a whole organism.
+Unicellular and multicellular — A unicellular organism has one cell. A multicellular organism has many cells, which often do different jobs.
+Cilia and oral groove — Cilia are tiny beating structures. In Paramecium they help sweep food to the oral groove, a channel that guides food into the cell.
+Contractile vacuole — A small compartment that collects and expels excess water from a cell such as Paramecium.
+Tissue — Cells organised to do a shared job, such as muscle cells grouped to produce movement.
+Epithelial tissue and epidermal tissue — Epithelial tissue covers or lines surfaces in animals, such as the inside of the cheek. Epidermal tissue covers the outer surface of parts of a plant, such as an onion scale.
+Specialisation and division of labour — Specialisation means a cell is suited to a particular job. Division of labour means different cells share the work of keeping the organism alive.
+Tissue-level organisation — A body plan in which cells form working tissues, as in Hydra.
+Organ — A structure made of different tissues that work together, such as the stomach or a leaf.
+Onion bulb and fleshy scale — A bulb stores food and consists of a short stem with modified leaves around it. Each fleshy scale is one of those food-storing leaves.
+Organ system — A group of organs working together. The digestive system includes organs that break down food and absorb nutrients.
+Urinary system — The kidneys form urine, the ureters carry it to the bladder, the bladder stores it, and the urethra carries it out of the body.
 
 QUICK UNDERSTANDING CHECK
 1. What is the usual order from cell to organism in a complex multicellular body? Answer: Cell, tissue, organ, system, organism.
@@ -338,6 +389,25 @@ Example (x)
 One freshwater organism uses pseudopodia and another uses cilia. Both have vacuoles that fill with clear water and periodically empty. Identify likely organisms and explain what the shared feature achieves.
 Solution
 The first could be Amoeba and the second Paramecium. Both use contractile vacuoles to collect and expel excess water. This shared function is independent of how each organism moves.
+
+DEFINITION OF TERMS
+Classification — Grouping organisms according to shared features, such as how their cells are built.
+Prokaryote and eukaryote — A prokaryote has no nucleus enclosed by a membrane. A eukaryote typically has cells with that kind of nucleus.
+Nucleoid — The area of a prokaryotic cell where most of its DNA is found. There is no nuclear membrane around this area.
+Monera and Protista — In the traditional school classification, Monera groups prokaryotes such as bacteria. Protista groups mostly single-celled eukaryotes such as Amoeba, Euglena and Paramecium.
+Cyanobacteria — Bacteria that can make food by photosynthesis. The older name “blue-green algae” refers to their colour and ability to photosynthesise.
+Capsule — A coating outside the wall of some bacteria.
+Cocci, bacilli and spirilla — Terms for bacteria that look round, rod-shaped or spiral-shaped respectively.
+Binary fission — A type of asexual reproduction in which one cell divides into two. In Euglena the split is lengthwise. In Paramecium it is crosswise.
+Pseudopodium — A temporary extension of an Amoeba’s cell. The plural is pseudopodia. These extensions help it move and surround food.
+Food vacuole — A small compartment that holds a food particle while the cell digests it.
+Osmosis — The net movement of water through a selectively permeable membrane from the more dilute solution towards the more concentrated one when pressure is the same on both sides. This is why water tends to enter a freshwater protist.
+Contractile vacuole — A compartment that collects and expels excess water entering a freshwater cell.
+Pellicle — A flexible covering that helps Euglena keep its shape while allowing it to bend.
+Flagellum and cilia — A flagellum is a long moving structure, like the one that propels Euglena. Cilia are much shorter and usually occur in large numbers, as on Paramecium.
+Eyespot — A coloured spot that works with Euglena’s light-sensitive structures to help it respond to light direction.
+Oral groove — A channel on Paramecium that guides food particles into the cell.
+Conjugation in Paramecium — Two cells join temporarily to exchange genetic material. They separate afterwards, so the exchange itself does not increase the number of individuals.
 
 QUICK UNDERSTANDING CHECK
 1. What feature distinguishes a prokaryotic cell from a typical eukaryotic cell? Answer: A prokaryotic cell lacks a membrane-bound nucleus.
@@ -430,6 +500,21 @@ Specimen A has downward rhizoids and raised round spore cases. Specimen B has a 
 Solution
 A fits Rhizopus and B fits a gilled mushroom. Both are fungi with hyphae and both reproduce by spores. Their spore-bearing structures are different.
 
+DEFINITION OF TERMS
+Fungus — An organism that obtains ready-made nutrients, usually by absorbing them. Fungal cells have nuclei and their walls commonly contain chitin.
+Chitin — A tough material that helps strengthen fungal cell walls.
+Hypha and mycelium — A hypha is one fine fungal thread. Hyphae is the plural. A mycelium is the network those threads form.
+Fruiting body — A structure a fungus produces to make and release spores. The mushroom above the soil is an example.
+Enzyme — A substance made by living things that speeds up a chemical reaction. A fungus can release digestive enzymes to break food into smaller molecules outside its body.
+Digestion and absorption — Digestion breaks down food into smaller molecules. Absorption brings nutrients into the organism. In a fungus, soluble food products enter the hyphae.
+Saprotroph — An organism that feeds on dead organic material, as a fungus may do on a fallen leaf.
+Parasite and host — A parasite obtains nutrients from a living organism and harms it. The organism it lives on or in is its host.
+Stolon and rhizoids — In Rhizopus, a stolon is a thread that runs along the surface. Rhizoids grow down into the food material and help with anchorage and absorption.
+Sporangiophore and sporangium — A sporangiophore is the upright stalk. A sporangium is the spore case at its top. The plural of sporangium is sporangia.
+Spore — A reproductive cell that can germinate and grow into a new stage. A fungal spore can grow into a hypha.
+Zygospore — The thick-walled resting stage shown in the school life cycle of Rhizopus after compatible hyphae fuse.
+Cap, gills and stalk — The cap is the broad top of a typical mushroom. Gills are thin plates below it where spores form. The stalk supports the cap.
+
 QUICK UNDERSTANDING CHECK
 1. What is a network of hyphae called? Answer: A mycelium.
 2. How does a saprotrophic fungus obtain nutrients from dead material? Answer: It releases enzymes onto the material and absorbs the soluble products.
@@ -518,6 +603,21 @@ Example (x)
 A diagram shows two kinds of small bodies. One leaves a moss capsule and germinates. The other swims to the egg. Name each and say which generation produces it.
 Solution
 The capsule releases a spore produced by the sporophyte. The swimming cell is a sperm, a gamete produced by the gametophyte.
+
+DEFINITION OF TERMS
+Alga and filament — An alga is a photosynthetic organism without the true roots, stems and leaves of land plants. A filament is a thread formed by a row of cells, as in Spirogyra.
+Thallus — A body without true roots, stems and leaves. A filament of Spirogyra and the flat body of Marchantia are both examples of this body form.
+Thallophyta — An older school classification term for simple organisms with a thallus. Spirogyra is a green alga used as an example.
+Cross wall and spiral chloroplast — A cross wall separates neighbouring cells in the Spirogyra filament. The spiral chloroplast is the green ribbon that coils inside an individual cell.
+Fragmentation — Asexual reproduction in which part of an organism breaks off and grows into a new individual.
+Conjugation in Spirogyra — A sexual process in which cell contents from one filament can pass through a tube and fuse with the contents of a cell in another filament.
+Zygospore — A thick-walled cell formed after fusion in Spirogyra. It can later germinate and give rise to a new filament.
+Bryophytes — Land plants such as mosses and liverworts. They lack true roots and the developed water- and food-carrying tissues of ferns.
+Rhizoids — Thin structures that anchor a moss or liverwort to its surface.
+Gametophyte and gamete — The gametophyte is the stage that makes gametes. Gametes are reproductive cells such as sperm and eggs. The familiar leafy moss shoot is a gametophyte.
+Sporophyte and spore — The sporophyte is the stage that makes spores. In a moss, the attached stalk and capsule form the sporophyte. A released spore can germinate on its own.
+Capsule — The case on the moss stalk where spores form and from which they are released.
+Gemmae and gemma cups — Gemmae are small bodies that can grow into new liverworts without fertilisation. In Marchantia, the cups on the thallus hold the gemmae.
 
 QUICK UNDERSTANDING CHECK
 1. What shape is the chloroplast of Spirogyra? Answer: Spiral or ribbon-like.
@@ -608,6 +708,19 @@ A label calls both a moss capsule stalk and a mature fern frond-bearing plant ga
 Solution
 The attached moss stalk and capsule form the sporophyte because the capsule produces spores. The mature fern is also the sporophyte. Its sporangia produce spores. The gametophytes are the leafy moss shoot and, in the fern, the small prothallus.
 
+DEFINITION OF TERMS
+Frond and leaflet — A frond is one whole fern leaf. In a divided frond, a leaflet is one of its smaller parts.
+Rhizome — A stem that usually grows sideways at or below the soil surface. In a fern, it gives rise to roots and fronds.
+Pteridophyta — The traditional school name for a group of seedless vascular plants, including ferns such as Dryopteris.
+Vascular tissue, xylem and phloem — Vascular tissue carries materials through a plant. Xylem carries water and dissolved minerals. Phloem carries sugars to parts that use or store them.
+Sorus, sporangium and spore — A sorus is one cluster, often seen as a dot beneath a fern frond. It contains several sporangia, or spore cases. Each case can produce many spores. The plural of sorus is sori.
+Chromosomes — Structures that carry DNA. A spore has one set of chromosomes, while a cell of the fern sporophyte normally has two sets.
+Meiosis — A type of cell division that halves the number of chromosome sets. In a fern it produces spores with one set of chromosomes.
+Sporophyte — The generation that makes spores. The large fern with roots and fronds is the sporophyte.
+Gametophyte and prothallus — The gametophyte makes gametes. In a fern, it is the small, often heart-shaped prothallus that grows from a spore.
+Antheridium and archegonium — An antheridium makes sperm. An archegonium contains an egg. Their plurals are antheridia and archegonia.
+Fertilisation and zygote — Fertilisation is the joining of a sperm and an egg. That joining forms a zygote, the first cell of the next sporophyte.
+
 QUICK UNDERSTANDING CHECK
 1. What is the horizontal stem of a fern called? Answer: The rhizome.
 2. What does a sorus contain? Answer: A group of sporangia.
@@ -696,6 +809,22 @@ Example (x)
 Two plants survive on land. One has sori and swimming sperm. The other has flowers, pollen and seeds. Which plant can carry fertilisation through without a film of water, and what structure helps it do so?
 Solution
 The flowering plant can fertilise without an outside film of water. A pollen tube delivers the male cells towards the egg. The plant with sori is a fern, whose sperm swim to the egg in a surface film of water.
+
+DEFINITION OF TERMS
+Ovule and seed — An ovule is a structure that contains the female reproductive stage. After fertilisation it can develop into a seed.
+Embryo and seed coat — The embryo is the young plant inside a seed. The seed coat is its protective outer covering.
+Pollen, pollination and stigma — Pollen carries the male reproductive stage. Pollination is the transfer of pollen to a receptive place. In flowering plants that place is the stigma.
+Pollen tube — A tube that grows from a pollen grain and carries the male cells towards the egg.
+Fertilisation — The joining of gametes. In a flowering plant it happens after pollen reaches the stigma and male cells reach the ovule.
+Gymnosperm and cone scale — A gymnosperm is a seed plant whose ovules are not enclosed in an ovary. In a pine, a cone scale is one of the flat structures that bears ovules.
+Conifer and cycad — A conifer is a gymnosperm such as a pine. A cycad is another type of gymnosperm, often with a stout stem and a crown of large divided leaves.
+Angiosperm, ovary and fruit — An angiosperm is a flowering plant. Its ovary holds the ovules and usually develops into the fruit. A bean pod is an example of a dry fruit.
+Cotyledon — A seed leaf that forms part of the embryo. Maize has one and a bean has two.
+Monocot and dicot — A monocot is a flowering plant with one cotyledon, such as maize. A typical dicot has two, such as bean or waterleaf.
+Parallel veins and net-like veins — Parallel veins run mainly alongside one another. Net-like veins branch and connect to form a network.
+Fibrous roots and taproot — A fibrous system has many roots of similar size. A taproot system has one main root with smaller branches.
+Vegetative growth — Growth of structures such as roots, stems and leaves, as when a carrot stores food in its root before it flowers.
+Annual, biennial and perennial — An annual completes its life cycle in one growing season. A biennial typically does so over two growing seasons. A perennial lives for more than two years.
 
 QUICK UNDERSTANDING CHECK
 1. What is pollination in a flowering plant? Answer: Transfer of pollen to the stigma.

@@ -67,9 +67,31 @@ function scienceQuickCheckItems(body) {
 }
 
 function renderScienceLesson(root, subject, id, body, { hideQuickCheck = false } = {}) {
-  root.textContent = hideQuickCheck
-    ? body.replace(/\n\nQUICK UNDERSTANDING CHECK\n[\s\S]*?(?=\n\nPRACTICE CONNECTION|$)/, '')
-    : body;
+  const glossary = subject === 'biology'
+    ? /\n\nDEFINITION OF TERMS\n([\s\S]+?)(?=\n\nQUICK UNDERSTANDING CHECK\n)/.exec(body)
+    : null;
+  const end = glossary ? glossary.index + glossary[0].length : 0;
+  const tail = hideQuickCheck
+    ? body.slice(end).replace(/\n\nQUICK UNDERSTANDING CHECK\n[\s\S]*?(?=\n\nPRACTICE CONNECTION|$)/, '')
+    : body.slice(end);
+  root.textContent = glossary ? body.slice(0, glossary.index) : tail;
+  if (glossary) {
+    const section = document.createElement('section');
+    section.className = 'kp-definition-of-terms';
+    const heading = document.createElement('h3');
+    heading.textContent = 'Definition of Terms';
+    const list = document.createElement('dl');
+    for (const entry of glossary[1].split('\n')) {
+      const [term, definition] = entry.split(' — ', 2);
+      const label = document.createElement('dt');
+      label.textContent = term;
+      const meaning = document.createElement('dd');
+      meaning.textContent = definition;
+      list.append(label, meaning);
+    }
+    section.append(heading, list);
+    root.append(section, document.createTextNode(tail));
+  }
   window.renderSharedColourExamples(root, subject);
   const figures = window[subject.toUpperCase() + '_PREVIEW_FIGURES'];
   renderLessonFigures(root, figures?.[id] || []);
