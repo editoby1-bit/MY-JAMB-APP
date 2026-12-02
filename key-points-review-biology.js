@@ -1235,6 +1235,410 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 When faced with unfamiliar specimens, identify the clearest visible clue first. Then confirm it with a second feature from a different part of the body.`
+  },
+  {
+    id: 'biology-fish',
+    title: 'Fish: Bony and Cartilaginous Fish',
+    body: `1. WHAT MAKES A FISH A VERTEBRATE?
+A tilapia and a shark look quite different, but both have a backbone. The backbone is made up of units called vertebrae. It supports the body and protects the spinal cord. A fish is a water-dwelling vertebrate that usually breathes through gills and moves with the help of fins. In school classification, fishes are often discussed together under Pisces. This lesson compares two groups: bony fish, such as tilapia, and cartilaginous fish, such as sharks and rays.
+
+Water is denser than air and resists movement. Many active fish have a streamlined body that is broadest near the middle and narrows towards the ends. This reduces resistance as the fish moves. Some fish, including rays, have a flattened body suited to a different way of moving and living.
+
+Example (i)
+What places both a tilapia and a shark among the vertebrates?
+Solution
+Both have a backbone made up of vertebrae. In the shark, those structures are mainly cartilage rather than bone.
+
+Example (ii)
+A student says that any streamlined animal living in water is a fish. How could you test this conclusion?
+Solution
+Check how the animal breathes and what classifying features it has. A fish normally uses gills, but a dolphin uses lungs. A streamlined body helps both animals move through water, so that shape alone is insufficient.
+
+2. HOW FINS HELP A FISH MOVE
+A typical bony fish has a tail fin, also called the caudal fin. In a fish such as tilapia, sideways movements of the rear body and tail provide much of the forward push. The dorsal fin on the back and the anal fin below help stabilise the fish. Paired pectoral fins near the front and pelvic fins below help with steering, braking and balance. Different species use the fins in different combinations.
+
+Trace the positions of the fins and the lateral line.
+
+The lateral line is a sensory system running along the side of a fish. It responds to water movement and vibrations nearby. Fins and the lateral line have different jobs. Fins help the fish move or stay steady. The lateral line provides information about moving water.
+
+Example (iii)
+Which fin provides much of the forward push in a typical tilapia?
+Solution
+The caudal fin, helped by sideways movements of the rear body.
+
+Example (iv)
+A fish can still propel itself with its tail, but it rolls more from side to side. Which fins should you consider first?
+Solution
+Consider the dorsal and anal fins. They normally help stabilise the fish against rolling even while the tail continues providing forward thrust.
+
+3. HOW GILLS TAKE OXYGEN FROM WATER
+In a typical bony fish, water enters through the mouth, flows over the gills and leaves beneath the gill cover, called the operculum. Oxygen dissolved in the water moves into the blood, and carbon dioxide moves in the other direction. The gills have many thin surfaces and a good blood supply. A large surface gives more room for exchange. A thin surface gives the gases a short distance to travel.
+
+Trace water through the mouth, over the gills and out beneath the cover.
+
+Gills work with oxygen already dissolved in water. They do not split the water molecule to get oxygen. A fish can therefore struggle in water with too little dissolved oxygen, even when its gills are undamaged.
+
+Example (v)
+What is the name of the flap covering the gills of a typical tilapia?
+Solution
+The operculum. Water exits beneath it after passing over the gills.
+
+Example (vi)
+Two fish have similar gill surface areas. One has a thicker barrier between water and blood. Why might gas exchange be slower in that fish?
+Solution
+Oxygen and carbon dioxide must diffuse across the barrier. A thicker barrier makes that distance longer and can slow diffusion.
+
+4. USING SEVERAL CLUES TO COMPARE FISH
+A tilapia has a bony skeleton and an operculum on each side. Many bony fish have a gas-filled swim bladder that helps control buoyancy. Buoyancy is the upward push of water. A fish stays at a level when that push balances its weight. Sharks and rays have skeletons made mainly of cartilage. In a typical shark, several gill slits are visible on each side without one bony cover. Sharks lack a swim bladder. Depending on the species, a large oily liver and lift during swimming help with buoyancy.
+
+Many bony fish reproduce by laying eggs, with sperm meeting the eggs in water. Other patterns occur. Sharks and rays use internal fertilisation. Some lay eggs and others give birth to live young. These animals are also important to people and to water habitats. Fisheries and fish farming supply food and income, while predatory fish affect the numbers of other animals in food webs.
+
+Example (vii)
+A drawing shows five separate gill slits and a skeleton made mainly of cartilage. Which group fits?
+Solution
+Cartilaginous fish. The skeleton gives the strongest clue. The exposed gill slits fit the body plan of a typical shark.
+
+Example (viii)
+A fish stays near a chosen depth with little fin movement. Which structure in many bony fish helps and what does it do?
+Solution
+A swim bladder helps the fish control buoyancy. By changing the amount of gas in the bladder, a fish can adjust its tendency to rise or sink.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Three aquatic animals are described. A has exposed gill slits and a cartilage skeleton. B has a bony backbone and a gill cover. C has fins but must reach the surface to breathe with lungs. Identify the first two and explain why C needs different evidence.
+Solution
+A fits a cartilaginous fish such as a shark. B fits a bony fish such as tilapia. C could be a dolphin or another aquatic animal that breathes air. Fins identify a way of moving through water, so the breathing organs and other features should be checked.
+
+Example (x)
+Some fish spend more time near the surface when dissolved oxygen falls. Explain why moving closer to the surface may help without changing how the gills work.
+Solution
+Water near the surface can contain more dissolved oxygen, depending on the conditions. Water still flows across the same gill surfaces, but it brings more oxygen that can diffuse into the blood.
+
+DEFINITION OF TERMS
+Vertebrate and vertebra — A vertebrate has a backbone. A vertebra is one unit of the backbone. The plural is vertebrae.
+Cartilage — Firm supporting tissue that is more flexible than bone. It forms most of the skeleton in sharks and rays.
+Streamlined — Shaped so that water or air flows past with less resistance.
+Caudal, dorsal and anal fins — The caudal fin is at the tail. The dorsal fin is on the back. The anal fin is on the underside near the tail.
+Pectoral and pelvic fins — Paired fins used in tasks such as turning, stopping and balancing.
+Lateral line — A sensory system along the fish’s sides that detects water movement and vibrations.
+Gill and operculum — A gill exchanges gases with water. An operculum is the gill cover of a typical bony fish.
+Diffusion — Net movement of particles from a region of higher concentration to a region of lower concentration.
+Buoyancy and swim bladder — Buoyancy is the upward push that water exerts on an object. The swim bladder is a gas-filled organ that helps many bony fish control it.
+
+QUICK UNDERSTANDING CHECK
+1. What structure makes a shark a vertebrate? Answer: Its backbone.
+2. Which fin is at the tail? Answer: The caudal fin.
+3. What does the lateral line detect? Answer: Nearby water movement and vibrations.
+4. What is the gill cover of a typical bony fish called? Answer: The operculum.
+5. What is the skeleton of a shark made mainly of? Answer: Cartilage.
+
+PRACTICE CONNECTION
+Check the skeleton and gill openings first when comparing bony and cartilaginous fish. Use fin positions to explain movement and balance.`
+  },
+  {
+    id: 'biology-amphibians-and-reptiles',
+    title: 'Amphibians and Reptiles: Life in Water and on Land',
+    body: `1. AMPHIBIANS: THE LIFE OF A FROG OR TOAD
+After rain, a frog can be active on land while its young swim in a pond. Frogs and toads are amphibians. A typical adult has four limbs, lungs and permeable skin. Permeable means substances can pass through it. Its skin is kept moist by mucus and can exchange gases. Long, strong hind limbs help a frog jump, and webbing between the toes of many frogs helps them push against water.
+
+A common school comparison is that many frogs have smoother, moister skin and longer jumping legs, while many toads have rougher skin and shorter legs. These are useful tendencies with exceptions. A toad is still an amphibian even if its skin looks rough. Compare features such as egg development and gas exchange as well as skin texture.
+
+Example (i)
+Which part of a frog provides most of the force when it jumps?
+Solution
+The long, muscular hind limbs straighten and push against the ground.
+
+Example (ii)
+An adult animal seen on land has moist, permeable skin and lays jelly-coated eggs in a pond. Which class fits and why?
+Solution
+Amphibia fits. Adult activity on land is compatible with an aquatic early life. Moist gas-exchanging skin and unshelled eggs in water are stronger clues than where the adult was seen.
+
+2. THE TADPOLE DOES NOT SIMPLY GROW BIGGER
+In a typical frog life cycle, eggs are laid in water, and fertilisation often occurs outside the female’s body. The embryo develops in a jelly-coated egg. A tadpole hatches and swims with a tail, using gills in its early aquatic stages. As it grows, the hind limbs usually appear before the forelimbs. Lungs develop, the tail becomes shorter, and the froglet eventually has the adult body plan. This change in body form is metamorphosis.
+
+Follow the stages from the frog’s eggs to the froglet.
+
+The adult still uses moist skin as well as lungs for gas exchange. Compare the jobs of each stage. A tadpole’s tail helps it swim. The froglet’s legs help it move on land and, in many species, in water.
+
+Example (iii)
+A tadpole develops legs and its tail shrinks. What process is taking place?
+Solution
+Metamorphosis. The animal is changing the form of its body as it develops towards the adult stage.
+
+Example (iv)
+If a pond dries before tadpoles have developed functional lungs and limbs, why can the adults leave while many young do not survive?
+Solution
+The adults can use their limbs to move over land and can breathe air with lungs. Early tadpoles still depend on water for movement and gill-based gas exchange.
+
+3. REPTILES: PROTECTION AGAINST WATER LOSS
+Lizards, snakes and turtles are reptiles in the classroom groups used here. They breathe with lungs and generally have dry skin covered with scales or protective plates. This outer covering reduces water loss. A lizard has legs, while a snake moves without legs. A turtle has a shell that protects its body. Losing limbs or living in water does not remove the shared features used to classify the animal.
+
+Most reptiles depend strongly on heat from their surroundings for body temperature. This is called ectothermy. A lizard may bask in sunlight to warm up and move into shade when it gets too warm. Both movements help it keep functioning within a suitable temperature range. A basking animal is not taking in food energy from sunlight.
+
+Example (v)
+Why is a sea turtle still a reptile even though it swims?
+Solution
+It breathes with lungs, has a reptilian body covering and has internal fertilisation. Its ability to swim describes its habitat and movement.
+
+Example (vi)
+A lizard spends the morning in sunlight, then moves to shade at midday. Give a reason why both behaviours can be beneficial.
+Solution
+Sunlight helps raise its body temperature when the surroundings are cool. Shade reduces heat gain when the ground and air become warmer.
+
+4. WHY REPTILE EMBRYOS ARE LESS TIED TO OPEN WATER
+Reptiles use internal fertilisation. In many reptiles, the female lays a shelled egg on land. Inside the egg, the amnion encloses the embryo in fluid. The shell reduces water loss while still allowing gases to pass through. The yolk supplies food, and other membranes help with gas exchange and waste storage. Some reptiles give birth to live young. Their embryos still develop with protective membranes.
+
+Compare the jelly-coated frog egg and the shelled reptile egg.
+
+In a typical frog, early development takes place in water. In a land-laid reptile egg, the embryo has a protected watery space inside the egg. The embryo still needs water. The difference is where it gets that protection and moisture. Frogs and reptiles also help shape ecosystems by feeding on other animals. Some frogs and lizards eat insects.
+
+Example (vii)
+What keeps a developing reptile embryo surrounded by fluid inside the egg?
+Solution
+The amnion encloses the embryo in a fluid-filled space.
+
+Example (viii)
+A shelled egg prevents much water loss. Why must its covering still allow some gases to pass?
+Solution
+The embryo needs oxygen for respiration and produces carbon dioxide. These gases must be able to move across the covering.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Animal A has moist skin and a gill-breathing larva. Animal B breathes with lungs and lays shelled eggs on land. Both are found at the edge of water. Which features are most useful for classification?
+Solution
+A fits a typical amphibian because of its moist skin and aquatic larva. B fits a reptile if its dry scaly covering and reproductive features also agree. The shared location is weaker evidence than the body covering and life cycle.
+
+Example (x)
+Explain two different ways a land-living lizard can reduce its dependence on an open pond compared with a typical frog.
+Solution
+The lizard’s scaly covering reduces water loss from the adult. Internal fertilisation and development in a protected amniotic egg allow the embryo to develop without being laid directly in pond water.
+
+DEFINITION OF TERMS
+Amphibian — A vertebrate such as a frog or toad. Many have an aquatic early stage and an adult that can live on land.
+Tadpole and froglet — The tadpole is the larval stage of a frog. A froglet is a young frog near the end of metamorphosis.
+Metamorphosis — A marked change in body form during development.
+Permeable skin — Skin through which substances such as gases or water can pass.
+External and internal fertilisation — External fertilisation happens when gametes join outside the female’s body. Internal fertilisation happens inside it.
+Reptile — A vertebrate such as a lizard, snake or turtle, usually with dry scales or protective plates and lungs.
+Ectothermy — Reliance mainly on external heat to regulate body temperature.
+Basking — Staying in a warm place, often in sunlight, to gain heat.
+Amnion and amniotic egg — The amnion is the membrane that surrounds the embryo in fluid. An amniotic egg contains that membrane and other structures that support the embryo.
+Yolk — A store of nutrients used by the embryo during development.
+
+QUICK UNDERSTANDING CHECK
+1. What is the larval stage of a frog called? Answer: A tadpole.
+2. What is the change from tadpole to froglet called? Answer: Metamorphosis.
+3. Which covering reduces water loss in many reptiles? Answer: Dry skin with scales or protective plates.
+4. Why does a lizard bask? Answer: To gain heat from its surroundings.
+5. Which membrane encloses fluid around the reptile embryo? Answer: The amnion.
+
+PRACTICE CONNECTION
+Compare adults by skin and breathing. To explain dependence on water, trace fertilisation and embryo development separately.`
+  },
+  {
+    id: 'biology-birds',
+    title: 'Birds: Feathers, Flight and Feeding',
+    body: `1. FEATHERS ARE THE STRONGEST VISIBLE CLUE
+Look at a chicken, a pigeon and an ostrich. They differ in size and movement, but all three are birds. Birds belong to Aves, and feathers are their clearest visible identifying feature. Their forelimbs form wings. Chickens can fly short distances, pigeons can sustain flight, and ostriches are flightless. A bird’s class does not depend on whether it can fly.
+
+Feathers do several jobs. The long feathers of the wings help form the surfaces that move against the air. Tail feathers help with steering and braking. Soft down traps a layer of air near the skin and slows heat loss. Birds are endotherms. They use heat released inside the body to help keep their temperature within a suitable range. Feathers help retain that heat.
+
+Example (i)
+An ostrich has wings but cannot fly. Which feature identifies it as a bird?
+Solution
+Its feathers are the strongest visible evidence. The ability to fly varies among birds.
+
+Example (ii)
+A bird ruffles its down in cool air. How can this help it stay warm?
+Solution
+Ruffling can trap more still air among the feathers. The trapped air reduces heat loss from the body, so less of the bird’s internal heat escapes.
+
+2. HOW THE BODY OF A FLYING BIRD WORKS TOGETHER
+A flying bird needs light enough support, force for flapping and enough oxygen for active muscles. Many flying birds have some air-filled bones. Their skeleton also includes fused bones that provide rigidity. The breastbone of many flying birds has a ridge, the keel, for attachment of large flight muscles. The muscles give force to the wings, while the feathers provide the air-moving surface. A streamlined body helps reduce air resistance.
+
+Birds breathe with lungs. Air sacs help ventilate the lungs by shifting air through them. The lungs are where most gas exchange takes place. The heart has four chambers, which keep oxygen-rich and oxygen-poor blood apart as the blood circulates. Together these systems support the energy demands of flight.
+
+Locate the wing, tail and keel in the flight diagram.
+
+Example (iii)
+What is the main role of the keel in a flying bird?
+Solution
+It provides a large area for attachment of flight muscles. The muscles pull on the wings to flap them.
+
+Example (iv)
+A learner claims that a light skeleton alone is enough for sustained flight. What other requirements must the bird meet?
+Solution
+It needs wings and feathers to work against the air, muscles to supply force, and a breathing and circulatory system that supplies enough oxygen to those muscles.
+
+3. USING BEAKS AND FEET TO INFER A WAY OF LIFE
+A short, sturdy beak, such as that of a finch, can help crack seeds. A sharp hooked beak, such as that of a hawk, suits tearing food. In a duck, a broad bill helps handle food in water. Webbed toes push a larger area of water during swimming. A bird of prey has curved claws called talons that grip prey. A perching bird has toes that can grasp a branch.
+
+Compare each beak shape with a feeding action.
+
+When a question shows both a beak and feet, use the evidence from both. The beak usually gives clues about handling food. The feet can give clues about finding food, catching it or moving through the habitat.
+
+Example (v)
+Why are webbed toes useful to a swimming bird?
+Solution
+The webbing spreads out the foot. On a backward stroke, it pushes against more water, helping move the bird forward.
+
+Example (vi)
+A bird has a curved, sharp beak and grasping feet with long claws. What interpretation best fits both clues?
+Solution
+The clues fit a bird of prey. The feet can grip prey, and the hooked beak can tear food. Together the clues give a stronger inference than the beak alone.
+
+4. REPRODUCTION AND IMPORTANCE
+Birds use internal fertilisation. The female lays shelled amniotic eggs. The embryo develops inside the egg, using nutrients from the yolk and exchanging gases through pores in the shell. Incubation keeps eggs within a suitable temperature range. In many species, one or both parents sit on the eggs. After hatching, some young are mobile quite early, while others need much more care before they can move around or feed themselves.
+
+Domestic birds provide eggs, meat and income. Wild birds can eat insects, disperse seeds or help pollinate certain plants. Some also feed on crops. For an exam question on importance, state what the bird does and connect that action to its effect.
+
+Example (vii)
+Why can the shell reduce water loss and still support a living embryo?
+Solution
+The shell holds in much of the water. Its tiny pores still allow oxygen and carbon dioxide to pass, so the embryo can exchange gases.
+
+Example (viii)
+A bird eats fruit and passes intact seeds later in another location. How might this help the plant?
+Solution
+It can disperse seeds away from the parent. If seeds reach a suitable place, they may grow there and face less competition from the parent.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A bat and a pigeon both have wings. Which external feature identifies the pigeon as a bird, and what features would help you identify the bat?
+Solution
+Feathers identify the pigeon. Hair and milk production identify the bat as a mammal. Wings are useful for flight in both groups.
+
+Example (x)
+A bird has shortened flight feathers after damage but can still keep warm. Explain how these observations fit the different roles of its feathers.
+Solution
+Damage to the long wing feathers can reduce the surfaces that work against the air, making flight harder. Down on the body may still trap air and limit heat loss.
+
+DEFINITION OF TERMS
+Aves — The class of vertebrates called birds.
+Flight feathers and down — Flight feathers form strong surfaces on the wings and tail. Down is soft and traps air near the skin.
+Endotherm — An animal that relies largely on heat produced by its body to maintain its temperature.
+Insulation — Anything that reduces heat transfer. Trapped air in down slows heat loss.
+Keel — A ridge on the breastbone that gives flight muscles a broad place to attach.
+Air sacs — Structures that help keep air moving through a bird’s lungs.
+Talons — Strong, curved claws, especially those used by birds of prey to grip.
+Incubation — Keeping eggs under suitable conditions for the embryo to develop, especially at the right temperature.
+Seed dispersal — The movement of seeds away from the plant that produced them.
+
+QUICK UNDERSTANDING CHECK
+1. What visible feature identifies a bird? Answer: Feathers.
+2. What type of feather traps air close to the body? Answer: Down.
+3. What does the keel support? Answer: Attachment of the flight muscles.
+4. Where does most gas exchange take place in a bird? Answer: In the lungs.
+5. What is incubation? Answer: Keeping eggs under suitable conditions for the embryo to develop.
+
+PRACTICE CONNECTION
+For a feature-and-function question, name the structure, say what it does, and explain how the animal benefits in its habitat.`
+  },
+  {
+    id: 'biology-mammals',
+    title: 'Mammals: Milk, Hair and Different Ways of Life',
+    body: `1. RECOGNISING A MAMMAL IN AN UNFAMILIAR HABITAT
+A goat walks on land, a bat flies and a whale swims. All three are mammals. Mammals have mammary glands, which produce milk for their young. They also have hair at some stage of life. Hair may form a thick coat on a goat but can be sparse or hard to see on some whales. These features are better guides to classification than the way the adult moves.
+
+Mammals breathe air with lungs and are endotherms. Many have a coat of hair that slows heat loss. Some aquatic mammals have a thick layer of fat called blubber, which helps insulate them in water. A whale must surface for air because its lungs cannot extract dissolved oxygen from water.
+
+Example (i)
+Why is a whale classed as a mammal even though it lives in water?
+Solution
+A whale has mammary glands and feeds its young milk. It breathes with lungs. Its habitat tells you where it lives, while milk production is decisive evidence of mammalian identity.
+
+Example (ii)
+A cold-water mammal has very little visible hair. What could still reduce its heat loss?
+Solution
+A thick layer of blubber can provide insulation. It slows the transfer of heat from the animal’s body to the water.
+
+2. HOW MAMMALS BREATHE AND SUPPORT ACTIVE TISSUES
+The diaphragm is a sheet of muscle below the lungs. During inhalation, it contracts and flattens. The chest cavity gets larger, pressure inside falls, and air enters. When the diaphragm relaxes during quiet exhalation, the chest cavity becomes smaller again and air moves out. Muscles between the ribs also help move the chest. Gas exchange takes place in the lungs.
+
+Follow what changes as the diaphragm contracts and relaxes.
+
+A four-chambered heart helps keep oxygen-rich blood separate from blood returning from the tissues. Breathing brings oxygen into the lungs. Circulation delivers it to the rest of the body. Working cells use oxygen to release energy from food during respiration.
+
+Example (iii)
+What happens to the chest cavity when the diaphragm contracts for inhalation?
+Solution
+The diaphragm flattens and the cavity becomes larger. Pressure inside the lungs falls below outside air pressure, and air moves in.
+
+Example (iv)
+An animal moves from quiet rest to a sprint. How do breathing and circulation work together during the sprint?
+Solution
+Breathing increases the supply of oxygen to the lungs. Circulation carries oxygen to active muscles and returns carbon dioxide to the lungs for removal.
+
+3. TEETH AND LIMBS GIVE CLUES TO WAY OF LIFE
+Many mammals have different kinds of teeth. Incisors at the front cut or nip. Canines can grip, pierce or tear. Premolars and molars, further back, help crush or grind food. A goat cuts or nips plants at the front of the mouth and uses broad rear teeth to grind them. Cutting and grinding are separate steps. Prominent canines and sharp rear teeth in many carnivores help grip and slice food. Teeth offer evidence about diet, though different species vary.
+
+Compare the jobs of three common tooth types.
+
+Mammal limbs can perform very different jobs. Compare the arm of a human, the wing of a bat and the flipper of a whale. They have a related pattern of bones, but their shape and proportions fit grasping, flight or swimming. Similar underlying structures with different functions give evidence of common ancestry.
+
+Example (v)
+Which tooth surfaces help an animal turn tough leaves into smaller pieces?
+Solution
+Broad rear teeth, especially molars, crush and grind the leaves after they enter the mouth.
+
+Example (vi)
+A bat wing and a whale flipper look different on the outside. What would make their comparison useful for studying relationships?
+Solution
+Compare the arrangement of bones inside. A shared pattern despite different shapes and functions supports a relationship through common ancestry.
+
+4. HOW MAMMALS DEVELOP AND WHY THEY MATTER
+Most mammals give birth to live young. In placental mammals such as goats and humans, the placenta allows materials to pass between the mother and the developing young. Oxygen and nutrients reach the young, while wastes move in the other direction. The umbilical cord connects the developing young to the placenta.
+
+Marsupials such as kangaroos give birth to young at an early stage of development. The young continue developing attached to a nipple, often in a pouch. A few mammals, including the platypus, lay eggs. Their young still receive milk. The reproductive patterns differ, while milk production is shared.
+
+Mammals provide food and income in livestock systems. Wild mammals can disperse seeds, pollinate plants or regulate prey numbers. Some also damage crops. Explain the link between the behaviour and its effect when discussing importance.
+
+Example (vii)
+What is the main job of the placenta during development?
+Solution
+It provides an exchange surface. Oxygen and nutrients reach the developing young, and wastes move from the young to the mother.
+
+Example (viii)
+Why is a platypus still a mammal even though it lays eggs?
+Solution
+It has mammalian features, including hair and milk-producing glands. Egg-laying is the reproductive pattern in this group of mammals.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Animal A lays shelled eggs and has feathers. Animal B lays eggs and has hair and milk-producing glands. Which group does each belong to and which clues carry the most weight?
+Solution
+A is a bird because it has feathers. B is a mammal because it has hair and produces milk. Egg-laying cannot distinguish them in this case.
+
+Example (x)
+A swimmer has flippers, a streamlined body, a thick insulating fat layer and lungs. Explain how the clues help identify its likely class and how it lives.
+Solution
+The streamlined body and flippers help it move through water. Insulating fat slows heat loss, and lungs require it to reach the surface for air. Those clues fit an aquatic mammal such as a whale. Milk production would give stronger evidence of mammalian identity.
+
+DEFINITION OF TERMS
+Mammary glands — Glands that make milk to feed the young.
+Endotherm and blubber — An endotherm relies largely on body-generated heat. Blubber is a thick layer of fat that helps some aquatic mammals retain heat.
+Diaphragm — The sheet of muscle below the lungs that helps vary the size of the chest cavity.
+Incisor, canine and molar — An incisor cuts or nips. A canine often grips or tears. A molar commonly crushes or grinds food.
+Carnivore — An animal that feeds mainly on other animals.
+Common ancestry — Descent from an ancestor shared by different groups.
+Placenta — An organ that allows exchange of materials between the mother and the developing young.
+Umbilical cord — A cord containing blood vessels that links the developing young to the placenta.
+Marsupial — A mammal whose young are born at an early stage and continue developing while suckling, often in a pouch.
+Monotreme — An egg-laying mammal, such as the platypus.
+
+QUICK UNDERSTANDING CHECK
+1. What do mammary glands produce? Answer: Milk.
+2. What must a whale do to get fresh air into its lungs? Answer: Surface to breathe.
+3. What happens to the diaphragm during inhalation? Answer: It contracts and flattens.
+4. Which teeth usually grind food at the back of the mouth? Answer: Molars.
+5. What makes a platypus a mammal despite laying eggs? Answer: It has mammalian features including hair and milk-producing glands.
+
+PRACTICE CONNECTION
+Check the features that identify the class before using traits such as wings, fins and body shape to explain the animal’s way of life. Across the five vertebrate groups, compare breathing, body covering and early development. The examples are living groups with shared ancestors and different adaptations. A modern frog or lizard is not a stage in the development of another group.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -1255,6 +1659,102 @@ When faced with unfamiliar specimens, identify the clearest visible clue first. 
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-fish': [
+      figure('Trace the positions of the fins and the lateral line.',
+        'Side view of a tilapia showing the dorsal fin along its back, the caudal fin at the tail, the anal fin beneath the rear, paired fins on the near side and the lateral line on its flank.',
+        255, `
+        <path d="M132 92L152 59Q204 57 276 107Z M281 117L346 83Q330 124 350 165L280 139Z M202 149L235 184L275 157Z M146 156L157 182L181 158Z" fill="#80bcc5" stroke="#366d80" stroke-width="2"/>
+        <path d="M27 128Q59 85 136 83Q219 81 292 124Q245 164 155 165Q73 167 27 128Z" fill="#c9e9e8" stroke="#366d80" stroke-width="2.5"/>
+        <path d="M66 130Q111 118 205 126L254 130M86 136L122 130L110 153L86 137" fill="none" stroke="#326e87" stroke-width="2"/>
+        <path d="M112 126L157 133M166 128L235 132" fill="none" stroke="#3d7858" stroke-width="3" stroke-dasharray="5 4"/>
+        <circle cx="55" cy="118" r="4.5" fill="#17364e"/>
+        <path d="M180 61V29H219M342 123H387M229 176L249 217H292M155 171L158 210H181M115 141L82 204H18M200 130L226 99H285" fill="none" stroke="#345067" stroke-width="1.5"/>
+        <text x="224" y="35">Dorsal fin</text><text x="355" y="113">Caudal fin</text><text x="296" y="222">Anal fin</text>
+        <text x="163" y="234">Pelvic fin</text><text x="17" y="221">Pectoral fin</text><text x="288" y="101">Lateral line</text>`,
+        'The tail fin provides much of the forward push. The paired fins help control movement. The dashed lateral line detects nearby water movement.'),
+      figure('Trace water through the mouth, over the gills and out beneath the cover.',
+        'Water passes from the mouth over the gills and exits beneath the operculum. Oxygen moves from water to blood across the gill surface.',
+        180, `
+        <g fill="#e2f3f8" stroke="#79a9bb"><rect x="18" y="56" width="100" height="48" rx="9"/><rect x="175" y="56" width="101" height="48" rx="9"/><rect x="332" y="56" width="109" height="48" rx="9"/></g>
+        <g text-anchor="middle"><text x="68" y="86">Mouth</text><text x="225" y="86">Gills</text><text x="386" y="77">Under the</text><text x="386" y="96">gill cover</text></g>
+        <path d="M124 80H168m-6-5 6 5-6 5 M282 80H325m-6-5 6 5-6 5 M225 109V136m-5-6 5 6 5-6" fill="none" stroke="#346b86" stroke-width="2.4"/>
+        <text x="36" y="38">Water enters and flows over the gills →</text><text x="115" y="164">Oxygen passes into the blood</text>`,
+        'Water flows past the gill surface. Oxygen diffuses from water into blood. Carbon dioxide diffuses from blood into water.')
+    ],
+    'biology-amphibians-and-reptiles': [
+      figure('Follow the stages from the frog’s eggs to the froglet.',
+        'Frog development starts with jelly-coated eggs, followed by a tadpole, a tadpole with legs and a froglet with a shrinking tail.',
+        230, `
+        <g fill="#eaf4e8" stroke="#86a680"><rect x="20" y="23" width="175" height="69" rx="10"/><rect x="260" y="23" width="180" height="69" rx="10"/>
+        <rect x="260" y="139" width="180" height="69" rx="10"/><rect x="20" y="139" width="175" height="69" rx="10"/></g>
+        <path d="M201 57H253m-7-5 7 5-7 5 M350 98V133m-5-7 5 7 5-7 M253 174H201m7-5-7 5 7 5" fill="none" stroke="#356447" stroke-width="2"/>
+        <g text-anchor="middle"><text x="108" y="51" font-weight="700">Eggs</text><text x="108" y="75">In jelly</text>
+        <text x="350" y="51" font-weight="700">Tadpole</text><text x="350" y="75">Tail and gills</text>
+        <text x="350" y="167" font-weight="700">Legs develop</text><text x="350" y="191">Lungs develop</text>
+        <text x="108" y="167" font-weight="700">Froglet</text><text x="108" y="191">Tail shrinks</text></g>`,
+        'Follow the arrows. The change in form between the tadpole and froglet is metamorphosis.'),
+      figure('Compare the jelly-coated frog egg and the shelled reptile egg.',
+        'A typical frog egg has a jelly coat and develops in water. A land-laid reptile egg has a shell, yolk and an amnion enclosing fluid around the embryo.',
+        220, `
+        <text x="21" y="25" font-weight="700">Frog egg</text><text x="250" y="25" font-weight="700">Reptile egg</text>
+        <circle cx="106" cy="104" r="46" fill="#d5eafa" stroke="#7ba3c1" stroke-width="2"/>
+        <circle cx="106" cy="104" r="18" fill="#4a725a" stroke="#315445" stroke-width="2"/>
+        <ellipse cx="293" cy="114" rx="51" ry="68" fill="#fff2d6" stroke="#956e44" stroke-width="3"/>
+        <ellipse cx="293" cy="143" rx="29" ry="23" fill="#eabc69" stroke="#986c32" stroke-width="1.5"/>
+        <ellipse cx="294" cy="96" rx="28" ry="22" fill="#cfeaf4" stroke="#517f98" stroke-width="1.7"/>
+        <path d="M299 86q-18-9-19 9q0 14 14 8q9-3 13 2" fill="none" stroke="#376a50" stroke-width="4" stroke-linecap="round"/>
+        <path d="M81 139L64 164H29 M321 64L351 53H415 M320 100H427 M318 145H409" fill="none" stroke="#345067" stroke-width="1.6"/>
+        <text x="20" y="184">Jelly coat</text><text x="352" y="46">Shell</text><text x="344" y="92">Amnion</text><text x="355" y="138">Yolk</text>`,
+        'The diagrams are not to scale. The reptile’s amnion encloses fluid around the embryo, while the shell helps reduce water loss.')
+    ],
+    'biology-birds': [
+      figure('Locate the wing, tail and keel in the flight diagram.',
+        'Schematic side view of a flying bird with the wing above the body, tail feathers behind and the keel shown as a ridge on the breastbone inside the chest.',
+        235, `
+        <path d="M128 138L37 125L47 150L129 155Z" fill="#9dbbd5" stroke="#3d617b" stroke-width="2"/>
+        <path d="M115 142Q150 112 226 114Q263 111 279 93Q292 71 315 88L336 100L315 109Q294 142 235 170Q169 187 115 142Z" fill="#d6e6f3" stroke="#3d617b" stroke-width="2.5"/>
+        <path d="M170 142Q165 84 186 65Q205 50 247 25Q239 78 221 99L204 128Z" fill="#9dbbd5" stroke="#3d617b" stroke-width="2"/>
+        <path d="M178 133L202 101M191 125L215 90M203 115L227 76" fill="none" stroke="#547b9a" stroke-width="1.6"/>
+        <path d="M201 158L245 147L229 166Z" fill="#efb68e" stroke="#8e573d" stroke-width="1.8" stroke-dasharray="4 2"/>
+        <circle cx="308" cy="94" r="3.5" fill="#17364e"/>
+        <path d="M78 141L64 181H22 M220 68L279 43H348 M234 161L271 198H433" fill="none" stroke="#345067" stroke-width="1.6"/>
+        <text x="20" y="203">Tail feathers</text><text x="288" y="36">Wing</text><text x="277" y="222">Keel (inside chest)</text>`,
+        'The keel is shown through the body to indicate where flight muscles attach. Feathers on the wings and tail help control movement through air.'),
+      figure('Compare each beak shape with a feeding action.',
+        'Finch has a short, thick beak for cracking seeds. Hawk has a hooked beak for tearing food. Duck has a broad bill for handling food in water.',
+        206, `
+        <g fill="#f5f0de" stroke="#ac8e63"><rect x="16" y="15" width="427" height="51" rx="8"/><rect x="16" y="76" width="427" height="51" rx="8"/><rect x="16" y="137" width="427" height="51" rx="8"/></g>
+        <path d="M39 29L97 41L39 54Z M39 92Q82 82 99 105L92 118L84 104H39Z M39 151Q57 150 68 156H111Q123 166 108 174H39Z" fill="#d9aa74" stroke="#8f633c" stroke-width="1.8"/>
+        <text x="128" y="39" font-weight="700">Finch</text><text x="128" y="57">Short, thick beak cracks seeds</text>
+        <text x="128" y="100" font-weight="700">Hawk</text><text x="128" y="118">Hooked beak tears food</text>
+        <text x="128" y="161" font-weight="700">Duck</text><text x="128" y="179">Broad bill handles food in water</text>`,
+        'Use these examples to connect the shape of the beak to what the bird does with it.')
+    ],
+    'biology-mammals': [
+      figure('Follow what changes as the diaphragm contracts and relaxes.',
+        'Side-by-side schematics. During inhalation the diaphragm flattens, lung volume increases and air moves in. During exhalation the diaphragm curves upwards, lung volume decreases and air moves out.',
+        218, `
+        <text x="115" y="24" text-anchor="middle" font-weight="700">Inhalation</text><text x="345" y="24" text-anchor="middle" font-weight="700">Exhalation</text>
+        <g fill="none" stroke="#7f9bb0" stroke-width="2"><rect x="34" y="58" width="163" height="112" rx="16"/><rect x="263" y="58" width="163" height="112" rx="16"/></g>
+        <path d="M109 77Q76 86 67 126Q61 151 104 151L109 77Z M122 77Q155 86 165 126Q171 151 127 151Z M339 80Q316 85 306 107Q298 125 335 126Z M351 80Q374 85 383 107Q391 126 354 126Z" fill="#eec1bc" stroke="#a56a68" stroke-width="1.8"/>
+        <path d="M57 156Q113 165 174 156 M286 154Q345 113 405 154" fill="none" stroke="#367657" stroke-width="3.5"/>
+        <path d="M115 39V69m-5-6 5 6 5-6 M345 68V38m-5 6 5-6 5 6" fill="none" stroke="#376983" stroke-width="2"/>
+        <text x="52" y="197">Diaphragm flattens</text><text x="267" y="197">Diaphragm curves up</text>`,
+        'The arrows show the direction of airflow. The green lines show the diaphragm below the lungs.'),
+      figure('Compare the jobs of three common tooth types.',
+        'Schematic tooth shapes. The incisor has a cutting edge, the canine has a pointed tip and the molar has a broad grinding surface.',
+        208, `
+        <g fill="#fff1d8" stroke="#8e6b4a" stroke-width="2">
+        <path d="M50 66H104L101 103Q87 113 83 139Q76 155 70 134L58 105Z"/>
+        <path d="M187 106L219 55L249 106L237 114L228 143Q220 159 215 140L202 113Z"/>
+        <path d="M334 78Q348 61 362 75Q379 60 395 78L392 108L382 142Q377 151 373 139L365 114L356 142Q350 150 346 139L338 112Z"/>
+        </g>
+        <path d="M50 66H104 M342 81Q355 76 365 83Q381 76 391 80" fill="none" stroke="#ae783f" stroke-width="2"/>
+        <g text-anchor="middle"><text x="77" y="171" font-weight="700">Incisor</text><text x="77" y="193">Cuts</text>
+        <text x="219" y="171" font-weight="700">Canine</text><text x="219" y="193">Grips or tears</text>
+        <text x="366" y="171" font-weight="700">Molar</text><text x="366" y="193">Grinds</text></g>`,
+        'These shapes are simplified. The front edge cuts, a pointed tip grips or tears, and a broad surface helps grind food.')
+    ],
     'biology-hydra-flatworms-roundworms': [
       figure('Follow Hydra from its tentacles down to its attachment disc.',
         'Hydra with tentacles around the mouth, one digestive cavity, a young bud on the side and a basal disc at the bottom.',
