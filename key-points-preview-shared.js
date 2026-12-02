@@ -22,18 +22,20 @@ function populatePreviewBatchLinks() {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       if (location.href !== link.href) history.pushState(null, '', link.href);
-      sel.value = String((batch - 1) * previewBatchSize);
+      if (currentSubject === 'biology') selectRequestedLesson();
+      else sel.value = String((batch - 1) * previewBatchSize);
       sel.dispatchEvent(new Event('change'));
     });
     nav.appendChild(link);
   }
 }
-function populateLessonOptions() {
+function populateLessonOptions(batchFilter) {
   sel.replaceChildren();
   const usesBatches = previewBatchSubjects.has(currentSubject);
   const usesLessonNumbers = ['mathematics', 'crs', 'english', 'literature', 'physics', 'chemistry', 'biology'].includes(currentSubject);
   let group = sel;
   lessons.forEach((lesson, index) => {
+    if (batchFilter && Math.floor(index / previewBatchSize) + 1 !== batchFilter) return;
     if (usesBatches && index % previewBatchSize === 0) {
       const batch = index / previewBatchSize + 1;
       const last = Math.min(index + previewBatchSize, lessons.length);
@@ -54,6 +56,7 @@ function selectRequestedLesson() {
   const requested = params.get('lesson');
   const requestedIndex = requested ? lessons.findIndex((lesson, index) => lesson.id === requested || String(index + 1) === requested) : -1;
   if (requestedIndex >= 0) {
+    if (currentSubject === 'biology') populateLessonOptions(Math.floor(requestedIndex / previewBatchSize) + 1);
     sel.value = String(requestedIndex);
     return;
   }
@@ -65,6 +68,7 @@ function selectRequestedLesson() {
       sel.selectedIndex = -1;
       return;
     }
+    if (currentSubject === 'biology') populateLessonOptions(Number(batch));
     sel.value = String((Number(batch) - 1) * previewBatchSize);
     return;
   }
@@ -72,6 +76,12 @@ function selectRequestedLesson() {
 }
 function markCurrentPreviewBatch() {
   const currentBatch = sel.value === '' ? 0 : Math.floor(Number(sel.value) / previewBatchSize) + 1;
+  if (currentSubject === 'biology' && currentBatch) {
+    const banner = document.getElementById('mathDiagramRelease');
+    const first = (currentBatch - 1) * previewBatchSize + 1;
+    const last = Math.min(first + previewBatchSize - 1, lessons.length);
+    if (banner) banner.textContent = 'Biology · Batch ' + currentBatch + ' · Lessons ' + first + '–' + last;
+  }
   for (const link of document.querySelectorAll('#chemistryBatchLinks a')) {
     if (Number(link.dataset.batch) === currentBatch) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');

@@ -348,6 +348,364 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Build a comparison with five columns: nucleus, movement structures, feeding, water balance and reproduction. Give a feature and its function whenever you identify an organism.`
+  },
+  {
+    id: 'biology-fungi',
+    title: 'Fungi: Mushrooms and Rhizopus',
+    body: `1. WHAT MAKES AN ORGANISM A FUNGUS?
+A mushroom can appear above the soil while most of the fungus remains out of sight. In many fungi, the main body is a network of fine threads. One thread is a hypha. Several threads are hyphae, and the whole network is a mycelium. A mushroom is usually the fruiting body, the structure that produces and releases spores.
+
+Fungi are eukaryotes. Their cells have nuclei, and their cell walls commonly contain chitin. Fungi obtain ready-made organic nutrients. They lack chloroplasts. A mushroom may stand upright like a small plant, but the way it feeds is a stronger clue than its shape. Some fungi, such as yeast, are single-celled, so a thread-like body is common among fungi but does not define the whole kingdom.
+
+Example (i)
+What is the difference between a hypha and a mycelium?
+Solution
+A hypha is one thread. The mycelium is the network formed by many hyphae.
+
+Example (ii)
+A spore-producing organism grows on dead leaves. Its cells have nuclei and chitin walls, and the organism releases enzymes into the leaves. What group best fits these clues?
+Solution
+It is a fungus. Nuclei show that it is eukaryotic. Chitin walls and digestion outside the body support the fungal identification. Spores alone would also fit some plants.
+
+2. HOW FUNGI GET THEIR FOOD
+A fungus growing on dead material releases digestive enzymes onto its food. The enzymes break large food molecules into smaller, soluble ones. The hyphae absorb those products. For example, when a fungus feeds on a fallen branch, the wood is the food source. The hyphae are the structures that release enzymes and take up the products.
+
+A saprotroph obtains nutrients from dead organic matter. Fungi that feed on dead leaves help return nutrients to the environment. Other fungi obtain nutrients from a living host. A parasite benefits while harming its host. In some partnerships both organisms benefit. For example, some fungi associated with roots help plants obtain mineral nutrients while receiving sugars from the plant.
+
+Example (iii)
+Why is a fungus feeding on a dead leaf described as a saprotroph?
+Solution
+Its food comes from dead organic matter. The fungus digests material outside its body and absorbs the soluble products.
+
+Example (iv)
+A fungus releases digestive enzymes normally but can no longer absorb the products. Why would feeding still fail?
+Solution
+Digestion makes the molecules small and soluble. Absorption brings them into the hyphae. The first step works, but the food products remain outside the fungal cells.
+
+3. READING A RHIZOPUS DIAGRAM
+Rhizopus is a familiar textbook example of bread mould. In a prepared diagram, look for a horizontal hypha called a stolon. Root-like branches called rhizoids grow into the material beneath it. They anchor the fungus and help absorb nutrients. A sporangiophore is an upright, spore-bearing stalk. It holds up a sporangium, a case in which asexual spores form.
+
+Follow each structure from the surface to the spore case.
+
+Think about the direction of growth. Rhizoids go down into the material where the food is. The stolon spreads along the surface. The stalk grows upwards, which helps position the spore case above the surface.
+
+Example (v)
+Which labelled part of Rhizopus holds the sporangium above the surface?
+Solution
+The sporangiophore is the upright stalk. The sporangium is the case at its tip.
+
+Example (vi)
+A student labels the downward branches as roots and the round tip as a seed. Correct both labels using their functions.
+Solution
+The downward branches are rhizoids, which anchor the fungus and help absorb food. The round tip is a sporangium. It holds many spores, so it should be labelled as a spore case.
+
+4. SPORES IN RHIZOPUS AND MUSHROOMS
+In asexual reproduction in Rhizopus, a sporangium releases spores. A spore that germinates can grow into new hyphae, which form a mycelium. In sexual reproduction, compatible hyphae fuse and form a thick-walled resting structure. The school life cycle often labels the resting stage a zygospore. Fusion is the clue that this is the sexual pathway.
+
+In a typical gilled mushroom, spores develop on specialised surfaces of the gills beneath the cap. The stalk supports the cap.
+
+Locate the cap and the gills beneath it.
+
+After spores germinate, compatible fungal threads can join and develop a mycelium that later produces another fruiting body. Rhizopus sporangia and mushroom gills both help produce spores, but they are different structures.
+
+Example (vii)
+Where should you look for the spore-producing surfaces of a typical gilled mushroom?
+Solution
+Under the cap, on the gills. The stalk raises the cap. The gills provide surface area where spores develop.
+
+Example (viii)
+A life-cycle diagram shows two compatible Rhizopus hyphae joining before a thick-walled structure appears. Which pathway is shown, and what is the decisive clue?
+Solution
+The sexual pathway is shown. The decisive clue is the joining of compatible hyphae. The thick wall is a clue to the resting stage.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A mushroom cap is removed but the network of threads below the soil remains. Which activities could continue through the surviving network, and which spore-producing structure has been lost?
+Solution
+The surviving mycelium can keep absorbing nutrients and growing. The cap and its gills made up the raised spore-producing part that was removed.
+
+Example (x)
+Specimen A has downward rhizoids and raised round spore cases. Specimen B has a cap with gills and underground threads. Identify likely specimens and give one shared feature.
+Solution
+A fits Rhizopus and B fits a gilled mushroom. Both are fungi with hyphae and both reproduce by spores. Their spore-bearing structures are different.
+
+QUICK UNDERSTANDING CHECK
+1. What is a network of hyphae called? Answer: A mycelium.
+2. How does a saprotrophic fungus obtain nutrients from dead material? Answer: It releases enzymes onto the material and absorbs the soluble products.
+3. What do rhizoids do in Rhizopus? Answer: Anchor the fungus and help absorb nutrients.
+4. What does a sporangium contain? Answer: Spores.
+5. Where do spores form in a typical gilled mushroom? Answer: On the gills beneath the cap.
+
+PRACTICE CONNECTION
+When identifying fungi from a diagram, give the structure, what it does and where it sits. Use feeding and cell features when the question asks for the kingdom.`
+  },
+  {
+    id: 'biology-spirogyra-and-bryophytes',
+    title: 'Spirogyra, Mosses and Liverworts',
+    body: `1. SPIROGYRA AND THE MEANING OF A THALLUS
+The slippery green threads in some freshwater ponds may contain Spirogyra. Under a microscope, one thread looks like a chain of cells. It is called a filament. A thallus is a body without true roots, stems and leaves. Older school classification uses the name Thallophyta for simple thallus-forming groups such as Spirogyra. Here, identify Spirogyra as a filamentous green alga.
+
+The clearest clue is the spiral chloroplast. Picture a green ribbon curling along the inside of a cell. The ribbon is a structure inside the cell. The whole strand consists of many cells joined end to end. Cell walls separate the cells, and the chloroplasts make sugars in light.
+
+Trace the spiral chloroplast inside one cell of the filament.
+
+Example (i)
+What does the spiral ribbon in a Spirogyra cell represent?
+Solution
+It is a chloroplast. It contains chlorophyll, which absorbs light used in photosynthesis.
+
+Example (ii)
+A pond sample shows a green strand with repeated cross walls and a ribbon coiling within each compartment. Which two features support identification as Spirogyra?
+Solution
+The cross walls show a filament made of cells in a row. The coiled ribbon inside each cell is the characteristic spiral chloroplast.
+
+2. HOW SPIROGYRA REPRODUCES
+If a filament breaks into pieces and each piece grows into a new filament, the process is fragmentation. It is asexual because no gametes fuse. During conjugation, two adjacent filaments may form connecting tubes. The contents of a cell in one filament pass through a tube and fuse with the contents of a cell in the other. The fused cell forms a thick-walled zygospore, which can later germinate and give rise to a new filament.
+
+Sketch the two filaments as rows and the tubes as short bridges between them. In a conjugation diagram, empty cells on one side and thick-walled zygospores on the other help you work out the direction in which the contents moved.
+
+Example (iii)
+A filament breaks into three pieces and each develops into a new filament. What process has taken place?
+Solution
+Fragmentation. The pieces grow into filaments without fusion of gametes.
+
+Example (iv)
+One row in a conjugation diagram has empty cells, while the other row has zygospores. What happened between the rows?
+Solution
+Cell contents left the cells that now look empty. They crossed the tubes and fused with the contents of cells in the other row, where the zygospores formed.
+
+3. HOW TO RECOGNISE A MOSS OR A LIVERWORT
+Mosses and liverworts are bryophytes. A moss such as Brachymenium has a leafy-looking green shoot. A common liverwort such as Marchantia has a flat, branching thallus. Both have rhizoids for anchorage. Their green bodies lack true roots and the well-developed vascular tissue for conducting water and food found in a fern. Small, thin bodies can absorb water across their surfaces. These features help explain why many bryophytes grow in moist places.
+
+Moss leaf-like parts can look like the leaves of a fern from a distance. Check the whole body plan. A fern has true roots and conducting tissues in its organs. A moss has rhizoids and a much simpler conducting system.
+
+Example (v)
+A specimen is a flat green ribbon that forks, with rhizoids on its underside. Which bryophyte is a plausible match?
+Solution
+Marchantia is a plausible match. Its flat, branching thallus and rhizoids fit a thalloid liverwort.
+
+Example (vi)
+A green patch on a wall has leafy shoots and a small capsule on a stalk. Why might it still be a moss rather than a seed plant?
+Solution
+The leafy appearance alone is insufficient. A moss can have leafy shoots, rhizoids and a stalked capsule that releases spores. A seed plant produces seeds.
+
+4. BRYOPHYTE LIFE CYCLE AND THE NEED FOR WATER
+The green moss shoot or liverwort body is the gametophyte, the stage that produces gametes. For fertilisation, sperm swim through a film of water to the egg. The fertilised egg grows into a sporophyte attached to the gametophyte. In a moss, the sporophyte is often visible as a stalk with a capsule. The capsule produces spores. A spore can germinate into a thread-like early stage, from which leafy shoots develop. In Marchantia, some asexual reproduction also occurs through small bodies called gemmae, produced in cups on the thallus.
+
+Start with the green moss shoot and locate the capsule it supports.
+
+Spores and gametes play different roles. A spore can germinate by itself. A gamete normally fuses with another gamete during sexual reproduction. An adult bryophyte can live on land while its sperm still need a film of water to reach an egg.
+
+Example (vii)
+Identify the gametophyte and the sporophyte in a moss with a leafy green shoot and a stalked capsule.
+Solution
+The leafy green shoot is the gametophyte. The attached stalk and capsule form the sporophyte.
+
+Example (viii)
+A moss capsule releases spores on a dry day. Does that observation mean its sexual reproduction can be completed without water?
+Solution
+No. Spore release and fertilisation are separate events. A film of water is needed for sperm to reach the egg at fertilisation.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Spirogyra and Marchantia both have bodies called thalli. Would that term alone place them in the same group?
+Solution
+No. Thallus describes the body form. Spirogyra has a freshwater filament of cells with spiral chloroplasts. Marchantia is a bryophyte with a flat thallus and rhizoids. Its sexual life cycle includes an attached sporophyte.
+
+Example (x)
+A diagram shows two kinds of small bodies. One leaves a moss capsule and germinates. The other swims to the egg. Name each and say which generation produces it.
+Solution
+The capsule releases a spore produced by the sporophyte. The swimming cell is a sperm, a gamete produced by the gametophyte.
+
+QUICK UNDERSTANDING CHECK
+1. What shape is the chloroplast of Spirogyra? Answer: Spiral or ribbon-like.
+2. Which asexual process occurs when pieces of a Spirogyra filament grow separately? Answer: Fragmentation.
+3. Name a thalloid liverwort in the syllabus. Answer: Marchantia.
+4. What is the function of a moss capsule? Answer: It produces and releases spores.
+5. Why is a film of water important at fertilisation in mosses? Answer: Sperm swim through it to reach an egg.
+
+PRACTICE CONNECTION
+When comparing algae and bryophytes, use body form, reproductive structures and the role of water as separate clues.`
+  },
+  {
+    id: 'biology-ferns',
+    title: 'Ferns and the Move onto Land',
+    body: `1. RECOGNISING DRYOPTERIS
+Take a closer look at a fern such as Dryopteris. Its large leaves are called fronds. Many fronds are divided into smaller leaflets, and young fronds often unroll from a coil. A rhizome is a stem that usually grows horizontally at or below the soil surface. Fronds grow from it, and true roots grow from the stem. The large fern you usually notice is the sporophyte, the spore-producing stage.
+
+Ferns belong to the group traditionally called Pteridophyta. They are seedless vascular plants. Vascular tissue carries materials through the plant. Xylem carries water and dissolved minerals from the roots. Phloem carries sugars from where they are made to parts that use or store them. Conducting tissue helps a fern support larger leaves and move materials over longer distances than a moss can.
+
+Example (i)
+What is the name of the large leaf of a fern?
+Solution
+The leaf is a frond. The separate leaflets are parts of that one frond.
+
+Example (ii)
+A horizontal underground structure bears roots below and young fronds above. Classify the structure and explain the clue.
+Solution
+The structure is a rhizome, a type of stem. It bears fronds and gives rise to roots. Its position below the soil does not make it a root.
+
+2. FROM SORI TO SPORES
+On the underside of many mature fern fronds, small brown clusters are called sori. One cluster is a sorus. Each sorus contains several sporangia, the cases that produce spores. Reading from largest to smallest gives frond, sorus, sporangium and spore. The dots are easy to mistake for insects or disease marks. A regular arrangement under mature fronds can help you recognise the clusters in a diagram.
+
+Find a sorus on the frond, then look for a single sporangium in the close-up.
+
+Spores form by meiosis in the sporangia. Meiosis reduces the chromosome number from two sets to one. A released spore can germinate and grow into the small gametophyte.
+
+Example (iii)
+What is the difference between a sorus and a sporangium?
+Solution
+A sorus is a group of sporangia. Each sporangium is a case in which spores form.
+
+Example (iv)
+A fern frond has six sori. In a simplified diagram each sorus contains four sporangia. How many spore cases are shown, and why is this not the number of spores?
+Solution
+There are 6 × 4 = 24 sporangia. Each sporangium is a case that can hold many spores, so counting cases does not count individual spores.
+
+3. FROM SPORE TO PROTHALLUS TO YOUNG FERN
+A fern spore grows into a small, green, often heart-shaped gametophyte called a prothallus. Its underside has rhizoids and reproductive organs. Antheridia produce sperm, and archegonia contain eggs. A film of water allows sperm to swim to an egg. After fertilisation the zygote grows into a young sporophyte on the prothallus. The young fern eventually grows independently.
+
+Follow the fern through both generations.
+
+In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes. A sporophyte produces spores.
+
+Example (v)
+Where are gametes made in the fern life cycle?
+Solution
+They are made on the prothallus, the gametophyte. Sperm form in antheridia and eggs are found in archegonia.
+
+Example (vi)
+A heart-shaped green body develops from a spore. A young fern later appears on it. Identify the two stages and the event between them.
+Solution
+The heart-shaped body is a gametophyte called the prothallus. Sperm and egg fuse there during fertilisation. The zygote grows into the young sporophyte.
+
+4. WHAT FERNS GAINED FOR LIFE ON LAND
+True roots absorb water and anchor the fern. Vascular tissues carry materials between the roots and fronds. Those features let the large fern body live and grow on land. At fertilisation, however, the sperm still need water to swim to the egg. Compare how the adult gets water with how the sperm reach the egg. A plant can solve one problem while still depending on surface water for the other.
+
+In seed plants, pollen transfers the male stage to a reproductive structure and the pollen tube brings the male cells close to the egg. Most seed plants can therefore fertilise without an external film of water. Comparing mosses, ferns and seed plants shows different adaptations for living and reproducing on land.
+
+Example (vii)
+Name two features that help a fern transport water and minerals.
+Solution
+True roots take up water and minerals. Xylem carries them from the roots through the stem to the fronds.
+
+Example (viii)
+A mature fern stays green during a short dry spell, but fertilisation on the ground slows. How can both observations be correct?
+Solution
+The adult can still obtain water through its roots. Fertilisation occurs on the prothallus, where sperm need a film of water to swim. The ground surface can be too dry for this to happen.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A specimen has true roots, vascular tissue and sori, but no flowers or seeds. Give the most likely group and explain which clues distinguish it from both moss and seed plants.
+Solution
+It is a fern. True roots and well-developed vascular tissue distinguish it from moss. Sori on fronds and reproduction by spores fit a fern, while the lack of seeds distinguishes it from seed plants.
+
+Example (x)
+A label calls both a moss capsule stalk and a mature fern frond-bearing plant gametophytes. Which stage does each actually represent?
+Solution
+The attached moss stalk and capsule form the sporophyte because the capsule produces spores. The mature fern is also the sporophyte. Its sporangia produce spores. The gametophytes are the leafy moss shoot and, in the fern, the small prothallus.
+
+QUICK UNDERSTANDING CHECK
+1. What is the horizontal stem of a fern called? Answer: The rhizome.
+2. What does a sorus contain? Answer: A group of sporangia.
+3. What is the fern gametophyte called? Answer: The prothallus.
+4. Which generation is the large fern that you usually see? Answer: The sporophyte.
+5. Why does fern fertilisation need a film of water? Answer: Sperm swim through the water to reach an egg.
+
+PRACTICE CONNECTION
+In a life-cycle question, follow the arrows and identify the event. A spore germinates, gametes fuse at fertilisation, and the zygote grows into the next sporophyte.`
+  },
+  {
+    id: 'biology-seed-plants',
+    title: 'Seed Plants: Gymnosperms, Angiosperms and Life Spans',
+    body: `1. WHY POLLEN AND SEEDS MATTER
+A bean seed has a young plant inside it. This embryo is protected by a seed coat and is supplied with food stored in the seed. A seed develops from an ovule after fertilisation, and it can carry the embryo through a period when growth is difficult. When conditions suit it, the seed may germinate. In many seeds, the water, oxygen and suitable temperature needed for germination are available only at certain times.
+
+Pollination is the transfer of pollen to a receptive part of a plant. In flowering plants that part is the stigma. A pollen tube can grow and deliver male cells so that fertilisation can occur. Fertilisation is the joining of gametes. Keep these events in order. Pollen arrives first, gametes join later, and the fertilised ovule develops into a seed.
+
+Example (i)
+What part of a seed grows into the new plant?
+Solution
+The embryo. It is the young plant inside the seed.
+
+Example (ii)
+Pollen lands on a stigma but no pollen tube grows and no fertilisation occurs. Which reproductive event has already happened and which one has failed?
+Solution
+Pollination has happened because pollen reached the stigma. Fertilisation failed because the gametes did not join. Seeing pollen on a stigma does not prove that a seed will form.
+
+2. GYMNOSPERMS AND ANGIOSPERMS
+Gymnosperms produce seeds that are not enclosed in an ovary. The name is often explained as naked seeds. For example, ovules and later seeds of a pine sit on the scales of seed cones. Conifers such as pine and plants such as cycads are gymnosperms. A cycad may resemble a palm from far away, so use the reproductive structures to classify it.
+
+Angiosperms are flowering plants. An ovary encloses their ovules. After fertilisation, the ovules develop into seeds, and the ovary usually develops into the fruit. Fruits can be fleshy, like a tomato, or dry, like a bean pod. In a maize flower the ovary is small, but each mature grain is a dry fruit with the fruit wall fused to the seed coat.
+
+Compare where the ovules are held in a pine cone and in a flower.
+
+Example (iii)
+A pine bears seeds on the scales of a woody cone. What group does it belong to?
+Solution
+Gymnosperms. The ovules develop on cone scales without an enclosing ovary.
+
+Example (iv)
+A plant produces dry pods with seeds inside. Which part of the flower produced the pod, and which part produced the seeds?
+Solution
+The ovary developed into the pod. Each seed developed from an ovule within that ovary.
+
+3. MONOCOTS AND DICOTS
+A cotyledon is a seed leaf, part of the embryo. A monocot has one cotyledon. A typical dicot such as a bean has two. Maize is a monocot. Waterleaf and bean are familiar dicot examples. Several visible features often go together. Monocots commonly have parallel leaf veins, fibrous roots and flower parts in threes or multiples of three. Dicots often have branching, net-like veins, a taproot system and flower parts in fours or fives or their multiples.
+
+Compare the likely leaf-vein patterns of a monocot and a dicot.
+
+A single clue can mislead because these patterns have exceptions. When several features are given, combine them. If a reliable seed section shows the cotyledons clearly, use their number first.
+
+Example (v)
+A plant has parallel leaf veins and fibrous roots. Which group is a likely match?
+Solution
+It is likely a monocot. Both features are common in monocots, including maize.
+
+Example (vi)
+A question gives a seed section with two cotyledons and a leaf sketch whose veins are hard to read. Which evidence should carry more weight?
+Solution
+The clearly visible cotyledons are more useful. Two seed leaves support classification as a dicot. The indistinct veins provide little evidence.
+
+4. ANNUALS, BIENNIALS AND PERENNIALS
+Life-span groups tell you how long a plant takes to complete its life cycle or how long it persists. An annual, such as maize, generally completes germination, growth, flowering and seed production in one growing season, then dies. A biennial such as a typical carrot grows and stores food during its first growing season. It commonly flowers and produces seeds in the second season, then dies. A perennial such as a mango tree lives through more than two years and may flower in many seasons after maturity.
+
+When looking at a plant in one season, ask what happens after it flowers. A perennial can lose leaves, or its shoots may die back, while living roots, stems or buds persist. One plant can carry both a life-span label and a structural label. Maize is a monocot by its seed structure and an annual by its life span.
+
+Example (vii)
+A plant grows leaves and a storage root in its first season. It flowers and dies after setting seed in its second. Which life-span group fits?
+Solution
+Biennial. It completes its life cycle over two growing seasons, with vegetative growth first and seed production in the next.
+
+Example (viii)
+Maize and a mango tree are both flowering plants. Why do they belong to different life-span groups?
+Solution
+Maize is an annual because it completes its life cycle in one growing season. A mango tree is a perennial because it lives for many years and can fruit again.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A seed plant has net-like veins, two cotyledons and seeds enclosed in a dry fruit. Classify it at two levels and identify the strongest clue at each.
+Solution
+It is an angiosperm because its seeds are enclosed in a fruit formed from the ovary. It is a dicot because its embryo has two cotyledons. Net-like veins are supporting evidence.
+
+Example (x)
+Two plants survive on land. One has sori and swimming sperm. The other has flowers, pollen and seeds. Which plant can carry fertilisation through without a film of water, and what structure helps it do so?
+Solution
+The flowering plant can fertilise without an outside film of water. A pollen tube delivers the male cells towards the egg. The plant with sori is a fern, whose sperm swim to the egg in a surface film of water.
+
+QUICK UNDERSTANDING CHECK
+1. What is pollination in a flowering plant? Answer: Transfer of pollen to the stigma.
+2. What does a fertilised ovule develop into? Answer: A seed.
+3. Where are the ovules of a pine held? Answer: On the scales of a seed cone.
+4. How many cotyledons does a maize embryo have? Answer: One.
+5. What is a plant that completes its life cycle in one growing season called? Answer: An annual.
+
+PRACTICE CONNECTION
+Classify by a feature that answers the question. Use the ovary for gymnosperm versus angiosperm, the cotyledons for monocot versus dicot, and the number of growing seasons for life span.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -368,6 +726,98 @@ Build a comparison with five columns: nucleus, movement structures, feeding, wat
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-fungi': [
+      figure('Follow each structure from the surface to the spore case.',
+        'Rhizopus with a round sporangium above and a vertical sporangiophore joining a horizontal stolon on the substrate surface. Rhizoids branch down into the substrate.',
+        259, `
+        <rect x="18" y="169" width="424" height="76" rx="6" fill="#f6e7cb"/>
+        <path d="M34 169H240 M111 169V71 M111 169Q94 191 82 218 M103 185L72 196 M111 169Q127 194 137 218 M125 193L151 205" stroke="#604766" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="111" cy="54" r="23" fill="#d6bddf" stroke="#604766" stroke-width="2.5"/>
+        <g fill="#604766"><circle cx="103" cy="49" r="2.5"/><circle cx="119" cy="55" r="2.5"/><circle cx="104" cy="61" r="2.5"/><circle cx="117" cy="45" r="2.5"/></g>
+        <path d="M133 54H219 M111 115H219 M196 169L210 151H219 M135 208H219" stroke="#29495d" stroke-width="1.5" fill="none"/>
+        <text x="230" y="60">Sporangium (spore case)</text><text x="230" y="121">Sporangiophore (stalk)</text>
+        <text x="230" y="156">Stolon</text><text x="230" y="214">Rhizoids</text><text x="230" y="237">Food material</text>`,
+        'The upright stalk supports the sporangium. The stolon spreads along the surface, and rhizoids branch into the food material.'),
+      figure('Locate the cap and the gills beneath it.',
+        'Gilled mushroom with a broad cap, radiating gills underneath, and a stalk rising from a mycelium in the soil.',
+        246, `
+        <path d="M33 103Q76 27 153 37Q212 47 242 103Q144 140 33 103Z" fill="#e7bd8b" stroke="#78533b" stroke-width="2.5"/>
+        <path d="M33 103Q137 86 242 103Q142 144 33 103Z" fill="#f6dfc1" stroke="#78533b" stroke-width="2"/>
+        <path d="M47 104L126 111 M70 114L126 112 M95 122L127 113 M158 114L188 122 M158 111L223 108" fill="none" stroke="#8d6144" stroke-width="2"/>
+        <path d="M125 109Q139 106 158 109Q150 146 159 179Q144 191 124 179Q132 144 125 109Z" fill="#f3e8d8" stroke="#78533b" stroke-width="2"/>
+        <path d="M28 184H431 M140 184L94 207L66 213 M94 207L86 228 M142 185L181 205L215 215 M181 205L180 227 M137 186L128 223L113 232" fill="none" stroke="#78533b" stroke-width="2"/>
+        <path d="M185 58H277 M214 111L249 116H277 M155 154H277 M204 212H277" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="284" y="64">Cap</text><text x="284" y="122">Gills</text><text x="284" y="160">Stalk</text><text x="284" y="218">Mycelium</text>`,
+        'The stalk supports the cap. The gills underneath are spore-producing surfaces. The network of hyphae continues below the surface.')
+    ],
+    'biology-spirogyra-and-bryophytes': [
+      figure('Trace the spiral chloroplast inside one cell of the filament.',
+        'Three joined Spirogyra cells with cross walls between them and visible bands of a spiral chloroplast inside each cell.',
+        179, `
+        <rect x="28" y="65" width="404" height="65" rx="15" fill="#e9f4de" stroke="#466948" stroke-width="3"/>
+        <path d="M160 65V130 M297 65V130" stroke="#466948" stroke-width="3"/>
+        <path d="M38 106Q52 70 68 106T98 106T128 106T153 89 M168 106Q182 70 198 106T228 106T258 106T289 90 M304 106Q318 70 334 106T364 106T394 106T423 90" stroke="#418554" stroke-width="5" fill="none"/>
+        <path d="M160 65L141 32H75 M254 113L275 151H409" fill="none" stroke="#29495d" stroke-width="1.5"/>
+        <text x="74" y="27">Cross wall</text><text x="267" y="173">Spiral chloroplast</text>`,
+        'The filament consists of many cells. The cross walls separate neighbouring cells. A ribbon-like chloroplast coils inside each cell.'),
+      figure('Start with the green moss shoot and locate the capsule it supports.',
+        'A moss with a green leafy shoot and rhizoids below, and a raised capsule on an attached stalk. The shoot is the gametophyte. The stalk and capsule are the sporophyte.',
+        264, `
+        <path d="M98 216V113 M98 122Q99 72 120 44" fill="none" stroke="#546b42" stroke-width="4"/>
+        <ellipse cx="128" cy="37" rx="18" ry="10" transform="rotate(-18 128 37)" fill="#bb9364" stroke="#694e3a" stroke-width="2"/>
+        <path d="M98 151Q68 120 47 134Q65 154 98 151 M99 158Q124 127 148 138Q129 157 99 158 M98 175Q70 151 54 162Q72 181 98 175 M98 189Q125 164 145 179Q127 191 98 189" fill="#83bf81" stroke="#397543" stroke-width="2"/>
+        <path d="M98 216Q79 221 77 244M98 216Q108 225 112 245M98 216Q91 227 90 249" fill="none" stroke="#694e3a" stroke-width="2"/>
+        <path d="M145 36H205 M106 75H205 M143 177H205 M111 237H205" stroke="#29495d" stroke-width="1.5"/>
+        <text x="218" y="41">Capsule (makes spores)</text><text x="218" y="81">Stalk</text>
+        <text x="218" y="183">Leafy shoot</text><text x="218" y="243">Rhizoids</text>`,
+        'The capsule and stalk make up the attached sporophyte. The green leafy shoot is the gametophyte.')
+    ],
+    'biology-ferns': [
+      figure('Find a sorus on the frond, then look for a single sporangium in the close-up.',
+        'An underside leaflet dotted with sori. A close-up of one sorus contains several sporangia.',
+        204, `
+        <path d="M25 105Q69 58 183 73Q149 120 25 105Z" fill="#bce4aa" stroke="#467444" stroke-width="2.5"/>
+        <path d="M26 104L181 74" stroke="#467444" stroke-width="2"/>
+        <g fill="#8d593c"><circle cx="86" cy="91" r="4"/><circle cx="111" cy="86" r="4"/><circle cx="136" cy="81" r="4"/><circle cx="93" cy="101" r="4"/><circle cx="118" cy="97" r="4"/><circle cx="141" cy="92" r="4"/></g>
+        <path d="M145 92L242 94" stroke="#29495d" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="289" cy="94" r="43" fill="#f9e9ca" stroke="#8d593c" stroke-width="2"/>
+        <g fill="#bf8b62" stroke="#8d593c"><circle cx="278" cy="77" r="8"/><circle cx="298" cy="77" r="8"/><circle cx="271" cy="96" r="8"/><circle cx="292" cy="96" r="8"/><circle cx="307" cy="111" r="8"/><circle cx="283" cy="116" r="8"/></g>
+        <path d="M304 73L328 37H424" stroke="#29495d" stroke-width="1.5" fill="none"/>
+        <text x="321" y="30">Sporangium</text>
+        <text x="32" y="159">Underside of a leaflet</text><text x="237" y="159">Enlarged sorus</text>`,
+        'One brown dot is a sorus. The close-up shows several sporangia in the sorus. Each sporangium can produce many spores.'),
+      figure('Follow the fern through both generations.',
+        'Adult sporophyte produces spores. A spore germinates into a prothallus that produces gametes. After fertilisation the zygote grows into a young sporophyte.',
+        288, `
+        <g fill="#e4f2de" stroke="#91ac8a"><rect x="18" y="8" width="424" height="40" rx="8"/><rect x="18" y="81" width="424" height="40" rx="8"/><rect x="18" y="154" width="424" height="40" rx="8"/><rect x="18" y="227" width="424" height="48" rx="8"/></g>
+        <path d="M42 48v28m-4-4 4 4 4-4 M42 121v28m-4-4 4 4 4-4 M42 194v28m-4-4 4 4 4-4" fill="none" stroke="#29495d" stroke-width="1.8"/>
+        <text x="33" y="34">Adult sporophyte</text><text x="61" y="70">Meiosis in sporangia</text>
+        <text x="33" y="107">Spore</text><text x="61" y="143">Germination</text>
+        <text x="33" y="180">Prothallus produces gametes</text><text x="61" y="216">Fertilisation (sperm swims to egg)</text>
+        <text x="33" y="257">Zygote grows into a young sporophyte</text>`,
+        'The young sporophyte grows into the adult fern. The spore links the adult sporophyte to the gametophyte. Fertilisation starts the next sporophyte.')
+    ],
+    'biology-seed-plants': [
+      figure('Compare where the ovules are held in a pine cone and in a flower.',
+        'A pine cone scale supports an ovule on its surface. A flower ovary encloses ovules within its wall.',
+        220, `
+        <text x="15" y="23" font-weight="700">Pine cone scale</text><text x="253" y="23" font-weight="700">Flower ovary</text>
+        <path d="M20 136Q60 95 156 111Q130 140 20 147Z" fill="#d8b48e" stroke="#835838" stroke-width="2.5"/>
+        <ellipse cx="95" cy="106" rx="13" ry="8" transform="rotate(-12 95 106)" fill="#ffd78b" stroke="#835838" stroke-width="2"/>
+        <path d="M312 81V61H327V81Q362 100 355 135Q348 167 320 168Q290 167 282 136Q275 101 312 81Z" fill="#e5edc8" stroke="#50744a" stroke-width="3"/>
+        <g fill="#ffd78b" stroke="#835838" stroke-width="2"><ellipse cx="308" cy="126" rx="10" ry="8"/><ellipse cx="333" cy="134" rx="10" ry="8"/></g>
+        <path d="M100 100L123 72H193 M342 134H403 M349 154L370 176H439" stroke="#29495d" stroke-width="1.5" fill="none"/>
+        <text x="124" y="65">Ovule</text><text x="374" y="126">Ovule</text><text x="345" y="197">Ovary wall</text>`,
+        'A pine ovule sits on a cone scale. In a flowering plant, the ovary wall surrounds the ovules.'),
+      figure('Compare the likely leaf-vein patterns of a monocot and a dicot.',
+        'A narrow maize leaf shows mainly parallel veins. A broad bean leaf shows a central vein with branching and connecting smaller veins.',
+        212, `
+        <path d="M96 160Q48 93 86 30Q129 99 96 160Z M322 159Q233 135 265 68Q281 48 326 32Q380 56 394 87Q403 131 322 159Z" fill="#c4e7ae" stroke="#47794b" stroke-width="2.5"/>
+        <path d="M96 158Q89 98 86 32 M92 146Q72 91 83 47 M100 148Q105 94 92 48 M322 159Q333 104 326 34 M326 139Q304 134 283 121L276 105 M329 122Q349 116 372 102L381 87 M330 104Q305 102 280 82 M330 85Q351 78 366 66 M329 68L310 53 M299 130L300 102L309 89 M361 110L349 87L349 76" fill="none" stroke="#47794b" stroke-width="2"/>
+        <g text-anchor="middle"><text x="96" y="185">Maize (monocot)</text><text x="328" y="185">Bean (dicot)</text>
+        <text x="96" y="205">Parallel veins</text><text x="328" y="205">Net-like veins</text></g>`,
+        'Leaf veins are a helpful clue. Compare roots or count cotyledons when more evidence is available.')
+    ],
     'biology-characteristics-of-life': [
       figure('Later production of a root and shoot is stronger evidence of growth.',
         'Two beans after soaking. The first is swollen with an unbroken coat. The second has a new root emerging through the coat.',

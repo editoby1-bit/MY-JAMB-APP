@@ -30,7 +30,8 @@ for (const lesson of lessons) {
   }
   assert.equal((challenges.match(/^Example /gm) || []).length, 2, lesson.id);
   assert.equal(quickChecks(lesson.body).length, 5, lesson.id);
-  for (const { anchor, html } of figures[lesson.id] || []) {
+  assert(figures[lesson.id]?.length, lesson.id + ' figure required');
+  for (const { anchor, html } of figures[lesson.id]) {
     assert.equal(lesson.body.split(anchor).length, 2, lesson.id + ' figure anchor');
     assert(/role="img" aria-label="[^"]+"/.test(html), lesson.id + ' figure label');
     assert(html.includes('<figcaption>'), lesson.id + ' figure caption');
@@ -39,6 +40,6 @@ for (const lesson of lessons) {
 const review = read('key-points-review-v2.html');
 for (const [, body] of review.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)) new vm.Script(body);
 assert(review.includes('key-points-review-biology.js?v='));
-assert(review.includes('option value="biology"'));
+assert(review.includes(`<option value="biology">Biology · Batches 1–${lessons.length / 4} (${lessons.length} lessons)</option>`));
 assert(review.includes("previewSubject==='biology'"));
 console.log(`Biology preview verified: ${lessons.length} lessons across ${lessons.length / 4} batches.`);
