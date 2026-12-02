@@ -6,12 +6,14 @@ window.BIOLOGY_REVIEW_LESSONS = [
     body: `1. HOW DO WE KNOW SOMETHING IS ALIVE?
 Leave a healthy bean on moist cotton. After a few days a root may emerge and the seedling begins to grow. A stone kept beside it does not produce a root or build new cells. Before germination, however, a viable dry seed may look just as inactive as the stone. Living things are organisms. They are made of cells and carry out life processes, although some processes can be very slow or hard to see.
 
+A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. Dormancy is a period when a viable seed does not germinate. A seed may also remain inactive simply because it lacks a condition such as water.
+
 A useful memory aid is MRS GREN: movement, respiration, sensitivity, growth, reproduction, excretion and nutrition. Check several signs together. A moving object may be pushed by something else. A sterile individual can still be alive, even though reproduction is needed for the population to continue.
 
 Example (i)
 A bean seed stays still on a dry shelf but germinates when conditions improve. Why is the seed described as living before germination?
 Solution
-The viable seed contains a living embryo. Its activity is greatly reduced during dormancy. Germination shows that the cells could resume active growth under suitable conditions.
+The viable seed contains a living embryo. Its activity is greatly reduced while it is inactive. Germination shows that the cells could resume active growth under suitable conditions.
 
 Example (ii)
 A candle flame spreads, uses oxygen and becomes bigger. Why do these clues fail to establish that it is alive?
@@ -19,9 +21,11 @@ Solution
 The flame is a chemical reaction in fuel. It has no cells and its increase in size comes from more fuel burning. In an organism, respiration is controlled by cells and growth builds living material.
 
 2. MOVEMENT, SENSITIVITY AND GROWTH
-Movement is a change in position of a whole organism or part of it. A goat walks using muscles. A germinating seed’s root grows downwards, and a shoot may bend toward a light source. Sensitivity, also called irritability, is the ability to detect a change (a stimulus) and respond. Light can be the stimulus and bending the response. A response can involve movement, a change in growth or another adjustment.
+Movement is a change in position of a whole organism or part of it. A goat walks using muscles. A germinating seed’s root grows downwards, and a shoot may bend toward a light source. Sensitivity, also called irritability, is the ability to detect a change (a stimulus) and respond. Light can be the stimulus and bending the response. A response can involve movement, a change in growth or another adjustment. The same event can show two characteristics. A shoot bends, so it shows movement. It bends in response to light, so it also shows sensitivity.
 
-Growth is a permanent increase in size or dry mass through the formation of living material. A young leaf grows through cell division and cell enlargement. A dry seed may swell when it first absorbs water. That initial increase can occur in a dead seed too, because it is a physical effect. Later production of a root and shoot is stronger evidence of growth. Development refers to changes in structure and function, as when a seedling forms its first leaves.
+Growth is a permanent increase in size or dry mass through the formation of living material. A young leaf grows through cell division and cell enlargement. A dry seed may swell when it first absorbs water. That initial increase can occur in a dead seed too, because it is a physical effect. Later production of a root and shoot is stronger evidence of growth.
+
+Dry mass is what would remain after removing the water. A soaked seed can weigh more even before it makes new tissue. Development refers to changes in structure and function, as when a seedling forms its first leaves. A root getting longer shows growth. The appearance of the first leaves shows development.
 
 Example (iii)
 A potted seedling on a windowsill bends toward the window. Name the stimulus and the response.
@@ -34,9 +38,9 @@ Solution
 Producing roots is stronger evidence because it builds new living tissue. Soaking alone adds water. Compare root length over several days while the batches have the same light, temperature and water supply.
 
 3. NUTRITION, RESPIRATION AND EXCRETION
-Nutrition supplies the materials an organism needs for energy and growth. A green plant makes sugars from carbon dioxide and water using light energy. An animal obtains organic food by feeding. Respiration releases usable energy from nutrients inside cells. Breathing moves air in and out of the lungs. It helps supply oxygen and remove carbon dioxide, while respiration happens throughout the body’s living cells. Plant cells respire in light and in darkness.
+Nutrition supplies the materials an organism needs for energy and growth. A green plant makes sugars from carbon dioxide and water using light energy. An animal obtains organic food by feeding. Respiration releases usable energy from nutrients inside cells. Breathing moves air in and out of the lungs. It helps supply oxygen and remove carbon dioxide, while respiration happens throughout the body’s living cells. Plant cells respire in light and in darkness. Follow the sugar in a leaf. Photosynthesis makes it, storing energy in it. Respiration uses it to release energy the cell can use. After dark the leaf can draw on sugars it made earlier.
 
-Excretion removes wastes made by metabolism, the chemical reactions in living cells. Carbon dioxide from respiration leaves a human through the lungs, and the kidneys remove urea from the blood into urine. Egestion is the removal of undigested food remains. The origin of the material tells you which process is involved.
+Excretion removes wastes made by metabolism, the chemical reactions in living cells. Carbon dioxide from respiration leaves a human through the lungs, and the kidneys remove urea from the blood into urine. Egestion is the removal of undigested food remains. The origin of the material tells you which process is involved. Trace it back one step. A cell made the carbon dioxide during respiration. The fibre was already in the food and passed through the gut undigested.
 
 Example (v)
 Why does a green leaf still need to respire after sunset?
@@ -49,9 +53,9 @@ Solution
 Carbon dioxide and urea are metabolic wastes, so their removal is excretion. Fibre left undigested in the gut is egested.
 
 4. REPRODUCTION AND THE EVIDENCE FOR LIFE
-Reproduction produces new individuals. Asexual reproduction can involve one parent and no joining of gametes. Sexual reproduction involves fusion of gametes. Some animals reproduce only at certain times and some individuals never reproduce. They still carry out other life processes.
+Reproduction produces new individuals. Asexual reproduction can involve one parent and no joining of gametes. Sexual reproduction involves fusion of gametes. Gametes are reproductive cells, such as sperm and egg cells in animals. Fusion means the cells join at fertilisation. A new plant growing from a potato tuber is an example of asexual reproduction because it forms without that joining. Some animals reproduce only at certain times and some individuals never reproduce. They still carry out other life processes.
 
-When an object seems lifeless, observe it for long enough and under suitable conditions. A control gives a comparison. For a seed trial, groups of viable seeds of the same variety can be kept alike except for the factor being tested. Repeating the comparison reduces the chance that one unusual seed determines the result.
+When an object seems lifeless, observe it for long enough and under suitable conditions. A control gives a comparison. For a seed trial, groups of viable seeds of the same variety can be kept alike except for the factor being tested. To test the effect of water, use the same number of seeds at the same temperature in each group. Keep one group moist and the other dry. Count the seeds that produce roots after the same number of days. Repeating the comparison reduces the chance that one unusual seed determines the result.
 
 Example (vii)
 A hen lays an unfertilised egg. Has that egg produced a new individual?
@@ -93,6 +97,8 @@ An onion peel under the microscope looks like a sheet of compartments. A cheek-c
 
 Compare the labelled plant and animal cells.
 
+Start at the edge of the plant cell. Find the wall first, then the membrane just inside it. Next locate the large vacuole and look for the nucleus to one side. In the animal cell, the membrane itself forms the outer boundary. A very thin membrane may be difficult to distinguish from the wall under a school microscope.
+
 Example (i)
 A row of rectangular cells has a clear rigid outer boundary but shows no green bodies. Which type is more likely?
 Solution
@@ -104,7 +110,9 @@ Solution
 Look for a cell wall outside the membrane. Some plant cells have rounded outlines, so shape alone is weak evidence. A visible rigid wall and a large central vacuole favour a plant cell.
 
 2. THE MEMBRANE, CYTOPLASM AND NUCLEUS
-The cell membrane is a thin selectively permeable boundary. It controls movement of substances between the cell and its surroundings. The cytoplasm contains the cell’s internal fluid and structures outside the nucleus. It is where many reactions take place. The nucleus contains most of the DNA in a typical plant or animal cell. Information in DNA helps control cell activities and is passed on during cell division. A cell wall is a supportive outer layer, commonly made mainly of cellulose in plants.
+The cell membrane is a thin selectively permeable boundary. It controls movement of substances between the cell and its surroundings. Selectively permeable means some substances can cross more readily than others. Think of the wall as the firm support and the membrane as the boundary that regulates entry and exit.
+
+The cytoplasm contains the cell’s internal fluid and structures outside the nucleus. It is where many reactions take place. The nucleus contains most of the DNA in a typical plant or animal cell. Information in DNA helps control cell activities and is passed on during cell division. A cell wall is a supportive outer layer, commonly made mainly of cellulose in plants.
 
 Example (iii)
 Which structure chiefly regulates the movement of dissolved substances into a typical plant cell?
@@ -117,7 +125,11 @@ Solution
 The nucleus need not be central. The large vacuole typically pushes the cytoplasm and nucleus toward the edge. Stain can make the nucleus easier to distinguish.
 
 3. ORGANELLES THAT MAKE, RELEASE AND MOVE MATERIALS
-Organelles are specialised structures in cells. Mitochondria are major sites of aerobic respiration and supply much of the cell’s usable energy in ATP. Ribosomes make proteins. The endoplasmic reticulum is an internal membrane network. Rough ER bears ribosomes and helps make and move many proteins. Smooth ER helps make lipids. The Golgi apparatus modifies, sorts and packages materials for delivery. Lysosomes, commonly described in animal cells, contain enzymes that break down unwanted materials. Ribosomes and membranes do distinct jobs, even when the ribosomes sit on a membrane.
+Organelles are specialised structures in cells. Mitochondria are major sites of aerobic respiration and supply much of the cell’s usable energy in ATP. Aerobic means using oxygen. ATP is a molecule that transfers small amounts of energy to jobs such as muscle contraction.
+
+Ribosomes make proteins. The endoplasmic reticulum is an internal membrane network. Rough ER bears ribosomes and helps make and move many proteins. Smooth ER helps make lipids. The Golgi apparatus modifies, sorts and packages materials for delivery. Lysosomes, commonly described in animal cells, contain enzymes that break down unwanted materials. Ribosomes and membranes do distinct jobs, even when the ribosomes sit on a membrane.
+
+Follow a protein that will leave the cell. The ribosome builds it. The rough ER helps move it along. The Golgi sorts and packages it, and a vesicle, a small membrane-bound sac, can carry it to the cell membrane.
 
 Example (v)
 A cell repeatedly contracts. Which organelle would you expect it to contain in large numbers, and why?
@@ -130,7 +142,7 @@ Solution
 Ribosomes on rough ER make the protein. The Golgi modifies, sorts and packages it. A delivery vesicle can fuse with the cell membrane to release it.
 
 4. CHLOROPLASTS, VACUOLES AND STRUCTURAL CLUES
-Chloroplasts contain chlorophyll, which absorbs light used in photosynthesis. They are common in green leaf cells. A large central vacuole in a mature plant cell contains cell sap. When the cell takes up water, internal pressure pushes its contents against the strong wall. This turgor helps support soft plant tissues. Animal cells may have small temporary vesicles or vacuoles. They lack cell walls and chloroplasts. Both green plant cells and typical animal cells have mitochondria.
+Chloroplasts contain chlorophyll, which absorbs light used in photosynthesis. They are common in green leaf cells. A large central vacuole in a mature plant cell contains cell sap, a watery solution of dissolved substances. When the cell takes up water, internal pressure pushes its contents against the strong wall. This turgor helps support soft plant tissues. Picture a firm leaf after rain. Water helps keep many of its cells pressed against their walls. As cells lose water, their contents press less strongly against their walls and the leaf can droop. Animal cells may have small temporary vesicles or vacuoles. They lack cell walls and chloroplasts. Both green plant cells and typical animal cells have mitochondria.
 
 Example (vii)
 Compare a green leaf cell and a storage cell in an onion bulb. Which can carry out photosynthesis, and which can respire?
@@ -168,7 +180,7 @@ For a cell diagram, follow each label line to its endpoint, identify the structu
     id: 'biology-levels-of-organisation',
     title: 'Levels of Organisation in Living Things',
     body: `1. ONE CELL CAN BE A WHOLE ORGANISM
-A single Paramecium swims, feeds and removes excess water. Its cilia help it move and sweep food towards the oral groove. A contractile vacuole removes excess water. Euglena and Chlamydomonas can also carry out the activities needed for life as single cells. The words cell and organism describe different things. Cell identifies a structural unit. Organism identifies a whole individual. A unicellular organism is both at once.
+A single Paramecium swims, feeds and removes excess water. Its cilia help it move and sweep food towards the oral groove. A contractile vacuole removes excess water. Euglena and Chlamydomonas can also carry out the activities needed for life as single cells. The words cell and organism describe different things. Cell identifies a structural unit. Organism identifies a whole individual. A unicellular organism is both at once. Uni- means one and multi- means many. In Paramecium, cilia are structures of one cell. In a human, tiny cilia in the airways belong to cells that form part of a tissue. The same type of structure can serve a whole one-celled organism or a cell within a larger body.
 
 Example (i)
 Is a Paramecium only a cell or also an organism?
@@ -181,7 +193,7 @@ Solution
 Chlamydomonas is a unicellular organism. The human epithelial cell is specialised for its role in a multicellular body and normally depends on the rest of that body.
 
 2. TISSUES AND DIVISION OF LABOUR
-A tissue is a group of cells organised to carry out a shared function. Epithelial tissue covers surfaces and lines spaces. In the lining of the small intestine, epithelial cells help absorb digested nutrients. Muscle tissue contracts. Specialisation means that cells are suited to particular jobs. When jobs are shared, each kind of cell can do its part efficiently and relies on others for supplies and waste removal.
+A tissue is a group of cells organised to carry out a shared function. Epithelial tissue covers surfaces and lines spaces. Think of the inside of a cheek. One cell is a small part of the lining, while a sheet of those cells forms the protective tissue. In the lining of the small intestine, epithelial cells help absorb digested nutrients. Muscle tissue contracts. Specialisation means that cells are suited to particular jobs. When jobs are shared, each kind of cell can do its part efficiently and relies on others for supplies and waste removal.
 
 Hydra is a whole animal with tissue-level organisation. Its body wall has two main cellular layers with different roles. The outer layer includes cells that aid protection and prey capture. The inner layer lines the digestive cavity and helps process food. Hydra’s tissue-level body plan provides an example of organisation simpler than the organs and systems of larger animals.
 
@@ -196,9 +208,9 @@ Solution
 Hydra is the whole organism. Tissue-level describes how its cells are organised within its body.
 
 3. ORGANS AND ORGAN SYSTEMS
-An organ consists of different tissues that work together. The stomach uses muscle tissue to churn food and epithelial tissue that includes cells involved in secretion. An organ system consists of organs linked in carrying out a broader job. The digestive system includes the mouth, stomach and intestines. The urinary system includes kidneys, ureters, bladder and urethra, working together to form, carry, store and pass urine. Reproductive organs work together to produce gametes and support reproduction.
+An organ consists of different tissues that work together. The stomach uses muscle tissue to churn food and epithelial tissue that includes cells involved in secretion. An organ system consists of organs linked in carrying out a broader job. To tell these levels apart, look at the parts directly making up the structure. Several tissues make up the stomach. Several organs, including the stomach, make up the digestive system. The digestive system includes the mouth, stomach and intestines. The urinary system includes kidneys, ureters, bladder and urethra, working together to form, carry, store and pass urine. Reproductive organs work together to produce gametes and support reproduction.
 
-An onion bulb is a specialised storage structure formed by a short stem and fleshy modified leaves. The fleshy scales store reserves, while the short stem bears the scales and buds. A bulb illustrates organ-level specialisation in the syllabus. A peel from one of its scales is an epithelial-like covering called epidermal tissue.
+An onion bulb is a specialised storage structure formed by a short stem and fleshy modified leaves. The fleshy scales store reserves, while the short stem bears the scales and buds. A bulb illustrates organ-level specialisation in the syllabus. A thin peel from one of its scales is a layer of plant cells called epidermal tissue. Follow the scale of the example from a single epidermal cell to the whole peel, then to the fleshy scale that the peel covers.
 
 Example (v)
 Why is the stomach an organ even though much of its wall contains muscle?
@@ -219,6 +231,7 @@ Example (vii)
 Place a stomach, a human, a muscle cell, stomach muscle tissue and the digestive system in increasing order of organisation.
 Solution
 Muscle cell → stomach muscle tissue → stomach → digestive system → human.
+At each step ask what has been added. Cells working together form muscle tissue. Muscle and other tissues form the stomach. The stomach and other organs form the digestive system. The human body includes that system and several others.
 
 Example (viii)
 Food can still reach the stomach, but a damaged region of the small intestine absorbs fewer nutrients. Which tissue and broader system are involved?
@@ -251,7 +264,7 @@ For each unfamiliar example, ask what it is made of and what it does. A similar 
     id: 'biology-prokaryotes-and-protists',
     title: 'Monera and Protista: Bacteria, Amoeba, Euglena and Paramecium',
     body: `1. PROKARYOTIC CELLS AND THE TRADITIONAL MONERA GROUP
-Use a cell’s internal structure to classify it. A prokaryotic cell has no nucleus enclosed by a membrane. Its main DNA lies in a region called the nucleoid. It has cytoplasm, a cell membrane and ribosomes. Most bacteria also have a wall, and some have an outer capsule or flagella. In the traditional five-kingdom scheme used in school questions, Monera includes bacteria and cyanobacteria. Cyanobacteria were historically called blue-green algae. They carry out photosynthesis but have no chloroplasts.
+Use a cell’s internal structure to classify it. A prokaryotic cell has no nucleus enclosed by a membrane. Its main DNA lies in a region called the nucleoid. Think of this as a region of the cytoplasm where the DNA is grouped. In a eukaryotic cell, most DNA is inside a nucleus with a membrane around it. Both cell types have DNA and both have a cell membrane around the whole cell. The difference here is whether there is a separate membrane around the main DNA. It has cytoplasm, a cell membrane and ribosomes. Most bacteria also have a wall, and some have an outer capsule or flagella. In the traditional five-kingdom scheme used in school questions, Monera includes bacteria and cyanobacteria. Cyanobacteria were historically called blue-green algae. They carry out photosynthesis but have no chloroplasts.
 
 Rod-shaped bacteria are bacilli, spherical forms are cocci, and spiral forms are often described as spirilla in elementary classification. Bacteria can increase in number by binary fission, in which one cell copies its DNA and divides into two. Bacteria have ecological and economic roles. Some break down organic matter and others help in food fermentation. A shape alone cannot establish a species or its role.
 
@@ -266,9 +279,15 @@ Solution
 The spherical forms are cocci. The image may support a description of shape and division, but it does not show what the cells do in a particular environment.
 
 2. AMOEBA: TEMPORARY PROJECTIONS FOR MOVEMENT AND FEEDING
-Amoeba is a unicellular eukaryote. Its nucleus is enclosed by a membrane. Its outline changes as part of the cytoplasm extends into a pseudopodium, a temporary projection. Pseudopodia help movement and can enclose food particles. A food vacuole forms around captured food where digestion takes place. A contractile vacuole expels excess water in freshwater forms. Amoeba commonly reproduces asexually by binary fission.
+Amoeba is a unicellular eukaryote. Its nucleus is enclosed by a membrane. Its outline changes as part of the cytoplasm extends into a pseudopodium, a temporary projection. Pseudopodia help movement and can enclose food particles. A food vacuole forms around captured food, and digestion takes place inside it.
+
+Water tends to enter the cell from its freshwater surroundings by osmosis. The water moves through the selectively permeable membrane from the more dilute surroundings into the cell, which contains more dissolved substances.
+
+A contractile vacuole collects and expels that excess water. Follow what enters each vacuole to remember the difference. A food particle goes into a food vacuole. Extra water goes into the contractile vacuole. Amoeba commonly reproduces asexually by binary fission.
 
 Compare the labelled movement and feeding structures of the three protists.
+
+On the Amoeba drawing, trace the outer edge to find the temporary projection. Then find the round food vacuole inside. Use the Euglena and Paramecium drawings as you read the next two sections.
 
 Example (iii)
 What temporary extension helps Amoeba surround a food particle?
@@ -281,7 +300,7 @@ Solution
 The food vacuole holds material for digestion. The contractile vacuole collects and expels excess water to help maintain water balance.
 
 3. EUGLENA: A FLAGELLUM AND LIGHT-SENSING STRUCTURES
-A typical photosynthetic Euglena has a flexible outer covering called a pellicle, a long visible flagellum, chloroplasts, a nucleus and a red eyespot. The flagellum moves the cell. The eyespot works with a light-sensitive region to help the organism respond to the direction of light. Chloroplasts enable photosynthesis. Some Euglena can also use dissolved organic nutrients when light is limited. They illustrate why appearance and nutrition alone can be weak grounds for classification. Euglena commonly divides lengthwise by binary fission.
+A typical photosynthetic Euglena has a flexible outer covering called a pellicle, a long visible flagellum, chloroplasts, a nucleus and a red eyespot. The flagellum moves the cell. The eyespot works with a light-sensitive region to help the organism respond to the direction of light. Chloroplasts enable photosynthesis. In the drawing, find the eyespot near the end that bears the flagellum. Think of the three jobs separately. The light-sensing structures guide the response, the flagellum moves the cell, and chloroplasts use light to make sugars. Some Euglena can also use dissolved organic nutrients when light is limited. They illustrate why appearance and nutrition alone can be weak grounds for classification. Euglena commonly divides lengthwise by binary fission.
 
 Example (v)
 Which feature of Euglena uses light to make food, and which feature helps the cell respond to the direction of light?
@@ -294,7 +313,7 @@ Solution
 Directed swimming together with a flagellum and eyespot supports Euglena. A visible membrane-bound nucleus or chloroplasts would rule out cyanobacteria, which lack both.
 
 4. PARAMECIUM AND COMPARING SINGLE-CELLED ORGANISMS
-Paramecium’s surface bears many tiny cilia. Beating cilia move the cell and help sweep food into the oral groove, where food is directed inward and food vacuoles form. Contractile vacuoles expel excess water. The cell usually divides across its long axis during asexual reproduction. In conjugation, two cells temporarily join and exchange genetic material. This exchange does not immediately increase the number of individuals.
+Paramecium’s surface bears many tiny cilia. Beating cilia move the cell and help sweep food into the oral groove, where food is directed inward and food vacuoles form. Contractile vacuoles expel excess water. The cell usually divides across its long axis during asexual reproduction. Picture a slipper-shaped Paramecium splitting crosswise into front and back parts. In Euglena, the division runs along the length. Both divisions start with one cell and end with two. In conjugation, two cells temporarily join and exchange genetic material. This exchange does not immediately increase the number of individuals.
 
 For classification, compare the same feature across organisms. Amoeba changes shape and moves with pseudopodia. Euglena has a flagellum and a flexible, more regular form. Paramecium has cilia, an oral groove and a characteristic slipper-like outline. Each is eukaryotic. Compare that with prokaryotes, which have ribosomes but lack a membrane-bound nucleus.
 
