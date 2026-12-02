@@ -1239,15 +1239,19 @@ When faced with unfamiliar specimens, identify the clearest visible clue first. 
   {
     id: 'biology-fish',
     title: 'Fish: Bony and Cartilaginous Fish',
-    body: `1. WHAT MAKES A FISH A VERTEBRATE?
-A tilapia and a shark look quite different, but both have a backbone. The backbone is made up of units called vertebrae. It supports the body and protects the spinal cord. A fish is a water-dwelling vertebrate that usually breathes through gills and moves with the help of fins. In school classification, fishes are often discussed together under Pisces. This lesson compares two groups: bony fish, such as tilapia, and cartilaginous fish, such as sharks and rays.
+    body: `1. WHAT ARE BONY FISH AND CARTILAGINOUS FISH?
+A fish is a vertebrate that lives in water and typically breathes through gills and moves with fins. A vertebrate has a backbone. The backbone is made up of units called vertebrae that support the body and protect the spinal cord. In school classification, fishes are often discussed together under Pisces.
+
+Bony fish have internal skeletons made mainly of bone. Tilapia is an example. Cartilaginous fish have internal skeletons made mainly of cartilage. Cartilage is firm supporting tissue that is more flexible than bone. You can feel it in the bendable upper part of your outer ear. In sharks and rays, cartilage forms most of the skeleton, including the framework of the backbone. This is why a shark counts as a vertebrate.
+
+Both groups can have some cartilage. To tell them apart, ask what makes up most of the internal skeleton. Bone is the main material in a bony fish. Cartilage is the main material in a cartilaginous fish.
 
 Water is denser than air and resists movement. Many active fish have a streamlined body that is broadest near the middle and narrows towards the ends. This reduces resistance as the fish moves. Some fish, including rays, have a flattened body suited to a different way of moving and living.
 
 Example (i)
 What places both a tilapia and a shark among the vertebrates?
 Solution
-Both have a backbone made up of vertebrae. In the shark, those structures are mainly cartilage rather than bone.
+Both have a backbone made up of vertebrae. Tilapia has a bony backbone. A shark’s backbone is made mainly of cartilage and still supports the body and protects the spinal cord.
 
 Example (ii)
 A student says that any streamlined animal living in water is a fish. How could you test this conclusion?
@@ -1294,9 +1298,9 @@ A tilapia has a bony skeleton and an operculum on each side. Many bony fish have
 Many bony fish reproduce by laying eggs, with sperm meeting the eggs in water. Other patterns occur. Sharks and rays use internal fertilisation. Some lay eggs and others give birth to live young. These animals are also important to people and to water habitats. Fisheries and fish farming supply food and income, while predatory fish affect the numbers of other animals in food webs.
 
 Example (vii)
-A drawing shows five separate gill slits and a skeleton made mainly of cartilage. Which group fits?
+A fish has a gill cover, and an examination shows that most of its skeleton is bone, with cartilage around some joints. Which group does it belong to? Which clue settles the question?
 Solution
-Cartilaginous fish. The skeleton gives the strongest clue. The exposed gill slits fit the body plan of a typical shark.
+It is a bony fish. Bone makes up most of its internal skeleton. Finding cartilage in one area does not change that. The gill cover is another feature seen in a typical bony fish.
 
 Example (viii)
 A fish stays near a chosen depth with little fin movement. Which structure in many bony fish helps and what does it do?
@@ -1318,6 +1322,8 @@ Water near the surface can contain more dissolved oxygen, depending on the condi
 DEFINITION OF TERMS
 Vertebrate and vertebra — A vertebrate has a backbone. A vertebra is one unit of the backbone. The plural is vertebrae.
 Cartilage — Firm supporting tissue that is more flexible than bone. It forms most of the skeleton in sharks and rays.
+Bony fish — A fish whose internal skeleton is made mainly of bone, such as tilapia.
+Cartilaginous fish — A fish whose internal skeleton is made mainly of cartilage, such as a shark or ray.
 Streamlined — Shaped so that water or air flows past with less resistance.
 Caudal, dorsal and anal fins — The caudal fin is at the tail. The dorsal fin is on the back. The anal fin is on the underside near the tail.
 Pectoral and pelvic fins — Paired fins used in tasks such as turning, stopping and balancing.
@@ -1331,7 +1337,7 @@ QUICK UNDERSTANDING CHECK
 2. Which fin is at the tail? Answer: The caudal fin.
 3. What does the lateral line detect? Answer: Nearby water movement and vibrations.
 4. What is the gill cover of a typical bony fish called? Answer: The operculum.
-5. What is the skeleton of a shark made mainly of? Answer: Cartilage.
+5. What makes a fish cartilaginous? Answer: Its internal skeleton is made mainly of cartilage.
 
 PRACTICE CONNECTION
 Check the skeleton and gill openings first when comparing bony and cartilaginous fish. Use fin positions to explain movement and balance.`
@@ -1340,7 +1346,9 @@ Check the skeleton and gill openings first when comparing bony and cartilaginous
     id: 'biology-amphibians-and-reptiles',
     title: 'Amphibians and Reptiles: Life in Water and on Land',
     body: `1. AMPHIBIANS: THE LIFE OF A FROG OR TOAD
-After rain, a frog can be active on land while its young swim in a pond. Frogs and toads are amphibians. A typical adult has four limbs, lungs and permeable skin. Permeable means substances can pass through it. Its skin is kept moist by mucus and can exchange gases. Long, strong hind limbs help a frog jump, and webbing between the toes of many frogs helps them push against water.
+An amphibian is a vertebrate with moist, permeable skin that can help it breathe. Permeable means substances can pass through it. Many amphibians start life in water as young that breathe with gills, then change into adults that can breathe air and move on land. Frogs and toads are familiar examples. After rain, a frog can be active on land while its young swim in a pond.
+
+A typical adult frog has four limbs and breathes using both its lungs and its skin. Mucus keeps the skin moist so gases can pass through it. Long, strong hind limbs help a frog jump, and webbing between the toes of many frogs helps them push against water.
 
 A common school comparison is that many frogs have smoother, moister skin and longer jumping legs, while many toads have rougher skin and shorter legs. These are useful tendencies with exceptions. A toad is still an amphibian even if its skin looks rough. Compare features such as egg development and gas exchange as well as skin texture.
 
@@ -1372,7 +1380,7 @@ Solution
 The adults can use their limbs to move over land and can breathe air with lungs. Early tadpoles still depend on water for movement and gill-based gas exchange.
 
 3. REPTILES: PROTECTION AGAINST WATER LOSS
-Lizards, snakes and turtles are reptiles in the classroom groups used here. They breathe with lungs and generally have dry skin covered with scales or protective plates. This outer covering reduces water loss. A lizard has legs, while a snake moves without legs. A turtle has a shell that protects its body. Losing limbs or living in water does not remove the shared features used to classify the animal.
+A reptile is a vertebrate that breathes with lungs and typically has dry skin covered with scales or protective plates. This outer covering reduces water loss. Lizards, snakes and turtles are familiar examples. A lizard has legs, a snake moves without legs, and a turtle has a shell that protects its body. They share the lung breathing and body covering that help identify reptiles, even when they move or live in different ways.
 
 Most reptiles depend strongly on heat from their surroundings for body temperature. This is called ectothermy. A lizard may bask in sunlight to warm up and move into shade when it gets too warm. Both movements help it keep functioning within a suitable temperature range. A basking animal is not taking in food energy from sunlight.
 
@@ -1416,12 +1424,12 @@ Solution
 The lizard’s scaly covering reduces water loss from the adult. Internal fertilisation and development in a protected amniotic egg allow the embryo to develop without being laid directly in pond water.
 
 DEFINITION OF TERMS
-Amphibian — A vertebrate such as a frog or toad. Many have an aquatic early stage and an adult that can live on land.
+Amphibian — A vertebrate with moist, permeable skin that can help it breathe. Many, including frogs and toads, begin life in water.
 Tadpole and froglet — The tadpole is the larval stage of a frog. A froglet is a young frog near the end of metamorphosis.
 Metamorphosis — A marked change in body form during development.
 Permeable skin — Skin through which substances such as gases or water can pass.
 External and internal fertilisation — External fertilisation happens when gametes join outside the female’s body. Internal fertilisation happens inside it.
-Reptile — A vertebrate such as a lizard, snake or turtle, usually with dry scales or protective plates and lungs.
+Reptile — A vertebrate that breathes with lungs and typically has dry skin with scales or protective plates. Examples include lizards, snakes and turtles.
 Ectothermy — Reliance mainly on external heat to regulate body temperature.
 Basking — Staying in a warm place, often in sunlight, to gain heat.
 Amnion and amniotic egg — The amnion is the membrane that surrounds the embryo in fluid. An amniotic egg contains that membrane and other structures that support the embryo.
@@ -1441,7 +1449,7 @@ Compare adults by skin and breathing. To explain dependence on water, trace fert
     id: 'biology-birds',
     title: 'Birds: Feathers, Flight and Feeding',
     body: `1. FEATHERS ARE THE STRONGEST VISIBLE CLUE
-Look at a chicken, a pigeon and an ostrich. They differ in size and movement, but all three are birds. Birds belong to Aves, and feathers are their clearest visible identifying feature. Their forelimbs form wings. Chickens can fly short distances, pigeons can sustain flight, and ostriches are flightless. A bird’s class does not depend on whether it can fly.
+A bird is a vertebrate with feathers. Feathers are the clearest visible feature of Aves, the class of birds. A bird’s front limbs form wings. A chicken can fly short distances, a pigeon can stay in flight much longer, and an ostrich is flightless. You can identify all three as birds by their feathers.
 
 Feathers do several jobs. The long feathers of the wings help form the surfaces that move against the air. Tail feathers help with steering and braking. Soft down traps a layer of air near the skin and slows heat loss. Birds are endotherms. They use heat released inside the body to help keep their temperature within a suitable range. Feathers help retain that heat.
 
@@ -1541,7 +1549,7 @@ For a feature-and-function question, name the structure, say what it does, and e
     id: 'biology-mammals',
     title: 'Mammals: Milk, Hair and Different Ways of Life',
     body: `1. RECOGNISING A MAMMAL IN AN UNFAMILIAR HABITAT
-A goat walks on land, a bat flies and a whale swims. All three are mammals. Mammals have mammary glands, which produce milk for their young. They also have hair at some stage of life. Hair may form a thick coat on a goat but can be sparse or hard to see on some whales. These features are better guides to classification than the way the adult moves.
+A mammal is a vertebrate with hair at some stage of life. Female mammals feed their young with milk, which is made in organs called mammary glands. A goat walks on land, a bat flies and a whale swims. All three are mammals. Hair may form a thick coat on a goat and can be sparse or hard to see on some whales. A mother whale feeding her young milk gives a clear clue that a whale is a mammal.
 
 Mammals breathe air with lungs and are endotherms. Many have a coat of hair that slows heat loss. Some aquatic mammals have a thick layer of fat called blubber, which helps insulate them in water. A whale must surface for air because its lungs cannot extract dissolved oxygen from water.
 
@@ -1592,7 +1600,7 @@ Compare the arrangement of bones inside. A shared pattern despite different shap
 4. HOW MAMMALS DEVELOP AND WHY THEY MATTER
 Most mammals give birth to live young. In placental mammals such as goats and humans, the placenta allows materials to pass between the mother and the developing young. Oxygen and nutrients reach the young, while wastes move in the other direction. The umbilical cord connects the developing young to the placenta.
 
-Marsupials such as kangaroos give birth to young at an early stage of development. The young continue developing attached to a nipple, often in a pouch. A few mammals, including the platypus, lay eggs. Their young still receive milk. The reproductive patterns differ, while milk production is shared.
+Marsupials such as kangaroos give birth to young at an early stage of development. The young continue developing attached to a nipple, often in a pouch. Monotremes are egg-laying mammals. The platypus is a monotreme. After its young hatch, they feed on milk. The reproductive patterns differ, while milk production is shared.
 
 Mammals provide food and income in livestock systems. Wild mammals can disperse seeds, pollinate plants or regulate prey numbers. Some also damage crops. Explain the link between the behaviour and its effect when discussing importance.
 
@@ -1619,6 +1627,7 @@ Solution
 The streamlined body and flippers help it move through water. Insulating fat slows heat loss, and lungs require it to reach the surface for air. Those clues fit an aquatic mammal such as a whale. Milk production would give stronger evidence of mammalian identity.
 
 DEFINITION OF TERMS
+Mammal — A vertebrate with hair at some stage of life. Female mammals produce milk to feed their young.
 Mammary glands — Glands that make milk to feed the young.
 Endotherm and blubber — An endotherm relies largely on body-generated heat. Blubber is a thick layer of fat that helps some aquatic mammals retain heat.
 Diaphragm — The sheet of muscle below the lungs that helps vary the size of the chest cavity.
