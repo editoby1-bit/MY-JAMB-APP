@@ -1648,6 +1648,412 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Check the features that identify the class before using traits such as wings, fins and body shape to explain the animal’s way of life. Across the five vertebrate groups, compare breathing, body covering and early development. The examples are living groups with shared ancestors and different adaptations. A modern frog or lizard is not a stage in the development of another group.`
+  },
+  {
+    id: 'biology-adaptation-and-feeding',
+    title: 'Adaptations: Body Structures, Body Processes and Feeding',
+    body: `1. WHAT IS AN ADAPTATION?
+An adaptation is a feature that helps an organism survive or reproduce in its usual surroundings. A habitat is the place an organism lives, such as a pond or grassland. To explain an adaptation, name the feature, describe what it does and connect that job to a need in the habitat. A duck’s webbed toes, for example, spread the foot so it pushes against more water. This helps the duck swim to reach food or get away from danger.
+
+A structural adaptation is a body part or physical feature, such as webbed toes. A functional or physiological adaptation is a process inside the body. For example, the kidneys of some desert mammals produce very concentrated urine, so the animal loses little water while removing dissolved wastes. A behavioural adaptation is something the animal does, such as a lizard moving into sunlight when it is cool.
+
+Compare a body part, a body process and an action.
+
+An organism can use all three kinds of adaptation. The ability to respond in these ways can depend on inherited features, which pass from parents to offspring. The response itself can happen quickly. For example, a lizard can move into shade within minutes.
+
+Example (i)
+Classify a duck’s webbed toes as structural, functional or behavioural.
+Solution
+They are structural. The webbing is a physical part of the foot. It increases the area that pushes against water.
+
+Example (ii)
+A desert mammal rests in shade at midday and produces concentrated urine. Classify both responses and explain how each helps it conserve water.
+Solution
+Resting in shade is behavioural. It reduces direct heating and can reduce the need for cooling by evaporation. Producing concentrated urine is functional. The kidneys remove dissolved wastes using less water.
+
+2. HOW A BIRD’S BEAK AND FEET WORK TOGETHER
+The beak is the hard mouth covering used to pick up and handle food. Different shapes suit different jobs. A finch has a short, sturdy beak that can crack seeds. A hawk has a hooked beak that tears flesh. Its talons, or curved claws, grip prey. The feet secure the food first, then the beak breaks it into pieces.
+
+A heron’s long legs let it stand or walk through shallow water. Its long, pointed beak helps it seize prey such as small fish. A duck’s webbed toes help it swim, and many ducks have a broad bill with ridges that help strain small food particles from water. Use the beak and legs together to explain how each bird reaches and handles its food.
+
+Example (iii)
+What food-handling action fits a short, sturdy beak on a seed-eating bird?
+Solution
+Cracking. The sturdy beak can press against a hard seed coat and break it open.
+
+Example (iv)
+Two birds eat fish. One waits in shallow water and strikes with its bill. The other swims and takes food from the water. Which feet or legs would you expect to help each bird?
+Solution
+Long legs help the first bird wade and keep its body above the water. Webbing helps the second bird push water backwards so it can swim forward. Diet alone gives limited information because the birds reach their food in different ways.
+
+3. INSECT MOUTHPARTS FOR CHEWING AND SIPHONING
+Mouthparts are structures around an insect’s mouth that help it take in food. A grasshopper uses strong jaws called mandibles to bite and chew pieces of leaves. A butterfly typically feeds on nectar, a sugary liquid from flowers. It uses a proboscis, a long mouth tube. The tube uncoils to reach nectar and coils back under the head afterwards. Drawing liquid up through a tube is called siphoning in descriptions of these mouthparts.
+
+Compare chewing jaws with a nectar-feeding tube.
+
+Many adult moths also have a siphoning proboscis. Some adult moths do not feed and have reduced mouthparts. Which type fits an insect depends on what the insect takes in and how it reaches that food.
+
+Example (v)
+Which mouthpart helps a butterfly reach nectar at the base of a flower?
+Solution
+The proboscis. It uncoils into the flower and provides a tube through which the butterfly draws up nectar.
+
+Example (vi)
+A caterpillar cuts pieces from a leaf. The adult butterfly visits flowers for a liquid meal. Predict the mouthparts useful at each stage.
+Solution
+The caterpillar needs chewing mandibles that cut and crush solid plant tissue. The adult needs a siphoning proboscis that reaches into the flower and draws up nectar. The change in diet is matched by a change in mouthparts.
+
+4. HOW PIERCING AND SUCKING DIFFER FROM SIPHONING
+Piercing means making a small opening through a surface. In many mosquito species, the female can obtain blood through slender piercing mouthparts called stylets. The outer sheath supports the stylets and bends back as they enter the skin. The insect then draws up liquid through a food channel. Male mosquitoes generally feed on plant sugars and do not pierce skin for blood meals. Females can also take plant sugars.
+
+A butterfly and a female mosquito both take liquid food, but the food is in different places. The butterfly can reach nectar through the opening of a flower. A mosquito taking a blood meal must first pierce a barrier. Inspect how the mouthpart reaches the food before choosing its feeding type.
+
+Example (vii)
+What feature lets a female mosquito take a blood meal through skin?
+Solution
+It has slender piercing stylets that enter the skin and allow the insect to draw up liquid.
+
+Example (viii)
+An insect has a coiled feeding tube and is seen drawing liquid from open flowers. Should it be grouped with insects that pierce skin just because both take liquid?
+Solution
+Its observed method is siphoning. The tube uncoils to reach liquid already accessible inside the flower. To classify piercing and sucking, look for mouthparts that first penetrate a surface.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Bird A has a hooked beak and strong curved claws. Bird B has a similar-looking beak but mainly uses its feet to climb and hold fruit. A student assigns both birds the same diet. What further evidence would you use?
+Solution
+Check what each bird catches or picks up and what the beak does with it. Claws that hold prey and a hook that tears flesh support the inference for A. Climbing and holding fruit suggest a different use of the feet in B. A single curved shape can serve different purposes.
+
+Example (x)
+At dusk a moth uncoils a long tube to feed. A desert mammal becomes active after sunset and its kidneys produce concentrated urine. Identify a structure, an action and a process, and connect each to its benefit.
+Solution
+The moth’s tube is a structure that reaches nectar. The mammal’s night-time activity is an action that avoids some heat. Making concentrated urine is a body process that conserves water while carrying away wastes.
+
+DEFINITION OF TERMS
+Adaptation — A feature that helps an organism survive or reproduce in its usual surroundings.
+Habitat — The place where an organism lives.
+Structural adaptation — A body part or physical feature that helps the organism.
+Functional adaptation — A body process that helps an organism, also called a physiological adaptation.
+Behavioural adaptation — An action or pattern of activity that helps an organism.
+Talons — Strong curved claws that can grip prey.
+Mandibles — Insect jaws that can bite or chew.
+Proboscis — An extended feeding structure. In butterflies and many moths it forms a tube for drinking nectar.
+Siphoning — Drawing up liquid food through a tube.
+Stylets — Slender piercing parts in some insect mouthparts.
+
+QUICK UNDERSTANDING CHECK
+1. What type of adaptation is a physical body part? Answer: A structural adaptation.
+2. How do long legs help a heron catch prey? Answer: It can wade through shallow water with its body above the surface.
+3. Which mouthparts does a grasshopper use to chew? Answer: Mandibles.
+4. Which mouthpart draws up nectar in a typical butterfly? Answer: The proboscis.
+5. What extra step does a female mosquito take to reach blood? Answer: Its stylets pierce the skin.
+
+PRACTICE CONNECTION
+For a feeding question, name the food, explain how the animal reaches it, then describe how the mouthpart or beak handles it.`
+  },
+  {
+    id: 'biology-colouration-and-defence',
+    title: 'Adaptive Colouration, Protection and Defence',
+    body: `1. HOW COLOUR CAN HELP AN ORGANISM
+Adaptive colouration is a colour or pattern that helps an organism survive or reproduce in a particular situation. One kind is camouflage. Camouflage makes an organism harder to notice by blending with its surroundings or making its outline harder to see. A mottled brown toad can be hard to spot among dry leaves because the patches on its back resemble the colours around it.
+
+Colour can also help an organism stand out. Warning colouration is a noticeable pattern that can warn a predator of a defence such as a sting or an unpleasant taste. A predator is an animal that catches and eats other animals. A bird that has had an unpleasant experience with a strongly patterned insect may avoid insects with a similar pattern.
+
+Compare background matching with a conspicuous warning signal.
+
+JAMB’s syllabus includes warning colouration in mushrooms. A conspicuous mushroom is easy to see, and a question may describe that colour as a possible warning. Colour alone gives no reliable evidence that a mushroom is poisonous or edible. The function of a colour depends on what it does in that example.
+
+Example (i)
+A brown toad is hard to spot on a patch of dry leaves. What type of colouration explains this?
+Solution
+Camouflage by background matching. Its brown markings resemble the leaves around it and make it harder to see.
+
+Example (ii)
+Two insects have orange markings. One disappears visually against orange petals. Predators learn to avoid the other after trying to eat it. Explain why the markings serve different functions.
+Solution
+In the first insect the markings help it blend with the petals. That is camouflage. In the second the markings are linked to an unpleasant experience and provide a warning signal. The observation of what predators do helps identify the function.
+
+2. COUNTERSHADING FROM ABOVE AND BELOW
+Countershading is a pattern in which the upper surface is darker and the lower surface is lighter. In many fish, this helps the body blend with different backgrounds from different directions. Seen from above, a dark back can blend with deeper or darker water. Seen from below, a pale underside can be harder to distinguish against light coming from the surface. This can reduce the chance that the fish is noticed by a predator or by prey.
+
+Trace the background seen by an observer above and below the fish.
+
+Some toads and snakes also have a darker upper surface and a paler underside. That pattern can reduce the contrast between the upper part receiving light and the lower part in shadow, making the shape less obvious. Identify countershading from the arrangement of colours. Explain its benefit using the animal’s surroundings and the direction of viewing.
+
+Example (iii)
+Which part of a countershaded fish is usually paler?
+Solution
+Its underside. This can help it blend with the brighter water surface when seen from below.
+
+Example (iv)
+A pond fish with a pale back swims over a dark bottom. A bird looks down from above. How might a dark back change what the bird sees?
+Solution
+A dark back would be closer in shade to the bottom and could make the fish harder to pick out. The back is the main coloured surface seen from above. The underside matters more to a viewer below.
+
+3. BODY SHAPE AND BEHAVIOUR IN STICK INSECTS AND MANTISES
+A stick insect has a long, narrow body and slender legs. Together with its colour, these make it resemble a twig. Staying still can make the resemblance more convincing. Some also sway like twigs moving in a breeze. The shape is a structural adaptation. Remaining still or swaying is a behavioural adaptation.
+
+A praying mantis may blend into leaves or stems and wait for prey to come close. This way of hunting is called ambush. Spines on the mantis’s grasping front legs help hold prey once it strikes. The same camouflage may also make the mantis harder for its own predators to detect. One structure or pattern can benefit an animal in several ways.
+
+Example (v)
+Which two physical features make a stick insect resemble a twig?
+Solution
+Its long, narrow body and slender legs give it a twig-like outline. Its colour may also match the twigs.
+
+Example (vi)
+A mantis still has strong grasping legs but is moved from green foliage to a bare, pale surface. Predict what changes when it hunts and what stays effective.
+Solution
+It may become easier for prey to see before it strikes because its colour stands out. Its grasping legs can still hold prey that comes close. Blending in and gripping the prey solve different problems.
+
+4. HOW TOADS DEFEND THEMSELVES
+A defensive adaptation reduces the chance that an animal is caught, injured or eaten. Camouflage lowers the chance of being found in the first place. A toad also has glands in its skin, including enlarged glands behind the eyes in many species. Glands make and release substances. These glands can release a secretion that is distasteful or harmful to some predators. A secretion is a substance released by a gland or other cells.
+
+Some toads inflate their bodies when disturbed. This can make them look larger and harder to swallow. Consider what happens at each stage of an encounter. Blending in can prevent detection. Inflating may make handling harder. A distasteful secretion may cause a predator to let go after contact.
+
+Example (vii)
+Which toad body structures produce a defensive secretion?
+Solution
+Skin glands produce it, including the large glands behind the eyes in many toads.
+
+Example (viii)
+A predator spots a well-hidden toad and takes it into its mouth, then drops it. Which defence is most likely to explain the release?
+Solution
+A distasteful secretion is the most likely explanation. Camouflage helped before discovery. The predator’s response after contact fits a chemical defence.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A green mantis is difficult to spot on a leaf. A dark-backed fish is difficult to spot from above and has a pale belly. Explain both cases and name the more specific colour pattern in the fish.
+Solution
+The mantis’s colour matches the leaf. The fish has countershading. Its darker back can match the view from above, and its paler underside helps from below. Both reduce detection, with the fish using different colours on opposite surfaces.
+
+Example (x)
+A prey animal resembles bark while at rest. When disturbed it spreads its wings and exposes a bright pattern. What evidence would help establish whether the visible pattern acts as a warning?
+Solution
+Look for a defence, such as an unpleasant taste, and observe whether predators associate the pattern with that experience and avoid it later. The bark-like covering helps before detection. A bright display alone can also startle a predator, so the response and the defence give better evidence of a warning.
+
+DEFINITION OF TERMS
+Adaptive colouration — A colour or pattern that helps an organism survive or reproduce in a particular situation.
+Camouflage — Colour, shape or pattern that makes an organism harder to notice.
+Background matching — Camouflage in which an organism resembles its surroundings.
+Warning colouration — A noticeable colour pattern that can advertise a defence to predators.
+Countershading — A contrast between a darker upper surface and a lighter lower surface.
+Predator and prey — A predator catches and eats other animals. The animal it catches is the prey.
+Ambush — Waiting in a position from which prey can be surprised.
+Secretion — A substance released by a gland or other cells.
+
+QUICK UNDERSTANDING CHECK
+1. What is camouflage? Answer: Colour, shape or pattern that makes an organism harder to notice.
+2. What pattern combines a dark back and a pale underside? Answer: Countershading.
+3. Why may a pale underside help a fish from below? Answer: It can blend with light from the water surface.
+4. Which body parts help a mantis hold prey? Answer: Its spiny grasping front legs.
+5. Which defence can work after a predator has made contact with a toad? Answer: A distasteful secretion from skin glands.
+
+PRACTICE CONNECTION
+Describe who is looking, what background they see and what happens next. Use those observations to distinguish concealment, warning and defence after contact.`
+  },
+  {
+    id: 'biology-social-and-reproductive-behaviour',
+    title: 'Behavioural Adaptations: Social Life, Dormancy and Courtship',
+    body: `1. HOW A TERMITE COLONY DIVIDES ITS WORK
+A behavioural adaptation is an action or pattern of activity that helps an organism survive or reproduce. In social insects such as termites, individuals live and work together in a colony. A colony is a group that shares a nest and carries out tasks together. A caste is a group within the colony whose members usually perform particular jobs. Sharing the work this way is called division of labour.
+
+Compare the three main kinds of work in a termite colony.
+
+Workers gather food, feed other termites, care for the young and build or repair tunnels and nests. Soldiers defend the colony. Many soldiers have large jaws and depend on workers for food. Reproductives produce offspring. An established colony usually has a queen that lays eggs and a king that mates with her. Winged reproductives can leave to start new colonies and shed their wings after dispersing.
+
+Example (i)
+Which caste repairs a broken section of a termite tunnel?
+Solution
+The workers. Building and repairing the nest or tunnels is part of their work.
+
+Example (ii)
+A termite colony still has a queen and soldiers, but loses many workers. Predict two effects that follow from the workers’ jobs.
+Solution
+Food collection and feeding can fall, affecting dependent soldiers and young. Repairs can also slow, leaving damaged tunnels exposed. The queen can still lay eggs for a time, but raising new termites depends on the work of the colony.
+
+2. BASKING AND DEFENDING SPACE
+Basking means spending time in a warm place, often in sunlight, to gain heat. A cool lizard may move onto a sunny rock. As it warms, its muscles can work more effectively. When it is hot enough, it can leave the sun. This is a behavioural adaptation. The action changes how much heat the animal receives from its surroundings.
+
+A territory is an area that an animal or group defends against others. Territorial behaviour includes actions such as chasing intruders or displaying at the boundary. A lizard may defend access to a sunny perch, food or mates. A territory can bring benefits, and defending it takes time and energy. An animal can use an area regularly without defending it.
+
+Example (iii)
+Why might an agama lizard sit in direct sunlight early in the day?
+Solution
+Basking raises its body temperature when it is cool, helping it become more active.
+
+Example (iv)
+Lizard A returns to the same sunny wall each morning. Lizard B uses a patch of rocks and drives away other lizards that approach. Which provides stronger evidence of territorial behaviour?
+Solution
+B provides stronger evidence because it defends access by chasing intruders. A shows repeated use and possibly basking, which can occur without territorial defence.
+
+3. HIBERNATION AND AESTIVATION
+Dormancy is a period of reduced activity. In many dormant animals the body also uses energy more slowly. Hibernation is a seasonal form of dormancy that helps some animals get through cold periods when food may be scarce. In many hibernators, breathing and heart rate slow and body temperature falls. These changes conserve stored energy.
+
+Aestivation is dormancy during hot or dry conditions. A land snail may withdraw into its shell and form a temporary seal across the opening. The seal helps limit water loss and the snail becomes much less active. It can emerge when conditions are moist again.
+
+Match each kind of dormancy to the conditions it helps an animal survive.
+
+Example (v)
+A land snail stays withdrawn behind a seal during a long dry spell. What is this response called?
+Solution
+Aestivation. Reduced activity and the seal help the snail survive dry conditions and conserve water.
+
+Example (vi)
+A lizard hides at noon and returns in the evening. Nearby snails remain sealed in their shells for weeks. Which case provides stronger evidence of aestivation, and why?
+Solution
+The snails show the stronger evidence. They enter a prolonged period of reduced activity linked to dry conditions. The lizard changes its daily activity to avoid midday heat and resumes it the same day.
+
+4. HOW DISPLAY HELPS ANIMALS SECURE MATES
+Courtship is behaviour that helps individuals recognise, attract or assess a potential mate. In the common red-headed agama, a dominant breeding male often develops a conspicuous orange or reddish head, whereas females are generally duller. The exact colours vary. A male can make the colour more visible by raising his body or moving his head. Such displays can be directed toward females in courtship or toward other males in interactions over territory.
+
+In some birds, a male spreads showy feathers in front of a potential mate. A peacock’s long patterned train is a physical feature. Spreading and shaking it are actions. The pattern and the actions together make a display easy to see.
+
+Example (vii)
+In a peacock display, which part is structural and which part is behavioural?
+Solution
+The long patterned feathers are structural. Spreading or shaking the train is behavioural.
+
+Example (viii)
+An agama raises its body and shows its bright head. What observation would help decide whether the display concerns courtship or defence of territory?
+Solution
+Observe who receives the display and what follows. Repeated display toward a female in a mating context supports courtship. Challenging and chasing a male away from a defended site supports territorial behaviour.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two colonies have fertile queens. Colony A loses many soldiers and experiences frequent attacks. Colony B keeps its soldiers but loses many workers and its tunnels begin to collapse. Use the division of labour to explain both outcomes.
+Solution
+Colony A loses much of its defence at entrances and tunnels. Colony B loses much of its building and repair capacity. Egg production alone cannot make up for either task in the short term.
+
+Example (x)
+An animal enters a long inactive period as cold weather arrives. On the same day in a warm habitat, a lizard moves from sun to shade. How do the responses differ in purpose and duration?
+Solution
+The first fits hibernation. It reduces energy use through a cold period. Moving to shade is a short behavioural response that reduces heat gain and can be reversed when the surroundings cool.
+
+DEFINITION OF TERMS
+Colony — A group of social organisms living and working together.
+Caste — A group in a social insect colony with characteristic jobs.
+Division of labour — Sharing different jobs among different members of a group.
+Reproductive — A member of a social insect colony whose role includes producing offspring.
+Basking — Spending time in a warm place to gain heat.
+Territory — An area an animal or group actively defends.
+Dormancy — A period of reduced activity, often with slower energy use.
+Hibernation — Seasonal dormancy that helps some animals survive a cold period.
+Aestivation — Dormancy that helps an animal survive hot or dry conditions.
+Courtship — Behaviour that helps an animal recognise, attract or assess a mate.
+
+QUICK UNDERSTANDING CHECK
+1. Who lays most eggs in a typical established termite colony? Answer: The queen.
+2. Which caste mainly defends a termite colony? Answer: Soldiers.
+3. What makes an area a territory? Answer: An animal or group actively defends it.
+4. What is dormancy during hot or dry conditions called? Answer: Aestivation.
+5. How does a peacock make its patterned feathers easier for a mate to see? Answer: It spreads its train in a courtship display.
+
+PRACTICE CONNECTION
+Use the animal’s action, the conditions and what happens afterwards to explain the behaviour. For colony questions, connect each caste directly to its job.`
+  },
+  {
+    id: 'biology-temperature-and-water-conservation',
+    title: 'Adaptations for Body Temperature and Water Conservation',
+    body: `1. HOW BODY TEMPERATURE IS REGULATED
+Temperature regulation means keeping body temperature within a range in which the body can work well. An endotherm, such as a bird or mammal, relies largely on heat produced inside the body. An ectotherm, such as a lizard, relies mainly on heat from its surroundings. A lizard can move between sun and shade to change its heat gain. A bird can keep more of its own body heat by fluffing its feathers in cold air.
+
+Temperature depends on the balance of heat gained, heat made inside the body and heat lost. It can change even when the animal is still making heat. A wet bird or a bird in strong wind may lose heat faster. The covering, behaviour and conditions all matter.
+
+Example (i)
+A lizard warms up on a sunlit rock. What is its main source of heat in this situation?
+Solution
+Its surroundings. It gains heat from sunlight and can receive heat from the warm rock.
+
+Example (ii)
+A bird moves out of cold wind and fluffs its feathers. Explain the benefit of each action.
+Solution
+Moving into shelter reduces exposure to moving cold air. Fluffed feathers hold more still air near the skin. Both actions can slow heat loss from the bird.
+
+2. HOW SKIN, FEATHERS AND HAIR CHANGE HEAT LOSS
+Insulation is anything that slows the transfer of heat. Fur and down feathers can trap still air next to the body. Still air conducts heat poorly, so a thicker trapped layer can help a warm animal retain heat. Wet or flattened fur may trap less air. This helps explain why a soaked mammal can cool faster in cold weather.
+
+Skin can also help an animal release heat. When more warm blood flows through vessels near the skin surface, heat can pass out more easily if the surroundings are cooler. In a sweating mammal, such as a human, evaporation of sweat removes heat. Evaporation is the change from liquid to vapour. Sweat provides cooling when it evaporates from the skin.
+
+Compare trapped air with cooling by evaporation.
+
+Example (iii)
+Why does fluffy fur often insulate better than flattened fur?
+Solution
+Fluffy fur can hold a deeper layer of still air near the skin. That layer slows heat transfer out of the body.
+
+Example (iv)
+A person sweats in hot weather, but on a very humid day the skin stays wet for longer. Why can cooling be less effective?
+Solution
+Humid air already contains a lot of water vapour. Sweat evaporates more slowly, so less heat is carried away each minute. How much sweat is visible gives limited evidence of how much cooling has occurred.
+
+3. HOW PLANTS REDUCE WATER LOSS
+Water conservation means reducing the amount of water an organism loses. In plants, transpiration is the loss of water vapour from above-ground parts, mainly through tiny openings called stomata. A typical broad leaf exposes a large surface. In many cacti, the leaves are modified into small spines, and the green stem makes sugars by photosynthesis. Replacing large leaves with spines reduces the area of broad leaf surfaces from which water could escape. The spines can also deter animals from feeding on the plant.
+
+See where the cactus makes food, stores water and limits water loss.
+
+A waxy outer layer called the cuticle slows water loss through the plant surface. A thick, fleshy cactus stem can store water. Storing water gives the plant a supply between rains. A waxy covering and a smaller area of exposed leaf tissue help the supply last.
+
+Example (v)
+Which part of many cacti carries out most photosynthesis?
+Solution
+The green stem. It contains chlorophyll and makes sugars while the leaves are reduced to spines.
+
+Example (vi)
+Plant A stores a lot of water but has wide leaves. Plant B stores water and has reduced leaves and a thick cuticle. Which features help B keep its stored water longer during a dry spell?
+Solution
+The reduced leaves provide less leaf surface for water loss. The thick cuticle slows loss through the surface. Storing water supplies both plants, while these extra features slow the rate at which B loses it.
+
+4. HOW LAND ANIMALS LIMIT WATER LOSS
+The outer layer of a mammal’s skin forms a barrier to water loss. Its surface has layers of cells rich in a tough protein called keratin. Fatty substances between the outer skin cells also limit the movement of water through that barrier. Some mammals have visibly scaly coverings. A pangolin has hard keratin scales that chiefly serve as armour. The scales cover much of the body, while an outer skin barrier limits water escaping through the skin. In reptiles such as lizards, dry scaly skin is a familiar comparison for a protective covering that helps reduce surface water loss.
+
+Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. Avoiding the hottest part of the day can reduce an animal’s need to cool by evaporation. Each adaptation acts on a different route by which water could be lost.
+
+Example (vii)
+How does concentrated urine help a mammal conserve water?
+Solution
+The animal can remove dissolved wastes in a smaller volume of urine. Less water leaves the body by that route.
+
+Example (viii)
+An animal in a shelter stays cool, and its kidneys make a small volume of concentrated urine. Which water-loss route does each response affect?
+Solution
+Staying cool may reduce the need to lose water through evaporative cooling. Producing concentrated urine reduces the water lost with dissolved wastes.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A dry, fluffed bird and a wet bird are equally warm when first exposed to cool air. Which is likely to cool faster, and what would you need to keep the same for a fair comparison?
+Solution
+The wet bird is likely to cool faster because its feathers can trap less still air. Evaporation of water can also remove heat. Use birds of similar size and compare them at the same air temperature, wind speed and starting body temperature.
+
+Example (x)
+A cactus has narrow spines and a waxy stem. A desert mammal stays in a cool burrow by day and produces concentrated urine. Explain one structural, one behavioural and one functional adaptation from these examples.
+Solution
+The waxy layer is structural and slows water loss through the cactus surface. Staying in a cool burrow is behavioural and can reduce the need for evaporative cooling. Making concentrated urine is functional and reduces water lost with dissolved wastes.
+
+DEFINITION OF TERMS
+Temperature regulation — Keeping body temperature within a range in which the body can work well.
+Endotherm — An animal that relies largely on body-generated heat.
+Ectotherm — An animal that relies mainly on heat from its surroundings.
+Insulation — A feature or material that slows heat transfer.
+Evaporation — The change of liquid into vapour.
+Water conservation — Reducing how much water an organism loses.
+Transpiration — Loss of water vapour from a plant, chiefly through the stomata.
+Stomata — Tiny openings in a plant surface through which gases and water vapour can pass.
+Cuticle — A waxy outer layer that slows water loss from plant surfaces.
+Keratin — A tough protein found in the outer skin, hair and some coverings such as pangolin scales.
+
+QUICK UNDERSTANDING CHECK
+1. How does trapped air in fur help a mammal in cold conditions? Answer: It slows heat loss from the body.
+2. When does sweat cool the skin? Answer: When it evaporates.
+3. What is loss of water vapour from a plant called? Answer: Transpiration.
+4. How does a waxy cuticle help a cactus? Answer: It slows water loss through the surface.
+5. How does concentrated urine help a desert mammal? Answer: It allows dissolved wastes to leave in a smaller volume of water.
+
+PRACTICE CONNECTION
+Identify the problem first. For temperature, trace heat gain or heat loss. For water conservation, name the route through which water could escape and explain how the adaptation reduces that loss.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -1668,6 +2074,102 @@ Check the features that identify the class before using traits such as wings, fi
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-adaptation-and-feeding': [
+      figure('Compare a body part, a body process and an action.',
+        'Three examples of adaptation: webbed toes increase the area that pushes water, concentrated urine limits water loss, and seeking shade reduces heat gain.',
+        218, `
+        <g fill="#e6f3f7" stroke="#8cb7c4"><rect x="18" y="9" width="424" height="60" rx="10"/><rect x="18" y="79" width="424" height="60" rx="10"/><rect x="18" y="149" width="424" height="60" rx="10"/></g>
+        <g font-weight="700"><text x="33" y="33">Structure · webbed toes</text><text x="33" y="103">Process · concentrated urine</text><text x="33" y="173">Action · moving into shade</text></g>
+        <text x="33" y="55">A larger foot surface pushes more water.</text><text x="33" y="125">Less water leaves the body with wastes.</text><text x="33" y="195">Less heat is gained from direct sunlight.</text>`,
+        'A feature, a process and an action can solve different problems for the same animal.'),
+      figure('Compare chewing jaws with a nectar-feeding tube.',
+        'Schematic comparison of an insect with opposing chewing mandibles and a butterfly with a feeding tube shown coiled and uncoiled into a flower.',
+        222, `
+        <text x="28" y="28" font-weight="700">Chewing</text><text x="250" y="28" font-weight="700">Siphoning</text>
+        <path d="M228 15v184" stroke="#abbfc7" stroke-dasharray="4 4"/>
+        <path d="M39 69Q100 36 162 69L148 107H54Z" fill="#d9ecd0" stroke="#52774b" stroke-width="2"/>
+        <path d="M61 94Q42 130 91 149L82 128L99 115L84 103L93 96Z M142 94Q160 130 111 149L120 128L103 115L118 103L109 96Z" fill="#7c9f65" stroke="#365644" stroke-width="2"/>
+        <path d="M68 124h13m-5-4 5 4-5 4 M137 124h-13m5-4-5 4 5 4" stroke="#17364e" fill="none" stroke-width="2"/>
+        <text x="33" y="181">Jaws close on food</text><text x="33" y="202">from opposite sides.</text>
+        <ellipse cx="281" cy="75" rx="28" ry="23" fill="#eadcf2" stroke="#78628d" stroke-width="2"/>
+        <circle cx="294" cy="70" r="5" fill="#564363"/>
+        <path d="M299 89Q307 113 327 107C346 98 332 80 319 89Q309 98 324 100" fill="none" stroke="#795094" stroke-width="3" stroke-dasharray="4 3"/>
+        <path d="M299 89Q316 131 376 130L385 154" fill="none" stroke="#795094" stroke-width="3"/>
+        <path d="M355 141Q365 176 388 174Q412 174 428 141M389 174V200" fill="#f8d4a9" stroke="#9c6549" stroke-width="2"/>
+        <text x="337" y="85">Coiled</text><text x="249" y="156">Uncoiled</text><text x="250" y="202">Tube reaches nectar.</text>`,
+        'Grasshopper jaws break solid food into pieces. The dashed line shows the butterfly’s proboscis at rest. It uncoils to draw liquid from a flower.')
+    ],
+    'biology-colouration-and-defence': [
+      figure('Compare background matching with a conspicuous warning signal.',
+        'Two schematic insects. A brown insect is similar in colour to the leaf litter around it, while a dark insect with vivid yellow bands is easy to see on a green leaf.',
+        183, `
+        <rect x="14" y="13" width="207" height="126" rx="10" fill="#c8a582"/><rect x="240" y="13" width="207" height="126" rx="10" fill="#bcdcae"/>
+        <path d="M29 105Q81 34 111 67Q98 109 29 105Z M101 104Q117 47 183 55Q171 106 101 104Z M146 120Q169 68 206 84Q197 129 146 120Z" fill="#bf9772" stroke="#a97e60" stroke-width="2"/>
+        <ellipse cx="119" cy="80" rx="18" ry="29" fill="#bb9069" stroke="#a77c58" stroke-width="2"/>
+        <path d="M105 71l-13-12m12 24-15-1m18 13-12 11m36-35 13-12m-12 24 15-1m-18 13 12 11" stroke="#a77c58" stroke-width="2"/>
+        <path d="M263 109Q291 30 424 53Q374 121 263 109Z" fill="#87ba75" stroke="#639758" stroke-width="2"/>
+        <ellipse cx="336" cy="81" rx="22" ry="33" fill="#262f34"/>
+        <path d="M319 68h34m-38 14h42m-37 14h32" stroke="#f6d04a" stroke-width="7"/>
+        <path d="M321 66l-15-12m9 26-17-1m23 18-13 13m43-44 15-12m-9 26 17-1m-23 18 13 13" stroke="#262f34" stroke-width="2"/>
+        <text x="23" y="164">Blends with background</text><text x="259" y="164">Stands out in view</text>`,
+        'Camouflage makes an animal harder to notice. A visible pattern acts as a warning when it signals a defence.'),
+      figure('Trace the background seen by an observer above and below the fish.',
+        'A fish with a dark back and pale belly swims between a bright surface and a dark bottom. A viewer above looks toward the dark bottom. A viewer below looks toward the bright surface.',
+        268, `
+        <rect x="19" y="47" width="423" height="179" rx="13" fill="#d2eaf4"/>
+        <path d="M19 61Q55 49 91 61T163 61T235 61T307 61T379 61T442 61" fill="none" stroke="#6eaecb" stroke-width="5"/>
+        <path d="M19 210Q90 199 162 212T307 208T442 210v16H19Z" fill="#536b78"/>
+        <path d="M149 127Q203 83 284 121L318 105L313 127Z" fill="#355469"/>
+        <path d="M149 127H313L318 150L284 133Q208 166 149 127Z" fill="#f2f5e3" stroke="#5d8795" stroke-width="1.6"/>
+        <circle cx="169" cy="122" r="4" fill="#172f42"/>
+        <path d="M75 78v113m-6-8 6 8 6-8 M389 192V77m-6 8 6-8 6 8" fill="none" stroke="#285775" stroke-width="2.5"/>
+        <text x="27" y="30">From above ↓</text><text x="263" y="30">Bright surface</text>
+        <text x="124" y="252">Dark bottom</text><text x="314" y="252">From below ↑</text>`,
+        'A dark back can blend with darker water or the bottom. A pale belly can blend with light at the surface.')
+    ],
+    'biology-social-and-reproductive-behaviour': [
+      figure('Compare the three main kinds of work in a termite colony.',
+        'In a termite colony workers carry food and repair tunnels, soldiers defend the nest, and the queen and king contribute to reproduction.',
+        188, `
+        <g fill="#f6ead8" stroke="#bd9a6c">
+          <rect x="12" y="14" width="139" height="155" rx="9"/><rect x="160" y="14" width="139" height="155" rx="9"/><rect x="308" y="14" width="139" height="155" rx="9"/>
+        </g>
+        <g text-anchor="middle" font-weight="700"><text x="81" y="43">Workers</text><text x="229" y="43">Soldiers</text><text x="377" y="43">Reproductives</text></g>
+        <g stroke="#9d774b" fill="none" stroke-width="2.8"><path d="M51 91v-21h61v21M65 70v21m32-21v21"/><path d="M215 88V67l13-7 14 7v21l-14 10Z"/><ellipse cx="369" cy="79" rx="7" ry="11"/><ellipse cx="387" cy="78" rx="7" ry="11"/></g>
+        <g text-anchor="middle"><text x="81" y="122">Gather food</text><text x="81" y="144">and repair nests</text><text x="229" y="122">Defend entrances</text><text x="229" y="144">and tunnels</text><text x="377" y="122">Produce young</text><text x="377" y="144">in the colony</text></g>`,
+        'A termite colony relies on several castes. Raising young requires food, safe shelter and reproduction.'),
+      figure('Match each kind of dormancy to the conditions it helps an animal survive.',
+        'Cold weather and scarce food are associated with hibernation, which saves energy. Hot or dry conditions are associated with aestivation, which can save water and energy.',
+        168, `
+        <rect x="14" y="15" width="204" height="134" rx="10" fill="#e1edf7" stroke="#9db9d1"/><rect x="241" y="15" width="204" height="134" rx="10" fill="#f9eacf" stroke="#cfad6d"/>
+        <g text-anchor="middle"><text x="116" y="43">Cold period</text><text x="343" y="43">Hot or dry period</text>
+        <text x="116" y="80" font-weight="700">Hibernation</text><text x="343" y="80" font-weight="700">Aestivation</text>
+        <text x="116" y="116">Reduces energy use</text><text x="343" y="116">Can save water</text><text x="343" y="137">and energy</text></g>`,
+        'Use the conditions, the length of inactivity and any body changes to interpret an animal’s dormancy.')
+    ],
+    'biology-temperature-and-water-conservation': [
+      figure('Compare trapped air with cooling by evaporation.',
+        'On the left, feathers trap still air near the skin and slow heat loss. On the right, sweat evaporates and takes heat away from the skin.',
+        213, `
+        <text x="21" y="25" font-weight="700">Trapped air keeps heat in</text><text x="245" y="25" font-weight="700">Evaporation cools skin</text>
+        <path d="M232 14v182" stroke="#a8b9c3" stroke-dasharray="4 4"/>
+        <rect x="20" y="132" width="187" height="37" rx="6" fill="#f2bcad"/><rect x="250" y="132" width="188" height="37" rx="6" fill="#f2bcad"/>
+        <path d="M28 126Q39 77 54 63Q43 101 59 125 M69 126Q80 77 95 63Q84 101 100 125 M110 126Q121 77 136 63Q125 101 141 125 M151 126Q162 77 177 63Q166 101 182 125" fill="#dbecf6" stroke="#5c8aa4" stroke-width="2"/>
+        <path d="M292 121q-9-12 0-24q9 12 0 24m52 0q-9-12 0-24q9 12 0 24m52 0q-9-12 0-24q9 12 0 24" fill="#609cba"/>
+        <path d="M292 90V55m-5 7 5-7 5 7 M344 90V55m-5 7 5-7 5 7 M396 90V55m-5 7 5-7 5 7" fill="none" stroke="#326784" stroke-width="2"/>
+        <text x="29" y="155">Skin</text><text x="259" y="155">Skin</text>
+        <text x="30" y="195">Air between feathers</text><text x="262" y="195">Sweat → water vapour</text>`,
+        'Still air slows heat loss. Sweat carries heat away as it changes from liquid to vapour.'),
+      figure('See where the cactus makes food, stores water and limits water loss.',
+        'A cactus has narrow spines in place of broad leaves, a waxy cuticle on its surface, and a thick green stem for photosynthesis and water storage.',
+        203, `
+        <path d="M54 170V111H38Q18 111 18 92V61Q18 48 29 48Q41 48 41 61V84H54V38Q54 19 72 19Q91 19 91 38V91H105V72Q105 59 117 59Q129 59 129 72V99Q129 116 111 116H91V170Z" fill="#a9d292" stroke="#38765c" stroke-width="3"/>
+        <path d="M65 36v121m14-120v119m-44-87-12 9m35-3-11 5m43-19 11-5m-43 77-12-4m45 14 12 3m11-63 13-4" stroke="#597b4e" fill="none" stroke-width="2"/>
+        <path d="M102 52l47-17h39 M91 119l59-44h38 M75 141h113" stroke="#345b67" fill="none" stroke-width="1.8"/>
+        <g font-weight="700"><text x="195" y="35">Spines</text><text x="195" y="78">Waxy cuticle</text><text x="195" y="143">Thick green stem</text></g>
+        <text x="195" y="55">Replace broad leaves</text><text x="195" y="99">Slows surface water loss</text><text x="195" y="164">Makes sugars and stores water</text>`,
+        'The cactus stem takes on photosynthesis and stores water. A waxy surface and reduced leaf area help limit water loss.')
+    ],
     'biology-fish': [
       figure('Trace the positions of the fins and the lateral line.',
         'Side view of a tilapia showing the dorsal fin along its back, the caudal fin at the tail, the anal fin beneath the rear, paired fins on the near side and the lateral line on its flank.',
