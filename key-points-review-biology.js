@@ -2054,6 +2054,415 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Identify the problem first. For temperature, trace heat gain or heat loss. For water conservation, name the route through which water could escape and explain how the adaptation reduces that loss.`
+  },
+  {
+    id: 'biology-flowering-plant-root-structure',
+    title: 'Inside a Flowering Plant Root',
+    body: `1. HOW TO READ A ROOT CROSS-SECTION
+A root anchors a plant and absorbs water and dissolved minerals from the soil. To see its internal structure, imagine cutting across the root like slicing a carrot into round discs. The cut surface is a transverse section, also called a cross-section. A longitudinal section is cut along the length. A cross-section is useful for seeing which tissues are near the outside and which are near the centre.
+
+Start at the edge of a young root. The outer cell layer is the epidermis. In the absorption zone, some epidermal cells grow long, thin extensions called root hairs. Each root hair is part of one cell. Many hairs give the root a larger surface in contact with moist soil. The growing tip is protected by a root cap. A section through the tip need not show the hairs because they develop farther back.
+
+Example (i)
+A diagram shows a circular slice cut across a root. What type of section is it?
+Solution
+A transverse section. The cut crosses the root’s length and shows the positions of the outer and inner tissues.
+
+Example (ii)
+One section shows hairs, and another section from the same young root has an outer layer but no hairs. Give a likely reason for the difference.
+Solution
+The cuts may be from different positions. Root hairs are extensions of cells in the absorption zone. A very young region near the tip can have an outer layer before hairs have developed.
+
+2. THE PATH FROM SOIL TO THE WATER-CARRYING TISSUE
+Inside the epidermis is the cortex, a broad region of mainly thin-walled living cells. Water passes across it, and some cortex cells may store food. The innermost layer of the cortex is the endodermis. It forms a ring around the central tissues. A waterproof strip in the walls of endodermal cells blocks the route between those cells. Water and dissolved minerals have to cross a cell membrane before entering the central transport region.
+
+Follow the route from the root hair to the xylem.
+
+Just inside the endodermis is the pericycle, a layer from which side roots can grow. The transport tissues farther in are xylem and phloem. Xylem carries water and dissolved minerals from the roots towards the shoot. Phloem carries sugars and other dissolved organic substances to places that use or store them.
+
+Example (iii)
+Which layer lies at the inner edge of the cortex?
+Solution
+The endodermis. In a cross-section it marks the inner boundary of the cortex around the central transport tissues.
+
+Example (iv)
+A dissolved substance moves through the walls of cortex cells but cannot cross the cell membranes. Where is its direct route toward the centre first blocked?
+Solution
+At the endodermis. The waterproof strip interrupts the path along cell walls. Passing through the layer requires crossing a membrane.
+
+3. DISTINGUISHING A TYPICAL DICOT ROOT FROM A MONOCOT ROOT
+Monocots and dicots are groups of flowering plants. A cotyledon is a seed leaf. Monocots have one, and dicots in the usual school comparison have two. In a cross-section through a typical young dicot root, such as a bean root, the xylem forms a star or cross near the centre. Phloem lies between the arms. There is usually little or no central pith. Pith is ground tissue in the centre of some plant organs.
+
+In a typical young monocot root, such as maize, separate groups of xylem and phloem alternate around a central pith. You can therefore use the position of the xylem and the presence of a pith together for identification.
+
+Compare the centre of a bean root with the centre of a maize root.
+
+Example (v)
+Where is the phloem in a typical young bean root?
+Solution
+It lies in small groups between the arms of the star-shaped xylem.
+
+Example (vi)
+Two sections both show a broad cortex. One has a solid-looking xylem star and the other has alternating xylem and phloem around a central pith. Which evidence distinguishes them?
+Solution
+The transport pattern distinguishes them. The xylem star fits a typical young dicot root. The alternating groups around a pith fit a typical monocot root. A broad cortex can occur in both.
+
+4. HOW ROOT TISSUES HELP WITH TRANSPORT AND SUPPORT
+Parenchyma is a common plant tissue made of living cells with relatively thin walls. Much of a young root’s cortex is parenchyma. It can store materials, and water can move through this region toward the centre. In xylem, the water-conducting cells have strong walls reinforced by lignin, a material that makes walls stiff. Those walls help keep the water passages open while also strengthening the root.
+
+Fibres are long supporting cells with thick walls. Xylem fibres or other thick-walled supporting cells occur in the vascular region of many plants, especially as organs mature. Their exact positions vary with the species and age of the root. In a typical young root, use the central transport pattern and endodermis to identify the organ. The presence of thick walls alone gives insufficient evidence because stems and leaves also contain strengthening tissue.
+
+Example (vii)
+How do strong xylem walls help a root do more than one job?
+Solution
+They help the xylem passages keep their shape while water moves through them, and they strengthen the surrounding organ.
+
+Example (viii)
+One tissue has thin-walled cells with stored starch. Another has thick, lignified tubes carrying water. Suggest a likely region for each.
+Solution
+The first fits parenchyma in the cortex, where living cells may store starch. The second fits xylem in the central vascular region, where the reinforced walls support the tubes.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An unknown section has fine hairs on the outside, a cortex and a central pith. Around the pith, xylem and phloem alternate. Identify the organ and the group that best fits, giving separate evidence for each decision.
+Solution
+It is a root. Root hairs and a broad cortex around central transport tissues support that identification. It fits a monocot root because the xylem and phloem alternate around a clear central pith.
+
+Example (x)
+A root loses many root hairs but its xylem tubes remain open. Why can less water still reach the shoot?
+Solution
+The damaged root has less absorbing surface in contact with the soil. Less water can enter the root and reach the xylem. Open xylem can only carry the water that reaches it.
+
+DEFINITION OF TERMS
+Transverse section — A section cut across an organ.
+Longitudinal section — A section cut along the length of an organ.
+Epidermis and root hair — The epidermis is the outer cell layer. A root hair is an extension of one of its cells.
+Cortex — The region between the outer layers and the central transport tissues of a young root.
+Endodermis — The innermost layer of the root cortex, which controls entry to the central region.
+Pericycle — A layer just inside the endodermis from which side roots can grow.
+Xylem — Tissue that carries water and dissolved minerals, chiefly from roots towards the shoot.
+Phloem — Tissue that carries sugars and other dissolved organic substances.
+Pith — Ground tissue at the centre of certain plant organs.
+Parenchyma — Common living plant tissue with relatively thin cell walls.
+Lignin — Material that stiffens and strengthens certain plant cell walls.
+
+QUICK UNDERSTANDING CHECK
+1. How does a root hair help absorption? Answer: It increases the surface in contact with moist soil.
+2. Which layer forms the inner boundary of the root cortex? Answer: The endodermis.
+3. From which layer can side roots develop? Answer: The pericycle.
+4. Which tissue often forms a central star in a young dicot root? Answer: Xylem.
+5. In a typical maize root, what lies inside the ring of xylem and phloem groups? Answer: A central pith.
+
+PRACTICE CONNECTION
+In a root diagram, work from the outside to the centre. Name the organ using its outer and inner arrangement, then use the xylem and phloem pattern to tell the plant groups apart.`
+  },
+  {
+    id: 'biology-flowering-plant-stem-structure',
+    title: 'Inside a Flowering Plant Stem',
+    body: `1. WHAT A STEM DOES AND HOW ITS TISSUES ARE ARRANGED
+A stem is the shoot organ that supports leaves, buds and flowers and links them to the roots. A node is a point where a leaf or bud is attached. The length between two nodes is an internode. The stem holds leaves where they can receive light, and it provides paths for water, dissolved minerals and sugars.
+
+A cross-section of a young stem shows an outer epidermis. A waxy layer called the cuticle often covers it and slows water loss. Inside is ground tissue, which fills much of the space and can store materials or provide support. A vascular bundle is a strand containing xylem and phloem. In a stem slice, you can see each bundle in cross-section. Along the stem, those bundles provide continuous transport routes.
+
+Example (i)
+You find a point where a leaf attaches to a stem. What is the point called?
+Solution
+A node. The length between it and the next node is an internode.
+
+Example (ii)
+A cross-section shows many small bundles. Why can a small bundle in the slice still carry water a long distance?
+Solution
+The slice shows only the cut end of the bundle. Along the stem, its xylem runs as a continuous route through which water can move.
+
+2. A RING OF BUNDLES OR SCATTERED BUNDLES
+In a typical young dicot stem, such as sunflower, the vascular bundles form a ring. The ground tissue inside the ring is the pith. Between the ring and the epidermis lies the cortex. In each bundle, xylem is on the side closer to the centre. Phloem is on the side closer to the outer surface.
+
+A typical monocot stem, such as maize, has bundles scattered through its ground tissue. They are often more crowded near the outside. The ground tissue is usually less clearly divided into cortex and pith. Within a bundle, xylem is still usually on the inner side and phloem on the outer side. First judge the whole arrangement, then use the layout within one bundle to label its parts.
+
+Compare the ring in sunflower with the scattered bundles in maize.
+
+Example (iii)
+A stem cross-section shows vascular bundles in a ring around a clear pith. Which school group does it most likely belong to?
+Solution
+It fits a typical dicot stem, such as sunflower. The ring of bundles separates a central pith from the outer cortex.
+
+Example (iv)
+On a rotated diagram a bundle’s xylem is drawn to the left of its phloem. Is that enough to conclude that the labels are reversed?
+Solution
+Find the centre of the whole stem first. If the xylem is nearer that centre and phloem nearer the surface, the labels fit. Left and right depend on how the diagram is turned.
+
+3. TRANSPORT AND THICKENING
+In many dicot stems, a thin layer of dividing cells called vascular cambium lies between xylem and phloem. It can produce additional xylem towards the inside and additional phloem towards the outside. An increase in width of the stem from such growth is called secondary growth. In woody stems, accumulated secondary xylem forms wood.
+
+Most monocot stems, including maize, lack this kind of vascular cambium in their bundles. A young stem can still grow in length. When asked to predict typical woody thickening, look for cambium capable of adding layers of transport tissue.
+
+Example (v)
+Which tissue can form new xylem and phloem as a typical woody dicot stem thickens?
+Solution
+The vascular cambium. Its dividing cells add xylem inward and phloem outward.
+
+Example (vi)
+A stem grows taller through the season, but its bundles have no vascular cambium. Can both observations be true?
+Solution
+Yes. Regions of growth elsewhere in the shoot can add length. Vascular cambium usually adds transport tissue that increases width. Length and width can increase through different regions of growth.
+
+4. FLEXIBLE SUPPORT AND FIRM SUPPORT
+Collenchyma is support tissue made of living cells whose walls are unevenly thickened, often at their corners. It supports young parts while allowing them to bend. In many young dicot stems it is found just below the epidermis, sometimes concentrated in ridges or corners. This position helps support parts that still grow and flex.
+
+Sclerenchyma provides firmer support. Many of its mature cells are dead and have thick walls strengthened by lignin. Its fibres are long, narrow cells. In some stems, fibres form caps near the phloem or a sheath around vascular bundles. Xylem fibres lie in xylem tissue. Phloem fibres lie in or beside the phloem region. Both help strengthen the organ. Their names describe their position, and their main job is support.
+
+Compare the positions and wall thickness of two supporting tissues.
+
+Example (vii)
+Which support tissue in a young dicot stem lets the stem bend while it is still growing?
+Solution
+Collenchyma. Its living cells have unevenly thick walls that support the stem while allowing flexibility.
+
+Example (viii)
+A student finds long, thick-walled cells beside phloem and concludes the cells must carry sugar. How would you check the conclusion?
+Solution
+Check the shape and walls of the cells. Long, very thick-walled cells in that position may be phloem fibres. They strengthen the area. The conducting cells of phloem do most of the sugar transport.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Section A has bundles scattered through ground tissue. Section B has bundles in a ring with cambium between the conducting tissues. Which is more likely to gain width by adding layers of xylem, and what other tissue would be added?
+Solution
+B fits a typical dicot stem with vascular cambium. It can add xylem inward and phloem outward. A fits a typical monocot stem, whose bundles generally lack that cambium.
+
+Example (x)
+An unknown section has a central pith. What would help you tell whether it is a typical young dicot stem or a young monocot root?
+Solution
+In the stem, look for a ring of distinct bundles, with xylem on the inner side of each bundle and phloem on its outer side. In the root, look for alternating separate xylem and phloem groups around the pith, with an endodermis marking the inner edge of the cortex. Pith alone fits both.
+
+DEFINITION OF TERMS
+Node and internode — A node is a point of leaf or bud attachment. An internode lies between two nodes.
+Ground tissue — Tissue that fills much of a plant organ and can store materials or provide support.
+Vascular bundle — A strand of transport tissue containing xylem and phloem.
+Pith — The central ground tissue in organs such as a typical dicot stem.
+Vascular cambium — Dividing tissue that can add xylem inward and phloem outward.
+Secondary growth — In this lesson, growth in width as new tissues are added to a stem.
+Collenchyma — Living support tissue with unevenly thickened walls that allows flexibility.
+Sclerenchyma — Firm supporting tissue with thick walls that are usually strengthened by lignin.
+Fibre — A long, narrow cell with thick walls that provides support.
+Lignin — A substance that stiffens some plant cell walls.
+
+QUICK UNDERSTANDING CHECK
+1. What is a stretch of stem between two nodes called? Answer: An internode.
+2. How are bundles arranged in a typical young sunflower stem? Answer: In a ring.
+3. Where is xylem in a typical dicot stem bundle? Answer: Toward the centre of the stem.
+4. Which tissue adds new xylem and phloem as many dicot stems thicken? Answer: Vascular cambium.
+5. Which flexible support tissue is found just below the epidermis in many young dicot stems? Answer: Collenchyma.
+
+PRACTICE CONNECTION
+Find the centre before labelling a stem diagram. Use the whole bundle arrangement for identification, then explain transport, support or thickening using the details within and around a bundle.`
+  },
+  {
+    id: 'biology-flowering-plant-leaf-structure',
+    title: 'Inside a Flowering Plant Leaf',
+    body: `1. THE LAYERS OF A LEAF
+A leaf is a shoot organ that usually provides a surface for photosynthesis. In photosynthesis, the plant uses light energy to make sugars from carbon dioxide and water. A broad, thin leaf exposes a large area to light and leaves only a short distance for gases to travel inside it. A transverse section across a leaf shows the layers from the upper surface to the lower surface.
+
+The epidermis is the outer cell layer on each side. The waxy cuticle over it slows water loss. The epidermis and cuticle of a typical green leaf are sufficiently transparent for light to reach the cells beneath. The tissue between the two epidermal layers is called mesophyll.
+
+Read the layers of a typical broad leaf from its upper surface to its lower surface.
+
+Example (i)
+What name is given to the tissue between the upper and lower epidermis?
+Solution
+Mesophyll. In a typical broad dicot leaf it includes the palisade and spongy layers.
+
+Example (ii)
+A leaf has a transparent outer covering. Explain how transparency and wax can serve different needs at the same time.
+Solution
+Transparency lets light pass through to the photosynthetic cells. The waxy cuticle slows water loss from the leaf’s surface. The same covering can help meet both needs.
+
+2. TWO KINDS OF MESOPHYLL
+In a typical broad dicot leaf, the palisade mesophyll is just under the upper epidermis. Its long, closely packed cells contain many chloroplasts. Chloroplasts are structures that contain the green pigment chlorophyll and carry out photosynthesis. The position of the palisade layer near the top helps it receive light.
+
+The spongy mesophyll is usually beneath it. Its irregular cells leave many air spaces between them. These spaces connect with openings in the epidermis, giving gases routes between the leaf surface and mesophyll cells. Spongy mesophyll cells also have chloroplasts and can make sugars. A tightly packed layer near the upper surface and an air-filled region underneath solve different problems.
+
+Example (iii)
+Which layer in a typical broad dicot leaf contains closely packed cells just below the upper epidermis?
+Solution
+The palisade mesophyll. Its cells contain many chloroplasts and are positioned to receive light.
+
+Example (iv)
+A diagram shows the spongy layer with nearly all its air spaces replaced by tightly packed cells. Predict one effect on the movement of carbon dioxide.
+Solution
+There would be less connected air space. Carbon dioxide entering through a leaf pore would have fewer easy routes to reach photosynthesising cells within the leaf.
+
+3. HOW STOMATA CONTROL EXCHANGE WITH THE AIR
+A stoma is a tiny pore in the epidermis. Stomata is the plural. Two guard cells surround each pore. When the guard cells take up water and become firm, their shape can open the pore. When they lose water and become less firm, the pore narrows. Many land plants with broad leaves have more stomata on the lower surface, where the pores are often less exposed to direct sun and moving air.
+
+Compare an open stoma with a nearly closed stoma.
+
+When stomata are open, carbon dioxide can enter and water vapour can leave. This water loss from the plant’s surfaces is called transpiration. Closing the pores can conserve water on a dry day. It also restricts entry of carbon dioxide needed for photosynthesis. Use both effects to explain what happens when the pore changes size.
+
+Example (v)
+What structures control the size of a stoma?
+Solution
+Its two guard cells. A change in their shape changes the size of the gap between them.
+
+Example (vi)
+A plant closes many stomata on a dry afternoon while there is still strong sunlight. Explain one benefit and one possible cost.
+Solution
+Less water vapour escapes, which helps the plant conserve water. Less carbon dioxide can enter, which can reduce photosynthesis even though light is available.
+
+4. TRANSPORT AND SUPPORT IN LEAF VEINS
+A leaf vein is a strand containing xylem and phloem, often with supporting tissue. The largest central vein in a broad leaf is called the midrib. In a typical broad dicot leaf section, xylem in a vein is nearer the upper surface and phloem nearer the lower surface. Xylem supplies water to the leaf. Phloem carries sugars from a mature leaf to places where they will be used or stored.
+
+Collenchyma can provide flexible support around the midrib or in the leaf stalk of many dicots. Sclerenchyma fibres can strengthen some veins and may occur beside the phloem, in the xylem or around the bundle, depending on the plant. A strong network of veins helps keep the blade spread as well as moving materials through it.
+
+Example (vii)
+In a typical broad dicot leaf, which part of the midrib bundle is nearer the upper surface?
+Solution
+The xylem. It delivers water and dissolved minerals to the leaf.
+
+Example (viii)
+The phloem carrying sugar away from a mature leaf is damaged, but water can still reach the leaf. Why can sugars build up in that leaf?
+Solution
+The xylem route can still supply water for photosynthesis. If phloem export is reduced, sugars made in the leaf may leave more slowly and accumulate.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A section has been turned upside down. The long, closely packed mesophyll cells now appear at the bottom of the drawing. Work out which edge is the actual upper surface and explain what clue could confirm it.
+Solution
+In a typical broad dicot leaf the surface nearer the palisade cells is the upper surface. The xylem side of a vein should also face that edge. Both clues depend on the tissue arrangement and can be used even when the drawing is rotated.
+
+Example (x)
+Two similar leaves receive the same light. Leaf A has open stomata, and leaf B has mostly closed stomata. Explain what can happen to water loss and carbon dioxide entry in B.
+Solution
+B can lose less water vapour because many pores are smaller. The smaller pores also slow carbon dioxide entry. If carbon dioxide becomes limiting, the rate of photosynthesis can fall.
+
+DEFINITION OF TERMS
+Leaf blade — The broad, usually flat part of a leaf.
+Cuticle — A waxy protective layer that slows water loss from exposed plant surfaces.
+Mesophyll — The tissue between the upper and lower leaf epidermis.
+Palisade mesophyll — The layer of closely packed photosynthetic cells near the upper surface of a typical broad dicot leaf.
+Spongy mesophyll — The mesophyll layer with irregular cells and connected air spaces.
+Chloroplast — A cell structure containing chlorophyll that carries out photosynthesis.
+Stoma and guard cells — A stoma is a pore in the epidermis. Two guard cells control its opening.
+Transpiration — Loss of water vapour from a plant, mainly through stomata.
+Vein and midrib — A vein is a strand containing transport tissues. The midrib is the main central vein of a broad leaf.
+
+QUICK UNDERSTANDING CHECK
+1. Which outer covering slows surface water loss? Answer: The waxy cuticle.
+2. Which mesophyll layer usually lies just below the upper epidermis? Answer: The palisade mesophyll.
+3. How do the spaces in spongy mesophyll help the leaf? Answer: They give gases routes between stomata and mesophyll cells.
+4. Which cells control the size of a stoma? Answer: Guard cells.
+5. Which tissue supplies water through a leaf vein? Answer: Xylem.
+
+PRACTICE CONNECTION
+In a leaf section, trace three routes. Follow light to palisade cells, gases from a stoma to the air spaces, and water from xylem to the surrounding tissues.`
+  },
+  {
+    id: 'biology-mammalian-internal-organs',
+    title: 'Inside a Mammal: Position and Function of Organs',
+    body: `1. HOW TO FIND ORGANS IN A MAMMAL
+An organ is a body part made of different tissues working together. Organs with related jobs form an organ system. Internal organs lie inside the body. A body cavity is a space within the body that contains organs. This lesson uses the human body to show a common mammalian arrangement. Organ shapes, proportions and some positions vary among mammals.
+
+The thorax is the chest region. It contains the lungs on either side of the heart. The lungs are soft and spongy. The heart is a muscular organ between them. The diaphragm, a broad sheet of muscle, separates the chest cavity from the abdominal cavity. In a front view, the subject’s right side is on the viewer’s left. Always read a diagram’s orientation before naming a side.
+
+Use the diaphragm and the subject’s right and left to orient yourself.
+
+The abdomen is the region below the thorax. It contains organs such as the stomach, liver and most of the intestines. The pelvis is the lower region of the trunk that contains the bladder and, in females, organs such as the uterus.
+
+Example (i)
+Which structure separates the chest cavity from the abdominal cavity?
+Solution
+The diaphragm. It forms the muscular partition below the lungs and above major abdominal organs.
+
+Example (ii)
+A front-view diagram shows an organ at the top left of the page beneath the diaphragm. Which side of the subject is it on, and which large organ would fit this position?
+Solution
+The page’s left is the subject’s right in a front view. A large organ in the upper right abdomen just below the diaphragm fits the liver.
+
+2. THE DIGESTIVE TUBE AND ORGANS BESIDE IT
+The alimentary canal is the continuous tube through which food passes. The oesophagus carries swallowed food down through the chest and through the diaphragm to the stomach. The stomach is a curved muscular sac, mainly in the upper left abdomen in a human. Its exit leads into the small intestine, a long narrow coil. The large intestine is wider and, in humans, frames much of the small intestine before ending at the rectum and anus.
+
+Accessory digestive organs help digestion from outside the food pathway. The liver is a large organ mainly in the upper right abdomen. It makes bile, a liquid that helps break large fat droplets into smaller ones. The small gall bladder beneath the liver stores bile. The elongated pancreas lies behind the stomach and releases digestive juice into the first part of the small intestine. Food travels inside the canal. Bile and pancreatic juice enter it through ducts, which are small tubes.
+
+Example (iii)
+What organ lies behind the stomach and sends digestive juice into the small intestine?
+Solution
+The pancreas. Its juice reaches the intestine through a duct.
+
+Example (iv)
+A student draws a continuous route from the stomach through the liver to the small intestine. How should the path and the liver connection be drawn?
+Solution
+Draw food passing directly from the stomach into the small intestine. Show bile from the liver reaching that intestine by a duct. The diagram should distinguish the route of food from the route of the secretion.
+
+3. THE URINARY SYSTEM AND THE PATH OF URINE
+Excretion is removal of wastes made by the body’s activities. The kidneys are paired, bean-shaped organs high at the back of the abdomen on either side of the backbone. They remove wastes such as urea from the blood and regulate water and salts. The resulting liquid is urine. In a front view, the kidneys lie behind abdominal organs such as the intestines.
+
+Follow urine from a kidney to the outside of the body.
+
+A narrow tube called a ureter runs from each kidney to the urinary bladder. The bladder is a muscular storage sac low in the pelvis. When it empties, urine leaves by one outlet called the urethra. To distinguish the similar names, follow what each tube connects. Ureters connect kidneys to bladder. The urethra leads from the bladder to the outside.
+
+Example (v)
+Which tube carries urine from a kidney to the bladder?
+Solution
+A ureter. There is one from each kidney.
+
+Example (vi)
+A diagram has lost the labels for two tubes entering a sac and a single tube leaving it. Identify the tubes and sac using their connections.
+Solution
+The two tubes are ureters, one from each kidney. They enter the bladder, which stores urine. The single outlet is the urethra.
+
+4. LOCATING THE REPRODUCTIVE ORGANS
+Reproductive organs make sex cells or help bring those cells together and support the development of young. In a female human, the ovaries are two small oval organs in the pelvis, one on either side of the uterus. They release egg cells. An oviduct or uterine tube runs from near each ovary to the uterus. The uterus is a hollow muscular organ where an embryo can develop. Its lower neck, the cervix, opens into the vagina below.
+
+In a male human, the testes are a pair of oval organs in a skin sac called the scrotum below the trunk. They make sperm. Each testis has a coiled tube along it called the epididymis, where sperm mature. The sperm duct, or vas deferens, carries sperm onward from the epididymis. Glands near the bladder and along the path, such as the prostate below the bladder, add fluid. In the male, the urethra carries urine or semen out at different times.
+
+Compare the positions of the organs that make sex cells and the tubes that lead away from them.
+
+Example (vii)
+What paired organs lie to either side of the uterus, and what cells do they release?
+Solution
+The ovaries. They release egg cells.
+
+Example (viii)
+A tube starts at the epididymis and travels up into the pelvis. Is it more likely to be a ureter or a sperm duct? Give a reason from its position.
+Solution
+It fits a sperm duct, which starts at the epididymis. A ureter starts at a kidney and connects it to the bladder.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A front-view diagram shows a large solid organ under the right side of the diaphragm and two smaller bean-shaped organs behind the intestines. Identify them and give one function for each type.
+Solution
+The large organ is the liver, which makes bile. The paired organs are the kidneys, which remove wastes and regulate water and salts to form urine. Shape, number and position provide separate clues.
+
+Example (x)
+A diagram shows the urinary bladder and uterus close together. A student labels a tube from a kidney as an oviduct. Which connections should settle the label?
+Solution
+Trace the tube from the kidney to the bladder. That is a ureter. An oviduct runs from near an ovary to the uterus. Organs can be neighbours without belonging to the same pathway.
+
+DEFINITION OF TERMS
+Thorax and abdomen — The thorax is the chest region. The abdomen lies below it.
+Diaphragm — A sheet of muscle separating the chest cavity from the abdominal cavity.
+Alimentary canal — The continuous tube through which food passes.
+Accessory digestive organ — An organ that helps digestion from outside the food pathway.
+Duct — A tube that carries a liquid or other material from one place to another.
+Excretion — Removal of wastes produced by the body’s activities.
+Ureter and urethra — A ureter carries urine to the bladder from a kidney. The urethra carries urine out from the bladder.
+Ovary and oviduct — An ovary releases egg cells. An oviduct leads from near an ovary to the uterus.
+Uterus — The muscular organ in which an embryo can develop.
+Testis and sperm duct — A testis makes sperm. A sperm duct carries sperm onward from the epididymis.
+Epididymis — A coiled tube along a testis where sperm mature.
+
+QUICK UNDERSTANDING CHECK
+1. Which cavity contains the lungs and heart? Answer: The chest cavity.
+2. Which large organ makes bile? Answer: The liver.
+3. Where are the kidneys in relation to the intestines? Answer: Near the back of the abdomen, behind the intestines.
+4. Which organ temporarily stores urine? Answer: The urinary bladder.
+5. What tube leads from near an ovary to the uterus? Answer: The oviduct.
+
+PRACTICE CONNECTION
+For an unlabelled organ diagram, use the body region, shape and neighbouring structures first. Then follow the connected tubes to check which system the organ belongs to.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -2074,6 +2483,142 @@ Identify the problem first. For temperature, trace heat gain or heat loss. For w
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-flowering-plant-root-structure': [
+      figure('Follow the route from the root hair to the xylem.',
+        'Water moves from the soil through a root hair, across the cortex and endodermis, then through the central region to the xylem.',
+        258, `
+        <rect x="9" y="46" width="119" height="138" rx="6" fill="#eadaaa"/>
+        <rect x="128" y="46" width="40" height="138" fill="#9fbe80"/>
+        <rect x="168" y="46" width="98" height="138" fill="#dcebc7"/>
+        <rect x="266" y="46" width="27" height="138" fill="#eeb983"/>
+        <rect x="293" y="46" width="23" height="138" fill="#e7d8b8"/>
+        <rect x="316" y="46" width="135" height="138" rx="5" fill="#e3eef5"/>
+        <path d="M128 103H87Q56 89 54 111Q56 127 85 116H128Z" fill="#9fbe80" stroke="#4a7045" stroke-width="2"/>
+        <circle cx="375" cy="112" r="30" fill="#81b1d1" stroke="#487b9a" stroke-width="2"/>
+        <path d="M39 111H375m-12-7 12 7-12 7" fill="none" stroke="#214e6c" stroke-width="3"/>
+        <path d="M81 100V33 M147 184V209H110 M214 47V30 M279 184V211H210 M305 184V233H313" fill="none" stroke="#4b5361" stroke-width="1.5"/>
+        <text x="25" y="26">Root hair</text><text x="19" y="160">Soil</text><text x="187" y="25">Cortex</text>
+        <text x="354" y="163">Xylem</text><text x="14" y="214">Epidermis</text><text x="128" y="231">Endodermis</text><text x="317" y="239">Pericycle</text>`,
+        'This strip shows one route across a young root. The endodermis forms the inner boundary of the cortex.'),
+      figure('Compare the centre of a bean root with the centre of a maize root.',
+        'A typical young bean root has a central xylem star with phloem between its arms. A typical maize root has alternating xylem and phloem groups around a central pith.',
+        245, `
+        <g text-anchor="middle" font-weight="700"><text x="116" y="26">Young bean root</text><text x="343" y="26">Young maize root</text></g>
+        <g fill="#dcebc7" stroke="#51704d" stroke-width="3"><circle cx="116" cy="119" r="76"/><circle cx="343" cy="119" r="76"/></g>
+        <g fill="#f6f1de" stroke="#bb8557" stroke-width="3"><circle cx="116" cy="119" r="49"/><circle cx="343" cy="119" r="49"/></g>
+        <path d="M116 77l10 32 32 10-32 10-10 32-10-32-32-10 32-10Z" fill="#6ea7c9" stroke="#326d90" stroke-width="2"/>
+        <g fill="#b26f9e" stroke="#834775" stroke-width="1"><circle cx="96" cy="99" r="6"/><circle cx="136" cy="99" r="6"/><circle cx="96" cy="139" r="6"/><circle cx="136" cy="139" r="6"/>
+        <circle cx="356" cy="87" r="5"/><circle cx="375" cy="106" r="5"/><circle cx="375" cy="132" r="5"/><circle cx="356" cy="151" r="5"/><circle cx="330" cy="151" r="5"/><circle cx="311" cy="132" r="5"/><circle cx="311" cy="106" r="5"/><circle cx="330" cy="87" r="5"/></g>
+        <g fill="#6ea7c9" stroke="#326d90" stroke-width="1.5"><circle cx="343" cy="88" r="7"/><circle cx="365" cy="97" r="7"/><circle cx="374" cy="119" r="7"/><circle cx="365" cy="141" r="7"/><circle cx="343" cy="150" r="7"/><circle cx="321" cy="141" r="7"/><circle cx="312" cy="119" r="7"/><circle cx="321" cy="97" r="7"/></g>
+        <circle cx="343" cy="119" r="17" fill="#fff4cf" stroke="#b99558"/><text x="327" y="125" font-size="14">Pith</text>
+        <rect x="19" y="218" width="15" height="15" fill="#6ea7c9"/><text x="43" y="231">Xylem</text><rect x="122" y="218" width="15" height="15" fill="#b26f9e"/><text x="146" y="231">Phloem</text>
+        <path d="M236 226h18" stroke="#bb8557" stroke-width="3"/><text x="262" y="231">Endodermis</text>`,
+        'The green region is cortex. Compare the central xylem star with the ring of separate transport groups around pith.')
+    ],
+    'biology-flowering-plant-stem-structure': [
+      figure('Compare the ring in sunflower with the scattered bundles in maize.',
+        'Vascular bundles form a ring in a young sunflower stem and are scattered through a maize stem. An enlarged sunflower bundle has phloem outside, cambium between, and xylem inside.',
+        320, `
+        <g text-anchor="middle" font-weight="700"><text x="116" y="25">Sunflower stem</text><text x="343" y="25">Maize stem</text></g>
+        <g fill="#e5efd1" stroke="#4d754b" stroke-width="3"><circle cx="116" cy="115" r="76"/><circle cx="343" cy="115" r="76"/></g>
+        <circle cx="116" cy="115" r="39" fill="#faf1d2"/><text x="99" y="121">Pith</text>
+        <g fill="#ba84a0" stroke="#7e536b" stroke-width="1.5">
+          <ellipse cx="116" cy="60" rx="10" ry="7"/><ellipse cx="155" cy="76" rx="10" ry="7" transform="rotate(45 155 76)"/><ellipse cx="171" cy="115" rx="7" ry="10"/><ellipse cx="155" cy="154" rx="10" ry="7" transform="rotate(-45 155 154)"/><ellipse cx="116" cy="170" rx="10" ry="7"/><ellipse cx="77" cy="154" rx="10" ry="7" transform="rotate(45 77 154)"/><ellipse cx="61" cy="115" rx="7" ry="10"/><ellipse cx="77" cy="76" rx="10" ry="7" transform="rotate(-45 77 76)"/>
+          <circle cx="308" cy="63" r="6"/><circle cx="330" cy="53" r="6"/><circle cx="357" cy="61" r="6"/><circle cx="379" cy="69" r="6"/><circle cx="398" cy="87" r="6"/><circle cx="401" cy="116" r="6"/><circle cx="398" cy="140" r="6"/><circle cx="379" cy="162" r="6"/><circle cx="349" cy="173" r="6"/><circle cx="322" cy="170" r="6"/><circle cx="303" cy="155" r="6"/><circle cx="287" cy="137" r="6"/><circle cx="282" cy="107" r="6"/><circle cx="290" cy="85" r="6"/><circle cx="327" cy="95" r="7"/><circle cx="365" cy="106" r="8"/><circle cx="337" cy="133" r="8"/><circle cx="365" cy="144" r="7"/>
+        </g>
+        <text x="29" y="223" font-weight="700">One sunflower bundle enlarged</text>
+        <path d="M116 179v25" fill="none" stroke="#5f5368" stroke-width="2" stroke-dasharray="4 3"/>
+        <rect x="29" y="243" width="121" height="35" fill="#e7bbd0"/><rect x="150" y="243" width="134" height="35" fill="#f5d78d"/><rect x="284" y="243" width="133" height="35" fill="#b2d6ea"/>
+        <g text-anchor="middle"><text x="89" y="266">Phloem</text><text x="217" y="266">Cambium</text><text x="349" y="266">Xylem</text><text x="89" y="304">Toward edge</text><text x="349" y="304">Toward centre</text></g>`,
+        'Look at the whole stem first, then identify the inner and outer sides of a bundle. The enlarged bundle is rotated to show its layers side by side.'),
+      figure('Compare the positions and wall thickness of two supporting tissues.',
+        'Collenchyma often sits just beneath the epidermis, with cell walls thickened at the corners. Sclerenchyma fibres can form a thick-walled cap outside the phloem.',
+        214, `
+        <rect x="21" y="27" width="136" height="28" fill="#b3c790" stroke="#56824d"/>
+        <rect x="21" y="55" width="136" height="45" fill="#f5e0aa" stroke="#a68358"/>
+        <path d="M66 55v45m45-45v45 M21 63h8V55 M59 55h14v8H59 M104 55h14v8h-14 M149 55v8h8 M59 100v-8h14v8 M104 100v-8h14v8" stroke="#a68358" fill="#a68358" stroke-width="2"/>
+        <path d="M55 143Q89 104 122 143L117 158H61Z" fill="#ba8a73" stroke="#815d4d" stroke-width="4"/>
+        <g fill="#f0c9df" stroke="#a66f94" stroke-width="2"><path d="M61 158h56l-7 21H68Z"/></g><path d="M68 179h42l-21 22Z" fill="#acd1e8" stroke="#5683a3" stroke-width="2"/>
+        <path d="M157 41h21 M157 77h21 M122 141h56 M116 167h62 M108 191h70" fill="none" stroke="#42576a" stroke-width="1.5"/>
+        <text x="188" y="46">Epidermis</text><text x="188" y="73">Collenchyma</text><text x="188" y="95">Walls thicker at corners</text><text x="188" y="145">Sclerenchyma fibre cap</text><text x="188" y="172">Phloem</text><text x="188" y="198">Xylem</text>`,
+        'Collenchyma often supports a growing stem near the surface. Some stems have stiff fibre caps associated with their vascular bundles.')
+    ],
+    'biology-flowering-plant-leaf-structure': [
+      figure('Read the layers of a typical broad leaf from its upper surface to its lower surface.',
+        'A cuticle covers the upper epidermis. Closely packed palisade cells lie below it, then spongy cells and air spaces. A leaf vein shows xylem above phloem. A stoma opens in the lower epidermis.',
+        278, `
+        <path d="M17 31H282" stroke="#aa7c50" stroke-width="6"/>
+        <g fill="#d1e3af" stroke="#779766"><rect x="17" y="35" width="265" height="23"/>
+        <path d="M17 38v19m40-22v23m42-23v23m42-23v23m42-23v23m42-23v23m42-23v23"/>
+        <rect x="17" y="222" width="116" height="25"/><rect x="159" y="222" width="123" height="25"/></g>
+        <path d="M17 248h113m31 0h121" stroke="#aa7c50" stroke-width="4"/>
+        <g fill="#87b970" stroke="#517c47" stroke-width="2">
+          <rect x="22" y="64" width="26" height="70" rx="11"/><rect x="55" y="62" width="26" height="69" rx="11"/><rect x="87" y="64" width="26" height="70" rx="11"/><rect x="119" y="63" width="26" height="72" rx="11"/><rect x="151" y="64" width="26" height="70" rx="11"/><rect x="183" y="64" width="26" height="70" rx="11"/><rect x="215" y="64" width="26" height="70" rx="11"/><rect x="247" y="64" width="26" height="70" rx="11"/>
+        </g>
+        <g fill="#a5c88c" stroke="#668d5b" stroke-width="2"><ellipse cx="40" cy="159" rx="18" ry="10" transform="rotate(-25 40 159)"/><ellipse cx="92" cy="150" rx="15" ry="9"/><ellipse cx="127" cy="182" rx="20" ry="10" transform="rotate(20 127 182)"/><ellipse cx="68" cy="199" rx="18" ry="10"/><ellipse cx="26" cy="194" rx="10" ry="10"/><ellipse cx="174" cy="209" rx="14" ry="7"/><ellipse cx="252" cy="199" rx="18" ry="10"/></g>
+        <path d="M191 167a36 25 0 0 1 72 0Z" fill="#9dc9e2" stroke="#5488a5" stroke-width="2"/><path d="M191 167h72a36 25 0 0 1-72 0Z" fill="#ddb6d0" stroke="#a8769a" stroke-width="2"/>
+        <path d="M130 225q14 10 1 19m32-19q-14 10-1 19" fill="none" stroke="#548a4f" stroke-width="5"/>
+        <path d="M283 31h14m-14 16h14m-14 47h14m-22 66h22m-22 19h22m-45 21h45m-14 33h14 M147 239v23h150" fill="none" stroke="#42576a" stroke-width="1.5"/>
+        <g font-size="15"><text x="305" y="35">Waxy cuticle</text><text x="305" y="54">Upper epidermis</text><text x="305" y="99">Palisade layer</text><text x="305" y="164">Xylem in vein</text><text x="305" y="183">Phloem in vein</text><text x="305" y="205">Spongy layer</text><text x="305" y="238">Lower epidermis</text><text x="305" y="267">Stoma</text></g>`,
+        'Light enters from above. Air spaces in the spongy layer connect to the stoma. The vein supplies water and carries away sugars.'),
+      figure('Compare an open stoma with a nearly closed stoma.',
+        'Two guard cells surround each stoma. Their inner edges are farther apart when the pore is open and nearly touch when the pore closes.',
+        185, `
+        <g fill="#e4edd8" stroke="#9eb395"><rect x="18" y="17" width="203" height="144" rx="12"/><rect x="238" y="17" width="203" height="144" rx="12"/></g>
+        <g text-anchor="middle" font-weight="700"><text x="120" y="43">Open pore</text><text x="341" y="43">Nearly closed pore</text></g>
+        <g fill="#8db879" stroke="#48754a" stroke-width="3">
+          <path d="M112 60C67 61 67 117 112 122C94 101 94 84 112 60Z M127 60C172 61 172 117 127 122C145 101 145 84 127 60Z"/>
+          <path d="M338 60C303 68 304 112 338 122C334 102 334 80 338 60Z M343 60C378 68 377 112 343 122C346 102 346 80 343 60Z"/>
+        </g>
+        <path d="M120 91v47m221-47v47" stroke="#436179" stroke-width="1.7"/><g text-anchor="middle"><text x="120" y="155">Wide gap</text><text x="341" y="155">Narrow gap</text></g>`,
+        'The green shapes are guard cells. The opening between them is the stoma.')
+    ],
+    'biology-mammalian-internal-organs': [
+      figure('Use the diaphragm and the subject’s right and left to orient yourself.',
+        'Front view of a human trunk. The lungs and heart lie above the diaphragm. The liver is chiefly on the subject’s right and the stomach chiefly on the left. The wider large intestine frames coils of small intestine.',
+        309, `
+        <g text-anchor="middle" font-weight="700"><text x="123" y="24">Subject’s right</text><text x="340" y="24">Subject’s left</text></g>
+        <path d="M185 43Q165 46 147 69L161 155Q163 193 150 256Q174 286 230 288Q286 286 310 256Q297 193 299 155L313 69Q295 46 275 43Z" fill="#f7efdf" stroke="#ab9178" stroke-width="2"/>
+        <path d="M220 68Q202 52 185 83Q166 108 179 129Q197 139 214 121Z M240 68Q258 52 275 83Q292 108 280 128Q260 135 245 120Z" fill="#eab5bb" stroke="#9d5967" stroke-width="2"/>
+        <path d="M229 88Q219 75 211 96Q207 111 241 131Q260 103 248 91Q239 83 229 88Z" fill="#c77482" stroke="#934859" stroke-width="2"/>
+        <path d="M162 146Q226 125 298 147" fill="none" stroke="#735b88" stroke-width="4"/>
+        <path d="M171 151Q204 139 246 147Q228 172 176 178Z" fill="#a87259" stroke="#79533d" stroke-width="2"/>
+        <path d="M255 148Q249 165 234 166Q225 178 248 184Q279 187 284 168Q286 150 269 150Z" fill="#f3bf88" stroke="#9f6a4e" stroke-width="2"/>
+        <path d="M183 240V200Q183 189 197 189H267Q281 189 281 202V238Q280 255 252 253Q232 254 232 276" fill="none" stroke="#ad705a" stroke-width="12"/>
+        <path d="M198 207C246 196 268 216 240 219S194 215 201 229S270 224 262 239S215 237 202 246" fill="none" stroke="#d39376" stroke-width="6" stroke-linecap="round"/>
+        <path d="M177 93H84 M211 110H94 M172 163H87 M279 141H321 M282 166H321 M280 204H321 M258 235H321" fill="none" stroke="#475e6e" stroke-width="1.5"/>
+        <text x="25" y="99">Lung</text><text x="25" y="116">Heart</text><text x="25" y="169">Liver</text>
+        <text x="327" y="145">Diaphragm</text><text x="327" y="172">Stomach</text><text x="327" y="209">Large intestine</text><text x="327" y="242">Small intestine</text>`,
+        'This front view shows selected organs. The subject’s right is on the viewer’s left. The more deeply placed kidneys are shown in a separate figure.'),
+      figure('Follow urine from a kidney to the outside of the body.',
+        'Two bean-shaped kidneys sit at the back of the abdomen. A ureter descends from each to the bladder. One urethra leads from the bladder to the outside.',
+        254, `
+        <path d="M229 18v153" stroke="#cbbd9f" stroke-width="17" stroke-dasharray="8 3"/>
+        <path d="M151 49C116 36 97 77 121 105Q141 125 162 101Q142 88 163 72Q167 55 151 49Z M309 49C344 36 363 77 339 105Q319 125 298 101Q318 88 297 72Q293 55 309 49Z" fill="#b97770" stroke="#864c4d" stroke-width="2"/>
+        <path d="M151 88Q171 94 178 142Q180 167 209 185 M309 88Q289 94 282 142Q280 167 251 185" fill="none" stroke="#796488" stroke-width="4"/>
+        <path d="M196 183Q230 169 264 183Q269 219 231 221Q194 219 196 183Z" fill="#efdca9" stroke="#967445" stroke-width="2"/>
+        <path d="M231 221v27" stroke="#796488" stroke-width="4"/>
+        <path d="M111 70H84 M178 140H90 M259 191h58 M233 232h84" stroke="#475e6e" stroke-width="1.5"/>
+        <text x="19" y="75">Kidney</text><text x="19" y="145">Ureter</text><text x="325" y="195">Bladder</text><text x="325" y="237">Urethra</text>`,
+        'Each kidney has a ureter. The two ureters lead to one bladder. A separate outlet, the urethra, carries urine out.'),
+      figure('Compare the positions of the organs that make sex cells and the tubes that lead away from them.',
+        'A female diagram shows oval ovaries beside the uterus and oviducts curving from the uterus toward the ovaries. A male diagram shows one of the paired testes, its epididymis and a sperm duct passing up towards the pelvis.',
+        235, `
+        <path d="M230 17v205" stroke="#a9b9bf" stroke-dasharray="4 4"/>
+        <g font-weight="700"><text x="20" y="27">Female · front view</text><text x="250" y="27">Male · one testis shown</text></g>
+        <path d="M79 94Q110 84 142 94Q143 135 121 151V180H101v-29Q79 136 79 94Z" fill="#eac2c1" stroke="#a3646b" stroke-width="2.5"/>
+        <path d="M83 96Q66 64 43 83 M139 96Q156 64 180 83" fill="none" stroke="#a3646b" stroke-width="5"/>
+        <g fill="#d69aa7" stroke="#995666" stroke-width="2"><ellipse cx="39" cy="99" rx="15" ry="9"/><ellipse cx="183" cy="99" rx="15" ry="9"/></g>
+        <path d="M56 75L48 51H21 M40 109v24H19 M123 131l9 18h20" fill="none" stroke="#475e6e" stroke-width="1.5"/>
+        <text x="21" y="48">Oviduct</text><text x="19" y="153">Ovary</text><text x="153" y="155">Uterus</text>
+        <path d="M321 64Q339 45 368 63Q374 91 348 101Q325 97 321 64Z" fill="#f5ead2" stroke="#a38d72" stroke-width="2" stroke-dasharray="4 4"/>
+        <ellipse cx="333" cy="176" rx="24" ry="31" fill="#ecc7b0" stroke="#a87560" stroke-width="2.5"/>
+        <path d="M341 148Q366 145 364 171Q364 198 353 201 M353 201Q380 196 378 164V101Q378 75 363 82" fill="none" stroke="#956181" stroke-width="4"/>
+        <path d="M320 177h-30 M378 117h8" fill="none" stroke="#475e6e" stroke-width="1.5"/>
+        <g font-size="15"><text x="252" y="182">Testis</text><text x="389" y="105">Sperm</text><text x="389" y="124">duct</text><text x="337" y="225">Epididymis</text><text x="258" y="59">Bladder</text></g>
+        <path d="M346 211l16-18 M318 57l13 6" fill="none" stroke="#475e6e" stroke-width="1.5"/>`,
+        'The oviduct begins near the ovary. The sperm duct continues from the epididymis into the pelvis. The dashed bladder is a landmark beside the sperm duct.')
+    ],
     'biology-adaptation-and-feeding': [
       figure('Compare a body part, a body process and an action.',
         'Three examples of adaptation: webbed toes increase the area that pushes water, concentrated urine limits water loss, and seeking shade reduces heat gain.',
