@@ -3270,6 +3270,411 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For a digestion question, track the location, enzyme, substrate and product. Then follow that product into blood or lymph and explain how a cell might use it.`
+  },
+  {
+    id: 'biology-need-for-transport-and-membranes',
+    title: 'Why Organisms Need Transport: Diffusion, Osmosis and Active Transport',
+    body: `1. WHY SIZE CHANGES THE TRANSPORT PROBLEM
+Transport is the movement of materials from where they enter or are made to where they are needed, stored or removed. A small single cell can exchange substances across its surface. Inside a much larger organism, many cells lie far from the outside. The surface area-to-volume ratio compares the amount of surface available for exchange with the amount of material that needs to be supplied.
+
+Imagine a cube one centimetre wide. Its six faces give 6 cm² of surface, and its volume is 1 cm³. A cube twice as wide has 24 cm² of surface and 8 cm³ of volume. Its surface per cubic centimetre falls from 6 cm² to 3 cm². At the same time, a substance travelling from the surface to the middle has farther to go. Large organisms solve this problem with exchange surfaces and internal transport systems.
+
+Compare the surface available for each unit of volume.
+
+Example (i)
+Which has the greater surface area-to-volume ratio, the 1 cm cube or the 2 cm cube?
+Solution
+The 1 cm cube. It has 6 cm² of surface per cm³ of volume. The 2 cm cube has 24 ÷ 8 = 3 cm² per cm³.
+
+Example (ii)
+An animal has a thin, broad body. How can this shape help it exchange substances without a specialised circulatory system?
+Solution
+A thin body keeps many cells close to the surface. Its broad shape can provide a large exchange area for its volume. Together these features shorten the distance oxygen must diffuse to reach cells.
+
+2. DIFFUSION AND ITS ROLE AT EXCHANGE SURFACES
+Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration. A concentration gradient is the difference in concentration across a distance. Particles move randomly in both directions, but more move away from the more concentrated region until the difference decreases.
+
+In a lung, oxygen can diffuse from air in the air sacs into the blood. Carbon dioxide can diffuse out of the blood. A thin barrier shortens the journey. Flowing blood helps sustain a gradient by carrying oxygen away and bringing more carbon dioxide to the exchange surface. Inside many cells, dissolved materials may also move through the water-based cytoplasm.
+
+Example (iii)
+Oxygen is more concentrated in the air in an air sac than in the nearby incoming blood. Which way does it move overall?
+Solution
+Oxygen diffuses from the air sac into the blood, down its concentration gradient.
+
+Example (iv)
+Two surfaces have equal area. One has a thicker barrier, and blood flow near the other is very slow. Explain how each change can reduce exchange.
+Solution
+A thicker barrier increases diffusion distance. Very slow blood flow can allow oxygen to build up in the blood near the surface, reducing the gradient. Distance and the size of the gradient both affect the rate.
+
+3. OSMOSIS, TURGIDITY AND PLASMOLYSIS
+Osmosis is the net movement of water through a partially permeable membrane from a region of higher water potential to one of lower water potential. A partially permeable membrane lets water through more readily than some dissolved substances. A higher water potential means water has a greater tendency to leave that region. In a simple comparison at the same pressure, a dilute solution has higher water potential than a more concentrated one. Pure water has the highest water potential in that comparison.
+
+Cell sap is the watery solution inside a plant cell’s vacuole. If water enters, the vacuole swells and the cell contents press against the wall. The firm state is turgidity. In a very concentrated solution outside the cell, water leaves. If enough water is lost, the membrane and cell contents pull away from the wall. This is plasmolysis. The wall keeps its general outline.
+
+Compare a turgid plant cell and a plasmolysed plant cell.
+
+Example (v)
+What movement makes a plant cell turgid in dilute surroundings?
+Solution
+Net entry of water by osmosis. The swelling contents press against the cell wall, making the cell firm.
+
+Example (vi)
+A plant cell in concentrated salt solution becomes soft. Its membrane has started to pull away from the wall. Name the change and explain the direction of water movement.
+Solution
+The cell is plasmolysing. Water moves out through the partially permeable membrane towards the external solution of lower water potential. The cell contents shrink away from the wall.
+
+4. ACTIVE TRANSPORT AND LONG-DISTANCE DELIVERY
+Active transport uses energy to move substances across a membrane, often against a concentration gradient. Membrane proteins help move the particles. Root cells can take up mineral ions when the ion concentration is lower outside than inside. Water can then enter by osmosis if the water potential inside becomes lower.
+
+Membranes handle local movement. A transport system carries materials farther. In animals, blood or another body fluid carries materials such as dissolved food, wastes and hormones. In plants, xylem carries water and minerals, and phloem distributes sugars made in the leaves.
+
+Example (vii)
+A root cell takes up nitrate even though nitrate is more concentrated inside the cell. Which process fits?
+Solution
+Active transport fits uptake against the concentration gradient. It requires energy.
+
+Example (viii)
+Mineral ions build up in root cells and water enters afterwards. Explain the two movements separately.
+Solution
+Active transport can bring ions in against their concentration gradient. This can lower the water potential inside the cells. Water can then enter through the membranes by osmosis.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A cube of tissue is divided into eight equal smaller cubes. The amount of tissue stays the same. Explain two reasons a dye can now reach the centre of each piece more readily.
+Solution
+The cuts expose new surfaces while keeping the original total volume. Each smaller piece also has a shorter distance from the surface to the centre. Both changes help diffusion supply the interior.
+
+Example (x)
+A wilted leaf is put in water and becomes firmer. Later an identical leaf is placed in strong sugar solution and loses firmness. Explain both changes.
+Solution
+Water enters cells in the first leaf by osmosis and raises turgor pressure. The strong solution has lower water potential than the cell contents, so water leaves cells in the second leaf and turgor falls.
+
+DEFINITION OF TERMS
+Transport — Movement of materials from one part of an organism to another.
+Surface area-to-volume ratio — The amount of surface area available per unit of volume.
+Diffusion — Net movement of particles down a concentration gradient.
+Concentration gradient — A difference in concentration across a distance.
+Osmosis — Net movement of water through a partially permeable membrane from higher to lower water potential.
+Water potential — A measure of water’s tendency to move out of a region.
+Cell sap — The watery solution inside a plant cell’s vacuole.
+Turgidity — Firmness of a plant cell when its contents press against the wall.
+Plasmolysis — Pulling away of the membrane and cell contents from the wall after water loss.
+Active transport — Energy-requiring movement across a membrane, often against a concentration gradient.
+
+QUICK UNDERSTANDING CHECK
+1. What happens to the surface area-to-volume ratio as similar shapes increase in size? Answer: It decreases.
+2. Which process moves oxygen from an air sac into the blood? Answer: Diffusion.
+3. What moves through the membrane in osmosis? Answer: Water.
+4. What is the firm state of a well-watered plant cell called? Answer: Turgidity.
+5. Which process can accumulate mineral ions against a concentration gradient? Answer: Active transport.
+
+PRACTICE CONNECTION
+Identify what moves, the direction it moves and whether the movement needs a membrane or an energy supply. For large organisms, distinguish movement across a surface from delivery around the body.`
+  },
+  {
+    id: 'biology-plant-transport',
+    title: 'Plant Transport: Xylem, Transpiration and Phloem',
+    body: `1. WATER AND MINERALS FROM SOIL TO LEAVES
+A vascular system is a network of tissues that carry materials through a plant. Roots, stems and leaves contain xylem and phloem. Root hairs give roots a large surface for taking up water and mineral ions. Water enters down a water-potential gradient by osmosis. Some mineral ions are taken up by active transport.
+
+Water and dissolved minerals reach the xylem in the root and move through xylem in the stem and leaf veins. Xylem vessels are long passages formed from cells with reinforced walls. An open passage allows water to flow, and the stiff walls help prevent collapse under tension. At the leaves, some water is used and much can be lost as vapour.
+
+Follow water from the soil to the surrounding air.
+
+Example (i)
+Which tissue carries water and mineral ions from the roots to the leaves?
+Solution
+Xylem. Continuous conducting passages connect root, stem and leaf veins.
+
+Example (ii)
+A cut stem stands in coloured water and coloured lines later appear in a leaf. What evidence would help identify the tissue?
+Solution
+Look for dye in the xylem positions within the stem and leaf bundles. The dye travels with water, so a continuous stained path from the base to the veins supports the identification.
+
+2. TRANSPIRATION PULL AND ROOT PRESSURE
+Transpiration is the loss of water vapour from parts of a plant above the ground, mainly through leaf stomata. Water evaporates from moist internal leaf surfaces. The loss draws more water out of the leaf xylem. This creates tension, a pulling effect, in the water column. Cohesion is attraction between water molecules. It helps transmit the pull down the xylem column so more water moves upward. Adhesion, attraction between water and the xylem wall, also helps hold the water against the walls.
+
+Root pressure is a push that can develop when mineral ions accumulate in root xylem and water follows by osmosis. It can help move water when transpiration is low. Small droplets at the edges of leaves in humid conditions can be due to guttation, the release of liquid water pushed out by root pressure. Transpiration pull is normally the main driver when leaves are losing water actively.
+
+Example (iii)
+Where does the pull that draws xylem water upward begin during active transpiration?
+Solution
+In the leaves. Evaporation there draws water from leaf xylem and creates tension through the connected water column.
+
+Example (iv)
+After a humid night, droplets appear at the tips of leaves while little water vapour was being lost. What process can explain the droplets?
+Solution
+Root pressure can push liquid water out through openings near leaf edges or tips. This is guttation. It differs from evaporation through stomata because the water leaves as liquid.
+
+3. USING A POTOMETER TO COMPARE CONDITIONS
+A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. If the tube width is fixed, bubble distance per unit time can compare uptake rates. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
+
+Read bubble travel in the potometer tube.
+
+Moving air can remove humid air around a leaf and usually increases water loss if the stomata are open. High humidity reduces the difference in water vapour concentration between the leaf and the air. Light often favours opening of stomata. Warmth can increase evaporation, although strong drying can make stomata close. Change one condition at a time and check that the apparatus is sealed.
+
+Example (v)
+What does a potometer directly measure?
+Solution
+Water uptake by the shoot. It is used to estimate the rate of water loss by transpiration.
+
+Example (vi)
+A bubble moves 12 mm in 4 minutes in still air and 20 mm in 4 minutes with a fan. Compare the rates and give one control.
+Solution
+The rates are 12 ÷ 4 = 3 mm per minute and 20 ÷ 4 = 5 mm per minute. The bubble moves faster with the fan. Keep the same shoot and tube width, and keep light and temperature as similar as possible.
+
+4. PHLOEM MOVES SUGAR FROM SOURCE TO SINK
+Translocation is movement of sugars and other dissolved organic substances in phloem. The main transported sugar in many plants is sucrose. A source supplies sugar to the phloem, for example a mature leaf making more sugar than it needs. A sink uses or stores sugar, for example a growing shoot, a developing fruit or a storage root.
+
+When sugar is loaded into phloem near a source, water can enter from nearby xylem by osmosis and raise the pressure. The solution flows towards a region of lower pressure, where sugar is removed. Different phloem strands can carry sap in different directions because sources and sinks can be above or below one another.
+
+Example (vii)
+Why is a developing fruit described as a sink?
+Solution
+It receives sugar transported in the phloem. It can use the sugar for growth or store some of it.
+
+Example (viii)
+A plant starts growing again using sugar stored in an underground organ. How can that organ’s role change?
+Solution
+It can change from a sink that received sugar for storage to a source supplying sugar to new growth. The role depends on whether it is supplying or receiving sugar at the time.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A ring of bark containing phloem is removed from a woody stem while the inner xylem remains intact. Predict where sugar may accumulate and what can still reach the leaves at first.
+Solution
+Sugar travelling from leaves towards roots can accumulate just above the cut because the phloem route is interrupted. Water can still reach the leaves at first through the intact xylem.
+
+Example (x)
+A shoot in dry moving air takes up water quickly, then uptake slows as its stomata close. Explain the two observations.
+Solution
+Moving dry air favours evaporation when stomata are open, so uptake increases to replace the water lost. When stomata close, less vapour escapes. Transpiration pull falls and water uptake can slow.
+
+DEFINITION OF TERMS
+Vascular system — The plant network of tissues that carries materials.
+Xylem — Tissue that carries water and dissolved minerals.
+Transpiration — Loss of water vapour from the above-ground surfaces of a plant.
+Cohesion and adhesion — Cohesion is attraction between water molecules. Adhesion is attraction between water and another surface.
+Root pressure — A push caused by water entering the root xylem after mineral ions accumulate there.
+Guttation — Release of liquid water from leaf margins or tips under root pressure.
+Potometer — An instrument that measures water uptake by a shoot.
+Phloem — Tissue that carries sugars and other dissolved organic substances.
+Translocation — Movement of sugars and other dissolved organic substances through phloem.
+Source and sink — A source supplies sugar to phloem. A sink uses or stores the sugar.
+
+QUICK UNDERSTANDING CHECK
+1. In what form does water leave during transpiration? Answer: Water vapour.
+2. What helps water molecules stay together in a xylem column? Answer: Cohesion.
+3. What can push liquid water from a leaf tip when transpiration is slow? Answer: Root pressure.
+4. If a bubble travels 15 mm in 5 minutes, what is its speed? Answer: 3 mm per minute.
+5. What is the usual main sugar transported in phloem? Answer: Sucrose.
+
+PRACTICE CONNECTION
+Start with the material being carried. For water, follow the xylem route from root to leaf. For sugar, locate the source and sink before deciding the direction of transport.`
+  },
+  {
+    id: 'biology-mammalian-circulation',
+    title: 'Mammalian Circulation: Heart, Vessels and Blood Routes',
+    body: `1. THE HEART AS TWO PUMPS WORKING TOGETHER
+The circulatory system in a mammal consists of the heart, blood and blood vessels. The heart is a muscular pump with four chambers. The two upper chambers, called atria, receive blood. The two lower chambers, called ventricles, pump blood out. A muscular wall called the septum separates the two sides and prevents the blood in them from mixing.
+
+Valves open to let blood move forward and close when it begins to flow backwards. As the ventricles contract, valves between the atria and ventricles close, and blood is pushed out through the valves at the bases of the arteries. The left ventricle has the thickest muscular wall. It produces the pressure needed to drive blood through the body. The right ventricle pumps through the shorter circuit to the lungs.
+
+Example (i)
+Which chambers receive blood entering the heart?
+Solution
+The atria. They pass blood to the ventricles, which pump it out.
+
+Example (ii)
+Predict what happens if a valve between an atrium and ventricle fails to close during ventricular contraction.
+Solution
+Some blood can flow back into the atrium. That reduces the amount pushed forward with each contraction.
+
+2. PULMONARY AND SYSTEMIC CIRCULATION
+Pulmonary circulation carries blood between the heart and lungs. Oxygen-poor blood from the body returns through large veins called the venae cavae to the right atrium. It passes into the right ventricle and is pumped through the pulmonary arteries to the lungs. There it gains oxygen and loses carbon dioxide.
+
+The pulmonary veins return oxygen-rich blood to the left atrium. The left ventricle then pumps it through the aorta to the rest of the body. Systemic circulation is the route between the heart and the rest of the body, apart from the pulmonary circuit. The heart is passed through twice in one complete trip through both circuits. This is double circulation.
+
+Follow both circuits and identify where blood gains oxygen.
+
+Example (iii)
+Which vessels return oxygen-rich blood from the lungs to the heart?
+Solution
+The pulmonary veins. They empty into the left atrium.
+
+Example (iv)
+Start with blood in the right ventricle. Trace it until it leaves the heart for the body.
+Solution
+It goes through the pulmonary arteries to the lungs, then through the pulmonary veins to the left atrium. It enters the left ventricle and leaves through the aorta.
+
+3. ARTERIES, VEINS AND CAPILLARIES
+An artery carries blood away from the heart. The walls of large arteries are thick, muscular and elastic, which helps them withstand and smooth out pressure from heartbeats. A vein carries blood towards the heart. Many veins have relatively thin walls, a wide lumen and valves. A lumen is the space inside a tube. Valves in veins such as those in the limbs prevent backflow when pressure is low.
+
+Capillaries are tiny vessels linking the arterial and venous networks. Their walls have a single layer of lining cells. The thin wall gives a short distance for exchange of gases and dissolved substances between blood and tissues. Name a vessel by the direction of flow or its role in the network. Oxygen content can vary between circuits.
+
+Example (v)
+Why is the pulmonary artery still an artery even though it carries oxygen-poor blood?
+Solution
+It carries blood away from the heart. The direction of flow determines the name.
+
+Example (vi)
+A vessel has very thin walls and forms a fine network among muscle cells. What kind of vessel is it most likely to be, and how does its structure help the muscle?
+Solution
+It fits a capillary. A fine network reaches close to many cells, and the thin wall helps substances such as oxygen and glucose pass towards them.
+
+4. NAMED VESSELS CONNECT SPECIFIC ORGANS
+The aorta carries blood from the left ventricle into the arterial network of the body. Renal means related to the kidney. A renal artery brings blood to a kidney, and a renal vein carries blood away from it towards the vena cava. The kidneys remove some urea and help regulate water and salts, so blood leaving a healthy kidney normally contains less urea than blood entering it.
+
+Hepatic means related to the liver. The hepatic portal vein brings blood from the digestive organs to the liver. After a meal this can carry high concentrations of absorbed glucose and amino acids. It is called a portal vein because it links two capillary networks, in the digestive organs and the liver. The hepatic veins carry blood from the liver to the vena cava. The hepatic artery provides the liver with oxygen-rich blood.
+
+Compare the routes through the gut, liver and kidney.
+
+Example (vii)
+Which vessel takes blood carrying absorbed glucose from the small intestine to the liver?
+Solution
+The hepatic portal vein. This route allows the liver to process or store some of the materials before blood leaves through the hepatic veins.
+
+Example (viii)
+Two samples are taken from vessels entering and leaving a healthy kidney. Which sample normally has less urea?
+Solution
+The renal vein sample. As blood passes through the kidney, some urea is removed to form part of the urine.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+One vessel carries oxygen-poor blood from heart to lung. Another carries oxygen-rich blood towards the heart. Name both and explain how their names are assigned.
+Solution
+The pulmonary artery carries blood away from the heart to the lung. The pulmonary vein returns blood to the heart. Direction relative to the heart determines whether a vessel is an artery or a vein.
+
+Example (x)
+Trace absorbed glucose from the lining of the small intestine to the heart after it passes through the liver. Which vessel between the intestine and liver would you name first?
+Solution
+Glucose enters intestinal blood capillaries and travels in the hepatic portal vein to the liver. Blood leaves the liver in the hepatic veins and enters the inferior vena cava, which returns it to the right atrium.
+
+DEFINITION OF TERMS
+Atrium and ventricle — An atrium receives blood. A ventricle pumps blood out.
+Septum — The wall separating the right and left sides of the heart.
+Valve — A structure that keeps blood flowing in one direction.
+Pulmonary circulation — Blood flow between the heart and lungs.
+Systemic circulation — Blood flow between the heart and the rest of the body through the systemic circuit.
+Double circulation — A system in which blood passes through the heart twice in one complete trip through both circuits.
+Artery and vein — An artery carries blood away from the heart. A vein carries it towards the heart.
+Capillary — A tiny vessel with a thin wall for exchange between blood and tissues.
+Hepatic portal vein — A vessel carrying blood from digestive organs to the liver.
+Renal artery and renal vein — The renal artery carries blood to a kidney. The renal vein carries it away.
+
+QUICK UNDERSTANDING CHECK
+1. Which heart chamber pumps blood to the body through the aorta? Answer: The left ventricle.
+2. Which vessels carry blood from the heart to the lungs? Answer: The pulmonary arteries.
+3. Which vessels have thin walls specialised for exchange? Answer: Capillaries.
+4. Which vessel carries absorbed nutrients from the gut to the liver? Answer: The hepatic portal vein.
+5. Which vessel takes blood away from a kidney? Answer: The renal vein.
+
+PRACTICE CONNECTION
+For a vessel question, name the organ at each end, then identify the direction of flow. Track where oxygen, nutrients and wastes are added or removed.`
+  },
+  {
+    id: 'biology-blood-lymph-and-circulatory-types',
+    title: 'Blood, Lymph and Types of Circulatory System',
+    body: `1. WHAT BLOOD CARRIES AND HOW IT CARRIES IT
+Blood is a transport tissue made up of a liquid called plasma and suspended cells or cell fragments. Plasma is mostly water. It carries dissolved nutrients such as glucose and amino acids, mineral ions, hormones and wastes such as urea. A hormone is a chemical messenger released by one part of the body that can affect cells elsewhere. For example, insulin made by the pancreas travels in blood. Urea made in the liver travels to the kidneys.
+
+Red blood cells contain haemoglobin, a protein that binds oxygen. The lungs are the source of oxygen for mammalian blood. Most of the oxygen travels bound to haemoglobin. Carbon dioxide comes from respiring cells. Much of it is carried as bicarbonate dissolved in plasma after conversion that occurs mainly in red blood cells. A smaller amount is dissolved as carbon dioxide or bound to proteins.
+
+Compare how blood carries three materials in different forms.
+
+Example (i)
+Which part of blood carries urea in solution?
+Solution
+Plasma. It is the liquid medium in which urea is dissolved.
+
+Example (ii)
+A sample contains a normal volume of plasma but fewer red blood cells than usual. Which transport job is most directly affected?
+Solution
+Carrying oxygen. Red blood cells contain most of the haemoglobin. Less haemoglobin gives the blood less capacity to bind and carry oxygen.
+
+2. WHITE BLOOD CELLS AND PLATELETS
+White blood cells help defend the body. Some engulf and digest invading particles or microorganisms. Some lymphocytes make antibodies when they develop into antibody-secreting cells. Antibodies are proteins that recognise particular targets.
+
+Platelets are small cell fragments that help plug a damaged blood vessel. Clotting also forms a mesh of the protein fibrin that traps cells and helps seal a wound. A fitting answer links platelets and clotting to reduced blood loss, and white blood cells to defence.
+
+Example (iii)
+Which blood components help form an early plug at a cut?
+Solution
+Platelets. They gather at the damaged surface and help stop blood loss.
+
+Example (iv)
+A tissue sample shows one type of cell surrounding a foreign particle, while a blood sample shows a protein mesh. Explain the two actions.
+Solution
+A white blood cell can engulf the particle as part of defence. The mesh is fibrin and belongs to clotting. The mesh helps seal damaged vessels.
+
+3. TISSUE FLUID AND LYMPH
+Tissue fluid is the liquid around body cells. Blood pressure moves some water and small dissolved substances out of capillaries. Blood cells and most large plasma proteins remain in the vessels. The fluid between cells allows oxygen and nutrients to move to the cells and wastes to move away.
+
+Some fluid exchanges with the blood. Excess tissue fluid enters small lymph vessels. Once inside them it is called lymph. Lymph carries fluid and dissolved materials back to the blood. It can carry white blood cells, and lymph from the small intestine carries much of the absorbed fat. Lymph nodes are small structures that filter lymph and help the immune system respond to foreign material.
+
+Trace excess fluid from the tissues back to the blood.
+
+Example (v)
+What name is given to tissue fluid after it enters a lymph vessel?
+Solution
+Lymph. The name refers to the fluid’s location inside the lymphatic system.
+
+Example (vi)
+A small region of a limb has poor lymph drainage. Predict a change in the fluid around its cells.
+Solution
+Excess tissue fluid may build up because less is returned through lymph vessels. The build-up can cause swelling.
+
+4. OPEN AND CLOSED CIRCULATORY SYSTEMS
+An open circulatory system pumps fluid into spaces where it bathes organs directly. In a grasshopper, a tubular heart and vessels move this fluid, called haemolymph. It returns to the heart through openings. The grasshopper also has air tubes called tracheae, which carry oxygen close to most tissues.
+
+In a closed circulatory system, the circulating blood remains within vessels. Substances cross thin vessel walls to reach tissues. Earthworms, fish and mammals have closed systems. A fish has single circulation: heart → gills → body → heart. A mammal has double circulation: heart → lungs → heart → body → heart. Open and closed describe the path of the fluid. Single and double describe how often the circuit passes through the heart.
+
+Compare the path of the fluid in an insect and a fish.
+
+Example (vii)
+Which fluid bathes organs directly in a grasshopper’s open circulatory system?
+Solution
+Haemolymph. It leaves the major vessels and moves through spaces around organs.
+
+Example (viii)
+A fish has a closed system. Why is its circulation still called single?
+Solution
+Blood stays in vessels, so it is closed. One full trip goes from heart to gills to body, then back to the heart. It passes the heart once per complete trip.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In a mammal, an absorbed amino acid and an absorbed fat package leave a villus, a projection of the small intestine. Compare their first transport routes and where those routes eventually meet.
+Solution
+The amino acid enters a blood capillary. Much of the absorbed fat enters a lymph vessel called a lacteal. Lymph ultimately drains into large veins, so the fat route joins the bloodstream.
+
+Example (x)
+Animal A has a tubular heart that releases fluid around the organs. Animal B has a heart and vessels that keep blood inside a continuous network. A learner says A has no transport system. Evaluate that claim.
+Solution
+A has an open transport system: the heart moves haemolymph around organs and back. B has a closed system because blood stays in vessels. A transport system is present in both.
+
+DEFINITION OF TERMS
+Plasma — The liquid part of blood that carries dissolved substances.
+Haemoglobin — The oxygen-binding protein in red blood cells.
+Platelet — A cell fragment that helps plug damaged blood vessels.
+Fibrin — A protein that forms a mesh during clotting.
+Tissue fluid — Liquid surrounding body cells.
+Lymph — Fluid inside lymph vessels, much of which comes from excess tissue fluid.
+Haemolymph — The circulating fluid that bathes organs in an open system.
+Open and closed circulation — In an open system the circulating fluid bathes organs directly. In a closed system blood remains inside vessels.
+Single circulation — A circuit in which blood passes the heart once per complete trip.
+
+QUICK UNDERSTANDING CHECK
+1. Which blood protein binds most of the oxygen? Answer: Haemoglobin.
+2. In what form is much of the carbon dioxide carried in plasma? Answer: Bicarbonate ions.
+3. Which protein forms a mesh during clotting? Answer: Fibrin.
+4. What does excess tissue fluid become inside lymph vessels? Answer: Lymph.
+5. Is the grasshopper’s circulatory system open or closed? Answer: Open.
+
+PRACTICE CONNECTION
+For each material, identify its source, the form or medium that carries it and its destination. For a circulation diagram, trace whether the fluid stays inside vessels.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -3290,6 +3695,102 @@ For a digestion question, track the location, enzyme, substrate and product. The
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-need-for-transport-and-membranes': [
+      figure('Compare the surface available for each unit of volume.',
+        'A 1 cm cube has surface 6 square centimetres and volume 1 cubic centimetre. A 2 cm cube has surface 24 square centimetres and volume 8 cubic centimetres, or half the surface per unit volume.',
+        229, `
+        <g stroke="#537b91" stroke-width="2" stroke-linejoin="round">
+          <path d="M43 89h56v56H43Z" fill="#b1d5e7"/><path d="M43 89l18-14h56l-18 14Z" fill="#d8ecf5"/><path d="M99 89l18-14v56l-18 14Z" fill="#8abbd0"/>
+          <path d="M264 62h112v112H264Z" fill="#b1d5e7"/><path d="M264 62l36-28h112l-36 28Z" fill="#d8ecf5"/><path d="M376 62l36-28v112l-36 28Z" fill="#8abbd0"/>
+        </g>
+        <text x="50" y="122">1 cm</text><text x="291" y="122">2 cm</text>
+        <text x="21" y="189">6 cm² ÷ 1 cm³</text><text x="246" y="189">24 cm² ÷ 8 cm³</text>
+        <text x="21" y="213">6 cm² per cm³</text><text x="246" y="213">3 cm² per cm³</text>`,
+        'Doubling the side length gives four times the surface area and eight times the volume. The surface available per unit volume is halved.'),
+      figure('Compare a turgid plant cell and a plasmolysed plant cell.',
+        'The turgid cell has its membrane pressed against the wall as water enters. In the plasmolysed cell, water leaves and the membrane and cell contents pull away from the wall.',
+        212, `
+        <g font-weight="700" text-anchor="middle"><text x="118" y="24">Turgid</text><text x="344" y="24">Plasmolysed</text></g>
+        <g fill="#f5f6e9" stroke="#69835c" stroke-width="4"><rect x="42" y="49" width="152" height="110" rx="8"/><rect x="268" y="49" width="152" height="110" rx="8"/></g>
+        <rect x="47" y="54" width="142" height="100" rx="6" fill="#c5db9e" stroke="#456f4c" stroke-width="2"/>
+        <rect x="64" y="66" width="108" height="76" rx="21" fill="#d3eaf2" stroke="#78a6b5"/>
+        <path d="M298 78Q343 55 389 85Q401 118 367 137Q324 146 301 123Z" fill="#c5db9e" stroke="#456f4c" stroke-width="2"/>
+        <ellipse cx="344" cy="105" rx="30" ry="21" fill="#d3eaf2" stroke="#78a6b5"/>
+        <path d="M8 103h53m-7-5 7 5-7 5 M386 104h64m-7-5 7 5-7 5" stroke="#376e8b" stroke-width="2" fill="none"/>
+        <g text-anchor="middle"><text x="119" y="187">Water enters</text><text x="344" y="187">Water leaves</text></g>`,
+        'The thick outline is the cell wall, the thin green outline marks the membrane, and blue shows the vacuole. The wall keeps its general shape in both cases.')
+    ],
+    'biology-plant-transport': [
+      figure('Follow water from the soil to the surrounding air.',
+        'Water enters through roots, travels up the stem in xylem, reaches the leaf veins, then evaporates from moist surfaces and leaves through stomata.',
+        257, `
+        <path d="M11 178H449V239H11Z" fill="#ecd7b4"/>
+        <path d="M204 184Q182 205 151 219M204 185Q225 203 247 221M205 183Q204 208 195 228" fill="none" stroke="#8f684b" stroke-width="4"/>
+        <path d="M205 187V64M205 91Q277 83 306 45" fill="none" stroke="#638e5c" stroke-width="7"/>
+        <path d="M219 85Q240 31 319 38Q289 96 219 85Z" fill="#aed094" stroke="#6d9a64" stroke-width="2"/>
+        <path d="M151 213Q191 198 205 180V96Q249 82 294 49m-8 2 8-2-3 8 M293 35V13m-5 6 5-6 5 6" stroke="#42799c" stroke-width="2.5" fill="none"/>
+        <text x="18" y="226">Water in soil</text><text x="218" y="151">Xylem in stem</text><text x="326" y="52">Water vapour</text><text x="19" y="100">Water moves up</text><text x="313" y="81">Leaf veins</text>`,
+        'Water rises through continuous xylem passages. Much of it eventually leaves the leaf as vapour through stomata.'),
+      figure('Read bubble travel in the potometer tube.',
+        'A cut shoot is sealed into a water-filled tube. A bubble in the graduated narrow tube moves towards the shoot as the shoot takes up water.',
+        215, `
+        <path d="M21 135H355Q380 135 380 111V67" stroke="#7394aa" stroke-width="15" fill="none"/>
+        <path d="M21 135H355Q380 135 380 111V67" stroke="#b5e0ef" stroke-width="10" fill="none"/>
+        <path d="M380 78V28m0 22q-19-24-48-17q13 24 48 17m1-8q16-25 44-18q-9 23-44 18" fill="#a8ce92" stroke="#5c8e56" stroke-width="3"/>
+        <rect x="366" y="63" width="28" height="16" rx="4" fill="#c1b099" stroke="#8d7a64"/>
+        <ellipse cx="100" cy="135" rx="9" ry="4" fill="#fbfdff" stroke="#386782" stroke-width="1.5"/>
+        <path d="M113 111H242m-8-6 8 6-8 6 M48 146v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10" fill="none" stroke="#3b586b" stroke-width="1.8"/>
+        <text x="91" y="94">Bubble moves towards shoot</text><text x="26" y="179">Graduated narrow tube</text><text x="262" y="199">Water-filled tube</text><text x="273" y="78">Airtight seal</text>`,
+        'Take the difference between two scale readings and divide by the elapsed time. At a fixed tube width, faster bubble movement indicates faster water uptake.')
+    ],
+    'biology-mammalian-circulation': [
+      figure('Follow both circuits and identify where blood gains oxygen.',
+        'Blood moves from the body to the right atrium and right ventricle, then through pulmonary arteries to the lungs. Pulmonary veins carry it to the left atrium and left ventricle. The aorta carries it to the body.',
+        366, `
+        <g stroke-width="1.5"><rect x="136" y="12" width="188" height="59" rx="10" fill="#e8f2df" stroke="#94ad81"/><rect x="136" y="294" width="188" height="56" rx="10" fill="#e8f2df" stroke="#94ad81"/>
+        <rect x="24" y="126" width="192" height="95" rx="9" fill="#e1edf8" stroke="#89a8c1"/><rect x="244" y="126" width="192" height="95" rx="9" fill="#f7e4e1" stroke="#be9996"/></g>
+        <g text-anchor="middle"><text x="230" y="36" font-weight="700">Lungs</text><text x="230" y="57">Blood gains oxygen</text><text x="230" y="326" font-weight="700">Body tissues</text>
+        <text x="120" y="154">Right atrium</text><text x="120" y="206">Right ventricle</text><text x="340" y="154">Left atrium</text><text x="340" y="206">Left ventricle</text></g>
+        <path d="M120 162v23m-5-6 5 6 5-6 M340 162v23m-5-6 5 6 5-6" stroke="#3a5262" stroke-width="2" fill="none"/>
+        <path d="M137 319H10V143H23m-7-5 7 5-7 5 M216 210h16V73m-5 7 5-7 5 7" stroke="#376f97" stroke-width="2.4" fill="none"/>
+        <path d="M325 47h128v99h-17m7-5-7 5 7 5 M340 222v99h-16m7-5-7 5 7 5" stroke="#aa4d4d" stroke-width="2.4" fill="none"/>
+        <path d="M171 104h56 M429 103h19" fill="none" stroke="#718391" stroke-width="1.2" stroke-dasharray="3 2"/>
+        <g font-size="15"><text x="17" y="274">Venae cavae</text><text x="26" y="108">Pulmonary arteries</text><text x="299" y="107">Pulmonary veins</text><text x="349" y="267">Aorta</text></g>`,
+        'The blue route carries oxygen-poor blood and the red route carries oxygen-rich blood. The labels right and left refer to the two sides of the heart.'),
+      figure('Compare the routes through the gut, liver and kidney.',
+        'Blood leaves gut capillaries in the hepatic portal vein and goes to the liver, then leaves in hepatic veins. The kidney receives blood through a renal artery from the aorta and drains through a renal vein to the vena cava.',
+        205, `
+        <g fill="#eaf2f8" stroke="#96adbf"><rect x="12" y="14" width="436" height="77" rx="8"/><rect x="12" y="104" width="436" height="82" rx="8"/></g>
+        <g font-weight="700"><text x="25" y="40">Through the liver</text><text x="25" y="130">Through a kidney</text></g>
+        <g font-size="15"><text x="25" y="68">Gut → hepatic portal vein → liver → hepatic veins</text><text x="25" y="156">Aorta → renal artery → kidney → renal vein</text><text x="25" y="177">The renal and hepatic veins drain to the vena cava.</text></g>`,
+        'Blood from the gut reaches the liver through a portal vein. A kidney receives blood from the arterial side of the systemic circuit.')
+    ],
+    'biology-blood-lymph-and-circulatory-types': [
+      figure('Compare how blood carries three materials in different forms.',
+        'Most oxygen is carried on haemoglobin in red blood cells. Much carbon dioxide is carried as bicarbonate in plasma. Urea is carried dissolved in plasma.',
+        208, `
+        <g fill="#f5e9e7" stroke="#bda1a0"><rect x="15" y="13" width="430" height="53" rx="8"/><rect x="15" y="77" width="430" height="53" rx="8"/><rect x="15" y="141" width="430" height="53" rx="8"/></g>
+        <g font-weight="700"><text x="28" y="44">Oxygen</text><text x="28" y="108">Carbon dioxide</text><text x="28" y="172">Urea</text></g>
+        <text x="182" y="44">Mostly bound to haemoglobin</text><text x="182" y="108">Mostly bicarbonate in plasma</text><text x="182" y="172">Dissolved in plasma</text>`,
+        'The form of a material during transport may differ from the form in which it leaves a tissue.'),
+      figure('Trace excess fluid from the tissues back to the blood.',
+        'Fluid leaves a blood capillary to become tissue fluid around cells. Excess enters a lymph vessel, travels as lymph and eventually reaches a large vein.',
+        227, `
+        <rect x="18" y="18" width="424" height="43" rx="9" fill="#f4dcd9" stroke="#b38f8c"/><text x="31" y="45">Blood capillary</text>
+        <g fill="#e5d5af" stroke="#ae9a70"><ellipse cx="90" cy="102" rx="29" ry="14"/><ellipse cx="158" cy="105" rx="27" ry="14"/><ellipse cx="224" cy="105" rx="28" ry="14"/></g>
+        <text x="269" y="110">Tissue fluid</text>
+        <rect x="18" y="151" width="424" height="43" rx="9" fill="#dbeedc" stroke="#88a993"/><text x="31" y="179">Lymph vessel</text>
+        <path d="M249 60v29m-5-6 5 6 5-6 M251 116v31m-5-6 5 6 5-6 M190 173h212m-7-5 7 5-7 5" stroke="#39647b" fill="none" stroke-width="2"/>
+        <text x="231" y="217">Lymph returns to a large vein</text>`,
+        'The pale ovals are body cells. Excess fluid around them can enter a lymph vessel and eventually return to the blood.'),
+      figure('Compare the path of the fluid in an insect and a fish.',
+        'In an insect haemolymph leaves vessels and bathes organs before returning to the heart. In a fish blood stays inside vessels as it moves from the heart to the gills, then body, then heart.',
+        179, `
+        <g fill="#e6f0f6" stroke="#95adbf"><rect x="13" y="10" width="434" height="67" rx="8"/><rect x="13" y="90" width="434" height="67" rx="8"/></g>
+        <g font-weight="700"><text x="25" y="35">Insect · open system</text><text x="25" y="115">Fish · closed, single circulation</text></g>
+        <g font-size="15"><text x="25" y="60">Heart → spaces around organs → heart</text><text x="25" y="140">Heart → gill vessels → body vessels → heart</text></g>`,
+        'Open and closed describe where the fluid flows. In the fish circuit, blood passes through the heart once per trip.')
+    ],
     'biology-food-classes-and-balanced-diet': [
       figure('Compare the main roles of carbohydrate, protein and lipids.',
         'A comparison of the three main energy-providing nutrient classes. Rice supplies carbohydrate for energy. Beans supply protein for building tissues. Groundnuts supply lipid for energy and cell membranes.',
