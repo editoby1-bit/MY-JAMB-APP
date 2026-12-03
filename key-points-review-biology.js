@@ -2463,6 +2463,408 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For an unlabelled organ diagram, use the body region, shape and neighbouring structures first. Then follow the connected tubes to check which system the organ belongs to.`
+  },
+  {
+    id: 'biology-modes-and-types-of-nutrition',
+    title: 'Modes and Types of Nutrition',
+    body: `1. WHERE DOES AN ORGANISM GET ITS FOOD?
+Nutrition is how an organism obtains and uses the materials it needs for energy, growth and repair. An autotroph makes organic food from simple inorganic materials such as carbon dioxide and water. A maize plant is an autotroph because it makes sugars from those materials. A heterotroph gets organic food that other organisms have already made. A sheep is a heterotroph because it obtains organic food by eating plants.
+
+Organic food supplies materials for the body and can release energy during respiration. Sunlight is an energy source for making food. The carbon in the new food comes from carbon dioxide. Maize, a flowering plant, and a green fern, a non-flowering plant, both use light to make food. The presence of flowers does not determine the mode of nutrition.
+
+Compare where the carbon in food comes from in the two main modes.
+
+Example (i)
+A fern has no flowers and makes sugars in its green leaves. What is its mode of nutrition?
+Solution
+It is autotrophic. The fern makes organic food from carbon dioxide and water using energy from light.
+
+Example (ii)
+A student says that the water and mineral ions a bean plant takes from the soil are its ready-made food. How would you explain the difference?
+Solution
+The roots take in water and inorganic mineral ions. The plant uses simple materials, including water and carbon dioxide from the air, to make sugars. Mineral ions help it grow, but the plant builds its own organic food.
+
+2. PHOTOSYNTHESIS AND CHEMOSYNTHESIS
+Photosynthesis is the use of light energy to make organic food. In green plants, chlorophyll absorbs light. The plant uses this energy to make sugars using carbon dioxide and water. Green algae such as Spirogyra also photosynthesise. Some photosynthetic organisms are neither flowering plants nor ferns.
+
+Chemosynthesis is the manufacture of organic food using energy from chemical reactions involving inorganic substances. For example, some bacteria obtain energy by changing ammonia to nitrite. They can use that energy to build organic material from carbon dioxide even without light. The two processes are alike in using carbon dioxide to build organic material. They differ in the source of energy that drives the process.
+
+Example (iii)
+What supplies energy for photosynthesis in a green leaf?
+Solution
+Light. Chlorophyll absorbs light energy, which the leaf uses to make organic food.
+
+Example (iv)
+A bacterium in darkness obtains energy from an inorganic chemical reaction and uses carbon dioxide as its carbon source. A yeast cell in darkness obtains carbon from sugar. Classify each.
+Solution
+The bacterium is a chemoautotroph because it builds organic material from carbon dioxide using chemical energy. The yeast is a heterotroph because its carbon comes from ready-made organic food. Darkness alone cannot distinguish the two modes.
+
+3. TAKING FOOD IN OR ABSORBING IT AFTER EXTERNAL DIGESTION
+Holozoic nutrition means taking food into the body and digesting it there. A human swallows a piece of yam, breaks it down inside the digestive tract and absorbs the soluble products. Sheep also feed holozoically. Microorganisms in a sheep’s digestive system help it break down plant fibre, while the food is processed inside its body.
+
+In saprotrophic nutrition, an organism releases digestive enzymes onto dead organic material. Enzymes are substances that speed up reactions. The material is broken down outside the organism. The organism then absorbs the soluble products. Bread mould such as Rhizopus and many mushrooms feed this way. Some school questions use the older term saprophytic for this mode.
+
+Follow the food in a holozoic animal and in a saprotrophic fungus.
+
+Example (v)
+Rhizopus releases enzymes onto dead bread and absorbs the products. What type of nutrition is this?
+Solution
+Saprotrophic nutrition. Digestion occurs outside the fungus, followed by absorption of the dissolved products.
+
+Example (vi)
+A sheep and a fungus both use enzymes and absorb small molecules. Which observation distinguishes their feeding types?
+Solution
+Follow the food before digestion. The sheep takes it into its digestive tract and processes it there. The fungus releases enzymes onto the food outside its body and then takes up the soluble products.
+
+4. FEEDING FROM A LIVING HOST OR TRAPPING ANIMALS
+A parasite obtains resources from a living organism called a host, often causing it harm. A tapeworm in the intestine absorbs digested nutrients through its body surface. A parasitic roundworm may take food inside a host. A green mistletoe such as Loranthus can draw water and mineral ions from a host plant. It still makes sugars by photosynthesis. A parasite can depend on a host for some resources while making its own sugars.
+
+Carnivorous plants capture animals and obtain nutrients from them. A sundew uses sticky leaf surfaces to trap small insects. Bladderwort uses small underwater traps that draw in tiny animals. The plants still photosynthesise. The captured animals supply mineral nutrients, including nitrogen, which can be scarce where these plants grow.
+
+Example (vii)
+A tapeworm absorbs nutrients in the intestine of a living animal. Which animal is the host?
+Solution
+The animal whose intestine contains the tapeworm is the host. The tapeworm obtains nutrients from it.
+
+Example (viii)
+A sundew growing in poor soil catches many insects but is kept without light for a long time. Explain why catching insects cannot replace light for this plant.
+Solution
+The prey supplies useful nutrients such as nitrogen. The sundew relies primarily on photosynthesis to make sugars. Without light, it cannot keep running the light-dependent process that supports sugar production.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Organism X absorbs food from dead wood. Organism Y obtains ready-digested food in a living host’s intestine. Both absorb dissolved organic substances. How do you classify them?
+Solution
+X is saprotrophic because it feeds from dead material. Y is parasitic because it obtains resources from a living host. Absorption occurs in both, so use the condition of the food source to separate them.
+
+Example (x)
+A green Loranthus plant and a sundew both photosynthesise. Why can one be described as parasitic and the other as carnivorous?
+Solution
+Loranthus draws resources from a living plant that stays attached as its host. The sundew captures and digests small animals for nutrients. Both can make sugars using light, and each has a different way of obtaining additional resources.
+
+DEFINITION OF TERMS
+Nutrition — How an organism obtains and uses materials it needs for energy, growth and repair.
+Autotroph — An organism that makes organic food from simple inorganic materials.
+Heterotroph — An organism that gets organic food already made by other organisms.
+Photosynthesis — Use of light energy to make organic food.
+Chemosynthesis — Making organic food using energy from reactions involving inorganic substances.
+Holozoic nutrition — Taking food in and digesting it inside the body.
+Saprotrophic nutrition — Digesting dead organic material outside the body and absorbing the dissolved products.
+Parasite and host — A parasite obtains resources from a living host, the organism it lives on or in.
+Carnivorous plant — A plant that traps animals and obtains nutrients from them.
+
+QUICK UNDERSTANDING CHECK
+1. What is the carbon source a green leaf uses to make sugars? Answer: Carbon dioxide.
+2. What energy source distinguishes chemosynthesis from photosynthesis? Answer: Energy from chemical reactions involving inorganic substances.
+3. Where does digestion occur in holozoic feeding? Answer: Inside the body.
+4. Does a saprotroph feed on living or dead organic material? Answer: Dead organic material.
+5. What useful nutrient can a sundew gain from captured insects? Answer: Nitrogen.
+
+PRACTICE CONNECTION
+Classify nutrition by tracing where the organism gets its organic food, where digestion happens and whether the food source is living or dead.`
+  },
+  {
+    id: 'biology-photosynthesis-reactions',
+    title: 'Photosynthesis: Making Sugars from Carbon Dioxide',
+    body: `1. WHAT GOES IN AND WHAT COMES OUT?
+Photosynthesis uses light energy to make organic food. In a green leaf, chlorophyll is the green pigment that absorbs light. Carbon dioxide enters from the air, mainly through pores called stomata. Roots absorb water, which reaches the leaf through xylem. Photosynthesis stores some of the absorbed energy in the sugars made by the plant.
+
+The overall school equation is carbon dioxide + water → glucose + oxygen, with light energy absorbed by chlorophyll. In symbols, 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. This is a summary of the inputs and outputs. Glucose represents the carbohydrate produced overall. The plant can store some of its carbohydrate as starch, which is made of many glucose units.
+
+Trace the inputs into a leaf and the products that leave or are stored.
+
+Example (i)
+Which raw material supplies the carbon atoms in newly made sugars?
+Solution
+Carbon dioxide. The plant incorporates its carbon into organic molecules.
+
+Example (ii)
+A leaf receives light and water, but most of its stomata close during a dry afternoon. Explain how this can slow sugar production.
+Solution
+Closing the stomata restricts entry of carbon dioxide. If too little reaches the photosynthetic cells, sugar production can slow despite bright light and a water supply.
+
+2. THE LIGHT-DEPENDENT REACTIONS
+A chloroplast is the part of a green plant cell where photosynthesis happens. Inside it are thin flattened sacs called thylakoids. Thylakoid membranes contain chlorophyll. The light-dependent reactions occur in those membranes. Absorbed light provides energy to split water and to make substances used in the next stage. Oxygen is released when water is split.
+
+The light-dependent reactions make ATP and NADPH. ATP carries energy the cell can use. NADPH carries high-energy electrons that help build sugars. Think of these as supplies made in one part of the chloroplast and used in another. Carbon dioxide is used in the following stage.
+
+Example (iii)
+Which substance is split to release oxygen during photosynthesis?
+Solution
+Water. The splitting of water in the light-dependent reactions releases oxygen.
+
+Example (iv)
+A change prevents a chloroplast from producing enough ATP and NADPH. Predict what happens to carbon dioxide use even when plenty of carbon dioxide reaches the cell.
+Solution
+The reactions that make carbohydrate depend on ATP and NADPH. They can slow because they lack the supplies that normally come from the light-dependent stage.
+
+3. THE LIGHT-INDEPENDENT REACTIONS
+The stroma is the fluid region around the thylakoids inside a chloroplast. It is where the light-independent reactions, also called the Calvin cycle, take place. Carbon fixation means incorporating carbon from carbon dioxide into an organic molecule. The cycle uses ATP and NADPH to build small sugar molecules. The cell can use these to make glucose and other carbohydrates.
+
+Follow the exchange of materials between the thylakoid and the stroma.
+
+The older name dark reactions refers to the fact that this stage does not absorb light directly. The reactions can take place during daylight and rely on the supplies made in the light-dependent stage. If the plant is left in darkness, those supplies are not continually renewed by photosynthesis. Over time, carbon fixation slows or stops.
+
+Example (v)
+Where in a chloroplast does the Calvin cycle take place?
+Solution
+In the stroma, the fluid region around the thylakoids.
+
+Example (vi)
+A learner says a plant could keep fixing carbon dioxide all night because this stage is called the dark reactions. Which link has the learner missed?
+Solution
+The cycle needs ATP and NADPH from the light-dependent stage. The name refers to its lack of a direct light requirement. Without continued light-dependent production of these supplies, sustained carbon fixation cannot continue normally.
+
+4. FACTORS THAT LIMIT THE RATE
+A limiting factor is a condition that holds back the rate at that time. In dim light, increasing light intensity may increase the rate. Once light is no longer the main restriction, more light may have little effect. A shortage of carbon dioxide or an unsuitable temperature can then limit the rate.
+
+Several reactions depend on enzymes. Cool conditions often slow their activity. Very high temperatures can disrupt the shape of enzymes and reduce their activity. Heat or dry conditions can also cause stomata to close. A plateau is the flat part of a graph where the rate stops increasing. It gives you a reason to test other conditions before deciding which factor is limiting.
+
+Read the rate graph before deciding which factor is limiting.
+
+Example (vii)
+A plant receives dim light and enough carbon dioxide. The rate rises when the lamp is moved closer. What was probably limiting before the change?
+Solution
+Light intensity. Providing more light raised the rate when the supply of carbon dioxide was already adequate.
+
+Example (viii)
+Increasing light no longer raises the rate. Adding more carbon dioxide at that same light level raises it. What does the second observation show?
+Solution
+Carbon dioxide supply was limiting the rate at that light level. The flat response to extra light suggested another factor was involved. The response to extra carbon dioxide identifies that factor in this test.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A plant receives light and water, but carbon dioxide is removed from the surrounding air. Predict what becomes harder to make and explain why.
+Solution
+Making new sugars becomes harder because carbon fixation loses its carbon dioxide supply. Absorbing light can provide energy, but it cannot supply the carbon atoms that go into sugar.
+
+Example (x)
+Two plant samples receive equal light and carbon dioxide. One is very cold and forms carbohydrate slowly. Which stage is most directly affected by slow enzymes involved in carbon fixation, and what should be kept constant to test the idea?
+Solution
+Slow carbon fixation directly affects the light-independent reactions in the stroma. Compare the same plant type and leaf area at different temperatures while holding light and carbon dioxide constant. That makes the effect of temperature easier to interpret.
+
+DEFINITION OF TERMS
+Chlorophyll — The green pigment that absorbs light for photosynthesis.
+Chloroplast — A structure in green plant cells where photosynthesis occurs.
+Thylakoid — A flattened sac whose membrane contains the machinery for the light-dependent reactions.
+Stroma — The fluid region of a chloroplast around the thylakoids.
+Light-dependent reactions — Reactions using absorbed light to make ATP and NADPH and release oxygen from water.
+ATP and NADPH — ATP carries usable energy. NADPH supplies high-energy electrons used to build organic molecules.
+Carbon fixation — Incorporation of carbon from carbon dioxide into organic material.
+Calvin cycle — Reactions in the stroma that use carbon dioxide and supplies from the light-dependent reactions to build carbohydrate.
+Limiting factor — A condition that restricts the rate of a process at a particular time.
+
+QUICK UNDERSTANDING CHECK
+1. Through which tissue does water reach a leaf? Answer: Xylem.
+2. Which pigment absorbs light for photosynthesis? Answer: Chlorophyll.
+3. Which input is the source of the released oxygen? Answer: Water.
+4. Where does carbon fixation take place in a green plant cell? Answer: In the chloroplast stroma.
+5. What is a limiting factor? Answer: A condition that holds back the rate at that time.
+
+PRACTICE CONNECTION
+Trace both the energy and the atoms. Energy arrives as light. Carbon dioxide supplies carbon for sugars, and the oxygen released comes from water.`
+  },
+  {
+    id: 'biology-testing-photosynthesis',
+    title: 'Testing Leaves for Photosynthesis',
+    body: `1. WHY TEST A LEAF FOR STARCH?
+A green leaf can use sugars made in photosynthesis and temporarily store some of them as starch. Iodine solution turns blue-black where starch is present. It remains yellow-brown where no starch is detected. A blue-black result shows that starch is present at that spot. To link it to an experiment, first account for any starch that was there before the experiment began.
+
+Destarching means allowing a plant to use up much of its stored leaf starch by keeping it in darkness. Without light, the plant stops making new starch through photosynthesis while its cells continue to use stored food. In the school investigation, test an extra leaf at the start to check that little or no starch remains. Then expose the plant to the conditions being compared.
+
+In the teacher-supervised leaf test, hot water kills the leaf and stops its reactions. Ethanol warmed indirectly in a water bath removes chlorophyll. This makes the iodine colour easier to see. Rinsing the leaf in water softens it before iodine is added. Ethanol is flammable, so it stays away from flames.
+
+Example (i)
+What colour shows that iodine has detected starch?
+Solution
+Blue-black. Iodine that stays yellow-brown has not detected starch at that spot.
+
+Example (ii)
+A student skips destarching. Both the treated leaf and the comparison leaf turn blue-black. Why is it difficult to interpret that result?
+Solution
+Some starch may already have been present before the trial. The test detects starch present at the end. A starting check after destarching makes it easier to link later starch to the conditions tested.
+
+2. TESTING WHETHER LIGHT IS NEEDED
+A control is a comparison that helps show the effect of a change. After destarching a plant, cover part of one leaf on both sides with opaque material. Opaque means it blocks light. Leave the rest uncovered and expose the plant to light. Both areas are on the same leaf, so leaf type, water supply and starting conditions are similar. The covering changes how much light reaches the covered area.
+
+Compare the covered and exposed parts of the same leaf.
+
+After the exposure, remove the cover and test the whole leaf for starch. The exposed part is expected to turn blue-black. The covered part is expected to remain yellow-brown if it had been destarched and the covering blocked light. A sharp change in colour near the edge of the cover helps connect the result to the treatment.
+
+Example (iii)
+Why is an uncovered area of the same leaf useful?
+Solution
+It provides a comparison that receives light while sharing many other conditions with the covered area.
+
+Example (iv)
+A student uses clear plastic for the cover and both areas turn blue-black. What change would let the test address the effect of light?
+Solution
+Use an opaque cover on both sides of the test area. Clear plastic allows light to reach the cells. Without a genuine difference in light exposure, the result cannot isolate the effect of light.
+
+3. TESTING THE ROLE OF CHLOROPHYLL
+A variegated leaf has areas of different colours, often green and cream. In a suitable classroom specimen, the cream areas lack chlorophyll while the green areas contain it. Record the original green and cream pattern before removing the pigment. After destarching and exposing the plant to light, test the leaf with iodine and compare the result with your record.
+
+Match the original green patches to the later starch result.
+
+The previously green parts are expected to turn blue-black. The cream parts usually remain yellow-brown in this demonstration. The result supports the role of chlorophyll in making food in the leaf: the regions that had chlorophyll also accumulated detectable starch.
+
+Example (v)
+Why draw the original pattern on a variegated leaf before removing chlorophyll?
+Solution
+Removing the pigment makes the green areas hard to recognise. The record lets you compare the starch pattern with the places that originally contained chlorophyll.
+
+Example (vi)
+A variegated leaf turns blue-black only in the areas that were green. A student claims those areas received more sunlight. How could the setup address this explanation?
+Solution
+Expose the entire leaf evenly and avoid shading part of it. Compare green and cream areas that both received light. If starch still appears mainly in the green areas, the pattern follows the presence of chlorophyll.
+
+4. TESTING WHETHER CARBON DIOXIDE IS NEEDED
+Compare two similar destarched plants or leaves in transparent chambers. In a school demonstration, a carbon dioxide absorber removes carbon dioxide from one chamber. The comparison chamber has air containing carbon dioxide. The absorber is handled by the teacher and kept separate from the plant. Keep exposure time, light and temperature as similar as possible. Then compare the starch test results.
+
+The low-carbon-dioxide specimen is expected to form little or no detectable starch. The specimen with carbon dioxide can make starch if the other conditions are suitable. If neither accumulates starch, inspect the comparison first. Light may have been too weak or the leaves may have been unhealthy. A failed comparison makes the trial difficult to interpret.
+
+Example (vii)
+Which factor is deliberately changed in the two-chamber experiment?
+Solution
+The availability of carbon dioxide. The chambers should otherwise have similar conditions, including light and temperature.
+
+Example (viii)
+The carbon dioxide comparison chamber also gives a negative starch result. Why is this insufficient to show that removing carbon dioxide stopped starch formation?
+Solution
+Neither specimen formed detectable starch. The positive comparison should show that starch can form under the shared conditions. Without it, another problem such as inadequate light could account for both outcomes.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A destarched variegated leaf has an opaque strip crossing both green and cream areas. It is then exposed to light. Predict the iodine pattern.
+Solution
+The uncovered areas that were green should turn blue-black because they have chlorophyll and receive light. Covered areas should stay yellow-brown because light was blocked. Uncovered cream areas should also stay yellow-brown where they lack chlorophyll. Both conditions are needed in the same area.
+
+Example (x)
+One plant with carbon dioxide is placed by a bright window. A second plant without carbon dioxide is kept in a dim room. Only the first makes starch. How should the experiment change?
+Solution
+Keep light similar in both chambers and change only carbon dioxide availability. In the original comparison, both light and carbon dioxide changed, so either could explain the difference.
+
+DEFINITION OF TERMS
+Starch — A storage carbohydrate made of many glucose units.
+Iodine test — A test in which iodine solution turns blue-black where starch is detected.
+Destarching — Letting a plant use stored leaf starch in darkness before a test.
+Control — A comparison that helps identify the effect of the condition being tested.
+Opaque — Blocking light from passing through.
+Variegated leaf — A leaf with differently coloured patches, such as green and cream.
+Chlorophyll — The green pigment that absorbs light for photosynthesis.
+
+QUICK UNDERSTANDING CHECK
+1. What colour does iodine turn where it detects starch? Answer: Blue-black.
+2. Why is the plant kept in darkness before the trial? Answer: To use up stored leaf starch.
+3. Why is chlorophyll removed before adding iodine? Answer: To make the iodine colour easier to see.
+4. Which part of a destarched leaf should accumulate starch when only part is covered? Answer: The green part exposed to light.
+5. What should be kept similar in two chambers being used to test carbon dioxide? Answer: Conditions such as light, temperature, exposure time and the plant material.
+
+PRACTICE CONNECTION
+Separate observation from explanation. State what turned blue-black, then use the starting starch check and the control to decide which condition affected starch formation.`
+  },
+  {
+    id: 'biology-plant-mineral-nutrition',
+    title: 'Mineral Nutrition and Deficiency in Plants',
+    body: `1. WHY PLANTS NEED MINERAL ELEMENTS
+Mineral nutrition is the way a plant obtains and uses mineral elements for healthy growth. Roots absorb these elements mainly as dissolved ions. An ion is a particle with an electric charge. For example, roots can take up nitrogen as nitrate or ammonium ions. Mineral elements help plants build substances such as proteins, run enzymes and regulate water movement. Sugars made by photosynthesis supply an energy source and building material.
+
+Macronutrients are elements required in relatively large amounts. Examples of mineral macronutrients are nitrogen, phosphorus, potassium, calcium, magnesium and sulfur. Micronutrients are needed in smaller amounts. Examples include iron, manganese, zinc, copper, boron and molybdenum. The names describe amounts required. A small requirement can still be essential.
+
+Compare the amounts needed with the roles the elements play.
+
+Example (i)
+Why is iron called a micronutrient even though a plant needs it?
+Solution
+The plant needs only a small amount of iron compared with elements such as nitrogen. The amount required determines the group.
+
+Example (ii)
+A plant receives plenty of light and carbon dioxide but very little nitrogen. Can it keep growing normally just because it can make sugars?
+Solution
+Growth can still slow. Sugars provide energy and carbon, while nitrogen is needed to make amino acids and proteins. One resource cannot supply all the materials required for growth.
+
+2. WHAT NITROGEN, PHOSPHORUS AND POTASSIUM DO
+A deficiency occurs when too little of a required element is available to the plant. Nitrogen is needed for amino acids, the building blocks of proteins, and is also part of chlorophyll. Nitrogen deficiency often causes slow growth and pale or yellow older leaves. In many plants, some nitrogen can move from older leaves to young growing tissues.
+
+Phosphorus is part of DNA and ATP, the molecule that carries usable energy in cells. A phosphorus shortage often stunts growth. Older leaves may look unusually dark green and can become purple in some plants. Potassium helps many enzymes work and helps regulate the movement of water, including changes in guard cells. A shortage can cause yellowing or brown scorched edges on older leaves.
+
+Compare three patterns on older leaves.
+
+Example (iii)
+A plant grows slowly and older leaves are pale over most of their surface. Which deficiency best fits?
+Solution
+Nitrogen deficiency is a likely explanation. Look for general yellowing of older leaves together with poor growth. Other conditions can cause yellowing, so use the pattern as a clue.
+
+Example (iv)
+Two groups are stunted. Older leaves in A show purple colouring, while older leaves in B have yellow margins that turn brown. Which shortages fit the two groups?
+Solution
+A fits the usual phosphorus deficiency pattern. B fits potassium deficiency because the damage is concentrated at the margins. Stunting is shared, so use the position and type of discolouration to distinguish them.
+
+3. READ THE AGE AND PATTERN OF THE AFFECTED LEAVES
+Magnesium forms part of the chlorophyll molecule. A shortage often produces yellow areas between veins on older leaves, while the veins remain greener. This is called interveinal chlorosis. Chlorosis means loss of green colour. Iron is needed to make chlorophyll and for other cell processes. Iron deficiency can also cause interveinal chlorosis, but the youngest leaves usually show it first.
+
+The age of the first affected leaves can reflect whether the element moves easily within the plant. A plant may move magnesium from old leaves to new growth. Iron is less readily moved, so new leaves often show shortage first. Check whether the whole leaf, its margins or the areas between veins change colour. Similar patterns can also result from other stresses.
+
+Example (v)
+Which mineral is part of the chlorophyll molecule itself?
+Solution
+Magnesium. Iron is also important for making chlorophyll, but magnesium is the element found at its centre.
+
+Example (vi)
+Two plants show yellow areas between veins. In one plant it begins on the oldest leaves. In the other it begins on the youngest leaves. What comparison would you make?
+Solution
+The older-leaf pattern fits magnesium shortage. The younger-leaf pattern fits iron shortage. The location between veins is shared, so the age of the first affected leaves helps distinguish them.
+
+4. HOW A CULTURE SOLUTION TESTS A MINERAL REQUIREMENT
+A culture solution is water containing dissolved nutrients for growing plants. In a mineral omission experiment, one set of seedlings gets a complete solution. Another set gets a solution with one element left out. The complete solution is the control. A third group can omit a different element, provided each omission is compared with the complete group.
+
+Use similar seedlings and keep light, temperature, aeration and water supply similar. Each solution should contain the same other essential elements. If the salt used to provide a nutrient also contains another needed element, provide that other element in a different suitable salt. Compare leaf symptoms and growth after the same time. Seed reserves can delay the appearance of a deficiency.
+
+Example (vii)
+Why include a group given a complete mineral solution?
+Solution
+It shows how seedlings grow when the required elements are supplied under the shared conditions. This gives a baseline for judging changes in the omission group.
+
+Example (viii)
+The only supply of nitrogen and potassium in a trial comes from potassium nitrate. A student removes it to test nitrogen alone. What is wrong with that comparison?
+Solution
+Removing potassium nitrate also removes potassium. A growth change could be due to lack of either element. The nitrogen-omission group needs an alternative potassium supply so nitrogen is the intended difference.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In an omission experiment the complete group and the phosphorus-free group both become stunted. What should you check before concluding that phosphorus has no effect?
+Solution
+Check the shared conditions and the complete solution. For example, weak light or poor aeration could restrict both groups. A healthy complete group gives a baseline for identifying the additional effect of leaving out phosphorus.
+
+Example (x)
+An old leaf is yellow between green veins, and a young leaf on the same plant remains green. Another plant has brown edges on old leaves. What evidence would you record and what would you investigate first?
+Solution
+Record which leaves became affected first and where the colour changed. The first pattern suggests magnesium shortage, and the second suggests potassium shortage. Compare each with healthy plants of the same type and use controlled nutrient comparisons to check the explanation.
+
+DEFINITION OF TERMS
+Mineral nutrition — The way a plant obtains and uses mineral elements.
+Ion — A particle carrying an electric charge.
+Macronutrient — An element required in relatively large amounts.
+Micronutrient — An element required in relatively small amounts.
+Deficiency — A shortage of a substance the organism needs.
+Chlorosis — Loss of normal green colour in plant tissue.
+Interveinal chlorosis — Yellowing between veins that remain greener.
+Culture solution — Water containing dissolved nutrients for growing plants.
+Omission experiment — A comparison in which one required element is left out of a treatment.
+
+QUICK UNDERSTANDING CHECK
+1. In what form do roots mainly absorb mineral elements? Answer: As dissolved ions.
+2. Does a micronutrient become optional because little is needed? Answer: No. A small amount can still be essential.
+3. Which deficiency often causes widespread yellowing of older leaves and poor growth? Answer: Nitrogen deficiency.
+4. Which shortage commonly produces scorched margins on older leaves? Answer: Potassium shortage.
+5. What solution does the control group receive in an omission experiment? Answer: A complete mineral solution.
+
+PRACTICE CONNECTION
+For a deficiency question, check the age of the leaves, the part of each leaf affected and the pattern of growth. For an experiment, identify the one element that differs from the complete solution.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -2483,6 +2885,105 @@ For an unlabelled organ diagram, use the body region, shape and neighbouring str
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-modes-and-types-of-nutrition': [
+      figure('Compare where the carbon in food comes from in the two main modes.',
+        'An autotroph uses carbon dioxide to make organic food, using light or chemical energy. A heterotroph takes in organic food made by another organism.',
+        172, `
+        <rect x="14" y="12" width="432" height="69" rx="9" fill="#e1eed2" stroke="#8ba879"/>
+        <rect x="14" y="91" width="432" height="69" rx="9" fill="#e2edf7" stroke="#88a6be"/>
+        <g font-weight="700"><text x="29" y="39">Autotroph · maize</text><text x="29" y="118">Heterotroph · sheep</text></g>
+        <text x="29" y="65">Carbon dioxide → carbon in new sugars</text>
+        <text x="29" y="144">Carbon in plant food → carbon in the body</text>`,
+        'Follow the carbon source to classify the organism. An autotroph makes organic food. A heterotroph uses organic food already made.'),
+      figure('Follow the food in a holozoic animal and in a saprotrophic fungus.',
+        'An animal takes in food before digesting and absorbing it. A saprotrophic fungus releases enzymes onto dead food and absorbs the products of external digestion.',
+        229, `
+        <g fill="#e5eff6" stroke="#86a9bf"><rect x="12" y="38" width="208" height="176" rx="9"/><rect x="239" y="38" width="208" height="176" rx="9"/></g>
+        <g text-anchor="middle">
+          <text x="116" y="25" font-weight="700">Holozoic animal</text><text x="343" y="25" font-weight="700">Saprotrophic fungus</text>
+          <text x="116" y="72">Takes in food</text><text x="343" y="72">Releases enzymes</text>
+          <text x="116" y="130">Digests it inside</text><text x="343" y="130">Digests food outside</text>
+          <text x="116" y="187">Absorbs products</text><text x="343" y="187">Absorbs products</text>
+        </g>
+        <path d="M116 80v27m-5-5 5 5 5-5 M116 138v27m-5-5 5 5 5-5 M343 80v27m-5-5 5 5 5-5 M343 138v27m-5-5 5 5 5-5" fill="none" stroke="#355d72" stroke-width="2"/>`,
+        'Both absorb products of digestion. In the animal the food enters before digestion. In the fungus digestion starts outside.')
+    ],
+    'biology-photosynthesis-reactions': [
+      figure('Trace the inputs into a leaf and the products that leave or are stored.',
+        'Light and carbon dioxide reach the leaf from outside. Water arrives through xylem. The leaf releases oxygen and can store carbohydrate as starch.',
+        225, `
+        <path d="M175 119Q194 63 279 68Q275 157 194 153Z" fill="#a9cb8f" stroke="#568355" stroke-width="2.5"/>
+        <path d="M169 169L255 95m-47 42-4-29m22 15 25 2" stroke="#568355" stroke-width="2" fill="none"/>
+        <path d="M222 30v36m-5-6 5 6 5-6 M106 98h64m-6-5 6 5-6 5 M106 151h66m-6-5 6 5-6 5 M280 104h64m-6-5 6 5-6 5 M255 153q30 33 86 22m-7-4 7 4-5 7" fill="none" stroke="#2d5972" stroke-width="2.3"/>
+        <text x="198" y="23">Light</text><text x="15" y="93">Carbon</text><text x="15" y="115">dioxide</text>
+        <text x="17" y="146">Water via</text><text x="17" y="168">xylem</text>
+        <text x="355" y="110">Oxygen</text><text x="347" y="171">Sugars</text><text x="265" y="206">Some stored as starch</text>`,
+        'Light supplies the energy. Carbon dioxide and water supply atoms used by the plant. Oxygen leaves the leaf.'),
+      figure('Follow the exchange of materials between the thylakoid and the stroma.',
+        'Inside a chloroplast, light-dependent reactions in thylakoid membranes produce ATP, NADPH and oxygen. ATP and NADPH are used in the stroma to help make carbohydrate from carbon dioxide.',
+        249, `
+        <rect x="15" y="24" width="430" height="209" rx="34" fill="#edf4dd" stroke="#92a878" stroke-width="2"/>
+        <rect x="32" y="60" width="174" height="144" rx="10" fill="#c5e0b6" stroke="#8aa87b"/>
+        <rect x="257" y="60" width="171" height="144" rx="10" fill="#e1ecd2" stroke="#97af79"/>
+        <g text-anchor="middle"><text x="120" y="89" font-weight="700">Thylakoid</text><text x="120" y="111">membranes</text><text x="120" y="147">Light + water</text><text x="120" y="178">Oxygen released</text>
+        <text x="342" y="89" font-weight="700">Stroma</text><text x="342" y="111">Calvin cycle</text><text x="342" y="147">Carbon dioxide</text><text x="342" y="178">Sugars formed</text></g>
+        <rect x="197" y="121" width="68" height="54" rx="8" fill="#f7f3d9" stroke="#b6a978"/>
+        <path d="M203 146h56m-7-5 7 5-7 5" stroke="#305468" stroke-width="2" fill="none"/>
+        <text x="214" y="137" font-size="14">ATP</text><text x="207" y="166" font-size="14">NADPH</text>`,
+        'The arrow shows the supplies the Calvin cycle receives from the light-dependent stage.'),
+      figure('Read the rate graph before deciding which factor is limiting.',
+        'At constant temperature, the photosynthesis rate rises with light and then levels off. The curve at higher carbon dioxide reaches a higher plateau than the curve at lower carbon dioxide.',
+        245, `
+        <path d="M68 30v165h364m-7-5 7 5-7 5 M63 37l5-7 5 7" fill="none" stroke="#345568" stroke-width="2"/>
+        <path d="M68 193Q153 132 200 86Q228 65 275 64H418" fill="none" stroke="#467c5c" stroke-width="3.5"/>
+        <path d="M68 193Q140 138 175 125Q200 115 252 115H418" fill="none" stroke="#80558c" stroke-width="3.5"/>
+        <text x="276" y="51">Higher CO₂</text><text x="276" y="104">Lower CO₂</text>
+        <text x="205" y="226">Light intensity</text>
+        <text x="24" y="175" transform="rotate(-90 24 175)">Photosynthesis rate</text>`,
+        'At strong light, compare the rates at the same horizontal position. The higher carbon dioxide supply supports a higher rate in this schematic comparison.')
+    ],
+    'biology-testing-photosynthesis': [
+      figure('Compare the covered and exposed parts of the same leaf.',
+        'Before exposure, an opaque band covers a strip of a green leaf. After the starch test, the exposed areas are blue-black and the covered band is yellow-brown.',
+        172, `
+        <g text-anchor="middle" font-weight="700"><text x="110" y="26">During exposure</text><text x="347" y="26">After iodine</text></g>
+        <path d="M21 91Q96 24 199 90Q103 151 21 91Z" fill="#8cb474" stroke="#5b804c" stroke-width="2"/>
+        <rect x="87" y="51" width="43" height="78" rx="4" fill="#676c74"/>
+        <path d="M257 91Q332 24 435 90Q339 151 257 91Z" fill="#343e68" stroke="#414065" stroke-width="2"/>
+        <defs><clipPath id="biology-light-starch-leaf"><path d="M257 91Q332 24 435 90Q339 151 257 91Z"/></clipPath></defs>
+        <rect x="323" y="45" width="43" height="88" fill="#d9a76f" clip-path="url(#biology-light-starch-leaf)"/>
+        <text x="63" y="151">Opaque band</text><text x="284" y="151">Yellow-brown band</text>`,
+        'Blue-black areas had light. The yellow-brown band corresponds to the area where the cover blocked light.'),
+      figure('Match the original green patches to the later starch result.',
+        'A variegated leaf has green and cream areas before the test. After iodine, the originally green areas turn blue-black while the originally cream areas stay yellow-brown.',
+        169, `
+        <g text-anchor="middle" font-weight="700"><text x="112" y="27">Before pigment removal</text><text x="346" y="27">After iodine</text></g>
+        <path d="M22 94Q91 30 199 92Q104 150 22 94Z" fill="#f3e8c8" stroke="#73875f" stroke-width="2"/>
+        <path d="M49 92Q83 53 126 72Q149 74 150 95Q106 124 49 92Z" fill="#82ad6f"/>
+        <path d="M256 94Q325 30 433 92Q338 150 256 94Z" fill="#d9a76f" stroke="#9d7959" stroke-width="2"/>
+        <path d="M283 92Q317 53 360 72Q383 74 384 95Q340 124 283 92Z" fill="#343e68"/>
+        <text x="35" y="148">Green centre patch</text><text x="270" y="148">Blue-black centre patch</text>`,
+        'The starch pattern can be matched to the original green pattern because both were recorded for the same leaf.')
+    ],
+    'biology-plant-mineral-nutrition': [
+      figure('Compare the amounts needed with the roles the elements play.',
+        'Plants need relatively large amounts of macronutrients such as nitrogen, phosphorus and potassium, and smaller amounts of micronutrients such as iron, manganese and zinc. Both groups contain essential elements.',
+        177, `
+        <g fill="#e7f0db" stroke="#a0b68b"><rect x="15" y="12" width="430" height="67" rx="8"/><rect x="15" y="90" width="430" height="67" rx="8"/></g>
+        <g font-weight="700"><text x="28" y="37">Macronutrients · needed in larger amounts</text><text x="28" y="115">Micronutrients · needed in smaller amounts</text></g>
+        <text x="28" y="62">Examples: nitrogen, phosphorus, potassium</text><text x="28" y="140">Examples: iron, manganese, zinc</text>`,
+        'Both groups contain elements essential for healthy growth. The names tell you about the relative amounts needed.'),
+      figure('Compare three patterns on older leaves.',
+        'Older leaves can show general yellowing with nitrogen shortage, a purplish colour with phosphorus shortage, or yellowing and brown margins with potassium shortage.',
+        191, `
+        <g text-anchor="middle" font-weight="700"><text x="76" y="28">Nitrogen</text><text x="230" y="28">Phosphorus</text><text x="382" y="28">Potassium</text></g>
+        <path d="M21 99Q73 37 133 67Q111 126 40 119Z" fill="#d6ce76" stroke="#8b9155" stroke-width="2"/>
+        <path d="M175 99Q227 37 287 67Q265 126 194 119Z" fill="#877598" stroke="#6c587a" stroke-width="2"/>
+        <path d="M327 99Q379 37 439 67Q417 126 346 119Z" fill="#a5ba79" stroke="#a86f4a" stroke-width="7"/>
+        <path d="M32 116l82-42 M186 116l82-42 M338 116l82-42" stroke="#5d7856" stroke-width="2" fill="none"/>
+        <g text-anchor="middle"><text x="76" y="151">Yellowing</text><text x="76" y="173">across leaf</text><text x="230" y="151">Purplish colour</text><text x="382" y="151">Scorched</text><text x="382" y="173">margins</text></g>`,
+        'These are common clues in some plants. Use leaf age and growth as well as colour, and confirm the cause with a comparison.')
+    ],
     'biology-flowering-plant-root-structure': [
       figure('Follow the route from the root hair to the xylem.',
         'Water moves from the soil through a root hair, across the cortex and endodermis, then through the central region to the xylem.',
