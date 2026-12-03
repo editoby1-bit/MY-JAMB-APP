@@ -2865,6 +2865,411 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For a deficiency question, check the age of the leaves, the part of each leaf affected and the pattern of growth. For an experiment, identify the one element that differs from the complete solution.`
+  },
+  {
+    id: 'biology-food-classes-and-balanced-diet',
+    title: 'Food Classes, Balanced Diet and Deficiency',
+    body: `1. WHICH NUTRIENTS SUPPLY ENERGY AND BUILD TISSUE?
+A nutrient is a substance in food that the body uses. A food can contain several nutrients. Beans, for example, supply both protein and carbohydrate. Foods are often grouped by the nutrient they are especially rich in, but this is a guide to what they supply.
+
+Carbohydrates, including sugars and starch, are a major source of energy. Rice, yam, cassava and maize contain starch. Digestion yields sugars such as glucose that cells can use in respiration. Proteins supply amino acids. The body uses these to build its own proteins for growth, repair and processes such as digestion. Beans, eggs and fish are common protein sources.
+
+Fats and oils are lipids. They supply and store energy, form part of cell membranes and help the body absorb certain vitamins. Groundnuts, seeds, palm oil and oily fish are examples of foods that supply lipids. Lipids also contribute to insulation when stored beneath the skin.
+
+Compare the main roles of carbohydrate, protein and lipids.
+
+Example (i)
+Why do growing tissues need amino acids?
+Solution
+Cells use amino acids to build proteins, including proteins needed to form and maintain tissues.
+
+Example (ii)
+Two meals supply the same amount of energy. One contains rice alone, and the other includes rice and beans. Explain how the second meal can supply more building material.
+Solution
+The meals provide equal energy in the comparison, but the beans can contribute more protein. Digestion releases amino acids from that protein for growth and repair. Energy content and nutrient content answer different questions.
+
+2. VITAMINS, MINERALS, WATER AND FIBRE
+Vitamins are organic substances needed in small amounts to keep body processes working. Vitamin C from foods such as oranges and guava helps the body make collagen, a protein that supports tissues. Vitamin D helps the body absorb calcium. Oily fish and certain fortified foods can supply vitamin D, and the skin can make it when exposed to sunlight.
+
+Minerals are elements the body needs. Calcium helps build bones and teeth. Iron is part of haemoglobin, the protein in red blood cells that carries oxygen. Sources include dairy foods for calcium and meat, beans or leafy greens for iron. Water is a solvent and transport medium. It also helps regulate temperature through sweating.
+
+Dietary fibre is material from plant foods that human digestive enzymes do not fully break down. Whole grains, vegetables, fruit and beans supply fibre. Some fibre helps increase the bulk of stool and supports its movement along the gut.
+
+Example (iii)
+Which mineral is needed to make the oxygen-carrying part of haemoglobin?
+Solution
+Iron. It forms part of haemoglobin and helps red blood cells carry oxygen.
+
+Example (iv)
+A learner says that drinking fruit juice and eating whole fruit always have the same effect on stool bulk. What detail would help assess the claim?
+Solution
+Compare their fibre content. Whole fruit usually supplies more fibre than strained juice. Even if both supply water and some vitamins, the amount of fibre can differ.
+
+3. WHAT MAKES A DIET BALANCED?
+A balanced diet supplies enough energy and suitable amounts of the nutrients a person needs. This includes carbohydrates, proteins, fats, vitamins, minerals and water, along with dietary fibre. Suitable amounts vary with factors such as age, growth and activity. Balance can be achieved across meals over time.
+
+A meal of rice, beans, leafy vegetables and fish can supply several nutrients. Rice contributes starch. Beans and fish contribute protein. Beans and vegetables contribute fibre, and the vegetables supply vitamins and minerals. The food names give clues, while the portion sizes and the rest of the diet affect how much each nutrient supplies.
+
+Example (v)
+How could adding leafy vegetables change a meal made only of plain rice?
+Solution
+The vegetables can provide additional vitamins, minerals and fibre. The rice remains a source of carbohydrate.
+
+Example (vi)
+Two learners each eat from the same six food classes in a day. Can you conclude that their diets are equally balanced?
+Solution
+Check the amounts and each learner’s needs. Very small servings may supply too little of a nutrient, and someone who is more active may need more energy. A list of food classes cannot show whether the amounts are suitable.
+
+4. HOW SHORTAGES AFFECT THE BODY
+A nutrient deficiency develops when the body gets or uses too little of a required nutrient over time. Scurvy results from a severe shortage of vitamin C. The body struggles to maintain collagen-rich tissues, which helps explain symptoms such as bleeding gums and poor wound healing.
+
+Rickets occurs when growing bones fail to mineralise properly. Vitamin D deficiency is a common cause, and very low calcium intake can also contribute. Bones can become soft or bowed. In a school question linking rickets to a vitamin shortage, vitamin D is the expected connection.
+
+Kwashiorkor is a form of severe malnutrition associated with nutritional deprivation. The usual school comparison links it to severe protein shortage. A key feature is oedema, which is swelling caused by fluid collecting in tissues. Severe energy shortage with marked wasting is classically associated with marasmus. Real cases can combine several problems.
+
+Compare the textbook clues for three nutrition-related conditions.
+
+Example (vii)
+Which vitamin shortage is linked to scurvy?
+Solution
+Vitamin C deficiency. Vitamin C is needed for normal collagen formation.
+
+Example (viii)
+A question describes poor mineralisation of growing bones in a child who has severely low vitamin D. Explain the link in two steps.
+Solution
+Vitamin D helps the intestine absorb calcium. When vitamin D is very low, calcium absorption can fall and growing bones may fail to mineralise properly.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Diet A supplies plenty of energy, but it contains very few protein sources. Diet B supplies protein and adequate energy but very little vitamin C over a long period. Name the risk most directly linked to each shortage in a school question.
+Solution
+Severe protein deficiency in A is classically linked with kwashiorkor. A severe vitamin C shortage in B can lead to scurvy. Both energy intake and specific nutrients matter.
+
+Example (x)
+A student compares two meals using only their energy values. What additional information would help assess which provides more support for bone development and tissue repair?
+Solution
+Compare calcium and vitamin D for bones and protein for tissue repair. Consider serving sizes because they determine the amounts actually supplied.
+
+DEFINITION OF TERMS
+Nutrient — A substance in food used by the body.
+Carbohydrate — A nutrient class including sugars and starch, which can supply energy.
+Protein — A substance made of amino acids that supports processes such as growth and repair.
+Lipid — A group of substances including fats and oils.
+Dietary fibre — Plant material that human digestive enzymes do not fully break down.
+Balanced diet — A pattern of eating that supplies energy and nutrients in amounts suitable for the person’s needs.
+Nutrient deficiency — A shortage of a nutrient the body requires.
+Oedema — Swelling caused by excess fluid collecting in tissues.
+
+QUICK UNDERSTANDING CHECK
+1. Which nutrient supplies amino acids after digestion? Answer: Protein.
+2. Which mineral forms part of haemoglobin? Answer: Iron.
+3. What is the main vitamin deficiency associated with scurvy? Answer: Vitamin C deficiency.
+4. Which vitamin deficiency can cause rickets in children? Answer: Vitamin D deficiency.
+5. What textbook clue often distinguishes kwashiorkor from marasmus? Answer: Oedema, or swelling from fluid in the tissues.
+
+PRACTICE CONNECTION
+Link each food to a nutrient and each nutrient to a job. For a deficiency question, explain the process that is affected and how it produces the clue in the question.`
+  },
+  {
+    id: 'biology-food-tests',
+    title: 'Food Tests and How to Read Their Results',
+    body: `1. TESTING FOOD FOR STARCH
+A food test uses a reagent, a substance that gives an observable result when it reacts with a particular substance in a sample. One food may contain several nutrients, so divide a sample into fresh portions for separate tests. In the starch test, add iodine solution to food or to a suitable food mixture. A blue-black colour shows that starch is present. The iodine stays yellow-brown when no starch is detected.
+
+A positive control is a sample known to contain the nutrient being tested. A negative control, such as water in these tests, is expected to give no positive result. Known starch and water can check that iodine is working and show how the two results differ.
+
+Example (i)
+Iodine turns blue-black on a cut piece of yam. What substance has been detected?
+Solution
+Starch. Blue-black is the positive result for iodine in this test.
+
+Example (ii)
+Neither a food sample nor a known starch sample turns blue-black. What should be checked before deciding what the food contains?
+Solution
+The positive control has failed. Check the iodine and the procedure. The food result is hard to interpret until known starch produces the expected colour.
+
+2. BENEDICT’S TEST FOR REDUCING SUGARS
+Glucose and maltose are reducing sugars. They can react with the copper-based reagent in Benedict’s solution when warmed in a hot water bath. Blue is the starting colour. A positive test can produce green, yellow, orange or brick-red, depending in part on the amount of reducing sugar under the same test conditions. A precipitate is a solid formed in the mixture. An orange or brick-red precipitate is a clear positive result.
+
+Compare the colour changes in the iodine and Benedict’s tests.
+
+Sucrose is a non-reducing sugar. A sample containing sucrose can stay blue in the ordinary Benedict’s test. In the school comparison, a fresh portion is first hydrolysed, meaning the sucrose is broken into simpler sugars, and the solution is neutralised before testing. A result that changes from negative before hydrolysis to positive afterwards supports the presence of a sugar that was initially non-reducing.
+
+Example (iii)
+Benedict’s solution turns orange after a sample is warmed. What does the result show?
+Solution
+The sample contains a reducing sugar. The test alone does not identify which one.
+
+Example (iv)
+A sample stays blue in the ordinary test but turns brick-red after hydrolysis and neutralisation. Explain both observations.
+Solution
+The original sample had no detectable reducing sugar. Hydrolysis released reducing sugars from a substance such as sucrose, giving a positive result in the second test. Compare fresh portions so the treatments are distinct.
+
+3. THE BIURET TEST FOR PROTEIN
+Proteins are chains of amino acids joined by peptide bonds. In the Biuret test, copper ions in an alkaline mixture interact with these bonds. A lilac or purple colour is a positive result. The mixture stays blue when no such colour develops. Use the unheated Biuret test for protein, and use Benedict’s with warming for reducing sugar.
+
+If the starting food mixture is already coloured, compare it with an untreated portion as well as the controls. Look for the new colour produced by the test, and record the test and observation together.
+
+Example (v)
+A food mixture turns lilac with Biuret reagent. What has been detected?
+Solution
+Protein or sufficiently long chains containing peptide bonds. Lilac is the usual positive result.
+
+Example (vi)
+Two tubes start blue. One turns purple without heating and the other forms an orange precipitate after warming. Link each result to the correct test and substance.
+Solution
+Purple in the unheated Biuret test indicates protein. The orange precipitate after warming with Benedict’s indicates reducing sugar. The starting colour alone cannot distinguish the two tests.
+
+4. THE EMULSION TEST FOR LIPIDS
+In the ethanol emulsion test, ethanol extracts lipid from the sample. When the ethanol extract is added to water, the lipid forms many tiny droplets. Their mixture looks milky white and is called an emulsion. A clear result gives no evidence of detectable lipid. These demonstrations use ethanol away from flames.
+
+View the clear and milky tubes side by side.
+
+Use a suitable extract so that bits of food do not make both tubes cloudy from the start. Run a known lipid sample as a positive control and water as a negative control. In a school paper, another test for lipids is the lasting translucent mark that oil leaves on paper after a water spot has dried.
+
+Example (vii)
+What result indicates lipid in the ethanol emulsion test?
+Solution
+A white, cloudy emulsion forms when the ethanol extract is added to water.
+
+Example (viii)
+A student adds ethanol and water directly to a food mixture that is already cloudy. How would you make the observation easier to interpret?
+Solution
+Use a clearer ethanol extract in a fresh comparison and run the controls. Look for new milkiness that forms when the extract meets water, so particles already present are less likely to be confused with a positive result.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Fresh portions of one food turn blue-black with iodine, stay blue with warmed Benedict’s and turn lilac with Biuret. Which nutrients do the results support?
+Solution
+Iodine detects starch and Biuret detects protein. The Benedict’s test gives no evidence of detectable reducing sugar. Starch is a carbohydrate, so its presence is compatible with the negative Benedict’s result.
+
+Example (x)
+A group wants to compare reducing sugar in two fruit extracts using Benedict’s. One uses twice as much extract and a longer heating time. How can it make the comparison fairer?
+Solution
+Use the same amount of extract and Benedict’s solution, heat both at the same temperature for the same time, and compare them with controls. Differences in sample amount and heating can change the colour independently of sugar concentration.
+
+DEFINITION OF TERMS
+Reagent — A substance used to produce a result in a chemical test.
+Positive control — A known positive sample that checks whether the test can show its expected change.
+Negative control — A comparison expected to give no positive result.
+Reducing sugar — A sugar such as glucose or maltose that can react with warmed Benedict’s solution.
+Precipitate — A solid that forms in a mixture during a reaction.
+Hydrolysis — The breaking down of a substance through reaction with water.
+Peptide bond — A link joining amino acids in a protein chain.
+Emulsion — A mixture in which tiny droplets of one liquid are dispersed through another.
+
+QUICK UNDERSTANDING CHECK
+1. Which reagent tests for starch? Answer: Iodine solution.
+2. Which test can produce a brick-red precipitate after warming? Answer: Benedict’s test for reducing sugar.
+3. What is the positive Biuret colour? Answer: Lilac or purple.
+4. What does a white emulsion indicate in the ethanol test? Answer: Lipid.
+5. Why use fresh portions for the tests? Answer: Reagents and treatments from one test could interfere with another.
+
+PRACTICE CONNECTION
+For each tube, write the reagent, treatment, observation and conclusion. Use the controls to decide whether the result can be interpreted.`
+  },
+  {
+    id: 'biology-mammalian-teeth',
+    title: 'Mammalian Teeth and Dental Formulae',
+    body: `1. INSIDE A TYPICAL TOOTH
+The crown is the part of a tooth above the gum. The root anchors it in the jaw, and the neck is the region near the gum where crown and root meet. Enamel is the hard outer covering of the crown. Below it is dentine, a strong tissue that forms most of the tooth. At the centre is the pulp cavity, which contains living tissue with nerves and blood vessels. A thin layer called cementum covers the root and helps attach it to supporting fibres. Those fibres hold the root in its socket.
+
+Follow the layers from the surface of the crown towards the pulp.
+
+Chewing is mechanical digestion. It breaks large pieces into smaller pieces and increases the surface area exposed to digestive juices. The shape of a tooth affects how it acts on food.
+
+Example (i)
+What is the hard outer covering of the crown?
+Solution
+Enamel. It protects the crown as the tooth bites or grinds food.
+
+Example (ii)
+A drawing shows a crack in the crown reaching the soft centre. Which structure has the crack reached, and why may this cause pain?
+Solution
+It has reached the pulp cavity. The tissue there contains nerves, which can respond when the area is injured or irritated.
+
+2. FOUR TYPES OF TEETH AND THEIR JOBS
+Incisors are front teeth that cut or nip food. In humans their edges are chisel-like. Canines typically have a pointed crown that can grip or tear. Premolars lie behind the canines. Their raised surfaces can crush food and, in some mammals, help slice it. Molars at the back often have broad surfaces for grinding, though their shapes vary with diet.
+
+The same tooth type can work differently across mammals. Many sheep cheek teeth have strong ridges that grind plant material, while a dog has sharp surfaces on some cheek teeth for shearing flesh. In a dog, the upper fourth premolar and lower first molar on each side form the main carnassial pair. Carnassial teeth work like blades sliding past each other.
+
+Example (iii)
+Which teeth usually begin cutting a piece of fruit in humans?
+Solution
+The incisors. Their front position and cutting edges make them suitable for biting off pieces.
+
+Example (iv)
+A tooth is at the back of the jaw and has a sharp edge. A student labels it a canine because it is sharp. How could you check?
+Solution
+Use its position as well as its shape. A canine lies behind the incisors. A sharp tooth farther back can be a premolar or molar adapted for slicing, as with a dog’s carnassial pair.
+
+3. HOW TO READ A DENTAL FORMULA
+A dental formula records the number of incisors (I), canines (C), premolars (P) and molars (M) on one side of the upper and lower jaws. Each pair is written upper/lower. To count all teeth, add both rows and multiply by two for the other side.
+
+An adult human’s full permanent formula is I 2/2, C 1/1, P 2/2, M 3/3. On one side the upper jaw has 2 + 1 + 2 + 3 = 8 teeth, and the lower jaw also has 8. The full complement is 2 × (8 + 8) = 32. The formula includes the third molars, commonly called wisdom teeth.
+
+Example (v)
+In the pair M 3/2, how many molars are on one side of the lower jaw?
+Solution
+Two. The lower number gives the count for one side of the lower jaw.
+
+Example (vi)
+An adult human has all the teeth in the usual formula except the four wisdom teeth. How many teeth are present, and how does the recorded molar pair change?
+Solution
+There are 32 − 4 = 28 teeth. Losing one third molar on each side of each jaw leaves M 2/2. The other tooth counts stay the same.
+
+4. COMPARING HUMAN, SHEEP AND DOG
+A typical adult sheep has no upper incisors or upper canines. At the front it presses its lower teeth against a tough dental pad to crop plants. Its cheek teeth grind plant matter. In anatomical notation its formula is I 0/3, C 0/1, P 3/3, M 3/3. The lower canine resembles and acts like an incisor. School or veterinary tables that count it as a fourth lower incisor write I 0/4, C 0/0 instead. Both conventions count the same 32 teeth.
+
+A typical adult dog has I 3/3, C 1/1, P 4/4, M 2/3. The upper row totals 10 on one side and the lower row totals 11. Both sides have 42 teeth. Its prominent canines help grip and tear.
+
+Compare the upper and lower tooth counts for the three mammals.
+
+Example (vii)
+Which structure does a sheep use in place of upper incisors to crop food?
+Solution
+The dental pad. It provides a firm surface against which the lower front teeth press.
+
+Example (viii)
+How many more molars does a typical adult dog have in its lower jaw than its upper jaw?
+Solution
+Per side the numbers are three below and two above. Both sides give six lower molars and four upper molars. The lower jaw has two more molars.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two tables list sheep as I 0/3, C 0/1 and I 0/4, C 0/0. Does the second table describe an extra lower tooth on each side?
+Solution
+Each table counts four lower front teeth per side. The first names one of them a canine. The second counts that incisor-like canine with the incisors. The total stays the same.
+
+Example (x)
+An unknown adult formula is I 3/3, C 1/1, P 4/4, M 2/3. Identify the mammal in this lesson, calculate its total and give two ways the teeth handle food.
+Solution
+The formula fits a dog. The upper sum is 10 and the lower sum is 11 per side, giving 2 × (10 + 11) = 42. The canines help grip prey or tear food, and the carnassial teeth shear it.
+
+DEFINITION OF TERMS
+Crown and root — The crown is above the gum and the root anchors the tooth in the jaw.
+Enamel — A hard outer covering of the tooth crown.
+Dentine — Strong tissue forming most of a tooth.
+Pulp cavity — The central space containing tissue with nerves and blood vessels.
+Cementum — A thin covering on a tooth root that helps anchor it to supporting fibres.
+Carnassials — The main shearing pair of cheek teeth in each side of a dog’s mouth.
+Dental formula — The numbers of tooth types on one side of the upper and lower jaws.
+Dental pad — A tough surface used with the lower front teeth to crop food in mammals such as sheep.
+
+QUICK UNDERSTANDING CHECK
+1. Which tissue forms most of a tooth? Answer: Dentine.
+2. Which teeth at the front usually cut food? Answer: Incisors.
+3. What does the lower number in a tooth pair represent? Answer: The number of that type on one side of the lower jaw.
+4. How many teeth are included in a full adult human permanent formula? Answer: 32.
+5. What is the total in the usual adult dog formula? Answer: 42.
+
+PRACTICE CONNECTION
+When calculating from a formula, add the upper and lower counts for one side, then double the result. Use tooth position and shape together to infer what the animal does with food.`
+  },
+  {
+    id: 'biology-mammalian-digestion-and-absorption',
+    title: 'Mammalian Digestion, Absorption and Assimilation',
+    body: `1. HOW FOOD MOVES THROUGH THE ALIMENTARY CANAL
+The alimentary canal is a continuous tube from the mouth to the anus. Ingestion takes food into the mouth. Mechanical digestion breaks it into smaller pieces. Chemical digestion uses enzymes to break large molecules into smaller molecules the body can absorb. Food moves down the oesophagus by peristalsis, waves of muscle contraction in the wall of the tube.
+
+Follow food from the mouth through the canal.
+
+The stomach is a muscular sac that churns food. The small intestine receives the mixture and completes most digestion and absorption. The large intestine absorbs remaining water and salts and compacts the residue. The rectum stores faeces before they leave through the anus. Removal of undigested material is egestion. Excretion removes wastes produced by the body, such as urea.
+
+Example (i)
+What moves swallowed food through the oesophagus?
+Solution
+Peristalsis. Coordinated contractions in the wall push the food along the tube.
+
+Example (ii)
+A food particle is chewed into smaller pieces, but its starch molecules are still intact. Which stage has happened and why can the next one now work more easily?
+Solution
+It has undergone mechanical digestion. The smaller pieces expose more surface to digestive juices. Chemical digestion can then break the starch molecules into smaller sugars.
+
+2. ENZYMES, THEIR TARGETS AND THEIR PRODUCTS
+A digestive enzyme is a protein that speeds the breakdown of food. Its substrate is the substance it acts on. Enzymes act on particular substrates and work best within a suitable range of pH and temperature. High temperatures can denature an enzyme, meaning its shape changes so it works poorly or stops working.
+
+Salivary amylase starts acting on starch in the mouth. Pancreatic amylase continues in the small intestine. Both form smaller sugars including maltose. Maltase in the intestine breaks maltose into glucose. Proteases break proteins into smaller chains and ultimately amino acids. Pepsin starts protein digestion in the acidic stomach. Pancreatic proteases and intestinal peptidases continue the work in the small intestine. Pancreatic lipase breaks down fats mainly into fatty acids and monoglycerides. Many school summaries list fatty acids and glycerol as the simplified end products of fat digestion.
+
+Trace how different enzymes act on starch, protein and fat.
+
+Example (iii)
+Which enzyme converts maltose to glucose?
+Solution
+Maltase. Amylase acts earlier on starch to form smaller sugars including maltose.
+
+Example (iv)
+An enzyme digests egg protein best in acid. A second enzyme acts on starch. Which one is consistent with pepsin, and which test could indicate that the starch in the second mixture is disappearing?
+Solution
+The acid-working protein enzyme is consistent with pepsin. Test separate samples from the starch mixture with iodine. As starch is used up, the blue-black result becomes weaker or disappears. Iodine checks for remaining starch.
+
+3. HOW ACCESSORY ORGANS HELP THE SMALL INTESTINE
+The duodenum is the first part of the small intestine. It receives bile made by the liver and stored in the gall bladder. Bile emulsifies fats, meaning it disperses large fat drops into smaller ones. This increases the surface area available to lipase. Bile helps prepare the fat physically. Lipase breaks fat molecules down chemically.
+
+The pancreas releases digestive enzymes into the duodenum through a duct. Its secretion also contains bicarbonate, which helps neutralise acid in the mixture arriving from the stomach. This provides conditions that suit many intestinal and pancreatic enzymes.
+
+Example (v)
+Which organ makes bile and which stores it?
+Solution
+The liver makes bile. The gall bladder stores it and releases it when needed.
+
+Example (vi)
+Suppose a fat mixture receives bile but no working lipase. What can still happen, and which result would be reduced?
+Solution
+Bile can still disperse large fat drops into smaller droplets. Chemical breakdown of the fat molecules into products such as fatty acids is reduced because active lipase is missing.
+
+4. WHERE DIGESTED NUTRIENTS GO
+Absorption is the movement of digested nutrients across the gut wall into blood or lymph. A villus is a finger-like projection of the small intestine lining. Many villi increase the surface area. Each has a thin surface over a network of blood capillaries and a central lymph vessel called a lacteal.
+
+Trace the two main routes out of a villus.
+
+Glucose and amino acids enter blood capillaries. Much of the absorbed fat is rebuilt and packaged in intestinal cells, then enters lacteals. Lymph carries those fat packages to the bloodstream. Assimilation happens when cells use absorbed nutrients for energy, growth or storage. For example, muscles can use glucose in respiration, and the liver can store some glucose as glycogen.
+
+Example (vii)
+Why do many villi make absorption more effective?
+Solution
+They increase the surface in contact with the digested food. Capillaries and lacteals then carry absorbed materials away.
+
+Example (viii)
+Glucose passes from the intestine into blood and later becomes glycogen in liver cells. Name the two processes.
+Solution
+Crossing the gut wall into blood is absorption. Converting the absorbed glucose into a storage substance in liver cells is assimilation.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A sample from the small intestine contains little starch, but an injured intestinal lining absorbs glucose poorly. Explain how both can be true.
+Solution
+Enzymes can still break down starch in the intestinal contents. Absorption is a later step that depends on transfer across the lining. Poor absorption can occur even when digestion has produced glucose.
+
+Example (x)
+Food is digested normally, but the lacteals in a section of the intestine carry away very little material. Which nutrient route is especially affected?
+Solution
+Transport of much of the absorbed fat is affected because fat packages normally enter the lacteals. Glucose and amino acids mainly use the blood capillaries, which form a different route.
+
+DEFINITION OF TERMS
+Alimentary canal — The continuous tube through which food passes from mouth to anus.
+Ingestion — Taking food into the body.
+Peristalsis — Waves of muscle contraction that move contents along a tube.
+Digestive enzyme and substrate — The enzyme speeds breakdown. Its substrate is the substance it acts on.
+Emulsification — Dispersal of large fat drops into smaller droplets.
+Villus and lacteal — A villus is a projection that increases absorptive area. A lacteal is the lymph vessel within it.
+Absorption — Movement of digested nutrients across the gut wall into blood or lymph.
+Assimilation — Use or storage of absorbed nutrients by cells.
+Egestion — Removal of undigested material from the alimentary canal.
+
+QUICK UNDERSTANDING CHECK
+1. Which enzyme in saliva starts starch digestion? Answer: Amylase.
+2. Which enzyme starts protein digestion in the acidic stomach? Answer: Pepsin.
+3. What does bile do to fat drops? Answer: It disperses large drops into smaller droplets.
+4. Where in a villus do glucose and amino acids mainly enter? Answer: Blood capillaries.
+5. What is it called when cells use the nutrients they have absorbed? Answer: Assimilation.
+
+PRACTICE CONNECTION
+For a digestion question, track the location, enzyme, substrate and product. Then follow that product into blood or lymph and explain how a cell might use it.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -2885,6 +3290,98 @@ For a deficiency question, check the age of the leaves, the part of each leaf af
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-food-classes-and-balanced-diet': [
+      figure('Compare the main roles of carbohydrate, protein and lipids.',
+        'A comparison of the three main energy-providing nutrient classes. Rice supplies carbohydrate for energy. Beans supply protein for building tissues. Groundnuts supply lipid for energy and cell membranes.',
+        191, `
+        <g fill="#eaf3df" stroke="#96ac85"><rect x="14" y="12" width="432" height="49" rx="8"/><rect x="14" y="71" width="432" height="49" rx="8"/><rect x="14" y="130" width="432" height="49" rx="8"/></g>
+        <g font-weight="700"><text x="27" y="34">Carbohydrate</text><text x="27" y="93">Protein</text><text x="27" y="152">Lipids</text></g>
+        <text x="167" y="34">Rice · starch for energy</text><text x="167" y="93">Beans · amino acids for growth</text><text x="167" y="152">Groundnuts · fats and oils</text>
+        <text x="27" y="52" font-size="13">Sugar or starch</text><text x="27" y="111" font-size="13">Amino acid chains</text><text x="27" y="170" font-size="13">Fats and oils</text>`,
+        'Foods can provide several nutrients. The figure highlights one common contribution of each food.'),
+      figure('Compare the textbook clues for three nutrition-related conditions.',
+        'Scurvy is associated with a severe vitamin C shortage. Vitamin D deficiency can cause rickets. Nutritional oedema is a key feature of kwashiorkor.',
+        206, `
+        <g fill="#f5ecd8" stroke="#bca780"><rect x="13" y="14" width="434" height="48" rx="8"/><rect x="13" y="76" width="434" height="48" rx="8"/><rect x="13" y="138" width="434" height="48" rx="8"/></g>
+        <g font-weight="700"><text x="26" y="43">Scurvy</text><text x="26" y="105">Rickets</text><text x="26" y="167">Kwashiorkor</text></g>
+        <text x="157" y="35">Vitamin C shortage</text><text x="157" y="53">Collagen-rich tissues affected</text>
+        <text x="157" y="97">Often vitamin D shortage</text><text x="157" y="115">Growing bones poorly mineralised</text>
+        <text x="157" y="159">Severe malnutrition</text><text x="157" y="177">Oedema is an important clue</text>`,
+        'Connect each condition to the affected process or characteristic sign described in a school question.')
+    ],
+    'biology-food-tests': [
+      figure('Compare the colour changes in the iodine and Benedict’s tests.',
+        'Iodine changes from yellow-brown to blue-black when starch is present. Warmed Benedict’s can change from blue to orange or brick-red in the presence of a reducing sugar.',
+        202, `
+        <g font-weight="700" text-anchor="middle"><text x="113" y="24">Iodine · starch</text><text x="344" y="24">Benedict’s · warmed</text></g>
+        <path d="M229 15v175" stroke="#bac8cf" stroke-dasharray="4 4"/>
+        <g stroke="#4a6576" stroke-width="2"><path d="M41 66v51q0 17 18 17t18-17V66Z" fill="#ca955d"/><path d="M142 66v51q0 17 18 17t18-17V66Z" fill="#33364c"/><path d="M272 66v51q0 17 18 17t18-17V66Z" fill="#78b5d9"/><path d="M373 66v51q0 17 18 17t18-17V66Z" fill="#d67d43"/></g>
+        <path d="M85 96h48m-5-5 5 5-5 5 M316 96h48m-5-5 5 5-5 5" stroke="#32566b" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="14"><text x="59" y="161">Yellow-brown</text><text x="160" y="161">Blue-black</text><text x="290" y="161">Blue</text><text x="391" y="161">Orange shown</text><text x="391" y="183">One positive colour</text></g>`,
+        'The starting colours are on the left of each pair. A warmed Benedict’s test can give several positive colours.'),
+      figure('View the clear and milky tubes side by side.',
+        'After the ethanol extracts are mixed with water, a negative tube is clear and a positive tube has a milky emulsion of lipid droplets.',
+        199, `
+        <rect x="18" y="12" width="424" height="166" rx="9" fill="#e8f2f7" stroke="#9ebac9"/>
+        <g stroke="#4a6576" stroke-width="2"><path d="M87 45v78q0 19 23 19t23-19V45Z" fill="#d9ebf3"/><path d="M326 45v78q0 19 23 19t23-19V45Z" fill="#fffdf1"/></g>
+        <path d="M87 76h46m193 0h46" stroke="#829caa" stroke-width="2"/>
+        <g text-anchor="middle"><text x="110" y="163">Clear · negative</text><text x="349" y="163">Milky · positive</text></g>`,
+        'The cloudy lipid droplets appear when the ethanol extract is added to water.')
+    ],
+    'biology-mammalian-teeth': [
+      figure('Follow the layers from the surface of the crown towards the pulp.',
+        'A section through a typical tooth. Enamel surrounds the exposed crown, bulk dentine lies beneath it, and the pulp cavity continues into the root. The gum lies at the neck and cementum covers the root.',
+        273, `
+        <path d="M18 131q24-12 45 0t43 0t43 0t38 0v29H18Z" fill="#edb4b1"/>
+        <path d="M47 83Q34 38 62 24Q82 13 103 31Q128 10 149 25Q173 43 157 85Q145 110 138 136L132 233Q129 259 116 237L105 175Q101 160 96 177L80 235Q68 260 66 231L63 141Q59 112 47 83Z" fill="#c8aa87" stroke="#9b795f" stroke-width="2"/>
+        <path d="M47 83Q34 38 62 24Q82 13 103 31Q128 10 149 25Q173 43 157 85Q149 107 141 124H61Q57 105 47 83Z" fill="#f5f4ed" stroke="#8193a0" stroke-width="2"/>
+        <path d="M61 88Q46 51 70 39Q84 33 102 43Q123 31 140 40Q153 53 143 86Q132 113 127 146L123 226L108 171Q101 148 90 175L75 228L75 143Q72 112 61 88Z" fill="#ebcf8e"/>
+        <path d="M80 82Q103 63 126 82L117 121Q111 143 120 207L108 165Q101 146 94 165L81 208Q91 140 84 120Z" fill="#c87b86" stroke="#a15f71" stroke-width="1.5"/>
+        <path d="M151 41h50m-69 19h69m-85 38h85m-31 44h31m-70 52h70" stroke="#3f5b6b" stroke-width="1.5"/>
+        <text x="209" y="46">Enamel</text><text x="209" y="65">Dentine</text><text x="209" y="104">Pulp cavity</text><text x="209" y="148">Gum at neck</text><text x="209" y="200">Cementum</text>
+        <path d="M20 22h12m-6 0v104m-6 0h12 M20 160h12m-6 0v92m-6 0h12" stroke="#577286" fill="none" stroke-width="1.5"/>
+        <text x="322" y="77">Crown</text><text x="322" y="192">Root</text>`,
+        'The tooth is shown in section. Enamel is the crown covering, while cementum covers the root.'),
+      figure('Compare the upper and lower tooth counts for the three mammals.',
+        'One-side upper and lower dental formulae for adult human, sheep and dog, with totals of 32, 32 and 42 respectively. The sheep’s lower canine is counted separately in this diagram.',
+        224, `
+        <rect x="12" y="12" width="436" height="188" rx="9" fill="#e9f2f8" stroke="#9ab2c4"/>
+        <g font-weight="700"><text x="26" y="43">Adult</text><text x="133" y="43">I</text><text x="192" y="43">C</text><text x="251" y="43">P</text><text x="309" y="43">M</text><text x="365" y="43">Total</text></g>
+        <path d="M24 54h413 M24 95h413 M24 135h413" stroke="#a9bfcc"/>
+        <text x="24" y="81">Human</text><text x="125" y="81">2/2</text><text x="184" y="81">1/1</text><text x="243" y="81">2/2</text><text x="301" y="81">3/3</text><text x="380" y="81">32</text>
+        <text x="24" y="121">Sheep</text><text x="125" y="121">0/3</text><text x="184" y="121">0/1</text><text x="243" y="121">3/3</text><text x="301" y="121">3/3</text><text x="380" y="121">32</text>
+        <text x="24" y="161">Dog</text><text x="125" y="161">3/3</text><text x="184" y="161">1/1</text><text x="243" y="161">4/4</text><text x="301" y="161">2/3</text><text x="380" y="161">42</text>
+        <text x="24" y="186" font-size="14">Each pair shows upper/lower counts on one side.</text>`,
+        'The sheep row counts its incisor-like lower canine as a canine. Double the sum of each row’s upper and lower counts to get the total.')
+    ],
+    'biology-mammalian-digestion-and-absorption': [
+      figure('Follow food from the mouth through the canal.',
+        'Food passes from the mouth to the oesophagus, stomach, small intestine, large intestine, rectum and anus. Pancreatic juice and bile enter the first part of the small intestine from the side.',
+        271, `
+        <g fill="#f7ead7" stroke="#bba681"><rect x="18" y="12" width="424" height="57" rx="8"/><rect x="18" y="91" width="424" height="57" rx="8"/><rect x="18" y="170" width="424" height="57" rx="8"/></g>
+        <g text-anchor="middle"><text x="230" y="47">Mouth → oesophagus → stomach</text><text x="230" y="116">Small intestine begins at duodenum</text><text x="230" y="137" font-size="14">Bile and pancreatic juice enter here</text><text x="230" y="204">Large intestine → rectum → anus</text></g>
+        <path d="M230 73v13m-5-5 5 5 5-5 M230 152v13m-5-5 5 5 5-5" fill="none" stroke="#375d70" stroke-width="2"/>
+        <text x="35" y="254">Follow the arrows to trace the food pathway.</text>`,
+        'Food remains inside the canal. Bile and pancreatic juice reach the canal through ducts.'),
+      figure('Trace how different enzymes act on starch, protein and fat.',
+        'Amylase acts on starch to yield smaller sugars, including maltose. Maltase produces glucose from maltose. Proteases and peptidases act on proteins to give amino acids, while lipase acts on fat to give fatty acids and monoglycerides.',
+        239, `
+        <g fill="#edf4e6" stroke="#9ab28c"><rect x="13" y="11" width="434" height="65" rx="8"/><rect x="13" y="87" width="434" height="65" rx="8"/><rect x="13" y="163" width="434" height="65" rx="8"/></g>
+        <g font-weight="700"><text x="27" y="35">Starch</text><text x="27" y="111">Protein</text><text x="27" y="187">Fat</text></g>
+        <g font-size="16"><text x="27" y="59">Amylase → maltose · maltase → glucose</text><text x="27" y="135">Proteases and peptidases → amino acids</text><text x="27" y="211">Lipase → fatty acids and monoglycerides</text></g>`,
+        'Each row names the starting food molecule and the enzymes that help break it down. The starch row shows maltose as an intermediate step.'),
+      figure('Trace the two main routes out of a villus.',
+        'A villus has blood capillaries that receive glucose and amino acids and a central lacteal that receives packages containing absorbed fat.',
+        245, `
+        <path d="M112 222Q114 113 140 53Q170 11 200 55Q225 106 228 222Z" fill="#f4e4d6" stroke="#b38b74" stroke-width="2"/>
+        <path d="M135 218Q132 130 147 76Q157 55 165 75Q162 105 148 125Q136 148 135 218 M202 218Q207 141 189 82Q181 57 176 70Q176 103 194 127Q208 158 202 218" fill="none" stroke="#ab5358" stroke-width="5"/>
+        <path d="M173 217V111Q173 99 179 99Q185 99 185 111V217" fill="#b4d8ae" stroke="#5e8f62" stroke-width="2"/>
+        <path d="M63 81l79 35m-8-1 8 1-5-6 M257 122l-72 37m7-7-7 7 9-1" fill="none" stroke="#3e647a" stroke-width="2"/>
+        <text x="15" y="47">Glucose and</text><text x="15" y="68">amino acids</text><text x="264" y="117">Fat packages</text>
+        <path d="M138 184H77 M184 197h69" stroke="#58727d" stroke-width="1.5"/>
+        <g font-size="15"><text x="12" y="180">Blood</text><text x="12" y="197">capillaries</text><text x="260" y="203">Lacteal</text></g>`,
+        'A villus has a thin surface. Absorbed material is carried away in blood or lymph, depending on the nutrient.')
+    ],
     'biology-modes-and-types-of-nutrition': [
       figure('Compare where the carbon in food comes from in the two main modes.',
         'An autotroph uses carbon dioxide to make organic food, using light or chemical energy. A heterotroph takes in organic food made by another organism.',
