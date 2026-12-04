@@ -3675,6 +3675,403 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For each material, identify its source, the form or medium that carries it and its destination. For a circulation diagram, trace whether the fluid stays inside vessels.`
+  },
+  {
+    id: 'biology-respiratory-surfaces',
+    title: 'Gas Exchange Surfaces in Plants and Animals',
+    body: `1. WHAT MAKES A GOOD GAS EXCHANGE SURFACE?
+Gas exchange is the movement of gases between an organism and its surroundings. A respiratory surface is the boundary across which gases diffuse. Cellular respiration is the process inside cells that transfers energy from food to a usable form. Gas exchange supplies oxygen for aerobic respiration and can remove the carbon dioxide it produces.
+
+A good exchange surface is usually thin, moist and broad enough for the organism’s needs. A thin barrier shortens the diffusion distance. Moisture lets gases dissolve at the surface. A large area allows more exchange at once. Moving air or water can replace the oxygen used at the surface, and in many animals blood takes oxygen away from the other side. Both movements help maintain the difference that drives diffusion.
+
+Example (i)
+Why does a thin respiratory surface usually help oxygen enter faster?
+Solution
+Oxygen has a shorter distance to diffuse across the barrier.
+
+Example (ii)
+Two surfaces have the same area. One is dry, while the other is moist but has very little water or air moving past it. Explain one difficulty at each surface.
+Solution
+At the dry surface, oxygen has less moisture in which to dissolve before crossing. At the second surface, oxygen near the surface may be used faster than it is replaced. The resulting smaller concentration difference can slow diffusion.
+
+2. EXCHANGE THROUGH SKIN AND GILLS
+An earthworm exchanges gases through its moist skin. Blood vessels near the surface carry oxygen away and bring carbon dioxide back to the skin. In a thin flatworm, many cells are close enough to the body surface for diffusion over a short distance to supply them directly.
+
+Fish use gills. A gill has many filaments, and these bear thin plates called lamellae. They provide a large area where water and blood pass close together. In many fish, water and blood travel in opposite directions across a lamella. This is countercurrent flow. At each point, the water can remain richer in oxygen than the blood beside it, so oxygen keeps diffusing into the blood along the exchange surface.
+
+Follow water and blood in opposite directions across a gill surface.
+
+Example (iii)
+Where does oxygen come from when a fish exchanges gases at its gills?
+Solution
+It comes from oxygen dissolved in the water flowing over the gill surfaces.
+
+Example (iv)
+Water and blood enter a model gill from the same end and flow in the same direction. Why can oxygen transfer become weak before they reach the far end?
+Solution
+Oxygen moves to the blood and the difference between the two streams falls. When their oxygen levels become similar, net movement is small. Opposite flow helps keep a difference along more of the surface.
+
+3. GAS EXCHANGE THROUGH AIR TUBES AND LUNGS
+A grasshopper has openings called spiracles along the body. Air enters through them and moves along air tubes called tracheae. These branch into fine tracheoles that bring oxygen close to cells. Carbon dioxide travels the other way. Body movements can help move air through the tubes, especially during activity.
+
+A mammal also has a tube called the trachea, or windpipe. It leads towards two lungs. Air reaches tiny sacs, called alveoli, where oxygen enters blood. Blood then carries it to tissues. To distinguish the grasshopper system from the mammalian system, trace what carries oxygen on the final part of the route to a muscle cell.
+
+Example (v)
+What is the name for the external opening into an insect’s air tubes?
+Solution
+A spiracle. It gives outside air access to the branching tracheal system.
+
+Example (vi)
+Both an insect and a mammal have an air tube called a trachea. Compare the oxygen routes after those tubes.
+Solution
+In the insect, fine branches carry air near the cells and oxygen diffuses over a short distance to them. In the mammal, air reaches the alveoli and oxygen enters the blood, which carries it onwards.
+
+4. STOMATA AND LENTICELS IN PLANTS
+A stoma is a pore in the leaf surface. Two guard cells control its width. When guard cells take up water they become firm, or turgid, and their shape can open the pore. When they lose water they become less firm and the pore narrows. Open pores connect outside air to the spaces among leaf cells.
+
+Compare the open and narrowed pores at the leaf surface.
+
+Living plant cells respire in daylight and darkness. In daytime, a green leaf photosynthesising rapidly usually takes in more carbon dioxide than respiration supplies and releases more oxygen than it uses. In darkness, photosynthesis stops. A respiring leaf then takes in oxygen and gives out carbon dioxide overall. A lenticel is a small porous area in the protective outer layer of a woody stem that permits gas exchange with tissues inside.
+
+Example (vii)
+What makes a stoma open as guard cells take up water?
+Solution
+The cells become turgid. Their shape changes so the opening between them widens.
+
+Example (viii)
+A leaf releases oxygen overall at midday and releases carbon dioxide overall after dark. Explain why the leaf can still be respiring at midday.
+Solution
+Respiration continues. In bright light, photosynthesis can release oxygen faster than respiration uses it. After dark, photosynthesis stops, so the overall exchange reflects respiration.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A fish’s gill surface is broad and thin, but very little water moves over it. A second fish has a smaller exchange surface with a steady water supply. Why is area alone insufficient to decide which gets more oxygen?
+Solution
+Both area and the oxygen difference matter. Slow water flow can allow oxygen near the first fish’s gills to fall. Steady flow renews the supply at the second fish. Compare actual flow, dissolved oxygen and exchange area before drawing a conclusion.
+
+Example (x)
+A student blocks most leaf stomata in a model and then concludes that a woody stem must use stomata too. Which structure should they look for?
+Solution
+Look for lenticels, porous patches in the stem’s outer protective layer. Leaves and woody stems can exchange gases through different openings.
+
+DEFINITION OF TERMS
+Gas exchange — Movement of gases between an organism and its surroundings.
+Respiratory surface — A boundary across which gases diffuse.
+Lamella — A thin plate on a fish gill filament where exchange occurs.
+Countercurrent flow — Movement of two streams in opposite directions alongside one another.
+Spiracle and tracheole — A spiracle is an external opening. A tracheole is a fine branch that carries air near insect cells.
+Alveolus — A tiny lung sac across whose surface gases pass between air and blood.
+Guard cells — The two cells that control the opening of a stoma.
+Lenticel — A porous patch that lets gases pass through the protective outer layer of a woody stem.
+
+QUICK UNDERSTANDING CHECK
+1. Why does a short diffusion distance help a respiratory surface? Answer: Gases cross a thinner barrier more readily.
+2. Which fish gill structures provide the thin exchange plates? Answer: Lamellae.
+3. What carries air close to insect cells? Answer: Tracheoles.
+4. Which cells control the width of a stoma? Answer: Guard cells.
+5. What porous patches allow exchange in many woody stems? Answer: Lenticels.
+
+PRACTICE CONNECTION
+Name the surface, trace the route of oxygen and explain what maintains the gradient across the surface.`
+  },
+  {
+    id: 'biology-mammalian-breathing',
+    title: 'Mammalian Breathing and Gas Exchange in the Lungs',
+    body: `1. FROM THE NOSE TO THE AIR SACS
+Ventilation is movement of air into and out of the lungs. In a mammal such as a human, air enters through the nose or mouth and passes into the trachea. Rings of cartilage help hold the trachea open. Mucus traps particles and tiny moving hairs called cilia carry the mucus towards the throat.
+
+The trachea divides into two bronchi, each leading to a lung. They branch into smaller tubes called bronchioles. At the ends of the branches are many alveoli. An alveolus is a tiny air sac next to blood capillaries. Air travels through the tubes, and gases diffuse across the walls of the alveoli and nearby capillaries.
+
+Example (i)
+Which two tubes branch from the trachea and lead to the lungs?
+Solution
+The bronchi. Each bronchus leads to one lung and branches inside it.
+
+Example (ii)
+Air can enter a bronchus but a small bronchiole serving one group of alveoli is blocked. What happens to those sacs?
+Solution
+Their fresh-air supply is reduced even while other regions can still receive air. With less renewal of air, the local differences that drive gas exchange can decrease.
+
+2. HOW INHALATION BRINGS AIR IN
+Inhalation is breathing in. The diaphragm is a sheet of muscle beneath the lungs. During quiet inhalation it contracts and flattens, moving downward. The external intercostal muscles between the ribs help move the ribs upward and outward. The chest cavity enlarges and the lungs expand with it. The pressure inside the lungs briefly falls below outside air pressure, so air moves in.
+
+Use the two panels to trace changes in ribs, diaphragm and airflow.
+
+Think of the space inside a syringe as its plunger is pulled back. The space increases and, with the opening available, air moves in because of the pressure difference. In the chest, muscle movement changes the volume before air flows.
+
+Example (iii)
+What happens to the diaphragm during inhalation?
+Solution
+It contracts and flattens, increasing the volume of the chest cavity.
+
+Example (iv)
+Chest volume increases but the air pressure inside and outside the lungs has just become equal. Will air continue flowing in at that instant?
+Solution
+With the pressures equal, there is no pressure difference driving further airflow at that instant. The fall in pressure during expansion was what caused the earlier inflow.
+
+3. HOW EXHALATION MOVES AIR OUT
+Exhalation is breathing out. In quiet breathing, the diaphragm and external intercostal muscles relax. The diaphragm rises into a dome, the ribs move down and in, and the elastic lungs recoil. As lung volume falls, pressure briefly rises above outside air pressure. Air moves out.
+
+Forceful exhalation uses additional muscles. Some internal intercostal muscles depress the ribs, and abdominal muscles can push the diaphragm upwards. This makes the chest cavity smaller more quickly. Compare quiet exhalation with a strong blow to see why active muscle work can be added.
+
+Example (v)
+Which pressure difference drives air out during exhalation?
+Solution
+Pressure inside the lungs briefly becomes greater than atmospheric pressure.
+
+Example (vi)
+A model holds the ribs fixed and lets its flexible base move upward. Which phase can this illustrate, and which movement does the model leave out?
+Solution
+It illustrates exhalation because the space decreases and air is pushed out. It leaves out the downward and inward movement of the ribs that also occurs in normal breathing.
+
+4. WHY ALVEOLI EXCHANGE GASES EFFECTIVELY
+Many alveoli together provide a large surface. Each has a moist lining and a very thin wall next to a thin capillary wall. Oxygen diffuses from alveolar air to the blood and can bind to haemoglobin. Carbon dioxide diffuses from blood into the alveolus and leaves on exhalation. Breathing renews the air, and blood flow renews the blood at the surface.
+
+Follow oxygen and carbon dioxide across the wall of an alveolus.
+
+Ventilation moves air. Gas exchange moves gases across a surface by diffusion. Circulation carries those gases around the body. All three contribute to the oxygen supply to a distant muscle.
+
+Example (vii)
+Which way does carbon dioxide diffuse across an alveolar surface?
+Solution
+From blood into the alveolar air. Exhalation then carries it out of the body.
+
+Example (viii)
+Two lungs receive an equal flow of fresh air. One has a thicker barrier between air and blood. Why can it still add less oxygen to the blood?
+Solution
+The thicker barrier lengthens the diffusion path. Similar ventilation does not guarantee a similar rate of movement across the surface.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An exercise model shows faster ventilation while the blood supply to one group of air sacs falls sharply. Which change increases fresh-air supply, and why can gas exchange in those sacs still be limited?
+Solution
+Faster ventilation brings more fresh air. Reduced blood flow can carry away less oxygen and deliver less carbon dioxide to those sacs for removal. Good airflow and good blood flow are both needed for effective exchange.
+
+Example (x)
+The external intercostal muscles lift the ribs but the diaphragm does not move as far downward as usual. Compare the predicted intake with a normal deep breath.
+Solution
+Rib movement can still enlarge the chest and draw in air. With less downward diaphragm movement, volume may increase by less than during a normal deep breath, so the amount drawn in can be smaller.
+
+DEFINITION OF TERMS
+Ventilation — Movement of air into and out of the lungs.
+Bronchus and bronchiole — A bronchus is a major branch of the trachea. Bronchioles are smaller branches inside the lungs.
+Alveolus — A small lung air sac across whose walls gases diffuse.
+Diaphragm — A sheet of muscle below the lungs that helps change chest volume.
+Intercostal muscles — Muscles between the ribs.
+Inhalation and exhalation — Inhalation brings air in. Exhalation moves air out.
+Elastic recoil — The tendency of stretched lungs to return towards a smaller size.
+Capillary — A narrow blood vessel with a thin wall that allows exchange.
+
+QUICK UNDERSTANDING CHECK
+1. Which airway divides into two bronchi? Answer: The trachea.
+2. What happens to chest volume during inhalation? Answer: It increases.
+3. In which direction does air move when lung pressure is above atmospheric pressure? Answer: Out of the lungs.
+4. Where does oxygen enter blood in the lungs? Answer: At the alveoli.
+5. Which blood protein binds oxygen? Answer: Haemoglobin.
+
+PRACTICE CONNECTION
+For a breathing question, use the order muscle movement → chest volume → pressure difference → direction of airflow.`
+  },
+  {
+    id: 'biology-aerobic-respiration',
+    title: 'Aerobic Respiration: Glucose, Oxygen and ATP',
+    body: `1. WHAT CELLS GET FROM RESPIRATION
+Aerobic respiration transfers energy from food using oxygen. All living plant and animal cells need usable energy. A growing root cell uses it to take up mineral ions, and a muscle cell uses it to contract. ATP is a molecule that transfers usable energy to these processes. A cell continually makes and uses ATP.
+
+The overall word equation is glucose + oxygen → carbon dioxide + water, with energy transferred to ATP and released as heat. The balanced equation is C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. The equation summarises many smaller reactions. When cells use the energy transferred to ATP, they can carry out work such as movement, growth and active transport.
+
+Example (i)
+Which molecule transfers usable energy to a contracting muscle cell?
+Solution
+ATP transfers energy to the proteins involved in contraction.
+
+Example (ii)
+A dry seed and a germinating seed have access to air. Which would you expect to respire faster, and why?
+Solution
+The germinating seed generally respires faster because growing tissues need more ATP. It breaks down stored food to meet that demand. The dry dormant seed has much lower activity.
+
+2. GLYCOLYSIS AND THE KREBS CYCLE
+Glycolysis is the first stage of glucose breakdown. It occurs in the cytoplasm and splits one glucose molecule into two molecules of pyruvate. It makes a small net gain of two ATP per glucose and loads an electron carrier called NADH. Glycolysis itself does not directly use oxygen.
+
+When aerobic respiration follows, pyruvate enters a mitochondrion. It is converted into a form that can enter the Krebs cycle. The Krebs cycle occurs in the matrix, the fluid region inside the inner mitochondrial membrane. Carbon dioxide is released during the conversion of pyruvate and during the cycle. The cycle also makes a small amount of ATP or its equivalent and loads more electron carriers.
+
+Trace the stages and the places where they occur.
+
+Example (iii)
+Where does glycolysis take place, and what does it make from one glucose molecule?
+Solution
+It takes place in the cytoplasm. It splits glucose into two pyruvate molecules and gives a net gain of two ATP. Electron carriers are also loaded.
+
+Example (iv)
+A cell carries out glycolysis, but pyruvate cannot enter its mitochondria. Which later stage would receive less fuel?
+Solution
+The Krebs cycle would receive less fuel from glucose because less pyruvate can be converted for entry into the cycle. Cytoplasmic glycolysis can still start the breakdown of glucose.
+
+3. WHY OXYGEN ALLOWS MORE ATP TO BE MADE
+An electron transport chain is a series of proteins in the inner mitochondrial membrane that passes electrons from one to the next. Electron carriers supply the electrons. Their movement helps create a difference in the concentration of hydrogen ions across the membrane. A protein called ATP synthase uses the flow of those ions back across the membrane to make ATP.
+
+Oxygen accepts electrons at the end of the chain and combines with hydrogen ions to form water. This keeps the chain operating and allows continued reuse of electron carriers. Most ATP in aerobic respiration is made at this stage. When muscles use energy rapidly, oxygen delivery supports that large supply of ATP. If delivery cannot keep up, the cells rely more on glycolysis for rapid ATP production.
+
+Example (v)
+Which substance receives electrons at the end of the aerobic chain?
+Solution
+Oxygen receives electrons and helps form water.
+
+Example (vi)
+A cell has plenty of glucose but very little oxygen. Why can it still face an ATP shortage?
+Solution
+A shortage of oxygen limits the electron transport chain and the large ATP output it supports. Glycolysis can still produce a small amount, but that may be below the cell’s demand.
+
+4. WHAT EXPERIMENTS CAN SHOW ABOUT RESPIRATION
+Use a comparison group when testing what respiring seeds take in or give out. In a school respirometer, germinating seeds use oxygen. A carbon dioxide absorber removes the carbon dioxide they release. The absorber is kept separate from the seeds. As oxygen is used and carbon dioxide is absorbed, gas volume can fall and move a marker towards the seeds. A vessel with non-living beads taking up the same volume as the seeds helps check changes due to temperature or pressure.
+
+Compare the purpose of the test and control in the seed investigations.
+
+To test for carbon dioxide, a separate setup can collect gas from respiring seeds and pass it through clear limewater. Limewater becomes cloudy in the presence of carbon dioxide. To check for heat production, compare insulated containers with germinating seeds and a similar quantity of non-germinating material, starting at the same temperature. A greater rise with the germinating seeds supports the conclusion that respiration gives out heat.
+
+Example (vii)
+In the respirometer, why remove the carbon dioxide produced by the seeds?
+Solution
+The absorber prevents released carbon dioxide from replacing oxygen in the measured gas space. A fall in gas volume can then indicate oxygen uptake, provided the control rules out physical changes.
+
+Example (viii)
+The marker moves the same distance in setups with seeds and with non-living beads. Why is the movement alone insufficient to measure the seeds’ oxygen uptake?
+Solution
+Both setups may have experienced a change such as cooling or falling gas pressure inside the apparatus. The control suggests a shared physical cause. A greater movement in the seed setup, under the same conditions, is the evidence to look for.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Limewater connected to germinating seeds becomes cloudy. In a separate insulated setup their temperature rises above the control. What does each result support?
+Solution
+The cloudy limewater supports the release of carbon dioxide. The extra temperature rise supports heat release. Oxygen uptake would require separate evidence, such as a controlled respirometer result.
+
+Example (x)
+An organism releases carbon dioxide even under conditions where it cannot use oxygen. Explain why carbon dioxide by itself cannot prove aerobic respiration.
+Solution
+Some other pathways release carbon dioxide too. Yeast fermentation is one example. Evidence of oxygen use, together with the experimental conditions, can help distinguish aerobic respiration.
+
+DEFINITION OF TERMS
+Aerobic respiration — Breakdown of food that uses oxygen and transfers energy to ATP.
+ATP — A molecule that transfers usable energy to cell processes.
+Glycolysis — Breakdown of glucose to pyruvate in the cytoplasm.
+Pyruvate — A three-carbon product of glycolysis.
+Krebs cycle — A series of reactions in the mitochondrial matrix that releases carbon dioxide and loads electron carriers.
+Electron transport chain — A series of proteins that passes electrons and helps drive ATP production.
+ATP synthase — A protein that uses hydrogen ion flow to make ATP.
+Respirometer — An instrument for measuring aspects of respiration, such as oxygen uptake.
+Limewater — A clear solution that becomes cloudy when carbon dioxide reacts with it.
+
+QUICK UNDERSTANDING CHECK
+1. Where does glycolysis take place? Answer: In the cytoplasm.
+2. What is the net ATP gain from glycolysis per glucose molecule? Answer: Two ATP.
+3. Where does the Krebs cycle occur in a plant or animal cell? Answer: In the mitochondrial matrix.
+4. What is the final electron acceptor in aerobic respiration? Answer: Oxygen.
+5. What observation with limewater supports the presence of carbon dioxide? Answer: It turns cloudy.
+
+PRACTICE CONNECTION
+For a pathway question, locate the reaction and follow the carbon, oxygen and energy separately. For an experiment, match each observation to the specific conclusion it supports.`
+  },
+  {
+    id: 'biology-anaerobic-respiration-and-fermentation',
+    title: 'Energy Without Enough Oxygen: Fermentation and Yeast',
+    body: `1. HOW GLYCOLYSIS CAN CONTINUE
+In school Biology, anaerobic respiration often means getting energy from glucose without using oxygen, as in yeast and some working muscle cells. The examples in this lesson are forms of fermentation. Glycolysis first breaks glucose down to pyruvate and makes a small amount of ATP. It also converts an electron carrier called NAD⁺ to NADH. Glycolysis needs a continuing supply of NAD⁺.
+
+Fermentation transfers electrons from NADH to another molecule. This regenerates NAD⁺, which can be used again in glycolysis. Glycolysis provides the net gain of two ATP per glucose. Fermentation allows that step to keep running when the cell cannot rely on oxygen-linked reactions to recycle the carrier fast enough.
+
+Compare the pathways that begin with glycolysis.
+
+Example (i)
+Why does a fermenting cell need to regenerate NAD⁺?
+Solution
+Glycolysis needs NAD⁺ to accept electrons as glucose is broken down. Regeneration lets glycolysis continue supplying ATP.
+
+Example (ii)
+Aerobic and fermenting cells both carry out glycolysis. Which can usually make more ATP per glucose, and why?
+Solution
+The aerobic cell can use the later stages of respiration, including the oxygen-dependent electron transport chain, to make much more ATP. The fermenting cell gets its net two ATP from glycolysis.
+
+2. FERMENTATION IN WORKING MUSCLE
+During intense exercise, a muscle may need ATP faster than aerobic metabolism supplies it. Muscle cells can convert pyruvate to lactate and regenerate NAD⁺. This lets glycolysis continue making ATP rapidly. The school summary is glucose → lactate, with a small ATP gain.
+
+During recovery, lactate can be used as a fuel by some tissues. Some can also be converted into glucose in the liver. Breathing can remain faster after exercise while the body restores conditions towards rest. The term oxygen debt describes some of the extra oxygen used during recovery. Muscle fatigue involves several changes during intense activity.
+
+Example (iii)
+What product forms from pyruvate in human muscle during this pathway?
+Solution
+Lactate. Its formation helps recycle NAD⁺ so glycolysis can continue.
+
+Example (iv)
+A sprinter’s muscles still receive some oxygen. Explain why lactate formation can rise during the sprint.
+Solution
+The demand for ATP can exceed the rate at which aerobic processes supply it even while oxygen is arriving. Faster glycolysis and lactate formation help meet the immediate demand.
+
+3. YEAST FERMENTATION AND THE GAS IT RELEASES
+Baker’s yeast is a fungus. In alcoholic fermentation, yeast breaks down sugar to produce ethanol and carbon dioxide, with a small ATP gain from glycolysis. The simplified word equation is glucose → ethanol + carbon dioxide, with energy transferred to ATP. No oxygen is used in the fermentation pathway.
+
+A classroom demonstration compares baker’s yeast in sugar solution with the same sugar solution without yeast. Keep the conditions and starting amounts comparable. Gas bubbles in the yeast mixture show gas release. A separate gas sample turning clear limewater cloudy helps identify carbon dioxide. Use the controls to distinguish gas made by yeast from bubbles due to handling or warming. Bubbles alone can show gas release. Evidence about the presence or absence of oxygen helps decide which process produced the gas.
+
+Read the observations in the yeast and control mixtures.
+
+Example (v)
+What two substances are produced in yeast’s alcoholic fermentation?
+Solution
+Ethanol and carbon dioxide. Glycolysis also transfers some energy to ATP.
+
+Example (vi)
+A learner sees a balloon inflate above a yeast mixture and says the experiment proves which gas filled it. What extra observation would support the claim that it was carbon dioxide?
+Solution
+Test a collected sample of the gas with clear limewater. If the limewater turns cloudy, that supports the presence of carbon dioxide. Inflation alone shows only that gas entered the balloon.
+
+4. WHY FERMENTATION MATTERS IN FOOD PRODUCTION
+In bread dough, yeast releases carbon dioxide. The dough traps bubbles and expands. The bubbles make spaces in the bread when it is baked. Alcoholic fermentation is also used to produce ethanol for drinks and some fuels. The useful product depends on what is being made.
+
+Muscle and yeast both use glycolysis for ATP when relying on fermentation. The pathways used to recycle NAD⁺ yield different products. Human muscle forms lactate. Yeast alcoholic fermentation produces ethanol and carbon dioxide. This explains why the same starting sugar can lead to different observations.
+
+Example (vii)
+Which yeast product makes dough rise?
+Solution
+Carbon dioxide. Bubbles are trapped in the dough and expand it.
+
+Example (viii)
+Two low-oxygen samples both break down glucose. One yields lactate. The other releases gas and forms ethanol. Which fits muscle and which fits yeast?
+Solution
+The lactate sample fits muscle fermentation. Ethanol together with carbon dioxide fits alcoholic fermentation in yeast. Both obtain a small ATP gain through glycolysis.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+One yeast mixture gives off gas and a comparison with no yeast gives none. What can you conclude, and what still needs evidence?
+Solution
+Yeast is associated with the gas production under the conditions tested. A gas test helps identify carbon dioxide. To attribute the result specifically to fermentation, also consider oxygen availability and evidence of ethanol formation.
+
+Example (x)
+A muscle cell’s oxygen supply recovers after intense exercise. Explain how this affects ATP supply and the fate of lactate.
+Solution
+The oxygen-linked reactions can contribute more ATP as the aerobic supply recovers. Lactate can enter other pathways, including use as a fuel by tissues or conversion into glucose in the liver.
+
+DEFINITION OF TERMS
+Anaerobic — Occurring without the use of oxygen.
+Fermentation — A process that regenerates NAD⁺ so glycolysis can continue without using oxygen.
+NAD⁺ and NADH — NAD⁺ accepts electrons. NADH carries those electrons and can be converted back to NAD⁺.
+Lactate — A product formed from pyruvate during fermentation in muscle cells.
+Alcoholic fermentation — A pathway that produces ethanol and carbon dioxide, as in yeast.
+Ethanol — The alcohol produced in alcoholic fermentation.
+Oxygen debt — A school term for extra oxygen use associated with recovery after exercise.
+Control — A comparison in which the factor being tested is absent or unchanged.
+
+QUICK UNDERSTANDING CHECK
+1. Which step gives the two ATP per glucose in fermentation? Answer: Glycolysis.
+2. Which carrier is regenerated so glycolysis can continue? Answer: NAD⁺.
+3. Which substance forms from pyruvate in human muscle during fermentation? Answer: Lactate.
+4. Which gas causes bread dough to rise? Answer: Carbon dioxide.
+5. Which test can help identify carbon dioxide from yeast? Answer: The gas turns clear limewater cloudy.
+
+PRACTICE CONNECTION
+For a comparison, name the cell, the ATP-producing step and the end products. Use those products and the conditions to decide which pathway fits.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -3695,6 +4092,101 @@ For each material, identify its source, the form or medium that carries it and i
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-respiratory-surfaces': [
+      figure('Follow water and blood in opposite directions across a gill surface.',
+        'Across a gill lamella, water flows from left to right and blood travels from right to left. Oxygen can diffuse from water to blood at each point because the water next to the blood has more oxygen.',
+        206, `
+        <rect x="22" y="32" width="416" height="54" rx="8" fill="#e0f2f7" stroke="#9cbfce"/>
+        <rect x="22" y="116" width="416" height="54" rx="8" fill="#f5e1e0" stroke="#c9a3a0"/>
+        <path d="M42 69h373m-8-6 8 6-8 6 M415 140H42m8-6-8 6 8 6" fill="none" stroke="#385f78" stroke-width="2.3"/>
+        <path d="M50 100h360" stroke="#977b6d" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <path d="M92 86v31m-5-7 5 7 5-7 M230 86v31m-5-7 5 7 5-7 M368 86v31m-5-7 5 7 5-7" fill="none" stroke="#528369" stroke-width="2.2"/>
+        <g font-size="15"><text x="36" y="52">Water enters</text><text x="319" y="52">Water leaves</text>
+        <text x="36" y="161">Blood leaves</text><text x="319" y="161">Blood enters</text></g>
+        <text x="81" y="194">Green arrows show oxygen diffusion.</text>`,
+        'Incoming water meets blood that has already gained oxygen. Water leaving the surface still has more oxygen than the incoming blood beside it.'),
+      figure('Compare the open and narrowed pores at the leaf surface.',
+        'In the open stoma the turgid guard cells curve apart and leave a wide gap. When the guard cells lose water the gap narrows, reducing the connection to the air spaces in the leaf.',
+        196, `
+        <g fill="#eef3e1" stroke="#b9c6a7"><rect x="16" y="10" width="207" height="169" rx="9"/><rect x="237" y="10" width="207" height="169" rx="9"/></g>
+        <g text-anchor="middle" font-weight="700"><text x="120" y="36">Open stoma</text><text x="341" y="36">Narrow stoma</text></g>
+        <g fill="#a9ca91" stroke="#66885e" stroke-width="2"><path d="M104 60Q59 69 68 97Q79 123 107 120Q90 93 104 60Z M133 60Q178 69 169 97Q158 123 130 120Q147 93 133 60Z"/>
+        <path d="M337 61Q302 71 304 94Q307 116 337 121Q332 90 337 61Z M345 61Q380 71 378 94Q375 116 345 121Q350 90 345 61Z"/></g>
+        <path d="M119 53v76m-5-7 5 7 5-7" fill="none" stroke="#3c7794" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="120" y="151">Turgid guard cells</text><text x="341" y="151">Guard cells lose water</text></g>`,
+        'This is a surface view of the pore. The pore opens to air spaces below it inside the leaf.')
+    ],
+    'biology-mammalian-breathing': [
+      figure('Use the two panels to trace changes in ribs, diaphragm and airflow.',
+        'During inhalation the ribs move out, the diaphragm flattens and air enters. During quiet exhalation the ribs move in, the diaphragm rises and air leaves.',
+        258, `
+        <g text-anchor="middle" font-weight="700"><text x="115" y="24">Inhalation</text><text x="345" y="24">Quiet exhalation</text></g>
+        <g stroke="#7b8a94" stroke-width="2.5" fill="none">
+          <path d="M72 68Q34 111 48 173M158 68q38 43 24 105 M306 69q-26 44-17 104 M384 69q26 44 17 104"/>
+        </g>
+        <g fill="#f1c8c6" stroke="#bb918d" stroke-width="1.7">
+          <path d="M105 78Q75 62 65 106Q56 132 65 154Q84 168 106 154Z M124 78Q154 62 164 106Q173 132 164 154Q145 168 123 154Z"/>
+          <path d="M338 83Q316 72 309 106Q304 129 313 144Q327 146 337 134Z M352 83Q374 72 381 106Q386 129 377 144Q363 146 353 134Z"/>
+        </g>
+        <path d="M53 179Q116 170 177 179 M293 177Q345 128 397 177" fill="none" stroke="#795e8d" stroke-width="4"/>
+        <path d="M115 38v36m-5-7 5 7 5-7 M345 74V38m-5 7 5-7 5 7 M54 116H20m7-5-7 5 7 5 M176 116h34m-7-5 7 5-7 5 M269 116h25m-7-5 7 5-7 5 M421 116h-25m7-5-7 5 7 5" fill="none" stroke="#396b89" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="115" y="211">Diaphragm flattens</text><text x="345" y="211">Diaphragm rises</text>
+        <text x="115" y="234">Chest volume increases</text><text x="345" y="234">Chest volume decreases</text></g>`,
+        'The pressure difference occurs while air is moving. Expansion briefly lowers lung pressure and recoil briefly raises it.'),
+      figure('Follow oxygen and carbon dioxide across the wall of an alveolus.',
+        'Oxygen passes from alveolar air across the thin exchange barrier into a capillary. Carbon dioxide travels from blood into alveolar air.',
+        228, `
+        <path d="M201 22v25Q102 63 111 123Q127 158 230 158Q333 158 349 123Q358 64 259 47V22" fill="#e5f2f7" stroke="#99becb" stroke-width="2.5"/>
+        <path d="M105 131Q140 177 230 177Q319 177 357 130" fill="none" stroke="#a85a5a" stroke-width="15"/>
+        <path d="M105 131Q140 177 230 177Q319 177 357 130" fill="none" stroke="#efb3b2" stroke-width="10"/>
+        <path d="M188 117v57m-5-7 5 7 5-7 M270 174v-57m-5 7 5-7 5 7" fill="none" stroke="#376e8b" stroke-width="2.5"/>
+        <text x="175" y="82">Alveolar air</text><text x="164" y="108">O₂</text><text x="279" y="109">CO₂</text>
+        <text x="166" y="210">Blood capillary</text>`,
+        'Oxygen enters the blood. Carbon dioxide moves into the air sac and can leave the lungs during exhalation.')
+    ],
+    'biology-aerobic-respiration': [
+      figure('Trace the stages and the places where they occur.',
+        'Glycolysis in the cytoplasm produces pyruvate and a small ATP gain. After conversion of pyruvate, the Krebs cycle occurs in the mitochondrial matrix. The oxygen-linked electron transport chain acts on the inner membrane and supports most ATP production.',
+        274, `
+        <g fill="#e6f1e0" stroke="#a0b492"><rect x="15" y="11" width="430" height="67" rx="8"/><rect x="15" y="102" width="430" height="67" rx="8"/><rect x="15" y="193" width="430" height="67" rx="8"/></g>
+        <g font-weight="700"><text x="29" y="35">Glycolysis · cytoplasm</text><text x="29" y="126">Krebs cycle · mitochondrial matrix</text><text x="29" y="217">Electron transport · inner membrane</text></g>
+        <g font-size="15"><text x="29" y="59">Glucose → pyruvate · small ATP gain</text><text x="29" y="150">Releases CO₂ and loads electron carriers</text><text x="29" y="241">Uses oxygen at the end · supports most ATP output</text></g>
+        <path d="M230 82v15m-5-6 5 6 5-6 M230 173v15m-5-6 5 6 5-6" fill="none" stroke="#476777" stroke-width="1.8"/>`,
+        'Pyruvate is converted before entering the Krebs cycle. Loaded electron carriers from earlier stages feed the final stage.'),
+      figure('Compare the purpose of the test and control in the seed investigations.',
+        'A respirometer containing germinating seeds and another containing non-living beads have matched conditions. Carbon dioxide is absorbed in both. A greater movement of the indicator towards the seeds supports oxygen uptake.',
+        241, `
+        <g font-weight="700"><text x="20" y="24">Seed setup</text><text x="20" y="142">Non-living comparison</text></g>
+        <g fill="#f5efdd" stroke="#aa9c79" stroke-width="1.6"><rect x="22" y="35" width="156" height="77" rx="12"/><rect x="22" y="151" width="156" height="77" rx="12"/></g>
+        <g fill="#a8c28f" stroke="#688456"><ellipse cx="62" cy="82" rx="13" ry="7"/><ellipse cx="93" cy="82" rx="13" ry="7"/><ellipse cx="124" cy="82" rx="13" ry="7"/></g>
+        <g fill="#bdc9d0" stroke="#8298a2"><circle cx="62" cy="198" r="8"/><circle cx="93" cy="198" r="8"/><circle cx="124" cy="198" r="8"/></g>
+        <path d="M179 60h255m-255 8h255 M179 176h255m-255 8h255" stroke="#839eae" stroke-width="1.8"/>
+        <path d="M297 59v10 M374 175v10" stroke="#b54956" stroke-width="5"/>
+        <path d="M374 57v14" stroke="#667a88" stroke-width="2" stroke-dasharray="3 2"/>
+        <path d="M371 47H306m7-6-7 6 7 6" stroke="#416d80" fill="none" stroke-width="2"/>
+        <g font-size="15"><text x="225" y="91">Marker moves towards seeds</text><text x="222" y="207">Compare marker movement</text></g>`,
+        'The dashed mark shows the seed setup’s starting position. Both setups have a separate carbon dioxide absorber and are kept under the same conditions.')
+    ],
+    'biology-anaerobic-respiration-and-fermentation': [
+      figure('Compare the pathways that begin with glycolysis.',
+        'Glycolysis splits glucose into pyruvate and gives a net gain of two ATP. Muscle fermentation forms lactate. Yeast alcoholic fermentation forms ethanol and carbon dioxide. Both recycle NAD plus.',
+        202, `
+        <rect x="25" y="12" width="410" height="55" rx="8" fill="#e6f0df" stroke="#9fb791"/>
+        <text x="230" y="35" text-anchor="middle" font-weight="700">Glycolysis</text><text x="230" y="56" text-anchor="middle">Glucose → pyruvate · net 2 ATP</text>
+        <rect x="18" y="105" width="202" height="57" rx="8" fill="#f5e6e2" stroke="#b89d97"/><rect x="240" y="105" width="202" height="57" rx="8" fill="#e4edf5" stroke="#9eafc5"/>
+        <path d="M230 71v11H119v18m-5-6 5 6 5-6 M230 82h111v18m-5-6 5 6 5-6" fill="none" stroke="#3f697d" stroke-width="2"/>
+        <g text-anchor="middle"><text x="119" y="128" font-weight="700">Muscle</text><text x="119" y="149">Lactate</text><text x="341" y="128" font-weight="700">Yeast</text><text x="341" y="149">Ethanol + CO₂</text><text x="230" y="187" font-size="15">Both pathways regenerate NAD⁺.</text></g>`,
+        'The ATP gain shown comes from glycolysis. The later reactions help keep glycolysis going.'),
+      figure('Read the observations in the yeast and control mixtures.',
+        'Two classroom vessels contain sugar solution. The one with baker’s yeast shows gas bubbles. The comparison without yeast shows no comparable bubbling. Gas identity requires a separate test.',
+        221, `
+        <g text-anchor="middle" font-weight="700"><text x="120" y="26">Sugar + baker’s yeast</text><text x="340" y="26">Sugar only · control</text></g>
+        <path d="M76 61v79q0 23 44 23t44-23V61 M296 61v79q0 23 44 23t44-23V61" fill="#f6f0df" stroke="#68869a" stroke-width="2.4"/>
+        <path d="M77 102h86v37q0 22-43 22t-43-22Z M297 102h86v37q0 22-43 22t-43-22Z" fill="#badbea" stroke="#88adc2"/>
+        <g fill="#fbfdff" stroke="#6b9ab2"><circle cx="117" cy="117" r="6"/><circle cx="130" cy="130" r="5"/><circle cx="107" cy="141" r="4"/><circle cx="127" cy="92" r="5"/><circle cx="115" cy="76" r="4"/></g>
+        <g text-anchor="middle" font-size="15"><text x="120" y="194">Gas bubbles visible</text><text x="340" y="194">No comparable bubbling</text></g>`,
+        'Look for a difference between the mixtures. Then use a gas test to check the identity of the gas.')
+    ],
     'biology-need-for-transport-and-membranes': [
       figure('Compare the surface available for each unit of volume.',
         'A 1 cm cube has surface 6 square centimetres and volume 1 cubic centimetre. A 2 cm cube has surface 24 square centimetres and volume 8 cubic centimetres, or half the surface per unit volume.',
