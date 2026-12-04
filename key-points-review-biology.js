@@ -4854,6 +4854,399 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Match each joint to the movement it permits, then trace the pull from the muscle through its tendon to the bone that moves.`
+  },
+  {
+    id: 'biology-asexual-reproduction-and-propagation',
+    title: 'Asexual Reproduction: Fission, Budding and Plant Propagation',
+    body: `1. WHEN REPRODUCTION IS ASEXUAL
+Reproduction is the production of new individuals. In asexual reproduction, an offspring develops from one parent without the fusion of sex cells. A sex cell is a gamete. In sexual reproduction, two gametes fuse in a process called fertilisation. Some flowering plants can produce both gametes themselves, so counting parent plants alone can give the wrong answer.
+
+A clone is an individual with essentially the same inherited information as its source. Asexual offspring are usually clones, unless a change in the genetic material occurs. Clones can still look different if they receive different amounts of light, water or nutrients. Asexual reproduction can multiply a successful type quickly, but a crop made of very similar plants may share vulnerability to the same disease.
+
+Example (i)
+One bean plant produces seeds after its own male and female gametes fuse. How should you classify this?
+Solution
+Sexual reproduction. Fusion of gametes is the deciding clue, even though both gametes came from the same plant.
+
+Example (ii)
+Two cassava plants raised from the same parent differ in height. Does height alone show that their inherited information differs?
+Solution
+No. A plant in better soil or light can grow taller than its clone. Compare them under similar conditions before attributing the difference to inheritance.
+
+2. BINARY FISSION AND BUDDING
+Binary fission means splitting into two daughter individuals. In Paramecium, the genetic material is copied, its nuclei divide, and the cell splits across its width. Each daughter gets nuclear material and some of the cell contents. The two daughters are usually similar in size and can grow and divide again.
+
+Budding begins when a small outgrowth, called a bud, forms on the parent. In yeast, a nucleus divides and one daughter nucleus enters the growing bud. The bud may separate when it has developed. Early in the process the mother cell is much larger than the bud. Hydra also forms buds, but its bud is a multicellular outgrowth that develops a mouth and tentacles.
+
+Compare the division of Paramecium with the formation of a bud in yeast.
+
+Example (iii)
+A small outgrowth on a yeast cell receives a nucleus and later separates. What process occurred?
+Solution
+Budding. The daughter began as a small outgrowth of the mother cell.
+
+Example (iv)
+A Paramecium culture begins with three cells. Each cell divides once per round and all daughters survive. How many cells are present after two rounds?
+Solution
+Binary fission doubles the number in each round. The first round gives 6 cells and the second gives 12.
+
+3. NATURAL VEGETATIVE PROPAGATION
+Vegetative propagation forms new plants from parts such as stems, roots or leaves. A runner is a horizontal stem growing along the ground. At a node, a point where a leaf or bud can arise, a runner may form roots and a new shoot, as in strawberry. A rhizome is a horizontal underground stem. A piece of ginger rhizome with a living bud can produce a new shoot.
+
+A stem tuber is a swollen food-storing stem, such as a potato. Each eye is a bud or a group of buds. A bulb, such as an onion, has a short stem surrounded by fleshy storage leaves. New bulbs can develop from buds. A corm, such as that of cocoyam, stores food mainly in a swollen underground stem. Bryophyllum can form plantlets along its leaf margins.
+
+Example (v)
+Which feature on a potato piece lets it grow into a new plant?
+Solution
+A living eye. It contains a bud that can produce a shoot.
+
+Example (vi)
+An onion and a cocoyam both have swollen underground parts. How can a cut surface distinguish a bulb from a corm?
+Solution
+A bulb has layers of fleshy storage leaves around a short stem. A corm is mostly a solid swollen stem.
+
+4. ARTIFICIAL VEGETATIVE PROPAGATION
+People can deliberately multiply plants from vegetative parts. A cutting is a detached piece, such as a cassava stem with nodes, that produces roots and shoots. In layering, a branch forms roots while still attached to the parent. It is separated after it can survive on its own. A low branch can be bent into moist soil while its tip remains above ground.
+
+Grafting joins a scion, a piece of shoot chosen for its traits, onto a compatible rootstock, the plant that supplies the roots. The growing layers of the two parts must meet for the union to form. Bud grafting, often called budding in horticulture, uses a single selected bud as the scion. It is a joining method used by growers. In yeast budding the parent grows its own bud.
+
+Example (vii)
+What is the method called when a branch first roots while still attached to its parent plant?
+Solution
+Layering. The branch is detached after it has made roots.
+
+Example (viii)
+A grower wants branches that yield a preferred mango variety and roots from a compatible hardy variety. Which part should come from each plant?
+Solution
+The scion comes from the preferred fruiting variety and the rootstock comes from the hardy variety. The scion forms the new fruiting shoots.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Four plants are raised by a potato eye, a cassava cutting, a strawberry runner and a seed formed after fertilisation. Which three used vegetative propagation and why?
+Solution
+The potato, cassava and strawberry used vegetative propagation. Each new plant grew from a vegetative structure. The seed developed after gametes fused, so it came from sexual reproduction.
+
+Example (x)
+A nursery multiplies a high-yielding crop from one plant by cuttings. It later loses many plants to the same disease. Explain both the original advantage and the loss.
+Solution
+Cuttings quickly supplied many plants with the parent’s traits. The resulting crop had little inherited variation, so many plants may have shared the same susceptibility.
+
+DEFINITION OF TERMS
+Gamete — A sex cell that can fuse with another during fertilisation.
+Clone — An individual with essentially the same inherited information as its source.
+Binary fission — Asexual reproduction in which one individual divides into two.
+Budding — Asexual reproduction in which a new individual grows as an outgrowth on the parent.
+Vegetative propagation — Production of a new plant from a vegetative part such as a stem, root or leaf.
+Rhizome — A horizontal stem that grows underground.
+Rootstock — The rooted part of a plant used in grafting.
+Scion — A selected shoot or bud attached to a rootstock.
+Layering — A method in which roots form on a branch while it is still attached to the parent plant.
+
+QUICK UNDERSTANDING CHECK
+1. What event distinguishes sexual reproduction from asexual reproduction? Answer: Fusion of gametes.
+2. Which method usually produces two similar-sized daughters in Paramecium? Answer: Binary fission.
+3. How does yeast produce a smaller daughter on its surface? Answer: By budding.
+4. Which underground structure lets ginger spread and produce new shoots? Answer: A rhizome.
+5. Which part supplies the roots in a graft? Answer: The rootstock.
+
+PRACTICE CONNECTION
+First look for fusion of gametes. If the reproduction is asexual, use the original structure and the way the offspring formed to name the method.`
+  },
+  {
+    id: 'biology-flower-structure-and-pollination',
+    title: 'Flower Structure, Pollination and Its Agents',
+    body: `1. IDENTIFY THE PARTS OF A FLOWER
+A flower contains structures involved in sexual reproduction. Sepals usually protect the flower while it is a bud. Petals can help attract animal pollinators using colour, shape or scent. Some flowers also make nectar, a sugary liquid, in glands called nectaries.
+
+A stamen is a pollen-producing part. Its filament is the stalk that holds up the anther, where pollen grains form. A carpel contains a stigma that receives pollen, a style connecting the stigma to the ovary, and an ovary containing one or more ovules. An ovule contains the embryo sac, where the egg cell develops. A flower with both stamens and carpels is bisexual. A unisexual flower has functional stamens or functional carpels, depending on whether it is male or female.
+
+Trace the route from a pollen-producing anther to a pollen-receiving stigma.
+
+Example (i)
+Which part of the stamen produces pollen?
+Solution
+The anther. The filament holds the anther up.
+
+Example (ii)
+A flower has petals, sepals, an ovary and a stigma but no functional stamens. Can it still take part in sexual reproduction?
+Solution
+Yes. It can function as a female flower. Its stigma can receive compatible pollen from another flower, and the ovary holds the ovules.
+
+2. SELF-POLLINATION AND CROSS-POLLINATION
+Pollination is the transfer of pollen from an anther to a stigma. Once a compatible pollen grain is on the stigma, it can grow a pollen tube. Transfer is the first event. Fertilisation happens later when a male gamete fuses with an egg cell.
+
+Self-pollination can occur within one flower or between flowers of the same plant. It can help some plants set seed even when other plants or pollinators are scarce. Cross-pollination occurs between different plants of the same species. It mixes inherited information from different plants and usually increases variation among offspring. That variation can help some offspring survive when conditions change. Cross-pollination also depends on suitable pollen reaching the stigma from another plant.
+
+Example (iii)
+A bee carries pollen from one flower to another flower on the same hibiscus plant. Which type of pollination occurred?
+Solution
+Self-pollination. The two flowers belong to the same plant.
+
+Example (iv)
+Two maize plants of the same species exchange pollen. Can you infer from the exchange alone that seeds will definitely form?
+Solution
+No. The transfer is cross-pollination. Pollen must be compatible, pollen tubes must grow successfully, and fertilisation and development must follow for seeds to form.
+
+3. HOW POLLINATION AGENTS FIT THE FLOWER
+A pollination agent moves pollen. Insect-pollinated flowers often have petals, scent or nectar that attract insects. Their pollen may be sticky or rough enough to cling to an insect. The positions of anthers and stigma may guide the insect to brush against both during a visit. Hibiscus illustrates many of these features.
+
+Wind-pollinated flowers such as maize usually produce plenty of light pollen. Their anthers are often exposed, and broad or feathery stigmas help catch pollen in the air. Maize tassels produce pollen and the silks receive it. Each silk leads to an individual ovary on the ear. Other agents include birds, bats and, in some aquatic plants, water.
+
+Example (v)
+Why is a feathery stigma useful to a wind-pollinated flower?
+Solution
+It provides a large surface that can intercept moving pollen grains.
+
+Example (vi)
+One flower has exposed anthers and no showy petals. Another has a scent, nectar and pollen that sticks to a brush. Which agent best fits each set of clues?
+Solution
+The exposed anthers and inconspicuous petals fit wind pollination. The scent, nectar and sticky pollen fit insect pollination.
+
+4. FEATURES THAT FAVOUR CROSS-POLLINATION
+Some flowers release pollen before their stigmas are ready. In others, the stigma becomes ready first. A difference in timing can reduce the chances that a flower pollinates itself. When male and female flowers grow on different plants, as in many date palms, pollen must come from another plant. Some bisexual flowers have a stigma that rejects pollen from the same plant or plants with certain matching inherited traits. This is called self-incompatibility.
+
+To test whether animal visits help seed set, compare similar open flowers with flowers in mesh that keeps insects out while allowing air to pass. A further covered group given compatible pollen by hand helps check whether covered flowers can still set seed. Keep conditions similar and count seeds formed across several flowers per group.
+
+Example (vii)
+Why can a female date palm produce no seeds if suitable male plants are too far away?
+Solution
+Its flowers do not supply their own pollen. Mature pollen must reach their receptive stigmas from a male plant.
+
+Example (viii)
+Open flowers set many seeds, mesh-covered flowers set few, and mesh-covered flowers hand-pollinated with compatible pollen set many. What do the results support?
+Solution
+Covered flowers can set seeds when given compatible pollen, so the covering alone cannot explain the low seed set. Excluding insects probably reduced pollen delivery in this setup.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+The stamens in one flower release pollen before its stigma is ready. A second flower of the same plant is receptive at that time. Can this timing guarantee cross-pollination?
+Solution
+No. It can reduce self-pollination within the first flower, but pollen can still reach another flower on the same plant. Pollination is cross-pollination only if the pollen comes from another plant of the same species.
+
+Example (x)
+A maize ear has some bare spaces among full kernels after a spell with little available pollen. Give a possible explanation using the silks and ovaries.
+Solution
+Each silk leads to one ovary. Some silks may have failed to receive viable pollen, leaving their ovules unfertilised and their kernels undeveloped. A failure later in development could also leave bare spaces.
+
+DEFINITION OF TERMS
+Sepal — A flower part that commonly protects the unopened bud.
+Stamen — The pollen-producing flower part, usually made of an anther and a filament.
+Stigma — The part of a flower that receives pollen.
+Ovary — The part of a carpel that encloses the ovules.
+Ovule — A structure in the ovary that contains the embryo sac and can develop into a seed.
+Pollination — Transfer of pollen from an anther to a stigma.
+Cross-pollination — Transfer of pollen between different plants of the same species.
+Self-incompatibility — A plant’s ability to reject certain pollen, often including its own pollen.
+
+QUICK UNDERSTANDING CHECK
+1. Which structure supports an anther? Answer: The filament.
+2. Where does pollen land during pollination? Answer: On the stigma.
+3. What is transfer between two flowers of the same plant called? Answer: Self-pollination.
+4. Which agent usually fits plentiful, light pollen and exposed anthers? Answer: Wind.
+5. Which type of pollination usually increases inherited variation among offspring? Answer: Cross-pollination.
+
+PRACTICE CONNECTION
+Trace the route of pollen, identify the agent from several flower features, then identify the parent plants involved.`
+  },
+  {
+    id: 'biology-plant-fertilisation-seeds-and-fruits',
+    title: 'Fertilisation, Placentation, Seeds and Fruits',
+    body: `1. FROM POLLEN TUBE TO DOUBLE FERTILISATION
+After compatible pollen lands on the stigma, a pollen tube grows through the style towards an ovule. The tube commonly enters through the micropyle, a tiny opening in the ovule covering. The tube carries two male gametes to the embryo sac, the structure in the ovule containing the egg cell and a central cell.
+
+In flowering plants, one male gamete fuses with the egg to form a zygote, the first cell of the new plant. The second fuses with the central cell, usually containing two polar nuclei. It forms the first cell of the endosperm, a tissue that supplies food to the developing embryo. These two fusions are called double fertilisation. In a typical case the zygote has two sets of chromosomes and the endosperm begins with three.
+
+Follow the two male gametes after the pollen tube enters the ovule.
+
+Example (i)
+Which fusion produces the first cell of the embryo?
+Solution
+One male gamete fuses with the egg cell to form a zygote. The zygote divides and develops into the embryo.
+
+Example (ii)
+A flowering plant has 16 chromosomes in each normal body cell. How many chromosomes are expected in the zygote and the first endosperm cell in the typical case?
+Solution
+A gamete or each polar nucleus contributes 8 chromosomes. The zygote has 8 + 8 = 16. The first endosperm cell has 8 + 8 + 8 = 24.
+
+2. WHICH PARTS BECOME A SEED AND A FRUIT?
+After fertilisation the ovule usually becomes a seed. Its coverings form the seed coat, which protects the contents. The embryo is a young plant inside the seed. In maize, much of the food reserve remains in the endosperm. In beans, the developing seed transfers much of the reserve to its cotyledons, the seed leaves.
+
+The ovary usually becomes the fruit, and the ovary wall forms the fruit wall or pericarp. Pods and fleshy fruits both count as fruits. In some plants other floral tissue also contributes. The edible flesh of an apple is mainly tissue from around the ovary. The core encloses the seeds. Some seedless fruits can develop without fertilisation, a process called parthenocarpy.
+
+Example (iii)
+What part of a fertilised ovule becomes the seed coat?
+Solution
+The ovule coverings, also called integuments, become the seed coat.
+
+Example (iv)
+A bean pod contains five mature seeds. What does the number tell you about the ovules?
+Solution
+At least five ovules developed into mature seeds. The ovary may originally have contained more ovules, because some may have failed to develop.
+
+3. WHERE OVULES ARE ATTACHED
+Placentation is the arrangement of how ovules attach inside an ovary. The attachment tissue is the placenta. Examine an ovary in section and look for the point where an ovule’s stalk first joins tissue. The number of chambers helps distinguish some patterns.
+
+In marginal placentation, such as a pea, the ovules attach along one edge of a single carpel. In axile placentation, such as hibiscus or tomato, ovules join a central axis with partitions separating the chambers. In parietal placentation, such as papaya, the ovules attach along the inner ovary wall. In free-central placentation, such as Primula, they attach to a central column in one chamber without partitions joining it to the wall. In basal placentation, such as a sunflower floret, an ovule attaches at the base.
+
+Compare central attachment with partitions, central attachment without partitions and wall attachment.
+
+Example (v)
+A flower has one ovary chamber and the ovules attach along its inner wall in several rows. What arrangement does this support?
+Solution
+Parietal placentation. The attachment occurs at the wall of the ovary.
+
+Example (vi)
+In two ovary slices, ovules attach to a central column. The first has radial walls dividing it into chambers. The second has one open chamber. Name the pattern in each.
+Solution
+The first is axile because the central axis is joined to the wall by partitions. The second is free-central because the central column stands within a single undivided chamber.
+
+4. SIMPLE, AGGREGATE AND MULTIPLE FRUITS
+A simple fruit develops from one ovary of one flower, even if the ovary is made of several fused carpels. A bean pod is a dry simple fruit. A mango is a fleshy simple fruit called a drupe, with a hard inner layer around the seed. A tomato is a fleshy simple fruit called a berry, with seeds inside a fleshy fruit wall.
+
+An aggregate fruit forms from several separate ovaries of one flower, as in raspberry. A multiple fruit develops from the ovaries and associated tissues of several flowers in a cluster, as in pineapple. Succulent means fleshy or juicy. It describes texture, so a fruit can be both simple and succulent. Placentation describes ovule attachment within an ovary, while simple, aggregate and multiple describe the source of the fruit.
+
+Example (vii)
+Pineapple develops from a cluster of flowers whose fruits and other tissues unite. What type of fruit is it?
+Solution
+A multiple fruit. Several flowers contribute to the structure.
+
+Example (viii)
+A tomato is juicy and develops from one ovary made of fused carpels. Is it simple, succulent or both?
+Solution
+Both. It is simple because it develops from one ovary. It is succulent because its fruit wall is fleshy and juicy.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+One flower has four separate ovaries, each of which matures into part of a fruit cluster. Another cluster is formed from the ovaries of four separate flowers. Classify both fruits.
+Solution
+The first is aggregate because one flower supplied several ovaries. The second is multiple because several flowers supplied ovaries. Counting the flowers distinguishes the two cases.
+
+Example (x)
+A pollen tube reaches an ovule and an egg cell is fertilised, but the central cell fails to receive a male gamete. What could happen to the seed?
+Solution
+A zygote can form, but the usual endosperm will fail to develop. The embryo may lose an important source of nutrition, so the seed may fail to develop normally.
+
+DEFINITION OF TERMS
+Pollen tube — A tube that grows from a pollen grain and delivers male gametes to an ovule.
+Micropyle — A small opening in the coverings of an ovule or seed.
+Zygote — The first cell formed when male and female gametes fuse.
+Double fertilisation — The two fusions in a flowering plant that start an embryo and an endosperm.
+Endosperm — Food-supplying tissue formed in an ovule after the second fusion in flowering plants.
+Pericarp — The fruit wall that develops from the ovary wall.
+Placentation — The way ovules are attached inside an ovary.
+Aggregate fruit — A fruit formed from several separate ovaries in one flower.
+Multiple fruit — A fruit formed from several flowers in a cluster.
+
+QUICK UNDERSTANDING CHECK
+1. Which structure carries male gametes towards an ovule? Answer: The pollen tube.
+2. What tissue usually forms after fertilisation of the central cell? Answer: Endosperm.
+3. Which structure usually becomes a seed? Answer: The ovule.
+4. What is central ovule attachment with partitions called? Answer: Axile placentation.
+5. What fruit type develops from several flowers in a cluster? Answer: A multiple fruit.
+
+PRACTICE CONNECTION
+Keep three clues separate. Trace the two fusions, identify where ovules attach, and count the flowers and ovaries that formed the fruit.`
+  },
+  {
+    id: 'biology-mammalian-reproduction-and-development',
+    title: 'Mammalian Reproduction: Organs, Fertilisation and Development',
+    body: `1. MALE ORGANS AND THE ROUTE TAKEN BY SPERM
+In humans, the testes produce sperm cells and the hormone testosterone. The scrotum is the skin pouch that holds the testes outside the main body cavity. It helps keep them somewhat cooler than the body interior, which supports sperm production. The epididymis is a coiled tube along each testis where sperm mature and are stored.
+
+During ejaculation, sperm travel along a sperm duct called the vas deferens. Glands such as the seminal vesicles and prostate provide fluids that mix with sperm to form semen. Semen passes out through the urethra in the penis. A sperm cell has a head containing its nucleus, a middle piece rich in mitochondria that supply energy, and a tail that helps it move.
+
+Example (i)
+Where are sperm produced and where do they mature?
+Solution
+They are produced in the testes and mature in the epididymis.
+
+Example (ii)
+The sperm ducts are blocked while the testes and accessory glands still work. Would semen necessarily disappear?
+Solution
+No. The glands can still contribute fluid. The blockage prevents sperm from reaching the semen through the ducts.
+
+2. FEMALE ORGANS, OVULATION AND THE UTERUS
+The ovaries contain developing egg cells and make hormones including oestrogen and progesterone. Ovulation is the release of an egg cell from an ovary. The egg enters an oviduct, also called a fallopian tube. The uterus is a muscular organ where an embryo can implant in its lining, the endometrium, and develop.
+
+The cervix is the lower narrow part of the uterus. It opens into the vagina, which receives semen and forms part of the birth passage. During a menstrual cycle, ovarian hormones help the uterine lining thicken. When pregnancy does not occur, hormone levels fall and part of the lining is shed through the vagina. This is menstruation.
+
+Compare where sperm and egg cells are made, where they usually meet and where the embryo implants.
+
+Example (iii)
+Which organ releases an egg at ovulation?
+Solution
+An ovary. The egg then enters an oviduct.
+
+Example (iv)
+If an oviduct is blocked, why might an egg still be released but sperm fail to reach it through that tube?
+Solution
+Ovulation occurs at the ovary. The blockage affects passage through the oviduct, which is the usual route for the gametes to meet.
+
+3. FROM FERTILISATION TO BIRTH
+Sperm deposited in the vagina may travel through the cervix and uterus to an oviduct. Fertilisation usually occurs in an oviduct when the nuclei of a sperm cell and an egg cell combine to form a zygote. The zygote begins dividing as it moves towards the uterus. It forms a small group of cells that attaches to and embeds in the uterine lining. This is implantation. Early in development the developing individual is called an embryo. Later in pregnancy it is called a foetus.
+
+The placenta develops at the interface between the uterus and the developing foetus. Oxygen and nutrients cross from the mother’s circulation towards the foetus. Carbon dioxide and other wastes pass towards the mother’s circulation. Maternal and foetal blood normally remain in separate vessels. The umbilical cord connects the foetus to the placenta. Amniotic fluid cushions the foetus. At birth, uterine contractions help open the cervix and move the baby through the birth canal.
+
+Example (v)
+Where do fertilisation and implantation usually take place?
+Solution
+Fertilisation usually takes place in an oviduct. Implantation takes place in the uterine lining.
+
+Example (vi)
+If the mother’s blood and the foetus’s blood circulate in separate vessels, how does the foetus get oxygen?
+Solution
+Oxygen crosses the exchange surface at the placenta and enters foetal blood. Foetal blood then carries it to the foetus through a vessel in the umbilical cord.
+
+4. PRENATAL CONDITIONS, BIRTH CONTROL AND IVF
+Prenatal means before birth. The mother’s nutritional status and health can affect how the embryo and foetus develop. Some infections, alcohol and some medicines or other drugs can harm development. The effect varies with the substance or illness and with the stage of pregnancy. Food supplies building materials for tissues. A disturbance early in development can affect structures that are forming at that time.
+
+Contraception uses methods to prevent pregnancy. A barrier such as a condom helps keep sperm from reaching the egg and can reduce the spread of some infections. Some hormonal methods suppress ovulation, and some also make cervical mucus harder for sperm to pass through. In vitro fertilisation, or IVF, is a way to assist conception. Eggs and sperm are brought together outside the body. A resulting embryo may be transferred to the uterus, where it must still implant for pregnancy to continue.
+
+Example (vii)
+How can a contraceptive method that suppresses ovulation reduce the chance of pregnancy?
+Solution
+It reduces the chance that an egg will be released and available for sperm to fertilise.
+
+Example (viii)
+An embryo is transferred to the uterus after IVF. Why does transfer alone fail to guarantee a pregnancy?
+Solution
+The embryo must implant successfully in the uterine lining and continue developing. Transfer places it in the uterus, where implantation can occur.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A question asks for the correct order of implantation, ovulation, early divisions of the zygote and fertilisation. Arrange them and name the site of the second and fourth events.
+Solution
+Ovulation comes first, then fertilisation, early divisions of the zygote and implantation. Fertilisation usually occurs in an oviduct. Implantation normally occurs in the uterine lining.
+
+Example (x)
+A foetus has a working umbilical cord but a placenta that transfers less oxygen than usual. Why can the cord alone fail to maintain the normal supply?
+Solution
+The cord carries foetal blood between the foetus and placenta. The placenta is where oxygen enters that blood from the mother’s circulation. A working route cannot restore oxygen the placenta fails to transfer.
+
+DEFINITION OF TERMS
+Epididymis — A coiled tube where sperm mature and are stored after production in the testis.
+Ovulation — Release of an egg cell from an ovary.
+Oviduct — A tube into which a released egg enters and where fertilisation usually occurs.
+Implantation — Attachment and embedding of the early embryo in the uterine lining.
+Embryo — The developing organism at an early stage after fertilisation.
+Placenta — An organ that allows substances to pass between the mother’s and foetus’s circulations during pregnancy.
+Umbilical cord — The structure containing vessels that connect the foetus to the placenta.
+Contraception — The use of methods to prevent pregnancy.
+In vitro fertilisation — Fertilisation outside the body as part of a process that may result in pregnancy.
+
+QUICK UNDERSTANDING CHECK
+1. Which organs make sperm cells? Answer: The testes.
+2. What is the release of an egg from an ovary called? Answer: Ovulation.
+3. Where does fertilisation usually occur in humans? Answer: In an oviduct.
+4. Which organ provides an exchange surface between the mother and the foetus? Answer: The placenta.
+5. Which assisted reproduction method involves fertilisation outside the body? Answer: In vitro fertilisation or IVF.
+
+PRACTICE CONNECTION
+For a route question, put production, transport, fertilisation and implantation in order. For an exchange question, distinguish what crosses the placenta from what the umbilical cord carries.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -4874,6 +5267,81 @@ Match each joint to the movement it permits, then trace the pull from the muscle
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-asexual-reproduction-and-propagation': [
+      figure('Compare the division of Paramecium with the formation of a bud in yeast.',
+        'Paramecium repeats its nuclear material and splits across its width into similar-sized daughters. A smaller yeast bud grows from the mother cell and may separate.',
+        218, `
+        <g font-weight="700"><text x="14" y="27">Paramecium · binary fission</text><text x="14" y="129">Yeast · budding</text></g>
+        <g fill="#d8eef5" stroke="#397389" stroke-width="2">
+          <ellipse cx="48" cy="70" rx="32" ry="16"/><ellipse cx="222" cy="70" rx="53" ry="17"/>
+          <ellipse cx="369" cy="70" rx="24" ry="16"/><ellipse cx="425" cy="70" rx="24" ry="16"/>
+        </g>
+        <path d="M222 53v34" stroke="#397389" stroke-width="2" stroke-dasharray="3 3"/>
+        <g fill="#79518b"><circle cx="48" cy="70" r="5"/><circle cx="198" cy="70" r="5"/><circle cx="242" cy="70" r="5"/><circle cx="369" cy="70" r="5"/><circle cx="425" cy="70" r="5"/></g>
+        <g fill="#f7e9c8" stroke="#91663d" stroke-width="2"><circle cx="45" cy="171" r="24"/><circle cx="209" cy="171" r="24"/><circle cx="237" cy="159" r="12"/><circle cx="365" cy="171" r="24"/><circle cx="418" cy="159" r="13"/></g>
+        <g fill="#79518b"><circle cx="45" cy="171" r="5"/><circle cx="205" cy="172" r="5"/><circle cx="239" cy="159" r="4"/><circle cx="365" cy="171" r="5"/><circle cx="418" cy="159" r="4"/></g>
+        <path d="M95 70h47m-7-5 7 5-7 5 M285 70h47m-7-5 7 5-7 5 M95 171h47m-7-5 7 5-7 5 M285 171h47m-7-5 7 5-7 5" stroke="#597082" stroke-width="2" fill="none"/>
+        <text x="14" y="213" font-size="14">Purple dots represent nuclear material.</text>`,
+        'Paramecium divides across its width. The yeast daughter starts as a small outgrowth on the parent.')
+    ],
+    'biology-flower-structure-and-pollination': [
+      figure('Trace the route from a pollen-producing anther to a pollen-receiving stigma.',
+        'A flower section shows anthers held on filaments near the petals. Pollen can move to the stigma. The stigma leads down the style to the ovary, where the ovules are enclosed.',
+        248, `
+        <path d="M169 166Q110 135 109 67Q162 88 200 159 M252 167Q317 132 320 67Q264 89 226 159" fill="#fbe2ea" stroke="#ab547e" stroke-width="2"/>
+        <path d="M168 159Q130 153 113 176Q164 185 183 172 M244 159Q282 153 306 176Q267 185 238 172" fill="#bce1b4" stroke="#47794b" stroke-width="2"/>
+        <path d="M187 164Q172 125 213 127Q251 126 244 163Q235 187 211 187Q191 183 187 164Z" fill="#dfedca" stroke="#47794b" stroke-width="3"/>
+        <path d="M212 127V55" stroke="#47794b" stroke-width="8"/><ellipse cx="212" cy="52" rx="14" ry="6" fill="#83b879" stroke="#47794b" stroke-width="2"/>
+        <path d="M183 156L168 94 M242 154L261 94" stroke="#967149" stroke-width="4"/>
+        <g fill="#edc274" stroke="#967149" stroke-width="2"><ellipse cx="166" cy="90" rx="14" ry="8"/><ellipse cx="263" cy="90" rx="14" ry="8"/></g>
+        <g fill="#fcf2c1" stroke="#967149" stroke-width="2"><ellipse cx="207" cy="150" rx="7" ry="10"/><ellipse cx="220" cy="163" rx="7" ry="10"/></g>
+        <path d="M172 80Q173 51 194 52m-7-5 7 5-7 5" stroke="#ad720f" stroke-width="2" fill="none" stroke-dasharray="3 2"/>
+        <path d="M111 109H75L65 117H18 M152 90L108 79H18 M177 134H89L70 146H18 M123 176H18 M226 52H327 M218 107H327 M241 170H327 M220 171L268 211H327" stroke="#5a7182" stroke-width="1.5" fill="none"/>
+        <g font-size="15"><text x="18" y="72">Anther</text><text x="18" y="112">Petal</text><text x="18" y="140">Filament</text><text x="18" y="170">Sepal</text><text x="334" y="57">Stigma</text><text x="334" y="112">Style</text><text x="334" y="175">Ovary</text><text x="334" y="216">Ovule</text></g>`,
+        'The dotted arrow shows pollen transfer. The ovary lies below the style and encloses the ovules.')
+    ],
+    'biology-plant-fertilisation-seeds-and-fruits': [
+      figure('Follow the two male gametes after the pollen tube enters the ovule.',
+        'A pollen tube delivers two male gametes. One fuses with the egg to start the embryo. The other fuses with the central cell to start the endosperm.',
+        220, `
+        <rect x="20" y="12" width="420" height="43" rx="8" fill="#e9f1f7" stroke="#a4bacc"/>
+        <text x="230" y="40" text-anchor="middle">Pollen tube delivers two male gametes</text>
+        <path d="M230 55v20H115v24m-5-6 5 6 5-6 M230 75h114v24m-5-6 5 6 5-6" stroke="#597082" stroke-width="2" fill="none"/>
+        <g fill="#e7f1dc" stroke="#94ac81"><rect x="12" y="105" width="207" height="96" rx="8"/><rect x="241" y="105" width="207" height="96" rx="8"/></g>
+        <g text-anchor="middle" font-size="15"><text x="115" y="132">Male gamete + egg cell</text><text x="115" y="158">Forms a zygote</text><text x="115" y="181">Starts the embryo</text><text x="344" y="132">Male gamete + central cell</text><text x="344" y="158">Starts the endosperm</text><text x="344" y="181">Supplies food to the embryo</text></g>`,
+        'Both fusions occur inside the same ovule. The two products have different roles in the developing seed.'),
+      figure('Compare central attachment with partitions, central attachment without partitions and wall attachment.',
+        'Three ovary sections. Axile ovules attach to a central axis between chambers divided by partitions. Free-central ovules attach to a central column in one open chamber. Parietal ovules attach to the inner wall.',
+        190, `
+        <g fill="#e7f1dc" stroke="#47794b" stroke-width="2.5"><circle cx="79" cy="84" r="49"/><circle cx="229" cy="84" r="49"/><circle cx="380" cy="84" r="49"/></g>
+        <path d="M79 35v49l-42 25m42-25 42 25" stroke="#47794b" stroke-width="2" fill="none"/>
+        <g fill="#ffc982" stroke="#91663d" stroke-width="2"><circle cx="79" cy="84" r="8"/><circle cx="229" cy="84" r="8"/><circle cx="380" cy="41" r="7"/><circle cx="344" cy="106" r="7"/><circle cx="416" cy="106" r="7"/></g>
+        <g fill="#ffe0ac" stroke="#91663d" stroke-width="1.5"><ellipse cx="92" cy="72" rx="10" ry="5" transform="rotate(-40 92 72)"/><ellipse cx="67" cy="71" rx="10" ry="5" transform="rotate(40 67 71)"/><ellipse cx="79" cy="100" rx="5" ry="10"/><ellipse cx="244" cy="84" rx="9" ry="5"/><ellipse cx="214" cy="84" rx="9" ry="5"/><ellipse cx="229" cy="99" rx="5" ry="9"/></g>
+        <g text-anchor="middle"><text x="79" y="163">Axile</text><text x="229" y="163">Free-central</text><text x="380" y="163">Parietal</text></g>`,
+        'The green lines inside the axile example are partitions. The free-central example has no walls across the chamber. In the parietal example the ovules sit at the edge.')
+    ],
+    'biology-mammalian-reproduction-and-development': [
+      figure('Compare where sperm and egg cells are made, where they usually meet and where the embryo implants.',
+        'Two gamete routes are shown. Sperm originate in a testis and travel through the epididymis, sperm duct and urethra. An egg is released by an ovary into an oviduct. After fertilisation in the oviduct the embryo travels to the uterus and implants in its lining.',
+        296, `
+        <g font-weight="700"><text x="14" y="24">Sperm route</text><text x="233" y="24">Egg and embryo route</text></g>
+        <g fill="#e1eef8" stroke="#8babc1"><rect x="14" y="43" width="198" height="38" rx="7"/><rect x="14" y="98" width="198" height="38" rx="7"/><rect x="14" y="153" width="198" height="38" rx="7"/><rect x="14" y="208" width="198" height="38" rx="7"/></g>
+        <g fill="#f5e3ee" stroke="#c995b3"><rect x="233" y="43" width="213" height="38" rx="7"/><rect x="233" y="98" width="213" height="38" rx="7"/><rect x="233" y="153" width="213" height="38" rx="7"/><rect x="233" y="208" width="213" height="38" rx="7"/></g>
+        <path d="M113 81v15m-4-5 4 5 4-5 M113 136v15m-4-5 4 5 4-5 M113 191v15m-4-5 4 5 4-5 M339 81v15m-4-5 4 5 4-5 M339 136v15m-4-5 4 5 4-5 M339 191v15m-4-5 4 5 4-5" stroke="#597082" stroke-width="2" fill="none"/>
+        <g font-size="15" text-anchor="middle"><text x="113" y="68">Testis produces sperm</text><text x="113" y="123">Epididymis</text><text x="113" y="178">Sperm duct</text><text x="113" y="233">Urethra</text><text x="339" y="68">Ovary releases egg</text><text x="339" y="123">Oviduct receives egg</text><text x="339" y="178">Fertilisation in oviduct</text><text x="339" y="233">Implantation in uterus</text></g>
+        <text x="14" y="271" font-size="14">After entering the vagina, sperm can pass through</text><text x="14" y="289" font-size="14">the cervix and uterus to reach an oviduct.</text>`,
+        'The routes meet at fertilisation. The embryo then travels to the uterus before implantation.'),
+      figure('The umbilical cord connects the foetus to the placenta.',
+        'Oxygen and nutrients cross the placenta towards the foetal blood. Carbon dioxide and other wastes move towards the maternal blood. The umbilical cord connects the foetus to the placenta.',
+        202, `
+        <rect x="14" y="64" width="116" height="72" rx="11" fill="#fae2e4" stroke="#c58694"/>
+        <rect x="174" y="64" width="112" height="72" rx="11" fill="#f6ebd5" stroke="#bea178"/>
+        <rect x="330" y="64" width="116" height="72" rx="11" fill="#e1eef8" stroke="#8babc1"/>
+        <path d="M129 86h43m-7-5 7 5-7 5 M286 86h43m-7-5 7 5-7 5" stroke="#47794b" stroke-width="2" fill="none"/>
+        <path d="M174 116h-43m7-5-7 5 7 5 M331 116h-43m7-5-7 5 7 5" stroke="#986043" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="72" y="94">Mother’s</text><text x="72" y="116">blood</text><text x="230" y="105">Placenta</text><text x="388" y="94">Foetus</text><text x="388" y="116">and cord</text><text x="230" y="41">Oxygen and nutrients towards the foetus</text><text x="230" y="164">Carbon dioxide and wastes towards the mother</text><text x="230" y="189">The two blood supplies remain separate.</text></g>`,
+        'The placenta is the exchange surface. The umbilical cord carries foetal blood between the placenta and the foetus.')
+    ],
     'biology-plant-support': [
       figure('Compare two cells from a soft stem before and after water loss.',
         'A turgid cell has a large water-filled vacuole and contents pressing against the wall. A flaccid cell has a smaller vacuole and lower pressure against the wall.',
