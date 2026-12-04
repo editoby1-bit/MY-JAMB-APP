@@ -4470,6 +4470,390 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For gases, name the process that makes the substance and the opening used. For a plant product, connect its property to its role in the plant or its economic use.`
+  },
+  {
+    id: 'biology-plant-support',
+    title: 'Support in Plants: Turgor and Supporting Tissues',
+    body: `1. WHY PLANTS NEED SUPPORT
+A plant needs support to keep its leaves spread out for light, hold flowers and fruits, and resist wind and gravity. Roots anchor it in the soil. Stems carry much of the weight above ground, and leaf stalks and veins help hold each leaf blade in position. Even a small seedling with a soft stem needs support.
+
+Turgor is the pressure of the contents of a plant cell against its cell wall. When water enters by osmosis, the cell contents swell and press against the wall. The wall resists expansion. Many firm cells together can keep a soft stem or leaf upright. When cells lose enough water, the pressure drops and the tissue may wilt.
+
+Compare two cells from a soft stem before and after water loss.
+
+Example (i)
+Why does a young bean seedling need support even before it produces flowers?
+Solution
+Support positions its leaves in the light and keeps the shoot upright while its roots anchor it.
+
+Example (ii)
+Two similar seedlings wilt. One stands upright again shortly after watering. What changed inside its cells?
+Solution
+Water entered the cells by osmosis and restored turgor. The cell contents pressed more strongly against the walls, making the tissue firmer.
+
+2. FLEXIBLE SUPPORT IN GROWING PARTS
+Collenchyma is a tissue made of living cells with unevenly thickened walls. It gives flexible support, so a young stem can bend and keep growing. It is commonly found just beneath the surface of young dicot stems and in leaf stalks and along prominent leaf veins. The thickened regions are often at the cell corners.
+
+Sclerenchyma is a tissue whose cells have thick walls reinforced with lignin, a substance that makes cell walls stiff. Many of these cells are dead at maturity. Long sclerenchyma cells called fibres strengthen structures such as vascular bundles and certain seed coverings. Shorter sclerenchyma cells called sclereids give some nutshells their hardness.
+
+Example (iii)
+Which tissue often strengthens a young leaf stalk while allowing it to bend?
+Solution
+Collenchyma. Its living cells have unevenly thickened walls that provide flexible support.
+
+Example (iv)
+Sample P comes from beneath the surface of a growing stem and has living cells with thick corners. Sample Q has very thick lignified walls and comes from a hard nutshell. Identify both tissues and explain the clues.
+Solution
+P is collenchyma. Its wall pattern suits flexible support in growing parts. Q is sclerenchyma. Its lignified walls give the shell rigid support.
+
+3. HOW VASCULAR TISSUES STRENGTHEN PLANTS
+Xylem is the tissue that carries water and dissolved minerals from roots towards leaves. The lignified walls of its vessels and other cells help the plant resist bending and keep water-conducting tubes open. In a woody stem, much of the wood consists of xylem formed as the stem grows thicker.
+
+Phloem carries sugars from places where they are supplied to places that use or store them. Phloem fibres are long, strong cells that help reinforce the phloem region in many plants. The fibres provide support. Other phloem cells carry the sugars.
+
+Example (v)
+Why can xylem support a stem as well as transport water?
+Solution
+Its lignified walls make the tissue stiff and help the tubes resist collapse.
+
+Example (vi)
+A stem sample contains sugar-carrying cells beside thick-walled fibres. Why does finding the fibres there fail to show that they carry sugar?
+Solution
+The fibres strengthen the tissue. Sugar is carried by the conducting cells of the phloem, so neighbouring cells can have different jobs.
+
+4. WHERE TO LOOK IN ROOTS, STEMS AND LEAVES
+In many roots, lignified xylem in the central vascular region helps resist pulling. In a young dicot stem, collenchyma often lies near the outer surface and vascular bundles lie farther in. In a woody stem, xylem adds rigid support. In leaves, xylem and supportive fibres in the veins stiffen the blade, while collenchyma may strengthen the stalk and midrib. These are common patterns. The exact position and amount of each tissue vary between plants and as organs mature.
+
+Example (vii)
+Which part of a leaf contains vascular bundles that help keep the blade spread out?
+Solution
+The veins. Their xylem and supporting cells help stiffen the blade.
+
+Example (viii)
+A fresh leaf stalk is flexible and firm. It droops after drying but still has a tough strip along a main vein. Explain both observations.
+Solution
+Water loss lowers cell turgor, so the stalk droops. Thick walls in the vein still provide structural support, so the strip stays tough.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Sections X and Y come from a young stem and a woody stem. X has a band of living cells with thick corners below the surface. Y has a broad region of lignified water-conducting tissue. Which is which?
+Solution
+X is the young stem. Its outer collenchyma gives flexible support. Y is the woody stem. Its broad region of xylem provides rigid support and includes water-conducting tissue.
+
+Example (x)
+Under the same load, a fresh soft stem bends slightly, the same soft stem after wilting bends sharply, and a dry woody twig bends very little. What does this show about plant support?
+Solution
+The change in the soft stem shows the contribution of turgor. The twig remains stiff after drying because lignified tissue provides much of its support.
+
+DEFINITION OF TERMS
+Anchorage — Holding a plant in place, usually by its roots.
+Turgor — Pressure of the contents of a plant cell against its wall.
+Wilting — Drooping that occurs when cells lose enough turgor.
+Collenchyma — Living plant tissue with unevenly thickened walls that gives flexible support.
+Sclerenchyma — Plant tissue with thick, often lignified walls that gives strong support.
+Lignin — A substance that stiffens some plant cell walls.
+Xylem — Tissue that conducts water and minerals and can help support a plant.
+Phloem fibre — A thick-walled cell that strengthens the phloem region.
+
+QUICK UNDERSTANDING CHECK
+1. What pressure helps keep a fresh soft stem upright? Answer: Turgor pressure.
+2. Which tissue gives flexible support to young stems? Answer: Collenchyma.
+3. Which strengthening substance occurs in many xylem walls? Answer: Lignin.
+4. Which supportive tissue gives many nutshells their hardness? Answer: Sclerenchyma.
+5. Which parts of a leaf contain vascular bundles and help stiffen the blade? Answer: The veins.
+
+PRACTICE CONNECTION
+When a question gives the location or wall structure of a supporting tissue, use that clue to explain how the tissue serves the plant.`
+  },
+  {
+    id: 'biology-movement-and-tropisms',
+    title: 'Plant Movements: Tropisms, Taxis and Nastic Responses',
+    body: `1. HOW TO RECOGNISE A TROPISM
+A stimulus is a change that a living thing can detect, such as light arriving from one side. A tropism is a growth response in which the direction of growth depends on the direction of the stimulus. Growth towards the stimulus is positive. Growth away from it is negative. A shoot bending towards a window shows positive phototropism, which is growth towards light.
+
+Gravitropism, also called geotropism, is directional growth in response to gravity. A main root usually grows downwards with gravity, while a young shoot usually grows upwards against it. Hydrotropism is directional growth in response to moisture. Some roots curve towards a region with more available water. Thigmotropism is growth in response to contact, as when a tendril coils around a support.
+
+Example (i)
+A cucumber tendril coils around a pole where it touches. Name the response and stimulus.
+Solution
+Thigmotropism. Contact with the pole is the stimulus.
+
+Example (ii)
+A horizontal seedling in darkness grows a root down and a shoot up. Why is gravity the stronger explanation than light?
+Solution
+Light was excluded, and the two growth directions are aligned with gravity. The root shows positive gravitropism and the shoot shows negative gravitropism.
+
+2. WHERE BENDING OCCURS AND HOW AUXIN HELPS
+An elongation region is a zone where cells increase in length. In a root, this zone lies a short distance behind the tip, where new cells have already been produced. In a young shoot, much of the bending happens in growing tissue below the tip. A root cap senses gravity and the young shoot tip can detect the direction of light. The sensing region and the region that bends can be different.
+
+Auxin is a plant hormone that affects growth. In a young shoot lit from one side, auxin accumulates more on the shaded side below the tip. Cells there lengthen faster, so that side becomes longer and the shoot curves towards the light. In a horizontal root, more auxin accumulates on the lower side. At the higher concentration found there, auxin slows cell elongation. The upper side elongates faster and the root bends down.
+
+Compare which side elongates faster in a shoot and a root.
+
+Example (iii)
+In a shoot lit from the left, which side elongates faster and where does the shoot bend?
+Solution
+The shaded right side elongates faster. The shoot bends left, towards the light.
+
+Example (iv)
+A horizontal root and shoot both have more auxin on their lower sides. Why can they bend in opposite directions?
+Solution
+Extra auxin slows elongation on the lower side of the root, so the upper side grows faster and the root bends down. It promotes elongation on the lower side of the shoot, so the shoot bends up.
+
+3. TACTIC MOVEMENT AND NASTIC MOVEMENT
+Taxis is movement of a whole motile cell or organism towards or away from a stimulus. For example, a swimming Chlamydomonas cell may move towards light suitable for photosynthesis. This is positive phototaxis. A moving cell changes its position. In a tropism, differential growth changes the direction of part of the organism.
+
+A nastic movement is a response whose direction is set by the structure of the plant part. Touch a sensitive plant leaf, Mimosa, and the leaflets fold in a characteristic direction whether the touch comes from the left or the right. Rapid changes in turgor in the swollen joints at the leaflet bases help produce this movement.
+
+Example (v)
+A swimming alga moves towards a lamp. Name the response.
+Solution
+Positive phototaxis. The whole cell moves towards the light.
+
+Example (vi)
+A tendril curls around a wire, while a Mimosa leaflet folds when tapped from either side. How do you classify the responses?
+Solution
+The tendril shows thigmotropism because contact guides differential growth. Mimosa shows a nastic response to touch because the leaflet follows its usual folding direction regardless of where the touch comes from.
+
+4. SLEEP MOVEMENTS AND FAIR TESTS
+Sleep movement, or nyctinasty, is the daily opening or folding seen in some leaves, such as those of certain legumes. Light and darkness and the plant’s internal clock help time it. Water shifts into or out of motor cells at the pulvinus, a swollen joint at the base of a leaf or leaflet. The change in turgor changes the leaf angle. A leaf can reopen when the turgor pattern changes again.
+
+To test phototropism, compare similar shoots given one-sided light with similar shoots lit evenly. Keep seedling age, moisture, temperature and test duration similar. When testing a tip’s role, compare an opaque cap with a clear cap of the same shape, together with an uncovered shoot. Look for bending and check that the shoots are still growing.
+
+Example (vii)
+Legume leaflets close at night and open again in the morning. What is this called?
+Solution
+Sleep movement or nyctinasty. Daily changes in turgor at the leaf joints can drive the movement.
+
+Example (viii)
+Why include a clear cap when testing whether a shoot tip detects light?
+Solution
+The clear cap lets light reach the tip while controlling for the effects of wearing a cap. If the clear-capped shoot bends and the opaque-capped shoot continues to grow without bending towards the light, the result supports a role for light reaching the tip.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A seedling is placed on its side in a dark box with damp material near one side. Its root turns diagonally down towards the damp side. How could you separate the effects of gravity and moisture?
+Solution
+Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient.
+
+Example (x)
+A student records three changes. A bean leaflet folds each evening and reopens, a young shoot develops a lasting bend toward a lamp, and a swimming alga moves to the lit end of a chamber. Group them by what causes the visible change.
+Solution
+The bean leaflet changes angle through turgor shifts in a sleep movement. The shoot bends through unequal growth in a tropism. The alga swims as a whole cell in taxis.
+
+DEFINITION OF TERMS
+Stimulus — A change that a living organism can detect and respond to.
+Tropism — A growth response directed towards or away from a stimulus.
+Elongation region — A growing zone where cells increase in length.
+Auxin — A plant hormone that affects growth and cell elongation.
+Taxis — Movement of an entire motile cell or organism in relation to a stimulus.
+Nastic movement — A plant response whose direction is independent of the direction of the stimulus.
+Nyctinasty — Daily opening or folding of certain leaves or flowers linked to light and dark cycles.
+Pulvinus — A swollen joint at the base of a leaf or leaflet that can help move it.
+
+QUICK UNDERSTANDING CHECK
+1. What is growth towards light called? Answer: Positive phototropism.
+2. In a shoot lit from one side, which side usually elongates faster? Answer: The shaded side.
+3. What is the usual response of the main root to gravity? Answer: Positive gravitropism.
+4. What is directional movement of an entire swimming cell called? Answer: Taxis.
+5. What change helps a Mimosa leaflet fold rapidly? Answer: A change in turgor in cells at its joint.
+
+PRACTICE CONNECTION
+Ask what moved, whether growth caused it and whether the direction of the stimulus determined the direction of the response.`
+  },
+  {
+    id: 'biology-animal-support-and-skeletons',
+    title: 'Animal Support: Chitin, Cartilage, Bone and Skeletons',
+    body: `1. WHY ANIMALS NEED A FRAMEWORK
+A skeleton is a supporting framework that gives an animal shape and helps it resist forces. Some skeletons protect soft organs. They also give muscles surfaces to attach to, so a muscle can move a joint by pulling on a hard part. In animals such as earthworms, muscles act against fluid under pressure.
+
+Movement means a change in position of a body part or organism. Locomotion means moving the whole animal from place to place. Lifting a forelimb while standing is movement. Walking to a new place is locomotion. Both rely on coordinated action between muscles and a support system.
+
+Example (i)
+Which structure protects the brain in mammals?
+Solution
+The skull, especially the cranium that surrounds the brain.
+
+Example (ii)
+An animal can pump air into its lungs while remaining in one spot. Explain how its skeleton can help without producing locomotion.
+Solution
+Muscles move its ribs, changing the size of the chest cavity to help move air. The ribs move, while the whole animal remains in place.
+
+2. CHITIN AND THE EXOSKELETON
+An exoskeleton is a supporting framework on the outside of the body. Chitin is a strong carbohydrate found in the outer covering of arthropods such as grasshoppers and crabs. In crabs, minerals can further harden parts of the covering. The outer framework protects and supports the body. Muscles attach to its inner surfaces and move the limbs where flexible regions join the hard sections.
+
+The hard outer covering cannot stretch enough for continuous increase in body size. During moulting, an arthropod sheds the old covering and expands before the new one hardens. During that period its softer covering provides less protection.
+
+Example (iii)
+Where is chitin found in a grasshopper?
+Solution
+In the cuticle that forms its outer skeleton.
+
+Example (iv)
+How can a crab have a hard outer covering and still bend a leg?
+Solution
+Hard sections support the leg. Flexible regions at the joints allow the sections to move when muscles inside pull on them.
+
+3. CARTILAGE, BONE AND THE ENDOSKELETON
+An endoskeleton is a supporting framework inside the body. Cartilage is a firm, somewhat flexible supporting tissue. It holds the external ear and the tip of the nose in shape. It also keeps the trachea open in a mammal and covers many bone ends at movable joints, where its smooth surface helps reduce friction.
+
+Bone is a hard living tissue reinforced with minerals. It bears weight and protects organs, as seen in the thigh bone and skull. The bone framework can grow with the animal. A shark has an internal skeleton made mainly of cartilage, which may be hardened in places by mineral deposits. The position of the framework makes it an endoskeleton.
+
+Compare where the supporting framework lies in a grasshopper, shark and mammal.
+
+Example (v)
+What tissue lets a mammal’s outer ear bend and largely return to its shape?
+Solution
+Cartilage. It gives support while allowing some flexibility.
+
+Example (vi)
+A shark and a goat both have internal supporting frameworks. Why do both have endoskeletons even though the main tissues differ?
+Solution
+Endoskeleton describes where the framework is located. The shark’s framework is mainly cartilage and the goat’s is largely bone, and both are inside the body.
+
+4. FLUID SUPPORT AND THE EARTHWORM
+A hydrostatic skeleton uses fluid under pressure in a body cavity to support the body. Squeezing an earthworm segment with circular muscles makes it thinner and longer. Using longitudinal muscles makes a segment shorter and thicker. Tiny bristles called setae grip the ground as waves of contraction travel along the body. The combination lets the front extend and the rear catch up.
+
+Example (vii)
+Which muscles make an earthworm segment long and thin when they contract?
+Solution
+Circular muscles. They squeeze around the segment, making it narrower and longer.
+
+Example (viii)
+An earthworm’s muscles still contract on a very slippery surface, but it makes little progress. Explain.
+Solution
+Fluid pressure still allows shape changes. The setae gain too little grip to anchor segments, so much of the movement fails to shift the whole worm forwards.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An arthropod and a mammal each have muscles that bend a limb. Compare where the muscles are attached to the skeletons and why both limbs can bend.
+Solution
+The arthropod muscles attach on the inner side of the outer framework. The mammal’s muscles connect, often by tendons, to bones inside the limb. In both cases muscular pull moves parts of a framework at a joint.
+
+Example (x)
+A student groups a crab, shark and earthworm together because all three have support. Classify their support systems by how each resists force.
+Solution
+The crab has a stiff outer exoskeleton. The shark has a mainly cartilaginous endoskeleton that forms an internal framework. The earthworm’s fluid resists compression, so muscular squeezing changes body shape against a hydrostatic skeleton.
+
+DEFINITION OF TERMS
+Skeleton — A framework that supports an animal’s body.
+Locomotion — Movement of an entire organism from one place to another.
+Chitin — A strong carbohydrate found in the exoskeleton of arthropods.
+Exoskeleton — A supporting framework outside the body.
+Moulting — Shedding an outer covering to allow a new one to replace it.
+Cartilage — A firm, flexible supporting tissue found in structures such as the outer ear and at bone ends.
+Endoskeleton — A supporting framework within the body.
+Hydrostatic skeleton — Body support provided by fluid under pressure.
+Setae — Small bristles that help an earthworm grip a surface.
+
+QUICK UNDERSTANDING CHECK
+1. What type of skeleton surrounds a grasshopper’s body? Answer: An exoskeleton.
+2. What substance strengthens an arthropod’s outer covering? Answer: Chitin.
+3. What tissue makes up most of a shark’s skeleton? Answer: Cartilage.
+4. What happens to an earthworm segment when longitudinal muscles contract? Answer: It becomes shorter and thicker.
+5. What helps an earthworm anchor parts of its body as it crawls? Answer: Setae.
+
+PRACTICE CONNECTION
+Use the position of the framework to distinguish an exoskeleton from an endoskeleton, then use the tissues involved to explain its properties.`
+  },
+  {
+    id: 'biology-mammalian-skeleton-and-joints',
+    title: 'Mammalian Skeleton, Joints and Muscle Action',
+    body: `1. THE AXIAL AND APPENDICULAR SKELETON
+The axial skeleton forms the central framework of a mammal. It includes the skull, vertebral column or backbone, ribs and sternum or breastbone. The skull protects the brain. The vertebral column supports the trunk and protects the spinal cord. The ribs and sternum form a cage that protects the heart and lungs. The ribs can move with muscle action during breathing.
+
+The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
+
+Locate the central framework, girdles and major limb bones.
+
+Example (i)
+Which division contains the vertebral column and what does it protect?
+Solution
+The axial skeleton. The vertebrae surround and protect the spinal cord.
+
+Example (ii)
+Trace the route by which much of the body’s weight passes from the lower spine to the thigh bones during standing. Why is a girdle involved?
+Solution
+Weight passes from the base of the spine through the pelvis towards the hip joints and femurs. The pelvic girdle links the spine to the lower limbs and transfers the load.
+
+2. JOINTS AND THE MOVEMENT THEY ALLOW
+A joint is a place where bones meet. Many skull bones meet at fibrous sutures, which allow very little movement. Between the bodies of most neighbouring vertebrae, cartilage discs permit small movements. Small movements at many levels let the whole back bend. Movable synovial joints have a fluid-filled space and include the elbow, shoulder and hip.
+
+A hinge joint, such as the main elbow joint, mainly bends and straightens in one plane. A ball-and-socket joint, such as the shoulder or hip, permits motion in several directions and rotation. A pivot joint between the first two neck vertebrae lets the head turn from side to side. Gliding joints between some wrist bones allow limited sliding.
+
+Example (iii)
+What type of joint allows the thigh to swing out to the side and rotate at the hip?
+Solution
+A ball-and-socket joint. The rounded head of the femur moves in the socket of the pelvis.
+
+Example (iv)
+Why can the back bend noticeably even though each disc joint bends only a little?
+Solution
+Many adjacent joints contribute a small amount of movement. Together they produce a larger change in the angle of the back.
+
+3. WHAT KEEPS A MOVABLE JOINT SMOOTH AND STABLE?
+In a typical synovial joint, smooth articular cartilage covers the bone ends and helps distribute pressure. Synovial fluid lubricates the moving surfaces. The joint capsule encloses the joint, and ligaments connect bone to bone to limit excessive movement and keep the joint stable. A tendon attaches muscle to bone and transmits the pull of the muscle.
+
+Example (v)
+Which structure transmits the pull of the biceps to a forearm bone?
+Solution
+A tendon. It links the muscle to the bone.
+
+Example (vi)
+In one model joint, the ends are rough but held firmly together. In another, the ends are smooth but slide too far apart. Which real structures perform the jobs the models lack?
+Solution
+Articular cartilage and synovial fluid help moving surfaces glide smoothly. Ligaments and the capsule help keep the bones aligned and limit unwanted movement.
+
+4. HOW MUSCLES MOVE BONES AND RIBS
+Skeletal muscles pull when they contract. An antagonistic pair consists of muscles whose pulls produce opposite movements at a joint. To bend the elbow in the simple school model, the biceps contracts and the triceps relaxes. To straighten it actively, the triceps contracts and the biceps relaxes. The joint acts as the pivot and the bones move like levers.
+
+During quiet inhalation, the external intercostal muscles move the ribs upwards and outwards and the diaphragm moves down as it contracts. Chest volume increases and air flows in. During quiet exhalation, these muscles relax, the ribs move downwards and inwards and the chest recoils. The rib cage therefore helps both to protect organs and to ventilate the lungs.
+
+Example (vii)
+Which upper arm muscle contracts to actively straighten the elbow?
+Solution
+The triceps. Its pull moves the forearm in the direction of extension.
+
+Example (viii)
+Why can a rigid rib cage that cannot change position still offer protection but reduce the chest expansion produced by the ribs?
+Solution
+The bony cage can still shield organs. Chest expansion normally uses rib motion along with movement of the diaphragm. Fixing the ribs removes their contribution to the volume change.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A student holds the upper arm still, bends the elbow to lift a book, then actively straightens the arm to push the book forward. Name the pivot and the main muscle for each movement.
+Solution
+The elbow is the pivot. The biceps helps bend the elbow during the lift. The triceps actively straightens the elbow during the push. Tendons transmit each muscular pull to the forearm.
+
+Example (x)
+Identify the joint or structure for each observation. The skull plates stay together, the head turns to face sideways, and the shoulder lets the arm trace a wide circle.
+Solution
+Fibrous sutures join the skull plates. A pivot joint between the first two neck vertebrae allows the head to turn. The ball-and-socket shoulder joint allows the combination of movements needed to trace a circle.
+
+DEFINITION OF TERMS
+Axial skeleton — The central framework of the skeleton, including the skull, backbone and rib cage.
+Appendicular skeleton — The limb bones and the girdles that attach them to the axial skeleton.
+Girdle — A group of bones linking a pair of limbs to the central skeleton.
+Joint — A place where bones meet.
+Articular cartilage — Smooth cartilage covering many bone ends at movable joints.
+Synovial fluid — Lubricating fluid inside a movable synovial joint.
+Ligament — A strong band of tissue connecting bone to bone.
+Tendon — A strong band of tissue attaching muscle to bone.
+Antagonistic pair — Two muscles that pull to produce opposite movements at a joint.
+
+QUICK UNDERSTANDING CHECK
+1. To which division of the skeleton do the ribs belong? Answer: The axial skeleton.
+2. Which girdle joins the lower limbs to the central skeleton? Answer: The pelvic girdle.
+3. What type of joint is found at the shoulder? Answer: A ball-and-socket joint.
+4. Which tissue connects bone to bone at a joint? Answer: A ligament.
+5. What happens to the ribs during quiet inhalation? Answer: They move upwards and outwards.
+
+PRACTICE CONNECTION
+Match each joint to the movement it permits, then trace the pull from the muscle through its tendon to the bone that moves.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -4490,6 +4874,66 @@ For gases, name the process that makes the substance and the opening used. For a
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-plant-support': [
+      figure('Compare two cells from a soft stem before and after water loss.',
+        'A turgid cell has a large water-filled vacuole and contents pressing against the wall. A flaccid cell has a smaller vacuole and lower pressure against the wall.',
+        174, `
+        <g font-weight="700"><text x="24" y="23">Turgid cell</text><text x="251" y="23">Flaccid cell</text></g>
+        <g stroke="#47794b" stroke-width="4" fill="#e8f3da"><rect x="25" y="41" width="165" height="89" rx="10"/><rect x="251" y="41" width="165" height="89" rx="10"/></g>
+        <g stroke="#397389" stroke-width="2" fill="#cdeefd"><rect x="39" y="54" width="137" height="63" rx="15"/><rect x="296" y="64" width="79" height="43" rx="15"/></g>
+        <g text-anchor="middle" font-size="15"><text x="107" y="90">Large vacuole</text><text x="335" y="90">Vacuole</text><text x="107" y="157">Higher wall pressure</text><text x="334" y="157">Lower wall pressure</text></g>`,
+        'The thick green outlines are cell walls. When the cells lose water, the pressure they exert on those walls falls.')
+    ],
+    'biology-movement-and-tropisms': [
+      figure('Compare which side elongates faster in a shoot and a root.',
+        'A shoot lit from the left curves left because its right side elongates faster. A horizontal root curves down because its upper side elongates faster.',
+        222, `
+        <g font-weight="700"><text x="18" y="24">Shoot and light</text><text x="243" y="24">Root and gravity</text></g>
+        <path d="M112 149Q116 104 75 70" stroke="#548951" stroke-width="13" fill="none" stroke-linecap="round"/>
+        <path d="M42 85h25m-6-5 6 5-6 5 M42 101h40m-6-5 6 5-6 5 M42 117h46m-6-5 6 5-6 5" stroke="#af7109" stroke-width="2" fill="none"/>
+        <text x="24" y="65" font-size="15">Light</text>
+        <path d="M244 88Q332 72 355 136" stroke="#876043" stroke-width="13" fill="none" stroke-linecap="round"/>
+        <path d="M414 78v58m-6-8 6 8 6-8" stroke="#397389" stroke-width="2" fill="none"/>
+        <text x="381" y="64" font-size="15">Gravity</text>
+        <g font-size="15"><text x="18" y="174">Right side grows faster.</text><text x="18" y="196">The shoot bends left.</text><text x="243" y="174">Upper side grows faster.</text><text x="243" y="196">The root bends down.</text></g>`,
+        'In each case the faster-growing side becomes the outside of the curve. Use that clue to predict the direction of the bend.')
+    ],
+    'biology-animal-support-and-skeletons': [
+      figure('Compare where the supporting framework lies in a grasshopper, shark and mammal.',
+        'A grasshopper has a hard chitin-containing covering. A shark has cartilage internally. A mammal has an internal framework made largely of bone.',
+        211, `
+        <g font-weight="700"><text x="26" y="25">Grasshopper</text><text x="182" y="25">Shark</text><text x="329" y="25">Mammal</text></g>
+        <g stroke="#47794b" stroke-width="4" fill="#dcebd3"><ellipse cx="76" cy="100" rx="49" ry="35"/><ellipse cx="76" cy="100" rx="34" ry="22" fill="#f9f9ef" stroke="none"/></g>
+        <g stroke="#397389" stroke-width="2"><ellipse cx="223" cy="100" rx="49" ry="35" fill="#e4f1f9"/><ellipse cx="223" cy="100" rx="22" ry="12" fill="#8cb8d7"/></g>
+        <g stroke="#876043" stroke-width="2"><ellipse cx="376" cy="100" rx="49" ry="35" fill="#f9ecd7"/><path d="M354 96Q347 84 358 83Q365 82 367 92H384Q394 81 401 89Q406 95 399 101Q406 108 401 114Q393 121 384 109H367Q361 121 353 115Q346 109 354 103Z" fill="#fff8e9"/></g>
+        <g text-anchor="middle" font-size="15"><text x="76" y="161">Chitin-containing</text><text x="76" y="183">outer framework</text><text x="223" y="161">Cartilage</text><text x="223" y="183">inside the body</text><text x="376" y="161">Bone</text><text x="376" y="183">inside the body</text></g>`,
+        'These simplified cross-sections compare the position and main material of each framework.')
+    ],
+    'biology-mammalian-skeleton-and-joints': [
+      figure('Locate the central framework, girdles and major limb bones.',
+        'Front view of the skeleton. The axial group includes skull, spine and ribs. The appendicular group includes shoulder girdle, pelvis, humerus, radius and ulna, femur, tibia and fibula.',
+        334, `
+        <g stroke="#416b8b" stroke-width="3" fill="none">
+          <ellipse cx="223" cy="35" rx="20" ry="24" fill="#dbeef9"/>
+          <path d="M223 59V161 M223 79Q196 68 191 85Q190 106 223 114Q256 106 255 85Q250 68 223 79 M199 89Q223 103 249 89 M197 99Q223 113 251 99"/>
+        </g>
+        <g stroke="#8e602e" stroke-width="4" fill="none" stroke-linecap="round">
+          <path d="M188 75Q204 69 217 76 M229 76Q246 69 258 75 M187 79L167 129 M259 79L279 129 M165 135L146 178 M170 136L153 181 M276 136L294 181 M282 135L301 178 M198 158Q222 174 247 158L241 183Q223 201 205 183Z M207 188L200 244 M239 188L246 244 M197 251L191 313 M203 251L199 313 M243 251L247 313 M249 251L255 313"/>
+        </g>
+        <g stroke="#596f80" stroke-width="1.3" fill="none"><path d="M203 37H89 M193 93H89 M223 142H89 M198 166H89 M254 74H315 M272 103H315 M290 155H315 M244 211H315 M252 280H315"/></g>
+        <g font-size="15"><text x="17" y="42">Skull</text><text x="17" y="98">Rib cage</text><text x="17" y="147">Spine</text><text x="17" y="171">Pelvis</text><text x="321" y="79">Shoulder girdle</text><text x="321" y="108">Humerus</text><text x="321" y="160">Radius and ulna</text><text x="321" y="216">Femur</text><text x="321" y="285">Tibia and fibula</text></g>`,
+        'Blue marks the axial skeleton. Brown marks the girdles and limb bones of the appendicular skeleton.'),
+      figure('The joint acts as the pivot and the bones move like levers.',
+        'With the elbow bent, the biceps pulls on the forearm. With the arm straightening, the triceps pulls in the opposite direction.',
+        224, `
+        <g font-weight="700"><text x="23" y="26">Bending the elbow</text><text x="244" y="26">Straightening it</text></g>
+        <g fill="none" stroke="#8e602e" stroke-width="8" stroke-linecap="round"><path d="M74 54L70 143L160 124 M289 54L286 143L311 200"/></g>
+        <g fill="#f1e3d2" stroke="#8e602e" stroke-width="2"><circle cx="70" cy="143" r="8"/><circle cx="286" cy="143" r="8"/></g>
+        <path d="M76 57Q108 85 91 136 M281 56Q260 101 286 156" fill="none" stroke="#a93c45" stroke-width="7" stroke-linecap="round"/>
+        <g stroke="#397389" stroke-width="2" fill="none"><path d="M154 112q0-20-12-29m1 8-1-8 8 1 M329 171q13 14 3 29m0-8v8l8-4"/></g>
+        <g font-size="15"><text x="23" y="191">Biceps pulls.</text><text x="244" y="222">Triceps pulls.</text><text x="18" y="149">Elbow</text></g>`,
+        'The red line shows the muscle supplying the pull in each simplified view. The elbow stays the same pivot.')
+    ],
     'biology-excretion-and-excretory-structures': [
       figure('Compare what is removed or released in each process.',
         'Excretion removes wastes made by cells. Egestion removes undigested material from the gut. Secretion releases a substance, such as a digestive enzyme, to do a job.',
