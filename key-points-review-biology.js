@@ -5247,6 +5247,397 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For a route question, put production, transport, fertilisation and implantation in order. For an exchange question, distinguish what crosses the placenta from what the umbilical cord carries.`
+  },
+  {
+    id: 'biology-growth-and-measurement',
+    title: 'Growth in Living Organisms and How to Measure It',
+    body: `1. WHAT BIOLOGICAL GROWTH MEANS
+Growth is a lasting increase in the size or amount of living material in an organism or one of its parts. A young maize plant grows taller as it makes new cells and existing cells enlarge. A seed can swell after soaking because it takes in water. That swelling can reverse when the seed dries, so swelling alone is weak evidence of growth. The formation of a new root is stronger evidence.
+
+Development covers changes in form and function as an organism matures. A seedling growing taller shows growth. The appearance of its first true leaves shows development and involves growth as the leaves increase in size. Development can also occur without an increase in the size of the whole organism.
+
+Example (i)
+A dry bean seed becomes larger after soaking and shrinks again as it dries. What best explains its temporary increase in size?
+Solution
+It took up water and swelled. The change reversed on drying, so the swelling alone does not establish biological growth.
+
+Example (ii)
+A bean seedling makes a new root while its food reserves shrink. Can its root be growing even if the seedling gains little total mass?
+Solution
+Yes. The root is making and enlarging cells. The food reserves are being used elsewhere, so the change in total mass can hide growth in one part.
+
+2. CELL DIVISION, ENLARGEMENT AND SPECIALISATION
+Cell division increases the number of cells. Cell enlargement increases the size of individual cells. Together they can lengthen a root or increase the size of an animal tissue. Differentiation is the change by which cells become specialised. Root hair cells, for example, form extensions that help absorb water and minerals.
+
+A meristem is plant tissue where cells actively divide. An apical meristem is found near the tip of a root or shoot and produces cells that help it grow longer. In a root, many new cells lengthen a short distance behind the tip in the elongation zone. Farther back, some specialise and develop root hairs. In woody plants, lateral meristems such as the vascular cambium can increase the thickness of stems and roots.
+
+Example (iii)
+Which tissue near the tip of a root supplies new cells for growth?
+Solution
+The apical meristem. Cells divide there, and many of the cells then elongate farther from the tip.
+
+Example (iv)
+Marks 1 mm apart are placed along a root. One pair behind the tip later becomes 4 mm apart, but a pair near the older root hairs stays 1 mm apart. Where was length increase greatest?
+Solution
+Between the marks that moved from 1 mm to 4 mm apart. The increase occurred in the tissue between those marks, where cells were elongating rapidly.
+
+3. CHOOSE A MEASUREMENT THAT FITS THE QUESTION
+Length is useful for a growing root, height for an upright shoot and leaf area for a widening blade. Use the same landmarks each time. For shoot height, measure from a fixed base such as the soil surface to the shoot tip. For a curved root, length can be measured along the curve rather than straight from one end to the other.
+
+Fresh mass includes water. Dry mass is the mass remaining after water has been removed. It helps compare how much material has accumulated when samples contain different amounts of water. Drying destroys the sample, so measure similar groups of seedlings at each date. Keep growing conditions similar and use group averages so that one unusually large seedling has less influence.
+
+Example (v)
+Which measure is suitable for comparing how much ground is covered by two differently shaped leaves?
+Solution
+Leaf area. A single length measurement cannot account for a difference in width or shape.
+
+Example (vi)
+A seedling sample increases from 5 g to 7 g in fresh mass after watering, while comparable samples stay at 1 g dry mass. What does the evidence suggest?
+Solution
+The fresh mass rose by 2 g without a measured rise in dry mass. Extra water is the strongest explanation for the fresh mass change.
+
+4. READ A GROWTH CURVE AND CALCULATE RATE
+A growth curve plots a measurement such as height or mass against time. A sigmoid curve is S-shaped. In a simple example, growth starts slowly, becomes faster and slows again as the organism approaches mature size. The steepest part shows the largest increase per unit time. A plateau is a nearly flat part where the measurement changes little.
+
+Average growth rate = change in the measurement ÷ time taken. Subtract the earlier measurement from the later one, then divide by the interval. Report both units, such as cm per day. Compare rates using intervals of known length.
+
+Read the steepest and flattest parts of the growth curve.
+
+Example (vii)
+A shoot is 4 cm tall on day 2 and 16 cm on day 6. Find its average growth rate over that interval.
+Solution
+Change in height = 16 − 4 = 12 cm. Time taken = 6 − 2 = 4 days. Average growth rate = 12 ÷ 4 = 3 cm per day.
+
+Example (viii)
+A seedling grows from 2 cm to 8 cm in three days and then from 8 cm to 13 cm over the next five days. Which period shows faster average growth?
+Solution
+The first rate is 6 cm ÷ 3 days = 2 cm per day. The second is 5 cm ÷ 5 days = 1 cm per day. Growth was faster in the first period.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Seedlings A and B both reach 18 cm on day 8. On day 4, A was 10 cm and B was 14 cm. Compare their average rates between days 4 and 8.
+Solution
+A gained 8 cm in 4 days, or 2 cm per day. B gained 4 cm in 4 days, or 1 cm per day. A grew twice as fast over that interval despite both finishing at the same height.
+
+Example (x)
+Young seedlings kept in darkness extend their shoots, but their combined dry mass decreases. Explain how both results can be true.
+Solution
+Stored food supplies material and energy for elongation. In darkness, photosynthesis cannot replace the food used in respiration. The shoot grows longer while the seedlings as a whole lose dry material.
+
+DEFINITION OF TERMS
+Growth — A lasting increase in the size or amount of living material.
+Development — Changes in form and function as an organism matures.
+Differentiation — The process by which a cell becomes specialised for a particular role.
+Meristem — Plant tissue in which cells actively divide.
+Elongation zone — The region where newly produced cells lengthen.
+Dry mass — The mass of a sample after its water has been removed.
+Sigmoid curve — An S-shaped curve that can show slow, rapid and then slower growth.
+Growth rate — The change in a growth measurement per unit time.
+
+QUICK UNDERSTANDING CHECK
+1. Does reversible swelling after soaking show lasting growth by itself? Answer: No.
+2. Where do many new cells form near a root tip? Answer: In the apical meristem.
+3. Which mass measurement excludes water? Answer: Dry mass.
+4. What does the steepest part of a height-against-time graph show? Answer: The fastest increase in height.
+5. What is the average rate of a 9 cm increase over 3 days? Answer: 3 cm per day.
+
+PRACTICE CONNECTION
+Check what was measured before interpreting a result. When comparing graphs or tables, divide each change by its own time interval.`
+  },
+  {
+    id: 'biology-seed-germination-and-types',
+    title: 'Seed Germination: Conditions, Epigeal and Hypogeal Growth',
+    body: `1. WHAT HAPPENS WHEN A SEED GERMINATES
+Germination is the resumption of growth by the embryo inside a seed. A viable seed has a living embryo capable of growing under suitable conditions when any dormancy has ended. Dormancy is a resting state in which a viable seed fails to germinate even when the ordinary conditions for growth seem suitable.
+
+The seed first absorbs water and swells. Its coat, called the testa, may split. Water allows enzymes to act on stored reserves. The soluble products help supply materials for growth and fuel for respiration. The radicle, the embryonic root, usually emerges first. It grows into the primary root and helps the seedling anchor and take up water. The plumule is the embryonic shoot and develops into a shoot with leaves.
+
+Example (i)
+Which part usually emerges first and what does it become?
+Solution
+The radicle emerges first and develops into the primary root.
+
+Example (ii)
+A viable seed takes up water but its hard coat prevents the radicle from emerging. What can you conclude from the swelling alone?
+Solution
+It shows water entered. The seed may be dormant or unable to complete emergence under those conditions. The swelling alone does not show that a root or shoot is growing.
+
+2. WATER, OXYGEN AND A SUITABLE TEMPERATURE
+Most seeds need water, oxygen and a suitable temperature to start germination. Water rehydrates tissues and helps activate enzymes. Oxygen supports aerobic respiration, which releases energy from stored food. A suitable temperature allows the reactions involved to proceed. At low temperatures germination may be slow or delayed. Excessive heat can damage the embryo. The suitable range depends on the species.
+
+Waterlogged soil can fill air spaces around seeds, reducing oxygen supply. A moist, aerated seed bed supplies water and allows air to reach the seeds. Light requirements vary. Some seeds germinate in darkness, and others respond to light. Green leaves later need light for photosynthesis.
+
+Example (iii)
+Why might seeds in waterlogged soil germinate poorly even though water is plentiful?
+Solution
+Water fills the air spaces in the soil. Less oxygen reaches the seeds, limiting aerobic respiration.
+
+Example (iv)
+Seeds on moist paper at a low temperature fail to germinate during a short trial. They germinate after the setup is warmed. What does the change suggest?
+Solution
+The seeds remained viable. The original temperature probably delayed the reactions needed for germination.
+
+3. EPIGEAL AND HYPOGEAL GERMINATION
+A cotyledon is a seed leaf. It can store food or help transfer food from other seed tissues. The hypocotyl is the part of the embryo’s axis below the cotyledons. The epicotyl is the part above them and leads towards the plumule. These names describe position relative to the cotyledons.
+
+In epigeal germination, the cotyledons rise above ground. In common bean, elongation of the hypocotyl lifts them. In hypogeal germination, the cotyledons stay below ground or within the buried seed. In pea the epicotyl elongates, carrying the shoot upwards while the cotyledons remain below the surface. In maize the single cotyledon stays within the grain as the young shoot emerges.
+
+Compare the position of the cotyledons in germinating bean and pea.
+
+Example (v)
+Which region lifts the cotyledons in epigeal germination in common bean?
+Solution
+The hypocotyl, the part of the axis below the cotyledons.
+
+Example (vi)
+A shoot emerges above the soil, but the seed leaves remain buried. Why does the visible shoot fail to show that germination is epigeal?
+Solution
+Both types can produce a shoot above the soil. The position of the cotyledons is the deciding clue. Buried cotyledons indicate hypogeal germination.
+
+4. DESIGN A FAIR GERMINATION INVESTIGATION
+Use seeds from the same kind and batch. Keep seed number, observation time and other conditions alike. Change one factor at a time. To test water, compare moist and dry paper while both groups receive air at the same temperature. To test temperature, compare moist, aerated groups under two temperatures. To test oxygen, compare equally moist seeds in normal air and in a setup with reduced oxygen. A submerged setup alone changes several conditions, so it gives weaker evidence for oxygen as the only cause.
+
+Decide what counts as germination, such as the appearance of the radicle. Count the seeds meeting that rule. Germination percentage = number germinated ÷ number tested × 100. Repeat the test or use more seeds to reduce the effect of chance.
+
+Example (vii)
+Of 25 seeds, 20 show an emerging radicle. What is the germination percentage?
+Solution
+Germination percentage = 20 ÷ 25 × 100 = 80%.
+
+Example (viii)
+One group has moist paper at room temperature and another has dry paper in a refrigerator. Only the first germinates. Why can the result fail to identify one cause?
+Solution
+The groups differ in both water and temperature. Repeat with one difference at a time to find the contribution of each factor.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Three groups of similar viable seeds were set up at the same warm temperature. A had moist paper and normal air. B had dry paper and normal air. C had moist paper and reduced oxygen. Only A germinated well. What does comparing A with B show, and what does comparing A with C show?
+Solution
+A versus B tests water because both have normal air. A versus C tests oxygen availability because both are moist. The results support roles for both factors.
+
+Example (x)
+A pea and a bean germinate under the same conditions. In both, the radicle emerges first. Only the bean raises its cotyledons. How can the same first event be followed by different types of germination?
+Solution
+Radicle emergence starts root growth in both. In the bean, the hypocotyl elongates and lifts the cotyledons. In the pea, the epicotyl elongates while the cotyledons stay below ground.
+
+DEFINITION OF TERMS
+Germination — Resumption of growth by the embryo inside a seed.
+Viable seed — A seed with a living embryo capable of growing when conditions and its state permit.
+Dormancy — A resting state in which a viable seed fails to germinate under conditions that would otherwise permit it.
+Radicle — The embryonic root.
+Plumule — The embryonic shoot.
+Cotyledon — A seed leaf that can store or help transfer food.
+Hypocotyl — The part of the embryonic axis below the cotyledons.
+Epicotyl — The part of the embryonic axis above the cotyledons.
+Epigeal germination — Germination in which the cotyledons rise above ground.
+Hypogeal germination — Germination in which the cotyledons stay below ground.
+
+QUICK UNDERSTANDING CHECK
+1. What embryonic part normally emerges first? Answer: The radicle.
+2. What gas supports aerobic respiration in most germinating seeds? Answer: Oxygen.
+3. What type of germination raises the cotyledons above ground? Answer: Epigeal germination.
+4. In germinating pea, which region elongates to raise the shoot while the cotyledons stay buried? Answer: The epicotyl.
+5. If 18 of 30 seeds germinate, what is the germination percentage? Answer: 60%.
+
+PRACTICE CONNECTION
+Use the position of the cotyledons to identify the type. Use controlled comparisons to explain which condition affected the result.`
+  },
+  {
+    id: 'biology-nervous-system-and-neurones',
+    title: 'Nervous Coordination: Brain, Spinal Cord and Nerves',
+    body: `1. FROM DETECTING A CHANGE TO RESPONDING
+Coordination means organising the activities of different body parts so they work together. A stimulus is a change such as light, sound or pressure. A receptor detects it and can start a signal. The nervous system carries and processes the information. An effector, such as a muscle or gland, carries out the response. A muscle can shorten, and a gland can release a substance.
+
+The central nervous system, or CNS, consists of the brain and spinal cord. It receives and processes information and can issue signals. The peripheral nervous system, or PNS, includes nerves and associated structures outside the brain and spinal cord. It links the CNS to receptors and effectors throughout the body.
+
+Example (i)
+In a response to bright light, which kind of structure detects the light and which kind can adjust the size of the pupil?
+Solution
+Light-sensitive receptors detect it. Muscles in the iris are the effectors that change pupil size.
+
+Example (ii)
+A nerve outside the spinal cord carries information from the foot to the cord. Which division does the nerve belong to, and which division receives the signal?
+Solution
+The nerve belongs to the peripheral nervous system. The spinal cord that receives the signal belongs to the central nervous system.
+
+2. MAIN BRAIN REGIONS AND THEIR JOBS
+The cerebrum is the large upper part of the brain. It supports conscious sensation, memory, reasoning and voluntary movement. Seeing a moving ball and deciding to reach for it involve the cerebrum. The cerebellum lies towards the back, below the cerebrum. It helps coordinate the timing and accuracy of movements and helps maintain posture and balance.
+
+The medulla oblongata is a lower part of the brainstem connected to the spinal cord. It helps regulate automatic functions such as breathing rate and heart activity. The hypothalamus helps regulate internal conditions such as body temperature, hunger and thirst. It also links nervous control with hormonal control through its influence on the pituitary gland.
+
+Locate the cerebrum, cerebellum and medulla above the spinal cord.
+
+Example (iii)
+Which brain region helps a person keep their balance and make a catch smoothly?
+Solution
+The cerebellum helps coordinate muscles and maintain balance.
+
+Example (iv)
+A person can decide to reach for a ball but the movement is poorly timed and unsteady. Which two brain functions does the example separate?
+Solution
+The decision to move involves the cerebrum. Smooth timing and coordination depend in part on the cerebellum.
+
+3. THE SPINAL CORD AND PERIPHERAL NERVES
+The spinal cord lies inside the vertebral column. It carries signals between the brain and parts of the body and processes some quick reflex responses. Vertebrae protect the cord, while the skull protects the brain. In a spinal cord cross-section the central grey matter contains many cell bodies and sites of communication. Surrounding white matter contains many myelinated nerve fibres that carry impulses along the cord.
+
+Peripheral nerves are bundles of nerve fibres. Cranial nerves connect with the brain and spinal nerves connect with the spinal cord. At a spinal nerve, sensory fibres enter the cord through the dorsal root and motor fibres leave through the ventral root. The roots join to form a mixed spinal nerve carrying both kinds of fibre.
+
+Example (v)
+Which root carries sensory fibres into the spinal cord?
+Solution
+The dorsal root.
+
+Example (vi)
+In a model, the ventral root of a spinal nerve is interrupted and the dorsal root is intact. Which direct route is interrupted?
+Solution
+Motor signals leaving the cord through that root are interrupted. Sensory fibres can still carry signals into the cord through the dorsal root.
+
+4. TYPES AND STRUCTURE OF NEURONES
+A neurone is a specialised cell that carries signals. Its cell body contains the nucleus. Dendrites are branches that commonly receive signals. An axon is a long fibre that carries impulses away from the axon’s starting region to other cells. A myelin sheath is an insulating layer around many axons. It helps impulses travel faster along those fibres. Axon endings communicate with other neurones or effectors.
+
+Sensory neurones carry signals from receptors towards the CNS. Relay neurones connect other neurones inside the CNS. Motor neurones carry signals from the CNS towards effectors. A single peripheral nerve may contain fibres from both sensory and motor neurones.
+
+Example (vii)
+Which type of neurone carries a command from the spinal cord to a muscle?
+Solution
+A motor neurone.
+
+Example (viii)
+A nerve contains fibres that carry touch information in one direction and commands to muscles in the other direction. Does a single fibre have to perform both jobs?
+Solution
+No. A mixed nerve can contain separate sensory and motor fibres. Each carries signals along its own route.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+You see a ball coming, decide to catch it and adjust the timing of your hand movement. Trace the main parts involved.
+Solution
+Receptors in the eye detect light and sensory fibres carry signals to the brain. The cerebrum supports conscious perception and the decision to move. The cerebellum helps coordinate the movement. Motor signals then reach the arm and hand muscles.
+
+Example (x)
+An experimental diagram shows a receptor, a mixed spinal nerve, a spinal cord and a muscle. Which branches must carry an incoming signal and an outgoing signal?
+Solution
+The incoming signal travels in a sensory fibre through the dorsal root to the spinal cord. An outgoing motor signal leaves through the ventral root and reaches the muscle through a motor fibre.
+
+DEFINITION OF TERMS
+Receptor — A cell or structure that detects a change and can start a signal.
+Effector — A muscle or gland that carries out a response.
+Central nervous system — The brain and spinal cord.
+Peripheral nervous system — Nerves and related structures outside the brain and spinal cord.
+Cerebellum — A brain region that helps coordinate movements and maintain balance.
+Medulla oblongata — A brainstem region that helps control automatic functions such as breathing.
+Neurone — A specialised cell that carries nervous signals.
+Axon — A neurone fibre that carries impulses towards its endings.
+Myelin — An insulating layer around many nerve fibres that helps impulses travel faster.
+
+QUICK UNDERSTANDING CHECK
+1. What two structures form the central nervous system? Answer: The brain and spinal cord.
+2. Which region helps keep movements smooth and balanced? Answer: The cerebellum.
+3. Which brainstem region helps regulate breathing and heart activity? Answer: The medulla oblongata.
+4. Which spinal root carries motor fibres out of the cord? Answer: The ventral root.
+5. What is the cell carrying messages from a receptor towards the CNS called? Answer: A sensory neurone.
+
+PRACTICE CONNECTION
+Start at the receptor for an incoming signal and at the central nervous system for an outgoing command. Match a brain region to the particular job described.`
+  },
+  {
+    id: 'biology-nerve-impulses-and-reflexes',
+    title: 'Nerve Impulses, Reflex Actions and Learned Responses',
+    body: `1. HOW A NERVOUS SIGNAL TRAVELS
+A nerve impulse is a brief electrical change that travels along a neurone’s membrane. In a resting neurone there is a difference in electrical charge across the membrane. When a signal reaches threshold, the level required to trigger an impulse, tiny channels open. Sodium ions enter a region of the fibre, changing its electrical charge. This helps trigger a similar change in the next region. Potassium ions then move out through other channels, helping the first region return towards its resting electrical state.
+
+Myelin covers many axons in short segments. The gaps between segments are called nodes of Ranvier. In a myelinated axon, the impulse is renewed at these gaps, which helps the signal travel faster. A stronger stimulus can produce impulses more frequently instead of making each impulse larger.
+
+Example (i)
+What happens when a neurone’s membrane reaches threshold?
+Solution
+It produces an impulse. Changes in electrical charge spread along the membrane as successive regions are activated.
+
+Example (ii)
+One touch is stronger than another. How can a sensory neurone help signal the difference when each impulse is about the same size?
+Solution
+It can send impulses more frequently during the stronger stimulus.
+
+2. HOW A SIGNAL CROSSES A SYNAPSE
+A synapse is a junction where one neurone communicates with another cell. At a typical chemical synapse there is a tiny gap. When an impulse reaches the axon ending, it causes the release of a chemical messenger called a neurotransmitter. The messenger crosses the gap and binds to receptors on the receiving cell. It can increase or decrease the chance that the receiving cell sends an impulse.
+
+At a junction between a motor neurone and a skeletal muscle, the signal can start events that make the muscle contract. At a typical chemical synapse, transmission goes from the ending that releases the messenger to the surface that carries the matching receptors.
+
+Example (iii)
+What crosses the tiny gap at a typical chemical synapse?
+Solution
+A neurotransmitter. It diffuses across the gap and binds to receptors on the receiving cell.
+
+Example (iv)
+An impulse reaches an axon ending, but the receiving cell’s receptors are blocked. Why can the signal fail to continue?
+Solution
+The chemical messenger needs to bind to suitable receptors to affect the receiving cell. Blocking them can prevent that step even though the first impulse reached the ending.
+
+3. TRACE A REFLEX ARC
+A reflex action is a quick, automatic response to a stimulus. A reflex arc is the path that carries the signals producing that response. In a withdrawal reflex, receptors in the skin detect a harmful stimulus. A sensory neurone carries a signal to the spinal cord. Relay neurones in the cord help pass it to motor neurones. The motor neurones carry signals to muscles that pull the limb away. Signals can also travel to the brain, where the person becomes aware of the stimulus.
+
+In the knee-jerk reflex, a tap below the kneecap briefly stretches a thigh muscle. A stretch receptor sends a signal into the spinal cord. The sensory neurone communicates directly with a motor neurone in the main pathway, making the same thigh muscle contract and the lower leg move forwards. Other pathways help opposing muscles relax. The blink reflex can protect the eye when its surface is touched or an object suddenly approaches. Its pathways are coordinated through the brainstem.
+
+Follow the withdrawal reflex from the skin to the muscle.
+
+Example (v)
+What is the effector in a withdrawal reflex that pulls a hand away?
+Solution
+A muscle that contracts to move the hand or arm away.
+
+Example (vi)
+Why would a diagram of the main knee-jerk pathway omit the relay neurone shown in the withdrawal reflex?
+Solution
+In the main knee-jerk pathway the sensory neurone communicates directly with the motor neurone in the spinal cord. The withdrawal pathway uses relay neurones between them.
+
+4. AUTOMATIC, VOLUNTARY AND LEARNED RESPONSES
+A voluntary action begins with a conscious decision, such as choosing to raise a hand. An involuntary response does not require such a decision. Pulling a hand away from a hot surface or blinking when something approaches the eye can occur before a deliberate decision. A person can also choose to blink. The stimulus and pathway explain which kind of action occurred.
+
+A conditioned reflex is a learned automatic response to a cue after that cue has repeatedly accompanied a stimulus that already produces the response. In the classic example, food naturally causes salivation. After a sound repeatedly comes before the food, the sound alone may trigger salivation. Cycling and swimming are learned motor skills that can feel automatic after practice. In strict usage, a conditioned reflex is a learned response to a particular cue, while these skills involve sequences of practised movements.
+
+Example (vii)
+A dog salivates to a sound after the sound has repeatedly accompanied food. What type of response is this?
+Solution
+A conditioned reflex. The sound became a cue for salivation through repeated association with food.
+
+Example (viii)
+A pupil raises a hand after deciding to answer a question and later closes both eyes automatically when a ball flies towards the face. How do the two actions differ?
+Solution
+The hand raise follows a conscious decision. The eye closure is a protective reflex triggered by the approaching object.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A stimulus is detected in the finger and an incoming signal reaches the spinal cord. The muscles can still contract if directly stimulated, but the limb fails to withdraw. Where could the pathway be interrupted?
+Solution
+The route from the spinal cord to the muscle could be interrupted, for example at a relay or motor neurone or at the junction between the motor neurone and muscle. The observations put the problem after the incoming signal reaches the cord.
+
+Example (x)
+A dog salivates when it tastes food and, after training, when a tone sounds without food. Distinguish the two responses and identify the learned cue.
+Solution
+Salivation to food is an unconditioned response. Salivation to the tone after training is a conditioned response. The tone is the learned cue.
+
+DEFINITION OF TERMS
+Nerve impulse — A brief electrical change that travels along a neurone’s membrane.
+Threshold — The level of stimulation needed to trigger an impulse.
+Node of Ranvier — A gap between segments of myelin along an axon.
+Synapse — A junction where a neurone communicates with another cell.
+Neurotransmitter — A chemical messenger released to carry a signal across a synapse.
+Reflex action — A quick, automatic response to a stimulus.
+Reflex arc — The route followed by signals during a reflex action.
+Conditioned reflex — A learned automatic response to a cue associated with another stimulus.
+
+QUICK UNDERSTANDING CHECK
+1. What travels along the membrane of a neurone? Answer: A nerve impulse.
+2. What carries a signal across a typical chemical synapse? Answer: A neurotransmitter.
+3. What term describes the pathway of a reflex action? Answer: A reflex arc.
+4. In the main knee-jerk pathway, which neurone receives the signal directly from the sensory neurone? Answer: A motor neurone.
+5. What kind of response is salivation to a tone learned through pairing with food? Answer: A conditioned reflex.
+
+PRACTICE CONNECTION
+Trace the steps from receptor to effector. Then decide whether the response was automatic from the start, learned through association, or deliberately chosen.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -5267,6 +5658,69 @@ For a route question, put production, transport, fertilisation and implantation 
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-growth-and-measurement': [
+      figure('Read the steepest and flattest parts of the growth curve.',
+        'A graph of shoot height in centimetres against time in days. The curve rises slowly, then steeply, then levels off.',
+        272, `
+        <path d="M74 30v184h355 M69 64h5m-5 50h5m-5 50h5 M155 214v5m81-5v5m81-5v5m81-5v5" stroke="#597082" stroke-width="2" fill="none"/>
+        <path d="M74 213C127 212 152 209 188 176S238 80 281 68S338 64 398 64" stroke="#47794b" stroke-width="4" fill="none"/>
+        <path d="M74 64h207 M74 114h162 M74 164h126" stroke="#93a99e" stroke-dasharray="4 4" fill="none"/>
+        <g font-size="15" text-anchor="end"><text x="66" y="219">0</text><text x="66" y="169">5</text><text x="66" y="119">10</text><text x="66" y="69">15</text></g>
+        <g font-size="15" text-anchor="middle"><text x="155" y="239">2</text><text x="236" y="239">4</text><text x="317" y="239">6</text><text x="398" y="239">8</text><text x="251" y="259">Time (days)</text><text transform="translate(26 127) rotate(-90)">Shoot height (cm)</text></g>
+        <text x="320" y="49" font-size="15">Plateau</text><text x="257" y="151" font-size="15">Fastest growth</text>
+        <path d="M251 144l-28-9m7-3-7 3 4 6" stroke="#597082" stroke-width="1.5" fill="none"/>`,
+        'A steeper line means more height gained per day. The nearly flat end shows little further increase.')
+    ],
+    'biology-seed-germination-and-types': [
+      figure('Compare the position of the cotyledons in germinating bean and pea.',
+        'The bean hypocotyl raises its cotyledons above the soil. The pea has buried cotyledons and its epicotyl extends above them towards the emerging shoot.',
+        263, `
+        <g font-weight="700"><text x="14" y="24">Bean · epigeal</text><text x="250" y="24">Pea · hypogeal</text></g>
+        <path d="M10 145h440v96H10Z" fill="#f4e6d3"/><path d="M10 145h440" stroke="#91663d" stroke-width="2" stroke-dasharray="5 3"/>
+        <path d="M86 219Q96 179 88 146Q77 111 89 81L95 53 M312 219L306 177Q297 128 310 103Q323 82 322 55" stroke="#47794b" stroke-width="4" fill="none"/>
+        <path d="M89 80Q68 61 53 75Q62 94 89 80M90 80Q111 62 125 74Q118 91 90 80M95 58Q94 43 114 41Q114 55 95 58M322 61Q301 44 290 51Q298 64 322 61M322 59Q327 38 347 44Q340 61 322 59" fill="#a8d18f" stroke="#47794b" stroke-width="2"/>
+        <ellipse cx="306" cy="177" rx="22" ry="12" fill="#f2c780" stroke="#91663d" stroke-width="2"/>
+        <path d="M124 78h30 M86 124h65 M322 177h27 M305 116h48" stroke="#597082" stroke-width="1.5" fill="none"/>
+        <g font-size="14"><text x="157" y="83">Cotyledons</text><text x="154" y="129">Hypocotyl</text><text x="352" y="182">Cotyledons</text><text x="356" y="121">Epicotyl</text><text x="14" y="164">Soil surface</text></g>`,
+        'In bean, the seed leaves rise above the soil. In pea, look below the soil line to find them.')
+    ],
+    'biology-nervous-system-and-neurones': [
+      figure('Locate the cerebrum, cerebellum and medulla above the spinal cord.',
+        'Side view of the brain. The cerebrum occupies the upper region. The cerebellum is at the lower back. The medulla continues down into the spinal cord.',
+        239, `
+        <path d="M68 119Q40 97 54 62Q56 39 87 32Q114 14 142 26Q166 18 188 34Q218 37 227 67Q248 86 222 120Q207 137 187 139Q160 140 137 128Q110 141 86 127Z" fill="#ecd8f2" stroke="#77548b" stroke-width="2.5"/>
+        <path d="M77 74Q99 55 127 69M119 47Q143 36 163 52M165 76Q191 57 210 76M140 103Q168 116 190 95" fill="none" stroke="#aa87b8" stroke-width="2"/>
+        <path d="M174 126Q193 124 201 139L199 168L208 187L205 221H191L188 187Q169 161 174 126Z" fill="#cfe5f2" stroke="#517993" stroke-width="2.5"/>
+        <path d="M200 132Q230 121 243 144Q254 168 227 177Q209 180 195 164Q187 151 200 132Z" fill="#f1d6ab" stroke="#91663d" stroke-width="2.5"/>
+        <path d="M201 144q19-7 37 4m-39 6q20-5 41 5m-35 5q14 0 28 3" fill="none" stroke="#ad8258" stroke-width="1.5"/>
+        <path d="M211 49h62m-30 104h30m-76 27h76" stroke="#597082" stroke-width="1.5" fill="none"/>
+        <path d="M206 208h67" stroke="#597082" stroke-width="1.5"/>
+        <g font-size="15"><text x="282" y="54">Cerebrum</text><text x="282" y="158">Cerebellum</text><text x="282" y="185">Medulla oblongata</text><text x="282" y="213">Spinal cord</text></g>`,
+        'The cerebellum lies towards the back. The medulla is the lower part of the brainstem, just above the spinal cord.'),
+      figure('Axon endings communicate with other neurones or effectors.',
+        'A motor neurone has dendrites and a cell body at the left, a long axon with segments of myelin, and branches at the axon ending. An arrow points towards the endings.',
+        182, `
+        <path d="M135 91h239m-4 0q20-7 40-27m-40 27q24 3 44 3m-44-3q20 11 40 33 M82 90L42 70L22 78M42 70L26 56M83 85L56 45M84 98L55 119L27 111M55 119L36 136" fill="none" stroke="#77548b" stroke-width="3" stroke-linecap="round"/>
+        <path d="M77 86Q93 65 118 75Q127 79 145 91Q127 103 118 109Q93 118 77 96Z" fill="#ecd8f2" stroke="#77548b" stroke-width="2"/>
+        <circle cx="104" cy="91" r="9" fill="#a783b7"/>
+        <g fill="#cfe5f2" stroke="#517993" stroke-width="2"><rect x="157" y="79" width="43" height="24" rx="9"/><rect x="212" y="79" width="43" height="24" rx="9"/><rect x="267" y="79" width="43" height="24" rx="9"/><rect x="322" y="79" width="43" height="24" rx="9"/></g>
+        <path d="M56 45h37 M177 79V51H229 M396 76L381 46H329 M104 109v28m102-46v34" fill="none" stroke="#597082" stroke-width="1.5"/>
+        <path d="M166 151h193m-7-5 7 5-7 5" fill="none" stroke="#597082" stroke-width="2"/>
+        <g font-size="14"><text x="18" y="37">Dendrites</text><text x="233" y="56">Myelin</text><text x="311" y="39">Axon endings</text><text x="69" y="155">Cell body</text><text x="190" y="139">Axon</text><text x="208" y="173">Direction of impulse</text></g>`,
+        'The cell body contains the nucleus. Myelin covers parts of the axon, while the endings pass signals to other cells.')
+    ],
+    'biology-nerve-impulses-and-reflexes': [
+      figure('Follow the withdrawal reflex from the skin to the muscle.',
+        'A stimulus activates a receptor in the skin. A sensory neurone carries the signal to a relay neurone in the spinal cord. A motor neurone carries a signal from the cord to a muscle that contracts.',
+        316, `
+        <rect x="21" y="62" width="418" height="179" rx="13" fill="#edf5fb" stroke="#8babc1"/>
+        <text x="33" y="86" font-size="14" font-weight="700">Spinal cord</text>
+        <g fill="#f8ead5" stroke="#ad8258"><rect x="117" y="9" width="225" height="39" rx="8"/><rect x="117" y="262" width="225" height="39" rx="8"/></g>
+        <g fill="#e6ecf7" stroke="#88a2c0"><rect x="117" y="84" width="225" height="35" rx="8"/><rect x="117" y="136" width="225" height="35" rx="8"/><rect x="117" y="188" width="225" height="35" rx="8"/></g>
+        <path d="M230 48v34m-5-6 5 6 5-6 M230 119v15m-5-6 5 6 5-6 M230 171v15m-5-6 5 6 5-6 M230 223v37m-5-6 5 6 5-6" stroke="#597082" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="230" y="34">Receptor in the skin</text><text x="230" y="107">Sensory neurone enters</text><text x="230" y="159">Relay neurone in the cord</text><text x="230" y="211">Motor neurone leaves</text><text x="230" y="287">Effector muscle contracts</text></g>`,
+        'The arrows show the direction of the signal. There can also be a separate route from the spinal cord to the brain.')
+    ],
     'biology-asexual-reproduction-and-propagation': [
       figure('Compare the division of Paramecium with the formation of a bud in yeast.',
         'Paramecium repeats its nuclear material and splits across its width into similar-sized daughters. A smaller yeast bud grows from the mother cell and may separate.',
