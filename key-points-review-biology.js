@@ -7595,6 +7595,400 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Check whether developed soil is present before naming the type. Then explain how each stage changes resources or conditions for the next organisms.`
+  },
+  {
+    id: 'biology-soil-types-and-components',
+    title: 'Soil Types, Structure and Living Components',
+    body: `1. WHAT SOIL CONTAINS
+Soil is the loose material at Earth’s surface in which many plants grow. It contains mineral particles from rocks, organic material from organisms, living things, water and air. Water and air occupy spaces between particles. These spaces are called pores. After heavy rain, water fills more of the pores and leaves less room for air.
+
+Humus is the dark organic material that remains after plant and animal remains have been broken down. It helps some soils hold water and bind into small crumbs. Earthworms mix soil and organic material and make burrows. Fungi and bacteria help break down remains, making some nutrients available again for plant uptake. Organic matter includes humus and less decomposed material such as pieces of leaves.
+
+Example (i)
+Which two components can occupy the same soil pores at different times?
+Solution
+Air and water. After rain, water can fill pores that contained air.
+
+Example (ii)
+Two soils contain similar amounts of mineral particles. One has more decomposed leaf material and holds together in crumbs. What soil component could help explain the difference?
+Solution
+Humus and other organic matter can help bind particles into crumbs. Mineral composition alone does not describe all the soil’s components.
+
+2. TEXTURE: SAND, SILT AND CLAY
+Soil texture depends on the relative amounts of different sizes of mineral particles. Sand particles are comparatively large and feel gritty. Silt particles are smaller and often feel smooth. Clay particles are very fine. A clay-rich soil can feel sticky and be moulded when moist. Sandy and clayey describe soils in which the relevant size class strongly influences the properties.
+
+Loam has a mixture of sand, silt and clay in proportions that usually give it a useful balance of drainage and water retention. The proportions need not be equal. A clay loam contains enough clay to influence its behaviour while still containing sand and silt. Feeling a moist sample gives a clue to texture. More reliable estimates can come from separating or measuring particle sizes.
+
+Compare the size of sand, silt and clay particles.
+
+Example (iii)
+Which mineral particles are smallest, sand, silt or clay?
+Solution
+Clay particles are the smallest of the three groups.
+
+Example (iv)
+A moist sample feels very gritty and falls apart when squeezed gently. Another is sticky and forms a ribbon. Which is more likely to contain a higher clay fraction?
+Solution
+The sticky sample is more likely to be clay-rich. The gritty sample is likely to contain more sand.
+
+3. STRUCTURE AND PORE SPACE
+Soil structure is how particles are arranged. In some soils they gather in clumps called aggregates. A crumb structure contains many small aggregates with spaces between them. Pores can differ in size and in how well they connect. Porosity is the fraction of soil volume occupied by pores. Drainage depends on the sizes and connections of pores as well as on total pore volume.
+
+Compaction presses particles closer together and can reduce large connected pores. Walking or using heavy machinery on wet soil can compact it. The texture may stay the same because the mineral particles themselves have not changed size. However, roots can find it harder to penetrate, and water and air can move less easily.
+
+Example (v)
+Which term describes the arrangement of soil particles in crumbs or clumps?
+Solution
+Soil structure.
+
+Example (vi)
+A loosely packed clayey sample drains slowly even though it has many pores. How can that happen?
+Solution
+Many of its pores may be very small. Water moves slowly through small pores, so a soil can have substantial total pore space and still drain slowly.
+
+4. WATER RETENTION, AERATION AND PLANT GROWTH
+Sandy soils often have large connected pores and drain rapidly. They can dry quickly and may lose dissolved nutrients through leaching. Clayey soils often hold more water but can drain and aerate slowly, especially when compacted. Some water in very small pores is held too tightly for roots to absorb easily. Loam often combines useful water storage with adequate drainage when its structure is good.
+
+Aeration means the supply or movement of air in the soil. Roots use oxygen for aerobic respiration. In waterlogged soil, water fills many pores and oxygen reaches the roots more slowly. Soil that drains well can supply oxygen, but plants may still grow poorly if it dries too quickly or lacks nutrients.
+
+Example (vii)
+Why can plant roots grow poorly in waterlogged clay even though there is plenty of water?
+Solution
+Water occupies many pore spaces and slows the return of oxygen to the roots. Roots need oxygen for aerobic respiration.
+
+Example (viii)
+Two samples classified as loam support different crop growth. One is compacted and the other has a loose crumb structure. What explains the difference despite the same texture?
+Solution
+Their particle-size mix is similar but their structure differs. The loose soil can have better-connected pores for water and air, and roots may penetrate it more easily.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A soil contains much clay, but plants need watering even though the sample feels damp. How can the soil hold water that roots have difficulty using?
+Solution
+Clay-rich soil can retain water in very small pores or strongly against particle surfaces. The total amount of stored water can be high while some of it is held too tightly for roots to extract.
+
+Example (x)
+A field covered in fallen leaves has earthworm burrows and its surface stays moist longer than an adjacent bare field of the same texture. Trace two ways these features can influence the soil.
+Solution
+Burrows create channels for air and water. Leaves cover the surface and can slow drying. As the leaves decompose they add organic matter that can improve aggregation and water retention.
+
+DEFINITION OF TERMS
+Soil texture — The relative amounts of sand, silt and clay in a soil.
+Soil structure — The way soil particles are arranged or grouped.
+Aggregate — A clump of soil particles held together.
+Loam — Soil with a mixture of sand, silt and clay that usually has balanced physical properties.
+Porosity — The proportion of bulk soil volume occupied by pores.
+Humus — Dark organic material left after substantial decomposition.
+Aeration — Movement or supply of air in soil.
+Compaction — Pressing soil into a denser arrangement that often reduces large pore spaces.
+Leaching — Downward removal of dissolved substances by water moving through soil.
+
+QUICK UNDERSTANDING CHECK
+1. What are the spaces between soil particles called? Answer: Pores.
+2. Which mineral particle group usually feels gritty? Answer: Sand.
+3. What describes the proportions of sand, silt and clay? Answer: Soil texture.
+4. What dark soil component comes from decomposed remains? Answer: Humus.
+5. What gas do most roots need for aerobic respiration? Answer: Oxygen.
+
+PRACTICE CONNECTION
+Identify the property being described. Particle size indicates texture, particle arrangement indicates structure, and air and water movement depend on the size and connections of pores.`
+  },
+  {
+    id: 'biology-soil-investigations',
+    title: 'Soil Investigations: Air, Water, Capillarity and Organic Matter',
+    body: `1. COMPARE PARTICLE SIZE AND WATER RETENTION
+A sieve with known openings separates larger particles from smaller ones. Sand grains can often be seen individually. In a settling test, disperse a soil sample in water and let it stand. Larger mineral particles settle faster. Finer particles stay suspended longer. Floating pieces of plant material are not a clay layer. The settling test gives a rough comparison because clumps of fine particles can behave like larger particles unless separated.
+
+To compare water retention, use equal volumes of similar starting dryness, pack them consistently in funnels with identical filters, and add the same volume of water. Record drainage after the same time. If water stays on the surface, allow for it before estimating water held in the soil. A funnel test shows how that sample behaves under the test conditions.
+
+Example (i)
+Two wet, mixed samples settle in identical jars. One has a larger layer of coarse grains at the bottom. Which fraction is probably greater there?
+Solution
+The coarse fraction, usually sand or coarser particles, probably makes up more of the sample. The larger particles settled sooner.
+
+Example (ii)
+An investigation adds 100 mL to each of two dry samples. A yields 72 mL and B yields 41 mL after 15 minutes, with no surface water left. Neglecting evaporation and water held in the apparatus, compare the water retained.
+Solution
+A retained 100 − 72 = 28 mL. B retained 100 − 41 = 59 mL. B retained 31 mL more during the test.
+
+2. ESTIMATE PORE SPACE WITH WATER
+Dry soil contains air in its pores. Adding water displaces some of that air, which can be seen as bubbles. In a simple classroom estimate, record the bulk volume of dry soil. Add water slowly until the pores are filled and the surface is just wet. Record the volume of water added. With the sample still at the same bulk volume, use that water volume as an estimate of the accessible pore space.
+
+Estimated porosity (%) = volume of water filling pores ÷ bulk soil volume × 100. Trapped air can give an underestimate, and swelling clay or changes in packing can distort results. Use the same packing procedure for comparisons. In moist soil, some pores are already filled with water, so extra water mainly measures unfilled accessible space.
+
+Read the starting soil volume and the water added to estimate pore space.
+
+Example (iii)
+Water added to fairly dry soil produces bubbles. What do they show?
+Solution
+Air was present in pore spaces and was displaced as water entered.
+
+Example (iv)
+A dry sample occupies 80 mL and needs 32 mL of water to fill its accessible pores. Estimate its porosity.
+Solution
+Estimated porosity = 32 ÷ 80 × 100 = 40%.
+
+3. MEASURE SOIL WATER AND ESTIMATE ORGANIC MATTER
+Measure a moist soil sample’s mass using a tared container. Dry it in a suitable laboratory oven until repeated weighings show that its mass has stopped changing, and let it cool before the final weighing. The mass lost during this step estimates the water originally in the sample. If the question asks for moisture as a percentage of the original moist mass, divide the loss by the moist mass and multiply by 100. If it specifies the dry-mass basis, use the dry mass as the denominator.
+
+A classroom estimate of organic matter can use a previously dried sample. Heating it more strongly in a supervised laboratory can burn off much of the organic material. The extra mass loss gives a rough estimate of organic matter, sometimes called a humus estimate in school questions. It is not a pure measure of humus because other organic material also burns, and minerals can lose mass on heating too.
+
+Example (v)
+A soil sample weighs 50 g moist and 42 g after drying. What was its water mass and moisture percentage on the moist-mass basis?
+Solution
+Water mass = 50 − 42 = 8 g. Moisture percentage = 8 ÷ 50 × 100 = 16%.
+
+Example (vi)
+A dried soil sample weighs 42 g. After stronger heating the rest weighs 39 g. Why is the extra 3 g loss only an estimate of organic matter?
+Solution
+Organic matter can burn away, but some minerals can also lose mass on strong heating. The loss also includes organic material other than humus.
+
+4. INVESTIGATE CAPILLARITY
+Capillarity is the movement of water through narrow spaces due to attraction to surfaces and between water molecules. Water can rise above the water level supplying it. A narrower continuous pore can support a higher rise, but water may move through it more slowly. A fast initial rise and a high final rise are different observations.
+
+Pack equal-width transparent tubes with equal heights of dry soils. Use the same mesh support and lower the bottoms into water to the same depth. Record the height of the wet front above the water level at matched times. Keep packing comparable and repeat the comparison. A wet front is the boundary between visibly wet and drier soil.
+
+Compare the wet fronts in the soil columns after the same interval.
+
+Example (vii)
+At 5 minutes water has risen farther in sand than in clay. At 60 minutes it has risen farther in clay. Which measurement shows the early result and which the later one?
+Solution
+The five-minute reading shows that water travelled farther in sand early in the test. The 60-minute reading shows that clay reached the greater height by that time.
+
+Example (viii)
+One soil column is packed tightly and another loosely. Both have the same mineral texture. Why might they give different capillary results?
+Solution
+Packing changes the size and connections of the pores. Capillary movement depends on those spaces as well as on particle size.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A 60 g moist sample dries to 48 g. Calculate the percentage water on both moist-mass and dry-mass bases.
+Solution
+Water mass = 12 g. Moist-mass basis = 12 ÷ 60 × 100 = 20%. Dry-mass basis = 12 ÷ 48 × 100 = 25%. The denominators explain the difference.
+
+Example (x)
+A sample retains more water after drainage but its wet front climbs more slowly in the first five minutes of a capillarity test. Can both observations be correct?
+Solution
+Yes. Retention measures water left after drainage. The wet-front reading measures movement over time. Fine pores can hold water well while slowing its movement at first.
+
+DEFINITION OF TERMS
+Sieving — Separating particles according to whether they pass through openings of a known size.
+Settling — Movement of suspended particles towards the bottom of a liquid.
+Bulk soil volume — The volume occupied by soil particles and the pores between them.
+Porosity — The proportion of bulk soil volume made up of pores.
+Constant mass — A reading that stays nearly unchanged after further drying and reweighing.
+Moisture content — The amount of water in a sample, often given as a percentage on a stated mass basis.
+Capillarity — Movement of water through narrow spaces due to attraction between water and surfaces and between water molecules.
+Wet front — The boundary between the wet and drier parts of a soil sample.
+
+QUICK UNDERSTANDING CHECK
+1. What gas-containing part of soil is revealed by bubbles when water is added? Answer: Air in its pores.
+2. If 100 mL of dry soil takes 30 mL of water to fill its pores, what is the estimated porosity? Answer: 30%.
+3. A sample falls from 40 g to 34 g during drying. What mass of water did it lose? Answer: 6 g.
+4. What is the rise of water through small soil pores called? Answer: Capillary rise.
+5. Why measure wet-front height at equal time intervals for different samples? Answer: To compare how far water travelled in the same time.
+
+PRACTICE CONNECTION
+Decide whether the question asks about pore volume, water retained, water lost by drying or the height of capillary rise. Use the correct measurement and state the basis of percentages.`
+  },
+  {
+    id: 'biology-soil-fertility-and-renewal',
+    title: 'Soil Fertility: Nutrient Loss, Manures and Crop Rotation',
+    body: `1. WHAT MAKES SOIL FERTILE?
+Soil fertility is the ability of soil to supply nutrients in forms and amounts that support plant growth. Plants need mineral nutrients such as nitrogen, phosphorus and potassium. Nitrogen is used in amino acids and proteins. Phosphorus is part of substances involved in energy transfer and genetic material. Potassium helps regulate processes including the movement of water in plant cells.
+
+A fertile soil can still produce a poor crop if water, light or oxygen is limiting. Soil pH affects which minerals are available, so a nutrient can be present yet hard for roots to obtain. If roots are damaged or the soil is waterlogged, the crop may also grow poorly even when minerals are abundant.
+
+Example (i)
+Why might plants grow poorly in soil with adequate minerals but very little air in its pores?
+Solution
+Roots need oxygen for aerobic respiration. Low oxygen can restrict root activity and growth even when minerals are present.
+
+Example (ii)
+A crop grows slowly despite a laboratory report showing a high total amount of a nutrient in the soil. Give a reason the crop could still receive little of it.
+Solution
+Some of the nutrient may be in a form the roots cannot take up effectively. Soil pH or poor root condition can reduce uptake.
+
+2. HOW FERTILITY IS LOST
+Harvesting removes plant material containing nutrients. Repeatedly growing and harvesting the same crop can keep drawing on the same nutrient supplies, especially when residues are removed. Repeated cropping can also let pests or diseases build up. Pests can reduce yield without showing that minerals alone have been depleted.
+
+Leaching carries dissolved nutrients downward. Erosion removes soil particles from the surface by water or wind. Topsoil often contains more organic matter and many nutrients, so losing it can reduce fertility. Compaction can press out large pores and limit rooting and aeration. Organic matter can also decline if little plant material is returned and decomposition continues.
+
+Example (iii)
+After heavy rain, soil beneath the root zone contains more nitrate, but topsoil depth is unchanged. Which process fits best?
+Solution
+Leaching. Dissolved nitrate moved downward, without evidence that the surface soil itself was carried away.
+
+Example (iv)
+A sloping field loses dark surface soil during storms, while a nearby flat plot loses nitrate to deep drainage. How can both damage fertility by different routes?
+Solution
+Erosion removes nutrient-rich topsoil and its organic matter from the slope. Leaching moves dissolved nutrients below roots in the flat plot.
+
+3. ORGANIC AND INORGANIC FERTILISERS
+An organic fertiliser or amendment such as well-rotted manure or compost adds organic material and can supply nutrients as organisms break it down. It can also improve aggregation and water retention in some soils. Its nutrient content and the speed of release vary. Compost is produced when organic residues such as leaves break down under managed conditions.
+
+Inorganic fertilisers supply minerals in relatively concentrated forms. Many dissolve readily, making nutrients available quickly. They can replace particular nutrients when the crop needs them. Mineral fertiliser does not itself add much organic matter. Excess fertiliser can be lost by runoff or leaching, so improving fertility involves matching the nutrient supply to the crop, soil and conditions.
+
+Compare what compost and a mineral fertiliser can add to soil.
+
+Example (v)
+What useful soil component can compost add besides supplying nutrients?
+Solution
+Organic matter, which can help bind particles into aggregates and improve physical conditions.
+
+Example (vi)
+A farm needs to replace a specific nutrient quickly, but it also has poor soil structure. Why might one treatment alone not solve both problems?
+Solution
+A suitable mineral fertiliser can supply a specific nutrient quickly. Compost or other organic additions can help improve structure over time. These actions address distinct causes of poor growth.
+
+4. ROTATION, LEGUMES AND RETURNING RESIDUES
+Crop rotation means growing different crops on the same land in a planned sequence over time. Alternating crops can change the demands on soil nutrients and interrupt some pests and diseases tied to a particular host. The usefulness depends on which crops are chosen. Alternating two crops attacked by the same pest may not interrupt it.
+
+Legumes such as cowpea can have nitrogen-fixing bacteria in root nodules. These bacteria convert nitrogen gas into substances the plant can use. Nitrogen in retained roots and other residues can return to the soil during decomposition. Harvesting all the plant material takes away much of that nitrogen, so the benefit to the following crop depends on how the residues are managed.
+
+Example (vii)
+A farmer grows maize one season and cowpea the next on the same plot as part of a plan. What practice is this?
+Solution
+Crop rotation. The crops are grown in sequence on the same land.
+
+Example (viii)
+Why might the next crop gain less nitrogen if a farmer removes the roots and entire shoots of the cowpea crop?
+Solution
+Much of the nitrogen fixed during cowpea growth is in that plant material. Removal leaves fewer nitrogen-containing residues to decompose in the field.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A crop yields less each year. A test finds adequate nitrogen, but the surface is hard and water stands after rain. What evidence would make you focus first on structure instead of adding nitrogen?
+Solution
+The hard surface and standing water suggest compaction and poor drainage. Check whether roots are shallow or restricted and compare drainage with a less compact sample. Adequate nitrogen weakens the case for a nitrogen shortage as the main cause.
+
+Example (x)
+Two plots grow legumes before maize. Plot A keeps the crop residues. Plot B removes the whole plant after harvest. Both have active root nodules. Which plot is more likely to return more organic nitrogen to the soil, and why?
+Solution
+Plot A retains more organic nitrogen in plant material that can decompose. Active fixation benefits both legumes, but keeping the residues helps more of that nitrogen stay on the plot.
+
+DEFINITION OF TERMS
+Soil fertility — The ability of soil to supply plant nutrients in usable forms and suitable amounts.
+Topsoil — The upper layer of soil, often rich in roots and organic matter.
+Erosion — Removal and transport of soil by agents such as water or wind.
+Leaching — Movement of dissolved substances downward through soil.
+Manure — Animal waste or similar organic material used to supply nutrients and organic matter to soil.
+Compost — Decomposed organic material prepared for use on soil.
+Inorganic fertiliser — A fertiliser supplying mineral nutrients in concentrated form.
+Crop rotation — Growing different crops on the same land in a planned sequence over time.
+Residue — Plant material left after a crop is harvested or cut.
+
+QUICK UNDERSTANDING CHECK
+1. What process removes topsoil from a slope during heavy rain? Answer: Erosion.
+2. What process moves dissolved nitrate below the root zone? Answer: Leaching.
+3. Which addition supplies organic material, compost or mineral fertiliser? Answer: Compost.
+4. What is a planned sequence of crops on the same plot called? Answer: Crop rotation.
+5. Where can nitrogen-fixing bacteria live on a cowpea plant? Answer: In root nodules.
+
+PRACTICE CONNECTION
+Name what the soil lost and how it was lost. Choose a response that deals with that cause, such as renewing nutrients, returning organic matter or improving soil structure.`
+  },
+  {
+    id: 'biology-soil-conservation-and-farming-practices',
+    title: 'Soil Conservation: Contour Farming, Cover and Land Use',
+    body: `1. SLOWING WATER ON SLOPES
+Soil conservation means protecting soil from damage or loss while keeping it useful. On an exposed slope, runoff can gather speed and carry topsoil downhill. A contour line joins points of equal height. Contour ridging places ridges roughly along those lines across a slope. It slows downhill flow and gives water more time to soak in.
+
+Terracing forms steps or benches on a slope. Each step shortens the distance water travels downhill and can reduce runoff speed. Terraces need suitable construction and drainage. If water overtops a terrace or a ridge fails, it can concentrate flow and damage the soil below.
+
+Compare ridges across the slope with ridges running downslope.
+
+Example (i)
+Should a contour ridge run directly downhill or across the slope at about the same height?
+Solution
+Across the slope at about the same height. This interrupts the downhill path of runoff.
+
+Example (ii)
+A farmer has a steep field where runoff gains speed before reaching the bottom. How can terracing change this?
+Solution
+Terracing divides the slope into shorter steps. Water has less uninterrupted distance to accelerate, so well-maintained terraces can reduce erosion.
+
+2. KEEPING THE SURFACE COVERED
+Mulch is a layer of material such as straw or dry leaves placed on the soil surface. It cushions the impact of raindrops and can reduce evaporation. As an organic mulch decays, some of it becomes part of the soil’s organic matter. A living cover crop also shields soil and holds it with roots. Bare soil is easier for moving water or wind to carry away.
+
+Strip cropping uses alternating bands of crops. For example, a strip with dense grass can slow water and trap sediment coming from a strip of another crop. On a slope, placing the strips across the main downhill flow helps interrupt it. In dry windy places, vegetation such as a shelterbelt can slow the wind and reduce the movement of loose soil.
+
+Example (iii)
+How can straw mulch reduce soil loss even before it starts to decay?
+Solution
+It cushions raindrop impact and slows some surface flow. Fewer particles are detached and carried away.
+
+Example (iv)
+Two plots receive the same rain. One has planted grass strips across the slope, while the second is bare between rows that run downhill. Where would you expect more muddy runoff, and why?
+Solution
+The second plot is likely to release more muddy runoff. The long downhill paths let water gather speed, while grass strips interrupt flow and help trap sediment.
+
+3. GROWING MORE THAN ONE CROP AND USING FALLOW
+Polycropping means growing more than one crop in the same growing area at the same time. For example, a farmer can grow a low cover crop with a taller crop so less soil stays exposed. Intercropping is the planned growing of crops together, for example in alternating rows. Combining crops can help maintain cover, but the plants may compete if they use the same scarce resources.
+
+Fallow means a period when land is rested from cultivation. In shifting cultivation, farmers cultivate land for a time and then shift to another plot, leaving the first fallow. Vegetation can return during a sufficiently long fallow and rebuild some organic matter. A short fallow or repeated clearing can leave less time for recovery. Clearing or burning can also expose the surface to erosion.
+
+Example (v)
+A farmer grows maize and cowpea in the same field at the same time. What broad practice does that show?
+Solution
+Polycropping. Both crops grow together rather than in successive seasons on that plot.
+
+Example (vi)
+Why might the same system of shifting cultivation conserve less fertility where the fallow period becomes shorter?
+Solution
+There is less time for vegetation to recover, protect the ground and return organic material. Repeated cultivation can remove nutrients and expose soil again sooner.
+
+4. CHOOSING MEASURES THAT ADDRESS THE CAUSE
+Different conservation practices address different problems. If water carries soil downhill, interrupt the flow and protect the surface. If wind removes dry particles, keep cover and slow the wind. If repeated harvest removes nutrients, rotations, residue return and suitable fertilisers can help replenish them. Fertiliser alone cannot replace the physical protection provided by ground cover.
+
+To compare conservation practices, use plots of similar soil and slope. Record rainfall, runoff volume and sediment. Sediment is material transported by water or wind and later deposited. One treatment may produce less runoff without proportionally reducing the concentration of sediment. To compare total soil lost in runoff, measure the total sediment collected over the same interval.
+
+Example (vii)
+Which practice directly reduces raindrop impact, adding mineral fertiliser or spreading mulch?
+Solution
+Spreading mulch. It physically covers the soil so fewer raindrops strike exposed particles.
+
+Example (viii)
+Two plots yield the same volume of runoff, but runoff from one contains less sediment. What does that show?
+Solution
+Less soil was carried away from that plot in the measured runoff. Water volume alone does not show how much soil was lost.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A hillside farm has muddy runoff after storms and declining nitrogen after several cereal harvests. Choose one measure for each problem and explain the difference.
+Solution
+Contour ridges with cover can slow downhill runoff and reduce erosion. A planned legume rotation with retained residues or a suitable nutrient addition can help replenish nitrogen. One response limits soil loss, while the other addresses nutrient supply.
+
+Example (x)
+Two similar plots are monitored for a week. Plot A loses 180 g of sediment in runoff. Plot B, with grass strips, loses 108 g. Calculate the percentage reduction relative to A and name one condition that should be matched.
+Solution
+Reduction = 180 − 108 = 72 g. Percentage reduction = 72 ÷ 180 × 100 = 40%. Rainfall, slope or starting soil type should be matched so the comparison is fair.
+
+DEFINITION OF TERMS
+Soil conservation — Protection of soil from damage or loss while maintaining its usefulness.
+Contour line — A line joining points of equal height.
+Contour ridging — Making ridges approximately along contours to slow downhill flow.
+Terracing — Forming steps or benches across a slope.
+Mulch — Material placed over the soil surface for protection.
+Strip cropping — Growing crops in alternating bands to interrupt erosion or serve other management purposes.
+Polycropping — Growing more than one crop in the same area at the same time.
+Fallow — A period during which land is rested from cultivation.
+Shifting cultivation — Cultivating a plot for a period and then moving to another while the first rests.
+Sediment — Particles carried or deposited by water, wind or other agents.
+
+QUICK UNDERSTANDING CHECK
+1. What practice makes ridges along lines of equal height? Answer: Contour ridging.
+2. What practice turns a slope into a series of shorter steps? Answer: Terracing.
+3. What is a dead layer of leaves or straw placed over soil called? Answer: Mulch.
+4. What is a period in which cultivation on a plot stops to let it rest called? Answer: A fallow period.
+5. What should be measured in runoff to compare the total soil carried away? Answer: The total amount of sediment.
+
+PRACTICE CONNECTION
+Match the method to the threat. Follow the movement of water, wind or nutrients, then explain how the practice changes that movement.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -7615,6 +8009,62 @@ Check whether developed soil is present before naming the type. Then explain how
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-soil-types-and-components': [
+      figure('Compare the size of sand, silt and clay particles.',
+        'A relative-size illustration shows sand as the largest particles, silt as smaller and clay as the finest particles. The drawings are not to scale.',
+        197, `
+        <g fill="#f3e7d4" stroke="#b89b75"><rect x="17" y="31" width="135" height="111" rx="8"/><rect x="163" y="31" width="135" height="111" rx="8"/><rect x="309" y="31" width="135" height="111" rx="8"/></g>
+        <g fill="#ae8059"><circle cx="50" cy="65" r="15"/><circle cx="107" cy="62" r="18"/><circle cx="73" cy="106" r="20"/><circle cx="121" cy="111" r="12"/></g>
+        <g fill="#ae8059"><circle cx="192" cy="57" r="6"/><circle cx="225" cy="54" r="7"/><circle cx="266" cy="64" r="6"/><circle cx="200" cy="86" r="8"/><circle cx="239" cy="84" r="6"/><circle cx="269" cy="99" r="7"/><circle cx="195" cy="114" r="7"/><circle cx="224" cy="116" r="6"/><circle cx="255" cy="116" r="7"/></g>
+        <path d="M331 55h91m-91 16h91m-91 16h91m-91 16h91m-91 16h91" stroke="#ae8059" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 12"/>
+        <g font-size="16" text-anchor="middle" font-weight="700"><text x="84" y="166">Sand</text><text x="230" y="166">Silt</text><text x="376" y="166">Clay</text></g>
+        <text x="230" y="188" text-anchor="middle" font-size="13">Relative sizes only</text>`,
+        'A soil sample can contain all three particle groups. Texture describes their proportions.'),
+    ],
+    'biology-soil-investigations': [
+      figure('Read the starting soil volume and the water added to estimate pore space.',
+        'The dry sample takes up 80 millilitres of bulk volume, including pores. Water fills its accessible pores. If 32 millilitres are added, estimated porosity is 40 percent.',
+        244, `
+        <path d="M46 60v116h119V60 M286 60v116h119V60" fill="none" stroke="#527088" stroke-width="2"/>
+        <path d="M48 102h115v72H48ZM288 102h115v72H288Z" fill="#dfc4a4"/>
+        <path d="M288 102h115v72H288Z" fill="#92bbce" opacity=".37"/>
+        <g fill="#906844"><circle cx="69" cy="124" r="4"/><circle cx="129" cy="140" r="4"/><circle cx="86" cy="156" r="5"/><circle cx="145" cy="111" r="3"/><circle cx="310" cy="124" r="4"/><circle cx="370" cy="140" r="4"/><circle cx="327" cy="156" r="5"/><circle cx="386" cy="111" r="3"/></g>
+        <path d="M61 102h89m151 0h89 M177 122h92m-7-5 7 5-7 5" stroke="#527088" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="104" y="42">Dry soil</text><text x="346" y="42">Pores filled</text><text x="105" y="198">80 mL bulk volume</text><text x="346" y="198">32 mL water added</text><text x="230" y="229" font-weight="700">32 ÷ 80 × 100 = 40% estimated porosity</text></g>`,
+        'The water added estimates the accessible pores only if the dry sample’s volume and packing stay the same.'),
+      figure('Compare the wet fronts in the soil columns after the same interval.',
+        'Two same-width soil tubes sit in the same water tray. Their bases are submerged equally. At the observed time, the boundary of wet soil is higher in column B. Height is measured from the water surface.',
+        233, `
+        <path d="M50 167h361v40H50Z" fill="#dbeef6" stroke="#8babc1"/>
+        <path d="M114 36h65v154h-65ZM278 36h65v154h-65Z" fill="#f4e7d4" stroke="#91663d" stroke-width="2"/>
+        <path d="M116 129h61v59h-61ZM280 85h61v103h-61Z" fill="#c8a780"/>
+        <path d="M114 129h65m99-44h65" stroke="#527088" stroke-width="2" stroke-dasharray="3 3"/>
+        <path d="M99 129v38m-5-38h10m-10 38h10 M357 85v82m-5-82h10m-10 82h10 M50 167h361" stroke="#527088" stroke-width="1.5" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="148" y="24">Column A</text><text x="310" y="24">Column B</text><text x="231" y="224">Read height from the water surface.</text></g>
+        <text x="187" y="82" font-size="14">Wet front in B →</text>`,
+        'Use equal tube widths and the same immersion depth. Compare the heights at the same time.'),
+    ],
+    'biology-soil-fertility-and-renewal': [
+      figure('Compare what compost and a mineral fertiliser can add to soil.',
+        'Compost supplies organic matter and can release nutrients as it decomposes. Mineral fertiliser supplies selected mineral nutrients and adds little or no organic matter.',
+        216, `
+        <g stroke="#90a17a" fill="#ecf2df"><rect x="15" y="14" width="208" height="182" rx="9"/></g>
+        <g stroke="#8babc1" fill="#e8eff5"><rect x="236" y="14" width="208" height="182" rx="9"/></g>
+        <path d="M38 104q27-31 55-17q16-29 52-12q31-11 55 29Z" fill="#a48265" stroke="#91663d"/>
+        <g fill="#688da7"><circle cx="289" cy="80" r="11"/><circle cx="341" cy="92" r="11"/><circle cx="392" cy="76" r="11"/></g>
+        <g text-anchor="middle"><g font-size="16" font-weight="700"><text x="119" y="42">Compost</text><text x="340" y="42">Mineral fertiliser</text></g><g font-size="14"><text x="119" y="137">Adds organic matter</text><text x="119" y="163">Can release nutrients</text><text x="340" y="137">Supplies selected minerals</text><text x="340" y="163">Adds little organic matter</text></g></g>`,
+        'Choose an addition by the problem. Replenishing a mineral and improving soil structure are different tasks.'),
+    ],
+    'biology-soil-conservation-and-farming-practices': [
+      figure('Compare ridges across the slope with ridges running downslope.',
+        'Two plots slope down the page. In the first, ridges run across the slope, interrupting downward runoff. In the second, ridges run along the slope and runoff can travel along the rows.',
+        251, `
+        <g fill="#f4e7d4" stroke="#b89b75"><rect x="13" y="44" width="209" height="151" rx="7"/><rect x="237" y="44" width="209" height="151" rx="7"/></g>
+        <path d="M17 85q100-12 200 0m-200 38q100-12 200 0m-200 38q100-12 200 0 M280 49v141m60-141v141m60-141v141" fill="none" stroke="#91663d" stroke-width="4"/>
+        <path d="M73 53v21m-5-6 5 6 5-6 M119 91v21m-5-6 5 6 5-6 M165 130v21m-5-6 5 6 5-6 M308 57v125m-5-8 5 8 5-8 M371 57v125m-5-8 5 8 5-8" fill="none" stroke="#397389" stroke-width="2.5"/>
+        <g text-anchor="middle" font-size="15"><text x="117" y="26" font-weight="700">Across the slope</text><text x="342" y="26" font-weight="700">Down the slope</text><text x="117" y="217">Ridges interrupt runoff.</text><text x="342" y="217">Rows can channel runoff.</text><text x="230" y="243" font-size="13">Top view. Downhill is towards the bottom.</text></g>`,
+        'Contour ridges lie across the downhill direction. Blue arrows show how surface water moves.'),
+    ],
     'biology-population-density-and-overcrowding': [
       figure('Use the quadrat counts and the sampled area to calculate density.',
         'Four equally sized quadrats of half a square metre contain two, five, zero and three plants. Ten plants are counted across a total of two square metres.',
