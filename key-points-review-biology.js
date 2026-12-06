@@ -6428,6 +6428,397 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Follow the arrows before naming the trophic level. For a multi-step energy question, calculate each transfer using the energy available at that step.`
+  },
+  {
+    id: 'biology-carbon-cycle',
+    title: 'The Carbon Cycle: Photosynthesis, Respiration and Climate',
+    body: `1. HOW CARBON ENTERS A FOOD WEB
+Carbon is part of carbohydrates, fats, proteins and other substances in living things. The carbon cycle shows how carbon moves among organisms, the air, water, soil and rocks. A carbon reservoir is a place where carbon is stored, such as a tree, the ocean or a deposit of coal. A transfer moves carbon from one reservoir to another.
+
+Carbon dioxide, also called carbon(IV) oxide, is a gas in the air and can dissolve in water. During photosynthesis, green plants and algae use light energy to build sugars from carbon dioxide and water. This moves carbon into organic compounds. Producers can use those sugars to build new tissue. Consumers take in some of that carbon when they eat.
+
+Example (i)
+A maize plant makes sugar in bright light. Where did the carbon in that sugar mainly come from?
+Solution
+Carbon dioxide in the air. The plant took it in and used it to build sugar during photosynthesis.
+
+Example (ii)
+Trace one route by which carbon in the air could become part of a fish.
+Solution
+Carbon dioxide dissolves in water and algae use it during photosynthesis. A small animal eats the algae and a fish eats the small animal. Carbon passes through those feeding links.
+
+2. HOW CARBON RETURNS TO THE AIR OR WATER
+In aerobic respiration, organisms break down organic food using oxygen and release carbon dioxide and water. Plants respire in light and darkness. In good light a leaf may still take in more carbon dioxide than it releases because photosynthesis occurs faster than respiration. In darkness, photosynthesis stops and respiration can continue.
+
+When organisms die or produce wastes, some of their carbon enters dead organic matter. Decomposers break it down. Their respiration can release carbon dioxide. Some carbon can remain stored for longer in soil or sediment, especially where decomposition is slow. In oxygen-poor settings such as waterlogged sediments, some microbes can release methane during the breakdown of organic matter.
+
+Trace how carbon moves between the air, living things and dead material.
+
+Example (iii)
+Which process releases carbon dioxide from a living root in darkness?
+Solution
+Respiration. The root breaks down organic food and releases carbon dioxide.
+
+Example (iv)
+A clear chamber with a plant shows less carbon dioxide in daylight but more at night. What can explain both observations?
+Solution
+In daylight, photosynthesis removes more carbon dioxide than respiration releases. At night, without light for photosynthesis, carbon dioxide released by respiration accumulates.
+
+3. LONG-TERM STORAGE, COMBUSTION AND GAS BALANCE
+Over very long periods, some carbon stored in buried material can become part of fossil fuels, such as coal, oil or natural gas. Carbon is also stored in carbonate rocks and in dissolved forms in seawater. The oceans exchange carbon dioxide with the air. The direction and amount of that exchange depend on conditions.
+
+Combustion is burning. Burning wood or fossil fuels uses oxygen and releases carbon dioxide from the fuel. Photosynthesis takes in carbon dioxide and releases oxygen. Aerobic respiration and combustion use oxygen and release carbon dioxide. These opposing processes help explain changes in gas levels. The overall change in atmospheric carbon dioxide depends on the total amount entering and leaving over a period.
+
+Example (v)
+How does burning coal move carbon between reservoirs?
+Solution
+It transfers carbon stored in coal to the atmosphere, mainly as carbon dioxide.
+
+Example (vi)
+In a model season, photosynthesis removes 120 units of carbon. Respiration and decomposition return 95 units, and fires return another 10. What is the net change in atmospheric carbon from these processes?
+Solution
+Total return = 95 + 10 = 105 units. Net change = 105 − 120 = −15 units. The atmosphere loses 15 units in the model.
+
+4. EXPLAINING CARBON DIOXIDE AND WARMING
+The greenhouse effect is the warming that occurs because certain gases absorb and re-emit some of the infrared radiation released by Earth’s surface. Infrared radiation carries energy away from the warm surface. Carbon dioxide is a greenhouse gas. More carbon dioxide in the atmosphere strengthens this effect and can raise long-term average temperatures. Global warming means a long-term rise in Earth’s average surface temperature.
+
+Burning fossil fuels adds carbon dioxide to the air. Forest clearing can release stored carbon when vegetation burns or decomposes, and it can reduce future uptake by growing trees. A carbon source releases more carbon than it absorbs over a stated period. A carbon sink absorbs more than it releases. A site can change from a sink to a source as conditions change.
+
+Example (vii)
+Why can clearing a forest increase atmospheric carbon dioxide in two ways?
+Solution
+Some stored carbon can be released as cut vegetation decomposes or burns. Fewer growing trees may also mean less carbon dioxide is removed by photosynthesis.
+
+Example (viii)
+A forest takes up 80 units of carbon in a year and releases 65. In a fire year it still takes up 80 but releases 105. Classify it in each year.
+Solution
+In the first year it is a net sink of 15 units. In the fire year it is a net source of 25 units because more carbon leaves than enters.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A restored forest takes up 90 units of carbon and releases 60. Nearby fossil fuel use releases 45 units. Using only these figures, does the atmosphere gain or lose carbon?
+Solution
+The forest removes a net 90 − 60 = 30 units. Fossil fuels add 45. The atmosphere gains 45 − 30 = 15 units.
+
+Example (x)
+A learner claims all carbon in a fallen branch returns to the air as soon as fungi appear. Explain two reasons why the branch’s carbon can follow more than one route.
+Solution
+Decomposer respiration can return some carbon to the air over time. Some can enter decomposer tissue or remain in partly broken-down material in the soil. The routes and rates depend on conditions.
+
+DEFINITION OF TERMS
+Carbon cycle — The movement of carbon among organisms, air, water, soil and rocks.
+Carbon reservoir — A place where carbon is stored.
+Photosynthesis — Use of light energy to build food from carbon dioxide and water.
+Combustion — Burning that transfers some of a fuel’s stored carbon to gases such as carbon dioxide.
+Carbon source — A reservoir that releases more carbon than it absorbs over a stated period.
+Carbon sink — A reservoir that absorbs more carbon than it releases over a stated period.
+Greenhouse effect — Warming caused when greenhouse gases absorb and re-emit some outgoing infrared radiation.
+Global warming — A long-term rise in Earth’s average surface temperature.
+
+QUICK UNDERSTANDING CHECK
+1. Which process moves carbon dioxide into sugars in green plants? Answer: Photosynthesis.
+2. Which process releases carbon dioxide when living cells use food with oxygen? Answer: Aerobic respiration.
+3. Which process transfers carbon from burning oil to the air? Answer: Combustion.
+4. What do we call a reservoir that absorbs more carbon than it releases? Answer: A carbon sink.
+5. Name a greenhouse gas that contains carbon and is released when coal burns. Answer: Carbon dioxide.
+
+PRACTICE CONNECTION
+Identify the reservoir at each end of the arrow. For a net change, add the transfers in and subtract the transfers out over the same period.`
+  },
+  {
+    id: 'biology-water-cycle-and-nutrient-movement',
+    title: 'The Water Cycle and How It Moves Nutrients',
+    body: `1. HOW WATER REACHES THE AIR AND RETURNS
+The water cycle is the continuous movement of water among Earth’s surface, the air, underground stores and organisms. Evaporation changes liquid water into water vapour at the surface of oceans, rivers, wet soil and other places. Transpiration releases water vapour from plants, mostly through leaf openings called stomata. Evaporation and transpiration together are called evapotranspiration.
+
+As moist air cools, some water vapour condenses into tiny droplets. Clouds form from droplets, ice crystals or both. Precipitation is water falling from the atmosphere, for example as rain, snow or hail. In a warm region, rain is the usual form. Some rain falls directly into water bodies while some lands on soil and vegetation.
+
+Follow water from the surface to the air and back to land.
+
+Example (i)
+Droplets form inside a cool lid over warm water. Which process produced the droplets?
+Solution
+Condensation. Water vapour cooled at the lid and changed to liquid.
+
+Example (ii)
+A pond and a stand of trees both supply water vapour to the air. Compare the processes involved.
+Solution
+Water changes to vapour at the pond surface by evaporation. Water absorbed by tree roots reaches the leaves and is lost mainly through stomata by transpiration.
+
+2. WHAT HAPPENS TO WATER AFTER RAINFALL
+Infiltration is the entry of water into the soil. Some water remains in pores and can be absorbed by roots. Some percolates farther down through soil or rock and helps replenish groundwater. Groundwater is water stored in openings below the surface. It can feed springs and streams, sometimes long after rain has stopped.
+
+Runoff is water flowing across the land surface. It can carry soil particles or dissolved substances into drains, streams or lakes. More runoff can occur where rain falls faster than the soil can take it in, where soil is already saturated, or where hard surfaces cover the ground. Plant cover can slow surface flow and help protect soil against erosion.
+
+Example (iii)
+Which term describes rainwater entering the ground?
+Solution
+Infiltration. Percolation describes its further movement down through the ground.
+
+Example (iv)
+A stream still flows weeks after a rainfall even though surface runoff has stopped. How could groundwater help explain this?
+Solution
+Some rain infiltrated and percolated into groundwater storage. The stored water can continue feeding the stream even after surface flow has stopped.
+
+3. WATER AS A CARRIER FOR NUTRIENTS
+Water can dissolve mineral ions such as nitrate. Roots take up dissolved mineral nutrients from soil water. Water can also carry substances away. Leaching moves dissolved substances down through the soil. Heavy rain can move nitrate below shallow roots, leaving less available to the crop. Nitrate may later enter groundwater.
+
+Runoff can carry dissolved nutrients and particles containing nutrients into a pond. If the supply of nutrients becomes very high, algae can grow rapidly. This nutrient enrichment is called eutrophication. When much of the algal material dies, decomposers can use up dissolved oxygen as they break it down. Oxygen depletion can harm fish. In waterlogged soil, low oxygen can also change which microbes are active and how nitrogen compounds are transformed.
+
+Example (v)
+After heavy rain, nitrate decreases in the topsoil and increases deeper down. Which process does this suggest?
+Solution
+Leaching. Moving water carried dissolved nitrate down through the soil.
+
+Example (vi)
+Why can a pond gain nutrients after runoff yet lose dissolved oxygen later?
+Solution
+Added nutrients can favour algal growth. When large amounts of algae die, microbial decomposition uses oxygen, so the amount dissolved in the pond can fall.
+
+4. WATER LINKS PHOTOSYNTHESIS, SOIL AND STREAMS
+Water supports photosynthesis and helps plants keep their cells firm. During a dry period many plants close their stomata to reduce water loss. Closing stomata can also limit carbon dioxide entry and slow photosynthesis. Wet conditions can influence decomposition too. Moist soil may favour decomposers, but a flooded soil may have little oxygen and support a different set of processes.
+
+Compare what happens to the same rainfall on bare soil and on soil covered by vegetation. Record rainfall, runoff and visible soil loss. Keep slope and soil type similar when testing the effect of cover. If less muddy runoff leaves the covered plot, cover may be helping retain soil and nutrients on that plot.
+
+Example (vii)
+Why can prolonged drought slow the movement of carbon dioxide from air into plants?
+Solution
+Plants may close stomata to conserve water. Less carbon dioxide enters and photosynthesis can slow.
+
+Example (viii)
+A covered plot and a bare plot have the same soil and slope. The bare plot releases more muddy runoff in the same rain. What can that result support?
+Solution
+The exposed soil probably lost more particles by erosion. The result supports a protective role for plant cover, though measuring nutrient content would be needed to quantify nutrient loss.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A storm strikes fertilised farmland beside a stream. Predict one possible change below the crop roots and another downstream.
+Solution
+Some nitrate can leach below the roots as water percolates. At the same time, surface runoff may carry dissolved nutrients or nutrient-rich soil into the stream. The two routes move nutrients in different directions.
+
+Example (x)
+A school uses two model slopes. Both receive 500 mL of water. The bare slope yields 320 mL of runoff, while the planted slope yields 190 mL. How much less runoff comes from the planted slope, and why can you not assume the difference all became groundwater?
+Solution
+The planted slope yields 320 − 190 = 130 mL less runoff. Some of the water may stay on leaves or in soil pores. Reaching groundwater is only one possible route.
+
+DEFINITION OF TERMS
+Evaporation — Change from liquid water to vapour at the surface.
+Transpiration — Loss of water vapour from a plant, mainly through the leaves.
+Condensation — Change from water vapour to liquid water.
+Precipitation — Water that falls from the atmosphere as rain, snow, hail or similar forms.
+Infiltration — Entry of water into the soil.
+Percolation — Downward movement of water through soil or rock openings.
+Runoff — Water flowing over the land surface.
+Leaching — Downward removal of dissolved substances by water moving through soil.
+Eutrophication — Enrichment of water with nutrients that can encourage excessive growth of algae or aquatic plants.
+
+QUICK UNDERSTANDING CHECK
+1. What process releases water vapour from a plant’s leaves? Answer: Transpiration.
+2. What process changes cooled water vapour to liquid droplets? Answer: Condensation.
+3. What is water flowing over the ground called? Answer: Runoff.
+4. Which process can move nitrate below roots during heavy rainfall? Answer: Leaching.
+5. Why can decomposition after an algal bloom reduce dissolved oxygen? Answer: Decomposers use oxygen during aerobic respiration.
+
+PRACTICE CONNECTION
+Trace the water first. Decide whether the nutrient is dissolved, carried in particles or retained in soil, then explain how that affects its destination.`
+  },
+  {
+    id: 'biology-nitrogen-cycle',
+    title: 'The Nitrogen Cycle: Soil Bacteria, Legumes and Plant Growth',
+    body: `1. WHY LIVING THINGS NEED USABLE NITROGEN
+Nitrogen is needed to build amino acids, proteins and the genetic materials DNA and RNA. Nitrogen gas makes up most of the air, but most plants and animals cannot use the gas directly. Many plants take up nitrogen from soil water as nitrate or ammonium ions. Animals get nitrogen by eating plants or other animals.
+
+Assimilation is the use of absorbed nutrients to build substances in an organism. A plant can use absorbed nitrogen to make amino acids and then proteins. A goat eating the plant can digest plant protein and use the resulting amino acids to make some of its own proteins.
+
+Example (i)
+Why can a crop have too little usable nitrogen even with plenty of air around it?
+Solution
+Most crop plants cannot use nitrogen gas directly. They need a usable form such as nitrate or ammonium in the soil or nitrogen compounds obtained through a partnership with microbes.
+
+Example (ii)
+Explain one route from soil nitrate to protein in a goat.
+Solution
+A plant absorbs nitrate and uses nitrogen from it to build amino acids and proteins. The goat eats the plant, digests the protein and uses amino acids to build its own proteins.
+
+2. NITROGEN FIXATION AND LEGUME ROOT NODULES
+Nitrogen fixation converts nitrogen gas into compounds organisms can use. Certain bacteria, including free-living kinds and bacteria associated with plant roots, perform biological fixation. Rhizobium and related bacteria can live inside root nodules on legumes such as cowpea and groundnut. A nodule is a small swelling on a root that can house the bacteria.
+
+The plant supplies the bacteria with sugars made through photosynthesis. The bacteria convert nitrogen gas into ammonia, from which the plant can obtain usable nitrogen compounds. This partnership benefits both organisms. Lightning can turn some atmospheric nitrogen into compounds that reach the soil in rain. Industrial fertilisers can also bring usable nitrogen into soil.
+
+Example (iii)
+Name a legume and state where its nitrogen-fixing partner may live.
+Solution
+Cowpea is a legume. Nitrogen-fixing bacteria can live in nodules on its roots.
+
+Example (iv)
+Two cowpea plants have similar access to light and water. One has active nodules while the other lacks them. Why may the plant with active nodules do better in soil poor in usable nitrogen?
+Solution
+The bacteria in the nodules can convert nitrogen gas into a usable form. That supplies the plant with nitrogen it can use to make proteins and other compounds.
+
+3. AMMONIFICATION AND NITRIFICATION
+When organisms produce waste or die, organic nitrogen returns to the soil or water. Decomposers turn some of it into ammonia and ammonium. This release from organic material is called ammonification. It helps explain why decomposing plant residues can return usable nitrogen to a field over time.
+
+Nitrification is the conversion of ammonium to nitrite and then to nitrate by microorganisms. The process usually requires oxygen. In well-aerated soil, nitrate can build up if it is made faster than roots take it up and water carries it away. Nitrification changes the form of nitrogen already present.
+
+Follow the changes from organic nitrogen in waste to nitrate in soil.
+
+Example (v)
+A sample of dead leaves loses organic nitrogen as ammonium appears nearby. Which process is involved?
+Solution
+Ammonification. Decomposers are releasing ammonium from organic nitrogen compounds.
+
+Example (vi)
+A learner says nitrate forms in well-aerated soil because nitrifying organisms pull nitrogen gas directly out of the air. Correct the route.
+Solution
+During nitrification, microorganisms convert ammonium to nitrite and then nitrate. Fixation is the process that brings nitrogen gas into biologically usable compounds.
+
+4. DENITRIFICATION, LEACHING AND FARMING
+Denitrification is the conversion of nitrate or nitrite to gaseous nitrogen compounds, including nitrogen gas. Some bacteria carry it out where oxygen is limited, as in many waterlogged soils. The process returns nitrogen to the atmosphere and can reduce the amount of nitrate available to roots. Leaching can also reduce nitrate in the root zone, but carries dissolved nitrate away in water.
+
+Farmers can rotate a cereal crop with a legume to help manage soil fertility. Some nitrogen fixed during legume growth can later return to the soil as its roots or other residues break down. Harvesting and removing much of the plant exports nitrogen in the crop. The benefit depends on how much nitrogen is fixed, what remains and how the soil is managed.
+
+Example (vii)
+Which process returns nitrate nitrogen to the air as gases?
+Solution
+Denitrification.
+
+Example (viii)
+Why might ploughing legume residues back into a field contribute more nitrogen to that field than removing the whole plant?
+Solution
+The retained residues contain organic nitrogen. Decomposers can release some of it into the soil. Removing the whole plant takes more of that nitrogen away from the field.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+After a wet period, nitrate falls in two fields. In one, more nitrate is found below the root zone. In the other, the soil is waterlogged and more nitrogen leaves the soil as gases. Which process best fits each field?
+Solution
+In the first field, leaching carries dissolved nitrate down. In the second, denitrification changes nitrate or nitrite into gases in the low-oxygen soil.
+
+Example (x)
+Follow nitrogen from the atmosphere into a cowpea leaf, into a caterpillar and back to the soil as nitrate.
+Solution
+Root nodule bacteria fix nitrogen gas. The cowpea uses the nitrogen to make compounds such as proteins in its leaf. The caterpillar gains nitrogen by eating the leaf. Decomposers can release ammonium from caterpillar waste or remains, and nitrifiers can convert it through nitrite to nitrate.
+
+DEFINITION OF TERMS
+Assimilation — Incorporating absorbed nutrients into substances in an organism.
+Nitrogen fixation — Conversion of nitrogen gas into compounds organisms can use.
+Legume — A plant such as cowpea, bean or groundnut that can form partnerships with nitrogen-fixing bacteria.
+Root nodule — A root swelling that can house nitrogen-fixing bacteria.
+Ammonification — Release of ammonia or ammonium from organic nitrogen during decomposition.
+Nitrification — Conversion of ammonium to nitrite and then nitrate by microorganisms.
+Denitrification — Conversion of nitrate or nitrite to gaseous nitrogen compounds.
+Nitrate — A nitrogen-containing ion that plants can absorb from soil water.
+
+QUICK UNDERSTANDING CHECK
+1. Which process makes atmospheric nitrogen gas available to many living organisms? Answer: Nitrogen fixation.
+2. Where can nitrogen-fixing bacteria live on a cowpea plant? Answer: In root nodules.
+3. What is the release of ammonium from dead organic nitrogen called? Answer: Ammonification.
+4. Which ion forms after nitrite is oxidised during nitrification? Answer: Nitrate.
+5. Which process in low-oxygen soil can return nitrogen to the air? Answer: Denitrification.
+
+PRACTICE CONNECTION
+Check the nitrogen form before and after each arrow. Nitrogen gas becoming usable, ammonium becoming nitrate and nitrate becoming gas are three different processes.`
+  },
+  {
+    id: 'biology-aquatic-habitats-and-adaptations',
+    title: 'Aquatic Habitats: Fresh Water, Seashores and Mangroves',
+    body: `1. IDENTIFY AQUATIC HABITATS BY CONDITIONS
+An aquatic habitat is a place where water is the main environment for organisms. A pond or lake contains standing water, although waves and local currents can occur. A stream has a more obvious current. Fresh water has a low concentration of dissolved salts. Seawater has a much higher salt concentration.
+
+At some coastal sites river water mixes with seawater, producing brackish water. An estuary is a coastal area where freshwater and seawater mix. A mangrove swamp can occur in a sheltered tidal area, including the margins of an estuary. Its salinity and water level can vary during the day or season. Salinity, light, oxygen, depth, the strength of water movement and the type of bottom all influence which organisms can live there.
+
+Example (i)
+Is an inland stream with a current and very little dissolved salt a standing-water or flowing-water habitat?
+Solution
+It is a flowing freshwater habitat. Its current distinguishes it from a typical pond.
+
+Example (ii)
+Why is a single salinity measurement often insufficient to describe an estuary?
+Solution
+The mix of freshwater and seawater can change as tides and river flow change. Measurements at several times and places give a better picture.
+
+2. PONDS, LAKES AND STREAMS
+The shallow margins of ponds and lakes often receive enough light for rooted reeds or water lilies to grow. Algae can contribute food higher in the water. Plankton are small organisms that drift with water movements. Some plankton photosynthesise and others feed on organisms. In deeper water, less light may reach the bottom. Decomposers can use sinking dead material, and their respiration may reduce dissolved oxygen in deep, poorly mixed water.
+
+In streams, the current can carry away organisms or loosen them from stones. Some insect larvae grip the bottom with claws or hooks. Others shelter on the downstream side of stones where the local current is weaker. Fish that hold position or swim efficiently in flowing water often have streamlined bodies, which help reduce resistance to movement through water.
+
+Example (iii)
+Why are rooted water lilies more likely along a shallow margin than at the bottom of a very deep lake?
+Solution
+More light reaches shallow water. Water lilies can root in the bottom and place their leaves at the surface where they can receive light.
+
+Example (iv)
+Two parts of a stream have similar temperature and oxygen. In one, larvae with strong gripping structures are more common. What feature of that site could favour them?
+Solution
+A faster current could favour larvae that grip rocks well or find shelter behind them. Measuring current would help test the explanation.
+
+3. SEASHORES AND TIDAL EXPOSURE
+The intertidal zone is the shore between the usual high- and low-tide levels. It is covered by water at high tide and exposed to air as the tide falls. Shore organisms may face waves while covered and drying or changing temperatures while exposed. Position on the shore affects how long they spend in each condition.
+
+On a rocky shore, barnacles attach firmly to rocks and can close their plates at low tide. Some animals hide in rock pools or crevices. On a sandy shore, some crabs and worms burrow into the sand. Burrowing can help them remain in moister surroundings and escape the movement of sand near the surface.
+
+Compare time under water at two points on an intertidal shore.
+
+Example (v)
+What does a firmly attached base help a barnacle withstand?
+Solution
+The force of waves and moving water. Firm attachment reduces the chance of being swept away.
+
+Example (vi)
+Two positions on a rocky shore have the same wave exposure at high tide. Why might an organism that dries out quickly be more common at the lower position?
+Solution
+A lower position is usually covered for longer. It spends less time exposed to air between tides.
+
+4. MANGROVES AND WATERLOGGED MUD
+Mangroves are salt-tolerant trees and shrubs of sheltered tropical and subtropical coasts. Their soils can be waterlogged and low in oxygen. Some mangroves, including Avicennia, have pneumatophores, upward-growing roots that project above the mud. Exposed surfaces let gases reach internal tissues. Some Rhizophora mangroves have prop roots that help support the plant on soft mud and can help supply oxygen to root tissues.
+
+Compare upward-growing roots with prop roots in mangroves.
+
+Different mangrove species cope with salt in different ways. Some restrict salt uptake at the roots and others can release salt through leaves. Their roots provide shelter for some young fish, crabs and other animals. Mudskippers are fish that can move on wet mud and use air when moist. A habitat question should connect each feature to a specific difficulty such as low oxygen, tidal drying, unstable mud or salinity.
+
+Example (vii)
+What problem do upward-growing roots help solve in some mangroves?
+Solution
+The mud is waterlogged and low in oxygen. Roots projecting above the mud can exchange gases with the air when exposed.
+
+Example (viii)
+Why can thick prop roots and salt-control mechanisms both benefit the same mangrove?
+Solution
+Prop roots support the tree in soft, unstable mud. Salt-control mechanisms help its cells function in a salty environment. Each feature addresses a different condition.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Site A is a cool inland channel with a strong current. Site B is a sheltered coastal mudflat that is flooded by tides. Predict one suitable adaptation at each site and explain what selects for it.
+Solution
+At Site A, gripping structures can help a larva hold onto stones in the current. At Site B, roots projecting above the mud can help a mangrove obtain oxygen from the air when exposed. Site B can also favour salt tolerance.
+
+Example (x)
+A survey finds few aquatic plants at the deep end of a lake. It also finds few plants in shallow water near a muddy stream inlet. Explain a possible cause shared by the two sites and how to test it.
+Solution
+The plants could receive too little light at the bottom of both sites. Depth reduces light at the deep site, and suspended particles may reduce it near the inlet. Compare underwater light readings at plant level and record water transparency at both locations.
+
+DEFINITION OF TERMS
+Aquatic habitat — A habitat in which water forms the main surroundings.
+Brackish water — Water with a salt concentration between that of typical fresh water and seawater.
+Estuary — A coastal area where river water and seawater mix.
+Plankton — Organisms that drift with water movement and cannot swim strongly against it.
+Intertidal zone — The shore between the usual high- and low-tide levels.
+Mangrove — A salt-tolerant tree or shrub that grows in tidal coastal areas.
+Pneumatophore — An upright root that projects from waterlogged ground and helps with gas exchange.
+Prop root — A root growing from the stem or branches that helps support a plant.
+
+QUICK UNDERSTANDING CHECK
+1. In which habitat is a strong current typical, a pond or a fast stream? Answer: A fast stream.
+2. What is water mixed from fresh water and seawater often called? Answer: Brackish water.
+3. Which part of a shore is alternately covered and exposed by the tide? Answer: The intertidal zone.
+4. What do pneumatophores help mangrove roots obtain from the air? Answer: Oxygen.
+5. What name is given to small organisms that drift with water movement? Answer: Plankton.
+
+PRACTICE CONNECTION
+Name the habitat and then the particular condition. Explain how the feature improves survival in that condition.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -6448,6 +6839,64 @@ Follow the arrows before naming the trophic level. For a multi-step energy quest
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-carbon-cycle': [
+      figure('Trace how carbon moves between the air, living things and dead material.',
+        'Carbon dioxide enters producers by photosynthesis. Feeding moves carbon to consumers. Wastes and death move carbon to dead material. Respiration by organisms, including decomposers, returns carbon dioxide.',
+        290, `
+        <g fill="#e2eef7" stroke="#8babc1"><rect x="130" y="13" width="200" height="38" rx="8"/></g>
+        <g fill="#edf4e2" stroke="#9bab83"><rect x="24" y="114" width="141" height="38" rx="8"/><rect x="295" y="114" width="141" height="38" rx="8"/></g>
+        <rect x="127" y="226" width="206" height="38" rx="8" fill="#f4e7d5" stroke="#b89771"/>
+        <g text-anchor="middle" font-size="15" font-weight="700"><text x="230" y="37">Carbon dioxide</text><text x="94" y="138">Producers</text><text x="365" y="138">Consumers</text><text x="230" y="250">Dead material and waste</text></g>
+        <path d="M154 52v15H80v45m-5-6 5 6 5-6 M166 133h127m-6-5 6 5-6 5 M354 112V71h-58V53m-5 6 5-6 5 6 M66 153v93h59m-6-5 6 5-6 5 M404 153v93h-69m6-5-6 5 6 5 M230 225v-84 M230 126V53m-5 6 5-6 5 6" fill="none" stroke="#527088" stroke-width="2"/>
+        <path d="M124 112V99h53V53m-5 6 5-6 5 6" fill="none" stroke="#527088" stroke-width="1.6" stroke-dasharray="3 3"/>
+        <g font-size="13"><text x="23" y="87">Photosynthesis</text><text x="179" y="124">Feeding</text><text x="304" y="65">Respiration</text><text x="27" y="198">Death</text><text x="326" y="196">Waste or death</text><text x="238" y="178">Decomposer</text><text x="238" y="195">respiration</text></g>`,
+        'The dotted arrow represents producer respiration. That process returns carbon dioxide even while photosynthesis is taking place.'),
+    ],
+    'biology-water-cycle-and-nutrient-movement': [
+      figure('Follow water from the surface to the air and back to land.',
+        'Water rises as vapour by evaporation and transpiration. Condensation forms droplets in clouds. Rain falls to land. Water can run over the surface or infiltrate and percolate into the ground.',
+        285, `
+        <rect x="119" y="10" width="222" height="37" rx="8" fill="#e2eef7" stroke="#8babc1"/>
+        <rect x="135" y="111" width="190" height="35" rx="8" fill="#edf4e2" stroke="#9bab83"/>
+        <g fill="#f4e7d5" stroke="#b89771"><rect x="18" y="192" width="192" height="36" rx="8"/><rect x="249" y="192" width="193" height="36" rx="8"/></g>
+        <path d="M49 190V28h68m-6-5 6 5-6 5 M230 48v61m-5-7 5 7 5-7 M230 147v19H112v24m-5-6 5 6 5-6 M230 166h117v24m-5-6 5 6 5-6 M347 228v27m-5-6 5 6 5-6" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="230" y="33">Condensation in clouds</text><text x="230" y="134">Rain reaches land</text><text x="114" y="215">Runoff to streams</text><text x="346" y="215">Infiltration into soil</text><text x="348" y="273">Percolation deeper down</text></g>
+        <g font-size="13"><text x="58" y="62">Evaporation and</text><text x="58" y="80">transpiration</text><text x="243" y="82">Precipitation</text></g>`,
+        'The arrows show some common routes. Rain can also fall directly into rivers, lakes and the sea.'),
+    ],
+    'biology-nitrogen-cycle': [
+      figure('Follow the changes from organic nitrogen in waste to nitrate in soil.',
+        'Organic nitrogen in waste and dead material becomes ammonium during ammonification. Nitrification usually needs oxygen and converts ammonium into nitrite and then nitrate. From nitrate, nitrogen can enter plants or return to the air as gas.',
+        296, `
+        <g fill="#edf4e2" stroke="#9bab83"><rect x="105" y="11" width="250" height="34" rx="7"/><rect x="105" y="72" width="250" height="34" rx="7"/><rect x="105" y="133" width="250" height="34" rx="7"/><rect x="105" y="194" width="250" height="34" rx="7"/></g>
+        <g fill="#e2eef7" stroke="#8babc1"><rect x="20" y="257" width="190" height="30" rx="7"/><rect x="250" y="257" width="190" height="30" rx="7"/></g>
+        <path d="M230 45v25m-5-7 5 7 5-7 M230 106v25m-5-7 5 7 5-7 M230 167v25m-5-7 5 7 5-7 M230 228v14H115v13m-4-6 4 6 4-6 M230 242h115v13m-4-6 4 6 4-6" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="230" y="33">Organic nitrogen</text><text x="230" y="94">Ammonium</text><text x="230" y="155">Nitrite</text><text x="230" y="216">Nitrate</text><text x="115" y="277">Uptake by roots</text><text x="345" y="277">Gas to the atmosphere</text></g>
+        <g font-size="13"><text x="243" y="64">Ammonification</text><text x="243" y="125">Nitrification</text><text x="243" y="186">Nitrification</text><text x="343" y="239">Denitrification</text></g>`,
+        'Fixation, a separate route, brings nitrogen gas into usable compounds. This diagram starts with nitrogen already in organic matter.'),
+    ],
+    'biology-aquatic-habitats-and-adaptations': [
+      figure('Compare time under water at two points on an intertidal shore.',
+        'A sloping shore has two points between the normal high and low tide marks. Point A lies nearer the high mark. Point B lies nearer the low mark and remains covered for longer.',
+        220, `
+        <path d="M14 64h104l233 124h95v13H14Z" fill="#efdfc7" stroke="#b89771" stroke-width="2"/>
+        <path d="M174 94h269m-117 80h117" stroke="#527088" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+        <path d="M328 174h118v14h-95Z" fill="#cce6f3"/>
+        <circle cx="196" cy="105" r="6" fill="#397389"/><circle cx="297" cy="159" r="6" fill="#397389"/>
+        <path d="M192 110l-34 22H96 M297 164l-12 28h-53" stroke="#527088" stroke-width="1.5" fill="none"/>
+        <g font-size="15"><text x="291" y="86">High tide level</text><text x="356" y="167">Low tide level</text><text x="96" y="151">A · upper shore</text><text x="153" y="212">B · lower shore</text></g>`,
+        'A is exposed for longer between tides. B is covered sooner by the incoming tide and uncovered later as it goes out.'),
+      figure('Compare upward-growing roots with prop roots in mangroves.',
+        'The left mangrove has short upright roots that grow above the mud. The right mangrove has long prop roots that grow down from the stem into soft mud.',
+        241, `
+        <path d="M9 168h442v57H9Z" fill="#efdfc7"/><path d="M9 168h442" stroke="#91663d" stroke-width="2" stroke-dasharray="5 3"/>
+        <path d="M104 166v-91 M344 166v-91" stroke="#91663d" stroke-width="9"/>
+        <g fill="#b7d59d" stroke="#5b8658" stroke-width="2"><path d="M55 82q-7-17 18-25q1-21 31-18q32-3 38 20q27 2 21 23Z"/><path d="M295 82q-7-17 18-25q1-21 31-18q32-3 38 20q27 2 21 23Z"/></g>
+        <path d="M45 192q60 16 119-2 M52 191v-39 M76 197v-46 M126 197v-48 M151 194v-36 M343 105Q313 116 286 188 M344 119Q370 129 399 188 M343 130Q326 156 317 197 M344 139Q362 159 369 197" stroke="#91663d" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <g font-size="15" font-weight="700"><text x="26" y="24">Upward-growing roots</text><text x="282" y="24">Prop roots</text></g>
+        <g font-size="14"><text x="24" y="218">Pneumatophores reach air.</text><text x="262" y="218">Prop roots support the tree.</text><text x="193" y="159">Mud level</text></g>`,
+        'Many mangroves cope with soft, waterlogged mud. The forms drawn here show two common root adaptations.'),
+    ],
     'biology-homeostasis-temperature-salt-and-water': [
       figure('Compare the body’s responses when core temperature rises and when it falls.',
         'If core temperature rises, the hypothalamus coordinates sweating and more blood flow to the skin. If it falls, the hypothalamus coordinates shivering and less blood flow to the skin.',
