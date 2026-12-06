@@ -9541,6 +9541,388 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Draw X and Y and write the allele on the chromosome that carries it. Circle phrases such as among sons or among all children before choosing the denominator.`
+  },
+  {
+    id: 'biology-crop-selection-and-crossbreeding',
+    title: 'Crop Improvement: Selection, Crossbreeding and Field Trials',
+    body: `1. DECIDE WHICH CHARACTERISTIC TO IMPROVE
+Crop improvement means developing crop varieties with useful characteristics. A variety is a group within a crop species with recognisable characteristics that can be maintained across generations by the appropriate method. For example, two maize varieties may differ in how soon they mature. Early maturity may help where the rainy season ends quickly. Other goals include yield, grain quality and resistance to disease. Yield is the usable crop harvested per plant or per unit area, depending on how it is measured.
+
+Selective breeding means choosing which plants will parent the next generation because they have useful inherited differences. Compare plants grown under similar conditions. A seedling may grow better because it received more water, even if it carries the same alleles as its neighbours.
+
+Example (i)
+What characteristic should a breeder prioritise if the rains usually stop before the local crop ripens?
+Solution
+Choose early maturity. Plants that ripen sooner have a better chance of finishing their development before the rains stop.
+
+Example (ii)
+A plant from a heavily fertilised plot yields twice as much as one from an unfertilised plot. What should be checked before using it as a breeding parent?
+Solution
+Grow comparable plants from both groups under similar soil, water and fertiliser conditions, with repeated plots. Higher yield only under heavier fertiliser does not establish an inherited difference.
+
+2. COMBINE USEFUL CHARACTERISTICS BY CROSSBREEDING
+Crossbreeding brings together parents from different varieties, breeds or breeding lines. Plant breeders may cross an early-maturing variety with a disease-resistant variety and look for offspring that show both traits. Carrying an allele from each parent does not guarantee that the first generation will show both desired phenotypes. Some combinations become visible only when alleles separate and recombine in later generations.
+
+Follow the cross from the chosen parents to repeated tests of their offspring.
+
+Example (iii)
+Variety A matures early but is susceptible to leaf disease. Variety B matures late but resists it. What should the breeder look for among the descendants of A × B?
+Solution
+Look for plants that mature early and resist the disease. Measure the two traits separately. Keep promising plants and retest their descendants under comparable conditions.
+
+Example (iv)
+In a simplified model, rr gives disease resistance and T_ gives early maturity. The parents are TTRR and ttrr. Assuming independent assortment, what fraction of F₂ from selfing F₁ is expected to be early and resistant?
+Solution
+The first cross gives TtRr. In the F₂, Tt × Tt gives early maturity in 3/4, and Rr × Rr gives resistance in 1/4. Multiply to get 3/16. The resistance allele was present in F₁ but the resistant phenotype required rr.
+
+3. COMPARE THE FIRST HYBRID GENERATION AND ITS OFFSPRING
+An F₁ hybrid is the first generation from the cross being studied. If the parents are true-breeding lines, their F₁ offspring inherit predictable allele combinations and tend to be uniform for the genes being tracked. Hybrid vigour, or heterosis, means that the hybrid performs better than a specified parental comparison for a measured trait. Always check whether the question compares the hybrid with the parent average or with the better parent.
+
+F₂ plants from selfing an F₁ hybrid can differ from one another because the alleles separate into different gametes. Some F₂ plants may still perform well. A whole planting of F₂ seed is generally less predictable for segregating traits than freshly produced F₁ seed.
+
+Example (v)
+Two parent lines yield 3 and 5 tonnes per hectare. Their F₁ yields 6 under the same trial conditions. How much higher is this than the better parent?
+Solution
+The better parent yields 5 tonnes per hectare. The increase is 6 − 5 = 1 tonne per hectare, which is 1/5 × 100 = 20%.
+
+Example (vi)
+A farmer saves seed from F₁ plants that are all Tt and mature early. If the plants self-fertilise, why can some of the next crop mature late?
+Solution
+The F₁ plants pass either T or t into their gametes. Combining two t gametes produces tt. Under the simple dominance model, Tt × Tt gives 1/4 late plants.
+
+4. USE REPEATED TRIALS TO DECIDE WHICH VARIETY FITS
+A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Repeating each variety across several plots helps show whether a result is consistent. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
+
+Yield is only one breeding aim. A farmer may prefer dependable yield in dry years, lower grain losses after harvest or faster maturity. A breeding decision needs measurements that match the farmer’s goal.
+
+Example (vii)
+A variety yields 4, 5 and 6 tonnes per hectare in three comparable plots. What is the mean yield?
+Solution
+Add the yields to get 15. Divide by three plots to obtain 5 tonnes per hectare.
+
+Example (viii)
+Variety A yields 7 tonnes per hectare at a wet site and 2 at a dry site. B yields 5 and 4 at the same sites. Which suits a dry site better based on these data?
+Solution
+Choose B for the dry site because it yields 4 there compared with A’s 2. The average across the two sites is 4.5 for both. The dry-site result answers the stated question.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Seed line A yields 5 tonnes per hectare and loses 10% of grain during storage. B yields 5.5 but loses 25%. Which leaves more usable grain per hectare under these conditions?
+Solution
+A retains 5 × 0.90 = 4.5 tonnes. B retains 5.5 × 0.75 = 4.125 tonnes. A leaves 0.375 tonnes more usable grain per hectare despite its lower field yield.
+
+Example (x)
+Among 160 F₂ plants, a model predicts that 3/16 will show both target traits. In the field 26 show both. How does that compare with expectation, and what would you test next?
+Solution
+The expected count is 160 × 3/16 = 30. The observed count is four fewer. Repeat the comparison and check how consistently the selected plants and their descendants show both traits. The difference alone cannot tell you its cause.
+
+DEFINITION OF TERMS
+Crop improvement — Developing crop varieties with useful characteristics.
+Variety — A recognisable group within a crop species that can be maintained by an appropriate breeding or propagation method.
+Selective breeding — Choosing parents for useful inherited characteristics.
+Crossbreeding — Mating or crossing individuals from different breeding lines, varieties or breeds.
+Hybrid vigour — Better hybrid performance for a stated trait compared with the parent average or the better parent as specified.
+True-breeding line — A line whose members reliably produce the stated characteristic when bred within the line under comparable conditions.
+Yield — The amount of usable crop obtained per plant or unit area.
+Field trial — A comparison of crop performance in field plots.
+
+QUICK UNDERSTANDING CHECK
+1. What characteristic helps when the rains stop before harvest? Answer: Early maturity.
+2. Why compare plants under similar growing conditions? Answer: To reduce environmental effects that can hide or imitate inherited differences.
+3. What does the F₁ generation mean? Answer: The first offspring generation of the cross.
+4. Why can F₂ plants from F₁ hybrids differ? Answer: Alleles separate into gametes and combine in different ways at fertilisation.
+5. Is the variety with the highest wet-site yield always best at a dry site? Answer: No. Compare the results from the dry site.
+
+PRACTICE CONNECTION
+Identify the breeding goal before comparing results. Underline whether the question asks for field yield, retained yield, mean yield or performance in a particular environment.`
+  },
+  {
+    id: 'biology-inbreeding-outbreeding-and-livestock',
+    title: 'Livestock Improvement: Inbreeding, Outbreeding and Crossbreeding',
+    body: `1. WHAT SELECTION CAN CHANGE IN A HERD OR FLOCK
+A breed is a group of domesticated animals with recognisable characteristics. Livestock breeding uses planned matings to improve inherited traits such as growth, milk yield or adaptation to local conditions. Selection begins by measuring a trait fairly. Age, diet and health can affect a measurement, so breeders compare animals under similar conditions and may also compare their relatives or offspring.
+
+A breeding goal may have several parts. A cow can produce more milk but require more feed. A flock can grow quickly but perform poorly in heat. The choice of parents should match the conditions in which the offspring are expected to live.
+
+Example (i)
+Two same-age goats weigh 18 kg and 22 kg, but the heavier goat received more feed. Why is this a weak test of inherited growth?
+Solution
+Feed can change weight gain. Compare growth over the same period under comparable feeding and care before using the weight difference to rank breeding animals.
+
+Example (ii)
+A hen line lays 200 eggs per year in cool conditions but 120 in heat. Another line lays 175 in cool conditions and 155 in heat. Which fits a hot location if egg output there is the main goal?
+Solution
+The second line. In heat it lays 155 compared with 120. The cool-condition ranking answers a different question.
+
+2. INBREEDING AND THE CHANCE OF MATCHING ALLELES
+Inbreeding means mating individuals more closely related than the usual members of a breeding population. Relatives are more likely to carry copies of alleles from a common ancestor, so inbreeding generally increases homozygosity. Matching alleles can help a useful trait breed true. Increasing homozygosity also makes it more likely that harmful recessive alleles will occur in pairs. Inbreeding depression is an average reduction in traits such as survival, fertility or growth associated with inbreeding.
+
+Compare how related and less related parents may share alleles.
+
+Example (iii)
+What happens to homozygosity over generations of close inbreeding?
+Solution
+It usually increases. The offspring have a greater chance of receiving matching copies of an allele from both sides of their family.
+
+Example (iv)
+Two related but unaffected animals each carry a recessive allele b that causes a defect in bb. Why can they produce an affected offspring, and what is the expected chance?
+Solution
+Both are Bb and can pass b. In Bb × Bb, the chance of receiving b twice is (1/2)(1/2) = 1/4 for each offspring. Relatedness raises the chance of the parents sharing a recessive allele before their genotypes are known. The 1/4 follows from the known genotypes.
+
+3. OUTBREEDING, OUTCROSSING AND CROSSBREEDING
+Outbreeding means mating individuals less closely related than the usual members of the population being considered. This may include mating unrelated animals within a breed, often called outcrossing, or mating individuals from different breeds, called crossbreeding. Crossbreeding can combine useful traits from different breeds. It can also produce hybrid vigour for some traits, such as survival or fertility. Results depend on the parents, the trait and the environment.
+
+Outbreeding can make harmful recessive pairs less frequent if the parents are unlikely to share those alleles. It can also make offspring less uniform for some traits or break up a useful combination of alleles in later generations. A cross should be judged by the performance and health of the animals in the target environment.
+
+Example (v)
+Choose the term for mating two unrelated goats from the same breed and then for mating a goat from breed A with one from breed B.
+Solution
+The first is an outcross within the breed. The second is crossbreeding. Both can be forms of outbreeding, depending on how related the parents are.
+
+Example (vi)
+An Aa animal is mated with an unrelated AA animal. What happens to the harmful recessive phenotype aa and to the allele a?
+Solution
+No offspring are aa in this simple cross, because the AA parent always supplies A. Half are expected to be Aa and still carry a. A lower frequency of the recessive phenotype can occur while the allele remains in the population.
+
+4. READ PERFORMANCE DATA AND RECOGNISE TRADE-OFFS
+When comparing survival in groups of different sizes, use percentages. When comparing milk or weight, use the same units and period. Also check the baseline. A cross can beat the average of its parents without beating the better parent for every trait. Write down the trait that determines the decision.
+
+Breeding records show relationships and previous results. They help breeders avoid repeated close matings, keep useful combinations in more than one family and compare long-term outcomes. A good result in one trait does not erase poor health or fertility in another.
+
+Example (vii)
+Herd A has 18 survivors out of 20 young animals. Herd B has 42 out of 50. Which has the higher survival percentage?
+Solution
+Herd A has 18/20 × 100 = 90%. Herd B has 42/50 × 100 = 84%. Herd A has the higher percentage even though herd B has more surviving animals.
+
+Example (viii)
+A cross averages 24 kg at weaning and 90% survival. Breed A averages 26 kg and 75% survival. Breed B averages 20 kg and 91% survival. Does the cross beat the better parent for both measured traits?
+Solution
+No. Breed A has the greater weight, 26 kg. Breed B has the higher survival, 91%. The cross is higher than the parental average for both measures, since the averages are 23 kg and 83%.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A breeder wants to preserve a useful trait while reducing repeated close matings. The trait already appears in three unrelated families. What breeding decision follows from those records?
+Solution
+Choose parents that show the trait from different families, then record and evaluate offspring. Using several families keeps more breeding choices available. Check whether the trait persists alongside good survival and fertility.
+
+Example (x)
+An inbred group has 15 survivors out of 25 births. A crossbred group has 21 out of 30. Calculate the difference in survival and name one extra comparison needed before crediting breeding alone.
+Solution
+Survival is 60% in the inbred group and 70% in the crossbred group, a difference of 10 percentage points. Compare repeated groups with similar feeding, ages, care and conditions. Environmental differences could affect either percentage.
+
+DEFINITION OF TERMS
+Breed — A group of domesticated animals with recognisable characteristics.
+Livestock — Farm animals kept for products, work or other uses.
+Inbreeding — Mating between individuals more closely related than usual in the population.
+Outbreeding — Mating between individuals less closely related than usual in the population.
+Outcrossing — Here, mating unrelated animals within the same breed.
+Inbreeding depression — A reduction in average performance such as survival or fertility associated with inbreeding.
+Breeding record — A record of parentage, matings and offspring performance.
+Percentage point — The unit of difference between two percentages.
+
+QUICK UNDERSTANDING CHECK
+1. Does repeated close inbreeding generally increase or decrease homozygosity? Answer: It increases homozygosity.
+2. What pairing exposes an ordinary recessive defect controlled by allele b? Answer: bb.
+3. What is crossbreeding in livestock? Answer: Mating animals from different breeds.
+4. What is the survival percentage for 24 survivors out of 30 births? Answer: 80%.
+5. Can an unaffected Aa animal pass allele a to offspring? Answer: Yes.
+
+PRACTICE CONNECTION
+When comparing inbreeding and outbreeding, describe how related the parents are, what happens to matching allele pairs, and one possible benefit and cost.`
+  },
+  {
+    id: 'biology-blood-group-and-sickle-cell-inheritance',
+    title: 'Heredity in Medicine: ABO, RhD and Sickle-Cell Inheritance',
+    body: `1. ABO BLOOD GROUPS AND MULTIPLE ALLELES
+The ABO gene is commonly taught using three alleles, Iᴬ, Iᴮ and i. A person inherits two alleles, one from each parent. Iᴬ and Iᴮ are codominant, so an IᴬIᴮ individual expresses both A and B antigens on red blood cells. An antigen here is a surface marker that the immune system can recognise. Each of Iᴬ and Iᴮ is dominant over i. An ii individual has group O and lacks the A and B antigens.
+
+Read the possible genotype or genotypes for each ABO blood group.
+
+Write possible genotypes before predicting a cross. Group A can be IᴬIᴬ or Iᴬi. Group B can be IᴮIᴮ or Iᴮi. In the usual school model the AB and O phenotypes each have one genotype, IᴬIᴮ and ii respectively.
+
+Example (i)
+A parent with group AB and a parent with group O have a child. Which blood groups are possible in the usual model?
+Solution
+The AB parent supplies Iᴬ or Iᴮ. The O parent supplies i. The outcomes are Iᴬi or Iᴮi, so group A or group B is possible.
+
+Example (ii)
+Two parents have phenotypes A and B. An offspring is group O. What are the parents’ likely genotypes under the school model, and what is the chance of group AB next time?
+Solution
+Group O is ii, which requires an i from each parent. The parents must be Iᴬi and Iᴮi. One of the four equally likely outcomes is IᴬIᴮ, so group AB has chance 1/4 in the next pregnancy.
+
+2. RHESUS FACTOR AND WHY RHD STATUS IS CHECKED
+RhD describes a different red-cell antigen from A and B. RhD positive means the D antigen is present and RhD negative means it is absent. For a simple inheritance exercise use D_ for positive and dd for negative. This notation is a classroom model. Actual blood grouping is determined by laboratory testing.
+
+An RhD-negative pregnant person can sometimes become sensitised after exposure to RhD-positive red cells. Sensitisation means the immune system has responded and can make antibodies. Anti-D antibodies can cross the placenta and damage the red cells of an RhD-positive fetus. Health professionals use blood-group and antibody testing to assess this situation. The RhD label by itself cannot show whether sensitisation has occurred.
+
+Example (iii)
+In the classroom model, what fraction of children of Dd × dd are expected to be RhD negative?
+Solution
+The Dd parent supplies D or d in equal proportions. The dd parent always supplies d. Half are expected to be dd and RhD negative.
+
+Example (iv)
+An RhD-negative woman has an RhD-positive fetus. What additional fact is needed before saying her immune system has already formed anti-D?
+Solution
+Evidence that she has been sensitised and has made anti-D antibodies, such as findings from clinical antibody testing. The two blood-group labels do not by themselves show an antibody response.
+
+3. SICKLE-CELL TRAIT, DISEASE AND THE AS × AS CROSS
+Haemoglobin is the protein in red blood cells that carries oxygen. In the classroom A/S model, A represents the common haemoglobin A allele and S represents the haemoglobin S allele. AS is sickle-cell trait. Most people with the trait do not have the usual symptoms of sickle-cell disease, and they can pass S on. SS is a form of sickle-cell disease known as sickle-cell anaemia. Some other allele combinations can also cause sickle-cell disease. Under certain conditions, haemoglobin S can contribute to red blood cells becoming rigid and curved. This can affect blood flow.
+
+Follow the A and S alleles from two parents who have sickle-cell trait.
+
+Example (v)
+What are the three genotypes and their expected proportions in AS × AS?
+Solution
+Each parent supplies A or S with equal chance. The four cells are AA, AS, AS and SS. The expected proportions are 1/4 AA, 1/2 AS and 1/4 SS.
+
+Example (vi)
+If two AS parents already have one child with SS, what is the chance of SS for their next child under the same model?
+Solution
+1/4. The next child receives a new combination of parental alleles. The first outcome does not alter which alleles the parents can pass on.
+
+4. READ INHERITANCE INFORMATION RESPONSIBLY
+Genetic counselling helps people understand test results, chances of inherited conditions and available choices. A Punnett square estimates chances given stated parental genotypes. It cannot identify a person’s actual genotype from appearance or predict who in a family gets a particular combination. Laboratory tests can identify blood group or haemoglobin results. A health professional can explain which test and interpretation fit the situation.
+
+ABO group, RhD status and haemoglobin genotype describe different biological features. For example, A positive is a red-cell blood-group description. AS describes a haemoglobin genotype. A student can use both results in one question when each gene is modelled separately and the question explicitly states independence.
+
+Example (vii)
+A report lists B positive and AS. What do the two entries mean?
+Solution
+B positive means group B in the ABO system and RhD positive. AS describes one A and one S haemoglobin allele in the classroom model. These labels describe separate features.
+
+Example (viii)
+In a classroom model, the chance of group O is 1/4 and the chance of AS is 1/2. If the outcomes are independent, what is the chance of both in one child?
+Solution
+Multiply 1/4 by 1/2 because both are required and the outcomes are independent. The result is 1/8.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two AS parents have a child known to be either AA or AS. Under the classroom model, what is the chance that this child is AS, given that information?
+Solution
+Restrict attention to AA, AS and AS in the Punnett square. Two of these three equally likely cells are AS, so the conditional chance is 2/3.
+
+Example (x)
+A parent with group A and AS and a parent with group O and AA have a child with group O and AS. Under the ordinary ABO model, what does this reveal about the group A parent? What chance does the same combination have next time if these genes assort independently?
+Solution
+The O child is ii, so the A parent supplied i and must be Iᴬi. Iᴬi × ii gives group O with chance 1/2. AS × AA gives AS with chance 1/2. With independent assortment, both together have chance 1/4.
+
+DEFINITION OF TERMS
+Multiple alleles — Three or more versions of a gene occurring in a population.
+Codominance — Expression of both alleles in a heterozygote, as in ABO group AB.
+RhD antigen — A marker that may be present on the surface of red blood cells.
+Sensitisation — An immune response to an antigen after exposure, which can lead to antibody formation.
+Haemoglobin — A red-cell protein that carries oxygen.
+Sickle-cell trait — In the A/S model, the state of having one A and one S haemoglobin allele.
+Sickle-cell anaemia — The form of sickle-cell disease normally associated with two S alleles.
+Genetic counselling — Professional support to help people understand inherited conditions, test results and choices.
+
+QUICK UNDERSTANDING CHECK
+1. What is the genotype of ABO group O in the usual school model? Answer: ii.
+2. Which ABO phenotype expresses both A and B antigens? Answer: Group AB.
+3. What does RhD positive mean? Answer: The D antigen is present on red cells.
+4. What is the expected chance of SS in AS × AS? Answer: 1/4.
+5. Does AS describe an ABO blood group or a haemoglobin genotype? Answer: A haemoglobin genotype.
+
+PRACTICE CONNECTION
+Write the ABO, RhD or haemoglobin symbols in separate rows. Solve one cross at a time and combine probabilities only when the question supplies the needed assumption.`
+  },
+  {
+    id: 'biology-biotechnology-insulin-and-biosafety',
+    title: 'Biotechnology: Recombinant Products, GM Organisms and Gene Therapy',
+    body: `1. FROM AN INHERITED INSTRUCTION TO A USEFUL PROTEIN
+Biotechnology is the use of organisms, cells or biological molecules to make products or solve problems. Making food with yeast is one example. Modern biotechnology can also use recombinant DNA, meaning DNA made by joining pieces that did not originally occur together in that arrangement. The information in a gene can guide a cell in making a protein. Recombinant insulin is an example of a medicine made using cells that carry the instructions for a useful protein.
+
+Insulin is a hormone that helps regulate blood glucose. In biotechnology, living production cells can make human insulin. The medicine is the purified product, which is checked for quality. Recombinant methods can also supply some forms of interferon, a protein involved in cell signalling, and some enzymes used in medicine or industry.
+
+Example (i)
+Why does a cell making a protein need the information in a gene?
+Solution
+The information helps direct the order of amino acids in the protein. The cell reads the instructions through its usual gene-expression processes.
+
+Example (ii)
+In the case of recombinant insulin, what produces the protein and what is supplied as medicine?
+Solution
+Living production cells make the protein. Purified, quality-tested insulin is supplied as the medicine.
+
+2. GM ORGANISMS AND THREE QUESTIONS ABOUT A TRAIT
+A genetically modified organism, or GMO, is an organism whose genetic material has been changed using modern genetic engineering. Selective breeding chooses parents, and their offspring inherit combinations of the parents’ alleles. Modern genetic engineering changes genetic material more directly. Some GM crops are developed for a particular trait, such as resistance to a specific insect pest. A trait that helps against one pest may offer little protection against a different pest.
+
+When evaluating a claimed benefit, ask what trait was changed, how it was measured and under what conditions it helped. Food and environmental considerations depend on the specific organism, trait and intended use.
+
+Example (iii)
+A crop developed to resist one kind of insect is still damaged by a different insect. Does this result contradict the original claim?
+Solution
+Only if the original claim included that second pest. Resistance can be specific, so check which species or group of pests was tested.
+
+Example (iv)
+In comparable plots, a crop with a resistance trait loses 5% to the target insect and a comparison crop loses 20%. In plots without that insect, yields are equal. What conclusion is supported?
+Solution
+In this trial the benefit appears when the target insect is present. In those plots, losses fell by 15 percentage points. The results give no evidence of a yield advantage in the plots without that insect.
+
+3. GENE THERAPY AND RECOMBINANT MEDICINES
+Gene therapy uses genetic material or changes to gene activity in a patient’s cells to address a disease. For example, an approach may aim to help a patient’s cells make a functional protein. A recombinant medicine such as human insulin supplies a protein made outside the patient. This difference matters when an exam asks what is changed and where the effect occurs. Most clinical gene therapies aim to affect particular body cells. Effects, benefits and risks depend on the therapy and the condition.
+
+Compare making a protein medicine with treating cells using a genetic approach.
+
+Example (v)
+A patient receives purified insulin. Another treatment aims to restore the ability of a patient’s body cells to make a functional protein by acting on genetic instructions. Which illustrates gene therapy?
+Solution
+The second treatment. It acts on genetic information or its activity in the patient’s cells. The insulin example supplies an already made protein.
+
+Example (vi)
+A gene therapy successfully changes gene activity in a patient’s liver cells. Does that alone mean that the change will pass to the patient’s children?
+Solution
+No. Liver cells are body cells. Inheritance usually passes through egg and sperm, so a change confined to the liver is not ordinarily inherited.
+
+4. BIOSAFETY AND HOW TO ASSESS EVIDENCE
+Biosafety means practices and safeguards aimed at protecting people and the environment from harm connected to biological research and its applications. Risk assessment considers what harm is possible, how likely exposure is, how serious the effect could be and whether suitable safeguards are available. For a food crop, relevant questions include changes in food composition and possible allergic reactions. For environmental use, questions can include effects on other organisms and whether a trait could move to related plants by pollination. Which questions matter depends on the particular use.
+
+Evidence can include comparisons with an appropriate crop or treatment, results from more than one setting and follow-up after introduction. Potential benefits, such as reduced crop loss, should be evaluated along with possible costs and risks. A useful answer names measurable outcomes and links them to the claim.
+
+Example (vii)
+A crop is proposed for a region where it has closely related wild plants. What environmental question can researchers ask?
+Solution
+Could pollen carry the trait to those relatives, and if it did, would that change their survival or interactions? The presence of relatives makes the question relevant and further evidence is needed about the actual outcome.
+
+Example (viii)
+A study finds similar harvest yields for two varieties. Can it use that finding alone to conclude their foods have the same allergen profile?
+Solution
+No. Yield measures the amount harvested. Allergen assessment asks which substances are present and whether they can trigger allergic responses. Those questions require different evidence.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A report says that a modified crop reduces pest damage by 40% and gives no information on nearby beneficial insects. What is supported, and what should be compared next?
+Solution
+The report supports a claim about the target pest under the conditions tested if the comparison was fair. It provides no measurement of beneficial insects. Compare their numbers or activity in similar plots with and without the crop trait over a suitable period.
+
+Example (x)
+One article describes insulin made by production cells. A second describes changing gene activity in the patient’s target cells. A third describes selecting seed from naturally varied plants. Classify the three examples.
+Solution
+The first is a recombinant protein medicine in this example. The second is gene therapy. The third is selective breeding. Identify where the change occurs and whether the product is a purified protein, a treatment acting in cells or offspring from selected parents.
+
+DEFINITION OF TERMS
+Biotechnology — Using organisms, cells or biological molecules to make products or solve problems.
+Recombinant DNA — DNA formed by bringing together pieces in a combination that did not originally occur in that arrangement.
+Genetic engineering — Deliberately changing genetic material using biotechnology methods.
+GMO — An organism with genetic material changed through modern genetic engineering.
+Insulin — A hormone that helps regulate the amount of glucose in the blood.
+Gene therapy — A medical approach that uses genetic material or changes gene activity in patient cells to treat disease.
+Biosafety — Safeguards that help protect people and the environment in biological research and its applications.
+Risk assessment — Examining possible harm, likelihood, exposure and possible consequences.
+
+QUICK UNDERSTANDING CHECK
+1. What hormone helps regulate blood glucose and can be manufactured using recombinant methods? Answer: Insulin.
+2. What does GMO stand for? Answer: Genetically modified organism.
+3. In gene therapy, where does the intended change take place? Answer: In the patient’s target cells.
+4. What can carry certain traits from a crop to related plants? Answer: Pollen, if compatible plants cross-pollinate.
+5. Why assess a GMO according to its specific trait and use? Answer: The benefits, possible risks and exposure depend on the organism, trait and intended use.
+
+PRACTICE CONNECTION
+Identify whether the example changes a breeding population, makes a useful protein or treats patient cells. For a biosafety question, state the possible effect, who or what might be exposed, and what evidence would address the question.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -9561,6 +9943,61 @@ Draw X and Y and write the allele on the chromosome that carries it. Circle phra
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-crop-selection-and-crossbreeding': [
+      figure('Follow the cross from the chosen parents to repeated tests of their offspring.',
+        'An early-maturing line and a disease-resistant line are crossed. Their offspring are scored for both traits. Selected descendants are then compared in repeated trials.',
+        229, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="19" y="12" width="198" height="39" rx="8"/><rect x="243" y="12" width="198" height="39" rx="8"/><rect x="73" y="86" width="314" height="38" rx="8"/><rect x="73" y="140" width="314" height="32" rx="8"/><rect x="73" y="187" width="314" height="32" rx="8" fill="#e2efdc"/></g>
+        <g fill="none" stroke="#527088" stroke-width="2"><path d="M118 51v16h224V51M230 67v17m-4-5 4 5 4-5M230 124v14m-4-5 4 5 4-5M230 172v13m-4-5 4 5 4-5"/></g>
+        <g text-anchor="middle" font-size="16"><text x="118" y="37">Early-maturing parent</text><text x="342" y="37">Disease-resistant parent</text><text x="230" y="110">Cross and raise offspring</text><text x="230" y="161">Score both traits and select plants</text><text x="230" y="208">Test descendants in repeated trials</text></g>`,
+        'The first cross can bring useful alleles into one family. Measuring descendants shows which offspring express both desired traits.'),
+    ],
+    'biology-inbreeding-outbreeding-and-livestock': [
+      figure('Compare how related and less related parents may share alleles.',
+        'In the first example two Bb parents can have a bb offspring. In the second example a Bb parent and a BB parent can have BB or Bb offspring.',
+        190, `
+        <g stroke="#90adba"><rect x="15" y="12" width="206" height="163" rx="9" fill="#edf3f7"/><rect x="239" y="12" width="206" height="163" rx="9" fill="#edf3f7"/><rect x="35" y="128" width="166" height="28" rx="6" fill="#f9edcd"/><rect x="259" y="128" width="166" height="28" rx="6" fill="#e2efdc"/></g>
+        <g text-anchor="middle" font-size="16"><text x="118" y="37" font-weight="700">Both parents carry b</text><text x="342" y="37" font-weight="700">One parent carries b</text><text x="118" y="68">Bb × Bb</text><text x="342" y="68">Bb × BB</text><text x="118" y="109">BB, Bb, Bb, bb</text><text x="342" y="109">BB, Bb, BB, Bb</text><text x="118" y="147">bb can occur</text><text x="342" y="147">bb cannot occur</text></g>
+        <path d="M118 76v13m-4-5 4 5 4-5M342 76v13m-4-5 4 5 4-5" fill="none" stroke="#527088" stroke-width="2"/>`,
+        'The outcome depends on the alleles carried by both parents. Relatives are more likely to share an allele inherited from a common ancestor.'),
+    ],
+    'biology-blood-group-and-sickle-cell-inheritance': [
+      figure('Read the possible genotype or genotypes for each ABO blood group.',
+        'Group A can have IᴬIᴬ or Iᴬi. Group B can have IᴮIᴮ or Iᴮi. Group AB has IᴬIᴮ and group O has ii in the usual school model.',
+        219, `
+        <rect x="26" y="12" width="408" height="190" rx="8" fill="#edf3f7" stroke="#8babc1"/>
+        <path d="M26 50h408m-408 38h408m-408 38h408m-408 38h408M163 12v190" fill="none" stroke="#9cb2be"/>
+        <g text-anchor="middle"><g font-weight="700"><text x="94" y="37">Blood group</text><text x="298" y="37">Possible genotypes</text></g>
+        <text x="94" y="75">A</text><text x="298" y="75">IᴬIᴬ or Iᴬi</text>
+        <text x="94" y="113">B</text><text x="298" y="113">IᴮIᴮ or Iᴮi</text>
+        <text x="94" y="151">AB</text><text x="298" y="151">IᴬIᴮ</text>
+        <text x="94" y="189">O</text><text x="298" y="189">ii</text></g>`,
+        'A and B each have two possible genotypes in the usual model. Group AB expresses both A and B antigens.'),
+      figure('Follow the A and S alleles from two parents who have sickle-cell trait.',
+        'Punnett square for AS crossed with AS. Each parent contributes A or S. Four cells show AA, AS, AS and SS.',
+        149, `
+        <g text-anchor="middle" font-size="18">
+        <text x="230" y="30">A</text>
+        <text x="345" y="30">S</text>
+        <text x="115" y="73">A</text>
+        <rect x="172.5" y="44" width="115" height="46" rx="3" fill="#dfeef8" stroke="#829eae"/><text x="230" y="73">AA</text>
+        <rect x="287.5" y="44" width="115" height="46" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="345" y="73">AS</text>
+        <text x="115" y="119">S</text>
+        <rect x="172.5" y="90" width="115" height="46" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="230" y="119">AS</text>
+        <rect x="287.5" y="90" width="115" height="46" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="345" y="119">SS</text>
+        </g>`,
+        'One cell is AA, two are AS and one is SS. These fractions apply to each offspring in the stated A/S model.'),
+    ],
+    'biology-biotechnology-insulin-and-biosafety': [
+      figure('Compare making a protein medicine with treating cells using a genetic approach.',
+        'Protein medicine: production cells make the protein, which is purified and supplied as medicine. Gene therapy: a treatment acts on genetic information or its activity in the patient’s target cells.',
+        169, `
+        <g stroke="#90adba"><rect x="18" y="15" width="205" height="139" rx="9" fill="#edf3f7"/><rect x="237" y="15" width="205" height="139" rx="9" fill="#e2efdc"/></g>
+        <g text-anchor="middle" font-size="16"><g font-weight="700"><text x="120" y="43">Protein medicine</text><text x="339" y="43">Gene therapy</text></g>
+        <text x="120" y="79">Production cells make</text><text x="120" y="101">the protein outside</text><text x="120" y="123">the patient</text>
+        <text x="339" y="79">Treatment acts on</text><text x="339" y="101">genetic information in</text><text x="339" y="123">the target cells</text></g>`,
+        'Recombinant insulin supplies a purified protein. A gene therapy acts on genetic information or its activity in the patient’s cells.'),
+    ],
     'biology-mendel-and-monohybrid-crosses': [
       figure('Trace the two ways a Tt offspring appears in the Punnett square.',
         'Tt crossed with Tt. Both parents have gametes T and t. The top row contains TT and Tt. The bottom row contains Tt and tt.',
