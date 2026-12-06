@@ -9923,6 +9923,392 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Identify whether the example changes a breeding population, makes a useful protein or treats patient cells. For a biosafety question, state the possible effect, who or what might be exposed, and what evidence would address the question.`
+  },
+  {
+    id: 'biology-organic-evolution-lamarck-and-darwin',
+    title: 'Organic Evolution: What Changes and How Lamarck and Darwin Explained It',
+    body: `1. EVOLUTION HAPPENS ACROSS GENERATIONS
+Organic evolution is the change in inherited characteristics of populations over generations. In this term, organic refers to living organisms. A population is a group of individuals of the same species living in an area. Each individual can grow or respond to its surroundings during life. Evolution involves a change in what is inherited and how common it is in the population across generations.
+
+Over long periods, descendants can accumulate many inherited differences. Some improve survival or reproduction in a particular setting and are called adaptations. Other inherited changes can spread without making an organism better suited to its surroundings. The history of life branches when populations from a shared ancestor follow separate evolutionary paths.
+
+Follow a common ancestor into two descendant lineages.
+
+Example (i)
+A tadpole grows into an adult frog. Is this an example of organic evolution?
+Solution
+It is development within one lifetime. To show organic evolution, compare inherited characteristics of frog populations across generations.
+
+Example (ii)
+A plant population has 20 drought-tolerant plants out of 100 in one generation and 60 out of 100 in a later generation. When does this support evolution?
+Solution
+It supports evolution if the difference reflects an increase in inherited drought tolerance. First check whether descendants from each group still differ when grown under comparable conditions. The same environment can also make plants differ in growth without changing inherited characteristics.
+
+2. LAMARCK’S EXPLANATION
+Lamarck proposed that using an organ repeatedly could strengthen or enlarge it, while disuse could cause it to weaken or shrink. This is called use and disuse. He also proposed that changes acquired during life could be passed on to offspring. In the familiar giraffe illustration, repeated stretching would lengthen an individual’s neck and the added length would then be inherited by its offspring.
+
+Exercise can strengthen muscles during an individual’s life. The strength gained through a person’s training is an acquired characteristic. Lamarck’s proposal about routine inheritance of such acquired changes does not explain ordinary genetic inheritance. His historical contribution was to argue that species change over time and to propose a mechanism.
+
+Example (iii)
+In the familiar Lamarckian explanation, what would happen to a structure repeatedly used for feeding?
+Solution
+It would become more developed during the animal’s life, and the acquired change would be passed to its offspring according to the theory.
+
+Example (iv)
+An athlete builds strong leg muscles by training. What two observations would you need to distinguish acquired training effects from inherited differences in muscle development?
+Solution
+Compare muscle strength before and after training to see changes during life. Compare offspring or related groups under similar training and nutrition to see whether any difference persists as an inherited tendency. The athlete’s improvement alone establishes a training effect.
+
+3. DARWIN’S EXPLANATION
+Darwin explained adaptation by natural selection. Individuals in a population already differ. Some differences are inherited. If a heritable difference helps its bearers leave more surviving offspring in a particular environment, the difference can become more common. Alfred Russel Wallace independently developed a similar explanation.
+
+In the classroom giraffe illustration, neck length already varies, and some of the variation is inherited. If individuals with longer necks obtain more food and leave more offspring in the stated environment, longer-neck variants may increase over generations. This illustration is a model of the reasoning. It does not settle all the scientific questions about how giraffes evolved.
+
+Example (v)
+Under Darwin’s explanation, when do inherited differences in neck length enter the story?
+Solution
+They are already present in the population before the selection described in the example. The environment affects which individuals leave more offspring.
+
+Example (vi)
+One inherited form survives longer, but the other form leaves more surviving offspring. Which may increase in frequency all else being equal?
+Solution
+The form that leaves more surviving offspring. A survival advantage matters to natural selection when it contributes to reproductive success.
+
+4. COMPARE THE TWO EXPLANATIONS USING EVIDENCE
+When comparing the two accounts, ask when the variation appears, what happens to individuals, and what passes to the next generation. In the Lamarckian model, use during life changes the individual and that acquired change is passed on. In the Darwinian model, selection favours an inherited difference already present among individuals. The group changes as descendants inherit the difference at unequal rates.
+
+An experiment can compare offspring of parents with different inherited variants and different lifetime experiences. Control the conditions under which offspring grow. The outcome should be measured before offspring have the same experience that could produce the trait during life.
+
+Example (vii)
+A lizard practises climbing and improves its grip during life. Which part resembles Lamarck’s idea of use?
+Solution
+The grip improves with repeated use. To fit Lamarck’s full explanation, the acquired improvement would also have to be passed on to its offspring.
+
+Example (viii)
+Some plants already have inherited deep roots before a dry season. They produce more seeds than shallow-rooted plants. What later result would support Darwin’s explanation?
+Solution
+With similar growing conditions in a comparison trial, an increased fraction of descendants should show inherited deep rooting. The seed difference explains how that inherited trait could become more common.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In a trial, every parent plant grows deeper roots when water becomes scarce. Their descendants grow ordinary roots when raised with plenty of water. What does this result show?
+Solution
+The first result shows that root growth responds to the environment during life. The descendants offer no evidence that the deeper growth acquired during drought was inherited under the test conditions. Test descendants of different lines in both environments to investigate whether the ability to respond differs genetically.
+
+Example (x)
+A diagram shows birds with three beak sizes before a food shortage. Large-beaked birds leave more offspring after the shortage. A student says that individual birds enlarged their beaks by cracking seeds and passed on the enlargement. What evidence distinguishes the two explanations?
+Solution
+The three beak sizes were already present before the shortage, so they can be the starting variation for selection. If large beaks are heritable and the parents with them leave more offspring, population frequency can change through selection. The student would also need evidence that the act of cracking seeds enlarged individual beaks and that this acquired enlargement was inherited.
+
+DEFINITION OF TERMS
+Organic evolution — Change in the inherited characteristics of populations across generations.
+Population — Individuals of the same species living in an area.
+Lineage — A line of descent connecting ancestors and descendants.
+Common ancestor — An earlier organism or population from which two or more lineages descend.
+Acquired characteristic — A characteristic developed during an individual’s lifetime through experience or surroundings.
+Use and disuse — Lamarck’s proposal that frequent use develops an organ and limited use reduces it.
+Natural selection — A process in which inherited differences affect reproductive success and their frequencies can change.
+Adaptation — A heritable feature that helps organisms survive or reproduce in a particular environment.
+
+QUICK UNDERSTANDING CHECK
+1. Does a single frog evolve as it grows from a tadpole? Answer: No. It develops during its lifetime.
+2. Which scientist is associated with the theory of use and disuse? Answer: Lamarck.
+3. When does the inherited variation used in Darwin’s explanation exist? Answer: Before the selection in the example.
+4. What must a helpful trait affect to spread by natural selection? Answer: The number of surviving offspring its bearers leave.
+5. Can descendants of one common ancestor follow different evolutionary paths? Answer: Yes. Their lineages can branch.
+
+PRACTICE CONNECTION
+When comparing evolutionary explanations, separate the change within an individual from the change across generations. Identify the proposed source of variation and what the offspring inherit.`
+  },
+  {
+    id: 'biology-natural-selection-and-adaptation',
+    title: 'Natural Selection: Variation, Reproduction and Adaptation',
+    body: `1. THE CONDITIONS NEEDED FOR NATURAL SELECTION
+Natural selection can occur when individuals vary, some variation is inherited, and individuals with different variations leave different numbers of offspring because of those differences. When more offspring are produced than can survive, limited food, water or space can create competition. Predation, weather and other environmental factors may also affect which individuals leave more offspring. A factor that favours some heritable variations over others is called a selection pressure.
+
+An allele is one version of a gene. An allele frequency is the fraction of copies of the gene that are that allele. Selection acts through differences in the traits individuals show. It can change the frequencies of the alleles passed to future generations.
+
+Example (i)
+A flock produces far more chicks than the local food supply can support. How can this affect natural selection?
+Solution
+Limited food can increase competition. If an inherited feature helps some chicks obtain food and survive to reproduce, that feature may become more common.
+
+Example (ii)
+A plant in shade grows taller than its genetically identical clone in bright light. Can this height difference by itself drive inherited change?
+Solution
+This difference was produced by the growing environment. It does not on its own show a heritable difference in height. There may be heritable differences in response to shade between other plants, but those would need separate evidence.
+
+2. FOLLOW A CHANGE IN CAMOUFLAGE ACROSS GENERATIONS
+Camouflage is a feature that makes an organism harder to detect in its surroundings. Suppose pale and dark colour forms of an insect are inherited and birds catch the more visible form more often. On a dark surface, dark insects may leave more offspring. The dark form can then increase in frequency. If the background becomes lighter, the relative advantage can change.
+
+Compare the inherited colour forms before and after several generations.
+
+Example (iii)
+On dark tree bark, pale insects are easier for birds to see. Which colour form is likely to leave more offspring if all other factors are equal?
+Solution
+The dark form. Better camouflage can increase survival until reproduction. Its inherited form can then become more common in descendants.
+
+Example (iv)
+The dark form is 24 of 120 insects at first and 64 of 160 later. Calculate both percentages and their difference.
+Solution
+The dark form starts at 24/120 × 100 = 20%. Later it is 64/160 × 100 = 40%. This is a rise of 20 percentage points. It is a change in the form’s frequency, even though the total population also changed.
+
+3. FITNESS IS ABOUT OFFSPRING IN A PARTICULAR ENVIRONMENT
+Evolutionary fitness describes an individual’s relative contribution of offspring to later generations. Bigger or faster organisms are only favoured when those traits help them leave more descendants in the stated setting. A trait that is useful under one condition can be costly in another. For example, a thick coat can reduce heat loss in the cold and make cooling harder in warm weather.
+
+Look for reproductive data if an exam asks which form is selected. If only survival data are given, explain how survival might lead to differences in reproduction and what evidence would confirm the link.
+
+Example (v)
+Two birds of equal age survive the same length of time. Bird A leaves three offspring that reproduce, while bird B leaves one. Which shows greater fitness by this measure?
+Solution
+Bird A. Its contribution to subsequent generations through reproducing offspring is greater in the measured setting.
+
+Example (vi)
+Eight out of ten animals with a heritable trait survive a season. All eight combined leave four offspring that survive. Six out of ten without the trait survive, and those six leave nine surviving offspring. Which form has the larger contribution to the next generation in these data?
+Solution
+The group without the trait leaves nine surviving offspring, compared with four from the group with the trait. More adults survived in the first group, but its reproductive contribution in this example is smaller.
+
+4. DIFFERENT CONDITIONS CAN FAVOUR DIFFERENT VARIANTS
+Directional selection occurs when one end of a range of inherited traits is favoured. For example, in a season with mostly hard seeds, birds with deeper beaks may leave more offspring than birds with shallow beaks. Stabilising selection favours intermediate forms over both extremes. Disruptive selection favours both extremes over intermediate forms. None of these patterns requires the population to plan for future conditions.
+
+These terms describe patterns of reproductive success. To judge a pattern from a table, compare the average contribution for individuals of each form. If the samples differ in size, calculate the contribution per individual before comparing.
+
+Example (vii)
+For small, medium and large beaks, the average numbers of surviving young are 1, 4 and 1. What pattern is shown?
+Solution
+Stabilising selection. The medium form contributes most on average and both extremes contribute less.
+
+Example (viii)
+A plant population has 20 small-seeded plants leaving 60 offspring, 30 medium-seeded plants leaving 30, and 10 large-seeded plants leaving 30. Which pattern do the per-parent values support?
+Solution
+The means are 60/20 = 3, 30/30 = 1 and 30/10 = 3 respectively. The two extremes have the higher mean contribution, so the data support disruptive selection on this trait if it is heritable.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In one habitat, 40 of 50 pale insects and 30 of 50 dark insects survive. Mean offspring per survivor are two for pale insects and three for dark insects. Which colour group contributes more offspring in total?
+Solution
+Pale survivors produce 40 × 2 = 80 offspring. Dark survivors produce 30 × 3 = 90. The dark group contributes more offspring in total even though fewer dark insects survived. The trait’s inheritance determines whether this shifts colour frequencies.
+
+Example (x)
+Two habitats begin with the same mixture of shallow- and deep-beaked birds. Deep beaks increase in the hard-seed habitat and shallow beaks increase in the soft-seed habitat. What additional observations would make selection a stronger explanation?
+Solution
+Show that beak depth is heritable and measure whether the favoured form leaves more offspring in each habitat. Verify that seed hardness affected feeding or reproduction and check whether migration or sampling could explain the changes.
+
+DEFINITION OF TERMS
+Selection pressure — A feature of the environment that favours some inherited variants over others.
+Camouflage — A feature that makes an organism harder to detect in its surroundings.
+Evolutionary fitness — An individual’s relative contribution of offspring to future generations.
+Allele frequency — The fraction of copies of a gene in a population that belong to one allele.
+Reproductive success — The contribution of offspring to later generations.
+Directional selection — Selection favouring one end of a range of inherited traits.
+Stabilising selection — Selection favouring intermediate traits over both extremes.
+Disruptive selection — Selection favouring both extremes over intermediate traits.
+
+QUICK UNDERSTANDING CHECK
+1. What are the three starting conditions for natural selection? Answer: Variation, inheritance of some variation, and different reproductive success associated with that variation.
+2. What is a selection pressure? Answer: An environmental factor that favours some inherited variants over others.
+3. How many percentage points separate 20% and 40%? Answer: 20 percentage points.
+4. Which pattern favours an intermediate form? Answer: Stabilising selection.
+5. Why can a helpful trait at one site be less helpful at another? Answer: The conditions affecting survival and reproduction can differ between sites.
+
+PRACTICE CONNECTION
+Identify the inherited trait, the environmental condition and the reproductive result. Use frequencies or per-parent averages when the group sizes differ.`
+  },
+  {
+    id: 'biology-fossils-anatomy-and-embryology',
+    title: 'Evidence of Evolution: Fossils, Anatomy, Physiology and Embryology',
+    body: `1. FOSSILS AND THE ORDER OF ROCK LAYERS
+A fossil is a preserved trace or remains of a past organism, such as a bone, shell, leaf impression or footprint. The fossil record is the evidence from fossils and the rocks in which they are found. In an undisturbed set of sedimentary layers, lower layers were usually deposited earlier than upper layers. This gives relative age. Other dating evidence can estimate an age in years when the rocks and samples are suitable.
+
+Use the three undisturbed rock layers to compare relative ages.
+
+Some organisms rarely fossilise. Soft bodies may decay, and a site can lose layers to erosion or be changed by folding. Fossil evidence is therefore incomplete. Still, repeated patterns from different sites can show when groups appeared, changed or became extinct.
+
+Example (i)
+In an undisturbed sequence, a fossil lies below another fossil. Which is usually older?
+Solution
+The lower fossil is usually older, because its layer was deposited earlier. This gives the order, while an age in years needs further dating evidence.
+
+Example (ii)
+No fossil of a soft-bodied animal is found in a particular layer. What can you conclude from that absence?
+Solution
+Only that no example was found in the material examined. The animal might have been absent, but preservation, erosion and sampling can also explain the gap.
+
+2. HOMOLOGOUS AND ANALOGOUS STRUCTURES
+Comparative anatomy examines body structures across organisms. Homologous structures share a basic inherited plan because of common ancestry. A human arm and a whale flipper both have a humerus, radius and ulna, although one grasps and the other helps push and steer through water. A bat wing contains the corresponding forelimb bones as well. Analogous structures serve similar roles but acquired that similarity independently. An insect wing and a bird wing both enable flight but have different underlying structures.
+
+Trace the same forelimb bones in a human arm and a whale flipper.
+
+Example (iii)
+Why are the bones of a whale flipper homologous to the bones of a human arm?
+Solution
+The two limbs share corresponding bones in an inherited arrangement, including one upper bone and two lower bones. The different adult functions are compatible with change from a common ancestral plan.
+
+Example (iv)
+Bird and bat wings are both used in powered flight. How can the same pair show homology and analogy depending on what is compared?
+Solution
+Their forelimb skeletons are homologous as inherited vertebrate limbs. Their specialised systems of powered flight evolved independently. Compare the underlying bones for homology and the separately evolved flight function for analogy.
+
+3. EMBRYOS AND BODY FUNCTIONS
+Comparative embryology studies how embryos of different organisms develop. Early vertebrate embryos share features such as a developing notochord and pharyngeal arches. A notochord is a flexible supporting rod early in development. Pharyngeal arches are repeated structures near the developing throat. They contribute to different structures as embryos grow, from gill supports in many fishes to parts of the jaw, ear and throat in humans. Shared developmental patterns support common ancestry.
+
+Comparative physiology studies how bodies work. For example, humans, birds and many other animals use haemoglobin to carry oxygen, and their related haemoglobin proteins can be compared. A general function alone can be widespread or evolve in more than one way. Similar details of structure, development and chemistry give stronger evidence in combination.
+
+Example (v)
+What does the presence of pharyngeal arches in different vertebrate embryos suggest?
+Solution
+Their embryos share part of an inherited developmental plan. The arches can later form different structures in different vertebrate groups.
+
+Example (vi)
+Two animals both move oxygen to their tissues but use very different molecules. Is the shared function alone strong evidence that they share a recent ancestor?
+Solution
+The shared function alone is weak evidence. Check the molecules, developmental structures, and other inherited features before deciding how closely related the animals may be.
+
+4. PUT SEVERAL LINES OF EVIDENCE TOGETHER
+A transitional fossil has a mixture of features that helps link earlier and later forms in an evolutionary history. Archaeopteryx, for example, combined feathers with features such as teeth and a long bony tail. A fossil showing a mixture of features can belong to a side branch near the ancestry of another group. A fossil’s exact position needs evidence beyond the fact that it looks intermediate.
+
+Species found today may share an extinct ancestor. Evolutionary history can be represented by a branching tree, and evidence from fossils, anatomy, development and genetics helps place the branches. If several independent lines of evidence point to the same relationship, the explanation is stronger than one based on superficial resemblance.
+
+Example (vii)
+A fossil has feathers, teeth and a long bony tail. Why is it useful to an evolutionary comparison?
+Solution
+It has a mixture of traits that helps track how features associated with birds and their relatives occurred together. Its position and age can be compared with other fossils.
+
+Example (viii)
+Two living animals have similar swimming shapes, but their skeletons, embryo development and several genes point to different groups. How should the swimming shapes be interpreted?
+Solution
+They may be analogous, arising independently under similar demands of swimming. The agreement of several other inherited comparisons is stronger evidence for the relationship.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+At one site, a fossil group appears earlier in the rock layers than at another site. What are two explanations besides a mistaken identification?
+Solution
+The group may have reached the two places at different times. One site may also lack suitable layers or conditions for preservation. Compare the ages, environments and completeness of the layers at both sites.
+
+Example (x)
+An adult whale and a fish look similar in outline. A whale embryo shows the development of a mammalian forelimb and several whale genes resemble those of land mammals. Which evidence supports a more recent common ancestor with land mammals?
+Solution
+The developing forelimb and similarities across several inherited genes support the mammal relationship. A streamlined outline can evolve independently in animals that swim and may tell you more about environment than recent ancestry.
+
+DEFINITION OF TERMS
+Fossil — Preserved remains or a trace of a past organism.
+Fossil record — Evidence about past organisms from fossils and the rocks that contain them.
+Relative age — Whether something is earlier or later than another item in a sequence.
+Homologous structures — Structures sharing an inherited basic plan from a common ancestor.
+Analogous structures — Structures that independently developed similar functions or forms.
+Comparative embryology — Comparison of the way embryos develop in different organisms.
+Comparative physiology — Comparison of how bodies or organs work in different organisms.
+Transitional fossil — A fossil with a combination of features that helps connect stages in an evolutionary history.
+
+QUICK UNDERSTANDING CHECK
+1. Can a footprint be a fossil? Answer: Yes. A trace of a past organism can fossilise.
+2. Which layer is usually older in an undisturbed sedimentary sequence? Answer: The lower layer.
+3. What does homology in a vertebrate forelimb reveal? Answer: A shared inherited structural plan.
+4. What biological field compares embryo development? Answer: Comparative embryology.
+5. Does a transitional fossil have to be a direct ancestor of a living species? Answer: No. It may be a related branch with informative features.
+
+PRACTICE CONNECTION
+Identify what is being compared before using homologous or analogous. In fossil questions, check layer order and look for limits imposed by preservation or missing layers.`
+  },
+  {
+    id: 'biology-modern-evolution-mutation-and-genetic-evidence',
+    title: 'Modern Evolution: Mutation, Gene Flow, Drift and DNA Evidence',
+    body: `1. MUTATION AND RECOMBINATION SUPPLY VARIATION
+A mutation is a lasting change in DNA. A mutation can introduce a new allele. For example, a change in a gene involved in petal pigment could produce a different flower colour. If the change is inherited through reproduction, it can contribute to variation in the population. Its effect can be helpful, harmful or have little effect, depending on the variant and the environment.
+
+Recombination produces new combinations of existing genetic material, for example when corresponding chromosomes exchange segments during meiosis. Fertilisation also brings together combinations from two gametes. Mutation can create a new allele, while recombination can put existing alleles into new combinations. Mutation does not produce a needed change merely because a population faces a challenge.
+
+Example (i)
+A new inherited DNA change gives some flowers white petals where earlier flowers were purple. What created that new version of the gene?
+Solution
+A mutation created the new allele. Whether the allele spreads depends on what happens through later reproduction and other population processes.
+
+Example (ii)
+An offspring has R and y together on a chromosome, while the parent’s original combinations were R with Y and r with y. No new allele is identified. What could account for the new pairing?
+Solution
+Recombination can produce R with y. All the individual alleles were already present, but their combination changed.
+
+2. SELECTION, GENE FLOW AND CHANCE CAN CHANGE FREQUENCIES
+The modern synthesis combines natural selection with Mendelian inheritance and population genetics, the study of allele frequencies and how they change. Natural selection changes frequencies when inherited differences affect reproductive success. Gene flow occurs when individuals or gametes move between populations and their alleles are passed into the receiving population. For example, pollen from one field may fertilise flowers in another field, passing alleles into the seed that develops there.
+
+Genetic drift is a change in allele frequencies through chance. It has stronger effects in small populations. A small population founded by a few individuals can have different allele frequencies from its source simply because the founding group was a small sample. This is the founder effect.
+
+Compare two groups with different allele frequencies before and after gene flow.
+
+Example (iii)
+A bird population loses a rare allele when the only two adults carrying it happen to die in a storm. Survival was unrelated to the allele. Which process is illustrated?
+Solution
+Genetic drift. The allele was lost by chance because its few carriers died before passing it on in that population.
+
+Example (iv)
+A population initially has 10 copies of allele A out of 40 copies. New breeders contribute 6 A copies out of 10 additional gene copies. What is the pooled frequency of A?
+Solution
+At first the frequency is 10/40 = 25%. The combined pool has 16 A copies out of 50, which is 32%. The change here results from gene flow into the pool.
+
+3. USE GENETIC SIMILARITIES TO TEST RELATIONSHIPS
+DNA stores inherited information, so comparisons among species can help test shared ancestry. When the same inherited region is compared in several species, closer relatives often have fewer differences. This is a pattern across suitable regions, and one short stretch can give a misleading answer. Investigators compare corresponding sequences and use several independent genes, fossils or anatomical features where available.
+
+A simple exercise may give a table of differences. Count differences only across comparable positions. The smallest difference can support a closer relationship in the data given. It cannot on its own give an exact date of separation or prove that one living species descended from another living species.
+
+Example (v)
+The same DNA region differs at 3 positions in A and B and at 14 positions in A and C. Which pair appears closer by this evidence?
+Solution
+A and B. They have fewer differences in the comparable region. More independent evidence would test the suggested relationship.
+
+Example (vi)
+One gene groups species A with B, while four independently compared genes and several skeletal traits group A with C. Is the single gene enough to settle the relationship?
+Solution
+No. The agreement among several comparisons gives stronger support to A and C in the evidence given. The conflicting gene should be checked for how its history or the positions compared might explain the difference.
+
+4. POPULATIONS CAN DIVERGE OVER TIME
+Speciation is the formation of new species. For many sexually reproducing organisms, a useful test is whether populations have become reproductively isolated. Reproductive isolation means that interbreeding or production of fertile offspring is prevented or strongly limited. A river or other barrier can reduce gene flow while populations undergo different mutations, selection and drift. A barrier alone does not prove that new species have formed.
+
+If populations meet again, they may still interbreed. Alternatively, different mating times, signals or other inherited changes may prevent gene exchange. The resulting pattern is a branching history. It describes shared ancestry and divergence without arranging living species from lowest to highest.
+
+Example (vii)
+Two populations have been separated by a mountain but mate readily and produce fertile offspring when brought together. Does separation alone establish speciation?
+Solution
+No. The mountain reduced contact, but the fertile offspring show that this test has not established reproductive isolation.
+
+Example (viii)
+One population breeds early in the rainy season and another breeds much later. They share a habitat but rarely exchange alleles. What may limit gene flow?
+Solution
+The difference in breeding time can prevent mating even when they live in the same area. This is a form of reproductive isolation if the timing consistently prevents exchange.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A few storm-blown insects found a small island population. A rare colour from the mainland is common at the start, and later birds favour that colour on the island. Explain how two processes can produce the pattern.
+Solution
+The founder effect can make the colour initially common if the founders happened to include many carriers. Later, natural selection can further increase the inherited colour if insects with it leave more offspring because of the birds.
+
+Example (x)
+A study finds 6 DNA differences between A and B and 11 between A and C in one marker. A second independent marker gives 15 and 5 differences respectively. What does the conflict tell you?
+Solution
+The first marker supports A with B while the second supports A with C. These two comparisons do not settle the relationship. Check that corresponding regions were measured, compare additional markers and consider other inherited evidence.
+
+DEFINITION OF TERMS
+Mutation — A lasting change in DNA that can introduce a new allele.
+Recombination — Formation of new combinations of existing genetic material.
+Population genetics — The study of genetic variation and allele frequencies within and between populations.
+Gene flow — Transfer of alleles between populations through successful reproduction.
+Genetic drift — Change in allele frequency because of chance sampling across generations.
+Founder effect — A form of drift when a few founders start a population with a different sample of alleles.
+Speciation — Formation of new species.
+Reproductive isolation — Barriers that prevent or strongly limit successful interbreeding or production of fertile offspring.
+
+QUICK UNDERSTANDING CHECK
+1. What process can create a new allele? Answer: Mutation.
+2. Which process can place existing alleles in new combinations during meiosis? Answer: Recombination.
+3. What is gene flow? Answer: Alleles move between populations and enter the receiving population through reproduction.
+4. In which size of population is drift generally stronger? Answer: A small population.
+5. Does a physical barrier by itself prove reproductive isolation? Answer: No. Test whether populations can successfully interbreed if they meet.
+
+PRACTICE CONNECTION
+Classify the process by its cause. A new allele suggests mutation, movement followed by reproduction suggests gene flow, chance changes suggest drift, and inherited differences tied to reproductive success suggest selection.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -9943,6 +10329,58 @@ Identify whether the example changes a breeding population, makes a useful prote
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-organic-evolution-lamarck-and-darwin': [
+      figure('Follow a common ancestor into two descendant lineages.',
+        'A common ancestor at the bottom has two branches. Each branch leads to a different descendant lineage as time passes.',
+        192, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="151" y="140" width="158" height="38" rx="8"/><rect x="79" y="14" width="139" height="37" rx="8"/><rect x="242" y="14" width="139" height="37" rx="8"/></g>
+        <path d="M230 139v-33m0 0 82-45v-9m-82 54-81-45v-9M48 165V28m-5 7 5-7 5 7" fill="none" stroke="#527088" stroke-width="2.5"/>
+        <circle cx="230" cy="106" r="4" fill="#527088"/>
+        <g text-anchor="middle" font-size="16"><text x="149" y="38">Lineage A</text><text x="312" y="38">Lineage B</text><text x="230" y="164">Common ancestor</text><text x="27" y="96" transform="rotate(-90 27 96)">Time passes</text></g>`,
+        'Read upward from the common ancestor. The two branches show different lines of descent.'),
+    ],
+    'biology-natural-selection-and-adaptation': [
+      figure('Compare the inherited colour forms before and after several generations.',
+        'Matched horizontal bars. In the first generation, 20 percent are dark and 80 percent pale. In the later generation, 40 percent are dark and 60 percent pale.',
+        191, `
+        <g font-size="16"><text x="30" y="26">First sample</text><text x="30" y="105">Later sample</text></g>
+        <g stroke="#68889a"><rect x="30" y="36" width="400" height="40" rx="4" fill="#e3eef5"/><rect x="30" y="115" width="400" height="40" rx="4" fill="#e3eef5"/><rect x="30" y="36" width="80" height="40" rx="4" fill="#355970"/><rect x="30" y="115" width="160" height="40" rx="4" fill="#355970"/></g>
+        <g text-anchor="middle"><text x="70" y="62" fill="#fff">20%</text><text x="270" y="62">80% pale</text><text x="110" y="141" fill="#fff">40% dark</text><text x="310" y="141">60% pale</text></g>
+        <rect x="30" y="169" width="19" height="14" rx="2" fill="#355970"/><text x="58" y="182" font-size="15">Dark form</text>`,
+        'Both bars represent 100% of their sample. The share of the dark form rises by 20 percentage points. A separate comparison of reproductive success helps identify whether selection caused the change.'),
+    ],
+    'biology-fossils-anatomy-and-embryology': [
+      figure('Use the three undisturbed rock layers to compare relative ages.',
+        'Three horizontal layers. Layer A and its fossil are at the top, layer B in the middle, and layer C at the bottom. Layer C is oldest in this undisturbed sequence.',
+        195, `
+        <g stroke="#7d8c79"><rect x="25" y="12" width="296" height="52" fill="#e3edf4"/><rect x="25" y="64" width="296" height="52" fill="#e4ecd9"/><rect x="25" y="116" width="296" height="52" fill="#f0e2cb"/></g>
+        <g font-size="17"><text x="42" y="44">Layer A</text><text x="42" y="96">Layer B</text><text x="42" y="148">Layer C</text><text x="169" y="44">Fossil A</text><text x="169" y="96">Fossil B</text><text x="169" y="148">Fossil C</text></g>
+        <path d="M344 31v118m-5-6 5 6 5-6" stroke="#527088" stroke-width="2" fill="none"/>
+        <g font-size="16"><text x="362" y="38">Younger</text><text x="362" y="151">Older</text></g>`,
+        'The order of layers gives relative age. It does not tell how many years separate the fossils.'),
+      figure('Trace the same forelimb bones in a human arm and a whale flipper.',
+        'Schematic human arm and whale flipper. In both limbs the upper bone is the humerus and two lower bones are the radius and ulna. The human has a narrower hand; the whale flipper has elongated digits within a broad outline.',
+        246, `
+        <g text-anchor="middle" font-weight="700"><text x="109" y="23">Human arm</text><text x="346" y="23">Whale flipper</text></g>
+        <path d="M326 37q29-8 50 25 25 39 33 101 5 21-9 24-23 6-71-61-19-27-13-60z" fill="#edf3f7" stroke="#8babc1"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M93 45l11 45m235-44 15 35" stroke="#35698a" stroke-width="12"/>
+        <path d="M96 98l-2 48m250-60 12 21" stroke="#56764b" stroke-width="8"/>
+        <path d="M110 98l-4 48m253-62 13 23" stroke="#95506d" stroke-width="8"/>
+        <path d="M99 150l-7 15m9-15 1 26m1-24 8 20m-15-21-13 15M360 111l-4 13 16 23m-9-36 6 17 19 42m-19-58 10 19 16 45m-21-66 13 19 13 38" stroke="#667783" stroke-width="4"/>
+        </g>
+        <g font-size="15"><path d="M23 219h19" stroke="#35698a" stroke-width="5"/><text x="49" y="224">Humerus</text><path d="M124 219h19" stroke="#56764b" stroke-width="5"/><text x="150" y="224">Radius</text><path d="M218 219h19" stroke="#95506d" stroke-width="5"/><text x="244" y="224">Ulna</text><path d="M297 219h19" stroke="#667783" stroke-width="4"/><text x="323" y="224">Hand and digits</text></g>`,
+        'In each forelimb the humerus links to the radius and ulna, followed by the hand bones. Only enough of the skeleton is shown to compare that shared plan.'),
+    ],
+    'biology-modern-evolution-mutation-and-genetic-evidence': [
+      figure('Compare two groups with different allele frequencies before and after gene flow.',
+        'The original breeding pool holds 10 copies of A among 40 gene copies. Immigrating breeders contribute 6 copies of A out of 10. In the combined pool A accounts for 16 out of 50, or 32 percent.',
+        193, `
+        <g stroke="#8babc1"><rect x="14" y="14" width="207" height="63" rx="8" fill="#edf3f7"/><rect x="239" y="14" width="207" height="63" rx="8" fill="#edf3f7"/><rect x="98" y="111" width="264" height="68" rx="8" fill="#e2efdc"/></g>
+        <path d="M117 77v16h225V77M230 93v16m-4-5 4 5 4-5" stroke="#527088" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="16"><text x="117" y="40" font-weight="700">Original breeding pool</text><text x="117" y="62">10 A copies out of 40</text><text x="342" y="40" font-weight="700">New breeders</text><text x="342" y="62">6 A copies out of 10</text><text x="230" y="139" font-weight="700">Combined breeding pool</text><text x="230" y="163">16 A copies out of 50 = 32%</text></g>`,
+        'Calculate the new frequency by adding allele counts and total gene copies. The two groups have different sizes, so averaging their percentages would give the wrong result.'),
+    ],
     'biology-crop-selection-and-crossbreeding': [
       figure('Follow the cross from the chosen parents to repeated tests of their offspring.',
         'An early-maturing line and a disease-resistant line are crossed. Their offspring are scored for both traits. Selected descendants are then compared in repeated trials.',
