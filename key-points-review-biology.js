@@ -8378,6 +8378,394 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Identify whether the question asks about reducing exposure, preparing immunity, or helping someone with an existing infection.`
+  },
+  {
+    id: 'biology-air-water-and-soil-pollution',
+    title: 'Pollution: Sources, Effects and Control',
+    body: `1. FOLLOW THE POLLUTANT FROM ITS SOURCE
+Pollution is the harmful introduction or build-up of substances or forms of energy in the environment. A pollutant can be smoke in the air, unwanted oil in a river or excessive noise near homes. In this lesson, air, water and soil pollution are named by the part of the environment affected. A pollutant can move from one part to another. Rain, for example, can carry material from polluted ground into a stream.
+
+A source is where pollution starts. A pathway is how it travels. A receptor is the person, organism or habitat it reaches. This sequence helps you choose a control. Treating a waste discharge before it enters water controls the pollutant at its source. Preventing use of contaminated water limits exposure, while a clean-up may still be needed.
+
+Example (i)
+Rain washes oil from a workshop yard into a stream. Name the source and pathway.
+Solution
+Oil on the workshop yard is the source. Surface runoff carries it into the stream.
+
+Example (ii)
+A factory stops discharging waste, but a layer of contaminated mud remains in the river. Why can the pollution problem continue?
+Solution
+The source of new waste has stopped. The mud already contaminated can still expose organisms, so the affected river may need monitoring and clean-up.
+
+2. AIR POLLUTION AND ITS EFFECTS
+Vehicle exhaust, open burning, some industrial activities and smoke from cooking fuels can add pollutants to air. Particulate matter consists of tiny particles or droplets suspended in air. Fine particles can travel deep into the lungs and harm health. Carbon monoxide is a poisonous gas that can form when fuels burn without enough oxygen. It reduces the ability of blood to carry oxygen.
+
+Sulphur dioxide and nitrogen oxides from some combustion sources can help form acids that are deposited in rain or in dry particles. This can acidify water and soil and damage sensitive organisms. Carbon dioxide from burning fuels also contributes to long-term warming through the enhanced greenhouse effect. Each pollutant has a different effect, so select a control suited to the source. Cleaner fuels, cleaner cooking, maintaining engines and using appropriate industrial emission controls can reduce some releases.
+
+Example (iii)
+Which pollutant reduces the ability of blood to carry oxygen, carbon monoxide or soot?
+Solution
+Carbon monoxide. Soot is a form of particulate matter and can harm the lungs when inhaled.
+
+Example (iv)
+Why can stopping open waste burning help even if a town still has vehicle exhaust?
+Solution
+It removes one source of smoke and fine particles. Vehicle exhaust is a separate source that needs its own controls.
+
+3. WATER POLLUTION AND OXYGEN LOSS
+Untreated sewage can carry pathogens, nutrients and organic matter. Fertiliser washed off fields can add excess nutrients, such as nitrates and phosphates. These nutrients can stimulate a rapid increase in algae, called an algal bloom. When much of the algal material dies, decomposers use dissolved oxygen while breaking it down. Water with too little oxygen can harm fish and other aquatic organisms. This process can be part of eutrophication, the enrichment of water with nutrients.
+
+Oil spills can coat organisms and damage habitats, including mangrove roots and mud where animals feed. Some industrial chemicals can be harmful even when the water looks clear. Treating sewage or industrial wastewater before discharge, preventing spills and keeping fertiliser on the land under suitable farming practices can reduce the amount reaching the water.
+
+Trace the link from excess nutrients to oxygen loss in water.
+
+Example (v)
+Why might fish die after a large algal bloom breaks down?
+Solution
+Decomposers use dissolved oxygen while breaking down dead algae. The oxygen level can then become too low for fish.
+
+Example (vi)
+Two streams both contain visibly cloudy water. One received muddy runoff and the other untreated sewage. Can cloudiness alone tell you they pose the same risk?
+Solution
+No. Suspended soil can cloud water, while untreated sewage can also add pathogens, organic material and nutrients. Tests and information about the source are needed.
+
+4. SOIL POLLUTION AND HOW TO CHECK A CONTROL
+Fuel leaks, poorly managed waste and some mining or industrial wastes can contaminate soil. Some contaminants can harm soil organisms or roots. Others can move with water into wells and streams. A persistent contaminant stays in the environment for a long time. Some persistent pollutants can build up within an organism and, in some cases, occur at greater concentrations higher in a food chain.
+
+Separate and contain hazardous wastes, prevent leaks, and send wastes to suitable treatment or disposal facilities. For a site already contaminated, the clean-up method depends on the pollutant and how it moves. To check whether a control is helping, collect comparable measurements before and after it. Rainfall and river flow can change concentrations, so record those conditions when interpreting a result.
+
+Example (vii)
+How can soil pollution become water pollution after rain?
+Solution
+Runoff can carry contaminated particles into a stream, or water can dissolve and move some contaminants down towards groundwater.
+
+Example (viii)
+A stream’s pollutant concentration falls after heavy rain. Why does that alone fail to show that the factory released less pollutant?
+Solution
+More water can dilute the pollutant and lower its concentration even if the amount released stays the same. Check the discharge and water flow too.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A settlement has smoke from open burning and a stream that loses oxygen after sewage enters. Choose a source control for each and explain why one cannot solve the other problem.
+Solution
+Safe waste collection and disposal can replace open burning, reducing smoke. Treating sewage before discharge reduces material entering the stream that can lower oxygen. The two controls act on distinct sources.
+
+Example (x)
+In a model stream, pollutant concentration is 8 mg/L and flow is 10 L each second. After rain, concentration is 4 mg/L and flow is 20 L each second. Compare the amount carried per second.
+Solution
+Multiply concentration by flow. Before rain, 8 × 10 = 80 mg each second. After rain, 4 × 20 = 80 mg each second. The concentration fell, but the amount carried per second stayed the same.
+
+DEFINITION OF TERMS
+Pollution — Harmful introduction or build-up of substances or energy in the environment.
+Pollutant — A substance or form of energy that can cause pollution.
+Pathway — The route a pollutant follows from its source.
+Particulate matter — Tiny solid particles or liquid droplets suspended in air.
+Carbon monoxide — A poisonous gas that can form when fuel burns with too little oxygen.
+Eutrophication — Enrichment of water with nutrients that can encourage excessive algal or plant growth.
+Dissolved oxygen — Oxygen gas present in water and available to many aquatic organisms.
+Persistent contaminant — A contaminant that remains in the environment for a long time.
+
+QUICK UNDERSTANDING CHECK
+1. What type of pollution does smoke from open burning cause first? Answer: Air pollution.
+2. What route can carry oil from a yard into a stream after rain? Answer: Surface runoff.
+3. Which gas interferes with the blood’s ability to carry oxygen? Answer: Carbon monoxide.
+4. What can decomposers use up as they break down a large algal bloom? Answer: Dissolved oxygen.
+5. Name a source control for pollution from untreated sewage. Answer: Treat the sewage before discharge.
+
+PRACTICE CONNECTION
+Trace the source, the route and the effect. Then explain which step a proposed control would change.`
+  },
+  {
+    id: 'biology-sanitation-sewage-and-community-health',
+    title: 'Sanitation, Sewage and Community Health',
+    body: `1. HOW SANITATION PREVENTS EXPOSURE
+Sanitation includes safe management of human waste to protect health. Human waste can reach hands, food or water if toilets, pipes or treatment systems fail. A person can then swallow infectious agents. Safe containment means keeping waste separated from people, food and drinking-water sources until it is safely handled or treated. Personal hygiene includes practices such as handwashing with soap after using a toilet and before preparing food.
+
+Clean-looking surroundings can still contain hazards such as an underground sewage leak. Personal hygiene and public systems protect at different points. Handwashing reduces transfer from hands. Safe sewers, toilets and water supplies reduce contamination in the first place.
+
+Example (i)
+How does handwashing before food preparation interrupt infection?
+Solution
+It reduces the transfer of infectious agents from hands to food that someone may swallow.
+
+Example (ii)
+A school has clean classrooms, but its toilet waste is leaking into a well. Why is classroom cleaning alone insufficient?
+Solution
+It does not repair the route from toilet waste to drinking water. Safe waste containment and a safe water supply are needed to address that route.
+
+2. WHAT HAPPENS TO SEWAGE
+Sewage is wastewater that contains human waste and can include other household wastewater. A treatment plant may first remove large solids with screens and let finer solids settle. This first settling step is part of primary treatment. Secondary treatment uses microorganisms to break down much of the organic material in the liquid. Further stages can remove additional pollutants or reduce pathogens before suitable discharge or reuse.
+
+Treatment produces a separated material called sludge. It needs its own safe handling and treatment. A septic system treats wastewater locally by settling solids in a tank and passing liquid to a properly designed soil treatment area. Its safe use depends on maintenance, suitable ground and protection of nearby water sources.
+
+Follow sewage through separation and biological treatment.
+
+Example (iii)
+Which treatment stage separates many settleable solids before the main biological stage?
+Solution
+Primary treatment. It allows heavier suspended solids to settle.
+
+Example (iv)
+If a screen removes plastic and other large objects, why can the screened water still be harmful?
+Solution
+Organic matter, fine particles and infectious agents may remain. More stages are needed to address them.
+
+3. SOLID WASTE, DRAINS AND HOUSEHOLD PRACTICES
+Solid waste includes discarded items such as packaging, food scraps and broken containers. Reuse keeps an item in service. Recycling processes suitable materials into new products. Composting lets organic matter such as garden cuttings break down into material that can be used on soil. Materials need to be separated where possible so each goes to a suitable process. Some wastes require special collection rather than mixing with ordinary refuse.
+
+Waste dumped in drains can block stormwater flow and worsen flooding. Waste containers that retain rainwater can provide places for mosquitoes to develop. Routine collection, safe disposal, clearing blocked drains and preventing open dumping reduce these problems. Open burning can replace a solid-waste problem with an air-pollution problem.
+
+Example (v)
+What process is appropriate for turning suitable garden cuttings into an organic soil amendment?
+Solution
+Composting.
+
+Example (vi)
+A town clears a drain every month but rubbish soon blocks it again. What change addresses the cause more directly?
+Solution
+Reliable collection and disposal of rubbish, together with preventing dumping, can reduce the waste entering the drain. Clearing removes the existing blockage.
+
+4. WHAT HEALTH AGENCIES DO
+The World Health Organization, or WHO, provides international health guidance and supports countries in monitoring and responding to disease. UNICEF supports water, sanitation and hygiene programmes, including services for children and schools. Red Cross and Red Crescent organisations can provide emergency relief and help communities with health and hygiene education. These organisations often work with national authorities and local communities.
+
+In Nigeria, ministries of health oversee health policies and programmes. Environmental authorities work on waste management, pollution and environmental health, with responsibilities shared across levels of government. A local response to a flood may need several services working together, from getting safe water to monitoring illness and restoring sanitation.
+
+Example (vii)
+Which United Nations agency commonly supports school water, sanitation and hygiene programmes for children?
+Solution
+UNICEF.
+
+Example (viii)
+After a flood, one team delivers emergency water and another tracks reports of diarrhoeal illness. Why are both tasks needed?
+Solution
+Safe water reduces exposure now, while tracking illness shows whether cases are increasing and where a health response may be needed.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Floodwater blocks a drain, overtops a toilet pit and enters a well. Identify one action before the next flooding event and one measure to protect drinking water immediately after the event.
+Solution
+Improve waste collection and drainage and protect the toilet system from flooding before the next event. Provide a verified safe alternative water supply while the affected well is assessed and made safe.
+
+Example (x)
+A sewage works measures 200 units of organic load before treatment and 50 after. Find the percentage removed and explain why this does not prove the water is safe for drinking.
+Solution
+Removal = 200 − 50 = 150 units. Percentage removed = 150 ÷ 200 × 100 = 75%. Some organic material remains and the measurement does not establish safety from pathogens or other contaminants.
+
+DEFINITION OF TERMS
+Sanitation — Safe management of human waste and related measures that protect health.
+Personal hygiene — Practices that help keep a person clean and prevent transfer of infection.
+Sewage — Wastewater containing human waste, often mixed with other wastewater.
+Primary treatment — Physical removal of larger or settleable waste from sewage.
+Secondary treatment — Biological treatment that removes much of the remaining organic material.
+Sludge — The separated concentrated material produced during wastewater treatment.
+Recycling — Processing suitable discarded materials to make new products.
+Composting — Controlled decomposition of suitable organic material.
+
+QUICK UNDERSTANDING CHECK
+1. What is wastewater containing human waste called? Answer: Sewage.
+2. Which stage commonly uses microbes to break down organic material? Answer: Secondary treatment.
+3. What can happen when rubbish blocks stormwater drains? Answer: Flooding can worsen.
+4. Which everyday practice reduces transfer of contamination from hands to food? Answer: Handwashing with soap.
+5. Which agency provides international health guidance and supports disease monitoring? Answer: WHO.
+
+PRACTICE CONNECTION
+When a question names a community problem, identify whether the immediate task is waste containment, treatment, hygiene, emergency support or monitoring.`
+  },
+  {
+    id: 'biology-natural-resource-conservation',
+    title: 'Conserving Natural Resources and Preventing Land Degradation',
+    body: `1. RENEWABLE AND NON-RENEWABLE RESOURCES
+A natural resource is something from the environment that people or other organisms use, such as water, trees, fish or minerals. A renewable resource can be replenished by natural processes on a time scale useful to people. Forests can regrow and fish populations can reproduce. The resource can still decline when removal exceeds replacement or its habitat is damaged.
+
+Non-renewable resources, such as crude oil and many mineral deposits, take so long to form that they cannot be replaced on a human time scale. Conservation includes avoiding unnecessary waste and using substitutes or recycling materials where possible. Recycling a metal can reduce the need for new mining. Burning a fuel consumes it, so its conservation depends more on using less or choosing another energy source.
+
+Example (i)
+Why can a forest be renewable and still become scarce?
+Solution
+Trees can regrow, but cutting them faster than they are replaced reduces the forest. Poor soil or loss of seed sources can further slow recovery.
+
+Example (ii)
+Why does recycling aluminium conserve a non-renewable resource even though it does not create new ore?
+Solution
+Reusing the metal already extracted can reduce the amount of fresh ore that needs to be mined.
+
+2. KEEPING POPULATIONS AND HABITATS PRODUCTIVE
+Conservation means protecting and managing resources so they remain available and ecosystems continue to function. Biodiversity is the variety of living things, including variation within species, between species and across ecosystems. Protecting habitat can conserve several species together and keep processes such as pollination, seed dispersal and water storage working.
+
+A fishery can use size limits or closed seasons to give fish time to grow and breed. Forest conservation can combine protection of remaining forest, careful harvesting and restoration with suitable native species. In situ conservation protects organisms in their natural habitat. Ex situ conservation protects them outside it, for example by storing seed in a seed bank or growing plants in a botanic garden.
+
+Compare conserving organisms in their habitat with conserving them outside it.
+
+Example (iii)
+Is protecting wild fish in their river an example of in situ or ex situ conservation?
+Solution
+In situ conservation, because the animals and their habitat are protected where they naturally occur.
+
+Example (iv)
+A rare plant’s seed is stored safely, but its habitat is being cleared. What does storing the seed achieve and what is still needed?
+Solution
+The seed bank preserves some material for future recovery. Protecting or restoring habitat is also needed if the plant is to survive and reproduce in the wild.
+
+3. DESERTIFICATION AND LAND RESTORATION
+Desertification is land degradation in dry regions. Drought, overgrazing and loss of plant cover can contribute. When cover is removed, wind and runoff can carry away topsoil. Less organic matter and poorer soil structure can make it harder for water to soak in and for plants to recover. A dry landscape can be naturally sparse, so look for evidence that land conditions have worsened over time.
+
+Restoration can include managing grazing, allowing vegetation to recover, protecting soil with ground cover and using windbreaks where appropriate. Native plants suited to local conditions can help stabilise soil and support wildlife. A conservation action should match the local cause. Planting trees without addressing continued heavy grazing, for example, may leave new seedlings exposed to damage.
+
+Example (v)
+How can restoring plant cover help slow desertification?
+Solution
+Roots hold soil and leaves shield it from wind and rain. Cover can also slow runoff and help retain water and organic matter.
+
+Example (vi)
+Two dry plots look bare at the end of one season. What evidence would help distinguish land degradation from a normal dry-season pattern?
+Solution
+Compare plant cover, soil loss and recovery after rain over several seasons. Also compare rainfall and land use. Continued decline under comparable conditions supports degradation.
+
+4. WHO DOES CONSERVATION WORK?
+Nigeria’s Federal Ministry of Environment works on environmental policy and programmes. The National Park Service manages federally administered national parks. The Nigerian Conservation Foundation, or NCF, supports conservation through activities such as habitat protection, research and public education. Local communities can monitor resources and help design practices that people can sustain.
+
+International bodies play different roles. The International Union for Conservation of Nature, or IUCN, maintains the Red List, which assesses species’ risk of extinction. WWF supports conservation projects and partnerships. The United Nations Environment Programme, or UNEP, helps countries cooperate on environmental issues and supports assessment and policy work. These organisations can support local work alongside Nigerian authorities and communities.
+
+Example (vii)
+Which organisation maintains the Red List of threatened species?
+Solution
+The International Union for Conservation of Nature, or IUCN.
+
+Example (viii)
+An assessment identifies a fish as threatened. What would complement that assessment at the local level?
+Solution
+Protecting its habitat, working with fishing communities and monitoring its population can help address causes of decline. The assessment identifies the risk and can guide action.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A village uses fuelwood from a woodland. It harvests 120 units a year while the woodland regrows about 80. Find the difference and give one way to address it.
+Solution
+Harvest exceeds regrowth by 120 − 80 = 40 units a year. Reducing fuelwood use, protecting regrowth or increasing sustainable supplies can help close the gap.
+
+Example (x)
+A plant is disappearing because its wetland is being drained. Compare a seed bank with keeping water in the wetland as responses to that threat.
+Solution
+A seed bank can preserve some material outside the habitat. Maintaining the wetland’s water conditions addresses the direct cause of decline and helps protect the species and other organisms in place.
+
+DEFINITION OF TERMS
+Natural resource — Something from the natural environment that people or other organisms can use.
+Renewable resource — A natural resource that can be replenished on a useful time scale.
+Non-renewable resource — A resource whose natural replacement is too slow to match use.
+Conservation — Protection and management of resources and ecosystems for continued use and survival.
+Biodiversity — The variety of life within species, among species and among ecosystems.
+In situ conservation — Conservation within an organism’s natural habitat.
+Ex situ conservation — Conservation outside an organism’s natural habitat.
+Desertification — Degradation of land in dry regions.
+
+QUICK UNDERSTANDING CHECK
+1. Which is non-renewable on a human time scale, crude oil or a well-managed forest? Answer: Crude oil.
+2. What conservation method protects a species where it lives naturally? Answer: In situ conservation.
+3. What is the name for maintaining seeds outside their habitat in a facility? Answer: Seed banking, a form of ex situ conservation.
+4. What term describes degradation of land in dry regions? Answer: Desertification.
+5. What Nigerian body manages federally administered national parks? Answer: The National Park Service.
+
+PRACTICE CONNECTION
+Match the conservation method to what is threatened. Check whether the resource needs slower use, habitat protection, restoration or preservation outside its habitat.`
+  },
+  {
+    id: 'biology-nigerian-national-parks-and-game-reserves',
+    title: 'National Parks and Game Reserves in Nigeria',
+    body: `1. WHAT PROTECTED AREAS DO
+A protected area is a defined place set aside and managed to conserve nature. A national park commonly protects ecosystems, species and natural features. It can support research, learning and regulated visits. A game reserve is an area managed to conserve wildlife and its habitat. The activities allowed in a particular park or reserve depend on its rules. A game reserve can protect plants and water sources as well as animals.
+
+A protected area can conserve the places animals use to eat, shelter and breed. A boundary alone does not provide those conditions. Staff and communities may need to monitor animals, limit harmful activities and work on threats outside the reserve such as fires or pollution entering from upstream.
+
+Example (i)
+Why does protecting a nesting site help a bird population?
+Solution
+It gives birds a place to breed successfully, helping young birds enter the population.
+
+Example (ii)
+A park bans hunting, but a river carrying industrial waste flows into it. Why can its wildlife still decline?
+Solution
+The hunting rule addresses one threat. The pollution comes from beyond the boundary and can still harm the river habitat and animals inside.
+
+2. EXAMPLES OF NIGERIAN NATIONAL PARKS
+Cross River National Park is in Cross River State and protects rainforest habitats. Its rainforest also illustrates the value of protecting connected areas for animals that need space. Okomu National Park is in Edo State and protects part of the lowland rainforest. Kainji Lake National Park extends across Niger and Kwara states and includes savanna habitats in its protected sectors.
+
+Gashaka-Gumti National Park lies in Adamawa and Taraba states. Its varied elevations support a mix of habitats including woodland, forest and montane areas. Chad Basin National Park has sectors in Borno and Yobe, including wetland and drier habitats. Kamuku National Park is in Kaduna State. Old Oyo National Park is in Oyo State. These are examples for linking park names to states and habitats.
+
+Match selected parks and a game reserve to their locations.
+
+Example (iii)
+In which state is Okomu National Park?
+Solution
+Edo State.
+
+Example (iv)
+A student wants to compare wildlife habitats at different elevations. Why might Gashaka-Gumti be a good case study?
+Solution
+Its varied elevations include several habitat types. Comparing similar sites at different heights could help show how environmental conditions affect wildlife.
+
+3. YANKARI GAME RESERVE AND HABITAT PROTECTION
+Yankari Game Reserve is in Bauchi State. Its savanna woodland and river habitats provide food, shade and water for animals, including elephants. It was once a national park and is now a game reserve. Older sources may use the former name. The important syllabus association is Yankari Game Reserve with Bauchi State.
+
+Poaching is the illegal taking of wildlife. Patrols and reporting can help reduce it. Keeping access to water and protecting tree cover can also support animals. A wildlife corridor is a strip or area of suitable habitat connecting larger habitat patches. It can help animals move between feeding, breeding and shelter areas.
+
+Example (v)
+Which state is associated with Yankari Game Reserve?
+Solution
+Bauchi State.
+
+Example (vi)
+Why might habitat connections matter in addition to patrolling against poaching?
+Solution
+Patrols reduce illegal killing. Connected habitat lets animals reach water, food and mates when one patch cannot provide everything they need.
+
+4. BENEFITS, TRADE-OFFS AND EVIDENCE
+Protected areas can preserve biodiversity, provide sites for research and education, and support carefully managed tourism. Some protect river catchments, the land from which water drains into a river. Healthy vegetation can slow runoff and help limit erosion. Tourism can support local livelihoods when well managed, but too much traffic or disturbance can harm sensitive areas. Zoning sets aside different places for different uses.
+
+To judge conservation results, compare repeat surveys using similar routes, seasons and effort. Seeing fewer animals after heavy rain may reflect low visibility as well as a change in population. Look for several kinds of evidence, such as tracks, breeding records, signs of habitat recovery and comparable direct counts.
+
+Example (vii)
+Why might a park allow visitors on one route while restricting entry near a sensitive breeding site?
+Solution
+Zoning lets people visit while reducing disturbance in a place that wildlife needs for breeding.
+
+Example (viii)
+A survey sees fewer animals after a new visitor trail opens. What would help decide whether the population actually fell?
+Solution
+Repeat surveys at similar times using similar routes and effort. Compare with a similar area without the trail and check other evidence such as tracks or breeding records.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A learner matches Cross River to lowland rainforest and Yankari to savanna woodland, then says both are federal national parks. Correct the classification and explain why both still matter for conservation.
+Solution
+Cross River is a national park and Yankari is a game reserve in Bauchi State. Both protect habitats and wildlife, even though they have different designations.
+
+Example (x)
+An animal uses forest during the rains and a riverbank during the dry season. A reserve protects forest but loses the riverbank and the route between them. Predict the effect and suggest a conservation response.
+Solution
+The animal can lose dry-season food or water even while the forest remains intact. Protecting or restoring the riverbank and the connection can help it meet needs in both seasons.
+
+DEFINITION OF TERMS
+Protected area — A defined place managed to conserve nature.
+National park — A protected area designated to conserve ecosystems, species and natural features.
+Game reserve — An area managed to protect wildlife and its habitat.
+Poaching — Illegal taking or killing of wildlife.
+Wildlife corridor — Suitable habitat connecting larger habitat patches.
+Catchment — Land from which water drains into a river, lake or another water body.
+Zoning — Assigning different parts of an area to different uses or levels of protection.
+Monitoring — Repeated observation or measurement to track change.
+
+QUICK UNDERSTANDING CHECK
+1. Which state contains Cross River National Park? Answer: Cross River State.
+2. Which two states are associated with Gashaka-Gumti National Park? Answer: Adamawa and Taraba.
+3. Where is Kainji Lake National Park located? Answer: Niger and Kwara states.
+4. What protected area in Bauchi is associated with savanna woodland and elephants? Answer: Yankari Game Reserve.
+5. What feature can connect two wildlife habitat patches? Answer: A wildlife corridor.
+
+PRACTICE CONNECTION
+For each example, learn its name, state or states, habitat and one reason it is protected.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -8398,6 +8786,48 @@ Identify whether the question asks about reducing exposure, preparing immunity, 
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-air-water-and-soil-pollution': [
+      figure('Trace the link from excess nutrients to oxygen loss in water.',
+        'Excess nutrients can feed an algal bloom. Some algae later die, and decomposers use oxygen to break them down. If dissolved oxygen falls too low, fish can be harmed.',
+        271, `
+        <g fill="#e5efda" stroke="#91a97b"><rect x="27" y="10" width="406" height="37" rx="8"/><rect x="27" y="63" width="406" height="37" rx="8"/></g>
+        <g fill="#e4eff5" stroke="#8babc1"><rect x="27" y="116" width="406" height="37" rx="8"/><rect x="27" y="169" width="406" height="37" rx="8"/><rect x="27" y="222" width="406" height="37" rx="8"/></g>
+        <path d="M230 47v14m-4-5 4 5 4-5 M230 100v14m-4-5 4 5 4-5 M230 153v14m-4-5 4 5 4-5 M230 206v14m-4-5 4 5 4-5" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="230" y="34">Excess nutrients enter the water</text><text x="230" y="87">Algae can grow rapidly</text><text x="230" y="140">Dead algae supply food for decomposers</text><text x="230" y="193">Decomposer respiration uses dissolved oxygen</text><text x="230" y="246">Low oxygen can harm fish</text></g>`,
+        'The oxygen decline can follow the bloom as algae die and decompose.'),
+    ],
+    'biology-sanitation-sewage-and-community-health': [
+      figure('Follow sewage through separation and biological treatment.',
+        'Screens catch large debris. Primary settling removes solids as sludge. Biological treatment breaks down much of the organic material remaining in the liquid. Further treatment may be required before release or reuse.',
+        263, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="15" y="12" width="288" height="35" rx="8"/><rect x="15" y="74" width="288" height="35" rx="8"/><rect x="15" y="136" width="288" height="35" rx="8"/><rect x="15" y="198" width="288" height="35" rx="8"/></g>
+        <rect x="336" y="74" width="106" height="35" rx="8" fill="#f4e7d4" stroke="#b89b75"/>
+        <path d="M159 47v25m-5-6 5 6 5-6 M159 109v25m-5-6 5 6 5-6 M159 171v25m-5-6 5 6 5-6 M304 91h30m-6-5 6 5-6 5" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle" font-size="15"><text x="159" y="35">Screens remove large debris</text><text x="159" y="97">Primary settling separates solids</text><text x="159" y="159">Microorganisms break down waste</text><text x="159" y="221">Further treatment where needed</text><text x="389" y="97">Sludge</text></g>`,
+        'The diagram shows the liquid route and the sludge separated in primary treatment. Sludge needs separate handling.'),
+    ],
+    'biology-natural-resource-conservation': [
+      figure('Compare conserving organisms in their habitat with conserving them outside it.',
+        'One panel shows an example of in situ conservation in a protected forest. The other shows an example of ex situ conservation in a seed bank.',
+        225, `
+        <rect x="16" y="17" width="209" height="184" rx="9" fill="#e7f0db" stroke="#91a97b"/>
+        <rect x="235" y="17" width="209" height="184" rx="9" fill="#e4eff5" stroke="#8babc1"/>
+        <g fill="#6a9660" stroke="#50784e"><path d="M51 128l24-48 24 48ZM93 128l28-57 28 57ZM142 128l19-41 19 41Z"/></g>
+        <g stroke="#906844" stroke-width="3"><path d="M75 128v14m46-14v14m40-14v14"/></g>
+        <g fill="#f3e7d4" stroke="#91663d"><rect x="270" y="90" width="34" height="48" rx="5"/><rect x="322" y="90" width="34" height="48" rx="5"/><rect x="374" y="90" width="34" height="48" rx="5"/></g>
+        <g fill="#9d754b"><ellipse cx="287" cy="117" rx="5" ry="8"/><ellipse cx="339" cy="117" rx="5" ry="8"/><ellipse cx="391" cy="117" rx="5" ry="8"/></g>
+        <g text-anchor="middle" font-size="15"><text x="120" y="44" font-weight="700">In situ</text><text x="339" y="44" font-weight="700">Ex situ</text><text x="120" y="65">In the natural habitat</text><text x="339" y="65">Outside the natural habitat</text><text x="120" y="171">Protected forest</text><text x="339" y="171">Seed bank</text></g>`,
+        'A seed bank can preserve material for future recovery. Habitat protection also preserves the conditions a wild population needs.'),
+    ],
+    'biology-nigerian-national-parks-and-game-reserves': [
+      figure('Match selected parks and a game reserve to their locations.',
+        'Cross River National Park is in Cross River State. Okomu is in Edo. Kainji Lake is in Niger and Kwara. Gashaka-Gumti is in Adamawa and Taraba. Yankari Game Reserve is in Bauchi.',
+        270, `
+        <rect x="14" y="13" width="432" height="236" rx="8" fill="#edf3f7" stroke="#8babc1"/>
+        <path d="M14 54h432m-432 39h432m-432 39h432m-432 39h432m-432 39h432M261 13v236" fill="none" stroke="#8babc1"/>
+        <g font-size="14"><text x="26" y="39" font-weight="700">Protected area</text><text x="273" y="39" font-weight="700">State or states</text><text x="26" y="79">Cross River National Park</text><text x="273" y="79">Cross River</text><text x="26" y="118">Okomu National Park</text><text x="273" y="118">Edo</text><text x="26" y="157">Kainji Lake National Park</text><text x="273" y="157">Niger and Kwara</text><text x="26" y="196">Gashaka-Gumti National Park</text><text x="273" y="196">Adamawa and Taraba</text><text x="26" y="235">Yankari Game Reserve</text><text x="273" y="235">Bauchi</text></g>`,
+        'Two of the national parks in this comparison cross state boundaries. Yankari is a game reserve.'),
+    ],
     'biology-human-disease-vectors-and-parasites': [
       figure('Compare an insect bite with skin contact in affected fresh water.',
         'Infected blackflies transmit onchocerciasis by biting. Schistosoma larvae can enter the skin during contact with affected freshwater. Freshwater snails support a stage of the parasite.',
