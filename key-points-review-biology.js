@@ -6819,6 +6819,394 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Name the habitat and then the particular condition. Explain how the feature improves survival in that condition.`
+  },
+  {
+    id: 'biology-terrestrial-habitats',
+    title: 'Terrestrial Habitats: Dry Fields, Abandoned Farms and Burrows',
+    body: `1. WHAT MAKES A HABITAT TERRESTRIAL?
+A terrestrial habitat is a place on land where an organism lives. A dry grassy field, a farm left uncultivated and a burrow are all terrestrial habitats. Conditions vary even within a small area. An exposed patch can be hot and dry while nearby soil beneath a log remains cool and moist. A small part of a habitat with its own local conditions is a microhabitat.
+
+Sunlight, soil water, air movement and temperature affect which organisms can live in each place. Food and shelter matter too. An earthworm may occur in moist ground rich in dead plant material, while a grasshopper may feed among sunny grasses. Identify the exact part of the habitat before deciding which conditions the organism experiences.
+
+Example (i)
+The soil near a fallen branch is damp, but the exposed soil beside it is dry. What can the area beneath the branch be called?
+Solution
+A microhabitat. Its moisture and shade differ from nearby surroundings.
+
+Example (ii)
+A student records one temperature for an entire field. Why could it give a poor estimate of the conditions experienced by a worm under a log?
+Solution
+The worm occupies a sheltered microhabitat. Its soil temperature can differ from that of open ground or the air above it. Measure temperature where the worm actually lives.
+
+2. LIFE IN A DRY GRASSY FIELD
+A savanna field is often dominated by grasses, with scattered trees or shrubs in many places. Sun reaches much of the ground. During the dry season water becomes less available and above-ground grass tissue may dry out. Many perennial grasses, which live for more than two years, keep buds near the soil surface. Those buds can produce new shoots after the dry period or after some fires if the lower parts survive.
+
+Grasshoppers feed on grasses and other plants. Some match the colour of dry stems or leaves, which can make them harder for predators to see. Some small mammals hide under grass cover or in burrows during the hottest hours. These responses address different problems, including drying, overheating and predation.
+
+Example (iii)
+How can low-growing buds help a perennial grass recover when its upper leaves have dried or been damaged?
+Solution
+Buds near the base may survive and grow into new leaves and shoots when conditions improve.
+
+Example (iv)
+A brown grasshopper is difficult to see in dead grass but easy to see on green leaves. What does that show about camouflage?
+Solution
+Camouflage depends on the background. The brown colour helps hide it where the surroundings are similar in colour.
+
+3. WHAT CHANGES WHEN FARMING STOPS?
+An abandoned field is a field where cultivation has stopped. Previously exposed soil may be colonised by plants from surviving roots or seeds already in the soil. Wind and animals can also bring seeds. Fast-growing herbs and grasses may cover the ground first. If the field remains undisturbed and conditions permit, shrubs or young trees may later become more common.
+
+Plant cover changes conditions for other organisms. Leaves shade the soil, fallen plant material supplies food for decomposers, and stems provide shelter. Frequent fire, grazing and a shortage of tree seeds can keep a field grassy. The age of a field gives only one clue about what will grow there.
+
+Example (v)
+Name two sources of plants that can appear after cultivation stops.
+Solution
+Seeds or surviving plant parts already in the soil, and seeds carried in from nearby areas, can establish plants.
+
+Example (vi)
+Two nearby fields were abandoned at the same time. One now contains more shrubs, while the other is still grazed frequently and remains grassy. Explain a possible link.
+Solution
+Grazing can repeatedly remove young shoots, limiting shrub establishment. The other field gives shrubs more opportunity to grow if seeds, soil and moisture are suitable.
+
+4. BURROWS AND SMALL SHELTERED HABITATS
+A burrow is a hole or tunnel used for shelter, for example by some rodents, crabs and earthworms. An underground burrow may stay cooler than exposed ground during the day and warmer at night. Its air can also be more humid. Organisms may use the shelter to avoid predators or to reproduce. A shallow opening can still flood, and poor ventilation can limit oxygen in deeper sections.
+
+Compare temperature at the surface and in a burrow over the same day.
+
+To investigate, measure air or soil temperature at matched times using the same type of thermometer. Record how deep each reading is taken. Repeat in several burrows and nearby surface sites. A single reading shows the conditions at that moment. Repeated readings show how strongly each place warms and cools.
+
+Example (vii)
+If midday temperatures are 37 °C at the surface and 28 °C in a burrow, how much cooler is the burrow?
+Solution
+37 − 28 = 9 °C. The midday measurement supports a cooling benefit.
+
+Example (viii)
+In one sample, surface temperatures range from 20 to 38 °C and burrow temperatures range from 24 to 30 °C. Compare the daily ranges.
+Solution
+The surface range is 38 − 20 = 18 °C. The burrow range is 30 − 24 = 6 °C. The burrow changes by 12 °C less across the day.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+More earthworms are found under leaf litter than on bare soil. Both places have the same soil type. Name two local conditions that could explain the difference and one way to check them.
+Solution
+The litter may keep the soil cooler and moister. Compare soil temperature and moisture at the same depth and time in several covered and bare patches. The litter can also supply food.
+
+Example (x)
+A perennial grass and a burrowing rodent both survive a hot dry season. Explain how their features help in different ways.
+Solution
+The grass can keep living buds at its base ready to regrow when water becomes available. The rodent can retreat underground when surface conditions are hottest, reducing exposure to heat and dry air.
+
+DEFINITION OF TERMS
+Terrestrial habitat — A place on land where an organism lives.
+Microhabitat — A small part of a habitat with its own local conditions.
+Savanna — A tropical vegetation type with abundant grasses and often scattered trees or shrubs.
+Perennial — A plant that lives for more than two years.
+Camouflage — Features that make an organism difficult to distinguish from its surroundings.
+Plant cover — Vegetation that partly or completely covers the ground.
+Burrow — A hole or tunnel used by an animal for shelter or other activities.
+Decomposer — An organism that breaks down dead organic material.
+
+QUICK UNDERSTANDING CHECK
+1. Is a dry grass field terrestrial or aquatic? Answer: Terrestrial.
+2. What is a small sheltered part of a habitat with distinct conditions called? Answer: A microhabitat.
+3. Which structures can help perennial grasses regrow from the base? Answer: Living buds near the ground.
+4. Where can a rodent move to avoid midday heat on the surface? Answer: Into a burrow.
+5. What is the range if a site warms from 23 °C to 31 °C? Answer: 8 °C.
+
+PRACTICE CONNECTION
+Name the part of the habitat first. Connect each feature to the local condition it helps the organism survive.`
+  },
+  {
+    id: 'biology-arboreal-habitats',
+    title: 'Arboreal Habitats: The Oil Palm Crown and Other Tree Habitats',
+    body: `1. A TREE CONTAINS SEVERAL HABITATS
+Arboreal means living in trees. An arboreal animal spends much of its time in trees for shelter, movement, feeding or breeding. Arboreal habitats include branches, leaves, bark and tree holes. The canopy is the layer formed by upper branches and leaves. In an oil palm, the crown is the cluster of long leaves called fronds at the top of the trunk.
+
+At the exposed crown, sunlight and wind can be stronger than near the ground. Shaded leaf bases can hold moist debris. Mature fruit bunches may supply food for some animals, while sheltered spaces can offer resting or nesting sites. A tree is one structure with several microhabitats.
+
+Locate the crown and the sheltered leaf bases of an oil palm.
+
+Example (i)
+What is the crown of an oil palm?
+Solution
+The upper region where its fronds spread from the top of the trunk.
+
+Example (ii)
+Two insects are found on the same palm. One lives among sunlit frond tips, while the other shelters in damp debris at the frond bases. What does this show?
+Solution
+Different microhabitats can occur on one tree. The two sites differ in exposure to light, wind and drying.
+
+2. HOW ANIMALS MOVE AND REMAIN ATTACHED
+Life in trees often involves moving across gaps or gripping surfaces at an angle. Many climbing animals use claws, grasping feet or sticky pads. A woodpecker uses clawed toes to grip bark and a stiff tail for support while climbing or feeding. A squirrel can grip branches with its claws and use its tail for balance. Some tree frogs have wide adhesive toe pads that assist climbing on leaves or branches.
+
+A useful feature depends on the surface involved. Claws can hook into rough bark. Adhesive pads can grip suitable smooth surfaces. Birds may fly from one tree to another but still need to perch, cling or land securely.
+
+Example (iii)
+What feature can help a tree frog stay attached to a smooth leaf?
+Solution
+Adhesive toe pads help its feet grip the surface.
+
+Example (iv)
+An animal grips rough bark well with claws but slips on a smooth, wet leaf. What does that tell you about predicting where it can move?
+Solution
+The function of its claws depends on the surface. Rough bark offers places to hook into, while a smooth leaf may offer little purchase.
+
+3. FOOD, SHELTER AND EPIPHYTES
+A tree can offer fruit, seeds, insects and nectar. A bird feeding among leaves may take caterpillars, while a fruit-eating animal may move seeds between trees. A tree hole may shelter an animal from rain or predators. Even on the same branch, different organisms can use different resources.
+
+An epiphyte is a plant that grows on another plant for support. Some orchids and ferns establish themselves above ground and receive light and water in their elevated position. An epiphyte generally takes water and minerals from rain, air, dust or trapped organic material. A parasitic plant such as mistletoe taps into host tissues to draw resources. Where an orchid uses a tree for support without affecting it much, the relationship fits commensalism.
+
+Example (v)
+Why might an epiphytic fern grow on a high branch?
+Solution
+The branch provides support and may give the fern better access to light above a shaded ground layer.
+
+Example (vi)
+An orchid grows on bark and receives rainwater. A second plant on the same branch taps into the host’s water supply. What evidence distinguishes the two?
+Solution
+The orchid uses the branch mainly for support. The second plant obtains water from the host’s living tissues and is parasitic.
+
+4. HOW TO COMPARE TREE MICROHABITATS
+A researcher can compare organisms seen on the exposed side of a tree with those seen on its sheltered side. Use similar viewing areas and observation times, and record light, wind or moisture at each site. On tree trunks, for example, counts in equal-size marked areas can show whether a moss is more common where bark stays damp.
+
+Visibility can affect a survey. Insects hidden deep in leaf bases may be harder to see than insects on open fronds. A count of visible organisms can differ even if the actual numbers are similar. Repeating the survey on several trees and at several times makes a pattern more convincing.
+
+Example (vii)
+A learner compares moss on two sides of a palm. Why should the marked areas be the same size?
+Solution
+Equal areas make the counts comparable. A larger area might contain more moss simply because it includes more bark.
+
+Example (viii)
+A student sees 15 insects on open fronds and only 4 inside shaded leaf bases. Give one reason why this observation alone is weak evidence that insects prefer open fronds.
+Solution
+Insects in shaded leaf bases may be hidden and less likely to be detected. The count could partly reflect visibility.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two canopies have similar light. One retains more moist leaf debris and has more decomposers. Explain a likely connection and name a comparison that would test it.
+Solution
+Moist debris provides organic food and may keep decomposers from drying out. Compare similar-sized samples of debris at different moisture levels while keeping the type and amount of material similar.
+
+Example (x)
+A palm plantation loses tall palms with deep leaf bases. The remaining palms still produce similar amounts of fruit. Why might an insect-eating bird decline even though fruit production stays steady?
+Solution
+The deep leaf bases may have sheltered insects that the bird ate or supplied nesting spaces. Stable fruit production does not show that its food or shelter remained available.
+
+DEFINITION OF TERMS
+Arboreal — Living mainly in trees.
+Canopy — The layer formed by the upper branches and leaves of trees.
+Crown — The leafy upper part of a tree.
+Frond — A large leaf, such as one on an oil palm or fern.
+Epiphyte — A plant that grows on another plant mainly for support.
+Commensalism — An interaction in which one organism benefits and the other is largely unaffected.
+Parasite — An organism that obtains resources from a living host and harms it.
+Detection — Noticing an organism during an observation or survey.
+
+QUICK UNDERSTANDING CHECK
+1. What term describes living mainly in trees? Answer: Arboreal.
+2. What are the large leaves at the top of an oil palm called? Answer: Fronds.
+3. Which feature can help a tree frog grip a leaf? Answer: Adhesive toe pads.
+4. What is a fern that grows on another plant mainly for support called? Answer: An epiphyte.
+5. Why use equal-size patches when comparing moss on two surfaces? Answer: To make the amount found comparable for the same area.
+
+PRACTICE CONNECTION
+Identify the exact tree surface and the resource or condition involved. Explain how a feature helps an organism grip, feed, shelter or avoid drying there.`
+  },
+  {
+    id: 'biology-nigerian-rainforest-and-guinea-savanna',
+    title: 'Nigerian Biomes: Tropical Rainforest and Guinea Savanna',
+    body: `1. WHAT A BIOME IS AND HOW TO LOCATE ONE
+A biome is a broad ecological region recognised mainly by its climate and characteristic vegetation. A single tree hole is a habitat, while the tropical rainforest containing many such habitats is a biome. Similar habitats can occur in different biomes, but the typical vegetation over a wider area gives clues about the biome.
+
+In a broad lowland journey through Nigeria, humid southern forests usually give way farther inland to grasslands with varying amounts of tree cover. Much of the Guinea savanna lies across the centre of the country. Northern Guinea generally has a longer or stronger dry season than southern Guinea. Farther north lie the drier Sudan and Sahel vegetation zones. These zones blend at the edges and are affected by farming, fire, soil and drainage. Coastal swamps and highlands also interrupt the broad pattern.
+
+Read the broad lowland vegetation sequence from south to north.
+
+Example (i)
+What larger unit can contain many separate habitats that share a broad climate and characteristic vegetation?
+Solution
+A biome. A rainforest biome can include tree crowns, streams and shaded forest floors.
+
+Example (ii)
+One patch beside a river contains dense trees within a largely grassy region. Why is that patch alone insufficient to identify the region as rainforest?
+Solution
+The river supplies water locally. The characteristic vegetation of the surrounding region and its seasonal climate give stronger clues about the wider biome.
+
+2. TROPICAL RAINFOREST IN SOUTHERN NIGERIA
+Nigeria’s lowland rainforest occurs in the humid south, inland from many coastal swamps. Warm conditions and abundant rainfall can support tall trees in several layers. Upper leaves intercept much of the sunlight. Shade-tolerant seedlings can survive below them. Climbers called lianas use trees for support as they grow upwards. Epiphytes can use branches as places to establish. Buttress roots are broad outgrowths at the base of some trunks that help support tall trees.
+
+The leaves of some rainforest plants have pointed ends called drip tips that can help water drain quickly. Warm and moist conditions can allow dead material to decompose quickly, with nutrients taken up again by plants. Heavy rain can also leach dissolved nutrients from the soil. A forest with abundant vegetation is no guarantee of deep, fertile topsoil everywhere.
+
+Example (iii)
+Why do many lianas climb rather than remain near the forest floor?
+Solution
+Climbing provides access to stronger light higher in the forest while other plants provide support.
+
+Example (iv)
+A forest has a thick canopy. Young plants beneath it grow faster after one large tree falls. Which new condition can explain their growth?
+Solution
+More light enters through the gap. Seedlings that were light-limited can photosynthesise more and may grow faster if other resources are adequate.
+
+3. SOUTHERN AND NORTHERN GUINEA SAVANNA
+Guinea savanna has a grass layer with trees and shrubs. Southern Guinea, nearer the wetter forest belt, generally receives more rain and often supports taller grasses and denser woodland than northern Guinea. Northern Guinea is generally more seasonal, with a more marked dry period and often more open vegetation. Conditions vary locally, so tree cover alone cannot always distinguish the two.
+
+Some savanna trees, including shea in suitable sites, have roots or seasonal growth patterns that help them persist through dry periods. Some grasses regrow from protected lower parts. Fire, grazing and clearing influence how many young trees reach maturity. During the rains, grasses can grow rapidly. Later they may dry even where many scattered trees remain.
+
+Example (v)
+Which part of Guinea savanna generally has wetter conditions, southern or northern Guinea?
+Solution
+Southern Guinea savanna generally has wetter conditions and a shorter or less severe dry season.
+
+Example (vi)
+Two sites at roughly the same latitude differ in tree cover. The more open site burns often and is heavily grazed. Why should you examine fire and land use before assigning the two sites to different biomes?
+Solution
+Fire and grazing can reduce tree establishment and change vegetation locally. The sites may share a broad climate even though use and disturbance have produced different tree cover.
+
+4. FOREST EDGES, DERIVED SAVANNA AND READING EVIDENCE
+Derived savanna is grassland or open woodland that develops in some areas formerly covered by forest, often after clearing and repeated burning or cultivation. The regional climate may still be able to support forest. Fire can favour grasses that recover from their bases and reduce the survival of young trees. When disturbance changes, woody vegetation may recover if seeds, soil conditions and rainfall allow it.
+
+To identify a likely biome, combine regional position with seasonal rainfall, height and density of grasses and trees, and evidence of flooding or disturbance. For example, tall dense trees across a humid southern landscape support rainforest. An extensive grass layer with scattered trees across the central belt supports Guinea savanna. A recently cleared southern farm needs more evidence.
+
+Example (vii)
+What term fits open grassland on former forest land maintained by repeated clearing and fire?
+Solution
+Derived savanna.
+
+Example (viii)
+A pupil sees short grass on a mown school field in a humid southern town. Does that prove the town is in the Sudan savanna?
+Solution
+No. Mowing controls the height of the grass. Use regional climate and vegetation beyond the managed field to identify the zone.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Station X has a humid climate with tall, nearly continuous tree cover. Station Y has seasonal rainfall, extensive grasses and scattered trees. Which vegetation types fit best, and how would you check for recent land use at Y?
+Solution
+X fits tropical rainforest and Y fits savanna. At Y, check for stumps, cultivation, grazing and signs of recent fire, and compare the site with surrounding areas.
+
+Example (x)
+Two plots receive similar rain. One retains a closed canopy and the other has been cleared and burned repeatedly. Explain why the second might support more sun-loving grasses despite the similar climate.
+Solution
+Clearing allows more light to reach ground level. Repeated burning can suppress young woody plants and favour grasses with surviving basal buds. These changes can produce more open vegetation under the same broad climate.
+
+DEFINITION OF TERMS
+Biome — A broad ecological region with characteristic climate and vegetation.
+Tropical rainforest — A warm, humid forest with abundant rainfall and typically tall, layered vegetation.
+Guinea savanna — A tropical vegetation zone with a broad grass layer and varying tree or shrub cover.
+Canopy — The upper layer formed by branches and leaves.
+Liana — A woody climbing plant.
+Buttress root — A broad projecting root or root flare that helps support some tall trees.
+Dry season — A period of the year with relatively little rainfall.
+Derived savanna — Open grassland or woodland that develops in some formerly forested areas after disturbance.
+
+QUICK UNDERSTANDING CHECK
+1. What broad ecological region is identified by characteristic climate and vegetation? Answer: A biome.
+2. In which broad part of Nigeria is the lowland rainforest belt? Answer: The humid south.
+3. What are woody climbing plants called? Answer: Lianas.
+4. Which part of Guinea savanna is generally wetter? Answer: Southern Guinea.
+5. What type of savanna may follow repeated clearing of former forest? Answer: Derived savanna.
+
+PRACTICE CONNECTION
+Use climate, vegetation and region together. When a site has been cleared, grazed or burned, account for that history before identifying its original vegetation.`
+  },
+  {
+    id: 'biology-nigerian-drylands-and-highlands',
+    title: 'Nigerian Biomes: Sudan Savanna, Semi-Desert and Highlands',
+    body: `1. SUDAN SAVANNA AND THE LONGER DRY SEASON
+The Sudan savanna is a broad vegetation zone across northern Nigeria, generally north of the Guinea savanna and south of the Sahel. Rainfall is strongly seasonal. The dry season is usually longer and more severe than in the Guinea savanna. Much of the vegetation is open, with grasses and scattered trees or shrubs that can withstand seasonal drought.
+
+Some trees shed leaves during dry months, reducing the leaf surfaces from which water is lost. Some woody plants, such as certain acacias, have small leaves and thorns. The small leaf area can reduce water loss, while thorns help deter animals from browsing. Grasses and herbs can grow quickly after rains. Some plants survive the dry period as seeds or as underground parts.
+
+Example (i)
+Which zone normally lies farther north, Guinea savanna or Sudan savanna?
+Solution
+Sudan savanna lies generally north of Guinea savanna.
+
+Example (ii)
+A tree loses most of its leaves shortly after the rains end. How might that change improve survival in the dry season?
+Solution
+Fewer leaves reduce the surface available for transpiration. That can conserve water while uptake from dry soil is limited.
+
+2. THE SAHEL, SEMI-DESERT CONDITIONS AND WATER CONSERVATION
+The Sahel is the dry belt south of the Sahara. Nigeria’s far northern and north-eastern drylands include Sahel vegetation in places. The zone has scarce and irregular rainfall, scattered drought-tolerant shrubs, and grasses that may be short or patchy. In broad school descriptions the driest Nigerian sites may be described as desert-like or semi-desert. The Sahel is a transitional dryland belt south of the much drier core of the Sahara.
+
+A xerophyte is a plant adapted to dry conditions. A thick waxy cuticle slows water loss from exposed surfaces. Small leaves may reduce the area losing water. Some plants have deep roots that reach relatively stable supplies. Others have spreading shallow roots that absorb brief rains before the water evaporates or drains away. Short-lived plants can germinate, flower and set seed during a short rainy period.
+
+Example (iii)
+Why can a thick waxy cuticle help a dryland plant survive?
+Solution
+It slows water loss from the plant’s exposed surfaces.
+
+Example (iv)
+In one habitat moisture is stored well below the surface, while another receives occasional short showers that wet only the topsoil. Which root pattern fits each condition?
+Solution
+Deep roots can reach the water stored lower down. Wide, shallow roots can collect water quickly after short showers near the surface.
+
+3. HIGHLANDS AND MONTANE VEGETATION
+Montane means associated with mountains or high ground. Nigeria’s highlands include the Jos Plateau in Plateau State, the Mambilla Plateau in Taraba State and the Obudu highlands in Cross River State. Increasing altitude generally brings cooler conditions. Slopes can differ in exposure to wind, cloud and rain. A single highland can contain both grassland and forest patches.
+
+Exposed highland slopes may carry grassland, while wetter and more sheltered sites can support montane forest. On a plateau, grazing, fire, farming, soil depth and drainage also affect vegetation. The Jos Plateau has upland grassland and modified vegetation within a wider savanna region. Mambilla and Obudu include highland grasslands and patches of montane forest. Their elevations help explain why their conditions can differ from nearby lowlands.
+
+Compare how sheltered and exposed highland sites can support different vegetation.
+
+Example (v)
+Why can a highland be cooler than a nearby lowland at similar latitude?
+Solution
+Air temperature generally falls with height above sea level, so the higher site can be cooler.
+
+Example (vi)
+Two sites on the same plateau have similar altitude, but one is a sheltered moist valley with trees and the other is an exposed grass-covered slope. Give two possible reasons.
+Solution
+The valley may have more moisture and less wind. The slope may be more exposed or have shallower soil. Grazing and fire could also change local tree cover.
+
+4. DISTINGUISHING DRYLAND AND HIGHLAND GRASSLAND
+Both dry lowlands and highlands can have open vegetation. In a dry lowland, the scarcity and timing of rain strongly influence plant growth. In a highland, cooler temperatures, wind, thin soils and land use can shape the vegetation. Grass height or openness alone cannot identify the cause.
+
+Desertification is land degradation in dry regions. It can be encouraged by drought, loss of plant cover, erosion and some land-use practices. It differs from the general occurrence of a naturally dry biome. Monitoring vegetation over time, rainfall and soil loss helps distinguish a naturally sparse site from land becoming degraded.
+
+Example (vii)
+A grassy site has cool mornings and lies high on the Mambilla Plateau. What clue points to montane conditions?
+Solution
+The high elevation and cooler temperature point to montane conditions.
+
+Example (viii)
+A dry site loses grass after repeated drought and heavy grazing. Why might bare ground then increase even after the next rain?
+Solution
+Loss of plant cover leaves soil open to wind and water erosion. Fewer plants or viable seeds may remain, and degraded soil can hold less water or support less growth.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Site A has sparse thorny shrubs, irregular rain and a long hot dry season. Site B has short grass, cool mornings, frequent mist and nearby forest in sheltered valleys. Identify the better match for each site.
+Solution
+A fits a Sahel or semi-desert dryland. B fits highland grassland near montane forest. The temperature, moisture and position distinguish the two even though both can have open vegetation.
+
+Example (x)
+A survey finds fewer trees in a recently burned highland slope than in a sheltered valley. Design a comparison to test whether wind exposure contributes independently of fire.
+Solution
+Compare several exposed and sheltered sites at similar altitude and with a similar fire history. Record wind and tree cover and, where possible, record soil depth and moisture. A difference tied to exposure across comparable sites supports a wind effect.
+
+DEFINITION OF TERMS
+Sudan savanna — A seasonal northern Nigerian vegetation zone generally drier than the Guinea savanna.
+Sahel — The dry transitional belt south of the Sahara.
+Semi-desert — Very dry land with sparse vegetation, usually transitional to true desert.
+Xerophyte — A plant with features that help it survive in dry conditions.
+Cuticle — A waxy layer on exposed plant surfaces that can slow water loss.
+Montane — Associated with mountains or high-altitude habitats.
+Plateau — A relatively level area of high ground.
+Desertification — Degradation of land in dry regions.
+
+QUICK UNDERSTANDING CHECK
+1. Which zone is generally north of Guinea savanna? Answer: Sudan savanna.
+2. What dry belt lies south of the Sahara? Answer: The Sahel.
+3. What term describes a plant adapted to dry conditions? Answer: Xerophyte.
+4. Name one Nigerian highland associated with montane vegetation. Answer: Jos Plateau, Mambilla Plateau or the Obudu highlands.
+5. What term describes degradation of land in dry regions? Answer: Desertification.
+
+PRACTICE CONNECTION
+Use rainfall and altitude as separate clues. Explain whether water shortage, elevation or local disturbance best fits the features observed.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -6839,6 +7227,57 @@ Name the habitat and then the particular condition. Explain how the feature impr
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-terrestrial-habitats': [
+      figure('Compare temperature at the surface and in a burrow over the same day.',
+        'A graph shows three readings. Surface temperatures are 22, 37 and 30 degrees Celsius at dawn, midday and evening. Burrow temperatures are 25, 28 and 27 degrees Celsius at the same times.',
+        266, `
+        <path d="M78 36v155h340" fill="none" stroke="#527088" stroke-width="2"/>
+        <path d="M78 177h340m-340-35h340m-340-35h340m-340-35h340m-340-35h340" fill="none" stroke="#a7b9c5" stroke-dasharray="4 4"/>
+        <path d="M105 163L248 58l142 49" fill="none" stroke="#a26832" stroke-width="3"/>
+        <path d="M105 142l143-21 142 7" fill="none" stroke="#397389" stroke-width="3"/>
+        <g fill="#a26832"><circle cx="105" cy="163" r="4"/><circle cx="248" cy="58" r="4"/><circle cx="390" cy="107" r="4"/></g>
+        <g fill="#397389"><circle cx="105" cy="142" r="4"/><circle cx="248" cy="121" r="4"/><circle cx="390" cy="128" r="4"/></g>
+        <g font-size="14" text-anchor="end"><text x="71" y="181">20</text><text x="71" y="146">25</text><text x="71" y="111">30</text><text x="71" y="76">35</text><text x="71" y="41">40</text></g>
+        <g font-size="14" text-anchor="middle"><text x="105" y="213">Dawn</text><text x="248" y="213">Midday</text><text x="390" y="213">Evening</text><text transform="translate(30 111) rotate(-90)">Temperature (°C)</text></g>
+        <g font-size="14"><path d="M72 241h30" stroke="#a26832" stroke-width="3"/><text x="111" y="246">Surface</text><path d="M256 241h30" stroke="#397389" stroke-width="3"/><text x="295" y="246">Burrow</text></g>`,
+        'These example readings show a smaller change inside the burrow. Use the same times to make a fair comparison.'),
+    ],
+    'biology-arboreal-habitats': [
+      figure('Locate the crown and the sheltered leaf bases of an oil palm.',
+        'An oil palm has long fronds spreading out from the crown. The bases of the fronds cluster at the top of the trunk. The exposed frond tips extend far beyond them.',
+        246, `
+        <path d="M203 113q-7 53-2 104h21q5-63 1-105Z" fill="#c8a780" stroke="#906844" stroke-width="2.5"/>
+        <path d="M201 149h21m-21 15h21m-21 15h21m-21 15h21" stroke="#906844" stroke-width="2"/>
+        <g fill="#b7d59d" stroke="#5b8658" stroke-width="2">
+          <path d="M213 114Q145 40 48 80Q150 56 207 122Z"/><path d="M213 111Q141 78 70 127Q147 98 211 124Z"/><path d="M210 112Q193 42 125 31Q176 65 206 119Z"/>
+          <path d="M211 113Q255 44 369 68Q271 58 216 120Z"/><path d="M215 112Q287 74 380 126Q286 101 216 123Z"/><path d="M214 111Q223 47 281 25Q245 61 219 123Z"/>
+        </g>
+        <g fill="#986442" stroke="#715034"><ellipse cx="205" cy="124" rx="8" ry="13"/><ellipse cx="221" cy="126" rx="8" ry="13"/></g>
+        <path d="M84 73L64 45H18 M330 100l22 52h89 M226 130l49 54h166 M202 192H78" fill="none" stroke="#527088" stroke-width="1.5"/>
+        <g font-size="15"><text x="18" y="38">Exposed frond tip</text><text x="320" y="168">Spreading frond</text><text x="276" y="200">Sheltered frond bases</text><text x="80" y="185">Trunk</text></g>`,
+        'Fronds form the crown. Their exposed tips and sheltered bases can offer very different conditions for small organisms.'),
+    ],
+    'biology-nigerian-rainforest-and-guinea-savanna': [
+      figure('Read the broad lowland vegetation sequence from south to north.',
+        'A schematic lowland sequence starts with tropical rainforest in the humid south, then southern Guinea, northern Guinea, Sudan and Sahel towards the north. Coastal wetlands and highland zones are not shown.',
+        303, `
+        <g stroke="#88a2a0"><rect x="75" y="18" width="330" height="38" rx="7" fill="#deebcc"/><rect x="75" y="72" width="330" height="38" rx="7" fill="#e6edc5"/><rect x="75" y="126" width="330" height="38" rx="7" fill="#eeeac5"/><rect x="75" y="180" width="330" height="38" rx="7" fill="#f3e5c7"/><rect x="75" y="234" width="330" height="38" rx="7" fill="#f6dfc3"/></g>
+        <path d="M45 31v226m-6-9 6 9 6-9" fill="none" stroke="#527088" stroke-width="2"/>
+        <g font-size="14" text-anchor="middle"><text x="44" y="20">South</text><text x="44" y="276">North</text></g>
+        <g font-size="16" text-anchor="middle"><text x="240" y="42">Tropical rainforest</text><text x="240" y="96">Southern Guinea savanna</text><text x="240" y="150">Northern Guinea savanna</text><text x="240" y="204">Sudan savanna</text><text x="240" y="258">Sahel vegetation</text><text x="240" y="294" font-size="13">Schematic sequence through the lowlands</text></g>`,
+        'Rainfall generally becomes less reliable northwards. The bands are approximate and do not show borders, coastal swamps or highlands.'),
+    ],
+    'biology-nigerian-drylands-and-highlands': [
+      figure('Compare how sheltered and exposed highland sites can support different vegetation.',
+        'A highland cross-section shows an exposed grassy ridge and a sheltered valley that can support forest. Local wind exposure and moisture vary within the highland.',
+        241, `
+        <path d="M13 200Q78 155 114 91Q148 59 188 109Q228 181 282 152Q338 120 447 156V220H13Z" fill="#e7e4cc" stroke="#9b9668" stroke-width="2"/>
+        <g stroke="#678b57" stroke-width="2" fill="none"><path d="M99 111l-1-12m1 12 9-14 M113 98l-3-15m3 15 8-15 M132 83l-2-12m2 12 8-10 M152 84l1-12m-1 12 9-6 M170 94l1-11m-1 11 7-6"/></g>
+        <g fill="#91b77d" stroke="#55754f" stroke-width="1.5"><path d="M208 151l13-28 13 28Z"/><path d="M228 164l15-35 15 35Z"/><path d="M251 164l14-37 14 37Z"/><path d="M274 158l15-32 15 32Z"/></g>
+        <path d="M19 68h75m-8-5 8 5-8 5 M141 76L172 32H228 M262 142l62-48h117" fill="none" stroke="#527088" stroke-width="1.5"/>
+        <g font-size="15"><text x="19" y="59">Wind</text><text x="175" y="25">Exposed grassy ridge</text><text x="313" y="82">Sheltered valley</text><text x="322" y="116">Forest patch</text></g>`,
+        'Elevation can make the whole area cooler. Shelter, moisture, soils and disturbance help determine where grassland or forest develops.'),
+    ],
     'biology-carbon-cycle': [
       figure('Trace how carbon moves between the air, living things and dead material.',
         'Carbon dioxide enters producers by photosynthesis. Feeding moves carbon to consumers. Wastes and death move carbon to dead material. Respiration by organisms, including decomposers, returns carbon dioxide.',
