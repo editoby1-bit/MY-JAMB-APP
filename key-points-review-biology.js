@@ -7989,6 +7989,395 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Match the method to the threat. Follow the movement of water, wind or nutrients, then explain how the practice changes that movement.`
+  },
+  {
+    id: 'biology-human-disease-vectors-and-parasites',
+    title: 'Disease Ecology: Malaria, River Blindness and Freshwater Parasites',
+    body: `1. THE AGENT, THE HOST AND THE ROUTE
+An infectious disease is caused by an infectious agent such as a bacterium, virus, single-celled parasite or parasitic worm. A pathogen is an agent that can cause disease. A host is an organism in or on which an infectious agent lives. A vector is a living carrier that transmits an infectious agent between hosts. An intermediate host supports a stage of the parasite’s development. Mosquitoes, blackflies and freshwater snails have different roles, so start by naming what each one does.
+
+A disease is endemic when it occurs regularly in a particular area or population. An outbreak occurs when cases exceed the number normally expected in a place and time. An endemic disease can still have an outbreak. A disease’s distribution depends on whether its agent and the conditions for its usual transmission route are present.
+
+Example (i)
+A mosquito carries a parasite to a person. Which is the vector and which is the disease agent?
+Solution
+The mosquito is the vector. The parasite is the agent that causes the disease.
+
+Example (ii)
+A district reports malaria every year, but one season has far more cases than expected. What terms describe these two facts?
+Solution
+Regular occurrence describes endemic malaria. The unusual seasonal rise can be an outbreak.
+
+2. MALARIA AND THE MOSQUITO
+Malaria is caused by Plasmodium parasites. It usually spreads through bites from infected female Anopheles mosquitoes. The mosquito carries the parasite. The parasite enters a person and later infects red blood cells. Fever, chills and headache can occur, but those symptoms can have other causes. Malaria testing helps identify the infection.
+
+Anopheles mosquitoes need water for their immature stages. Rainfall and local water conditions can affect how many mosquitoes are present. Insecticide-treated bed nets help prevent bites while people sleep. Reducing unnecessary standing water can help where it is a local breeding source. Community malaria control can also include vaccination of eligible children and early testing and treatment through health services.
+
+Example (iii)
+Which organism directly causes malaria?
+Solution
+Plasmodium. An infected female Anopheles mosquito can transmit it.
+
+Example (iv)
+Two people drink from the same treated water supply, but one sleeps under an insecticide-treated net. Which malaria exposure does the net change?
+Solution
+It reduces exposure to mosquito bites at night. Drinking-water treatment does not address that usual malaria route.
+
+3. ONCHOCERCIASIS AND SCHISTOSOMIASIS
+Onchocerciasis, also called river blindness, is caused by the worm Onchocerca volvulus. Infected blackflies transmit it by biting. The blackflies that carry it are associated with fast-flowing rivers and streams. Infection can cause itching, skin changes or eye damage. Bite prevention and public-health treatment programmes help reduce its impact.
+
+Schistosomiasis, also called bilharzia, is caused by Schistosoma worms. Certain freshwater snails are intermediate hosts. Parasite larvae released from infected snails can enter through skin during contact with affected fresh water. Blood in urine can occur in urinary schistosomiasis. Access to safe water, sanitation and organised treatment help control the disease.
+
+Compare an insect bite with skin contact in affected fresh water.
+
+Example (v)
+Which disease is linked to blackfly bites, onchocerciasis or schistosomiasis?
+Solution
+Onchocerciasis. An infected blackfly transmits the worm by biting.
+
+Example (vi)
+A question describes people who wade in affected freshwater but report no insect bites. Which route in this section still fits?
+Solution
+Schistosomiasis larvae can enter through the skin during contact with affected water. An insect bite is not required.
+
+4. GUINEA-WORM DISEASE AND DRINKING WATER
+Dracunculiasis, commonly called Guinea-worm disease, is caused by the worm Dracunculus medinensis. People can become infected when they swallow untreated water containing infected copepods. A copepod is a tiny aquatic crustacean. In a person with Guinea-worm disease, a painful blister may appear where an adult worm emerges.
+
+Safe drinking water and suitable filters that remove copepods can interrupt this route. Public-health programmes also work to keep infected people and animals from entering drinking-water sources while worms emerge. A pond can be linked to several diseases. The correct prevention depends on how the agent reaches the person.
+
+Example (vii)
+How does a person usually encounter the agent of Guinea-worm disease?
+Solution
+By swallowing untreated drinking water containing infected copepods.
+
+Example (viii)
+A village provides safe drinking water but some residents still wade in affected freshwater. Which route is directly reduced, swallowing infected copepods or entry of schistosome larvae through skin?
+Solution
+Safe drinking water directly reduces swallowing infected copepods. It does not directly protect exposed skin when someone wades in affected water.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Four questions mention malaria, river blindness, urinary schistosomiasis and Guinea-worm disease. Match each to its usual entry route.
+Solution
+Malaria uses an infected mosquito bite. River blindness uses an infected blackfly bite. Urinary schistosomiasis can follow skin contact with affected freshwater. Guinea-worm disease can follow swallowing water with infected copepods.
+
+Example (x)
+A river settlement installs protected drinking-water points and promotes mosquito nets. Why would both actions be useful in a general health programme, and why do they address separate routes?
+Solution
+Protected water points reduce exposure to infections acquired by swallowing unsafe water. Mosquito nets reduce exposure to malaria-carrying bites. Other routes, such as blackfly bites and skin contact with affected water, need measures suited to those exposures.
+
+DEFINITION OF TERMS
+Pathogen — An infectious agent capable of causing disease.
+Host — An organism in or on which an infectious agent lives.
+Vector — A living carrier that transmits an infectious agent between hosts.
+Intermediate host — A host that supports a stage in a parasite’s development.
+Endemic — Regularly present in a particular area or population.
+Outbreak — More cases than usually expected in a place and time.
+Copepod — A small aquatic crustacean.
+Schistosomiasis — An infection caused by Schistosoma worms after their larvae enter through skin in affected freshwater.
+
+QUICK UNDERSTANDING CHECK
+1. Which parasite causes malaria? Answer: Plasmodium.
+2. Which insect transmits onchocerciasis? Answer: An infected blackfly.
+3. Which organisms act as intermediate hosts in schistosomiasis? Answer: Certain freshwater snails.
+4. Are infected copepods involved in Guinea-worm transmission by biting or being swallowed? Answer: Being swallowed in untreated water.
+5. What term describes a disease regularly present in an area? Answer: Endemic.
+
+PRACTICE CONNECTION
+Name the agent, what carries it and how it enters the body. Use the entry route to explain the preventive measure.`
+  },
+  {
+    id: 'biology-food-and-waterborne-infections',
+    title: 'Food- and Waterborne Infections: Cholera, Typhoid and Polio',
+    body: `1. FOLLOW THE FAECAL–ORAL ROUTE
+The faecal–oral route occurs when an infectious agent passed in faeces reaches another person’s mouth. This can happen through contaminated water, food or hands. Contaminated means that a substance contains unwanted material such as infectious agents. Water can look clear and still be contaminated. Safely managed toilets, protected drinking water, handwashing with soap and safe food handling help interrupt different steps.
+
+An infection’s incubation period is the time between infection and the appearance of symptoms. People who carry an agent may sometimes pass it on before they notice illness or without becoming visibly ill. Knowing the route helps choose prevention even when a person’s appearance gives little information about infection.
+
+Trace the route from unsafe sewage to exposure through drinking water.
+
+Example (i)
+Why is clear-looking water alone weak evidence that it is safe to drink?
+Solution
+Disease agents can be too small to see. Clarity does not establish that the water is free of contamination.
+
+Example (ii)
+After a flood, an unsafe toilet leaks into a well. Which two changes interrupt different parts of the exposure route?
+Solution
+Safe containment of waste prevents it reaching the water, and supplying safe drinking water prevents people from swallowing contaminated water. These act at different points.
+
+2. CHOLERA AND WATER LOSS
+Cholera is caused by the bacterium Vibrio cholerae. It is usually acquired by consuming contaminated water or food. Some infected people develop sudden watery diarrhoea. Repeated watery stools can lead to dehydration, which is the loss of too much body water and salts. Severe dehydration is an emergency. Prompt rehydration is central to care, and severe cases need urgent medical attention.
+
+Safe water, sanitation, handwashing and safe food handling reduce exposure. Oral cholera vaccines can be used as part of public-health control. Vaccination and safe water address different parts of the problem. A group becoming ill after using the same water supply can suggest a shared exposure, but testing and public-health investigation are needed to confirm the cause.
+
+Example (iii)
+What immediate danger can follow severe watery diarrhoea in cholera?
+Solution
+Dehydration from rapid loss of water and salts.
+
+Example (iv)
+Explain why rehydration helps a person who is ill while repairing a contaminated water supply protects the community.
+Solution
+Rehydration replaces losses in the person. Repairing the water supply reduces exposure for people who would otherwise drink contaminated water.
+
+3. TYPHOID FEVER AND FOOD HYGIENE
+Typhoid fever is caused by the bacterium Salmonella Typhi. It spreads when people swallow food or water contaminated by faeces from an infected person. Prolonged fever, headache, weakness and stomach symptoms can occur. Some people who have recovered can continue carrying and shedding the bacteria. A carrier can be a source of contamination even when the person feels well.
+
+Safe drinking water, sanitation and handwashing help prevent typhoid. Vaccines can provide protection. Health professionals use tests and choose treatment according to the clinical situation and local patterns of antibiotic resistance. Resistance means bacteria are less affected by an antibiotic that would otherwise work. The name typhoid is distinct from typhus, which refers to different diseases.
+
+Example (v)
+What kind of agent causes typhoid fever?
+Solution
+A bacterium called Salmonella Typhi.
+
+Example (vi)
+Why should food handlers wash their hands with soap even when they feel well?
+Solution
+A person can carry an infectious agent without obvious symptoms. Clean hands reduce the chance of transferring contamination to food.
+
+4. POLIO AND WHY VACCINATION MATTERS
+Poliomyelitis, or polio, is caused by poliovirus. It usually spreads through the faecal–oral route, particularly where sanitation is poor. Many infections produce no obvious symptoms. In some cases the virus damages nerve cells and causes paralysis, which means loss of the ability to move affected muscles.
+
+Polio vaccination helps prevent disease and is central to preventing outbreaks. Safe water, sanitation and hygiene also reduce exposure. Vaccines train the immune system to respond to a particular agent. An antibiotic used against a bacterial infection cannot cure an infection caused by poliovirus.
+
+Example (vii)
+What severe outcome can result if poliovirus damages nerve cells controlling muscles?
+Solution
+Paralysis. Affected muscles may lose their ability to move.
+
+Example (viii)
+Cholera and polio can both spread through contamination involving faeces. Why do they need different vaccines?
+Solution
+They are caused by different agents. A vaccine teaches the immune system to recognise particular features of its target, so protection against one does not automatically cover the other.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A flood is followed by a rise in severe watery diarrhoea, and several affected households used the same damaged well. Explain the clue, the immediate risk and why the clue cannot confirm the agent alone.
+Solution
+The common well suggests a shared water exposure. Severe watery diarrhoea can quickly cause dehydration. Cholera is one possibility, but other infections can also cause diarrhoea, so a public-health investigation and testing are needed.
+
+Example (x)
+Compare cholera, typhoid and polio by agent type. Then give one community measure that can reduce exposure to all three.
+Solution
+Cholera and typhoid are bacterial diseases. Polio is viral. Safe disposal of faeces protects food and water and can reduce exposure through the faecal–oral route.
+
+DEFINITION OF TERMS
+Faecal–oral route — Transmission when an agent from faeces reaches the mouth.
+Contamination — The presence of unwanted material such as an infectious agent.
+Incubation period — The time from infection to the appearance of symptoms.
+Dehydration — Loss of too much body water, often with loss of salts.
+Carrier — A person or organism that harbours and may pass on an infectious agent, sometimes without symptoms.
+Antibiotic resistance — Reduced susceptibility of bacteria to an antibiotic.
+Paralysis — Loss of the ability to move affected muscles.
+Sanitation — Measures for safely managing human waste and maintaining hygienic surroundings.
+
+QUICK UNDERSTANDING CHECK
+1. Which route links unsafe sewage to contaminated drinking water? Answer: The faecal–oral route.
+2. Which bacterium causes cholera? Answer: Vibrio cholerae.
+3. Which bacterium causes typhoid fever? Answer: Salmonella Typhi.
+4. Is polio caused by a virus or a bacterium? Answer: A virus.
+5. What risk rises when watery diarrhoea causes heavy loss of water and salts? Answer: Dehydration.
+
+PRACTICE CONNECTION
+For a shared route, explain the measure that stops exposure. Then identify the agent before comparing disease-specific measures.`
+  },
+  {
+    id: 'biology-respiratory-and-sexually-transmitted-infections',
+    title: 'Respiratory and Sexually Transmitted Infections',
+    body: `1. TUBERCULOSIS AND SHARED INDOOR AIR
+Tuberculosis, or TB, is caused by Mycobacterium tuberculosis bacteria. It often affects the lungs. People with infectious TB in the lungs can release the bacteria into the air. Other people may breathe them in. Shared indoor air and poor ventilation can increase exposure. Ventilation brings in fresh air and removes some of the air that people have already breathed out.
+
+A person can have TB infection without signs of active disease and without being infectious. Active TB in the lungs can cause a lasting cough, fever, night sweats or weight loss. Testing can distinguish TB from other causes. Finding active cases and completing the treatment prescribed by health professionals help reduce illness and transmission.
+
+Example (i)
+Which route usually spreads infectious pulmonary TB?
+Solution
+People can inhale bacteria in air shared with someone who has infectious TB of the lungs.
+
+Example (ii)
+Why does a room with good ventilation address TB exposure more directly than treating its drinking water?
+Solution
+Ventilation reduces the amount of potentially contaminated air that builds up indoors. TB usually spreads by inhalation rather than by drinking water.
+
+2. MENINGITIS AND CLOSE CONTACT
+Meningitis is inflammation of the protective membranes around the brain and spinal cord. Different agents can cause it. Meningococcal meningitis is a bacterial form caused by Neisseria meningitidis. These bacteria can spread through respiratory or throat secretions during close contact. Crowding can increase opportunities for such contact. In the African meningitis belt, outbreaks often occur during the dry season.
+
+Fever, severe headache and stiffness of the neck can occur. Suspected meningitis needs urgent medical assessment. Vaccines can protect against particular causes or groups of meningococcal bacteria. Public-health teams can investigate clusters and advise on vaccination or other measures for affected communities.
+
+Example (iii)
+What structures are inflamed in meningitis?
+Solution
+The membranes around the brain and spinal cord.
+
+Example (iv)
+Why does vaccination against one group of meningococcal bacteria fail to prevent every case of meningitis?
+Solution
+Meningitis has several causes. The vaccine provides protection against the causes or bacterial groups it targets.
+
+3. GONORRHOEA, SYPHILIS AND ASYMPTOMATIC INFECTION
+A sexually transmitted infection, or STI, is an infection that can pass through sexual contact. Some can also pass from mother to baby during pregnancy or birth. Gonorrhoea and syphilis are bacterial infections. Gonorrhoea may cause pain when passing urine or unusual discharge. Early syphilis may cause a painless sore. Both can occur without obvious symptoms, so appearance alone cannot establish whether someone has an infection.
+
+Correct and consistent condom use reduces the risk of many STIs. Testing and appropriate treatment through health services help prevent complications and further spread. Some infections can cause harm even when symptoms disappear. Gonorrhoea and syphilis have different bacterial causes and should be evaluated and treated by qualified health professionals.
+
+Example (v)
+Does the absence of visible symptoms rule out gonorrhoea or syphilis?
+Solution
+No. A person can have an infection without noticing symptoms.
+
+Example (vi)
+Two people assume there is no need for testing because a painless sore healed. Why is this reasoning unreliable?
+Solution
+Symptoms can disappear while an infection remains. Testing through a health service can help establish the cause and guide treatment.
+
+4. HIV, AIDS AND PREVENTION
+HIV is the human immunodeficiency virus. It damages parts of the immune system, including CD4 cells that help coordinate responses to infection. AIDS is the most advanced stage of HIV infection. With effective treatment, people with HIV can live healthy lives and may never develop AIDS. Antiretroviral therapy controls HIV by reducing the amount of virus in the body.
+
+HIV can pass through certain body fluids, including through sexual contact, use of shared contaminated needles and transmission from mother to child. It does not spread through ordinary social contact such as sharing a classroom, shaking hands or eating together. HIV testing, prevention and ongoing treatment services protect health and help prevent transmission.
+
+Match each infection to the route that matters for prevention.
+
+Example (vii)
+What is the difference between HIV and AIDS?
+Solution
+HIV is the virus. AIDS is the most advanced stage of the infection it causes.
+
+Example (viii)
+A learner thinks sharing an ordinary meal spreads HIV because other infections can spread through food. What is wrong with that comparison?
+Solution
+HIV’s usual transmission routes require particular forms of contact with certain body fluids. Eating an ordinary meal together is not one of those routes.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A crowded classroom begins a health campaign about TB and HIV. Give one way to reduce TB exposure and explain why ordinary classroom contact does not pose the same risk for HIV.
+Solution
+Improving ventilation reduces the build-up of airborne particles that can carry TB bacteria. Ordinary contact in a classroom does not transmit HIV, which needs particular exposure to certain body fluids.
+
+Example (x)
+How can meningitis, gonorrhoea and HIV require different prevention even though all are infectious?
+Solution
+Their agents use different routes. Vaccination against particular meningitis-causing agents can prevent some cases. Condoms and testing reduce exposure and onward transmission of gonorrhoea and HIV through sexual contact. Sterile needles also help prevent blood-borne HIV transmission.
+
+DEFINITION OF TERMS
+Pulmonary — Relating to the lungs.
+Ventilation — Exchange of indoor air with fresh air.
+Meningitis — Inflammation of the membranes surrounding the brain and spinal cord.
+Meningococcus — A bacterium that can cause meningitis.
+STI — An infection that can be transmitted through sexual contact.
+Asymptomatic — Having an infection without noticeable symptoms.
+HIV — A virus that damages key parts of the immune system.
+AIDS — The most advanced stage of HIV infection.
+Antiretroviral therapy — Treatment that uses medicines to control HIV.
+
+QUICK UNDERSTANDING CHECK
+1. Is pulmonary TB usually spread by inhaling shared air or by drinking water? Answer: Inhaling shared air.
+2. What is inflammation of the membranes around the brain and spinal cord called? Answer: Meningitis.
+3. Are gonorrhoea and syphilis bacterial infections? Answer: Yes.
+4. Does ordinary social contact spread HIV? Answer: No.
+5. What is the name of the advanced stage of HIV infection? Answer: AIDS.
+
+PRACTICE CONNECTION
+Separate the agent, route and symptoms. Choose prevention for the route described. Treat symptoms as clues because they can overlap.`
+  },
+  {
+    id: 'biology-vaccination-and-community-disease-control',
+    title: 'Immunity, Vaccination and Community Disease Control',
+    body: `1. HOW THE BODY RECOGNISES AN AGENT
+Immunity is the ability to resist or respond to infection. Skin and mucus help stop many agents entering the body. If an agent enters, immune cells can recognise features on it. An antigen is a feature that can be recognised by the immune system. Antibodies are proteins made by certain immune cells. They can bind to matching antigens and help neutralise an agent or mark it for removal.
+
+During an immune response, some cells become memory cells. They can help the body respond more quickly when it meets the same antigen again. This ability is called immune memory. Because different agents have different antigens, a response prepared against one agent may do little against another.
+
+Example (i)
+What is the difference between an antigen and an antibody?
+Solution
+An antigen is a feature the immune system can recognise. An antibody is a protein that binds to a matching antigen.
+
+Example (ii)
+Someone has immune memory against one virus. Why may that memory do little when they meet a different virus?
+Solution
+The new virus may have different antigens. Memory cells prepared for the first virus may not recognise the second well.
+
+2. WHAT VACCINATION AND INOCULATION MEAN
+A vaccine presents antigens or gives the body instructions to make an antigen, so the immune system can practise recognising it. Vaccination means giving a vaccine. In school health questions, inoculation often means the deliberate introduction of vaccine material to produce protection. Vaccines can be given in different ways, including by mouth or by injection, depending on the vaccine.
+
+Vaccination usually gives active immunity because the person’s own immune system produces a response and can form memory cells. Protection takes time to develop. Some vaccines need several doses or later booster doses to strengthen or maintain protection. Immunisation is the process by which a person becomes protected, often by vaccination.
+
+Follow the sequence from vaccination to a faster later immune response.
+
+Example (iii)
+Why is immunity from vaccination called active?
+Solution
+The vaccinated person’s own immune system responds and makes antibodies or other protective responses and memory cells.
+
+Example (iv)
+Why can a learner receive a vaccine today and still need protection from exposure tomorrow?
+Solution
+Immune responses take time to develop. Vaccination does not guarantee immediate or complete protection.
+
+3. ACTIVE IMMUNITY, PASSIVE IMMUNITY AND COMMUNITY PROTECTION
+In passive immunity, a person receives ready-made antibodies. For example, some antibodies pass from mother to baby during pregnancy. They can provide immediate temporary protection but do not by themselves create long-lasting immune memory in the baby. With active immunity, the body makes the response and may develop memory cells. Vaccination helps a person gain such protection without first having the disease.
+
+Community protection can occur when vaccination reduces transmission enough to make it harder for an agent to move through a population. This helps protect some people who are especially vulnerable or cannot receive a particular vaccine. The effect varies with the disease, the vaccine and how many people are protected. High overall coverage can still leave some neighbourhoods or groups with low coverage.
+
+Example (v)
+A newborn receives some antibodies from its mother. Is this active or passive immunity?
+Solution
+Passive immunity. The antibodies are already made when the baby receives them.
+
+Example (vi)
+Two districts have the same overall vaccination coverage. One has pockets with very low coverage. Why can outbreaks still occur there?
+Solution
+People with less protection are clustered together. If infection reaches one of those groups, it may find more people it can infect despite the district-wide average.
+
+4. MATCH MEASURES TO THE ROUTE
+Community disease control uses several measures together. Safe water and sanitation reduce faecal–oral exposure. Ventilation reduces the build-up of infectious particles in shared air. Bed nets reduce mosquito bites. Vaccines can prevent particular diseases, while testing and appropriate treatment can identify and help manage existing infections. These measures work at different points.
+
+Surveillance means collecting and reviewing health data to detect patterns and changes. If cases rise, health workers can compare the number with what is expected, check locations and possible exposures, and use testing to investigate the cause. A rise in reports may reflect more illness or improved detection, so look for more than one clue.
+
+Example (vii)
+Which measure is more directly matched to a mosquito-borne infection, a bed net or improved room ventilation?
+Solution
+A bed net directly reduces mosquito bites while people sleep. Ventilation addresses infections spread through shared air.
+
+Example (viii)
+A town reports more cases after opening more testing clinics. Why is the rise alone insufficient to show that transmission increased?
+Solution
+Better access to testing can find cases that would previously have been missed. Compare trends with testing activity and other evidence.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A person receives ready-made antibodies in one situation and a vaccine in another. Compare speed of protection and likelihood of immune memory.
+Solution
+Ready-made antibodies can act promptly but their protection usually fades without creating immune memory. A vaccine takes time to stimulate an active response and can leave memory cells that help protect later.
+
+Example (x)
+A school plans action against a vaccine-preventable disease that commonly spreads when people swallow contaminated food or water. Explain why the programme may combine vaccination, safe water and surveillance.
+Solution
+Vaccination helps prepare an individual’s immune response. Safe water reduces exposure to the agent. Surveillance helps identify a rise or cluster so health teams can investigate and respond.
+
+DEFINITION OF TERMS
+Immunity — The ability to resist or respond to an infection.
+Antigen — A feature that can be recognised by the immune system.
+Antibody — A protein made by immune cells that binds to a matching antigen.
+Immune memory — The ability to respond more quickly after recognising a familiar antigen.
+Vaccination — Giving a vaccine to stimulate protection.
+Active immunity — Protection produced by the body’s own immune response.
+Passive immunity — Protection gained by receiving ready-made antibodies.
+Surveillance — Collection and review of health data to identify patterns or changes.
+
+QUICK UNDERSTANDING CHECK
+1. What protein binds to a matching antigen? Answer: An antibody.
+2. Which cells help the body respond faster to a familiar antigen? Answer: Memory cells.
+3. Does vaccination usually give active or passive immunity? Answer: Active immunity.
+4. What form of immunity comes from receiving ready-made antibodies? Answer: Passive immunity.
+5. What is the collection and review of health data to detect change called? Answer: Surveillance.
+
+PRACTICE CONNECTION
+Identify whether the question asks about reducing exposure, preparing immunity, or helping someone with an existing infection.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -8009,6 +8398,44 @@ Match the method to the threat. Follow the movement of water, wind or nutrients,
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-human-disease-vectors-and-parasites': [
+      figure('Compare an insect bite with skin contact in affected fresh water.',
+        'Infected blackflies transmit onchocerciasis by biting. Schistosoma larvae can enter the skin during contact with affected freshwater. Freshwater snails support a stage of the parasite.',
+        215, `
+        <g fill="#f4e7d4" stroke="#b89b75"><rect x="15" y="14" width="208" height="176" rx="9"/></g>
+        <g fill="#e8eff5" stroke="#8babc1"><rect x="236" y="14" width="208" height="176" rx="9"/></g>
+        <path d="M119 87v43m-5-7 5 7 5-7 M340 87v43m-5-7 5 7 5-7" stroke="#527088" stroke-width="2" fill="none"/>
+        <g text-anchor="middle"><g font-size="16" font-weight="700"><text x="119" y="42">Onchocerciasis</text><text x="340" y="42">Schistosomiasis</text></g><g font-size="14"><text x="119" y="78">Infected blackfly</text><text x="340" y="78">Larvae in affected water</text><text x="119" y="155">Entry through a bite</text><text x="340" y="155">Entry through exposed skin</text></g></g>`,
+        'A blackfly is a vector. A freshwater snail is an intermediate host for schistosomes. These two infections involve different exposures.'),
+    ],
+    'biology-food-and-waterborne-infections': [
+      figure('Trace the route from unsafe sewage to exposure through drinking water.',
+        'Unsafe sewage can contaminate drinking water. Swallowing contaminated water can expose someone to infection. Safe sewage disposal and safe drinking water can interrupt the route.',
+        247, `
+        <g fill="#edf4e2" stroke="#9bab83"><rect x="20" y="11" width="240" height="42" rx="8"/><rect x="20" y="88" width="240" height="42" rx="8"/><rect x="20" y="165" width="240" height="42" rx="8"/></g>
+        <g fill="#e2eef7" stroke="#8babc1"><rect x="293" y="52" width="151" height="48" rx="7"/><rect x="293" y="131" width="151" height="48" rx="7"/></g>
+        <path d="M140 54v31m-5-7 5 7 5-7 M140 131v31m-5-7 5 7 5-7 M156 70h126m-126 77h126" stroke="#527088" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="140" y="37">Unsafe sewage</text><text x="140" y="114">Contaminated water</text><text x="140" y="191">Water is swallowed</text><text x="369" y="72" font-size="13">Safe sewage disposal</text><text x="369" y="89" font-size="13">helps block this step.</text><text x="369" y="150" font-size="13">Safe drinking water</text><text x="369" y="167" font-size="13">prevents this exposure.</text><text x="230" y="231" font-size="14">Handwashing with soap also reduces transfer.</text></g>`,
+        'Water is one route. Contaminated food or hands can also carry infectious agents to the mouth.'),
+    ],
+    'biology-respiratory-and-sexually-transmitted-infections': [
+      figure('Match each infection to the route that matters for prevention.',
+        'Pulmonary tuberculosis can spread through shared air. Meningococcal infection can spread through respiratory and throat secretions in close contact. Gonorrhoea commonly spreads through sexual contact.',
+        230, `
+        <rect x="15" y="15" width="430" height="185" rx="8" fill="#eef3f7" stroke="#8babc1"/>
+        <path d="M15 53h430m-430 45h430m-430 51h430M182 15v185" stroke="#8babc1" fill="none"/>
+        <g font-size="14"><text x="28" y="39" font-weight="700">Example</text><text x="194" y="39" font-weight="700">Route to think about</text><text x="28" y="81">Pulmonary TB</text><text x="194" y="81">Breathing contaminated shared air</text><text x="28" y="122">Meningococcal infection</text><text x="194" y="116">Respiratory or throat secretions</text><text x="194" y="135">during close contact</text><text x="28" y="181">Gonorrhoea</text><text x="194" y="181">Sexual contact</text></g>`,
+        'The word infectious does not imply a single route. Use the route described to choose a prevention measure.'),
+    ],
+    'biology-vaccination-and-community-disease-control': [
+      figure('Follow the sequence from vaccination to a faster later immune response.',
+        'A vaccine provides an antigen or instructions to make it. The immune system responds and can form memory cells. On later exposure, memory cells can help the body respond faster.',
+        247, `
+        <g fill="#e2eef7" stroke="#8babc1"><rect x="24" y="10" width="412" height="39" rx="8"/><rect x="24" y="68" width="412" height="39" rx="8"/><rect x="24" y="126" width="412" height="39" rx="8"/><rect x="24" y="184" width="412" height="39" rx="8"/></g>
+        <path d="M230 49v17m-5-6 5 6 5-6 M230 107v17m-5-6 5 6 5-6 M230 165v17m-5-6 5 6 5-6" stroke="#527088" stroke-width="2" fill="none"/>
+        <g text-anchor="middle" font-size="15"><text x="230" y="35">Vaccine presents an antigen or its instructions</text><text x="230" y="93">The immune system responds</text><text x="230" y="151">Memory cells can remain afterwards</text><text x="230" y="209">A later response can be faster</text></g>`,
+        'This is active immunity because the person’s own immune system learns to recognise the antigen.'),
+    ],
     'biology-soil-types-and-components': [
       figure('Compare the size of sand, silt and clay particles.',
         'A relative-size illustration shows sand as the largest particles, silt as smaller and clay as the finest particles. The drawings are not to scale.',
