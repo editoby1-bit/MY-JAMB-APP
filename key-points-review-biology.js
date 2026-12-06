@@ -8766,6 +8766,403 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 For each example, learn its name, state or states, habitat and one reason it is protected.`
+  },
+  {
+    id: 'biology-variation-and-frequency',
+    title: 'Variation in Populations: Appearance, Measurements and Fingerprints',
+    body: `1. WHAT VARIATION MEANS
+Variation means differences among individuals of the same species. Two maize plants may differ in height. Chickens can differ in feather colour, and fish of the same species may differ in the markings on their scales. Morphological variation concerns form or appearance. Height, mass, skin tone, hair colour, eye colour and visible patterns are examples of characteristics that can be compared.
+
+A phenotype is an observable or measurable characteristic of an organism. Inherited information can influence a phenotype, and so can the environment in which it develops. Plants grown in different amounts of light can differ in size even when their inherited information is very similar. Plants grown together can also differ because of inherited differences.
+
+Example (i)
+The feathers of two chickens of the same species have different patterns. What kind of variation is being observed?
+Solution
+Morphological variation, because the difference is in a visible feature.
+
+Example (ii)
+Two maize plants grown from seed have different heights. Why is this observation alone insufficient to decide whether the difference was inherited?
+Solution
+Their inherited information may differ. Their light, water, soil or growing conditions could also differ. A fair comparison would keep the growing conditions similar and include several plants.
+
+2. CONTINUOUS AND DISCONTINUOUS VARIATION
+Continuous variation has many possible values across a range. Height and body mass are familiar examples. People of the same age can have many different heights, including values in between the shortest and tallest. A characteristic can still be continuous when it is recorded to the nearest centimetre or sorted into intervals for a graph.
+
+Discontinuous variation has distinct categories. In the usual ABO classification, a person belongs to group A, B, AB or O. There is no ordinary category halfway between A and B. A category can be useful for description without showing that the whole characteristic depends on one gene. Skin tone often varies across a range. Some visible patterns, such as the broad shape of a fingerprint, can be sorted into groups.
+
+Example (iii)
+Is height continuous or discontinuous variation?
+Solution
+Continuous. Heights can take many intermediate values within a range.
+
+Example (iv)
+Heights are grouped into short, medium and tall bins. Have the original heights become a discontinuous characteristic?
+Solution
+No. The categories were made for recording. The original heights can still take intermediate values.
+
+3. RECORDING MEASUREMENTS AND PLOTTING FREQUENCY
+Frequency means how many observations fall in a category or interval. To compare heights within an age group, use the same method and unit. For example, measure from the floor to the top of the head with shoes removed. For body mass use the same scale and comparable conditions. Use anonymous records or sample data for class graphs. When grouping values, avoid counting values at an interval boundary twice.
+
+A histogram shows the frequencies of measured values grouped into intervals. In an equal-width histogram the bars touch and their heights show the frequencies. The horizontal axis shows the values or intervals and the vertical axis shows the frequency. For a named category such as ABO blood group, a bar chart normally leaves spaces between bars because the categories are separate.
+
+Read the most frequent height interval and the number of measurements in the histogram.
+
+Example (v)
+A height histogram has bar heights of 2, 5, 8, 4 and 1. How many measurements were recorded?
+Solution
+Total frequency = 2 + 5 + 8 + 4 + 1 = 20 measurements.
+
+Example (vi)
+In a sample of 20 learners, 8 heights fall from 150 cm up to but excluding 155 cm. What percentage lies in that interval?
+Solution
+Percentage = 8 ÷ 20 × 100 = 40%. A height of exactly 155 cm goes in the next interval when this boundary rule is used.
+
+4. FINGERPRINTS AND IDENTIFICATION
+A fingerprint is the pattern left by the ridges on a finger. Broad patterns are commonly grouped as arches, loops and whorls. An arch rises across the finger, a loop bends back towards the side it entered from, and a whorl commonly has a circular or spiral arrangement. The main pattern helps classify a print.
+
+Many people share the same main pattern. Examiners compare finer details such as where ridges end or divide, and whether enough clear detail is present. Identical twins can share much of their inherited information and still have different fingerprints because details also develop under different local conditions before birth. A print can support identification. It does not by itself explain when or why the finger touched a surface.
+
+Compare the three broad fingerprint patterns.
+
+Example (vii)
+Two people both have loop patterns on their index fingers. Does that place them in the same broad category?
+Solution
+Yes. Loop is a shared category. Fine ridge details are needed to compare the actual prints.
+
+Example (viii)
+Why might a smudged print reveal a broad whorl but still be unsuitable for identifying an individual?
+Solution
+The large pattern may be visible while the smaller ridge endings and divisions are unclear. Many individuals share a whorl.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A class records heights and blood groups for a set of anonymous data. Which graph suits each, and what should appear on the horizontal axis?
+Solution
+Use a histogram with height intervals on the horizontal axis for the grouped measurements. Use a bar chart with labels A, B, AB and O on the horizontal axis for blood groups.
+
+Example (x)
+Two plant varieties are grown in both sunny and shaded plots. One variety is taller in both plots, and both grow taller in the sunny plots. What can the results suggest?
+Solution
+A difference between the varieties under similar conditions supports an inherited contribution. The within-variety difference between sun and shade supports an environmental contribution. Repeated plots help check that the effects are consistent.
+
+DEFINITION OF TERMS
+Variation — Differences among individuals of the same species.
+Morphological variation — Differences in physical form or appearance.
+Phenotype — An observable or measurable characteristic of an organism.
+Continuous variation — Variation with many intermediate values across a range.
+Discontinuous variation — Variation that can be placed into distinct categories.
+Frequency — The number of observations in an interval or category.
+Histogram — A graph of measured values grouped into intervals, drawn with touching bars.
+Fingerprint — A pattern made by ridges on the surface of a finger.
+
+QUICK UNDERSTANDING CHECK
+1. Is colour pattern an example of morphological variation? Answer: Yes.
+2. Is body mass usually continuous or discontinuous? Answer: Continuous.
+3. Which graph suits grouped height measurements with equal-width intervals? Answer: A histogram.
+4. What three broad patterns are commonly used to classify fingerprints? Answer: Arches, loops and whorls.
+5. Why can two loop prints still come from different people? Answer: Their fine ridge details can differ.
+
+PRACTICE CONNECTION
+Decide whether the observations are measured along a range or recorded as separate categories. Then choose a suitable graph or comparison.`
+  },
+  {
+    id: 'biology-physiological-variation-and-abo',
+    title: 'Physiological Variation: Tongue Rolling, PTC Tasting and ABO Blood Groups',
+    body: `1. VARIATION IN WHAT THE BODY CAN DO
+Physiological variation means differences in body function or response. Two people can respond differently to the same bitter substance. Two people can also differ in whether they can deliberately roll the side edges of the tongue upwards. These observations can be recorded in categories, for example roll or unable to roll during the observation.
+
+A recording category describes the result under the conditions used. Tongue rolling does not reliably follow a simple one-gene dominant–recessive pattern. Some people can learn it or perform it inconsistently. A category such as roller therefore does not tell you a person’s exact inherited information.
+
+Example (i)
+Which is physiological variation, ability to roll the tongue or height?
+Solution
+Ability to roll the tongue concerns a body action and is classed as physiological variation in this syllabus. Height is a measurable feature of body form.
+
+Example (ii)
+A learner can roll the tongue after practising, although they could not do it in the first observation. What does that show about using the first result to infer a genotype?
+Solution
+The observed ability can change with practice or technique. The first result alone does not reveal which gene variants the learner carries.
+
+2. PTC TASTING AND HOW TO INTERPRET A RESULT
+Phenylthiocarbamide, usually shortened to PTC, is a substance that tastes bitter to many people. A variation in a gene for a bitter taste receptor, TAS2R38, helps explain why people differ in sensitivity. Some people perceive strong bitterness and others perceive little or none. More than one factor can affect the strength of the response.
+
+A class table may group results as taster and non-taster. These are categories based on a particular observation. Two tasters may still report different strengths of bitterness. For exam questions, classify the recorded response as requested and avoid assuming that a two-category table identifies one exact genotype for everybody.
+
+Example (iii)
+What sense is compared in an observation of PTC tasting?
+Solution
+Taste. The observation records whether or how strongly a person senses PTC bitterness.
+
+Example (iv)
+A table records 14 strong responses, 6 weak responses and 5 with no bitterness. If strong and weak both count as tasting, what percentage are tasters?
+Solution
+Tasters = 14 + 6 = 20. Total = 25. Percentage = 20 ÷ 25 × 100 = 80%.
+
+3. ABO GROUPS AND THE RED-CELL MODEL
+ABO blood groups depend on marker molecules called A and B antigens on red blood cells. Group A has A antigen, group B has B antigen, group AB has both, and group O has neither A nor B antigen. Plasma is the liquid part of blood. It can contain antibodies against the A or B antigen that a person lacks. For example, a group A person usually has anti-B antibodies.
+
+In a simplified model of red-cell transfusion, compare donor red-cell antigens with recipient plasma antibodies. If an antibody binds to an antigen it recognises, it can cause agglutination, or clumping, and a harmful reaction. On ABO alone, group O red cells have neither A nor B marker, and a group AB recipient usually has neither anti-A nor anti-B. Actual transfusion involves checks by a blood service, including the RhD group, other relevant factors and compatibility testing. Rules for donated plasma differ from rules for donated red cells.
+
+Compare antigens on red cells with antibodies usually present in plasma.
+
+Example (v)
+In the ABO model, what A or B antigens are found on group AB red cells?
+Solution
+Both A and B antigens.
+
+Example (vi)
+In an ABO-only red-cell question, why are group B donor red cells incompatible with a group A recipient?
+Solution
+The donor’s red cells carry B antigen. The group A recipient usually has anti-B antibodies that can bind to that antigen.
+
+4. WHAT BLOOD GROUPS CAN SHOW ABOUT INHERITANCE
+An allele is a version of a gene. In the usual ABO model, a child receives one ABO allele from each biological parent. The three common alleles can be written Iᴬ, Iᴮ and i. Iᴬ and Iᴮ are codominant, meaning both are expressed together as group AB. Group O commonly has two i alleles. Group A can have IᴬIᴬ or Iᴬi, and group B can have IᴮIᴮ or Iᴮi. A genotype is the combination of alleles an individual has for a stated gene or trait.
+
+In classroom paternity questions, a blood group can be used to exclude a proposed parent under the usual ABO model when the necessary allele cannot be supplied. A compatible group cannot establish identity because many people share it. DNA testing used by an appropriate service compares far more inherited markers.
+
+Example (vii)
+What is the genotype of group O in the usual ABO model?
+Solution
+ii. The person received i from each biological parent.
+
+Example (viii)
+A group O child has one confirmed group A parent. Under the usual ABO model, can a group AB adult be the child’s other biological parent?
+Solution
+No under the stated model. The child needs an i allele from each parent. The group A parent can carry i, but a usual AB genotype is IᴬIᴮ and has no i to pass on.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two biological parents have groups A and B and have a group O child. Under the usual ABO model, what must both parents carry?
+Solution
+Both must carry i because the child is ii. The group A parent is therefore Iᴬi and the group B parent is Iᴮi.
+
+Example (x)
+A learner sees that group O red cells have neither A nor B antigen and concludes that group O plasma is also compatible with any ABO group. Explain the error.
+Solution
+The red cells and the plasma contain different relevant components. Group O red cells lack A and B antigens, but group O plasma usually contains both anti-A and anti-B. The red-cell rule does not transfer to plasma.
+
+DEFINITION OF TERMS
+Physiological variation — Differences in body functions or responses among individuals.
+PTC — A compound that tastes bitter to many people, with sensitivity differing among individuals.
+Antigen — A marker or other feature that can be recognised by the immune system.
+Antibody — A protein that binds to a matching antigen.
+Agglutination — Clumping that can occur when antibodies bind to antigens on cells.
+Allele — A version of a gene.
+Genotype — The combination of alleles an organism has for a stated gene or trait.
+Codominance — A pattern in which both alleles are expressed in the same individual.
+RhD — A red-cell antigen used with ABO and other information in blood-group assessment.
+
+QUICK UNDERSTANDING CHECK
+1. Does tongue rolling reliably identify one simple Mendelian genotype? Answer: No.
+2. What does PTC tasting measure variation in? Answer: Sensitivity to a bitter taste.
+3. Which ABO group has both A and B markers on its red cells? Answer: AB.
+4. What antibody is usually present in group A plasma? Answer: Anti-B.
+5. Can a compatible ABO group alone prove paternity? Answer: No.
+
+PRACTICE CONNECTION
+First decide whether the question concerns a measured response, donated red cells or inheritance. For ABO inheritance, write the possible alleles before deciding what a parent could pass on.`
+  },
+  {
+    id: 'biology-heredity-dna-chromosomes-and-genes',
+    title: 'Heredity: Inherited Traits, DNA, Genes and Chromosomes',
+    body: `1. WHICH CHARACTERISTICS CAN BE INHERITED?
+Heredity means the passing of inherited biological information from parents to offspring. A characteristic is heritable when inherited genetic differences help explain why it varies. ABO blood group is a familiar example with a strong inherited basis. A scar from an injury, a learned language and skill gained through practice are acquired during life.
+
+Many characteristics depend on both inheritance and surroundings. A child may inherit variants that influence height, while nutrition and health also affect growth. Having a heritable contribution does not mean the final outcome is fixed at birth. Inheritance usually passes genetic information through reproductive cells. A change to skin from an injury does not normally change the information in those cells.
+
+Example (i)
+Which is acquired during life, a scar after an accident or an ABO blood group?
+Solution
+A scar after an accident is acquired. ABO blood group has an inherited basis.
+
+Example (ii)
+A parent is a trained runner and their child is also a fast runner. Does the observation prove the parent’s training was inherited?
+Solution
+No. Inherited characteristics may contribute to ability, and training, opportunity and practice can improve speed. The parent’s training itself is acquired.
+
+2. HOW DNA, GENES AND CHROMOSOMES FIT TOGETHER
+DNA, or deoxyribonucleic acid, stores biological information. A gene is a stretch of DNA whose sequence helps produce a functional product, such as a protein or functional RNA. For a simple exam example, changing the sequence of a gene can affect a protein involved in pigment production and change a visible characteristic.
+
+A chromosome is a long DNA molecule packaged with proteins. In plants and animals most DNA is in chromosomes in the nucleus. One chromosome can carry many genes at different positions. A locus is the position of a gene or another DNA sequence on a chromosome. Homologous chromosomes are a pair carrying many of the same genes at corresponding positions, although they can carry different versions of those genes.
+
+Follow the relationship from a cell nucleus to a chromosome, DNA and a gene.
+
+Example (iii)
+Does one chromosome usually carry one gene or many genes?
+Solution
+Many genes. Before DNA replication, a chromosome contains one long DNA molecule with many regions, including many genes.
+
+Example (iv)
+A diagram shows the same gene position on two homologous chromosomes but their DNA sequences at that position differ slightly. What can the different sequences represent?
+Solution
+They can represent different alleles of the same gene. The alleles occupy corresponding loci on the two homologues.
+
+3. THE SIMPLE STRUCTURE OF DNA
+DNA usually has two strands twisted into a double helix, like a twisted ladder. Each strand has a sugar–phosphate backbone. The rungs are formed by pairs of bases. The four common bases in DNA are adenine, thymine, cytosine and guanine, abbreviated A, T, C and G. Adenine pairs with thymine, and cytosine pairs with guanine. These are complementary base pairs.
+
+The order of bases carries information. When DNA is copied before cell division, each strand can act as a guide to build a complementary strand. In a simple diagram, the complementary sequence written directly opposite A C T G is T G A C. The strands run in opposite directions. A question that uses arrows or numbered ends may ask you to read one strand in reverse order.
+
+Read the base pairs and the sugar–phosphate backbones.
+
+Example (v)
+Which DNA base pairs with cytosine?
+Solution
+Guanine.
+
+Example (vi)
+A DNA segment contains 18 A–T pairs and 12 C–G pairs. How many bases are in the two strands of that segment altogether?
+Solution
+There are 18 + 12 = 30 pairs. Each pair has two bases, giving 30 × 2 = 60 bases.
+
+4. ALLELES, GENOTYPE AND PHENOTYPE
+An allele is a version of a gene. In a simple diploid example, an individual has two alleles for a gene, one on each homologous chromosome. If the pair is the same, such as TT or tt, the individual is homozygous for that gene. If the pair differs, such as Tt, the individual is heterozygous. The genotype describes those alleles. The phenotype is the characteristic observed or measured.
+
+In a simple complete-dominance model, if T gives a tall stem and t gives a short stem, TT and Tt are tall under the conditions of the model. The short phenotype appears in tt. The dominant allele shows its effect in the heterozygote. Dominant refers to expression in that genotype. It gives no information about how common the allele is in a population.
+
+Example (vii)
+Is a plant with genotype Tt homozygous or heterozygous for this gene?
+Solution
+Heterozygous. It carries two different alleles.
+
+Example (viii)
+Two plants are tall in the same complete-dominance model. One is TT and the other Tt. What is shared and what differs?
+Solution
+Both have the tall phenotype. Their genotypes differ because TT has two copies of T and Tt has one T and one t.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Write the bases directly opposite the DNA sequence A A G C T. Explain which rule you used.
+Solution
+The opposite sequence is T T C G A when written beneath the given letters in the same left-to-right order. A pairs with T, and G pairs with C.
+
+Example (x)
+A nursery grows genetically similar cuttings in two soils. All cuttings in the nutrient-rich soil grow taller. Explain the likely cause and give one limitation of the result.
+Solution
+The soil conditions are a likely contributor because inherited information is similar across the cuttings. Several soil properties may differ, so the result alone does not identify a single nutrient or property as the cause.
+
+DEFINITION OF TERMS
+Heredity — Passing of inherited biological information from parents to offspring.
+Acquired characteristic — A characteristic developed during life through experience, injury or other conditions.
+DNA — The molecule that stores inherited biological information.
+Gene — A stretch of DNA whose sequence helps produce a functional product.
+Chromosome — A DNA molecule packaged with proteins and carrying many genetic regions.
+Locus — The position of a gene or other sequence on a chromosome.
+Allele — A version of a gene.
+Homozygous — Having two copies of the same allele at a locus.
+Heterozygous — Having two different alleles at a locus.
+Dominant allele — An allele that shows its effect in a heterozygote for the trait being considered.
+
+QUICK UNDERSTANDING CHECK
+1. What term describes passing inherited information to offspring? Answer: Heredity.
+2. What molecule stores inherited information in chromosomes? Answer: DNA.
+3. Which base pairs with adenine in DNA? Answer: Thymine.
+4. What term describes the position of a gene on a chromosome? Answer: Locus.
+5. Is genotype TT homozygous or heterozygous? Answer: Homozygous.
+
+PRACTICE CONNECTION
+Read genetic diagrams from large to small. Locate the chromosome, the gene and its allele. For an inheritance question, keep the genetic information distinct from the characteristic observed.`
+  },
+  {
+    id: 'biology-meiosis-and-transmission-of-characters',
+    title: 'Meiosis, Fertilisation and the Transmission of Traits',
+    body: `1. WHY GAMETES HAVE ONE CHROMOSOME SET
+A diploid cell has two sets of chromosomes. A haploid cell has one set. In many sexually reproducing animals, eggs and sperm are haploid gametes. They form through a process involving meiosis. Meiosis is cell division that reduces the chromosome-set number. In most human body cells there are 46 chromosomes. A typical egg or sperm has 23.
+
+Fertilisation joins two haploid gametes. Their chromosome sets come together in the zygote, the first cell of the new individual. The usual diploid number is restored. Mitosis in the developing organism passes copies of those chromosomes to new body cells. Separating the reduction step from the restoration step helps explain why chromosome number does not normally double each generation.
+
+Example (i)
+If this animal’s diploid number is 16, how many chromosomes would a usual gamete contain?
+Solution
+8 chromosomes. The gamete has one of the two sets.
+
+Example (ii)
+One gamete of a species has 12 chromosomes. What number would you expect in a zygote formed by fusion with another usual gamete?
+Solution
+12 + 12 = 24 chromosomes. Each gamete contributes one set.
+
+2. WHAT SEPARATES DURING THE TWO DIVISIONS
+Before meiosis, DNA is copied. Each copied chromosome consists of two sister chromatids attached at a region called the centromere. Homologous chromosomes carry many of the same genes in corresponding positions. One in a typical pair came from one parent and the other from the other parent. After copying there are two homologues in the pair, each made of two chromatids.
+
+In meiosis I, homologous chromosomes separate. This takes one chromosome of each pair into each daughter cell. In meiosis II, sister chromatids separate. A simplified diagram of meiosis often shows four haploid products. In animal egg formation, generally only one of the products becomes the functional egg. The others are smaller cells called polar bodies.
+
+Follow the chromosomes through the two meiotic divisions.
+
+Example (iii)
+What normally separates during meiosis I, homologous chromosomes or sister chromatids?
+Solution
+Homologous chromosomes. Sister chromatids separate during meiosis II.
+
+Example (iv)
+A cell starts meiosis with eight chromosomes. Immediately after meiosis I, how many chromosomes are normally in each cell and has each one separated into individual sister chromatids?
+Solution
+Each cell usually has four chromosomes. Each chromosome still has its sister chromatids at this stage. The chromatids separate in meiosis II.
+
+3. SEGREGATION, ASSORTMENT AND CROSSING OVER
+Segregation is the separation of the two alleles of a gene into different gametes. If a parent is Aa, a typical gamete carries A or a at that locus. A parent that is AA passes A in every typical gamete for that gene. This explains which allele a gamete can contribute without requiring a prediction about exactly which gamete will take part in fertilisation.
+
+Different chromosome pairs can line up in different ways in meiosis I. This is called independent assortment. It can give different combinations of alleles for genes on different chromosome pairs. During early meiosis, corresponding pieces can also be exchanged between non-sister chromatids of homologous chromosomes. This is crossing over. It can produce new combinations of existing alleles. Genes close together on the same chromosome tend to be inherited together more often than genes that assort independently.
+
+Example (v)
+What allele types can a typical Aa parent make at this gene?
+Solution
+A or a. A gamete normally gets one of the two alleles at that position.
+
+Example (vi)
+A parent has Aa and Bb on different chromosome pairs. What four combinations can typical gametes contain if the genes assort independently?
+Solution
+AB, Ab, aB and ab. Each gamete has one allele of each gene, and the two pairs can separate independently.
+
+4. FERTILISATION COMBINES INHERITED INFORMATION
+A gamete brings one chromosome set from its parent. When two gametes fuse, the zygote combines inherited information from both. If an egg brings A and a sperm brings a, the resulting genotype for that gene is Aa. In simple probability models, assume that the gametes combine at random, unless told otherwise. The combination in one offspring does not determine the next one.
+
+Variation can come from how chromosomes sort, how crossing over rearranges allele combinations and which gametes meet at fertilisation. Crossing over usually changes combinations of existing variants. A mutation is a change to the DNA sequence and can create a new variant. These are distinct sources of genetic variation.
+
+Example (vii)
+An egg carries b and a sperm carries B. What genotype forms for that gene?
+Solution
+Bb. The offspring receives one allele from each gamete.
+
+Example (viii)
+Can a parent with genotype AA and one with Aa have an aa offspring under the usual simple model? Explain.
+Solution
+No. The AA parent normally contributes A. The other parent contributes A or a, so the resulting genotype can be AA or Aa.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In a model species, a diploid cell has six chromosomes. Find how many chromosomes are in each usual gamete and how many are in the zygote. Explain where the number changes.
+Solution
+Each gamete has 3 chromosomes after meiosis reduces the number of sets from two to one. A zygote has 3 + 3 = 6 chromosomes because fertilisation joins two gametes.
+
+Example (x)
+A parent produces Ab and aB gametes despite having the same genotype throughout its life. How can this happen if A/a and B/b are on different chromosome pairs?
+Solution
+The alleles segregate during meiosis, and the different chromosome pairs can assort independently. Gametes can therefore receive different combinations while the parent’s original genotype remains the same.
+
+DEFINITION OF TERMS
+Diploid — Having two sets of chromosomes.
+Haploid — Having one set of chromosomes.
+Gamete — A reproductive cell that can fuse with another at fertilisation.
+Meiosis — Cell division that reduces the number of chromosome sets.
+Sister chromatids — Two copies of a chromosome joined after it is copied.
+Homologous chromosomes — A pair of chromosomes carrying many of the same genes at corresponding positions.
+Segregation — Separation of alleles into different gametes during their formation.
+Crossing over — Exchange of corresponding DNA regions between non-sister chromatids of homologous chromosomes.
+Zygote — The first cell formed when two gametes join.
+Mutation — A change in DNA sequence.
+
+QUICK UNDERSTANDING CHECK
+1. What term describes a cell with one chromosome set? Answer: Haploid.
+2. How many chromosomes does a typical human sperm carry? Answer: 23.
+3. What normally separates during meiosis I? Answer: Homologous chromosomes.
+4. A heterozygous Aa parent forms gametes. Which allele types can the gametes carry? Answer: A or a.
+5. What process joins two gametes to restore the diploid number? Answer: Fertilisation.
+
+PRACTICE CONNECTION
+Put one allele from each parent into the offspring before predicting a trait. If the question concerns chromosome numbers, trace the sets through meiosis and fertilisation.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -8786,6 +9183,68 @@ For each example, learn its name, state or states, habitat and one reason it is 
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-variation-and-frequency': [
+      figure('Read the most frequent height interval and the number of measurements in the histogram.',
+        'Histogram of heights in 20 students. The five consecutive five-centimetre intervals from 140 to 165 centimetres have frequencies 2, 5, 8, 4 and 1 respectively.',
+        244, `
+        <path d="M75 170h335M75 100h335M75 30h335" stroke="#ccdce6" stroke-dasharray="4 4"/>
+        <g fill="#99cce1" stroke="#275976" stroke-width="2"><rect x="75" y="135" width="66" height="35"/><rect x="141" y="82.5" width="66" height="87.5"/><rect x="207" y="30" width="66" height="140" fill="#3b789a"/><rect x="273" y="100" width="66" height="70"/><rect x="339" y="152.5" width="66" height="17.5"/></g>
+        <path d="M75 20v150h340M69 170h6m-6-35h6m-6-35h6m-6-35h6m-6-35h6M75 170v6m66-6v6m66-6v6m66-6v6m66-6v6m66-6v6" fill="none" stroke="#17364e" stroke-width="2"/>
+        <g text-anchor="end"><text x="63" y="175">0</text><text x="63" y="140">2</text><text x="63" y="105">4</text><text x="63" y="70">6</text><text x="63" y="35">8</text></g>
+        <g text-anchor="middle"><text x="75" y="196">140</text><text x="141" y="196">145</text><text x="207" y="196">150</text><text x="273" y="196">155</text><text x="339" y="196">160</text><text x="405" y="196">165</text><text x="240" y="227">Height (cm)</text><text x="24" y="100" transform="rotate(-90 24 100)">Frequency</text></g>`,
+        'The tallest bar covers 150 to less than 155 cm. The frequencies across all five bars add to 20.'),
+      figure('Compare the three broad fingerprint patterns.',
+        'Simplified ridge patterns. Arch ridges rise and cross the print. A loop curves back toward the side it entered. A whorl forms a rounded pattern around its centre.',
+        135, `
+        <g fill="#edf3f7" stroke="#b4c9d4"><rect x="17" y="12" width="126" height="87" rx="10"/><rect x="167" y="12" width="126" height="87" rx="10"/><rect x="317" y="12" width="126" height="87" rx="10"/></g>
+        <g fill="none" stroke="#285b75" stroke-width="2.6" stroke-linecap="round">
+        <path d="M32 51q18 0 35-15 13-11 26 0 17 15 35 15M32 63q20 0 37-14 11-9 22 0 17 14 37 14M32 75q23 0 40-13 8-6 16 0 17 13 40 13M32 86q28 0 42-10 6-4 12 0 14 10 42 10"/>
+        <path d="M182 51c19-1 41-25 63-25 39 0 43 60-2 60-18 0-43-9-61-8M182 63c22-3 48-27 64-26 26 1 30 37-2 38-23 1-44-7-62-1M204 63c17-8 29-19 41-17 14 2 16 19-1 20-12 0-22-3-30-2"/>
+        <ellipse cx="380" cy="55" rx="14" ry="9"/><ellipse cx="380" cy="55" rx="24" ry="17"/><ellipse cx="380" cy="55" rx="36" ry="26"/><ellipse cx="380" cy="55" rx="49" ry="34"/>
+        </g><g text-anchor="middle"><text x="80" y="124">Arch</text><text x="230" y="124">Loop</text><text x="380" y="124">Whorl</text></g>`,
+        'The drawings show the overall ridge directions. Comparing two prints requires finer ridge detail.'),
+    ],
+    'biology-physiological-variation-and-abo': [
+      figure('Compare antigens on red cells with antibodies usually present in plasma.',
+        'ABO patterns. Group A has antigen A and anti-B. Group B has antigen B and anti-A. Group AB has both antigens and neither antibody. Group O has neither antigen and both antibodies.',
+        218, `
+        <rect x="12" y="10" width="436" height="198" rx="10" fill="#edf3f7" stroke="#93adbb"/>
+        <path d="M12 55h436M12 93h436M12 131h436M12 169h436M85 10v198M245 10v198" stroke="#93adbb"/>
+        <g text-anchor="middle"><g font-weight="700"><text x="48" y="38">Group</text><text x="165" y="38">Red-cell antigens</text><text x="346" y="38">Plasma antibodies</text></g>
+        <text x="48" y="80">A</text><text x="165" y="80">A</text><text x="346" y="80">Anti-B</text>
+        <text x="48" y="118">B</text><text x="165" y="118">B</text><text x="346" y="118">Anti-A</text>
+        <text x="48" y="156">AB</text><text x="165" y="156">A and B</text><text x="346" y="156">Neither</text>
+        <text x="48" y="194">O</text><text x="165" y="194">Neither</text><text x="346" y="194">Anti-A and anti-B</text></g>`,
+        'The table shows the usual antigen and antibody patterns in the ABO system.'),
+    ],
+    'biology-heredity-dna-chromosomes-and-genes': [
+      figure('Follow the relationship from a cell nucleus to a chromosome, DNA and a gene.',
+        'A cell nucleus contains chromosomes. Each chromosome consists of DNA packaged with proteins. A gene occupies a section of the DNA.',
+        212, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="42" y="8" width="376" height="37" rx="8"/><rect x="42" y="60" width="376" height="37" rx="8"/><rect x="42" y="112" width="376" height="37" rx="8"/><rect x="42" y="164" width="376" height="37" rx="8"/></g>
+        <path d="M230 45v13m-4-5 4 5 4-5M230 97v13m-4-5 4 5 4-5M230 149v13m-4-5 4 5 4-5" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle"><text x="230" y="32">Nucleus contains chromosomes</text><text x="230" y="84">Chromosome contains DNA and proteins</text><text x="230" y="136">DNA has a sequence of bases</text><text x="230" y="188">A gene is a section of DNA</text></g>`,
+        'A chromosome contains many genes at different positions along its DNA.'),
+      figure('Read the base pairs and the sugar–phosphate backbones.',
+        'Untwisted DNA ladder. The backbones are the two sides. The four pictured pairs are A with T, C with G, T with A and G with C.',
+        176, `
+        <g stroke="#275976" stroke-width="6" stroke-linecap="round"><path d="M147 17v116M313 17v116"/></g>
+        <g stroke="#738f9f" stroke-width="2"><path d="M147 31h166M147 60h166M147 89h166M147 118h166"/></g>
+        <g fill="#e0ecf3" stroke="#8babc1"><rect x="164" y="20" width="28" height="22" rx="5"/><rect x="268" y="20" width="28" height="22" rx="5"/><rect x="164" y="49" width="28" height="22" rx="5"/><rect x="268" y="49" width="28" height="22" rx="5"/><rect x="164" y="78" width="28" height="22" rx="5"/><rect x="268" y="78" width="28" height="22" rx="5"/><rect x="164" y="107" width="28" height="22" rx="5"/><rect x="268" y="107" width="28" height="22" rx="5"/></g>
+        <path d="M147 140v9h166v-9" fill="none" stroke="#527088" stroke-width="1.5"/>
+        <g text-anchor="middle"><text x="178" y="37">A</text><text x="282" y="37">T</text><text x="178" y="66">C</text><text x="282" y="66">G</text><text x="178" y="95">T</text><text x="282" y="95">A</text><text x="178" y="124">G</text><text x="282" y="124">C</text><text x="230" y="169">Sugar–phosphate backbones</text></g>`,
+        'The untwisted view makes the base pairs easier to read. Each base is attached to one backbone and pairs with a base on the other strand.'),
+    ],
+    'biology-meiosis-and-transmission-of-characters': [
+      figure('Follow the chromosomes through the two meiotic divisions.',
+        'One pair of duplicated homologous chromosomes starts in one cell. Meiosis I separates the homologues into two cells. Meiosis II separates the sister chromatids to give four haploid products.',
+        287, `
+        <g text-anchor="middle" font-size="16"><text x="230" y="17">One duplicated homologous pair</text><text x="230" y="84">Meiosis I · homologues separate</text><text x="230" y="181">Meiosis II · sister chromatids separate</text><text x="230" y="278">Four haploid products</text></g>
+        <g fill="#edf3f7" stroke="#8babc1"><ellipse cx="230" cy="43" rx="53" ry="19"/><circle cx="118" cy="141" r="23"/><circle cx="342" cy="141" r="23"/><circle cx="62" cy="239" r="20"/><circle cx="174" cy="239" r="20"/><circle cx="286" cy="239" r="20"/><circle cx="398" cy="239" r="20"/></g>
+        <path d="M230 89v15H118v10m-4-4 4 4 4-4m108-6h112v10m-4-4 4 4 4-4M118 186v16H62v12m-4-4 4 4 4-4m52-8h56v12m-4-4 4 4 4-4M342 186v16h-56v12m-4-4 4 4 4-4m52-8h56v12m-4-4 4 4 4-4" fill="none" stroke="#527088" stroke-width="2"/>
+        <g fill="none" stroke-width="4" stroke-linecap="round"><path d="M199 33l16 20m0-20-16 20M110 131l16 20m0-20-16 20M62 228v22m112-22v22" stroke="#286b87"/><path d="M245 33l16 20m0-20-16 20M334 131l16 20m0-20-16 20M286 228v22m112-22v22" stroke="#9b4a5a"/></g>`,
+        'This diagram shows chromosome separation for one pair. In the first division each cell receives one duplicated chromosome. The second division separates the two chromatids of that chromosome.'),
+    ],
     'biology-air-water-and-soil-pollution': [
       figure('Trace the link from excess nutrients to oxygen loss in water.',
         'Excess nutrients can feed an algal bloom. Some algae later die, and decomposers use oxygen to break them down. If dissolved oxygen falls too low, fish can be harmed.',
