@@ -9163,6 +9163,384 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Put one allele from each parent into the offspring before predicting a trait. If the question concerns chromosome numbers, trace the sets through meiosis and fertilisation.`
+  },
+  {
+    id: 'biology-mendel-and-monohybrid-crosses',
+    title: 'Mendel and Monohybrid Crosses: One Character at a Time',
+    body: `1. FROM THE TRAIT YOU SEE TO THE ALLELES BEHIND IT
+A monohybrid cross follows the inheritance of one characteristic. In this lesson, T and t are two versions, or alleles, of one gene affecting the height of a pea plant. T gives tall growth under the conditions used in the examples. A plant with TT or Tt is tall, while a plant with tt is short. This is a model of complete dominance. One T is enough for the tall phenotype in this cross.
+
+The genotype is the allele combination, such as Tt. The phenotype is the characteristic observed, such as tall growth. TT and tt are homozygous because the two alleles match. Tt is heterozygous because its alleles differ. A recessive allele can pass to offspring even when its effect is hidden in a heterozygote. Dominant and recessive describe how a pair of alleles affects a phenotype. They tell you nothing about how common those alleles are.
+
+Example (i)
+A pea plant has one T allele and one t allele. State its genotype and phenotype.
+Solution
+The genotype is Tt. The phenotype is tall because one T is enough for tall growth in this model.
+
+Example (ii)
+In a garden with 90 short plants and 10 tall plants, does the higher number of short plants mean t is dominant?
+Solution
+No. The numbers describe how common each phenotype is in that garden. To decide which allele is dominant in this model, look at the Tt plant. It is tall, so T is dominant to t.
+
+2. WHAT EACH PARENT CAN PASS ON
+During gamete formation, the two alleles of a gene separate. This is Mendel’s law of segregation. Each gamete receives one allele for that gene. A TT parent makes T gametes only. A tt parent makes t gametes only. A Tt parent makes both T and t gametes, with each allele expected in about half the gametes. Fertilisation joins one gamete from each parent, restoring a pair of alleles in the offspring.
+
+Mendel used pea plants with clear differences for certain characteristics. A true-breeding tall line gives tall offspring when self-fertilised under the same growing conditions in this model. Its genotype is TT. The parental generation is P, its offspring are F₁, and the offspring of an F₁ self-cross or a cross between F₁ individuals are F₂.
+
+Example (iii)
+Cross TT with tt. What does each parent contribute, and what are the F₁ plants?
+Solution
+The TT parent contributes T. The tt parent contributes t. Every F₁ plant receives Tt and is tall.
+
+Example (iv)
+A student lists TT and tt as the two gametes of a Tt plant. What needs to change?
+Solution
+List T and t as separate gametes. TT and tt each contain two alleles and can be offspring genotypes. An ordinary gamete contains one allele for this gene.
+
+3. USE A PUNNETT SQUARE AND READ BOTH RATIOS
+A Punnett square shows all combinations of the gametes listed for each parent. Put one parent’s gametes across the top and the other parent’s down the left. Fill each inner cell by joining the two labels that meet there. In Tt × Tt, write T and t on both sides. Read the genotype ratio first and then group genotypes with the same phenotype.
+
+Trace the two ways a Tt offspring appears in the Punnett square.
+
+Example (v)
+In Tt × Tt, count the cells for each genotype and phenotype.
+Solution
+The cells contain TT, Tt, Tt and tt. The genotype ratio is 1 TT : 2 Tt : 1 tt. TT and both Tt cells are tall, so the phenotype ratio is 3 tall : 1 short.
+
+Example (vi)
+Among the tall offspring only from Tt × Tt, what proportion are predicted to carry t?
+Solution
+Restrict the count to the three tall cells, TT, Tt and Tt. Two of those three are Tt. Thus 2/3 of tall offspring are expected to carry t. Using all four cells would answer a different question.
+
+4. USE A TEST CROSS TO FIND AN UNKNOWN GENOTYPE
+A tall plant could be TT or Tt. Write T_ for an individual whose phenotype shows at least one T when the other allele is unknown. In a test cross, mate the plant with a known homozygous recessive individual, tt. That plant always contributes t. If any short offspring appear, the tall parent must have contributed t and must therefore be Tt. An all-tall sample supports TT, but a small all-tall sample can happen by chance even when the parent is Tt.
+
+Example (vii)
+A tall plant crossed with tt gives 17 tall and 15 short offspring. What is the likely genotype of the tall parent?
+Solution
+It must carry t to produce short offspring with the tt parent. Because it is tall, it also carries T. The genotype is Tt. The counts are close to the 1 tall : 1 short prediction.
+
+Example (viii)
+An unknown tall plant gives four tall offspring with a tt plant. Could the parent still be Tt?
+Solution
+Yes. If the parent is Tt, each offspring independently has a 1/2 chance of being tall in the model. The chance of four tall offspring is (1/2)⁴ = 1/16. A bigger sample gives stronger evidence.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Two tall plants produce a short plant. Predict the genotype ratio if the short offspring is then crossed with either of the original tall parents.
+Solution
+To produce tt, each tall parent supplied t, so both are Tt. The second cross is tt × Tt. The short parent always passes t. The tall parent passes T or t. The predicted genotype ratio is 1 Tt : 1 tt.
+
+Example (x)
+From Tt × Tt, a tall TT plant and a tall Tt plant are identified. Each is crossed with tt. Which cross is expected to produce more tall offspring if each produces 60?
+Solution
+TT × tt gives all Tt, so 60 tall are expected. Tt × tt gives equal proportions of Tt and tt, so about 30 tall are expected. The TT parent is expected to produce 30 more tall offspring.
+
+DEFINITION OF TERMS
+Monohybrid cross — A cross that follows one characteristic.
+Allele — One version of a gene.
+Genotype — The allele combination for the gene or genes being studied.
+Phenotype — An observable characteristic, such as tall growth.
+Homozygous — Having matching alleles at a stated gene position.
+Heterozygous — Having different alleles at a stated gene position.
+Complete dominance — A pattern in which the heterozygote shows the same phenotype as the homozygous dominant individual.
+Segregation — Separation of the two alleles for a gene into different gametes.
+Punnett square — A diagram that shows possible combinations of parental gametes.
+Test cross — A cross with a homozygous recessive individual used to investigate an unknown genotype.
+F₁ generation — The first generation of offspring from the parental cross.
+F₂ generation — The generation from selfing or crossing F₁ individuals.
+
+QUICK UNDERSTANDING CHECK
+1. What allele does every gamete from tt carry? Answer: t.
+2. Is Tt a genotype or a phenotype? Answer: A genotype.
+3. What is the expected proportion of tt offspring from Tt × Tt? Answer: 1/4.
+4. Which partner is used in a test cross to investigate an unknown tall genotype? Answer: A homozygous recessive partner, tt.
+5. What proportion of the tall offspring of Tt × tt are heterozygous? Answer: All of them. The tall offspring can only be Tt.
+
+PRACTICE CONNECTION
+When you see a cross, write the parental genotypes and list one allele per gamete before writing an offspring ratio. Check whether the question counts all offspring or only a named group.`
+  },
+  {
+    id: 'biology-dihybrid-crosses-and-independent-assortment',
+    title: 'Dihybrid Crosses: Following Two Characteristics Together',
+    body: `1. SORT ALLELES BY GENE BEFORE BUILDING GAMETES
+A dihybrid cross follows two characteristics at once. Use seed shape and seed colour in peas. R gives round seeds and r gives wrinkled seeds when paired as rr. Y gives yellow seeds and y gives green seeds when paired as yy. R and r are alleles of one gene. Y and y are alleles of another. In this lesson, each gene shows complete dominance and the two genes assort independently.
+
+Every gamete carries one allele for shape and one allele for colour. A plant with RRyy can contribute only R for shape and only y for colour, so every gamete is Ry. A plant with RrYy can contribute R or r with Y or y. Listing one from each gene gives RY, Ry, rY and ry. Independent assortment means that receiving R does not make Y more or less likely for these genes. With genes on different chromosomes, this follows from how separate chromosome pairs line up during meiosis.
+
+Follow each shape allele to the two possible colour alleles.
+
+Example (i)
+What gametes can RRYy produce?
+Solution
+R is the only shape allele available. Pair R with Y or y. The gametes are RY and Ry in equal proportions.
+
+Example (ii)
+A learner lists Rr, Yy, Ry and rY as gametes from RrYy. Which are valid, and which are missing?
+Solution
+Ry and rY are valid. Rr contains two shape alleles, while Yy contains two colour alleles. The missing combinations are RY and ry.
+
+2. READ THE TWO CHARACTERISTICS IN EACH OFFSPRING
+To identify the phenotype of an offspring, read the two pairs separately. In RrYY, Rr gives round seeds and YY gives yellow seeds. In rrYy, rr gives wrinkled seeds and Yy gives yellow seeds. The notation R_ means at least one R, so it includes RR and Rr. The notation Y_ similarly includes YY and Yy. The four classes are R_Y_ (round yellow), R_yy (round green), rrY_ (wrinkled yellow) and rryy (wrinkled green).
+
+Read the four phenotype groups within the sixteen combinations.
+
+Example (iii)
+Cross RRYY with rryy. Write the gametes and describe all the F₁ offspring.
+Solution
+RRYY produces RY only. rryy produces ry only. Joining RY and ry gives RrYy, so all the F₁ seeds are round and yellow.
+
+Example (iv)
+Self-fertilise an RrYy plant. What phenotypic ratio is predicted?
+Solution
+Each parent supplies RY, Ry, rY or ry. The 16 equally likely cells group into 9 R_Y_, 3 R_yy, 3 rrY_ and 1 rryy. The ratio is 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green.
+
+3. SOLVE AN UNEVEN CROSS ONE GENE AT A TIME
+You can use two smaller crosses if the genes assort independently. Separate the shape cross from the colour cross. Work out the chance of the required outcome for each gene, then multiply to find the chance that both outcomes occur in the same seed. This approach is especially helpful when the parents have different genotypes.
+
+Example (v)
+In RrYy × Rryy, what is the probability of a round green seed?
+Solution
+Shape is Rr × Rr, which gives round with probability 3/4. Colour is Yy × yy, which gives green with probability 1/2. Both must occur, so multiply 3/4 by 1/2 to get 3/8.
+
+Example (vi)
+In RrYy × RRYy, what is the probability of genotype RrYY, and how does it compare with the probability of round yellow?
+Solution
+Rr × RR gives Rr with probability 1/2. Yy × Yy gives YY with probability 1/4. Thus RrYY has probability 1/8. Every offspring is round, and 3/4 are yellow, so round yellow has probability 3/4. Several genotypes give the same phenotype.
+
+4. INTERPRET A DIHYBRID TEST CROSS
+In a dihybrid test cross, an individual showing both dominant traits is crossed with a plant recessive for both genes, rryy. The tester always supplies ry. This makes the test offspring reveal which gametes the unknown parent supplied. An RY gamete gives round yellow, Ry gives round green, rY gives wrinkled yellow and ry gives wrinkled green. A double heterozygote gives four roughly equal classes in the independent-assortment model.
+
+Genes close together on the same chromosome often travel together. This is called genetic linkage. If some classes are much more frequent than others in a well-controlled test cross, check which alleles were together in the parents. Unequal survival or sampling can also affect observed counts, so the numbers are evidence to interpret.
+
+Example (vii)
+What offspring classes would RRYy × rryy produce?
+Solution
+RRYy supplies RY or Ry. The tester supplies ry. The offspring are RrYy and Rryy, giving about 1 round yellow : 1 round green. All offspring receive R.
+
+Example (viii)
+An RrYy × rryy cross gives 48 round yellow, 2 round green, 3 wrinkled yellow and 47 wrinkled green. What do the counts suggest?
+Solution
+The frequent classes came from RY and ry gametes of the double heterozygote. The rare classes came from Ry and rY. The counts differ strongly from a 1 : 1 : 1 : 1 prediction and are consistent with R travelling with Y and r with y because the genes are linked. A good investigation also checks survival and scoring.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In RrYy × rrYy, what fraction of offspring are expected to show exactly one dominant characteristic?
+Solution
+Round green has probability (1/2)(1/4) = 1/8. Wrinkled yellow has probability (1/2)(3/4) = 3/8. The categories cannot overlap, so add to obtain 4/8 = 1/2.
+
+Example (x)
+In RrYy × RrYy, a yellow seed is chosen at random. What is the chance it is wrinkled?
+Solution
+Shape and colour assort independently here, so restricting the count to yellow leaves the probability of wrinkled unchanged at 1/4. In the full square, 12 cells are yellow and 3 of those are wrinkled. This gives 3/12 = 1/4.
+
+DEFINITION OF TERMS
+Dihybrid cross — A cross that follows two characteristics.
+Independent assortment — A pattern in which the allele inherited for one gene does not affect which allele is inherited for another.
+Double heterozygote — An individual with different alleles at each of two gene positions.
+Gamete combination — One possible pairing of a gamete from each parent.
+Phenotypic class — A group of offspring with the same observable outcome for the traits being counted.
+Tester — The homozygous recessive parent used in a test cross.
+Genetic linkage — A tendency for alleles at nearby positions on the same chromosome to be inherited together.
+Recombinant gamete — A gamete carrying an allele combination different from the combinations on the parent’s chromosomes.
+
+QUICK UNDERSTANDING CHECK
+1. How many gamete types does RrYy produce if the two genes assort independently? Answer: Four.
+2. What is the only possible gamete type from RRyy? Answer: Ry.
+3. Which phenotype is represented by rrY_ in this lesson? Answer: Wrinkled yellow.
+4. What is the expected proportion of rryy from RrYy × RrYy under independent assortment? Answer: 1/16.
+5. What gamete does the tester rryy always provide? Answer: ry.
+
+PRACTICE CONNECTION
+For two characteristics, write two allele columns for the gametes. Watch for words such as both, either, and only. A ratio from one cross may change if the parents change or the genes are linked.`
+  },
+  {
+    id: 'biology-probability-in-genetic-crosses',
+    title: 'Probability in Genetics: Both, Either, At Least One and Expected Counts',
+    body: `1. TURN A CROSS INTO A PROBABILITY
+Probability is a number from zero to one that describes the chance of an outcome. One means certain in the model and zero means impossible. When all cells in a Punnett square are equally likely, divide the number of cells that meet the question’s condition by the total number of relevant cells. In Tt × Tt, 1/4 are tt and 2/4 are Tt. You can write 1/4 as 0.25 or 25%.
+
+An expected proportion describes what the model predicts across many repetitions. A small group may differ from the expected ratio. For example, a cross with a 1/4 chance of a short seedling can produce four tall seedlings in a row. Each fertilisation is treated as a fresh event in the simple model.
+
+Example (i)
+How many short plants are expected among 80 offspring from Tt × Tt?
+Solution
+One quarter are expected to be tt. Multiply 80 by 1/4 to obtain 20 expected short plants.
+
+Example (ii)
+The same cross produces only 14 short plants out of 80. What is the observed short percentage, and how does it compare with the expected percentage?
+Solution
+Observed percentage is 14/80 × 100 = 17.5%. The model predicts 25%. Expected and observed percentages can differ. Use additional evidence before explaining the difference.
+
+2. MULTIPLY FOR INDEPENDENT EVENTS THAT MUST BOTH HAPPEN
+Two events are independent when one occurring does not change the chance of the other. For independent events, multiply their probabilities to find the chance both occur. For offspring from Tt × Tt, finding that the first offspring is short leaves the second offspring’s modelled short probability at 1/4.
+
+Example (iii)
+What is the chance that two successive offspring from Tt × Tt are both short?
+Solution
+The first short outcome has probability 1/4. The second short outcome has probability 1/4 independently. Multiply to obtain 1/16.
+
+Example (iv)
+Under independent assortment, in AaBb × aaBb what is the chance of offspring with genotype aa and phenotype B_?
+Solution
+Aa × aa gives aa with probability 1/2. Bb × Bb gives B_ with probability 3/4. Multiply because both are required and the genes assort independently. The probability is 3/8.
+
+3. ADD SEPARATE ROUTES AND USE THE COMPLEMENT
+Mutually exclusive outcomes cannot both happen in the same trial. Add their probabilities when either counts. In a single offspring from Tt × Tt, TT and tt are mutually exclusive genotypes. If two categories overlap, count the overlap only once. The complement of an outcome is everything outside it. The probability of the outcome is one minus the probability of its complement.
+
+Read the two paths that give exactly one short plant.
+
+Example (v)
+In Tt × Tt what is the probability that a single offspring is either TT or tt?
+Solution
+These are two separate ways to be homozygous. Each has probability 1/4. Add 1/4 + 1/4 to get 1/2.
+
+Example (vi)
+Find the probability of at least one short plant among three independent offspring from Tt × Tt.
+Solution
+The complement is three tall plants. Its probability is (3/4)³ = 27/64. At least one short has probability 1 − 27/64 = 37/64. This includes one, two or three short plants.
+
+4. NOTICE WHEN THE QUESTION CHANGES THE GROUP YOU COUNT
+A conditional probability uses only the outcomes consistent with information already given. If a plant is known to be tall, remove short outcomes before counting. In Tt × Tt, the tall cells are TT, Tt and Tt. Selecting an offspring randomly from only the tall group gives Tt probability 2/3. Selecting from all offspring gives Tt probability 1/2.
+
+Example (vii)
+In Tt × Tt, an offspring is tall. What is the probability it is TT?
+Solution
+Of the three tall cells, one is TT. With the condition that it is tall, the probability is 1/3.
+
+Example (viii)
+A randomly chosen tall plant from Tt × Tt is crossed with tt. Before its genotype is known, what is the chance that one offspring is short?
+Solution
+The tall parent has probability 2/3 of being Tt and 1/3 of being TT. Short offspring occur only via the Tt route, with probability 1/2 on that route. Multiply 2/3 by 1/2 to obtain 1/3.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+In three independent offspring from Tt × Tt, what is the probability that exactly one is short?
+Solution
+The short offspring can occur first, second or third. Each specified order has probability (1/4)(3/4)(3/4) = 9/64. Add the three disjoint orders to get 27/64.
+
+Example (x)
+Two plants are independently selected at random from the tall offspring of two separate Tt × Tt crosses. They are crossed with each other. What is the probability that one seed from that cross grows into a short plant?
+Solution
+Each parent has probability 2/3 of being Tt. They both need to be Tt, which has probability (2/3)(2/3) = 4/9. With two Tt parents, the seed has a 1/4 chance of being tt. Multiply 4/9 by 1/4 to get 1/9.
+
+DEFINITION OF TERMS
+Probability — A measure of the chance that an outcome occurs.
+Outcome — One possible result of a trial.
+Expected proportion — The fraction predicted by a model over many trials.
+Observed proportion — The measured fraction of the group that has the outcome.
+Independent events — Events for which one result does not change the chance of the other.
+Mutually exclusive outcomes — Results that cannot occur together in the same trial.
+Complement — The set of results in which the chosen outcome does not occur.
+Conditional probability — The chance of an outcome when some information is already known.
+
+QUICK UNDERSTANDING CHECK
+1. What percentage does a probability of 1/4 represent? Answer: 25%.
+2. What is the expected number of recessive offspring in 64 offspring of Tt × Tt? Answer: 16.
+3. What is the complement of at least one short plant? Answer: No short plants.
+4. For two independent fertilisations, what is the chance that two offspring from Tt × Tt are both tall? Answer: 9/16.
+5. What group is counted when the question begins among the tall offspring? Answer: Only the tall offspring.
+
+PRACTICE CONNECTION
+Underline exactly, at least and given before calculating. List the separate orders when order is unspecified. For at least one, it is often quicker to calculate the chance of none first.`
+  },
+  {
+    id: 'biology-sex-determination-and-x-linked-inheritance',
+    title: 'Sex Determination and X-Linked Inheritance',
+    body: `1. WHERE THE X AND Y COME FROM
+Sex chromosomes help guide sexual development. In the usual human XX/XY inheritance model, a person with XX makes eggs with one X. A person with XY makes sperm carrying either X or Y. An X-bearing sperm joined with an X-bearing egg gives XX. A Y-bearing sperm joined with an X-bearing egg gives XY. The standard classroom model treats these two outcomes as approximately equally likely. Human sexual development can vary, so this square describes the usual chromosomal outcomes used in exam questions.
+
+Follow the egg’s X and the two kinds of sperm.
+
+Example (i)
+Which two combinations can form when an X-bearing egg is fertilised in the usual XX/XY model?
+Solution
+An X-bearing sperm gives XX. A Y-bearing sperm gives XY. The egg contributes X in both combinations.
+
+Example (ii)
+A family has already had three children with XY chromosomes. In the simple independent model, what is the chance that the next child will have XX chromosomes?
+Solution
+About 1/2. The earlier outcomes do not change which sperm fertilises the next egg in the classroom model.
+
+2. HOW AN ALLELE ON THE X IS INHERITED
+An X-linked gene is located on an X chromosome. For an X-linked gene with no corresponding allele on the Y, an XY individual usually has just one copy. One recessive allele on that X is therefore enough for the recessive phenotype in the simplified model. An XX individual with one dominant and one recessive allele is usually described as a carrier in such exam crosses. Two recessive copies give the recessive phenotype. Red–green colour vision deficiency and some common forms of haemophilia are familiar examples of X-linked inheritance.
+
+Write Xᴺ for an X carrying the typical allele and Xⁿ for an X carrying the recessive allele in the examples. Write Y by itself because it has no corresponding allele at the gene position being tracked. XᴺXⁿ is the heterozygous carrier genotype. XⁿY shows the recessive phenotype in the model.
+
+Example (iii)
+Which parental chromosome carries the allele in an XⁿY offspring?
+Solution
+The X comes from the egg, so the recessive allele was contributed by the parent who supplied the egg. The Y came from the sperm.
+
+Example (iv)
+Could a father with XⁿY pass this recessive X-linked allele directly to an XY son?
+Solution
+No. In the usual XX/XY model he contributes Y to his XY son. He contributes Xⁿ to each XX daughter.
+
+3. SOLVE THE CROSS AND CHECK THE DENOMINATOR
+For a carrier mother XᴺXⁿ and unaffected father XᴺY, put Xᴺ and Xⁿ from the mother across one side, and Xᴺ and Y from the father across the other. The four equally likely genotypes in the classroom model are XᴺXᴺ, XᴺXⁿ, XᴺY and XⁿY. Read every row before computing a fraction. One affected outcome among all four is 1/4. Among the two XY outcomes, one affected outcome gives 1/2.
+
+Compare the affected outcome with all children and with sons only.
+
+Example (v)
+In XᴺXⁿ × XᴺY, what fraction of all children are expected to be carriers in this model?
+Solution
+Only XᴺXⁿ is classed as a carrier. It occupies one of the four equally likely cells, giving 1/4 of all children.
+
+Example (vi)
+A mother is XᴺXⁿ and a father is XⁿY. What proportion of daughters are expected to show the recessive phenotype?
+Solution
+Every daughter receives Xⁿ from the father. Half receive Xᴺ from the mother and are carriers. Half receive Xⁿ from the mother and are XⁿXⁿ. The expected affected proportion among daughters is 1/2.
+
+4. DISTINGUISH X-LINKED FROM OTHER INHERITANCE PATTERNS
+An autosome is a chromosome other than a sex chromosome. An autosomal gene can be passed from father to son directly. In the usual model, an X-linked allele cannot be passed directly from father to son. A Y-linked allele lies on a part of the Y and is passed directly from father to sons who inherit that Y. Follow the chromosome through the family before assigning a pattern. A small family can show a pattern by chance.
+
+A sex-influenced trait can be affected by hormones or other sex-related differences even if important contributing genes are on autosomes. A trait appearing more often in men does not by itself establish that it is X-linked. The usual form of male-pattern baldness, for example, involves several genes and other influences, so the simple X-linked recessive square cannot predict it reliably.
+
+Example (vii)
+An unaffected mother and affected father have an affected son. Does this prove that the father passed an X-linked allele to the son?
+Solution
+No. In an X-linked recessive model the father contributes Y to his son. The son’s recessive X could come from a carrier mother. An autosomal pattern could also explain father-to-son transmission in a larger family.
+
+Example (viii)
+A trait follows a fully expressed Y-linked model. An affected father has two sons and two daughters. Who inherits the relevant allele?
+Solution
+Both sons inherit his Y chromosome and the allele on it. Neither daughter inherits his Y in the usual XX/XY model.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+An affected father XⁿY and a mother XᴺXᴺ have a daughter. She later has children with an unaffected XY partner. What is the probability that one of her children is an affected son?
+Solution
+The daughter receives Xⁿ from her father and Xᴺ from her mother, making her a carrier. With XᴺY as the other parent, one cell out of four is XⁿY. The chance of an affected son among all children is 1/4.
+
+Example (x)
+An unaffected mother and unaffected father have an affected son under the simplified X-linked recessive model. Assume the son inherited the allele from a parent. If the next two children are both daughters, what is the chance that both are carriers?
+Solution
+The son must have received Xⁿ from his unaffected mother, so she is XᴺXⁿ. Every daughter gets Xᴺ from the father. Each daughter independently has probability 1/2 of getting Xⁿ from her mother. Both are carriers with probability (1/2)(1/2) = 1/4.
+
+DEFINITION OF TERMS
+Sex chromosome — A chromosome that contributes to the usual pathway of sexual development.
+Autosome — A chromosome other than a sex chromosome.
+X-linked inheritance — Inheritance of a gene at a position on the X chromosome.
+Y-linked inheritance — Inheritance of a gene at a position on the Y chromosome transmitted through the Y.
+Carrier — An individual with a recessive allele who typically does not show the recessive phenotype in the model.
+X-linked recessive phenotype — A phenotype expressed in the usual exam model with one recessive copy in XY or two in XX.
+Sex-influenced trait — A trait whose expression or frequency can differ with sex-related biology.
+Red–green colour vision deficiency — An inherited difficulty distinguishing some reds and greens in common forms of the condition.
+
+QUICK UNDERSTANDING CHECK
+1. What sex chromosome does the egg contribute in the usual XX/XY model? Answer: X.
+2. Which sperm forms an XY combination with an X-bearing egg? Answer: A Y-bearing sperm.
+3. Which parent contributed X to an XY child in the model? Answer: The parent who supplied the egg.
+4. What fraction of sons of a carrier mother and unaffected father are affected in the usual X-linked recessive model? Answer: 1/2.
+5. In that same cross, what fraction of all children are affected sons? Answer: 1/4.
+
+PRACTICE CONNECTION
+Draw X and Y and write the allele on the chromosome that carries it. Circle phrases such as among sons or among all children before choosing the denominator.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -9183,6 +9561,97 @@ Put one allele from each parent into the offspring before predicting a trait. If
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-mendel-and-monohybrid-crosses': [
+      figure('Trace the two ways a Tt offspring appears in the Punnett square.',
+        'Tt crossed with Tt. Both parents have gametes T and t. The top row contains TT and Tt. The bottom row contains Tt and tt.',
+        149, `
+        <g text-anchor="middle" font-size="17">
+        <text x="229.5" y="30">T</text>
+        <text x="344.5" y="30">t</text>
+        <text x="114.5" y="73">T</text>
+        <rect x="172" y="44" width="115" height="46" rx="3" fill="#dfeef8" stroke="#829eae"/><text x="229.5" y="73">TT</text>
+        <rect x="287" y="44" width="115" height="46" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="344.5" y="73">Tt</text>
+        <text x="114.5" y="119">t</text>
+        <rect x="172" y="90" width="115" height="46" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="229.5" y="119">Tt</text>
+        <rect x="287" y="90" width="115" height="46" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="344.5" y="119">tt</text>
+        </g>`,
+        'The top-right Tt comes from t across the top and T at the side. The bottom-left Tt comes from T across the top and t at the side.'),
+    ],
+    'biology-dihybrid-crosses-and-independent-assortment': [
+      figure('Follow each shape allele to the two possible colour alleles.',
+        'R joins either Y or y to make RY or Ry. Lowercase r joins either Y or y to make rY or ry.',
+        184, `
+        <g fill="#edf3f7" stroke="#9cb5c4"><rect x="143" y="12" width="174" height="34" rx="8"/><rect x="86" y="67" width="68" height="34" rx="8"/><rect x="306" y="67" width="68" height="34" rx="8"/></g>
+        <path d="M230 46v10H120v11m110-11h110v11M120 101v18H62v24m58-24h56v24M340 101v18h-58v24m58-24h56v24" fill="none" stroke="#527088" stroke-width="2"/>
+        <g fill="#e2efdc" stroke="#9cb5c4"><rect x="34" y="143" width="56" height="31" rx="8"/><rect x="148" y="143" width="56" height="31" rx="8"/><rect x="254" y="143" width="56" height="31" rx="8"/><rect x="368" y="143" width="56" height="31" rx="8"/></g>
+        <g text-anchor="middle"><text x="230" y="34">RrYy parent</text><text x="120" y="89">R</text><text x="340" y="89">r</text><text x="83" y="140">Y</text><text x="155" y="140">y</text><text x="303" y="140">Y</text><text x="376" y="140">y</text><text x="62" y="165">RY</text><text x="176" y="165">Ry</text><text x="282" y="165">rY</text><text x="396" y="165">ry</text></g>`,
+        'Take one allele from the shape gene and one from the colour gene. Each of the four gametes has probability 1/4 under independent assortment.'),
+      figure('Read the four phenotype groups within the sixteen combinations.',
+        'Punnett square for RrYy crossed with RrYy. Both parents can give RY, Ry, rY or ry. The sixteen cells give nine round yellow, three round green, three wrinkled yellow and one wrinkled green.',
+        193, `
+        <g text-anchor="middle" font-size="17">
+        <text x="156" y="30">RY</text>
+        <text x="230" y="30">Ry</text>
+        <text x="304" y="30">rY</text>
+        <text x="378" y="30">ry</text>
+        <text x="82" y="67">RY</text>
+        <rect x="119" y="44" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="156" y="67">RRYY</text>
+        <rect x="193" y="44" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="230" y="67">RRYy</text>
+        <rect x="267" y="44" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="304" y="67">RrYY</text>
+        <rect x="341" y="44" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="378" y="67">RrYy</text>
+        <text x="82" y="101">Ry</text>
+        <rect x="119" y="78" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="156" y="101">RRYy</text>
+        <rect x="193" y="78" width="74" height="34" rx="3" fill="#f6e2e8" stroke="#829eae"/><text x="230" y="101">RRyy</text>
+        <rect x="267" y="78" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="304" y="101">RrYy</text>
+        <rect x="341" y="78" width="74" height="34" rx="3" fill="#f6e2e8" stroke="#829eae"/><text x="378" y="101">Rryy</text>
+        <text x="82" y="135">rY</text>
+        <rect x="119" y="112" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="156" y="135">RrYY</text>
+        <rect x="193" y="112" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="230" y="135">RrYy</text>
+        <rect x="267" y="112" width="74" height="34" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="304" y="135">rrYY</text>
+        <rect x="341" y="112" width="74" height="34" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="378" y="135">rrYy</text>
+        <text x="82" y="169">ry</text>
+        <rect x="119" y="146" width="74" height="34" rx="3" fill="#f9edcd" stroke="#829eae"/><text x="156" y="169">RrYy</text>
+        <rect x="193" y="146" width="74" height="34" rx="3" fill="#f6e2e8" stroke="#829eae"/><text x="230" y="169">Rryy</text>
+        <rect x="267" y="146" width="74" height="34" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="304" y="169">rrYy</text>
+        <rect x="341" y="146" width="74" height="34" rx="3" fill="#dfeef8" stroke="#829eae"/><text x="378" y="169">rryy</text>
+        </g>`,
+        'Nine gold cells are round yellow, three pink cells are round green, three green cells are wrinkled yellow, and one blue cell is wrinkled green. For each cell, read the R pair for shape and the Y pair for colour.'),
+    ],
+    'biology-probability-in-genetic-crosses': [
+      figure('Read the two paths that give exactly one short plant.',
+        'Probability tree for two offspring from Tt crossed with Tt. First short then tall gives 3/16. First tall then short gives 3/16. The other paths are tall then tall and short then short.',
+        211, `
+        <g font-size="15" text-anchor="middle" font-weight="700"><text x="45" y="26">Start</text><text x="171" y="26">First plant</text><text x="298" y="26">Second plant</text><text x="405" y="26">Path chance</text></g>
+        <g fill="none" stroke="#9bb1bf" stroke-width="2"><path d="M63 114l79-45m-79 45 79 43M201 69l64-27m-64 27 64 26m-64 62 64-27m-64 27 64 31"/></g>
+        <g fill="#e2efdc"><rect x="265" y="81" width="163" height="27" rx="6"/><rect x="265" y="117" width="163" height="27" rx="6"/></g>
+        <g text-anchor="middle" font-size="15"><text x="45" y="120">Cross</text><text x="172" y="75">Tall 3/4</text><text x="172" y="163">Short 1/4</text>
+        <text x="298" y="48">Tall 3/4</text><text x="405" y="48">9/16</text><text x="305" y="101">Short 1/4</text><text x="405" y="101">3/16</text><text x="298" y="137">Tall 3/4</text><text x="405" y="137">3/16</text><text x="305" y="194">Short 1/4</text><text x="405" y="194">1/16</text></g>`,
+        'Multiply along each path. Exactly one short plant can occur in two orders. Add the two shaded path probabilities to get 6/16, or 3/8.'),
+    ],
+    'biology-sex-determination-and-x-linked-inheritance': [
+      figure('Follow the egg’s X and the two kinds of sperm.',
+        'An egg with an X chromosome can combine with X-bearing sperm to form XX or with Y-bearing sperm to form XY.',
+        159, `
+        <g fill="#edf3f7" stroke="#9cb5c4"><rect x="156" y="9" width="148" height="32" rx="8"/><rect x="31" y="64" width="176" height="35" rx="8"/><rect x="253" y="64" width="176" height="35" rx="8"/></g>
+        <g fill="#e2efdc" stroke="#9cb5c4"><rect x="52" y="120" width="134" height="31" rx="8"/><rect x="274" y="120" width="134" height="31" rx="8"/></g>
+        <path d="M230 41v11H119v12m111-12h111v12M119 99v20m-4-5 4 5 4-5M341 99v20m-4-5 4 5 4-5" fill="none" stroke="#527088" stroke-width="2"/>
+        <g text-anchor="middle"><text x="230" y="31">Egg carries X</text><text x="119" y="87">Joins sperm with X</text><text x="341" y="87">Joins sperm with Y</text><text x="119" y="142">XX · about 1/2</text><text x="341" y="142">XY · about 1/2</text></g>`,
+        'The egg contributes X in both cases. The chromosome carried by the fertilising sperm makes the two combinations different.'),
+      figure('Compare the affected outcome with all children and with sons only.',
+        'An X-linked recessive cross with a carrier mother and an unaffected father. The four outcomes are XᴺXᴺ, XᴺXⁿ, XᴺY and XⁿY. Only XⁿY shows the recessive phenotype in the model.',
+        149, `
+        <g text-anchor="middle" font-size="17">
+        <text x="229.5" y="30">Xᴺ</text>
+        <text x="344.5" y="30">Xⁿ</text>
+        <text x="114.5" y="73">Xᴺ</text>
+        <rect x="172" y="44" width="115" height="46" rx="3" fill="#dfeef8" stroke="#829eae"/><text x="229.5" y="73">XᴺXᴺ</text>
+        <rect x="287" y="44" width="115" height="46" rx="3" fill="#e2efdc" stroke="#829eae"/><text x="344.5" y="73">XᴺXⁿ</text>
+        <text x="114.5" y="119">Y</text>
+        <rect x="172" y="90" width="115" height="46" rx="3" fill="#dfeef8" stroke="#829eae"/><text x="229.5" y="119">XᴺY</text>
+        <rect x="287" y="90" width="115" height="46" rx="3" fill="#f6e2e8" stroke="#829eae"/><text x="344.5" y="119">XⁿY</text>
+        </g>`,
+        'The top gametes are from the carrier mother and the side gametes are from the unaffected father. The shaded XⁿY cell represents 1/4 of all outcomes and 1/2 of the XY outcomes.'),
+    ],
     'biology-variation-and-frequency': [
       figure('Read the most frequent height interval and the number of measurements in the histogram.',
         'Histogram of heights in 20 students. The five consecutive five-centimetre intervals from 140 to 165 centimetres have frequencies 2, 5, 8, 4 and 1 respectively.',
