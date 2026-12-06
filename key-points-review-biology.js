@@ -7207,6 +7207,394 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Use rainfall and altitude as separate clues. Explain whether water shortage, elevation or local disturbance best fits the features observed.`
+  },
+  {
+    id: 'biology-population-density-and-overcrowding',
+    title: 'Population Density, Sampling and Overcrowding',
+    body: `1. COUNTING INDIVIDUALS PER UNIT AREA
+A population consists of individuals of the same species living in a stated area at the same time. All the tilapia in one pond form a population. The tilapia, insects, plants and other organisms in the pond together form a community. Population size is the number of individuals. Population density describes how many individuals there are for each unit of area. For organisms in a volume of water, density can instead be given per unit volume.
+
+Population density = number of individuals ÷ area occupied. A large site can contain more individuals but have a lower density because its individuals are spread over a larger area. State the unit with the answer, such as plants per square metre or people per square kilometre. Convert areas to the same unit before comparing results.
+
+Example (i)
+There are 48 snails on a 12 m² plot. What is the population density?
+Solution
+Density = 48 ÷ 12 = 4 snails per m².
+
+Example (ii)
+Site A has 100 plants in 20 m². Site B has 240 plants in 80 m². Which site has the higher density?
+Solution
+Site A has 100 ÷ 20 = 5 plants per m². Site B has 240 ÷ 80 = 3 plants per m². Site A has the higher density, although Site B has the larger population.
+
+2. ESTIMATING DENSITY WITH QUADRATS
+A quadrat is a frame marking a known area. Quadrat sampling is useful for plants or organisms that stay in place while being counted. Select positions at random to reduce the effect of choosing only patches that look interesting. Count individuals of the target species in each quadrat. Use a consistent rule at the edges, for example counting plants rooted on the north and west edges and excluding those rooted on the other two.
+
+When all quadrats are equal in area, add the counts and divide by the total area sampled. To estimate the size of a population over a larger site, multiply the estimated density by the area of the site. The estimate is more useful when the sample represents the wider site. Individual quadrat counts can vary because organisms often grow in patches.
+
+Use the quadrat counts and the sampled area to calculate density.
+
+Example (iii)
+Four 0.5 m² quadrats contain 2, 5, 0 and 3 plants. What is the estimated density?
+Solution
+Total count = 2 + 5 + 0 + 3 = 10. Total area = 4 × 0.5 = 2 m². Estimated density = 10 ÷ 2 = 5 plants per m².
+
+Example (iv)
+A student samples only the visibly green patches of a field and estimates 12 grasses per m². Why could multiplying that density by the whole field area overestimate population size?
+Solution
+Green patches were more likely to contain grass than the bare patches left out of the sample. The density from selected patches may be above the average for the whole field.
+
+3. WHY HUMAN POPULATIONS CAN CHANGE QUICKLY
+Births and immigration, which means people moving into an area, add to its population. Deaths and emigration, which means people moving out, reduce it. A population grows when additions exceed losses. Improved sanitation, nutrition and health services can reduce deaths. A town can grow quickly if people move there for education, work or other opportunities, even if births and deaths are nearly balanced.
+
+Density changes when the population changes or when the area used to calculate density changes. For example, population can rise while the density remains steady if a town expands over a larger area at the same rate. Check the area and time covered by any figures being compared.
+
+Example (v)
+A town records 400 births, 300 deaths, 200 arrivals and 100 departures. What is the population change?
+Solution
+Additions = 400 + 200 = 600. Losses = 300 + 100 = 400. The population rises by 200.
+
+Example (vi)
+A town’s population rises from 20,000 to 30,000 while its measured area rises from 10 to 15 km². What happens to density?
+Solution
+Both densities are 2,000 people per km². Population and area both increased by the same proportion, so average density stays the same.
+
+4. WHEN HIGH DENSITY BECOMES OVERCROWDING
+Overcrowding occurs when too many individuals share the space and resources available to them. A high density may be supported where there is enough food, water, shelter and space. Even at a lower density, resources can become insufficient where conditions are poor. Average density can also hide overcrowding in a small part of an area.
+
+Crowding can increase competition for food and space. In humans, it can put pressure on housing, schools, water supplies and sanitation. Close contact can favour the spread of some infections. The consequences depend on how the population is distributed and what resources or services are available.
+
+Example (vii)
+Why can overcrowding reduce growth in a pot of seedlings?
+Solution
+The seedlings share a limited supply of light, water and minerals. As crowding increases, each seedling may obtain fewer resources for growth.
+
+Example (viii)
+Two neighbourhoods have the same density. One has larger dwellings and a reliable water supply. Explain why their experiences of overcrowding may differ.
+Solution
+Density measures people per area. Available indoor space and water per person can still differ. The neighbourhood with less space and less reliable water can face greater pressure at the same density.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Five quadrats, each 0.25 m², contain 3, 0, 4, 6 and 2 young plants. Estimate the number of young plants in a 30 m² site and state an assumption.
+Solution
+Total count = 15 and sampled area = 5 × 0.25 = 1.25 m². Density = 15 ÷ 1.25 = 12 plants per m². Estimated size = 12 × 30 = 360 plants. This assumes the sample represents the site.
+
+Example (x)
+A town gains 700 newcomers and records 500 births, 350 deaths and 250 departures. Its housing supply stays the same. Find the population change and explain why housing pressure may rise.
+Solution
+The increase is 700 + 500 − 350 − 250 = 600 people. With no added housing, more people may have to share the available dwellings.
+
+DEFINITION OF TERMS
+Population — Individuals of one species living in the same area at the same time.
+Community — The populations of different species living together in an area.
+Population size — The total number of individuals in a population.
+Population density — The number of individuals per unit area or volume.
+Quadrat — A frame marking a known area for sampling organisms.
+Immigration — Movement into a population or area.
+Emigration — Movement out of a population or area.
+Overcrowding — A situation in which the available space or resources are inadequate for the number of individuals.
+
+QUICK UNDERSTANDING CHECK
+1. Do all fish species in a pond form one population? Answer: No. A population consists of one species.
+2. What is the density of 60 plants over 15 m²? Answer: 4 plants per m².
+3. What frame can be used to sample a known area of vegetation? Answer: A quadrat.
+4. Does emigration add to or subtract from population size? Answer: It subtracts from population size.
+5. What is the term for too many individuals sharing insufficient space or resources? Answer: Overcrowding.
+
+PRACTICE CONNECTION
+Write the count and the area before dividing. Then ask whether the value describes a sample, an estimate for the habitat or a directly counted population.`
+  },
+  {
+    id: 'biology-population-growth-and-limiting-factors',
+    title: 'Population Growth and the Factors That Limit It',
+    body: `1. HOW POPULATION SIZE CHANGES
+A population changes when individuals are added or removed. Births and immigration add individuals. Deaths and emigration remove them. A population therefore can grow, shrink or stay about the same size. Even if the total stays steady, individuals may still be born, die or move.
+
+Net change = births + immigration − deaths − emigration, measured over the same period. Add the change to the initial size to find the final size. The ability to reproduce can also affect how quickly a population responds to favourable conditions. A species that produces many young may grow quickly if enough of them survive.
+
+Example (i)
+A population starts at 160. There are 45 births, 20 deaths and no movement in or out. What is the new size?
+Solution
+Net change = 45 − 20 = 25. New size = 160 + 25 = 185 individuals.
+
+Example (ii)
+A pond has 80 adult frogs at the start and end of a season. Could several of the original adults have died?
+Solution
+Yes. New adults can join the counted group through maturation or immigration and replace those lost. Equal totals do not mean the same individuals were present throughout.
+
+2. READ A GROWTH GRAPH AND IDENTIFY CARRYING CAPACITY
+A population may grow rapidly when resources are plentiful. A J-shaped curve can show a period of exponential growth, where the increase per equal interval gets progressively larger because the population grows by about the same proportion each interval. A simple S-shaped or logistic growth model slows as resources become limiting. Carrying capacity is approximately the population size that the environment can support over time under its current conditions.
+
+Real populations can fluctuate around this level or temporarily pass it. If water, space or food changes, the number the habitat can support can also change. A level part of a graph shows little net growth over that time. It does not establish the precise cause of the change in growth rate.
+
+Compare rapid growth with growth that slows near carrying capacity.
+
+Example (iii)
+A population curve becomes nearly horizontal. What can you tell directly from the graph?
+Solution
+The population size changes little over that period. Gains and losses are roughly balanced.
+
+Example (iv)
+A reserve’s population settles near 500 when food is plentiful. After years of drought it fluctuates near 320. What might have happened to carrying capacity?
+Solution
+It may have fallen if the drought reduced the food or water supply. The number the reserve can support depends on those conditions.
+
+3. BIOTIC FACTORS THAT CHANGE POPULATION SIZE
+Biotic factors come from living organisms. Food supply, pests, disease, predation and competition can influence survival and reproduction. More prey can allow more predators to survive or breed. A pest feeding on seedlings can reduce the number reaching maturity. Some infections spread more readily when hosts are crowded. Crowding can also intensify competition for food and shelter.
+
+A density-dependent factor has a greater or smaller effect as population density changes. Competition for a fixed food supply often gets stronger as density rises. Predation can change with prey density, but a predator may switch foods or shelter may protect prey. Read the situation before predicting how strongly a factor will act.
+
+Example (v)
+Why can a disease spread more readily through a dense group of susceptible animals?
+Solution
+More frequent close contact can give an infection more opportunities to pass between individuals.
+
+Example (vi)
+Birds increase after an increase in caterpillars, then caterpillars decline. Give a plausible link and one reason the counts alone do not prove it.
+Solution
+Caterpillars may provide extra food for the birds, and increased predation could then reduce caterpillar numbers. Weather, food plants and other predators could also change at the same time.
+
+4. ABIOTIC FACTORS AND COMBINED EFFECTS
+Abiotic factors are non-living conditions such as temperature, rainfall, light, pH, water pressure and topography, the shape and slope of the land. Suitable physical space can also limit the population. A steep slope may drain quickly. A shaded site gives less light for photosynthesis. A change in depth can increase water pressure and decrease available light. These conditions affect survival and growth in different ways.
+
+An abiotic change can alter a biotic factor. Drought reduces water for plants, which can leave herbivores with less food. A shrinking pond can force fish into less space, increasing crowding and possibly competition for oxygen or food. A storm or severe drought may affect populations across densities. Its exact impact can still depend on local shelter, resources and the species involved.
+
+Example (vii)
+A lake becomes more acidic and fewer eggs of a sensitive fish hatch. Is the original change biotic or abiotic?
+Solution
+It is abiotic because pH describes a chemical condition of the water.
+
+Example (viii)
+A pond loses water and the number of fish initially stays the same. Why can competition increase before deaths appear in the count?
+Solution
+The fish are now concentrated in less water. Shrinking habitat can reduce food, dissolved oxygen or safe space per fish even before the total falls.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A pond starts with 420 fish. There are 85 births, 90 deaths, 30 arrivals and 15 departures. After a drought, the pond area falls from 70 to 50 m². Calculate the before and after densities.
+Solution
+Final size = 420 + 85 − 90 + 30 − 15 = 430. Initial density = 420 ÷ 70 = 6 fish per m². Final density = 430 ÷ 50 = 8.6 fish per m². Area fell while the number increased slightly.
+
+Example (x)
+After two dry seasons, plant cover declines and an antelope population falls. Give a chain of causes and a measurement at each of two stages that could support your explanation.
+Solution
+Lower rainfall can reduce plant growth, which reduces food for the antelope and can lower survival or reproduction. Compare rainfall records and measurements of edible plant cover over time. Antelope counts or survival records can then show whether its decline followed the loss of food.
+
+DEFINITION OF TERMS
+Net change — The difference between all additions and all losses over a stated period.
+Exponential growth — Growth by a roughly constant proportion per equal time interval.
+Logistic growth — Growth that slows as the population approaches the number the environment can support.
+Carrying capacity — The approximate population size the environment can support over time under its current conditions.
+Limiting factor — A condition or resource that restricts growth, survival or reproduction.
+Biotic factor — An influence from living organisms.
+Abiotic factor — A non-living condition affecting organisms.
+Density-dependent factor — A factor whose effect changes with the density of the population.
+
+QUICK UNDERSTANDING CHECK
+1. A population has 12 births and 7 deaths with no migration. How much does it grow? Answer: By 5 individuals.
+2. Is predation biotic or abiotic? Answer: Biotic.
+3. What is the approximate population size a habitat can support over time called? Answer: Carrying capacity.
+4. Is a change in soil pH biotic or abiotic? Answer: Abiotic.
+5. Why can drought affect herbivores even if they can still find drinking water? Answer: Drought can reduce their plant food.
+
+PRACTICE CONNECTION
+Separate the number of individuals from the space or resources available to them. For a cause chain, show what changes first and how it affects the next step.`
+  },
+  {
+    id: 'biology-population-competition-and-niches',
+    title: 'Competition, Survival and Ecological Niches',
+    body: `1. WHAT MAKES A RESOURCE LIMITING?
+Competition occurs when organisms depend on the same resource and the supply is too small to meet all their needs. Light, space, water, minerals and food can limit growth or survival. A resource that is abundant today can become limiting later. For example, as rain stops and soil dries, roots of nearby plants may compete more strongly for water.
+
+Competition can happen without fighting. Seedlings compete for light if taller leaves shade nearby shorter ones. Two birds can compete if each removes some of the same limited food, even if they feed at different moments. To explain competition, name the shared resource and show why it is scarce.
+
+Example (i)
+Two seedlings both need light. When would this lead to strong competition?
+Solution
+Strong competition can occur when they are close and light is limited, for example when the larger seedling shades the smaller one.
+
+Example (ii)
+After rain, reports say the same patch contains the same number of seedlings but competition for water has weakened. Explain.
+Solution
+Rain increased the water supply without changing the number of plants using it. Water became less limiting, though the seedlings may still compete for other resources.
+
+2. WITHIN A SPECIES AND BETWEEN SPECIES
+Intraspecific competition occurs between individuals of the same species. Two maize plants growing close together can compete for light and minerals. Some animals of the same species compete for mates or breeding territories. When the number of individuals rises in a fixed space, many have similar needs, so pressure on a shared resource can increase.
+
+Interspecific competition occurs between different species. Weeds and maize can compete for soil water, light and nutrients. Two species may compete strongly for one resource even if their other needs differ. The result can reduce growth, reproduction or survival in one or both competitors.
+
+Example (iii)
+Three maize seedlings share the same small pot. What type of competition occurs when the water supply is insufficient?
+Solution
+Intraspecific competition, because the seedlings are members of the same species.
+
+Example (iv)
+A farmer removes weeds and spaces maize plants farther apart. Which type of competition can each action reduce?
+Solution
+Weed removal can reduce interspecific competition between weeds and maize. Spacing maize can reduce intraspecific competition among the maize plants.
+
+3. HOW NICHE DIFFERENTIATION REDUCES OVERLAP
+A habitat is the place where an organism lives. Its ecological niche includes the conditions it can tolerate, the resources it uses, and how and when it uses them. Two animals can occupy the same tree but feed at different heights. Their habitat overlaps, while part of their resource use differs.
+
+Niche differentiation is a difference in the way organisms use available resources. Resource partitioning is one form of it. Species may feed on different sizes of seeds, use different parts of the same tree or feed at different times. Even individuals of the same species can reduce competition by using different areas or foods, for example when juveniles feed at a different depth from adults.
+
+Compare how two birds can use different parts of one tree.
+
+Example (v)
+Two insect-eating birds share a tree. One searches the trunk and the other searches leaf tips. Why may competition be reduced?
+Solution
+They take prey from different parts of the tree, so each uses less of the same immediate food supply.
+
+Example (vi)
+Two species use open ground at different times but both eat the same limited seeds that remain until eaten. Does the time difference guarantee no competition?
+Solution
+No. One species can reduce the number of seeds left for the other. Timing reduces overlap only when it changes how much they depend on the same limited supply.
+
+4. COMPETITION CHANGES WITH CONDITIONS AND FROM STAGE TO STAGE
+When two species depend heavily on the same scarce resource, the species that uses it more successfully under local conditions may become more common. The other can decline locally or persist where it uses a different resource. An adaptation such as a deeper root can help when moisture remains below the surface. A shallow-rooted species can still perform well where brief rains often wet only the topsoil.
+
+As a community changes through succession, its plants can alter shade, soil moisture and resources. Fast-growing plants may do well on open ground. Later, expanding tree crowns can reduce light near the ground and favour more shade-tolerant plants. Competition is part of this change. Some early plants also improve conditions for later ones by trapping soil or adding organic material.
+
+Example (vii)
+Why can a sun-loving grass lose ground when a tree canopy closes?
+Solution
+Less light reaches the grass. A shade-tolerant plant may be able to grow better under the new conditions.
+
+Example (viii)
+A plant outgrows its neighbour under dry conditions but falls behind it in wetter soil. Why is the first result alone a weak basis for predicting which species will dominate?
+Solution
+Each species may compete better under different conditions. The relative advantage seen in dry soil need not apply when the water supply changes.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A field has weak seedling growth only where two species grow closely together. How could you distinguish a water shortage from a shortage of light?
+Solution
+Grow groups under the same spacing and soil conditions. In one comparison vary water while keeping light similar. In another vary light while keeping water similar. Improving growth under only one treatment gives evidence about which resource was limiting.
+
+Example (x)
+In one pond, young fish feed on insects near the surface and adults of the same species eat larger prey near the bottom. When the pond shrinks, both groups start feeding on the remaining surface insects. Explain the change in competition.
+Solution
+The age groups first partition food and feeding space. When both depend on the same limited insects, resource overlap increases. Because both groups belong to one species, this is increased intraspecific competition.
+
+DEFINITION OF TERMS
+Competition — An interaction in which organisms depend on the same resource in limited supply.
+Limiting resource — A resource whose shortage restricts growth, survival or reproduction.
+Intraspecific competition — Competition between individuals of the same species.
+Interspecific competition — Competition between members of different species.
+Ecological niche — The conditions an organism can use or tolerate and its way of using resources and interacting in its environment.
+Niche differentiation — Differences in how organisms use resources or conditions.
+Resource partitioning — Use of different parts, times or types of a shared resource, reducing overlap.
+Shade tolerance — The ability to survive and grow with relatively little light.
+
+QUICK UNDERSTANDING CHECK
+1. Two maize plants compete for water. Which type of competition is this? Answer: Intraspecific competition.
+2. A weed and a maize plant compete for light. Which type is this? Answer: Interspecific competition.
+3. What is the term for how an organism uses resources and conditions in its habitat? Answer: Its ecological niche.
+4. Why can birds feeding at different heights in a tree compete less? Answer: They use different feeding areas and may take different prey.
+5. What usually happens to ground-level light when a tree canopy becomes denser? Answer: It decreases.
+
+PRACTICE CONNECTION
+Name the competitors, the scarce resource and the type of competition. Then explain how a feature or change in resource use could alter the overlap.`
+  },
+  {
+    id: 'biology-ecological-succession',
+    title: 'Ecological Succession: Pioneer Communities to Later Stages',
+    body: `1. WHAT CHANGES DURING SUCCESSION?
+Ecological succession is a change in the types of organisms making up a community over time. After an abandoned field is left alone, herbs may become common, shrubs may establish later and trees may grow over some of the field. Individual plants grow and die throughout. Succession describes how the community changes, such as when different species become common at different stages.
+
+A pioneer species establishes early on a newly exposed or disturbed site. Pioneer plants and other organisms can alter the conditions for later arrivals. For example, their dead material adds organic matter, and their cover changes the amount of light and moisture near the ground. Seeds from nearby areas, climate and later disturbances affect which species can arrive and survive.
+
+Example (i)
+Grasses are common first, but shrubs dominate the same field years later. Is this a change in community composition or only an increase in the size of individual grasses?
+Solution
+It is a change in community composition because different types of plants are becoming common at different times.
+
+Example (ii)
+Two abandoned plots have similar soil, but one lies beside seed-producing trees and the other is far from woodland. Could shrubs and trees appear at different rates?
+Solution
+Yes. Seeds may arrive more readily at the plot next to woodland. If seeds are scarce at the isolated plot, later stages may develop more slowly there.
+
+2. PRIMARY SUCCESSION STARTS WHERE DEVELOPED SOIL IS ABSENT
+Primary succession begins on a surface with little or no developed soil, such as newly exposed rock or a fresh lava surface. Lichens and some microbes can establish on suitable rock surfaces. Lichens are close partnerships between a fungus and a photosynthetic partner. Weathering breaks material into smaller pieces. Dead material from early organisms can mix with mineral particles, contributing to a thin layer of soil.
+
+When enough soil and moisture are present, mosses, small herbs and other plants may establish, depending on the site. Roots and leaf litter can help build and retain soil. Larger plants may become common much later if climate and other conditions permit. The order is an example, not a compulsory route for every surface.
+
+Example (iii)
+Why can lichen establishment on newly exposed rock be part of primary succession?
+Solution
+The rock starts with little or no developed soil. Lichens can establish on suitable surfaces and add organic material as they grow and die.
+
+Example (iv)
+After a long period a rocky ledge still has only a thin soil layer, while a sheltered hollow supports herbs. Give a reason why the sites may progress at different rates.
+Solution
+The hollow may trap more water, mineral particles and dead material. On an exposed ledge, wind and water may remove material before enough soil develops for many herbs.
+
+3. SECONDARY SUCCESSION STARTS WHERE SOIL REMAINS
+Secondary succession occurs after a disturbance removes or changes an established community but leaves developed soil. A field abandoned after farming and a burned woodland where soil remains are common examples. Seeds, roots, soil organisms and nutrients may survive. Other species arrive from nearby areas. Because soil is already present, early plant establishment may be quicker than on bare rock.
+
+On some abandoned farmland, annual herbs and grasses cover the ground first. Perennial grasses or shrubs can become more common later. Young trees may establish among them. Where fire, grazing or cutting continues, the vegetation may remain open. A severe disturbance that strips away the soil can leave a different starting condition from a fire that only removes surface vegetation.
+
+Compare primary and secondary succession by checking the starting surface.
+
+Example (v)
+A fire removes most plants but leaves the soil, roots and some seeds. Which type of succession can follow?
+Solution
+Secondary succession, because developed soil remains and some organisms or their parts may survive.
+
+Example (vi)
+After one landslide a site has exposed rock. Another landslide removes plants but leaves much of the soil. Which site is more likely to support herbs sooner?
+Solution
+The site with remaining soil is more likely to do so. Soil can retain water and nutrients, and may contain seeds or surviving plant parts.
+
+4. COMPETITION AND RELATIVE STABILITY IN LATER STAGES
+Early species can help later ones by trapping soil or providing shelter. They can also compete with later arrivals for light, water and space. As shrubs and trees become taller, they change the light conditions below them. Some early species decline in shade, while others persist in gaps. The species common at one stage can therefore help create conditions that favour a different group later.
+
+A climax community is the relatively stable later stage described in simpler succession models, under the local climate and conditions. Relative stability means the broad composition can persist for a time even though individuals grow, reproduce and die. Storms, fire, grazing or climate change can alter later stages. Different sites can reach different relatively stable communities.
+
+Example (vii)
+Why might low-growing, sun-loving herbs become less common after shrubs establish?
+Solution
+Shrubs intercept light and compete for resources. The new shade can favour species that tolerate lower light.
+
+Example (viii)
+A mature woodland has a relatively steady mix of species, but old trees die and young ones replace them. Can the community still be relatively stable?
+Solution
+Yes. Individual turnover can occur while the broad mix of species stays similar over time.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A rocky shore platform is newly exposed after the sea recedes. A nearby farm is left uncultivated with soil and seeds present. Compare their starting points and predict which may develop broad plant cover first.
+Solution
+The bare rock starts with primary succession and must build or collect enough soil for many plants. The farm starts with secondary succession. If conditions suit germination, surviving seeds and already developed soil can allow plant cover to spread sooner.
+
+Example (x)
+Three abandoned fields were cultivated in similar ways. After ten years, the first has young trees, the second is burned each dry season and remains grassy, and the third is grazed heavily and has little cover. Explain why the same starting point gave different results.
+Solution
+Different later disturbances changed survival and competition. In the first field, trees could establish and grow. Repeated fire may suppress young trees in the second and favour grasses able to regrow. Heavy grazing can remove regrowth in the third, keeping overall cover low.
+
+DEFINITION OF TERMS
+Ecological succession — Change in community composition over time.
+Pioneer species — A species that establishes early on a newly exposed or disturbed site.
+Primary succession — Succession beginning on a surface with little or no developed soil.
+Secondary succession — Succession after disturbance where developed soil remains.
+Weathering — Breakdown of rock into smaller particles or altered minerals.
+Organic matter — Material originating from living organisms or their remains.
+Disturbance — An event or activity that changes a community or its habitat.
+Climax community — A relatively stable later community in a simple succession model.
+
+QUICK UNDERSTANDING CHECK
+1. What type of succession commonly starts on newly exposed bare rock? Answer: Primary succession.
+2. What term describes a species that establishes early on a new or disturbed site? Answer: Pioneer species.
+3. What type of succession can follow a fire if developed soil survives? Answer: Secondary succession.
+4. How can tall shrubs make it harder for sun-loving herbs to grow? Answer: By shading them and reducing the light available.
+5. What is the relatively stable later stage called in a simple succession model? Answer: A climax community.
+
+PRACTICE CONNECTION
+Check whether developed soil is present before naming the type. Then explain how each stage changes resources or conditions for the next organisms.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -7227,6 +7615,48 @@ Use rainfall and altitude as separate clues. Explain whether water shortage, ele
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-population-density-and-overcrowding': [
+      figure('Use the quadrat counts and the sampled area to calculate density.',
+        'Four equally sized quadrats of half a square metre contain two, five, zero and three plants. Ten plants are counted across a total of two square metres.',
+        206, `
+        <g fill="#eef2dc" stroke="#87976c" stroke-width="2"><rect x="14" y="24" width="94" height="94" rx="5"/><rect x="127" y="24" width="94" height="94" rx="5"/><rect x="240" y="24" width="94" height="94" rx="5"/><rect x="353" y="24" width="94" height="94" rx="5"/></g>
+        <g fill="#557d58"><circle cx="39" cy="48" r="5"/><circle cx="78" cy="85" r="5"/><circle cx="150" cy="45" r="5"/><circle cx="194" cy="48" r="5"/><circle cx="173" cy="65" r="5"/><circle cx="149" cy="94" r="5"/><circle cx="198" cy="91" r="5"/><circle cx="374" cy="53" r="5"/><circle cx="419" cy="60" r="5"/><circle cx="393" cy="91" r="5"/></g>
+        <g text-anchor="middle" font-size="14"><text x="61" y="140">2 plants</text><text x="174" y="140">5 plants</text><text x="287" y="140">0 plants</text><text x="400" y="140">3 plants</text><text x="230" y="168">Each quadrat represents 0.5 m²</text><text x="230" y="193" font-weight="700">10 plants ÷ 2 m² = 5 plants per m²</text></g>`,
+        'Include empty quadrats. They add to the sampled area even though they add zero to the plant count.'),
+    ],
+    'biology-population-growth-and-limiting-factors': [
+      figure('Compare rapid growth with growth that slows near carrying capacity.',
+        'Population size is plotted against time. The exponential curve becomes increasingly steep. The logistic curve rises and then levels near a horizontal line representing carrying capacity.',
+        237, `
+        <path d="M63 24v172h365" stroke="#527088" stroke-width="2" fill="none"/>
+        <path d="M64 71h359" stroke="#8a9d8a" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <path d="M65 188C184 188 224 183 275 160C337 130 369 78 385 26" stroke="#aa6d39" stroke-width="3" fill="none"/>
+        <path d="M65 188C113 189 153 182 181 151C219 110 233 87 274 76C310 67 350 71 419 71" stroke="#397389" stroke-width="3" fill="none"/>
+        <g font-size="14"><text transform="translate(23 167) rotate(-90)">Population size</text><text x="232" y="221">Time</text><text x="82" y="61">Carrying capacity</text><text x="238" y="40" fill="#814b1d">Exponential growth</text><text x="191" y="114" fill="#28556b">Logistic growth</text></g>`,
+        'These are model curves. If food, water or available space changes, the carrying capacity can also change.'),
+    ],
+    'biology-population-competition-and-niches': [
+      figure('Compare how two birds can use different parts of one tree.',
+        'One bird searches for insects on the trunk while another searches in the outer leaves. They share the tree but use different feeding areas.',
+        235, `
+        <path d="M222 209l4-118 18-2 9 120Z M229 136l-49-37 9-7 47 24 M240 128l54-32 6 10-52 37" fill="#c7a17a" stroke="#91663d" stroke-width="2"/>
+        <path d="M135 94q-12-34 29-45q4-31 51-27q21-17 46 3q34-10 50 18q39-4 51 27q12 23-14 42q-20 13-52 4q-31 17-64 2q-33 10-53-6q-36 8-44-18Z" fill="#d7e8bd" stroke="#71946a" stroke-width="2"/>
+        <g fill="#53768e"><ellipse cx="217" cy="154" rx="10" ry="8"/><circle cx="223" cy="146" r="5"/><path d="M225 144l11 3-11 2m-13 11-11 9 3-13"/><ellipse cx="326" cy="78" rx="9" ry="7"/><circle cx="332" cy="72" r="5"/><path d="M335 70l10 3-10 2m-13 8-10 7 2-10"/></g>
+        <path d="M204 154l-44 19H29 M336 74l25-42h78" fill="none" stroke="#527088" stroke-width="1.5"/>
+        <g font-size="14"><text x="19" y="192">Bird A searches bark</text><text x="304" y="21">Bird B searches leaves</text></g>`,
+        'Using different feeding areas reduces overlap in the insects each bird is likely to find.'),
+    ],
+    'biology-ecological-succession': [
+      figure('Compare primary and secondary succession by checking the starting surface.',
+        'Two possible routes of succession. Primary succession starts on bare rock and may pass through pioneers and thin soil before herbs and larger plants. Secondary succession starts with developed soil already present and may progress from herbs and grasses to shrubs and trees.',
+        301, `
+        <g font-weight="700" text-anchor="middle" font-size="16"><text x="120" y="24">Primary succession</text><text x="342" y="24">Secondary succession</text></g>
+        <g fill="#ecf0df" stroke="#889871"><rect x="16" y="42" width="208" height="35" rx="7"/><rect x="16" y="100" width="208" height="35" rx="7"/><rect x="16" y="158" width="208" height="35" rx="7"/><rect x="16" y="216" width="208" height="35" rx="7"/></g>
+        <g fill="#e6edf3" stroke="#8babc1"><rect x="238" y="42" width="208" height="35" rx="7"/><rect x="238" y="100" width="208" height="35" rx="7"/><rect x="238" y="158" width="208" height="35" rx="7"/><rect x="238" y="216" width="208" height="35" rx="7"/></g>
+        <path d="M120 77v21m-4-6 4 6 4-6 M120 135v21m-4-6 4 6 4-6 M120 193v21m-4-6 4 6 4-6 M342 77v21m-4-6 4 6 4-6 M342 135v21m-4-6 4 6 4-6 M342 193v21m-4-6 4 6 4-6" fill="none" stroke="#527088" stroke-width="1.8"/>
+        <g text-anchor="middle" font-size="14"><text x="120" y="64">Bare rock with little soil</text><text x="120" y="122">Pioneers can establish</text><text x="120" y="180">Thin soil and small plants</text><text x="120" y="238">More kinds of plants</text><text x="342" y="64">Disturbance leaves soil</text><text x="342" y="122">Herbs and grasses</text><text x="342" y="180">Shrubs may establish</text><text x="342" y="238">Trees may develop</text><text x="230" y="279">Examples of possible routes under suitable conditions</text></g>`,
+        'Check the top row first. The key difference is how much developed soil is present at the start.'),
+    ],
     'biology-terrestrial-habitats': [
       figure('Compare temperature at the surface and in a burrow over the same day.',
         'A graph shows three readings. Surface temperatures are 22, 37 and 30 degrees Celsius at dawn, midday and evening. Burrow temperatures are 25, 28 and 27 degrees Celsius at the same times.',
