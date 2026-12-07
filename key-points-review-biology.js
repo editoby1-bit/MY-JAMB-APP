@@ -10309,6 +10309,385 @@ QUICK UNDERSTANDING CHECK
 
 PRACTICE CONNECTION
 Classify the process by its cause. A new allele suggests mutation, movement followed by reproduction suggests gene flow, chance changes suggest drift, and inherited differences tied to reproductive success suggest selection.`
+  },
+  {
+    id: 'biology-drug-misuse-addiction-and-prevention',
+    title: 'Drug Misuse, Addiction and Prevention',
+    body: `1. WHAT DRUG MISUSE MEANS
+A drug is a substance that changes how the body or mind works. Medicines are drugs used for purposes such as relieving symptoms or treating illness. A medicine can be beneficial when used as directed. Drug misuse means using a substance in a harmful or unintended way. Examples include taking someone else’s prescription and taking more medicine than instructed. The syllabus also uses the term drug abuse for harmful use.
+
+The intended use, the way the substance is taken, and the person’s circumstances can affect whether harm occurs. Prescription status tells you something about how a medicine should be obtained and used. It does not tell you whether every possible use is safe.
+
+Example (i)
+One student takes a medicine as prescribed. Another takes tablets prescribed for a friend. Which example shows misuse?
+Solution
+The second example shows misuse because the medicine was supplied for a different person. A prescription is based on the patient’s own condition and needs.
+
+Example (ii)
+A learner says only illegal substances can be misused. Give a counterexample and explain it.
+Solution
+A permitted medicine can be misused when someone exceeds the instructions or uses it for another purpose. Whether a substance is legal is a separate question from whether a particular use is safe.
+
+2. SUBSTANCES AND THEIR EFFECTS
+Alcohol slows activity in parts of the nervous system. It can impair judgement, balance and reaction time. Nicotine, found in tobacco and many vaping products, can cause dependence. Smoke from burning tobacco also contains substances that damage the lungs. Cannabis can affect short-term memory, attention and coordination. Opioids, including some prescription pain medicines, can slow breathing dangerously when misused. Stimulants such as cocaine can greatly increase strain on the heart and circulation.
+
+Relate each effect to a situation. Slower reaction time can increase road risk. Problems with attention can make schoolwork harder. A substance can cause immediate harm even before dependence develops.
+
+Example (iii)
+Why can alcohol increase the risk of a road accident?
+Solution
+Impaired judgement and slower reactions make it harder to notice a hazard, decide what to do and respond in time.
+
+Example (iv)
+A class groups nicotine and opioid misuse under the same health effect. What main distinction should it record?
+Solution
+Nicotine is strongly associated with dependence, and smoking tobacco also harms the lungs. Opioid misuse can slow breathing dangerously. Both can harm health, through different immediate effects.
+
+3. TOLERANCE, DEPENDENCE AND ADDICTION
+Tolerance means a given amount of a substance has less effect than it previously did. Physical dependence means the body has adapted to repeated use and may react when use stops or falls. These reactions are called withdrawal symptoms. Addiction involves difficulty controlling use and continuing despite harm. It can affect health, relationships and everyday responsibilities.
+
+These terms describe different effects. For example, a person taking certain prescribed medicines can become physically dependent under medical care. Signs such as persistent loss of control and continued use despite harm are more informative when discussing addiction. One behaviour on its own does not establish a diagnosis.
+Compare tolerance, withdrawal and loss of control.
+
+Example (v)
+The amount a person previously took now produces a smaller effect. Which term describes the change?
+Solution
+Tolerance. The same amount produces a reduced response.
+
+Example (vi)
+A person repeatedly tries unsuccessfully to stop using a substance, and keeps using it after missing school and losing important relationships. Which feature matters most when distinguishing addiction from tolerance?
+Solution
+Repeated inability to control use and continued use despite harm indicate a problem with control. Tolerance describes a reduced response to the same amount.
+
+4. PREVENTION AND SUPPORT
+Prevention includes accurate health education, practising how to refuse pressure, safe storage of medicines, and access to trustworthy adults and health services. Family and school support can help someone discuss a problem early. A health worker can assess the situation and guide care. Policies such as restrictions on sales to minors can help reduce availability to young people.
+
+Support works best when a person can ask for help without being shamed. If someone collapses or has trouble breathing after taking an unknown substance, treat it as an emergency and get emergency medical help immediately.
+
+Example (vii)
+A student is offered tablets at school and is unsure what they contain. What two prevention actions fit this situation?
+Solution
+Decline the tablets and tell a trusted adult such as a teacher or parent. These steps remove the immediate pressure and allow someone responsible to help.
+
+Example (viii)
+Schools with prevention programmes record 12 new reports per 300 learners and comparison schools record 21 per 300. Compare the rates and explain what the data cannot settle on their own.
+Solution
+Divide the reports by the number of learners and multiply by 100. The rates are 4% and 7%, a difference of 3 percentage points. Different reporting habits or starting conditions could affect the comparison, so the school rates alone do not establish cause.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A learner initially uses a substance only in social situations, later needs more to get the old effect, and continues despite repeated absences. Identify the two distinct changes.
+Solution
+The need for more to achieve the old effect indicates tolerance. Continuing after the substance use disrupts attendance indicates a problem with control and harm, two issues relevant to addiction assessment.
+
+Example (x)
+A prevention plan uses only posters about drug names. What change would help learners act on the information, and how could the school assess it?
+Solution
+Add practice in refusing pressure and clear ways to reach a trusted adult or counsellor. Compare anonymous responses to realistic scenarios before and after the programme to see whether learners can name practical actions and sources of help.
+
+DEFINITION OF TERMS
+Drug — A substance that changes how the body or mind works.
+Drug misuse — Using a substance in a harmful or unintended way.
+Tolerance — A reduced effect from the same amount of a substance over time.
+Physical dependence — The body’s adaptation to repeated use of a substance.
+Withdrawal — Symptoms that can arise when a person who is physically dependent reduces or stops use.
+Addiction — Difficulty controlling substance use and continuing it despite harm.
+Stimulant — A substance that increases activity in parts of the nervous system.
+Prevention — Actions that lower the chance of a harmful event or pattern developing.
+
+QUICK UNDERSTANDING CHECK
+1. Can a prescribed medicine be misused? Answer: Yes, for example when it is used by someone other than the person it was prescribed for.
+2. What is the term for a smaller response to the same amount of a substance? Answer: Tolerance.
+3. What can happen when a physically dependent person reduces or stops use? Answer: Withdrawal symptoms can occur.
+4. Which effect of alcohol can increase road risk? Answer: Impaired judgement, coordination or reaction time.
+5. What should happen if a person has difficulty breathing after taking an unknown substance? Answer: Get emergency medical help immediately.
+
+PRACTICE CONNECTION
+Match the term to the behaviour, the immediate effect to the organ system, and the prevention measure to the situation.`
+  },
+  {
+    id: 'biology-biotechnology-in-food-and-industry',
+    title: 'Biotechnology in Agriculture, Food, Medicine and Manufacturing',
+    body: `1. DEFINE BIOTECHNOLOGY BY WHAT DOES THE WORK
+Biotechnology uses organisms, cells or biological molecules to make a product or solve a problem. Yeast used to raise dough is a familiar example. An enzyme is a biological catalyst. It speeds up a chemical reaction. Enzymes can be used directly in industries, even when the cells that originally made them are absent from the product.
+
+Some biotechnology uses living cells, some uses isolated enzymes, and some uses genetic knowledge. Classify an example by what carries out the work and by the intended product. Biotechnology includes traditional processes and modern applications.
+
+Example (i)
+Is yeast raising bread dough an example of biotechnology? Explain why.
+Solution
+Yes. People use living yeast to produce carbon dioxide. The gas forms bubbles that help dough rise.
+
+Example (ii)
+In which example does an isolated biological molecule do the work, yeast raising dough or lactase breaking lactose down in milk?
+Solution
+Lactase is the enzyme that acts on lactose. In the bread example the yeast cells perform fermentation and release carbon dioxide.
+
+2. FOLLOW FOOD FERMENTATION FROM SUBSTRATE TO PRODUCT
+Fermentation is a way in which cells obtain energy from sugars without depending on oxygen for that step. Yeast fermentation can produce carbon dioxide and ethanol. In yoghurt production, bacteria make lactic acid from some of the lactose, the sugar in milk. Greater acidity changes the texture of milk proteins and gives yoghurt its characteristic sour taste.
+
+A substrate is the material that a biological process acts on. For yeast in dough the substrate includes available sugars. For yoghurt bacteria a key substrate is lactose. A starter culture in food production is a known preparation of useful microorganisms that starts the intended change.
+Compare the organism, the main useful product and the food effect.
+
+Example (iii)
+Which product of yeast fermentation helps make bread porous?
+Solution
+Carbon dioxide. Its bubbles expand in the dough and leave spaces as the bread sets.
+
+Example (iv)
+Two milk samples begin at the same pH. One becomes more acidic and thickens, while the other does not. What evidence would help link that change to yoghurt bacteria?
+Solution
+Check that the samples differed in whether they received an appropriate starter, while other important conditions were comparable. Measure the acidity and note the texture. These are outcomes expected from acid production in the intended process.
+
+3. DISTINGUISH SELECTIVE BREEDING, TISSUE CULTURE AND DIAGNOSTICS
+Selective breeding chooses parents with useful inherited traits so their offspring may carry useful combinations. Plant tissue culture can multiply a selected plant from a small piece of its tissue under controlled conditions. These plantlets usually retain the source plant’s characteristics because the tissue grows by cell division without fertilisation. Plantlets still need suitable growing conditions and quality checks. Diagnostic tests use biological evidence to help identify a condition. In agriculture they can help detect a problem before a farmer decides how to respond.
+
+Example (v)
+A nursery wants many plants matching a selected banana plant. Which example fits the goal more directly, a seed cross with another variety or tissue culture?
+Solution
+Tissue culture directly multiplies the selected plant. Crossing with another variety mixes parental alleles, so the offspring may differ.
+
+Example (vi)
+A farm uses a diagnostic test to distinguish between two possible causes of leaf damage. Why is the test a separate tool from breeding?
+Solution
+The test helps identify the cause of the current problem. Breeding changes the inherited characteristics of future plants and serves a different purpose.
+
+4. MATCH ENZYMES AND MEDICINES TO THEIR USES
+Lactase breaks lactose into simpler sugars and can help produce low-lactose milk. Pectin is a substance found in plant cell walls. Pectinase breaks it down and can help release or clarify fruit juice. In pharmaceuticals, cells may be used to make protein medicines such as recombinant human insulin. The protein product must meet standards for identity, purity and activity. Interferons are signalling proteins, and some are made as pharmaceutical products.
+
+In exam cases, identify whether the desired output is a food, a processed ingredient, a medicine, more plants or information from a test. Then explain how the organism or molecule contributes to that output.
+
+Example (vii)
+Which enzyme is better suited to breaking down pectin in fruit juice, lactase or pectinase?
+Solution
+Pectinase acts on pectin. Lactase acts on lactose, so it serves a different food-processing purpose.
+
+Example (viii)
+Two batches of a protein medicine have equal mass, but one shows much less biological activity in a quality test. Why is measuring mass alone insufficient?
+Solution
+Equal mass does not establish equal identity, purity or function. A medicine must also show the expected biological activity and meet the relevant quality standards.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A factory makes bread and low-lactose milk. A learner says both products rely on the same process because bacteria are used in some dairy foods. Correct the classification.
+Solution
+Bread uses living yeast to release carbon dioxide through fermentation. Low-lactose milk can be made using lactase to break down lactose. Yoghurt commonly uses bacteria to produce lactic acid, which is a separate example.
+
+Example (x)
+A nursery first selects a plant that performs well in dry fields, then multiplies it and tests the new plants at two sites. Identify the purpose of each of the three steps.
+Solution
+Selection identifies a plant with a useful measured trait. Multiplication makes more plants with the selected source characteristics. Field tests show whether the trait performs consistently in the target conditions.
+
+DEFINITION OF TERMS
+Biotechnology — Using organisms, cells or biological molecules to make products or solve problems.
+Enzyme — A biological catalyst that speeds up a chemical reaction.
+Substrate — The material an enzyme or process acts on.
+Fermentation — A way cells obtain energy from sugars without relying on oxygen for that step.
+Starter culture — A preparation of useful microorganisms used to begin an intended process.
+Plant tissue culture — Growth of plant material from cells or tissue under controlled conditions.
+Lactase — An enzyme that breaks down lactose.
+Pectinase — An enzyme that breaks down pectin in plant material.
+
+QUICK UNDERSTANDING CHECK
+1. What gas released by yeast makes bread rise? Answer: Carbon dioxide.
+2. What acid contributes to the sour taste of yoghurt? Answer: Lactic acid.
+3. Which enzyme breaks down lactose in milk? Answer: Lactase.
+4. Which method can multiply a selected plant from a piece of its tissue? Answer: Plant tissue culture.
+5. Name one recombinant protein medicine. Answer: Human insulin.
+
+PRACTICE CONNECTION
+For each application, name the living cells or biological molecule, the change it produces, and the practical reason for using it.`
+  },
+  {
+    id: 'biology-height-mass-and-frequency-practical',
+    title: 'Measuring Height and Body Mass and Plotting Frequency',
+    body: `1. COLLECT COMPARABLE MEASUREMENTS
+Height is the vertical distance from the standing surface to the top of the head. A stadiometer has a vertical scale and a headpiece used to measure height. Measure standing height in centimetres with the learner upright, shoes off and head level. Lower the headpiece to the crown and record the reading. A scale reports body mass in kilograms. In many Biology exam questions this is called body weight. On level ground, set the scale to zero before use and take readings under comparable conditions.
+
+If comparing classmates, use a similar age group. Use voluntary participation and replace names with anonymous labels, or use a fictional dataset. Record the unit and precision beside each measurement. Height and mass can still vary for several reasons within a same-age group.
+
+Example (i)
+A tall learner was measured in thick shoes and another without shoes. What should be changed?
+Solution
+Measure both without shoes using the same standing method. The soles otherwise add a difference that is unrelated to the learners’ height.
+
+Example (ii)
+A scale reads 1 kg when nobody stands on it. A student records the measurements anyway. What is wrong?
+Solution
+The zero setting is wrong. Re-zero the scale and retake the measurements. The readings could otherwise be systematically too high.
+
+2. ORGANISE RESULTS IN NON-OVERLAPPING INTERVALS
+Frequency is how many measurements belong to a group. Group continuous data into intervals of equal width for a straightforward classroom histogram. For example, 40 to less than 45 kg includes 40 and 44.9 kg. It excludes 45 kg, which belongs in the next interval. Choose intervals that cover the smallest and largest readings. The total of the frequencies should equal the number of usable measurements.
+
+Example (iii)
+Which group contains a mass of 45.0 kg, 40 to less than 45 kg or 45 to less than 50 kg?
+Solution
+Use 45 to less than 50 kg. The lower limit of that class is included, while 45 is excluded from the previous class.
+
+Example (iv)
+Group 38, 40, 43, 45, 47 and 48 kg into the classes 35 to less than 40, 40 to less than 45 and 45 to less than 50 kg.
+Solution
+The first class contains 38, giving frequency 1. The second contains 40 and 43, giving frequency 2. The third contains 45, 47 and 48, giving frequency 3. The frequencies add to six.
+
+3. BUILD A HISTOGRAM AND READ IT BACK
+A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
+
+Read the mass intervals and frequencies on the histogram.
+
+Example (v)
+What does a height of 7 mean for a bar covering 45 to less than 50 kg?
+Solution
+Seven observations fall in that mass interval. The bar is seven observations high, while its position on the horizontal axis indicates mass.
+
+Example (vi)
+Four mass intervals have frequencies 2, 5, 7 and 2. What fraction of observations are in the two highest-mass intervals?
+Solution
+The total is 2 + 5 + 7 + 2 = 16. The two highest-mass intervals are the last two, with 7 + 2 = 9 observations. This gives 9/16. The words highest-mass refer to their positions on the horizontal axis.
+
+4. DRAW CONCLUSIONS THAT FIT THE DATA
+The modal class is the interval with the highest frequency. A modal class gives a range, rather than an exact most frequent reading. A histogram can help compare the shape of two groups. To compare them fairly, use the same intervals and measurement methods. If the groups have different sample sizes, compare proportions or percentages in matching intervals.
+
+A group pattern cannot diagnose health or explain why the values differ. Use the data to describe the recorded distribution. If two histograms were plotted separately from the same learners, individual paired records are still needed to tell whether taller learners in that group tended to have higher masses.
+
+Example (vii)
+A class has eight measurements in 145 to less than 150 cm and five in 150 to less than 155 cm. Which class has the higher frequency?
+Solution
+The 145 to less than 150 cm class, with eight measurements compared with five.
+
+Example (viii)
+In the same mass interval, Group A has 9 out of 16 and Group B has 15 out of 40. Which group has the larger share?
+Solution
+Group A has 9/16 = 56.25%. Group B has 15/40 = 37.5%. Group A has the larger proportion in that interval.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+Five height classes have counts 2, 4, 8, 3 and 1. There are 20 valid readings on the sheet. Why should you pause before drawing the graph?
+Solution
+The counts add to 18, so two measurements have not been assigned. Check whether they fell on a boundary, lay outside the chosen classes or were missed while tallying. Correct the table before plotting.
+
+Example (x)
+One histogram gives the height distribution and a second gives the mass distribution of the same 16 students. Can you conclude from the graphs alone that the tallest learner is also the heaviest?
+Solution
+No. Each histogram shows how one measurement is distributed. The tallest learner’s anonymous row in the original paired table is needed to check that claim.
+
+DEFINITION OF TERMS
+Stadiometer — A device with a vertical scale and movable headpiece for measuring standing height.
+Body mass — The amount of matter in a body, recorded here in kilograms.
+Measurement precision — The smallest interval to which a reading is recorded.
+Class interval — A range into which measurements are grouped.
+Frequency — Number of observations in a category or interval.
+Histogram — A graph of grouped continuous data drawn with bars spanning measurement intervals.
+Modal class — The interval with the highest frequency.
+Paired data — Two measurements recorded for the same person or object.
+
+QUICK UNDERSTANDING CHECK
+1. Which instrument measures standing height? Answer: A stadiometer.
+2. Which unit is used for body mass in the lesson? Answer: Kilograms.
+3. Which group includes exactly 50 kg, 45 to less than 50 or 50 to less than 55? Answer: 50 to less than 55 kg.
+4. What should the class frequencies add up to? Answer: The total number of usable measurements.
+5. What is the modal class? Answer: The interval containing the most observations.
+
+PRACTICE CONNECTION
+When asked to plot frequency, check the class boundaries first. Label both axes, then read a bar across for its interval and upward for its frequency.`
+  },
+  {
+    id: 'biology-evolutionary-trends-in-plants-and-vertebrates',
+    title: 'Evolutionary Trends in Plants and Vertebrates',
+    body: `1. READ A BRANCHING HISTORY
+An evolutionary trend is a pattern of inherited change seen across related groups or across a lineage over time. A branching tree shows shared ancestry. A point where two branches split represents their common ancestor. Groups that share a more recent branch point are closer relatives on that tree. A living species on one branch is generally a relative of species on the other branches.
+
+Compare a characteristic across groups to see when it may have appeared. Roots, vascular tissues, pollen and seeds are useful characters in plants. Limbs with digits and membranes around the embryo are useful examples in vertebrates. A branch can retain older features while evolving new ones.
+
+Example (i)
+A tree shows that lineages A and B split at a more recent point than either splits from C. Which two are closest relatives on this tree?
+Solution
+A and B. Their shared branch point represents a more recent common ancestor.
+
+Example (ii)
+A student places a modern fern directly on the ancestry line of a modern maize plant. What would improve the diagram?
+Solution
+Put both on separate living branches that share an earlier ancestor. Compare the vascular tissues they share and the seed and pollen features of the maize branch.
+
+2. TRACE CHANGES THAT SUPPORTED PLANT LIFE ON LAND
+Many early land plants faced drying and needed support and transport. Bryophytes, such as mosses, lack the true xylem and phloem found in vascular plants. Ferns have vascular tissue, true roots, stems and leaves, and reproduce using spores. In the usual fern life cycle, sperm cells still need a film of water to reach egg cells. Xylem transports water and provides support. Phloem carries sugars and other organic solutes.
+
+Seed plants evolved pollen and seeds. Pollen allows male reproductive material to reach the female structures without sperm needing a film of external water to reach the female structures. A seed protects an embryo and can contain a food supply. Gymnosperms such as cycads have seeds unenclosed by an ovary. Angiosperms have flowers and form seeds inside an ovary, which develops into a fruit.
+Compare vascular tissue, pollen and seeds across four plant groups.
+
+Example (iii)
+Which feature makes a fern more effective than a moss at internal long-distance transport?
+Solution
+Vascular tissue. A fern uses xylem for water transport and phloem for movement of sugars.
+
+Example (iv)
+A fossil plant has vascular tissue and seeds, but its seeds are not enclosed in an ovary. Which comparison is most helpful?
+Solution
+The seeds place it with seed plants rather than ferns. Unenclosed seeds are a gymnosperm feature among the living groups compared, although further fossil evidence is needed to place the plant precisely.
+
+3. TRACE FEATURES THAT CHANGED IN VERTEBRATES
+Many fishes have fins and use gills. Tetrapods descend from vertebrate ancestors that evolved limbs with digits. Ancestral limbs can change form, as in the flipper of a whale. Many amphibians have eggs that develop in water or moist places and an aquatic larval stage. Amniotes, including reptiles, birds and mammals, share embryonic membranes such as the amnion, which surrounds the embryo in fluid. These membranes helped vertebrates reproduce away from open water. An amniote may lay an egg or support development inside the parent’s body.
+
+Birds evolved within a dinosaur lineage and have feathers. Mammals belong to another amniote branch and have hair and milk-producing glands. These features describe separate histories and adaptations.
+
+Example (v)
+Which innovation helped amniote embryos develop away from open water?
+Solution
+Protective embryonic membranes, including the amnion, provide a fluid environment around the embryo. In egg-laying amniotes other egg structures also help protect and support development.
+
+Example (vi)
+Why does a whale still count as a tetrapod even though its limbs look unlike a lizard’s?
+Solution
+The group is defined by ancestry. The whale descended from four-limbed vertebrate ancestors, and its flippers retain the basic inherited forelimb skeleton.
+
+4. USE SEVERAL CLUES TO INFER A TREND
+A feature can evolve independently in different groups when environments create similar demands. A streamlined body helps fishes and whales move through water, yet details such as mammalian limb bones and milk production support the whale’s mammalian ancestry. Conversely a group can lose or modify a feature after inheriting it. Look for a combination of evidence in fossils, development, body structures and DNA.
+
+Use language that describes gain, modification or loss of a specific feature. This makes the conclusion testable. A plant that keeps the spore-based life cycle can still be well suited to its habitat. An evolutionary trend describes the history of the character being compared.
+
+Example (vii)
+Both bats and insects fly. What evidence would help distinguish an inherited common wing structure from independent origins?
+Solution
+Compare the materials, arrangement and development of the wings. The bat wing contains bones of a vertebrate forelimb, whereas the insect wing lacks that inherited skeleton. The similarities in flight function can arise independently.
+
+Example (viii)
+A fossil shows limb bones with digits and structures associated with life in water. How could that fossil help explain changes among early vertebrates?
+Solution
+It combines traits associated with support using limbs and life in water. Comparing its age and structures with other fossils can clarify how features changed as different vertebrate lineages used shallow water and land.
+
+CHALLENGE EXAMPLES
+
+Example (ix)
+A diagram lists four plants. W lacks true vascular tissue, X has vascular tissue and spores, Y has pollen and unenclosed seeds, and Z has flowers and enclosed developing seeds. Identify the four groups and state what assumption to avoid.
+Solution
+W fits bryophytes, X fits ferns among the groups studied, Y fits gymnosperms and Z fits angiosperms. These living groups illustrate traits found on different branches. The plants listed do not need to be direct ancestors of one another.
+
+Example (x)
+Fossil A has digits, no detected amniote characters and evidence of an aquatic life. Fossil B retains digits and has several features shared by early amniotes. What does the pair suggest, and what remains uncertain?
+Solution
+Digits were present in vertebrates living at least partly in water and were retained in later branches with amniote features. More evidence is needed to place each fossil precisely and decide whether either was directly ancestral to a later group.
+
+DEFINITION OF TERMS
+Evolutionary trend — A pattern of inherited change across time or among related groups.
+Branch point — A point representing a common ancestor on an evolutionary tree.
+Vascular tissue — Plant tissue such as xylem or phloem that transports substances.
+Pollen — Male reproductive material of seed plants that carries or produces the cells needed for fertilisation.
+Seed — A structure containing a plant embryo and a protective covering, usually with a nutrient supply.
+Tetrapod — A vertebrate belonging to the lineage descended from ancestors with limbs bearing digits.
+Amnion — An embryonic membrane that encloses a fluid-filled space around the embryo.
+Amniote — A vertebrate in the group including reptiles, birds and mammals, which share particular embryonic membranes.
+
+QUICK UNDERSTANDING CHECK
+1. What does a branch point represent on a simple evolutionary tree? Answer: A shared ancestor.
+2. Which plant group has vascular tissue and spores but no seeds among the groups compared? Answer: Ferns.
+3. What reproductive innovations do gymnosperms and angiosperms share? Answer: Pollen and seeds.
+4. What membrane encloses a fluid-filled space around an amniote embryo? Answer: The amnion.
+5. Does a whale flipper fit the inherited tetrapod limb plan? Answer: Yes. Its bones correspond to structures in other tetrapod forelimbs.
+
+PRACTICE CONNECTION
+Compare each feature across the organisms in the question. Use branch points to infer shared ancestry and the feature’s function to explain how it can help in a particular setting.`
   }
 ].map(lesson => ({
   ...lesson,
@@ -10329,6 +10708,48 @@ Classify the process by its cause. A new allele suggests mutation, movement foll
   }
 
   window.BIOLOGY_PREVIEW_FIGURES = {
+    'biology-drug-misuse-addiction-and-prevention': [
+      figure('Compare tolerance, withdrawal and loss of control.',
+        'Tolerance is a weaker effect from the same amount. Withdrawal means symptoms when use is reduced or stops. Addiction involves difficulty controlling use despite harm.',
+        180, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="15" y="12" width="430" height="46" rx="8"/><rect x="15" y="66" width="430" height="46" rx="8"/><rect x="15" y="120" width="430" height="46" rx="8"/></g>
+        <g font-size="16"><g font-weight="700"><text x="29" y="40">Tolerance</text><text x="29" y="94">Withdrawal</text><text x="29" y="148">Addiction</text></g>
+        <text x="151" y="40">Same amount has less effect</text><text x="151" y="94">Symptoms when use drops or stops</text><text x="151" y="148">Difficulty controlling use despite harm</text></g>`,
+        'Compare the clue in the question with the definition. These effects can occur together, and assessing addiction involves more than one clue.'),
+    ],
+    'biology-biotechnology-in-food-and-industry': [
+      figure('Compare the organism, the main useful product and the food effect.',
+        'Yeast makes carbon dioxide, which raises dough. Yoghurt bacteria make lactic acid, which increases acidity and thickens milk.',
+        163, `
+        <g fill="#edf3f7" stroke="#8babc1"><rect x="13" y="12" width="434" height="135" rx="8"/></g>
+        <path d="M13 50h434m-434 48h434M150 12v135M291 12v135" fill="none" stroke="#9fb7c4"/>
+        <g text-anchor="middle" font-size="16"><g font-weight="700"><text x="81" y="36">Organism</text><text x="221" y="36">Useful product</text><text x="368" y="36">Food effect</text></g><text x="81" y="79">Yeast</text><text x="221" y="79">Carbon dioxide</text><text x="368" y="79">Dough rises</text><text x="81" y="126">Yoghurt bacteria</text><text x="221" y="126">Lactic acid</text><text x="368" y="119">Milk thickens</text><text x="368" y="136">and tastes sour</text></g>`,
+        'Identify the product that explains the visible or measurable change in each food.'),
+    ],
+    'biology-height-mass-and-frequency-practical': [
+      figure('Read the mass intervals and frequencies on the histogram.',
+        'Histogram of 16 mass measurements. The adjacent ranges from 35 to 40, 40 to 45, 45 to 50 and 50 to less than 55 kilograms have frequencies 2, 5, 7 and 2.',
+        225, `
+        <path d="M75 110h330m-330-32h330m-330-32h330m-330-32h330" stroke="#c2d6df" stroke-dasharray="4 4"/>
+        <g fill="#98cbe0" stroke="#275976" stroke-width="2"><rect x="75" y="110" width="80" height="32"/><rect x="155" y="62" width="80" height="80"/><rect x="235" y="30" width="80" height="112" fill="#3e7492"/><rect x="315" y="110" width="80" height="32"/></g>
+        <path d="M75 14v128h331m-336-32h5m-5-32h5m-5-32h5m-5-32h5m0 128v6m80-6v6m80-6v6m80-6v6m80-6v6" fill="none" stroke="#17364e" stroke-width="2"/>
+        <g text-anchor="end" font-size="15"><text x="65" y="147">0</text><text x="65" y="115">2</text><text x="65" y="83">4</text><text x="65" y="51">6</text><text x="65" y="19">8</text></g>
+        <g text-anchor="middle" font-size="16"><text x="75" y="171">35</text><text x="155" y="171">40</text><text x="235" y="171">45</text><text x="315" y="171">50</text><text x="395" y="171">55</text><text x="235" y="202">Body mass (kg)</text><text x="24" y="86" transform="rotate(-90 24 86)">Frequency</text></g>`,
+        'The tallest bar spans 45 to less than 50 kg and has frequency 7. Each class includes its lower boundary.'),
+    ],
+    'biology-evolutionary-trends-in-plants-and-vertebrates': [
+      figure('Compare vascular tissue, pollen and seeds across four plant groups.',
+        'Bryophytes lack true vascular tissue and pollen and seeds. Ferns have vascular tissue but no pollen or seeds. Gymnosperms and angiosperms have vascular tissue, pollen and seeds.',
+        218, `
+        <rect x="14" y="12" width="432" height="190" rx="8" fill="#edf3f7" stroke="#8babc1"/>
+        <path d="M14 50h432m-432 38h432m-432 38h432m-432 38h432M145 12v190M290 12v190" fill="none" stroke="#9fb7c4"/>
+        <g text-anchor="middle" font-size="16"><g font-weight="700"><text x="80" y="37">Group</text><text x="218" y="37">Vascular tissue</text><text x="369" y="37">Pollen and seeds</text></g>
+        <text x="80" y="74">Bryophytes</text><text x="218" y="74">No true tissue</text><text x="369" y="74">Absent</text>
+        <text x="80" y="112">Ferns</text><text x="218" y="112">Present</text><text x="369" y="112">Absent</text>
+        <text x="80" y="150">Gymnosperms</text><text x="218" y="150">Present</text><text x="369" y="150">Present</text>
+        <text x="80" y="188">Angiosperms</text><text x="218" y="188">Present</text><text x="369" y="188">Present</text></g>`,
+        'The table compares traits in living groups. Ferns and seed plants share vascular tissue. Only the two seed-plant groups in this table have pollen and seeds.'),
+    ],
     'biology-organic-evolution-lamarck-and-darwin': [
       figure('Follow a common ancestor into two descendant lineages.',
         'A common ancestor at the bottom has two branches. Each branch leads to a different descendant lineage as time passes.',
