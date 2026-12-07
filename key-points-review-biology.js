@@ -3328,6 +3328,8 @@ Active transport uses energy to move substances across a membrane, often against
 
 Membranes handle local movement. A transport system carries materials farther. In animals, blood or another body fluid carries materials such as dissolved food, wastes and hormones. In plants, xylem carries water and minerals, and phloem distributes sugars made in the leaves.
 
+Picture a root hair beside soil water. A mineral ion can be less concentrated outside than inside the root cell, so it tends to diffuse out if a path is open. The cell can still take it up using membrane proteins and energy ultimately supplied by respiration. Water can then enter by osmosis if the concentration of dissolved substances makes the water potential lower inside. In an exam, name the substance that moves before deciding whether to use active transport or osmosis.
+
 Example (vii)
 A root cell takes up nitrate even though nitrate is more concentrated inside the cell. Which process fits?
 Solution
@@ -3396,6 +3398,8 @@ Look for dye in the xylem positions within the stem and leaf bundles. The dye tr
 Transpiration is the loss of water vapour from parts of a plant above the ground, mainly through leaf stomata. Water evaporates from moist internal leaf surfaces. The loss draws more water out of the leaf xylem. This creates tension, a pulling effect, in the water column. Cohesion is attraction between water molecules. It helps transmit the pull down the xylem column so more water moves upward. Adhesion, attraction between water and the xylem wall, also helps hold the water against the walls.
 
 Root pressure is a push that can develop when mineral ions accumulate in root xylem and water follows by osmosis. It can help move water when transpiration is low. Small droplets at the edges of leaves in humid conditions can be due to guttation, the release of liquid water pushed out by root pressure. Transpiration pull is normally the main driver when leaves are losing water actively.
+
+Water evaporates from moist mesophyll walls into air spaces and then diffuses out through stomata. That loss draws water from nearby xylem. Water molecules attract one another, so tension can be transmitted down the continuous column to the root. Root pressure has a different starting point. Mineral uptake at the root promotes water entry, which can push from below. A cut stem that drips when transpiration is low points to root pressure. Strong delivery to a leafy shoot in dry moving air points mainly to transpiration pull.
 
 Example (iii)
 Where does the pull that draws xylem water upward begin during active transpiration?
@@ -3530,6 +3534,8 @@ Hepatic means related to the liver. The hepatic portal vein brings blood from th
 
 Compare the routes through the gut, liver and kidney.
 
+A glucose molecule absorbed into blood in the small intestine enters the hepatic portal vein and reaches the liver before joining the wider circulation. The liver can store some of that glucose as glycogen. Compare a urea molecule leaving the liver. It enters the wider circulation and reaches a kidney through a renal artery. In both cases identify the vessel by its start and destination. The word portal means this vein delivers blood from one capillary bed to another before it returns to the heart.
+
 Example (vii)
 Which vessel takes blood carrying absorbed glucose from the small intestine to the liver?
 Solution
@@ -3615,6 +3621,8 @@ Tissue fluid is the liquid around body cells. Blood pressure moves some water an
 Some fluid exchanges with the blood. Excess tissue fluid enters small lymph vessels. Once inside them it is called lymph. Lymph carries fluid and dissolved materials back to the blood. It can carry white blood cells, and lymph from the small intestine carries much of the absorbed fat. Lymph nodes are small structures that filter lymph and help the immune system respond to foreign material.
 
 Trace excess fluid from the tissues back to the blood.
+
+At the entrance to a capillary bed, pressure pushes some water and small dissolved substances out into the gaps beside cells. Blood cells and most large plasma proteins stay inside the capillary. The fluid outside supplies cells and collects wastes. Some of it returns directly to blood and the remainder can enter lymph vessels. When following oxygen, follow a path from a red cell through plasma and tissue fluid to the receiving cell. When following excess tissue fluid, follow its route through lymph back to the bloodstream.
 
 Example (v)
 What name is given to tissue fluid after it enters a lymph vessel?
@@ -3733,6 +3741,8 @@ Compare the open and narrowed pores at the leaf surface.
 
 Living plant cells respire in daylight and darkness. In daytime, a green leaf photosynthesising rapidly usually takes in more carbon dioxide than respiration supplies and releases more oxygen than it uses. In darkness, photosynthesis stops. A respiring leaf then takes in oxygen and gives out carbon dioxide overall. A lenticel is a small porous area in the protective outer layer of a woody stem that permits gas exchange with tissues inside.
 
+A stoma is a pore flanked by two guard cells. When guard cells take up water, their shape changes because the walls around the pore and on the outer sides stretch differently. The pore widens. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
+
 Example (vii)
 What makes a stoma open as guard cells take up water?
 Solution
@@ -3814,6 +3824,8 @@ With the pressures equal, there is no pressure difference driving further airflo
 Exhalation is breathing out. In quiet breathing, the diaphragm and external intercostal muscles relax. The diaphragm rises into a dome, the ribs move down and in, and the elastic lungs recoil. As lung volume falls, pressure briefly rises above outside air pressure. Air moves out.
 
 Forceful exhalation uses additional muscles. Some internal intercostal muscles depress the ribs, and abdominal muscles can push the diaphragm upwards. This makes the chest cavity smaller more quickly. Compare quiet exhalation with a strong blow to see why active muscle work can be added.
+
+Read breathing as a sequence: muscles change the volume of the chest, the lungs follow that movement, and the pressure difference moves air. During quiet exhalation, the diaphragm relaxes and curves up. The lungs recoil towards a smaller volume. Air pressure inside briefly exceeds atmospheric pressure and air flows out. Think of a spring returning after it has been stretched. The external intercostal muscles were active in quiet inhalation. Forced exhalation differs because other muscles can actively reduce chest volume further.
 
 Example (v)
 Which pressure difference drives air out during exhalation?
@@ -3914,6 +3926,8 @@ An electron transport chain is a series of proteins in the inner mitochondrial m
 
 Oxygen accepts electrons at the end of the chain and combines with hydrogen ions to form water. This keeps the chain operating and allows continued reuse of electron carriers. Most ATP in aerobic respiration is made at this stage. When muscles use energy rapidly, oxygen delivery supports that large supply of ATP. If delivery cannot keep up, the cells rely more on glycolysis for rapid ATP production.
 
+Most ATP in aerobic respiration comes from energy carried by electrons. Carriers loaded during glycolysis and later reactions deliver electrons to a chain in the inner mitochondrial membrane. Energy released along that chain helps build a difference in hydrogen ion concentration across the membrane. As the ions pass back through ATP synthase, this protein helps produce ATP. Oxygen accepts electrons at the end of the chain and helps form water. Think of oxygen as keeping the electron route open. Oxygen does not enter at the first step of glycolysis.
+
 Example (v)
 Which substance receives electrons at the end of the aerobic chain?
 Solution
@@ -3998,6 +4012,8 @@ The aerobic cell can use the later stages of respiration, including the oxygen-d
 During intense exercise, a muscle may need ATP faster than aerobic metabolism supplies it. Muscle cells can convert pyruvate to lactate and regenerate NAD⁺. This lets glycolysis continue making ATP rapidly. The school summary is glucose → lactate, with a small ATP gain.
 
 During recovery, lactate can be used as a fuel by some tissues. Some can also be converted into glucose in the liver. Breathing can remain faster after exercise while the body restores conditions towards rest. The term oxygen debt describes some of the extra oxygen used during recovery. Muscle fatigue involves several changes during intense activity.
+
+When working muscle demands ATP faster than aerobic reactions can supply it, glycolysis can continue by converting some pyruvate to lactate. This helps restore the electron carrier needed for glycolysis. The small ATP yield comes from glycolysis. The conversion to lactate keeps that supply going for a time. Some lactate later travels in blood and can be used by tissues as fuel or converted in the liver. When a question describes a sprint, trace the sharp rise in ATP demand before discussing lactate.
 
 Example (iii)
 What product forms from pyruvate in human muscle during this pathway?
@@ -4113,6 +4129,8 @@ Freshwater Amoeba or Paramecium gains water by osmosis. A contractile vacuole is
 
 A planarian, a type of flatworm, has flame cells connected to tiny tubules. The beating cilia look like a flickering flame under a microscope. They help draw in fluid and move it along the tubule to an external pore. In an earthworm, many segments have nephridia. A nephridium is a tube that collects body fluid, returns some useful substances and sends the remaining fluid out through a pore.
 
+Compare what each structure collects. A freshwater protist continually gains water by osmosis. A contractile vacuole collects excess water and expels it, protecting the cell against swelling. In a flatworm, beating cilia in flame cells draw fluid through small tubes and help remove excess water. In an earthworm, nephridia receive body fluid and modify it as it travels through tubes. Do not identify an organ just because it looks like a tube. Look for its location, the animal that has it, and what happens to the fluid.
+
 Example (v)
 Why might a freshwater Amoeba empty its contractile vacuole often?
 Solution
@@ -4215,6 +4233,8 @@ The filtrate flows along a tubule. Selective reabsorption returns useful substan
 
 The loop of Henle extends into the medulla. Its descending side allows water to leave, and its ascending side moves salts out while allowing little water to follow. Together these movements help establish a difference in concentration in the medulla. Tubular secretion moves selected substances from the blood into the tubule, for example some excess hydrogen ions. These steps adjust the contents after the initial filtration.
 
+The nephron is a filter followed by a recovery system. Imagine glucose and urea arriving together in the filtrate. In a healthy kidney, the early tubule normally recovers nearly all the filtered glucose. Some urea remains in the tubule and is lost in urine. Reabsorption moves useful material from the tubule fluid toward blood. Secretion moves selected substances in the opposite direction. Use those arrows when reading a nephron diagram. Filtration comes first and depends on what can cross from the glomerular blood into the cup.
+
 Example (v)
 Why is glucose normally found in filtrate but little or none is found in final urine?
 Solution
@@ -4297,6 +4317,8 @@ ADH stands for antidiuretic hormone. A hormone is a chemical messenger carried i
 Follow the two responses to changing blood concentration.
 
 With more ADH, a smaller volume of more concentrated urine usually leaves. When the blood becomes more dilute after drinking water, less ADH is released. Less water is taken back through the collecting ducts, and a greater volume of more dilute urine can be formed. These are examples of negative feedback. Each response tends to reverse the original change.
+
+Follow a person who loses water in sweat. The blood becomes more concentrated. Sensors signal the brain and more ADH reaches the kidneys. The collecting ducts then allow more water to move from tubule fluid back towards blood. The person passes a smaller volume of more concentrated urine. After plenty of water is absorbed, the reverse response can occur. ADH acts on the path water can take. It does not cause the glomerulus to filter the blood into urine with a fixed concentration.
 
 Example (iii)
 After a large drink, how will ADH and urine concentration usually change?
@@ -4412,6 +4434,8 @@ An exudate is a substance that comes out onto a surface. Pine resin is sticky an
 
 Plant gums are often rich in carbohydrates. Gum arabic, obtained from certain acacia trees, can help keep ingredients mixed in foods and drinks. Mucilage is a slippery, water-holding material made by some plants. Mucilage from okra thickens soup. Some plants use mucilage to hold water near seeds or other tissues. These substances may serve the plant while they are stored or after they are released.
 
+On seeing a plant substance ooze, ask where it came from and how it behaves with water. Resin often forms a sticky seal that can help protect a wound. Many gums mix with water, and mucilage absorbs water and becomes slippery or thick. In a dry seed, mucilage can swell after wetting. An exam might group these under useful plant products, but the biological jobs can differ. A substance can protect or store material in the plant even when a textbook lists it with excretory products.
+
 Example (v)
 Which material from pine can be processed for use in varnishes and adhesives?
 Solution
@@ -4524,6 +4548,8 @@ The fibres strengthen the tissue. Sugar is carried by the conducting cells of th
 4. WHERE TO LOOK IN ROOTS, STEMS AND LEAVES
 In many roots, lignified xylem in the central vascular region helps resist pulling. In a young dicot stem, collenchyma often lies near the outer surface and vascular bundles lie farther in. In a woody stem, xylem adds rigid support. In leaves, xylem and supportive fibres in the veins stiffen the blade, while collenchyma may strengthen the stalk and midrib. These are common patterns. The exact position and amount of each tissue vary between plants and as organs mature.
 
+Test the job against the position. In a young stem the tissue just below the surface may need to bend while the stem continues to lengthen. Collenchyma with unevenly thickened walls suits that task. In a mature stem, fibres around the vascular bundles can limit stretching and xylem can resist both collapse and bending. In a leaf, veins spread support through the blade while also carrying materials. The same word support can therefore refer to water pressure in soft tissue, flexible walls in young regions, or rigid walls in stronger regions.
+
 Example (vii)
 Which part of a leaf contains vascular bundles that help keep the blade spread out?
 Solution
@@ -4590,6 +4616,8 @@ An elongation region is a zone where cells increase in length. In a root, this z
 Auxin is a plant hormone that affects growth. In a young shoot lit from one side, auxin accumulates more on the shaded side below the tip. Cells there lengthen faster, so that side becomes longer and the shoot curves towards the light. In a horizontal root, more auxin accumulates on the lower side. At the higher concentration found there, auxin slows cell elongation. The upper side elongates faster and the root bends down.
 
 Compare which side elongates faster in a shoot and a root.
+
+A shoot can detect light near its tip while the visible bend appears in the region just behind the tip. Cells on the shaded side lengthen faster, rotating the growing shoot towards the light. In a root turned sideways, the root tip detects gravity. A higher auxin concentration on the lower side can slow elongation there, so the upper side lengthens faster and the root bends down. For each diagram, mark the side that lengthens faster before predicting which way the organ will curve.
 
 Example (iii)
 In a shoot lit from the left, which side elongates faster and where does the shoot bend?
@@ -4716,6 +4744,8 @@ Endoskeleton describes where the framework is located. The shark’s framework i
 4. FLUID SUPPORT AND THE EARTHWORM
 A hydrostatic skeleton uses fluid under pressure in a body cavity to support the body. Squeezing an earthworm segment with circular muscles makes it thinner and longer. Using longitudinal muscles makes a segment shorter and thicker. Tiny bristles called setae grip the ground as waves of contraction travel along the body. The combination lets the front extend and the rear catch up.
 
+An earthworm segment keeps much of its volume while its shape changes. Squeeze a soft, sealed water bag from the sides and it lengthens. Circular muscles have a comparable effect on a segment. Contraction of longitudinal muscles shortens it and makes it wider. Small bristles grip the ground so shortening in one region can pull the rest forward. Fluid transmits force and muscles provide it. A rigid bone in a mammal provides a lever. The worm alternates changes in shape because it lacks that rigid lever.
+
 Example (vii)
 Which muscles make an earthworm segment long and thin when they contract?
 Solution
@@ -4796,6 +4826,8 @@ Many adjacent joints contribute a small amount of movement. Together they produc
 
 3. WHAT KEEPS A MOVABLE JOINT SMOOTH AND STABLE?
 In a typical synovial joint, smooth articular cartilage covers the bone ends and helps distribute pressure. Synovial fluid lubricates the moving surfaces. The joint capsule encloses the joint, and ligaments connect bone to bone to limit excessive movement and keep the joint stable. A tendon attaches muscle to bone and transmits the pull of the muscle.
+
+Start with the two bone ends at a knee or elbow. Cartilage covers the surfaces and helps distribute load while reducing friction. Synovial fluid lubricates the space within the joint capsule. Ligaments join bone to bone and limit movement beyond the normal range. Tendons attach muscles to bones, transmitting the pull across a joint. When a diagram points to a strap, follow where each end attaches. A strap joining two bones is a ligament even if a nearby muscle appears in the same drawing.
 
 Example (v)
 Which structure transmits the pull of the biceps to a forearm bone?
@@ -4910,6 +4942,8 @@ People can deliberately multiply plants from vegetative parts. A cutting is a de
 
 Grafting joins a scion, a piece of shoot chosen for its traits, onto a compatible rootstock, the plant that supplies the roots. The growing layers of the two parts must meet for the union to form. Bud grafting, often called budding in horticulture, uses a single selected bud as the scion. It is a joining method used by growers. In yeast budding the parent grows its own bud.
 
+Work out where the future shoot and roots come from. In layering, a stem is still connected to the parent while it forms roots. In cuttings, the piece has already been separated and must establish new roots before the stored resources run out. In grafting, a shoot piece joins a rooted plant; the leaves and fruits produced by the shoot retain the shoot variety’s inherited characteristics. Budding is grafting with a single bud. The rootstock can affect growth while the shoot still produces its own variety of fruit.
+
 Example (vii)
 What is the method called when a branch first roots while still attached to its parent plant?
 Solution
@@ -5008,6 +5042,8 @@ Some flowers release pollen before their stigmas are ready. In others, the stigm
 
 To test whether animal visits help seed set, compare similar open flowers with flowers in mesh that keeps insects out while allowing air to pass. A further covered group given compatible pollen by hand helps check whether covered flowers can still set seed. Keep conditions similar and count seeds formed across several flowers per group.
 
+Separate two obstacles to self-pollination. In one flower the stigma is ready before the anthers release pollen, so timing reduces the chance of pollen transfer within that flower. In another, self pollen lands successfully, but its tube fails to grow normally because the plant recognises it as incompatible. Position can also matter when anthers and stigma sit at heights that favour transfer by a pollinator. Look for whether the evidence describes pollen release, pollen arrival or what follows arrival. These are different parts of the process.
+
 Example (vii)
 Why can a female date palm produce no seeds if suitable male plants are too far away?
 Solution
@@ -5091,6 +5127,8 @@ Placentation is the arrangement of how ovules attach inside an ovary. The attach
 In marginal placentation, such as a pea, the ovules attach along one edge of a single carpel. In axile placentation, such as hibiscus or tomato, ovules join a central axis with partitions separating the chambers. In parietal placentation, such as papaya, the ovules attach along the inner ovary wall. In free-central placentation, such as Primula, they attach to a central column in one chamber without partitions joining it to the wall. In basal placentation, such as a sunflower floret, an ovule attaches at the base.
 
 Compare central attachment with partitions, central attachment without partitions and wall attachment.
+
+In a cross-section, first find the boundary of the ovary, then follow each ovule to its attachment. Attachments along the inner wall suggest parietal placentation. Compartments separated by partitions, with attachments on the central axis, suggest axile placentation. A central column with no partitions suggests free-central placentation. A central attachment alone cannot settle the answer because the last two patterns share that clue. The mature fruit category depends on how many ovaries or flowers contributed, so work that out separately from the attachment pattern.
 
 Example (v)
 A flower has one ovary chamber and the ovules attach along its inner wall in several rows. What arrangement does this support?
@@ -5189,6 +5227,8 @@ Ovulation occurs at the ovary. The blockage affects passage through the oviduct,
 Sperm deposited in the vagina may travel through the cervix and uterus to an oviduct. Fertilisation usually occurs in an oviduct when the nuclei of a sperm cell and an egg cell combine to form a zygote. The zygote begins dividing as it moves towards the uterus. It forms a small group of cells that attaches to and embeds in the uterine lining. This is implantation. Early in development the developing individual is called an embryo. Later in pregnancy it is called a foetus.
 
 The placenta develops at the interface between the uterus and the developing foetus. Oxygen and nutrients cross from the mother’s circulation towards the foetus. Carbon dioxide and other wastes pass towards the mother’s circulation. Maternal and foetal blood normally remain in separate vessels. The umbilical cord connects the foetus to the placenta. Amniotic fluid cushions the foetus. At birth, uterine contractions help open the cervix and move the baby through the birth canal.
+
+Trace three different movements. The early embryo travels along the oviduct towards the uterus, where it can implant in the lining. Later, maternal blood flows near fetal blood in the placenta across a barrier, allowing exchange of substances. The umbilical cord carries fetal blood between the fetus and placenta. The placenta is not simply a bag that holds the baby. The amniotic sac contains fluid that cushions the developing fetus. In a diagram, identify the structure that performs each of these jobs.
 
 Example (v)
 Where do fertilisation and implantation usually take place?
@@ -5303,6 +5343,8 @@ Average growth rate = change in the measurement ÷ time taken. Subtract the earl
 
 Read the steepest and flattest parts of the growth curve.
 
+On a graph, growth rate is the change in size divided by the time taken. Compare a seedling that increases from 4 cm to 8 cm in two days with one that grows from 8 cm to 14 cm in six days. Their rates are 2 cm per day and 1 cm per day. The second grew more overall, while the first grew faster. On a curve, a steep section shows a high rate. A flat section shows little or no change in what you are measuring.
+
 Example (vii)
 A shoot is 4 cm tall on day 2 and 16 cm on day 6. Find its average growth rate over that interval.
 Solution
@@ -5384,6 +5426,8 @@ A cotyledon is a seed leaf. It can store food or help transfer food from other s
 In epigeal germination, the cotyledons rise above ground. In common bean, elongation of the hypocotyl lifts them. In hypogeal germination, the cotyledons stay below ground or within the buried seed. In pea the epicotyl elongates, carrying the shoot upwards while the cotyledons remain below the surface. In maize the single cotyledon stays within the grain as the young shoot emerges.
 
 Compare the position of the cotyledons in germinating bean and pea.
+
+Find the first seed leaves, called cotyledons, and then see which section of the young stem lengthens. In a bean, elongation below the cotyledons lifts them above the soil, producing epigeal germination. In a maize grain, the cotyledon stays in the grain while the shoot grows upwards, so the pattern is hypogeal. An emerging green shoot is therefore not enough evidence. The decision depends on the position of the cotyledons relative to the soil after the shoot has emerged.
 
 Example (v)
 Which region lifts the cotyledons in epigeal germination in common bean?
@@ -5499,6 +5543,8 @@ A neurone is a specialised cell that carries signals. Its cell body contains the
 
 Sensory neurones carry signals from receptors towards the CNS. Relay neurones connect other neurones inside the CNS. Motor neurones carry signals from the CNS towards effectors. A single peripheral nerve may contain fibres from both sensory and motor neurones.
 
+Read neurone diagrams by tracing the job of each cell. A sensory neurone carries information from a receptor into the central nervous system. In a typical school diagram its cell body lies off to the side of a long fibre. A relay neurone connects pathways within the central nervous system. A motor neurone carries information to a muscle or gland, and often has its cell body at the end where input arrives. Direction and endpoints are more reliable clues than the drawn size.
+
 Example (vii)
 Which type of neurone carries a command from the spinal cord to a muscle?
 Solution
@@ -5564,6 +5610,8 @@ It can send impulses more frequently during the stronger stimulus.
 A synapse is a junction where one neurone communicates with another cell. At a typical chemical synapse there is a tiny gap. When an impulse reaches the axon ending, it causes the release of a chemical messenger called a neurotransmitter. The messenger crosses the gap and binds to receptors on the receiving cell. It can increase or decrease the chance that the receiving cell sends an impulse.
 
 At a junction between a motor neurone and a skeletal muscle, the signal can start events that make the muscle contract. At a typical chemical synapse, transmission goes from the ending that releases the messenger to the surface that carries the matching receptors.
+
+An incoming impulse reaches a neurone ending, which releases a chemical messenger into the tiny gap. The messenger diffuses across and attaches to receptors on the next cell. If the effect is strong enough and the receiving cell is a neurone, another impulse can start. This is why a diagram can show electrical signalling along the cells and chemical signalling across the gap. Identify which side releases the messenger and which side receives it to work out the usual direction of this synapse.
 
 Example (iii)
 What crosses the tiny gap at a typical chemical synapse?
@@ -5665,6 +5713,8 @@ Accommodation is the adjustment of the lens to focus objects at different distan
 For a distant object, the ciliary muscle relaxes. The ligaments are pulled tight and the lens becomes thinner and less curved. It bends light less strongly. In both cases a clear image is formed on the retina when the eye focuses properly.
 
 Compare the shape of the lens and the tension in its ligaments for near and distant objects.
+
+For a near book, light rays reach the eye more spread out. The lens needs greater bending power to bring the rays together at the retina. The ciliary muscle contracts, the suspensory ligaments slacken, and the elastic lens becomes rounder. For a far object, the ligaments pull the lens flatter. Keep the steps in order. The pupil changes the amount of light entering. The lens changes its shape to focus an image at a different distance.
 
 Example (iii)
 What happens to the lens when you look up from a book to a distant tree?
@@ -5783,6 +5833,8 @@ Skin contains several types of sensory receptor. Some respond to light touch, ot
 
 Touch is usually more precise where many receptors serve a small area, such as at the fingertips. In a two-point discrimination test, the subject reports whether two gently applied blunt contacts feel like one or two points. Apply them at the same time and vary the separation. Compare the shortest distance usually reported as two points at each area.
 
+When you press a fingertip against a table, the tissue is slightly deformed and pressure-sensitive receptors respond. If the table is cold, temperature-sensitive receptors send separate signals. The brain receives those signals at the same time and interprets both clues. Skin receptors differ in where they are found and what change they respond to. For an identification question, decide whether the stimulus is pressure, temperature or possible tissue damage. The fact that it occurs on the skin does not identify the receptor by itself.
+
 Example (v)
 Which type of receptor helps detect a cold surface touching the skin?
 Solution
@@ -5895,6 +5947,8 @@ Homeostasis keeps internal conditions within workable ranges. Negative feedback 
 
 Between meals, falling blood glucose can stimulate glucagon release. Glucagon acts mainly on the liver, where it promotes glycogen breakdown and glucose release into the blood. The release helps bring glucose up again. As the level returns towards its usual range, the signal for the response decreases.
 
+After a carbohydrate meal, digestion and absorption can raise blood glucose. Cells in the pancreas detect the rise and release insulin. Insulin helps cells take up glucose and favours storage as glycogen in the liver and muscles. When glucose falls between meals, glucagon signals the liver to release glucose into the blood. Trace the initial change and the final effect. Blood glucose rising and then being brought down is a feedback loop because the response reduces the original change.
+
 Example (vii)
 Which hormone helps bring down rising blood glucose after a meal?
 Solution
@@ -5992,6 +6046,8 @@ The plant loses water more slowly. Less carbon dioxide may enter the leaf, reduc
 Ethylene is a gaseous plant hormone. It promotes ripening in fruits such as bananas and mangoes. Ripening can include changes in colour, softening or increases in sweetness and aroma. A ripe fruit can release ethylene into the air around it. Nearby unripe fruits that respond to ethylene may ripen sooner.
 
 Abscission is the shedding of a leaf, flower or fruit. In leaf abscission, a separation zone at the base of the leaf stalk allows the leaf to detach. As a leaf ages, less auxin reaching this zone can increase its sensitivity to ethylene, which can promote separation. The name abscisic acid is easy to associate with abscission, but the common exam link for leaf separation is the action of ethylene together with changes in auxin.
+
+Ethylene is a gaseous hormone that can act in nearby fruit. In fruits that respond strongly, changes in colour, texture and flavour accompany ripening. During leaf fall, cells in a specialised zone at the base of the leaf stalk separate. The changing balance of signals such as auxin and ethylene helps control when that zone responds. A ripe fruit and a dropping leaf are different processes. In an exam, spell out what tissue changes and what sign would show the hormone had acted.
 
 Example (vii)
 Why can a ripe banana speed the ripening of unripe bananas in the same bag?
@@ -6092,6 +6148,8 @@ Sodium is an important dissolved ion in body fluids. Salt is taken in with food 
 
 ADH chiefly adjusts water reabsorption. Aldosterone chiefly adjusts sodium reabsorption and helps control potassium balance. A person can lose both salt and water during heavy sweating. Thinking about which substance is being conserved helps explain the roles of the two hormones.
 
+Water and salt balance are linked, so first say which change the body is responding to. When water is short, concentrated blood can prompt more ADH, and the kidney conserves water. When the body needs to conserve sodium, aldosterone promotes sodium reabsorption in parts of the kidney. Water can follow retained sodium under suitable conditions. A question about sodium loss often points to aldosterone. A question about how easily water crosses the collecting duct usually points to ADH.
+
 Example (vii)
 Which hormone directly promotes sodium reabsorption in kidney tubules?
 Solution
@@ -6173,6 +6231,8 @@ Salinity is the amount of dissolved salts in water. It helps distinguish freshwa
 A Secchi disc measures water transparency. Lower the disc until it disappears, then raise it until it reappears. Use the mean of the two depths as the Secchi depth. A smaller Secchi depth usually indicates lower transparency. Use a thermometer for temperature, a rain gauge for rainfall, a hygrometer for relative humidity, a wind vane for wind direction and an anemometer for wind speed. Use a pH meter or suitable indicator for pH, and a salinity meter or refractometer for salinity.
 
 Read the Secchi disc at the two visibility depths.
+
+Choose a measuring instrument to match the variable. A Secchi disc records the depth at which a disc disappears from view and gives a measure of water clarity. A shallow reading can occur when sediment or microbes reduce clarity. It does not directly measure salinity or oxygen. When comparing two ponds, take repeated readings at comparable sites and note lighting and disturbance. In a field question, match the instrument to the result and then give a biological reason why that result may affect where organisms live.
 
 Example (v)
 The disc disappears at 80 cm and reappears at 60 cm. What is the Secchi depth?
@@ -6258,6 +6318,8 @@ In commensalism, one organism benefits and the other is largely unaffected. An e
 In parasitism, a parasite benefits by obtaining resources from a living host, which is harmed. A tapeworm absorbs nutrients from its host’s gut. In amensalism, one organism is harmed while the other is largely unaffected. For example, a fungus may release a substance that slows the growth of nearby bacteria. If the fungus gains no measurable benefit under the conditions being considered, this fits amensalism.
 
 Compare the effects on each partner before naming the interaction.
+
+Identify two effects before choosing the name. Let the first organism receive a benefit. If the second also benefits, the interaction fits mutualism. If measurements show no clear effect on the second, a cautious classification is commensalism. If the second loses resources or suffers damage, parasitism may fit. Amensalism describes one being harmed while no effect is apparent on the other. An association such as living on a tree cannot be classified from location alone. Ask which organism gains or loses and how you could tell.
 
 Example (iii)
 An orchid uses a tree branch for support, and the tree shows no measurable effect. Name the interaction.
@@ -6372,6 +6434,8 @@ Organisms use some of the energy in food for movement, growth and other life pro
 
 Transfer efficiency = energy gained by the next trophic level ÷ energy available at the previous level × 100. The efficiency varies between ecosystems and feeding levels. If a question supplies a value, calculate with that value. Shorter food chains lose energy at fewer feeding transfers before it reaches the final consumer.
 
+Imagine producers store 10,000 kJ in new tissue and herbivores store 1,000 kJ after feeding. Transfer efficiency is the energy stored at the receiving level divided by the energy at the previous level, multiplied by 100. Here it is 10%. Much of the rest is used in respiration, left uneaten or passed out as waste. Decomposers can use some energy in dead matter and waste. Nutrients can return to living organisms later. Energy enters from a source and leaves the system as heat.
+
 Example (v)
 Producers store 5,000 kJ of energy and primary consumers gain 600 kJ. What is the transfer efficiency?
 Solution
@@ -6468,6 +6532,8 @@ In daylight, photosynthesis removes more carbon dioxide than respiration release
 Over very long periods, some carbon stored in buried material can become part of fossil fuels, such as coal, oil or natural gas. Carbon is also stored in carbonate rocks and in dissolved forms in seawater. The oceans exchange carbon dioxide with the air. The direction and amount of that exchange depend on conditions.
 
 Combustion is burning. Burning wood or fossil fuels uses oxygen and releases carbon dioxide from the fuel. Photosynthesis takes in carbon dioxide and releases oxygen. Aerobic respiration and combustion use oxygen and release carbon dioxide. These opposing processes help explain changes in gas levels. The overall change in atmospheric carbon dioxide depends on the total amount entering and leaving over a period.
+
+Follow one carbon atom from carbon dioxide into a tree. It can become part of wood through photosynthesis, return to the air through decay, or return much faster when the wood burns. The atom is conserved. What changes is its location and how long it stays there. Oceans, soils and some rocks can hold carbon for different lengths of time. When a question says a carbon store shrank, identify the transfer that removed carbon and ask whether an opposing transfer also occurred.
 
 Example (v)
 How does burning coal move carbon between reservoirs?
@@ -6566,6 +6632,8 @@ Water can dissolve mineral ions such as nitrate. Roots take up dissolved mineral
 
 Runoff can carry dissolved nutrients and particles containing nutrients into a pond. If the supply of nutrients becomes very high, algae can grow rapidly. This nutrient enrichment is called eutrophication. When much of the algal material dies, decomposers can use up dissolved oxygen as they break it down. Oxygen depletion can harm fish. In waterlogged soil, low oxygen can also change which microbes are active and how nitrogen compounds are transformed.
 
+Think of rain reaching two slopes. On a surface where water can enter easily, much of the flow moves down through soil. Dissolved nitrate may travel with it below shallow roots. On bare compacted ground, more water can flow across the surface and carry away fine particles and attached nutrients. Those are different routes: leaching through soil and erosion along the surface. A question about muddy streams suggests particles moved. A question about clear drainage water with dissolved nitrate suggests material moved in solution.
+
 Example (v)
 After heavy rain, nitrate decreases in the topsoil and increases deeper down. Which process does this suggest?
 Solution
@@ -6663,6 +6731,8 @@ When organisms produce waste or die, organic nitrogen returns to the soil or wat
 Nitrification is the conversion of ammonium to nitrite and then to nitrate by microorganisms. The process usually requires oxygen. In well-aerated soil, nitrate can build up if it is made faster than roots take it up and water carries it away. Nitrification changes the form of nitrogen already present.
 
 Follow the changes from organic nitrogen in waste to nitrate in soil.
+
+Follow a nitrogen atom from a dead leaf. Decomposers return nitrogen in organic compounds to the soil as ammonium. In much aerated soil, nitrification can convert ammonium first to nitrite and then to nitrate. A root can take up mineral nitrogen and use it to make amino acids. Nitrogen fixation starts from nitrogen gas instead. When naming a process, write the starting material and what it becomes. That avoids mixing up processes simply because both involve soil bacteria.
 
 Example (v)
 A sample of dead leaves loses organic nitrogen as ammonium appears nearby. Which process is involved?
@@ -6778,6 +6848,8 @@ Compare upward-growing roots with prop roots in mangroves.
 
 Different mangrove species cope with salt in different ways. Some restrict salt uptake at the roots and others can release salt through leaves. Their roots provide shelter for some young fish, crabs and other animals. Mudskippers are fish that can move on wet mud and use air when moist. A habitat question should connect each feature to a specific difficulty such as low oxygen, tidal drying, unstable mud or salinity.
 
+A mangrove at low tide can have roots in mud that stays wet after the surface is uncovered. Air moves slowly through saturated pores. In species with breathing roots, parts project above the mud and aid gas exchange. Salt presents a different challenge by making water uptake harder. Some mangroves limit entry of salt at the roots and some also remove salt from leaves. In a picture, match a feature to its job. A projecting root may answer a question about oxygen, even when salinity is also high.
+
 Example (vii)
 What problem do upward-growing roots help solve in some mangroves?
 Solution
@@ -6857,6 +6929,8 @@ Camouflage depends on the background. The brown colour helps hide it where the s
 An abandoned field is a field where cultivation has stopped. Previously exposed soil may be colonised by plants from surviving roots or seeds already in the soil. Wind and animals can also bring seeds. Fast-growing herbs and grasses may cover the ground first. If the field remains undisturbed and conditions permit, shrubs or young trees may later become more common.
 
 Plant cover changes conditions for other organisms. Leaves shade the soil, fallen plant material supplies food for decomposers, and stems provide shelter. Frequent fire, grazing and a shortage of tree seeds can keep a field grassy. The age of a field gives only one clue about what will grow there.
+
+Compare an abandoned plot with nearby land still being cultivated. Seeds already in the soil and new seeds arriving from nearby plants can establish quickly after disturbance stops. Ground cover can then change shade, water loss and food supply. What appears next depends on those changes and the species able to reach the plot. Expect some overlap between stages. An early annual can remain where gaps are open while shrubs take over shaded patches nearby.
 
 Example (v)
 Name two sources of plants that can appear after cultivation stops.
@@ -6941,6 +7015,8 @@ Different microhabitats can occur on one tree. The two sites differ in exposure 
 Life in trees often involves moving across gaps or gripping surfaces at an angle. Many climbing animals use claws, grasping feet or sticky pads. A woodpecker uses clawed toes to grip bark and a stiff tail for support while climbing or feeding. A squirrel can grip branches with its claws and use its tail for balance. Some tree frogs have wide adhesive toe pads that assist climbing on leaves or branches.
 
 A useful feature depends on the surface involved. Claws can hook into rough bark. Adhesive pads can grip suitable smooth surfaces. Birds may fly from one tree to another but still need to perch, cling or land securely.
+
+A tree trunk, the underside of a branch and the oil palm crown offer different ways to move and hold on. A rough surface gives claws something to grip. Some arboreal animals can hold branches with grasping feet. A flexible body lets a climbing animal keep part of itself in contact while moving another part. When the question asks for an adaptation, describe the contact between the body and the surface. That link explains more than simply saying the animal is a good climber.
 
 Example (iii)
 What feature can help a tree frog stay attached to a smooth leaf?
@@ -7054,6 +7130,8 @@ Guinea savanna has a grass layer with trees and shrubs. Southern Guinea, nearer 
 
 Some savanna trees, including shea in suitable sites, have roots or seasonal growth patterns that help them persist through dry periods. Some grasses regrow from protected lower parts. Fire, grazing and clearing influence how many young trees reach maturity. During the rains, grasses can grow rapidly. Later they may dry even where many scattered trees remain.
 
+Two sites can have comparable annual rainfall yet very different vegetation if the rain falls over different lengths of the year. A longer dry season gives less time for seedlings to establish and can allow more frequent fire. Grasses often recover quickly from growing points near the ground. Trees may occur more densely beside streams and in sheltered places. For a Nigerian biome comparison, use season length, tree cover and grass layer together. A single isolated tree or photograph can mislead.
+
 Example (v)
 Which part of Guinea savanna generally has wetter conditions, southern or northern Guinea?
 Solution
@@ -7151,6 +7229,8 @@ Exposed highland slopes may carry grassland, while wetter and more sheltered sit
 
 Compare how sheltered and exposed highland sites can support different vegetation.
 
+Altitude changes local conditions even inside the same broad latitude. Air tends to be cooler at higher elevations, while slope direction and exposure affect winds and cloud. A highland grassland can therefore look open like a dry lowland, despite having a different temperature and moisture pattern. To distinguish the two from field notes, check the elevation, compare wet and dry seasons, and use the presence of moist sheltered forest patches along with the grassland.
+
 Example (v)
 Why can a highland be cooler than a nearby lowland at similar latitude?
 Solution
@@ -7232,6 +7312,8 @@ A quadrat is a frame marking a known area. Quadrat sampling is useful for plants
 When all quadrats are equal in area, add the counts and divide by the total area sampled. To estimate the size of a population over a larger site, multiply the estimated density by the area of the site. The estimate is more useful when the sample represents the wider site. Individual quadrat counts can vary because organisms often grow in patches.
 
 Use the quadrat counts and the sampled area to calculate density.
+
+If five quadrats of 1 m² contain 3, 0, 6, 1 and 5 plants, include the empty quadrat. It sampled ground where no plants grew. Total count is 15 over 5 m², so the estimated density is 3 plants per m². Dropping the empty frame would overestimate density. If patches alternate with bare ground, use enough placements across the whole site, or sample each habitat separately and record how much area each represents.
 
 Example (iii)
 Four 0.5 m² quadrats contain 2, 5, 0 and 3 plants. What is the estimated density?
@@ -7329,6 +7411,8 @@ A population may grow rapidly when resources are plentiful. A J-shaped curve can
 Real populations can fluctuate around this level or temporarily pass it. If water, space or food changes, the number the habitat can support can also change. A level part of a graph shows little net growth over that time. It does not establish the precise cause of the change in growth rate.
 
 Compare rapid growth with growth that slows near carrying capacity.
+
+A population can grow quickly when space, food and other resources are abundant. As numbers rise, competition and other limits can reduce the net gain. At carrying capacity, births and arrivals broadly balance deaths and departures over time. The graph may fluctuate around that level, especially if rainfall or food supply changes. Read the slope to tell you how fast population size is changing. Read the plateau level to estimate how many individuals the conditions can usually support.
 
 Example (iii)
 A population curve becomes nearly horizontal. What can you tell directly from the graph?
@@ -7442,6 +7526,8 @@ Niche differentiation is a difference in the way organisms use available resourc
 
 Compare how two birds can use different parts of one tree.
 
+Two bird groups can take food from the same tree without relying on the same part of it. One may search leaves for insects while the other probes the bark. Their habitat overlaps, but that division of feeding areas reduces direct competition. Among members of one species, young and adults may also feed on different sizes of prey. When reasoning from a picture, identify the resource and the way each group uses it. Simply finding them in the same place does not establish that they compete strongly.
+
 Example (v)
 Two insect-eating birds share a tree. One searches the trunk and the other searches leaf tips. Why may competition be reduced?
 Solution
@@ -7554,6 +7640,8 @@ Early species can help later ones by trapping soil or providing shelter. They ca
 
 A climax community is the relatively stable later stage described in simpler succession models, under the local climate and conditions. Relative stability means the broad composition can persist for a time even though individuals grow, reproduce and die. Storms, fire, grazing or climate change can alter later stages. Different sites can reach different relatively stable communities.
 
+Disturbance can set different patches back to different stages. A fallen tree opens a bright gap in a mature forest; grasses or seedlings that need direct light may return there while shade-tolerant plants persist nearby. Relative stability means the broad community can persist even though individuals die, gaps open and colonisation continues. In an exam scenario, distinguish a local patch beginning again from the entire landscape changing at the same time.
+
 Example (vii)
 Why might low-growing, sun-loving herbs become less common after shrubs establish?
 Solution
@@ -7635,6 +7723,8 @@ The sticky sample is more likely to be clay-rich. The gritty sample is likely to
 Soil structure is how particles are arranged. In some soils they gather in clumps called aggregates. A crumb structure contains many small aggregates with spaces between them. Pores can differ in size and in how well they connect. Porosity is the fraction of soil volume occupied by pores. Drainage depends on the sizes and connections of pores as well as on total pore volume.
 
 Compaction presses particles closer together and can reduce large connected pores. Walking or using heavy machinery on wet soil can compact it. The texture may stay the same because the mineral particles themselves have not changed size. However, roots can find it harder to penetrate, and water and air can move less easily.
+
+Compare many small pores with a few larger connected ones. Small pores may hold water strongly. Connected larger pores allow water to drain and air to return more readily. An earthworm channel can improve drainage without changing the proportions of sand, silt and clay. That is a change in structure, the arrangement of soil material, while texture remains the same. When predicting root growth, ask whether the soil supplies both usable water and air after rain.
 
 Example (v)
 Which term describes the arrangement of soil particles in crumbs or clumps?
@@ -7734,6 +7824,8 @@ Measure a moist soil sample’s mass using a tared container. Dry it in a suitab
 
 A classroom estimate of organic matter can use a previously dried sample. Heating it more strongly in a supervised laboratory can burn off much of the organic material. The extra mass loss gives a rough estimate of organic matter, sometimes called a humus estimate in school questions. It is not a pure measure of humus because other organic material also burns, and minerals can lose mass on heating too.
 
+If moist soil weighs 120 g and the same sample weighs 100 g after drying to constant mass, the loss predicts 20 g of water. As a percentage of the starting moist mass it is 20/120 × 100, or about 16.7%. As a percentage of dry mass it is 20/100 × 100, or 20%. Both calculations describe the sample, with different denominators. Write the basis stated in the question before calculating. Compare samples only after using the same basis.
+
 Example (v)
 A soil sample weighs 50 g moist and 42 g after drying. What was its water mass and moisture percentage on the moist-mass basis?
 Solution
@@ -7815,6 +7907,8 @@ Some of the nutrient may be in a form the roots cannot take up effectively. Soil
 Harvesting removes plant material containing nutrients. Repeatedly growing and harvesting the same crop can keep drawing on the same nutrient supplies, especially when residues are removed. Repeated cropping can also let pests or diseases build up. Pests can reduce yield without showing that minerals alone have been depleted.
 
 Leaching carries dissolved nutrients downward. Erosion removes soil particles from the surface by water or wind. Topsoil often contains more organic matter and many nutrients, so losing it can reduce fertility. Compaction can press out large pores and limit rooting and aeration. Organic matter can also decline if little plant material is returned and decomposition continues.
+
+Draw one arrow for material leaving and one for a physical change in the soil. Leaching carries dissolved minerals downward after water enters the ground. Erosion removes pieces of topsoil from the surface, often carrying humus and solid mineral matter. Compaction squeezes out large pores and can keep air and water from reaching roots, even if the mineral supply is still present. The cure depends on the cause. More fertiliser supplies nutrients but does not automatically restore pore spaces or replace washed-away topsoil.
 
 Example (iii)
 After heavy rain, soil beneath the root zone contains more nitrate, but topsoil depth is unchanged. Which process fits best?
@@ -7900,6 +7994,8 @@ Soil conservation means protecting soil from damage or loss while keeping it use
 Terracing forms steps or benches on a slope. Each step shortens the distance water travels downhill and can reduce runoff speed. Terraces need suitable construction and drainage. If water overtops a terrace or a ridge fails, it can concentrate flow and damage the soil below.
 
 Compare ridges across the slope with ridges running downslope.
+
+Picture a slope with rows running straight downhill. Water can gather in those channels, speed up and carry soil away. Contour ridges run across the slope at roughly the same height, interrupting downhill flow. Terraces reshape the slope into shorter, flatter steps. Keeping cover or using mulch reduces the force of raindrops on the soil even before water begins to run. A field can use both approaches because they affect different parts of the erosion process.
 
 Example (i)
 Should a contour ridge run directly downhill or across the slope at about the same height?
@@ -7997,6 +8093,8 @@ Match the method to the threat. Follow the movement of water, wind or nutrients,
 An infectious disease is caused by an infectious agent such as a bacterium, virus, single-celled parasite or parasitic worm. A pathogen is an agent that can cause disease. A host is an organism in or on which an infectious agent lives. A vector is a living carrier that transmits an infectious agent between hosts. An intermediate host supports a stage of the parasite’s development. Mosquitoes, blackflies and freshwater snails have different roles, so start by naming what each one does.
 
 A disease is endemic when it occurs regularly in a particular area or population. An outbreak occurs when cases exceed the number normally expected in a place and time. An endemic disease can still have an outbreak. A disease’s distribution depends on whether its agent and the conditions for its usual transmission route are present.
+
+A vector is a living organism that carries an infective agent between hosts. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
 
 Example (i)
 A mosquito carries a parasite to a person. Which is the vector and which is the disease agent?
@@ -8112,6 +8210,8 @@ Cholera is caused by the bacterium Vibrio cholerae. It is usually acquired by co
 
 Safe water, sanitation, handwashing and safe food handling reduce exposure. Oral cholera vaccines can be used as part of public-health control. Vaccination and safe water address different parts of the problem. A group becoming ill after using the same water supply can suggest a shared exposure, but testing and public-health investigation are needed to confirm the cause.
 
+Water and dissolved salts are both lost in severe diarrhoea. If they are not replaced, the circulating blood volume can fall and the body cannot supply organs normally. That explains why rehydration and prompt medical care are important for cholera. Safe water and sanitation serve a different purpose. They reduce the chance of a new exposure. For an exam stem, check whether it describes someone who is already ill or a measure to protect other people.
+
 Example (iii)
 What immediate danger can follow severe watery diarrhoea in cholera?
 Solution
@@ -8191,6 +8291,8 @@ For a shared route, explain the measure that stops exposure. Then identify the a
 Tuberculosis, or TB, is caused by Mycobacterium tuberculosis bacteria. It often affects the lungs. People with infectious TB in the lungs can release the bacteria into the air. Other people may breathe them in. Shared indoor air and poor ventilation can increase exposure. Ventilation brings in fresh air and removes some of the air that people have already breathed out.
 
 A person can have TB infection without signs of active disease and without being infectious. Active TB in the lungs can cause a lasting cough, fever, night sweats or weight loss. Testing can distinguish TB from other causes. Finding active cases and completing the treatment prescribed by health professionals help reduce illness and transmission.
+
+Health measures can act at several points. Identifying and treating tuberculosis supports the person who has the illness and helps reduce spread. In an indoor setting, bringing in fresh air reduces the amount of shared exhaled air. A person’s symptoms alone cannot tell you whether it is tuberculosis. This is why the classroom distinction between symptoms, testing and prevention matters. Each gives a different part of the answer when a question asks how a disease is controlled.
 
 Example (i)
 Which route usually spreads infectious pulmonary TB?
@@ -8322,6 +8424,8 @@ In passive immunity, a person receives ready-made antibodies. For example, some 
 
 Community protection can occur when vaccination reduces transmission enough to make it harder for an agent to move through a population. This helps protect some people who are especially vulnerable or cannot receive a particular vaccine. The effect varies with the disease, the vaccine and how many people are protected. High overall coverage can still leave some neighbourhoods or groups with low coverage.
 
+Think about getting protection now and keeping protection later. When prepared antibodies are supplied, they can act without waiting for the recipient to make new antibodies, but they are gradually broken down. Vaccination generally gives the immune system time to build its own response and immune memory. Future protection depends on the vaccine and disease. Coverage in a community can reduce opportunities for spread for some diseases. Individual immunity and changes in community spread are connected ideas with different meanings.
+
 Example (v)
 A newborn receives some antibodies from its mother. Is this active or passive immunity?
 Solution
@@ -8419,6 +8523,8 @@ Oil spills can coat organisms and damage habitats, including mangrove roots and 
 
 Trace the link from excess nutrients to oxygen loss in water.
 
+Follow dissolved oxygen through the sequence. Added nutrients can increase algal growth. When much of that material dies, decomposers use oxygen while breaking it down. Fish can then struggle even if the water does not look obviously polluted by the time oxygen falls. Measuring both nutrients and oxygen over time helps test the explanation. An isolated measurement can miss the delay between the original discharge, the bloom and later oxygen loss.
+
 Example (v)
 Why might fish die after a large algal bloom breaks down?
 Solution
@@ -8500,6 +8606,8 @@ Sewage is wastewater that contains human waste and can include other household w
 Treatment produces a separated material called sludge. It needs its own safe handling and treatment. A septic system treats wastewater locally by settling solids in a tank and passing liquid to a properly designed soil treatment area. Its safe use depends on maintenance, suitable ground and protection of nearby water sources.
 
 Follow sewage through separation and biological treatment.
+
+Sewage can carry suspended pieces and dissolved substances. A screen can catch larger objects, but many smaller particles and dissolved materials pass through. Settling removes some suspended solids. Biological treatment uses decomposers to help reduce organic material that remains. Further treatment depends on the required quality of the discharge or reuse. Classify each stage by what it removes or changes. Clear-looking water alone cannot establish that it is safe.
 
 Example (iii)
 Which treatment stage separates many settleable solids before the main biological stage?
@@ -8597,6 +8705,8 @@ Conservation means protecting and managing resources so they remain available an
 A fishery can use size limits or closed seasons to give fish time to grow and breed. Forest conservation can combine protection of remaining forest, careful harvesting and restoration with suitable native species. In situ conservation protects organisms in their natural habitat. Ex situ conservation protects them outside it, for example by storing seed in a seed bank or growing plants in a botanic garden.
 
 Compare conserving organisms in their habitat with conserving them outside it.
+
+Imagine a fish population harvested from the same lake each year. A catch that removes breeding adults faster than they are replaced can shrink the population even though fish are a renewable resource. Protecting breeding areas and allowing recovery make renewal more likely. For a mineral deposit, regeneration takes far longer than the period people mine it, so recycling or using less extends supplies. Link each proposed action to whether the resource is being replenished, reused or simply used more slowly.
 
 Example (iii)
 Is protecting wild fish in their river an example of in situ or ex situ conservation?
@@ -8725,6 +8835,8 @@ Protected areas can preserve biodiversity, provide sites for research and educat
 
 To judge conservation results, compare repeat surveys using similar routes, seasons and effort. Seeing fewer animals after heavy rain may reflect low visibility as well as a change in population. Look for several kinds of evidence, such as tracks, breeding records, signs of habitat recovery and comparable direct counts.
 
+To evaluate protection, compare similar measurements over time. A rise in sightings could reflect more animals, better visibility or more time spent counting. Record survey effort and repeat the same route in comparable seasons before interpreting the number. A reserve can also protect habitat used by species that are rarely seen. Look at habitat condition and evidence of disturbance alongside animal counts. That provides more about how well the area is achieving its purpose than visitor totals alone.
+
 Example (vii)
 Why might a park allow visitors on one route while restricting entry near a sensitive breeding site?
 Solution
@@ -8789,6 +8901,8 @@ Their inherited information may differ. Their light, water, soil or growing cond
 Continuous variation has many possible values across a range. Height and body mass are familiar examples. People of the same age can have many different heights, including values in between the shortest and tallest. A characteristic can still be continuous when it is recorded to the nearest centimetre or sorted into intervals for a graph.
 
 Discontinuous variation has distinct categories. In the usual ABO classification, a person belongs to group A, B, AB or O. There is no ordinary category halfway between A and B. A category can be useful for description without showing that the whole characteristic depends on one gene. Skin tone often varies across a range. Some visible patterns, such as the broad shape of a fingerprint, can be sorted into groups.
+
+A recorded height may look like a separate category because the ruler rounds measurements to whole centimetres. Real heights can still fall between those marks, so height is continuous. In an ordinary ABO classification, an individual is placed into one group under the model. There is no blood group halfway between A and B. Make the distinction using the trait itself, then explain how the measurement or grouping affects what appears on the page.
 
 Example (iii)
 Is height continuous or discontinuous variation?
@@ -8873,6 +8987,8 @@ Decide whether the observations are measured along a range or recorded as separa
 Physiological variation means differences in body function or response. Two people can respond differently to the same bitter substance. Two people can also differ in whether they can deliberately roll the side edges of the tongue upwards. These observations can be recorded in categories, for example roll or unable to roll during the observation.
 
 A recording category describes the result under the conditions used. Tongue rolling does not reliably follow a simple one-gene dominant–recessive pattern. Some people can learn it or perform it inconsistently. A category such as roller therefore does not tell you a person’s exact inherited information.
+
+A physiological characteristic concerns how the body works or responds. For example, two people may be similar in visible appearance while they differ in how bitter a substance tastes to them. Classifying a response into two groups can make recording easier, but this does not establish how many genes influence it. Before inferring inheritance, ask whether the observation is repeatable and whether pedigree or genetic evidence supports the proposed model. Identical outward responses can arise for different reasons.
 
 Example (i)
 Which is physiological variation, ability to roll the tongue or height?
@@ -9021,6 +9137,8 @@ An allele is a version of a gene. In a simple diploid example, an individual has
 
 In a simple complete-dominance model, if T gives a tall stem and t gives a short stem, TT and Tt are tall under the conditions of the model. The short phenotype appears in tt. The dominant allele shows its effect in the heterozygote. Dominant refers to expression in that genotype. It gives no information about how common the allele is in a population.
 
+A genotype describes the alleles being discussed. A phenotype is the outcome you observe. Suppose two plants from the same inbred line grow to different heights because one was shaded. That difference in height can result from the environment. Conversely two plants with different combinations, such as TT and Tt in a simple dominance model, can look alike. Work forward from alleles and conditions to make a prediction. Working backwards from a phenotype may leave more than one possible genotype.
+
 Example (vii)
 Is a plant with genotype Tt homozygous or heterozygous for this gene?
 Solution
@@ -9089,6 +9207,8 @@ Before meiosis, DNA is copied. Each copied chromosome consists of two sister chr
 In meiosis I, homologous chromosomes separate. This takes one chromosome of each pair into each daughter cell. In meiosis II, sister chromatids separate. A simplified diagram of meiosis often shows four haploid products. In animal egg formation, generally only one of the products becomes the functional egg. The others are smaller cells called polar bodies.
 
 Follow the chromosomes through the two meiotic divisions.
+
+Keep a separate count of chromosomes and chromatids. Imagine one cell contains just one pair of homologous chromosomes. After DNA is copied, there are two chromosomes, each made of two joined chromatids. In the first division, the homologues go to different cells, so each cell has one duplicated chromosome. In the second division, sister chromatids separate. Each resulting cell gets one unduplicated chromosome. This is why doubling the DNA before division does not give the parent an extra set of homologous chromosomes.
 
 Example (iii)
 What normally separates during meiosis I, homologous chromosomes or sister chromatids?
@@ -9202,6 +9322,8 @@ A Punnett square shows all combinations of the gametes listed for each parent. P
 
 Trace the two ways a Tt offspring appears in the Punnett square.
 
+Read the square as four possible routes to an offspring, each equally likely for this cross. An inner cell records what meets at fertilisation. The two Tt cells give the same genotype by different routes because either parent can supply T. First list TT once, Tt twice and tt once. Then apply the rule about which combinations give a tall plant. This order keeps the 1 : 2 : 1 genotype ratio separate from the 3 : 1 phenotype ratio.
+
 Example (v)
 In Tt × Tt, count the cells for each genotype and phenotype.
 Solution
@@ -9214,6 +9336,8 @@ Restrict the count to the three tall cells, TT, Tt and Tt. Two of those three ar
 
 4. USE A TEST CROSS TO FIND AN UNKNOWN GENOTYPE
 A tall plant could be TT or Tt. Write T_ for an individual whose phenotype shows at least one T when the other allele is unknown. In a test cross, mate the plant with a known homozygous recessive individual, tt. That plant always contributes t. If any short offspring appear, the tall parent must have contributed t and must therefore be Tt. An all-tall sample supports TT, but a small all-tall sample can happen by chance even when the parent is Tt.
+
+A test cross works because the recessive partner supplies the same t allele every time. If a short plant appears, it received a t from each parent. That establishes that the tall parent can supply t. If every offspring observed is tall, calculate how likely that sample would be if the unknown parent were Tt. It has probability 1/2 for one offspring, 1/4 for two and 1/8 for three. More offspring make a chance all-tall run less likely under that model.
 
 Example (vii)
 A tall plant crossed with tt gives 17 tall and 15 short offspring. What is the likely genotype of the tall parent?
@@ -9286,6 +9410,8 @@ To identify the phenotype of an offspring, read the two pairs separately. In RrY
 
 Read the four phenotype groups within the sixteen combinations.
 
+Read a cell in two passes. For Rryy, the first pair, Rr, gives round shape. The second pair, yy, gives green colour. For rrYy the opposite pair meets the recessive condition, yielding wrinkled yellow. Mark each cell with its phenotype class after reading both pairs. For an independent RrYy self-cross, the round classes together contain 9 + 3 = 12 cells, which agrees with the separate prediction of 3/4 round. Use that check to catch missing or double-counted cells.
+
 Example (iii)
 Cross RRYY with rryy. Write the gametes and describe all the F₁ offspring.
 Solution
@@ -9298,6 +9424,8 @@ Each parent supplies RY, Ry, rY or ry. The 16 equally likely cells group into 9 
 
 3. SOLVE AN UNEVEN CROSS ONE GENE AT A TIME
 You can use two smaller crosses if the genes assort independently. Separate the shape cross from the colour cross. Work out the chance of the required outcome for each gene, then multiply to find the chance that both outcomes occur in the same seed. This approach is especially helpful when the parents have different genotypes.
+
+Suppose you want a wrinkled green seed from RrYy × Rryy. To be wrinkled, the plant needs r from both parents, with probability 1/4. To be green, it needs y from both parents, with probability 1/2 because one parent always supplies y. Independent assortment lets you multiply these two probabilities, giving 1/8. If the question supplies genetic linkage data, use the observed gamete combinations instead of assuming these events are independent.
 
 Example (v)
 In RrYy × Rryy, what is the probability of a round green seed?
@@ -9377,6 +9505,8 @@ Observed percentage is 14/80 × 100 = 17.5%. The model predicts 25%. Expected an
 2. MULTIPLY FOR INDEPENDENT EVENTS THAT MUST BOTH HAPPEN
 Two events are independent when one occurring does not change the chance of the other. For independent events, multiply their probabilities to find the chance both occur. For offspring from Tt × Tt, finding that the first offspring is short leaves the second offspring’s modelled short probability at 1/4.
 
+Two independent events give successive fractions of the original possibilities. If 1/4 of first offspring are short, start with that quarter. Among the paired outcomes with a short first offspring, 1/4 also have a short second offspring. One quarter of one quarter is 1/16. Use this model for repeated fertilisations with the same parental genotypes. If a result changes the chance of the next event, work out the new probability for that step before multiplying.
+
 Example (iii)
 What is the chance that two successive offspring from Tt × Tt are both short?
 Solution
@@ -9392,6 +9522,8 @@ Mutually exclusive outcomes cannot both happen in the same trial. Add their prob
 
 Read the two paths that give exactly one short plant.
 
+For two offspring, exactly one short plant can occur in two orders. Short then tall has probability (1/4) × (3/4) = 3/16. Tall then short has probability (3/4) × (1/4) = 3/16. These outcomes cannot occur together, so the answer is 6/16. At least one short includes one more outcome, short then short. Its answer is therefore 7/16, which you can check by subtracting the probability of two tall plants from one.
+
 Example (v)
 In Tt × Tt what is the probability that a single offspring is either TT or tt?
 Solution
@@ -9404,6 +9536,8 @@ The complement is three tall plants. Its probability is (3/4)³ = 27/64. At leas
 
 4. NOTICE WHEN THE QUESTION CHANGES THE GROUP YOU COUNT
 A conditional probability uses only the outcomes consistent with information already given. If a plant is known to be tall, remove short outcomes before counting. In Tt × Tt, the tall cells are TT, Tt and Tt. Selecting an offspring randomly from only the tall group gives Tt probability 2/3. Selecting from all offspring gives Tt probability 1/2.
+
+In the four equally likely cells for Tt × Tt, count the group mentioned after given or among. Given that a plant is short, the relevant group has one cell and it contains tt, so the chance of tt is one. Given that a plant is tall, count only the three tall cells. Two contain Tt. Notice that the square stayed the same across the questions. The denominator changed because the information restricted which cells could describe the plant.
 
 Example (vii)
 In Tt × Tt, an offspring is tall. What is the probability it is TT?
@@ -9485,6 +9619,8 @@ For a carrier mother XᴺXⁿ and unaffected father XᴺY, put Xᴺ and Xⁿ fro
 
 Compare the affected outcome with all children and with sons only.
 
+Identify the selected part of the cross before counting. In the shown cross, a son receives Y from the father. He may receive Xᴺ or Xⁿ from the mother, so one of the two sons in the table is affected. If the question instead selects a child without specifying sex, the two daughter outcomes enter the denominator as well. The same affected son then represents one of four possible children. Draw a box around the cells that your question asks you to compare.
+
 Example (v)
 In XᴺXⁿ × XᴺY, what fraction of all children are expected to be carriers in this model?
 Solution
@@ -9564,6 +9700,8 @@ Grow comparable plants from both groups under similar soil, water and fertiliser
 Crossbreeding brings together parents from different varieties, breeds or breeding lines. Plant breeders may cross an early-maturing variety with a disease-resistant variety and look for offspring that show both traits. Carrying an allele from each parent does not guarantee that the first generation will show both desired phenotypes. Some combinations become visible only when alleles separate and recombine in later generations.
 
 Follow the cross from the chosen parents to repeated tests of their offspring.
+
+Breeding goals can require traits that do not first appear together. Say an early line and a resistant line contribute different useful alleles. If resistance requires two recessive copies, the F₁ may carry the resistance allele while appearing susceptible. In future crosses, some descendants can receive two copies. Track the alleles through each generation before looking at the field measurements. A breeder must then confirm that the plants picked for one useful feature also meet the other goal.
 
 Example (iii)
 Variety A matures early but is susceptible to leaf disease. Variety B matures late but resists it. What should the breeder look for among the descendants of A × B?
@@ -9660,6 +9798,8 @@ Inbreeding means mating individuals more closely related than the usual members 
 
 Compare how related and less related parents may share alleles.
 
+Inbreeding changes the chance of receiving matching copies from a common ancestor. It does not need to create a new allele. If two relatives both turn out to be Bb, their cross gives the same 1/4 probability of bb as a cross between any two Bb individuals. The role of relatedness comes earlier. It raises the chance that an untested pair from the same family both carry the same recessive allele. Keep those two questions separate when reading a breeding problem.
+
 Example (iii)
 What happens to homozygosity over generations of close inbreeding?
 Solution
@@ -9741,6 +9881,8 @@ The ABO gene is commonly taught using three alleles, Iᴬ, Iᴮ and i. A person 
 Read the possible genotype or genotypes for each ABO blood group.
 
 Write possible genotypes before predicting a cross. Group A can be IᴬIᴬ or Iᴬi. Group B can be IᴮIᴮ or Iᴮi. In the usual school model the AB and O phenotypes each have one genotype, IᴬIᴮ and ii respectively.
+
+Suppose one parent is group A and the other group O. The group O parent supplies i. If the group A parent is IᴬIᴬ, all children in the school model receive Iᴬi and are group A. If that parent is Iᴬi, the other possible child genotype is ii, giving group O. The A phenotype alone cannot tell you which cross applies. List possible genotypes, then use any stated family information to choose between them.
 
 Example (i)
 A parent with group AB and a parent with group O have a child. Which blood groups are possible in the usual model?
@@ -9867,6 +10009,8 @@ Gene therapy uses genetic material or changes to gene activity in a patient’s 
 
 Compare making a protein medicine with treating cells using a genetic approach.
 
+In a protein medicine example, the therapeutic substance is the protein that was already made outside the patient. In a gene therapy example, the target is the activity of genetic information in particular cells of the patient. Read the verb in the stem. Delivering a finished protein points to a protein medicine. Helping targeted cells make a functional protein by changing gene activity points to gene therapy. Both can aim to solve a related biological problem through different actions.
+
 Example (v)
 A patient receives purified insulin. Another treatment aims to restore the ability of a patient’s body cells to make a functional protein by acting on genetic instructions. Which illustrates gene therapy?
 Solution
@@ -9979,6 +10123,8 @@ When comparing the two accounts, ask when the variation appears, what happens to
 
 An experiment can compare offspring of parents with different inherited variants and different lifetime experiences. Control the conditions under which offspring grow. The outcome should be measured before offspring have the same experience that could produce the trait during life.
 
+Set out a timeline with the trait before exposure, the individual’s response, and the inherited trait in its descendants. A muscle strengthened through training gives an example of a change measured during life. A population whose members already differ in a heritable feature gives a way to test selection. Compare offspring under similar conditions to help separate those explanations. A report that descendants grew taller in richer soil would still need evidence before attributing the change to inheritance.
+
 Example (vii)
 A lizard practises climbing and improves its grip during life. Which part resembles Lamarck’s idea of use?
 Solution
@@ -10043,6 +10189,8 @@ This difference was produced by the growing environment. It does not on its own 
 Camouflage is a feature that makes an organism harder to detect in its surroundings. Suppose pale and dark colour forms of an insect are inherited and birds catch the more visible form more often. On a dark surface, dark insects may leave more offspring. The dark form can then increase in frequency. If the background becomes lighter, the relative advantage can change.
 
 Compare the inherited colour forms before and after several generations.
+
+The birds in the example detect insects against a background. If bark darkens, pale forms become easier to see. Birds may catch a larger share of them, leaving fewer to breed. This changes the mix of parents passing on inherited colours. If bark later becomes lighter, the advantage can reverse. Predict the result using the relationship between colour and background. The same colour can help in one place and be a disadvantage in another.
 
 Example (iii)
 On dark tree bark, pale insects are easier for birds to see. Which colour form is likely to leave more offspring if all other factors are equal?
@@ -10141,6 +10289,8 @@ Comparative anatomy examines body structures across organisms. Homologous struct
 
 Trace the same forelimb bones in a human arm and a whale flipper.
 
+Lay a human arm skeleton next to a whale flipper and trace from the shoulder outwards. First find the single upper bone. Then look for the pair of bones below it and the finger bones beyond. Sizes and shapes have changed with use, but the positions correspond. Compare that with an insect wing, which has no equivalent upper arm or finger bones. The pattern of corresponding parts provides stronger evidence than resemblance of the outside outline.
+
 Example (iii)
 Why are the bones of a whale flipper homologous to the bones of a human arm?
 Solution
@@ -10237,6 +10387,8 @@ The modern synthesis combines natural selection with Mendelian inheritance and p
 Genetic drift is a change in allele frequencies through chance. It has stronger effects in small populations. A small population founded by a few individuals can have different allele frequencies from its source simply because the founding group was a small sample. This is the founder effect.
 
 Compare two groups with different allele frequencies before and after gene flow.
+
+Suppose a flood washes away a small group of plants regardless of their colour. The allele frequencies of the survivors can shift by chance. Now imagine pollen from another population fertilises some of the remaining plants and introduces additional copies of an allele. Both events can alter a frequency, but classify them using the cause. Chance removal is drift. An allele contributed through successful reproduction from another population is gene flow. If the trait itself affected survival and reproduction, selection could also be involved.
 
 Example (iii)
 A bird population loses a rare allele when the only two adults carrying it happen to die in a storm. Survival was unrelated to the allele. Which process is illustrated?
@@ -10349,6 +10501,8 @@ Tolerance means a given amount of a substance has less effect than it previously
 These terms describe different effects. For example, a person taking certain prescribed medicines can become physically dependent under medical care. Signs such as persistent loss of control and continued use despite harm are more informative when discussing addiction. One behaviour on its own does not establish a diagnosis.
 Compare tolerance, withdrawal and loss of control.
 
+Read a case in the order events happened. Reduced effect from the same amount describes tolerance. Symptoms after use is reduced may describe withdrawal in someone who is physically dependent. Repeated attempts to stop followed by continued use despite harm point to a problem with control. The same case can describe several of these features, so identify each using its own evidence. Avoid deciding from a single sign that is compatible with more than one explanation.
+
 Example (v)
 The amount a person previously took now produces a smaller effect. Which term describes the change?
 Solution
@@ -10443,6 +10597,8 @@ Check that the samples differed in whether they received an appropriate starter,
 3. DISTINGUISH SELECTIVE BREEDING, TISSUE CULTURE AND DIAGNOSTICS
 Selective breeding chooses parents with useful inherited traits so their offspring may carry useful combinations. Plant tissue culture can multiply a selected plant from a small piece of its tissue under controlled conditions. These plantlets usually retain the source plant’s characteristics because the tissue grows by cell division without fertilisation. Plantlets still need suitable growing conditions and quality checks. Diagnostic tests use biological evidence to help identify a condition. In agriculture they can help detect a problem before a farmer decides how to respond.
 
+Pick the biological task before picking the technique. If a farm wants offspring that combine two parents’ traits, a breeding cross creates new combinations. If a nursery wants to multiply an individual that already has the trait, propagation from its tissue preserves the source more directly. If there is unexpected leaf damage, an appropriate diagnostic test helps establish what happened. The exam can place all three in a single agricultural example because they solve different problems at different stages.
+
 Example (v)
 A nursery wants many plants matching a selected banana plant. Which example fits the goal more directly, a seed cross with another variety or tissue culture?
 Solution
@@ -10521,6 +10677,8 @@ The zero setting is wrong. Re-zero the scale and retake the measurements. The re
 2. ORGANISE RESULTS IN NON-OVERLAPPING INTERVALS
 Frequency is how many measurements belong to a group. Group continuous data into intervals of equal width for a straightforward classroom histogram. For example, 40 to less than 45 kg includes 40 and 44.9 kg. It excludes 45 kg, which belongs in the next interval. Choose intervals that cover the smallest and largest readings. The total of the frequencies should equal the number of usable measurements.
 
+Use boundaries such as 35 to less than 40, 40 to less than 45, and 45 to less than 50. Write them down before tallying. A reading of 40 goes into the second class and 45 goes into the third. Each observation must contribute one tally to one class. If a boundary value appears in two groups, the total will be too high. If it appears in neither, the total will be too low. Compare the sum of the groups with the number of original readings before you draw.
+
 Example (iii)
 Which group contains a mass of 45.0 kg, 40 to less than 45 kg or 45 to less than 50 kg?
 Solution
@@ -10535,6 +10693,8 @@ The first class contains 38, giving frequency 1. The second contains 40 and 43, 
 A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
 
 Read the mass intervals and frequencies on the histogram.
+
+Use 35, 40, 45, 50 and 55 as edges on the horizontal scale. If the first interval has frequency 2, start the bar at 35, end it at 40, and draw its top at 2. The next begins at 40. A bar that starts at 45 with height 7 represents seven measurements between 45 inclusive and 50 exclusive. It does not say that seven pupils weigh exactly 45 kg. Read the width first for the mass interval and the height for the count.
 
 Example (v)
 What does a height of 7 mean for a bar covering 45 to less than 50 kg?
@@ -10631,6 +10791,8 @@ The seeds place it with seed plants rather than ferns. Unenclosed seeds are a gy
 Many fishes have fins and use gills. Tetrapods descend from vertebrate ancestors that evolved limbs with digits. Ancestral limbs can change form, as in the flipper of a whale. Many amphibians have eggs that develop in water or moist places and an aquatic larval stage. Amniotes, including reptiles, birds and mammals, share embryonic membranes such as the amnion, which surrounds the embryo in fluid. These membranes helped vertebrates reproduce away from open water. An amniote may lay an egg or support development inside the parent’s body.
 
 Birds evolved within a dinosaur lineage and have feathers. Mammals belong to another amniote branch and have hair and milk-producing glands. These features describe separate histories and adaptations.
+
+Compare transport, body support and reproduction as separate features. In many vertebrates, fins work well for gaining thrust in water. Limbs with digits can support or move a body in shallow water or on land. A later change such as the amnion helps solve a different problem by keeping the embryo surrounded by fluid. These features did not all need to appear together. When comparing an amphibian, a reptile and a mammal, specify which feature each branch inherited and whether it changed form.
 
 Example (v)
 Which innovation helped amniote embryos develop away from open water?
