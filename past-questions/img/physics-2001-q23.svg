@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 238" role="img" aria-label="Two capacitors connected in parallel to a source">
+  <rect width="370" height="238" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3">
+    <path d="M104 87H47v105h125m20 0h132V87h-57M104 87V49h68m20 0h75v76h-75m-20 0h-68V87"/>
+    <path d="M172 34v30m20-30v30m-20 46v30m20-30v30m-20 34v36m20-29v22"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="182" y="25">P · 2 µF</text><text x="182" y="104">Q · 4 µF</text>
+    <text x="182" y="226">DC source</text>
+  </g>
+</svg>

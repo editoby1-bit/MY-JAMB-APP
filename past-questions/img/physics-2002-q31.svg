@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" role="img" aria-label="Electric field lines around X and Y">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#21374f"/></marker>
+  </defs>
+  <rect width="440" height="230" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="2.5" marker-mid="url(#arrow)">
+    <path d="M112 115H62H26"/>
+    <path d="M122 103Q114 78 100 62Q89 46 71 34"/>
+    <path d="M135 103Q168 86 184 62Q194 46 198 26"/>
+    <path d="M122 127Q112 155 98 174Q88 189 69 203"/>
+    <path d="M135 127Q166 147 182 175Q193 194 199 211"/>
+    <path d="M326 115H377H414"/>
+    <path d="M305 103Q274 83 257 60Q248 46 244 24"/>
+    <path d="M318 103Q307 75 305 56Q303 39 311 21"/>
+    <path d="M305 127Q273 147 258 174Q247 192 243 210"/>
+    <path d="M318 127Q328 156 344 176Q357 191 373 201"/>
+  </g>
+  <g fill="#f7fafc" stroke="#21374f" stroke-width="2.5">
+    <circle cx="125" cy="115" r="16"/><circle cx="313" cy="115" r="16"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="125" y="121">X</text><text x="313" y="121">Y</text>
+  </g>
+</svg>

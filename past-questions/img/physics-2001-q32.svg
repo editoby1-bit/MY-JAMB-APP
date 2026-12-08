@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 235" role="img" aria-label="Two parallel resistors and a common ammeter">
+  <rect width="365" height="235" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3" stroke-linejoin="round"><path d="M142 45H55v145h61m44 0h74m12 0h64V45H215 M55 117h87m73 0h95 M234 174v32m12-27v22"/><rect x="142" y="35" width="73" height="20"/><rect x="142" y="107" width="73" height="20"/><circle cx="138" cy="190" r="22"/></g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="178" y="28">R</text>
+    <text x="178" y="100">x</text>
+    <text x="138" y="196">A</text>
+    <text x="240" y="224">E</text>
+  </g>
+</svg>

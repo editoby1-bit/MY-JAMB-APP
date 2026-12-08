@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 240" role="img" aria-label="Series resistors with a parallel block">
+  <rect width="505" height="240" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M49 104H70m59 0h52m0-50v100m0-100h39m62 0h43v100h-43m-62 0h-39m144-50h39m57 0h36v93H288m-70 0H49v-93"/>
+    <rect x="70" y="90" width="59" height="28"/><rect x="220" y="40" width="62" height="28"/>
+    <rect x="220" y="140" width="62" height="28"/><rect x="364" y="90" width="57" height="28"/>
+    <circle cx="222" cy="197" r="4"/><circle cx="284" cy="197" r="4"/>
+    <path d="M451 150l6 9 6-9" fill="#21374f"/>
+  </g>
+  <g fill="#21374f" text-anchor="middle" font-family="system-ui" font-size="16">
+    <text x="100" y="110">2.0 Ω</text><text x="251" y="60">3 Ω</text><text x="251" y="160">X</text>
+    <text x="392" y="110">1.5 Ω</text><text x="253" y="202">12 V</text><text x="433" y="157">2 A</text>
+  </g>
+</svg>

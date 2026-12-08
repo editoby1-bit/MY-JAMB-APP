@@ -1,0 +1,20 @@
+# Physics 2001 source-recovery queue
+
+All six questions are held outside the playable bank. Page references are to the supplied `Physics-JAMB-Past-Questions.pdf`. A matching copy should preserve the wording, choice order and figure correspondence of the 2001 reproduction. Record which copy supplied the missing detail before reopening an item.
+
+| Question | Source needed to reopen | Why held |
+| --- | --- | --- |
+| Q4, PDF p. 82 / printed p. 736 | An uncropped, sharp image of the same pulley diagram showing the fixed rope end and which block it attaches to, every return around the sheaves, the 80 N effort end and direction, and the moving block carrying the 240 N load. | MA = 3. The load-supporting strands determine the velocity ratio and thus the efficiency. |
+| Q7, PDF p. 82 / printed p. 736 | A legible matching printing showing all four statements and all option combinations, especially statement II on latitude and longitude. If it agrees with the current scan, obtain a contemporaneous marking rationale or an approved Physics editorial decision explaining whether geographic position is counted alongside physical causes. | A source letter alone cannot resolve the category ambiguity. |
+| Q12, PDF p. 82 / printed p. 736 | A complete choice block through the start of Q13 showing the first value in A and whether the bare E is an actual fifth choice. Recover its three frequencies if present. | The fixed string gives 40, 80 and 120 Hz. None of the populated choices shown clearly matches. |
+| Q30, PDF p. 84 / printed p. 738 | An uncropped matching figure and adjoining stem showing both hatched side faces, all arrowheads and shafts, and any field/normal labels or legend. Check the phrase “closed square box” and whether the question asks for flux through the whole box or a particular face. | The supplied wording explicitly asks for the box, a closed surface, and calls E uniform. A closed box in a uniform field has zero net flux (D), independent of orientation. A single face can have nonzero flux, EA cos θ. The enlarged figure has clear rightward arrows above and below, and apparently leftward arrows at side faces. It does not reliably distinguish field arrows from any surface normals. A matching corroborating figure was unavailable, so this is a conditional result from the stem and no redraw or key is published. |
+| Q39, PDF p. 85 / printed p. 739 | A matching source showing the initial and final element symbols, mass and atomic numbers, and any asterisk or energy-state notation. | Both appear to be potassium-39. Gamma emission would fit a transition from an excited state to a lower state of the same nuclide, but the state change is missing from the visible notation. |
+| Q40, PDF p. 85 / printed p. 739 | A complete matching block with the sinusoid, labels A through the last choice and all fractions and radicals. Determine whether D is missing or the printed E is a mislabelled fourth choice. | The equivalent direct current for heating is √2 A, shown against E after the printed sequence A, B, C. |
+
+For Q30, the original supplied reproduction was inspected on the page and at an enlarged crop. An attempt to reach MySchool for a parallel copy failed from this workspace. No authenticated key or corroborating copy was available for these holds.
+
+## Visible stems and choices from the first review
+
+- **Q4** asks for efficiency when an 80 N effort lifts a 240 N load using the pictured block-and-tackle. A 60%, B 50%, C 40%, D 33%. Confirm the attachment and count the strands from the actual source before redrawing.
+- **Q7** asks “On which combination of the above does the weight of an object vary on the earth’s surface?” I shape, II variation in latitude and longitude, III rotation, IV variation in density. A I, II, III and IV; B II, III and IV; C I, II and III; D I and II. Confirm the intended classification.
+- **Q12** asks for the first three harmonics at length 1.5 m and wave speed 120 m/s. A 80, 80, 120 Hz; B 80, 160, 240 Hz; C 180, 360, 540 Hz; D 360, 180, 90 Hz; E has no readable values. A cleaner source is needed.

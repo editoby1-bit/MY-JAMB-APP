@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 235" role="img" aria-label="Refraction at a horizontal boundary with the indicated angles">
+  <rect width="450" height="235" rx="12" fill="#f7fafc"/>
+  <path d="M24 104H426V216H24Z" fill="#e2eff8"/>
+  <path d="M24 104H426M225 24V218" fill="none" stroke="#35516d" stroke-width="2"/>
+  <path d="M225 24V218" stroke="#f7fafc" stroke-width="3" stroke-dasharray="5 5"/>
+  <path d="m51 45 174 59 61 101" fill="none" stroke="#145789" stroke-width="3"/>
+  <path d="m119 62 12 10-16 1m158 103 10 14-3-16" fill="none" stroke="#145789" stroke-width="2"/>
+  <path d="M170 85 A58 58 0 0 0 167 104M225 151 A47 47 0 0 0 249 144" fill="none" stroke="#9a451b" stroke-width="2"/>
+  <path d="M225 94h10v10" fill="none" stroke="#35516d" stroke-width="1.5"/>
+  <g fill="#21374f" font-family="system-ui" font-size="17"><text x="144" y="93">α</text><text x="240" y="167">β</text><text x="350" y="89">Air</text><text x="332" y="132">Medium</text></g>
+</svg>

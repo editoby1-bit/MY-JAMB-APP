@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 252" role="img" aria-label="Resistor network with a 6 volt cell">
+  <rect width="460" height="252" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3">
+    <path d="M65 117V83H166M65 155v46h43m46 0h72m22 0h151V83h-70M166 83V49h51m46 0h66v68h-66m-46 0h-51V83"/>
+    <rect x="55" y="117" width="20" height="38"/><rect x="108" y="191" width="46" height="20"/>
+    <rect x="217" y="39" width="46" height="20"/><rect x="217" y="107" width="46" height="20"/>
+    <path d="M226 184v34m22-27v20M91 83h37m-9-6 9 6-9 6"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="105" y="73">I</text><text x="240" y="30">10 Ω</text><text x="240" y="150">5 Ω</text>
+    <text x="33" y="142">3 Ω</text><text x="131" y="234">1 Ω</text><text x="237" y="239">6 V</text>
+  </g>
+</svg>

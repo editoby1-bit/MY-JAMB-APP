@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 238" role="img" aria-label="Six pendulums suspended from a common support">
+  <rect width="470" height="238" rx="12" fill="#f7fafc"/>
+  <path d="M30 42H440M65 42v63m65-63v104m65-104v37m65-37v127m65-127v63m65-63v174" fill="none" stroke="#21374f" stroke-width="3"/>
+  <g fill="#dbeeff" stroke="#21374f" stroke-width="2">
+    <circle cx="65" cy="105" r="8"/><circle cx="130" cy="146" r="8"/><circle cx="195" cy="79" r="8"/>
+    <circle cx="260" cy="169" r="8"/><circle cx="325" cy="105" r="8"/><circle cx="390" cy="216" r="8"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="65" y="28">P</text><text x="130" y="28">Q</text><text x="195" y="28">R</text>
+    <text x="260" y="28">S</text><text x="325" y="28">T</text><text x="390" y="28">U</text>
+  </g>
+</svg>

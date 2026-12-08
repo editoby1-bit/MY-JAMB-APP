@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 260" role="img" aria-label="Linear force–distance graph">
+  <rect width="390" height="260" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 42v155h240m-8-5 8 5-8 5M85 50l5-8 5 8"/>
+    <path d="M90 197 248 75"/>
+    <path d="M248 75v122" stroke-dasharray="6 6"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="16">
+    <text x="16" y="36">Force (N)</text>
+    <text x="253" y="73">F</text>
+    <text x="248" y="220" text-anchor="middle">x (m)</text>
+    <text x="309" y="239">Distance</text>
+  </g>
+</svg>

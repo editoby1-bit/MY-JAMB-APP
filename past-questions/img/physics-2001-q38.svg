@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 215" role="img" aria-label="A series resistance and inductive reactance on 240 V rms">
+  <rect width="390" height="215" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3" stroke-linejoin="round"><path d="M189 56H48v97h52m68 0h41c0-19 14-19 14 0c0-19 14-19 14 0c0-19 14-19 14 0c0-19 14-19 14 0h76V56h-123"/><rect x="100" y="143" width="68" height="20"/><circle cx="189" cy="56" r="2"/><circle cx="218" cy="56" r="2"/></g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="202" y="39">240 V r.m.s.</text>
+    <text x="134" y="187">4 Ω</text>
+    <text x="245" y="187">Xₗ = 3 Ω</text>
+  </g>
+</svg>

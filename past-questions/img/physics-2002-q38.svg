@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 295" role="img" aria-label="Ray through a 60-degree glass prism">
+  <defs>
+    <marker id="direction" markerWidth="9" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0 0 9 4 0 8Z" fill="#21374f"/></marker>
+  </defs>
+  <rect width="460" height="295" rx="12" fill="#f7fafc"/>
+  <path d="M230 25 101 248H359Z" fill="#dceafa" stroke="#21374f" stroke-width="2"/>
+  <g fill="none" stroke="#21374f" stroke-width="2">
+    <path d="M135 190.9 230 165.4M325 190.9 230 165.4" stroke-dasharray="6 5"/>
+    <path d="M230 165.4 373 127" stroke-dasharray="6 5"/>
+    <path d="M218 46Q230 53 242 46"/>
+    <path d="M270 154.7A41.4 41.4 0 0 1 270 176.1"/>
+    <path d="M32 218.6 91 202.7 135 190.9M135 190.9H209 325M325 190.9 375 204.4 430 219.1" marker-mid="url(#direction)"/>
+    <path d="M101 248H210 359" marker-mid="url(#direction)"/>
+  </g>
+  <g fill="#21374f" font-family="system-ui" font-size="17">
+    <text x="215" y="76">60°</text>
+    <text x="280" y="169">30°</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 265" role="img" aria-label="Series capacitors across 12 V">
+  <rect width="420" height="265" rx="12" fill="#f7fafc"/>
+  <g fill="none" stroke="#21374f" stroke-width="3" stroke-linejoin="round"><path d="M95 94V35H260V75m0 12v44m0 12v44m0 12v30H95V108 M76 94h38m-30 14h22 M241 75h38m-38 12h38m-38 44h38m-38 12h38m-38 44h38m-38 12h38"/></g>
+  <g fill="#21374f" font-family="system-ui" font-size="17" text-anchor="middle">
+    <text x="43" y="105">12 V</text>
+    <text x="331" y="85">C₁ · 2 µF</text>
+    <text x="331" y="141">C₂ · 6 µF</text>
+    <text x="331" y="197">C₃ · 3 µF</text>
+  </g>
+</svg>
