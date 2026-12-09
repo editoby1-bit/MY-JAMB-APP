@@ -622,6 +622,8 @@
       "scripts": [
         "past-questions/physics-2001.js",
         "past-questions/physics-2002.js",
+        "past-questions/physics-2003.js",
+        "past-questions/physics-2004.js",
         "key-points-review-physics.js",
         "key-points-physics-figures.js",
         "teach/physics.js",
@@ -641,22 +643,28 @@
         "past-questions/img/physics-2002-q31.svg",
         "past-questions/img/physics-2002-q37.svg",
         "past-questions/img/physics-2002-q38.svg",
-        "past-questions/img/physics-2002-q48.svg"
+        "past-questions/img/physics-2002-q48.svg",
+        "past-questions/img/physics-2003-q29.svg",
+        "past-questions/img/physics-2003-q32.svg",
+        "past-questions/img/physics-2004-q18.svg",
+        "past-questions/img/physics-2004-q45.svg"
       ],
       "years": {
         "2001": 44,
-        "2002": 41
+        "2002": 41,
+        "2003": 43,
+        "2004": 40
       },
-      "count": 140,
+      "count": 223,
       "repeats": 0,
       "lessons": 44,
       "traps": true,
       "tricky": {
-        "multi": 1,
-        "none": 3
+        "multi": 2,
+        "none": 4
       },
-      "gameCount": 136,
-      "memoryCount": 23
+      "gameCount": 217,
+      "memoryCount": 32
     },
     "chemistry": {
       "scripts": [
@@ -2173,8 +2181,8 @@
       "bytes": 239072
     },
     "teach/physics-topics.js": {
-      "sha256": "6be4b80258e76dcf1cd6d1ef495b72f9cc569c37cf8b3b1409175aa51b507ff9",
-      "bytes": 4703
+      "sha256": "1d7da9c11e098f9c8863feb35833d1b892086d61add4b638afb822352e16b240",
+      "bytes": 9045
     },
     "key-points-review-chemistry.js": {
       "sha256": "42b1c9d35851cec5f8c312464ad04cca34b4a3340749865080f1a5a022ee5583",
@@ -2193,8 +2201,8 @@
       "bytes": 29736
     },
     "teach/physics.js": {
-      "sha256": "248c492a1245d2df7f4202a461cb2b041a3d373d80c7cf5929a9612e30264026",
-      "bytes": 23418
+      "sha256": "c120906670f8ca238116fe26a2377f161123ddaa840a8d8ead646d5dc78900cf",
+      "bytes": 33644
     },
     "past-questions/img/physics-2001-q1.svg": {
       "sha256": "fc8149384dde7e994edd40c988d30d296713f836bc10d5575108129cb829f887",
@@ -2291,7 +2299,31 @@
     "past-questions/img/chemistry-2001-solubility.svg": {
       "sha256": "7a5d9d176b90af19a8d364787fe1d623e5e752757661c832fdc9b5945396834a",
       "bytes": 2752
+    },
+    "past-questions/physics-2003.js": {
+      "sha256": "88eded15987e826a60278df46a2254af4b16f5741d3a4c2947ae0197c464c322",
+      "bytes": 29883
+    },
+    "past-questions/physics-2004.js": {
+      "sha256": "21488674fe2cfa584e0e7c9dafcb440641a70cd8fa5854c94312e363be77b208",
+      "bytes": 24989
+    },
+    "past-questions/img/physics-2003-q29.svg": {
+      "sha256": "e8762d1bbc74c09f1c75404822ea9ba27d3c19df603579fd58d2e7aed22a0154",
+      "bytes": 777
+    },
+    "past-questions/img/physics-2003-q32.svg": {
+      "sha256": "3f1199b4f25c43154a46bad66d1dc5eb0f7afa23f9b92180326ed21ecec53224",
+      "bytes": 756
+    },
+    "past-questions/img/physics-2004-q18.svg": {
+      "sha256": "34d61dd476d42e05497949a2bb92a0801aacafcd79aef7f0f3b1614e2d9bd193",
+      "bytes": 757
+    },
+    "past-questions/img/physics-2004-q45.svg": {
+      "sha256": "096f257e9f64e68386a9865ca5da445eb7806f689594158b37e0dbb56dd3e151",
+      "bytes": 629
     }
   },
-  "version": "4a0d2a58b5f77925"
+  "version": "2286e750c9a207ed"
 }

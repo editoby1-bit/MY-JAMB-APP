@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 190" role="img" aria-label="Three resistors each labelled 2 ohms">
+  <rect width="430" height="190" rx="12" fill="#fff"/>
+  <g fill="none" stroke="#25384a" stroke-width="3">
+    <path d="M30 110h90M120 59v102m0-102h32m63 0h30m-125 102h32m63 0h30m0-102v102m0-51h43m63 0h50"/>
+    <rect x="152" y="48" width="63" height="22"/><rect x="152" y="150" width="63" height="22"/><rect x="288" y="99" width="63" height="22"/>
+    <circle cx="30" cy="110" r="3" fill="#25384a"/><circle cx="401" cy="110" r="3" fill="#25384a"/>
+  </g>
+  <g fill="#25384a" font-family="system-ui" font-size="18" text-anchor="middle">
+    <text x="183" y="39">2 Ω</text><text x="183" y="141">2 Ω</text><text x="320" y="90">2 Ω</text>
+  </g>
+</svg>

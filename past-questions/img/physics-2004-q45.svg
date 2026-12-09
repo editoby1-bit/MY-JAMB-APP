@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 220" role="img" aria-label="Two resistors connected in parallel across a battery">
+<rect width="430" height="220" fill="white"/>
+<g fill="none" stroke="#25384a" stroke-width="3"><path d="M50 110h70V45h65m60 0h65v65m-190 0v65h65m60 0h65v-65m0 0h70v90H235m-25 0H50v-90m160-20v20m25-25v30"/><rect x="185" y="34" width="60" height="22"/><rect x="185" y="164" width="60" height="22"/></g>
+<g fill="#25384a" font-family="sans-serif" font-size="18" text-anchor="middle"><text x="215" y="27">6 Ω</text><text x="215" y="156">3 Ω</text><text x="223" y="218">12 V</text></g></svg>
