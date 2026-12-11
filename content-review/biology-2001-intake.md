@@ -29,3 +29,12 @@ The supplied ZIP contains image-only scans. Page numbers in the bank count PDF p
 | Q41 | The key says C. Monoecious and hermaphroditic plants can both permit selfing under some conditions. The stem does not identify the breeding system or controlling conditions. |
 
 Continue at Biology 2002 Q1 on PDF p. 1, below the 2002 heading. Continue with the available 2003–2005 scans in order. Keep Biology 2001 holds open for matching sources or reviewed editorial rulings.
+
+## Verification and publication
+
+- Static checks passed for 391 manifest hashes and file sizes, all 42 lesson and Teach Me joins, all six figure references, eight accounted-for gaps and the unchanged non-Biology package metadata. The Biology preview and topic-practice verdict checks passed.
+- At a 390 × 844 mobile viewport, Chromium opened Biology 2001 via the year selector, checked all 42 displayed stems and option sets, decoded every diagram (above its question), opened prepared Teach Me online and opened mapped practice in the comparison preview. After offline reload, the resumed paper scored 100% using the alternate at Q45 and neutral credit at Q27.
+- The current main-based app did not mark the cached subject as saved and did not load prepared teaching when resuming an already active offline session. An isolated overlay of the content on PR #3 marked Biology saved and passed a fresh offline paper start with prepared Teach Me and the mapped live lesson. Resuming a previously active session on the overlay still did not reload prepared Teach Me. These findings are for General Development.
+- The content is uploaded to GitHub on `content/biology-2001`. The shared Biology manifest must be regenerated on the agreed integration base before merging to main. No live deployment was made.
+
+The 2002 scan places Q1–26 on PDF p. 1 and Q27–50 on p. 2. Shared figures appear at Q7–8, Q9–10, Q32–33, Q41–42 and Q43–44. Review Q8's printed use of “fertilization” for ovoviparity and Q42's label against its printed choices before assigning a scoring verdict.
