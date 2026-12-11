@@ -66,20 +66,20 @@ Mobile Chromium on PR #3's isolated overlay also confirmed the student-app hubs 
 
 ## Closure review and combined release candidate
 
-All 16 visible questions from the initial hold list now have source-based rulings. The year reviews explain the verified alternatives, defects and recovered diagrams. The data and teaching preserve the original printed slots and publisher provenance.
+All 16 visible questions from the initial hold list now have source-based rulings. The project owner confirmed the remaining flag was a numbering error in the 2001 print. The year reviews explain the verified alternatives, defects and recovered diagrams. The data and teaching preserve the original printed slots and publisher provenance.
 
-| Year | Accepted | Redrawn figures | Corrected keys | Multiple answers | No correct option | Source gaps |
+| Year | Accepted | Redrawn figures | Corrected keys | Multiple answers | No correct option | Outstanding questions |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2001 | 49 | 4 | 0 | 3 | 4 | Q35 |
+| 2001 | 49 | 4 | 0 | 3 | 4 | None |
 | 2002 | 50 | 5 | 2 | 2 | 7 | None |
 | 2003 | 50 | 5 | 1 | 5 | 2 | None |
 | 2004 | 50 | 6 | 3 | 3 | 3 | None |
 | 2005 | 50 | 7 | 4 | 0 | 3 | None |
-| Total | 249 of 250 | 27 | 10 | 13 | 19 | One |
+| Total | 249 of 249 | 27 | 10 | 13 | 19 | None |
 
 The combined release candidate incorporates the technical work of PR #3 and preserves the later syllabus navigation. The rebuilt Biology manifest now includes 298 dated questions across 2001–2005 and 2010, 108 lessons and the five reviewed repeat groups. One adapter supplies both the live and preview lesson links. Restored offline papers now load their cached subject teaching on demand. Incomplete-paper badges show the original printed number and the separate position among the available questions. Live Biology lesson practice places figures marked “above” before the question.
 
-**Remaining blocker:** The uploaded Biology 2001 scan jumps from Q34 to Q36, and the answer compilation shows “35.” with no letter. The unnumbered niche question in the parallel listing cannot establish Q35's original identity. The gap is preserved and Biology 2006 intake remains paused. A numbered matching source is needed to recover that question.
+**Biology 2001 numbering:** The printed sequence jumps from Q34 to Q36. Printed Q36 is the 35th question, and PDF page 1 begins 40 questions through printed Q41. Nine more start on PDF page 2, giving 49 in the complete paper. The content and answer key keep the printed labels for provenance. The student badge displays the printed label and the separate position. The numbering correction closes the final content flag. The next intake begins with the Biology 2006 question scan when supplied.
 
 The combined candidate passed the 421-file manifest integrity check, Biology, Chemistry and CRS preview regressions, topic-practice scoring, content loading and offline status suites. Mobile Chromium verified all 108 Biology lessons and their comparison parity, the restored 2010 session's Teach Me and answer state, the 2001 incomplete-paper badge, above-question placement in lesson practice, and the repeat, Tricky Questions, wrong-key and Exam Traps hubs. The paper tests opened the revised dated sets from the offline year selector and scored them through the student app.
 

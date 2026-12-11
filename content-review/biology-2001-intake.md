@@ -49,7 +49,7 @@ The [Q29](https://myschool.ng/classroom/biology/6623?exam_type=jamb&exam_year=20
 
 Q22–23 were released from the hold list after comparing the uploaded scan with the [clearer parallel ear drawing](https://myschool.ng/storage/classroom/26084808018_waec%2044444.jpg) for [Q22](https://myschool.ng/classroom/biology/6606) and [Q23](https://myschool.ng/classroom/biology/6607). The redrawn figure serves both items. The answer is C for Q22 because the complete route includes the oval window (III), which option D omits. The answer is D for Q23 because II points to the ossicles. [OpenStax explains the mechanical transmission at the oval window](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception). Q22's prepared Teach Me records this Exam Trap and links to the ear lesson.
 
-The [unmatched niche item in the parallel listing](https://myschool.ng/classroom/biology/6630) has no verified printed slot and appears before the freshwater-pond item online. This does not establish that it is Q35. Final 2001 coverage is 46 of the 50 expected slots, with Q29, Q33, Q35 and Q37 held.
+The [unmatched niche item in the parallel listing](https://myschool.ng/classroom/biology/6630) has no verified printed slot and appears before the freshwater-pond item online. This does not establish that it is Q35. At that checkpoint, 46 questions were accepted and the numbering jump was still under review.
 
 ## Question-level learning segments
 
@@ -106,7 +106,7 @@ The [unmatched niche item in the parallel listing](https://myschool.ng/classroom
 
 Q29, Q33 and Q37 now retain the supplied stems and choices with no-answer scoring. The carbon-cycle item supplies no time, scale or gross-versus-net comparison. The ecosystem-stability item supplies no ecosystem or measure of stability. The rainforest item provides no spatial scale for ranking light, rainfall or soil. Q37 normalises the obvious printed “in governed” to “is governed.” The [IPCC carbon-cycle assessment](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/) and the OpenStax sections on [ecosystem stability](https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems) and [forest stratification](https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes) support the distinctions in the teaching.
 
-The supplied question scan jumps directly from Q34 to Q36 and the answer key prints “35.” without a letter. The parallel niche item has no printed number and appears before that listing's freshwater-pond item. The source omission is documented. The original Q35 remains unrecovered and the released numbering preserves the gap.
+The project owner confirmed that the jump from printed Q34 to Q36 is a numbering error. Printed Q36 is the 35th question. PDF page 1 begins 40 questions through the item labelled Q41, which continues on page 2. Page 2 then starts nine additional questions, printed Q42–50. All 49 questions in the two-page paper are present and reviewed. The app keeps the printed labels and stable IDs for source and key matching and shows the sequential position separately. The answer compilation's blank at printed Q35 represents the skipped number. This closes the numbering issue.
 
 | Slot | Stable lesson | Subtopic |
 | --- | --- | --- |

@@ -186,11 +186,14 @@ async function run() {
     await page.locator('#yearSelect').selectOption('2001');
     await page.locator('#questionCountSelect').selectOption('all');
     await page.locator('#startBtn').click();
-    const lastPill = page.locator('#questionPills .pill').last();
-    await lastPill.click();
+    const pills = page.locator('#questionPills .pill');
     const count = manifest.years['2001'];
-    assert.equal(await page.locator('#questionNumberBadge').textContent(), `Question 50 · ${count}/${count} available`);
-    console.log('PASS incomplete-paper question badge distinguishes the printed number from available items');
+    assert.equal(count, 49);
+    await pills.filter({ hasText: /^36$/ }).click();
+    assert.equal(await page.locator('#questionNumberBadge').textContent(), 'Question 36 · 35/49 available');
+    await pills.last().click();
+    assert.equal(await page.locator('#questionNumberBadge').textContent(), 'Question 50 · 49/49 available');
+    console.log('PASS Biology 2001 badge distinguishes printed labels from positions across the numbering jump');
   } finally {
     await browser.close();
   }
