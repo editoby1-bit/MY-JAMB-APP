@@ -241,7 +241,9 @@
     "biology": {
       "scripts": [
         "past-questions/biology-2010.js",
+        "key-points-review-biology.js",
         "teach/biology.js",
+        "teach/biology-topics.js",
         "booklet/errors.js"
       ],
       "images": [
@@ -255,7 +257,7 @@
       },
       "count": 94,
       "repeats": 0,
-      "lessons": 0,
+      "lessons": 108,
       "traps": false,
       "tricky": {
         "multi": 1,
@@ -2323,7 +2325,15 @@
     "past-questions/img/physics-2004-q45.svg": {
       "sha256": "096f257e9f64e68386a9865ca5da445eb7806f689594158b37e0dbb56dd3e151",
       "bytes": 629
+    },
+    "key-points-review-biology.js": {
+      "sha256": "950669f5b2dd88dab4dd6a3c824990d2555945e344f3097e279ecc2c818cb650",
+      "bytes": 1101177
+    },
+    "teach/biology-topics.js": {
+      "sha256": "6c169e0edeb7f1dfd8d711744266dc232a8b44989fa37c51bace65051dfc1412",
+      "bytes": 3454
     }
   },
-  "version": "2286e750c9a207ed"
+  "version": "393108e7433c7bd0"
 }

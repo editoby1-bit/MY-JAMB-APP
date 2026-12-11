@@ -491,9 +491,9 @@ The sexual pathway is shown. The decisive clue is the joining of compatible hyph
 CHALLENGE EXAMPLES
 
 Example (ix)
-A mushroom cap is removed but the network of threads below the soil remains. Which activities could continue through the surviving network, and which spore-producing structure has been lost?
+A mushroom cap is removed but its stalk and the network of threads in the soil remain. Which activities could continue, and what would you expect if you placed the detached cap gill-side down on paper?
 Solution
-The surviving mycelium can keep absorbing nutrients and growing. The cap and its gills made up the raised spore-producing part that was removed.
+The surviving mycelium can keep absorbing nutrients and growing. A mature detached cap can still release spores from its gills. They fall onto the paper and form a spore print. The stalk alone lacks the gill surface that produces those spores.
 
 Example (x)
 Specimen A has downward rhizoids and raised round spore cases. Specimen B has a cap with gills and underground threads. Identify likely specimens and give one shared feature.
@@ -1861,7 +1861,7 @@ A behavioural adaptation is an action or pattern of activity that helps an organ
 
 Compare the three main kinds of work in a termite colony.
 
-Workers gather food, feed other termites, care for the young and build or repair tunnels and nests. Soldiers defend the colony. Many soldiers have large jaws and depend on workers for food. Reproductives produce offspring. An established colony usually has a queen that lays eggs and a king that mates with her. Winged reproductives can leave to start new colonies and shed their wings after dispersing.
+Workers gather food, feed other termites, care for the young and build or repair tunnels and nests. Soldiers defend the colony. In many termites, the wingless soldiers have large heads and powerful jaws called mandibles. Workers often feed them. Reproductives produce offspring. An established colony usually has a queen that lays eggs and a king that mates with her. Winged reproductives can leave to start new colonies and shed their wings after dispersing.
 
 Example (i)
 Which caste repairs a broken section of a termite tunnel?
@@ -2009,7 +2009,7 @@ The reduced leaves provide less leaf surface for water loss. The thick cuticle s
 4. HOW LAND ANIMALS LIMIT WATER LOSS
 The outer layer of a mammal’s skin forms a barrier to water loss. Its surface has layers of cells rich in a tough protein called keratin. Fatty substances between the outer skin cells also limit the movement of water through that barrier. Some mammals have visibly scaly coverings. A pangolin has hard keratin scales that chiefly serve as armour. The scales cover much of the body, while an outer skin barrier limits water escaping through the skin. In reptiles such as lizards, dry scaly skin is a familiar comparison for a protective covering that helps reduce surface water loss.
 
-Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. Avoiding the hottest part of the day can reduce an animal’s need to cool by evaporation. Each adaptation acts on a different route by which water could be lost.
+Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. A desert animal may stay in a cool burrow during the day and forage at night. Changing its shelter and time of activity are behavioural adaptations. Both reduce exposure to daytime heat and can reduce the need for evaporative cooling. Each adaptation acts on a different route by which water could be lost.
 
 Example (vii)
 How does concentrated urine help a mammal conserve water?
@@ -2785,6 +2785,8 @@ Example (ii)
 A plant receives plenty of light and carbon dioxide but very little nitrogen. Can it keep growing normally just because it can make sugars?
 Solution
 Growth can still slow. Sugars provide energy and carbon, while nitrogen is needed to make amino acids and proteins. One resource cannot supply all the materials required for growth.
+
+Some roots form a mycorrhiza, a partnership with a fungus. The fungus sends fine threads beyond the root surface and helps the plant take up mineral ions such as phosphate. The plant supplies the fungus with sugars.
 
 2. WHAT NITROGEN, PHOSPHORUS AND POTASSIUM DO
 A deficiency occurs when too little of a required element is available to the plant. Nitrogen is needed for amino acids, the building blocks of proteins, and is also part of chlorophyll. Nitrogen deficiency often causes slow growth and pale or yellow older leaves. In many plants, some nitrogen can move from older leaves to young growing tissues.
@@ -4346,7 +4348,7 @@ Solution
 Carbon dioxide can build up in the alveoli, weakening the difference that drives diffusion from blood to air. Slow ventilation also moves less carbon dioxide out of the lungs per unit time.
 
 4. WHAT THE SKIN EXCRETES
-Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
 
 Compare the routes for carbon dioxide, sweat and urine.
 
@@ -4795,7 +4797,7 @@ Use the position of the framework to distinguish an exoskeleton from an endoskel
     body: `1. THE AXIAL AND APPENDICULAR SKELETON
 The axial skeleton forms the central framework of a mammal. It includes the skull, vertebral column or backbone, ribs and sternum or breastbone. The skull protects the brain. The vertebral column supports the trunk and protects the spinal cord. The ribs and sternum form a cage that protects the heart and lungs. The ribs can move with muscle action during breathing.
 
-The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
+The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The two halves of the pelvic girdle meet at the front at the pubic symphysis, a joint joined by cartilage. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
 
 Locate the central framework, girdles and major limb bones.
 
@@ -8094,7 +8096,7 @@ An infectious disease is caused by an infectious agent such as a bacterium, viru
 
 A disease is endemic when it occurs regularly in a particular area or population. An outbreak occurs when cases exceed the number normally expected in a place and time. An endemic disease can still have an outbreak. A disease’s distribution depends on whether its agent and the conditions for its usual transmission route are present.
 
-A vector is a living organism that carries an infective agent between hosts. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
+A vector is a living organism that carries an infective agent between hosts. Different diseases can have different mosquito vectors. Aedes mosquitoes can transmit yellow fever. Female Anopheles mosquitoes transmit malaria. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
 
 Example (i)
 A mosquito carries a parasite to a person. Which is the vector and which is the disease agent?
@@ -12490,10 +12492,10 @@ Compare each feature across the organisms in the question. Use branch points to 
         255, `
         <path d="M132 92L152 59Q204 57 276 107Z M281 117L346 83Q330 124 350 165L280 139Z M202 149L235 184L275 157Z M146 156L157 182L181 158Z" fill="#80bcc5" stroke="#366d80" stroke-width="2"/>
         <path d="M27 128Q59 85 136 83Q219 81 292 124Q245 164 155 165Q73 167 27 128Z" fill="#c9e9e8" stroke="#366d80" stroke-width="2.5"/>
-        <path d="M66 130Q111 118 205 126L254 130M86 136L122 130L110 153L86 137" fill="none" stroke="#326e87" stroke-width="2"/>
-        <path d="M112 126L157 133M166 128L235 132" fill="none" stroke="#3d7858" stroke-width="3" stroke-dasharray="5 4"/>
+        <path d="M86 136L122 130L110 153L86 137" fill="none" stroke="#326e87" stroke-width="2"/>
+        <path d="M112 125Q133 124 157 127M166 133Q201 133 235 135" fill="none" stroke="#3d7858" stroke-width="3" stroke-dasharray="5 4"/>
         <circle cx="55" cy="118" r="4.5" fill="#17364e"/>
-        <path d="M180 61V29H219M342 123H387M229 176L249 217H292M155 171L158 210H181M115 141L82 204H18M200 130L226 99H285" fill="none" stroke="#345067" stroke-width="1.5"/>
+        <path d="M180 61V29H219M342 123H387M229 176L249 217H292M155 171L158 210H181M115 141L82 204H18M200 134L226 99H285" fill="none" stroke="#345067" stroke-width="1.5"/>
         <text x="224" y="35">Dorsal fin</text><text x="355" y="113">Caudal fin</text><text x="296" y="222">Anal fin</text>
         <text x="163" y="234">Pelvic fin</text><text x="17" y="221">Pectoral fin</text><text x="288" y="101">Lateral line</text>`,
         'The tail fin provides much of the forward push. The paired fins help control movement. The dashed lateral line detects nearby water movement.'),

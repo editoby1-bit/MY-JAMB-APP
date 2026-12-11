@@ -1827,6 +1827,7 @@
   }
 
   /* ── Key Points: the topic lessons, browsable on their own ── */
+  const SCIENCE_KEY_POINTS = new Set(['physics', 'chemistry', 'biology']);
   const KP_FREE_TOPICS = 3; // free users can open this many topics per subject
   async function openKeyPoints() {
     const sel = document.getElementById('kpSubjectSelect');
@@ -1921,6 +1922,7 @@
   }
 
   let kpRenderGeneration = 0;
+  let kpPreparation;
   async function renderKeyPoints() {
     const generation = ++kpRenderGeneration;
     const subject = document.getElementById('kpSubjectSelect').value;
@@ -1934,7 +1936,11 @@
     }
     document.getElementById('jambKeyPointsBody').textContent = 'Preparing ' + fmt(subject || 'subject') + ' lessons…';
     if (!subject) return;
-    const ready = await prepareContent([subject], `Preparing ${fmt(subject)}…`);
+    // The shared content loader prepares one package at a time.
+    if (kpPreparation) await kpPreparation;
+    if (generation !== kpRenderGeneration) return;
+    kpPreparation = prepareContent([subject], `Preparing ${fmt(subject)}…`);
+    const ready = await kpPreparation.finally(() => { kpPreparation = null; });
     if (generation !== kpRenderGeneration || document.getElementById('kpSubjectSelect').value !== subject) return;
     if (!ready) {
       if (topicPicker) topicPicker.innerHTML = '<option value="">Lessons unavailable — choose a subject to retry</option>';
@@ -1943,7 +1949,7 @@
     const t = window.TEACH_TOPICS?.[subject];
     const body = document.getElementById('jambKeyPointsBody');
     if (!t) { body.innerHTML = '<p class="jqc-sub">No lessons for this subject yet.</p>'; if (topicPicker) topicPicker.innerHTML = '<option value="">No lessons available</option>'; return; }
-    const science = subject === 'physics' || subject === 'chemistry';
+    const science = SCIENCE_KEY_POINTS.has(subject);
     // Count only usable, loaded past questions, including new-year repeats.
     const counts = {};
     (QUESTION_BANK[subject] || []).forEach(q => {
@@ -2484,7 +2490,7 @@
   function startKeyPointPractice(subject, topic, mode = 'past') {
     if (subject === 'crs' && mode === 'quick') { startCrsUnderstandingCheck(topic); return; }
     if (subject === 'literature' && mode === 'quick') { startLiteratureUnderstandingCheck(topic); return; }
-    const science = subject === 'physics' || subject === 'chemistry';
+    const science = SCIENCE_KEY_POINTS.has(subject);
     if (science && mode === 'quick') {
       const lesson = window.TEACH_TOPICS[subject].lessons[topic];
       const items = scienceQuickCheckItems(lesson.body);
@@ -4594,11 +4600,22 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
 
   function teachExtrasHtml(q, subject) {
     const lesson = topicLessonFor(q, subject);
+    let lessonHtml = '';
+    if (lesson) {
+      if (subject === 'biology') {
+        const lessonRoot = document.createElement('div');
+        lessonRoot.className = 'kp-science-lesson';
+        renderScienceLesson(lessonRoot, subject, mappedKeyPointTopic(subject, q), lesson.body);
+        lessonHtml = lessonRoot.outerHTML;
+      } else {
+        lessonHtml = subject === 'mathematics' ? mathTopicHtml(lesson.body, lesson.id) : fuText(lesson.body);
+      }
+    }
     const key = qHash(subject, teachMeKey(q));
     const left = followUpsLeft(key);
     const past = (fuHistory[key] || []).map(h =>
       `<div class="fu-q">${escHtml(h.q)}</div><div class="fu-a">${fuText(h.a)}</div>`).join('');
-    return `${lesson ? `<details class="topic-lesson"><summary>📘 Click here to learn the topic: ${escHtml(lesson.title)}</summary><div class="topic-body">${subject === "mathematics" ? mathTopicHtml(lesson.body, lesson.id) : fuText(lesson.body)}</div></details>` : ''}
+    return `${lesson ? `<details class="topic-lesson"><summary>📘 Click here to learn the topic: ${escHtml(lesson.title)}</summary><div class="topic-body">${lessonHtml}</div></details>` : ''}
       <div class="fu-box" data-key="${key}">
         <div class="fu-thread">${past}</div>
         <div class="fu-ask ${left > 0 ? '' : 'hidden'}">
