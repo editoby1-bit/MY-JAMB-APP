@@ -6,7 +6,7 @@ window.BIOLOGY_REVIEW_LESSONS = [
     body: `1. HOW DO WE KNOW SOMETHING IS ALIVE?
 Leave a healthy bean on moist cotton. After a few days a root may emerge and the seedling begins to grow. A stone kept beside it does not produce a root or build new cells. Before germination, however, a viable dry seed may look just as inactive as the stone. Living things are organisms. They are made of cells and carry out life processes, although some processes can be very slow or hard to see.
 
-A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. Dormancy is a period when a viable seed does not germinate. A seed may also remain inactive simply because it lacks a condition such as water.
+A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. A dormant seed stays inactive even when ordinary conditions for germination are suitable. It may need a further cue to break dormancy. A viable seed that is inactive only because it lacks water may germinate as soon as it is watered.
 
 A useful memory aid is MRS GREN: movement, respiration, sensitivity, growth, reproduction, excretion and nutrition. Check several signs together. A moving object may be pushed by something else. A sterile individual can still be alive, even though reproduction is needed for the population to continue.
 
@@ -669,7 +669,7 @@ A fern spore grows into a small, green, often heart-shaped gametophyte called a 
 
 Follow the fern through both generations.
 
-In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes. A sporophyte produces spores.
+In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes, and a sporophyte produces spores. Follow the cycle from either point: a spore grows into a gametophyte, while the fusion of gametes starts a new sporophyte.
 
 Example (v)
 Where are gametes made in the fern life cycle?
@@ -2074,7 +2074,7 @@ Solution
 The cuts may be from different positions. Root hairs are extensions of cells in the absorption zone. A very young region near the tip can have an outer layer before hairs have developed.
 
 2. THE PATH FROM SOIL TO THE WATER-CARRYING TISSUE
-Inside the epidermis is the cortex, a broad region of mainly thin-walled living cells. Water passes across it, and some cortex cells may store food. The innermost layer of the cortex is the endodermis. It forms a ring around the central tissues. A waterproof strip in the walls of endodermal cells blocks the route between those cells. Water and dissolved minerals have to cross a cell membrane before entering the central transport region.
+Inside the epidermis is the cortex, a broad region of mainly thin-walled living cells. Water passes across it, and some cortex cells may store food. The innermost layer of the cortex is the endodermis. It forms a ring around the central tissues. A waterproof band called the Casparian strip blocks the route along the walls between endodermal cells. Water and dissolved minerals travelling along cell walls must enter a cell and cross its membrane to get past this barrier. Materials already inside living cells can continue towards the centre through connections between the cells.
 
 Follow the route from the root hair to the xylem.
 
@@ -3414,7 +3414,7 @@ Solution
 Root pressure can push liquid water out through openings near leaf edges or tips. This is guttation. It differs from evaporation through stomata because the water leaves as liquid.
 
 3. USING A POTOMETER TO COMPARE CONDITIONS
-A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. If the tube width is fixed, bubble distance per unit time can compare uptake rates. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
+A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. With the same tube, compare bubble distance per unit time. A bubble that moves 12 mm in 3 minutes gives 4 mm per minute. If different tubes are used, distance alone cannot compare water volume because a wider tube contains more water along the same length. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
 
 Read bubble travel in the potometer tube.
 
@@ -3743,7 +3743,7 @@ Compare the open and narrowed pores at the leaf surface.
 
 Living plant cells respire in daylight and darkness. In daytime, a green leaf photosynthesising rapidly usually takes in more carbon dioxide than respiration supplies and releases more oxygen than it uses. In darkness, photosynthesis stops. A respiring leaf then takes in oxygen and gives out carbon dioxide overall. A lenticel is a small porous area in the protective outer layer of a woody stem that permits gas exchange with tissues inside.
 
-A stoma is a pore flanked by two guard cells. When guard cells take up water, their shape changes because the walls around the pore and on the outer sides stretch differently. The pore widens. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
+A stoma is a pore flanked by two guard cells. In the bean-shaped guard cells shown here, the inner walls next to the pore stretch less than the outer walls. As the cells take up water and become firm, they curve away from one another. This widens the pore between them. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
 
 Example (vii)
 What makes a stoma open as guard cells take up water?
@@ -4666,7 +4666,7 @@ CHALLENGE EXAMPLES
 Example (ix)
 A seedling is placed on its side in a dark box with damp material near one side. Its root turns diagonally down towards the damp side. How could you separate the effects of gravity and moisture?
 Solution
-Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient.
+Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient. Repeat with the moist side on the opposite side of the roots. A matching reversal of the sideways bend strengthens the evidence that moisture, rather than the side of the apparatus, affects direction.
 
 Example (x)
 A student records three changes. A bean leaflet folds each evening and reopens, a young shoot develops a lasting bend toward a lamp, and a swimming alga moves to the lit end of a chamber. Group them by what causes the visible change.
@@ -6230,7 +6230,7 @@ Rainfall measures water arriving at a site. Coarse soil can drain rapidly, leavi
 3. WATER CONDITIONS AND FIELD INSTRUMENTS
 Salinity is the amount of dissolved salts in water. It helps distinguish freshwater, brackish water and seawater. Brackish water has a salt content between that of typical fresh water and seawater. Changes in salinity can affect water movement across the bodies of aquatic organisms. Turbidity is cloudiness caused by suspended particles. In turbid water, less light can penetrate, which can limit photosynthesis below the surface.
 
-A Secchi disc measures water transparency. Lower the disc until it disappears, then raise it until it reappears. Use the mean of the two depths as the Secchi depth. A smaller Secchi depth usually indicates lower transparency. Use a thermometer for temperature, a rain gauge for rainfall, a hygrometer for relative humidity, a wind vane for wind direction and an anemometer for wind speed. Use a pH meter or suitable indicator for pH, and a salinity meter or refractometer for salinity.
+A Secchi disc measures water transparency. Lower the disc until it disappears, then raise it until it reappears. Use the mean of the two depths as the Secchi depth. For example, disappearance at 80 cm and reappearance at 70 cm give (80 + 70) ÷ 2 = 75 cm. A smaller Secchi depth usually indicates lower transparency. When comparing sites, take readings under similar light conditions and away from strong surface glare. Use a thermometer for temperature, a rain gauge for rainfall, a hygrometer for relative humidity, a wind vane for wind direction and an anemometer for wind speed. Use a pH meter or suitable indicator for pH, and a salinity meter or refractometer for salinity.
 
 Read the Secchi disc at the two visibility depths.
 
@@ -7805,7 +7805,7 @@ Solution
 A retained 100 − 72 = 28 mL. B retained 100 − 41 = 59 mL. B retained 31 mL more during the test.
 
 2. ESTIMATE PORE SPACE WITH WATER
-Dry soil contains air in its pores. Adding water displaces some of that air, which can be seen as bubbles. In a simple classroom estimate, record the bulk volume of dry soil. Add water slowly until the pores are filled and the surface is just wet. Record the volume of water added. With the sample still at the same bulk volume, use that water volume as an estimate of the accessible pore space.
+Dry soil contains air in its pores. Adding water displaces some of that air, which can be seen as bubbles. In a simple classroom estimate, record the bulk volume of dry soil. Add water slowly until the pores are filled and the surface is just wet. Record the volume of water added. With the sample still at the same bulk volume, use that water volume as an estimate of the accessible pore space. Air trapped in a pore can prevent water from filling it, making the estimate too low. Water left pooled on top adds to the reading without filling pores, making it too high.
 
 Estimated porosity (%) = volume of water filling pores ÷ bulk soil volume × 100. Trapped air can give an underestimate, and swelling clay or changes in packing can distort results. Use the same packing procedure for comparisons. In moist soil, some pores are already filled with water, so extra water mainly measures unfilled accessible space.
 
@@ -9391,7 +9391,7 @@ When you see a cross, write the parental genotypes and list one allele per gamet
     id: 'biology-dihybrid-crosses-and-independent-assortment',
     title: 'Dihybrid Crosses: Following Two Characteristics Together',
     body: `1. SORT ALLELES BY GENE BEFORE BUILDING GAMETES
-A dihybrid cross follows two characteristics at once. Use seed shape and seed colour in peas. R gives round seeds and r gives wrinkled seeds when paired as rr. Y gives yellow seeds and y gives green seeds when paired as yy. R and r are alleles of one gene. Y and y are alleles of another. In this lesson, each gene shows complete dominance and the two genes assort independently.
+A dihybrid cross follows two characteristics at once. Use seed shape and seed colour in peas. R gives round seeds and r gives wrinkled seeds when paired as rr. Y gives yellow seeds and y gives green seeds when paired as yy. R and r are alleles of one gene. Y and y are alleles of another. In this lesson, each gene shows complete dominance and the two genes assort independently. The familiar 9:3:3:1 ratio therefore belongs to a cross between two double heterozygotes under these conditions. If close linkage makes some gamete combinations more common than others, the expected ratio can change.
 
 Every gamete carries one allele for shape and one allele for colour. A plant with RRyy can contribute only R for shape and only y for colour, so every gamete is Ry. A plant with RrYy can contribute R or r with Y or y. Listing one from each gene gives RY, Ry, rY and ry. Independent assortment means that receiving R does not make Y more or less likely for these genes. With genes on different chromosomes, this follows from how separate chromosome pairs line up during meiosis.
 
@@ -9731,7 +9731,7 @@ Solution
 The F₁ plants pass either T or t into their gametes. Combining two t gametes produces tt. Under the simple dominance model, Tt × Tt gives 1/4 late plants.
 
 4. USE REPEATED TRIALS TO DECIDE WHICH VARIETY FITS
-A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Repeating each variety across several plots helps show whether a result is consistent. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
+A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Allocate both varieties by chance within each set of similar plots, then repeat across several sets. If variety A grows only on the wetter side and B only on the drier side, a yield difference could come from water availability or from the variety. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
 
 Yield is only one breeding aim. A farmer may prefer dependable yield in dry years, lower grain losses after harvest or faster maturity. A breeding decision needs measurements that match the farmer’s goal.
 
@@ -10692,7 +10692,7 @@ Solution
 The first class contains 38, giving frequency 1. The second contains 40 and 43, giving frequency 2. The third contains 45, 47 and 48, giving frequency 3. The frequencies add to six.
 
 3. BUILD A HISTOGRAM AND READ IT BACK
-A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
+A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. If the intervals have different widths, use frequency density: divide each frequency by its class width so that the area of the bar represents the count. For example, 8 measurements spread over 10 kg give 0.8 measurements per kg, while 6 spread over 5 kg give 1.2 measurements per kg. The narrower class has the taller bar but contains fewer measurements. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
 
 Read the mass intervals and frequencies on the histogram.
 
