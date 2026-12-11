@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 168" role="img">
+  <title>Branching cell with three segments and a leader labelled I</title>
+  <rect width="450" height="168" rx="12" fill="#fff"/>
+  <g stroke="#173249" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M36 53q-3-10-15-14m15 14q-2-15 4-27m-1 18-11-9m12 10 10-9M60 48q-3-16 9-25m-8 13-6-13m10 10 13-4M27 88q-8-7-14-1m14 2q-8 7-10 14m10-12-8-11M51 115q-12 8-13 27m7-14-12 6m16-12 5 17m9-18 2 16 8 9M367 77q19-14 29-27l28-13m-47 35 28-1 22 9m-53 4q19 5 31 24l17 12m-51-29q10 18 17 29l9 17"/>
+    <path d="M38 55q16 1 22-8l11 16q9 7 32 8l25 7v14l-27 2q-21 2-30 19l-8 9-13-10q-19 6-18-12l-6-11q12-15 12-34Z" fill="#e9f1f7"/>
+    <path d="M114 84h257" stroke-width="4"/>
+    <rect x="126" y="71" width="71" height="26" rx="13" fill="#e5f2f8"/>
+    <rect x="203" y="71" width="75" height="26" rx="13" fill="#e5f2f8"/>
+    <rect x="287" y="71" width="76" height="26" rx="13" fill="#e5f2f8"/>
+    <path d="M124 84h245M282 50v32" stroke-width="2"/>
+    <ellipse cx="57" cy="82" rx="7" ry="5" fill="#648298"/>
+  </g>
+  <text x="279" y="42" font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#173249">I</text>
+</svg>

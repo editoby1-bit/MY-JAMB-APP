@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 285" role="img">
+  <title>Two covered shoots over oil-layered water</title>
+  <rect width="470" height="285" rx="12" fill="#fff"/>
+  <defs>
+    <g id="jar">
+      <path d="M0 236V92a59 59 0 0 1 118 0v144" fill="#ecf6fb" stroke="#173249" stroke-width="2.5"/>
+      <circle cx="59" cy="24" r="9" fill="#fff" stroke="#173249" stroke-width="2.5"/>
+      <path d="M33 178v57h53v-57" fill="#fff" stroke="#173249" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M34 197h51v36H34z" fill="#c2e4f6"/>
+      <path d="M34 193h51v6H34z" fill="#f4d38a"/>
+    </g>
+  </defs>
+  <use href="#jar" x="13"/><use href="#jar" x="330"/>
+  <g stroke="#456e4d" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M74 226l-14-42 10-18 10-31 8-36m-8 35 12-16M392 226l-19-53 14-32 9-45 1-32m-10 77-17-15m20 6 22-18m-17-20-17-13m17 4 16-12m-34 83-17-17"/>
+  </g>
+  <g fill="#6b9c6e" stroke="#456e4d" stroke-width="1.5">
+    <path d="M375 87q-17 0-15-13 13-5 18 10M410 116q14-17 22-10 1 14-20 15M369 128q-16 0-17-13 12-4 20 11M369 155q-16-3-14-15 12-2 17 11M409 77q5-16 15-15 2 13-13 18"/>
+  </g>
+  <g fill="#4290bc">
+    <path d="M351 69q5-11 10-15-2 13-6 16zm21-11q3-11 7-14 3 11-3 15zm26-9q4-7 8-5 0 7-6 7zm22 13q-1-10-5-13 0 11 3 14z"/>
+  </g>
+  <g stroke="#173249" stroke-width="1.7" fill="none" stroke-linecap="round">
+    <path d="M7 236h454m-136 17L439 236M358 62l-31 8h-26m-34 72h66l36-14m-211 35H99l-35 6m27 27h64m144 0h77m-291 19h70m143 0h81"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="16" fill="#173249" font-weight="600">
+    <text x="211" y="75">Water drops</text><text x="142" y="133">Fresh leafy shoot</text><text x="163" y="168">Fresh leafless shoot</text>
+    <text x="178" y="201">Layer of oil</text><text x="172" y="222">Water in beaker</text><text x="218" y="265">Greased table</text>
+  </g>
+</svg>

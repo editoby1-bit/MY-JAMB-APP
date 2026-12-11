@@ -50,3 +50,54 @@ The [Q29](https://myschool.ng/classroom/biology/6623?exam_type=jamb&exam_year=20
 Q22–23 were released from the hold list after comparing the uploaded scan with the [clearer parallel ear drawing](https://myschool.ng/storage/classroom/26084808018_waec%2044444.jpg) for [Q22](https://myschool.ng/classroom/biology/6606) and [Q23](https://myschool.ng/classroom/biology/6607). The redrawn figure serves both items. The answer is C for Q22 because the complete route includes the oval window (III), which option D omits. The answer is D for Q23 because II points to the ossicles. [OpenStax explains the mechanical transmission at the oval window](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception). Q22's prepared Teach Me records this Exam Trap and links to the ear lesson.
 
 The [unmatched niche item in the parallel listing](https://myschool.ng/classroom/biology/6630) has no verified printed slot and appears before the freshwater-pond item online. This does not establish that it is Q35. Final 2001 coverage is 46 of the 50 expected slots, with Q29, Q33, Q35 and Q37 held.
+
+## Question-level learning segments
+
+| Slot | Stable lesson | Subtopic |
+| --- | --- | --- |
+| Q1 | `biology-ecological-interactions-and-symbiosis` | Mutualism between legumes and nitrogen-fixing bacteria |
+| Q2 | `biology-amphibians-and-reptiles` | Aquatic and moist terrestrial amphibian habitats |
+| Q3 | `biology-mammals` | Viviparity and egg-laying mammals |
+| Q4 | `biology-arthropods-and-insects` | Sensory functions of insect antennae |
+| Q5 | `biology-seed-plants` | Pollen and seeds in gymnosperms |
+| Q6 | `biology-flowering-plant-leaf-structure` | Monocot blade shape and parallel veins |
+| Q7 | `biology-arthropods-and-insects` | Crustacean identification across habitats |
+| Q8 | `biology-modes-and-types-of-nutrition` | Ingestive heterotrophic nutrition in Amoeba and Hydra |
+| Q9 | `biology-levels-of-organisation` | Volvox as a colony |
+| Q10 | `biology-ferns` | Fern prothallus antheridia and rhizoids |
+| Q11 | `biology-ferns` | Gametophyte of fern and moss |
+| Q12 | `biology-nervous-system-and-neurones` | Cerebrum and memory |
+| Q13 | `biology-excretion-and-excretory-structures` | Urea formation in the liver |
+| Q14 | `biology-birds` | Chalaza holding the yolk in place |
+| Q15 | `biology-birds` | Germinal disc at the yolk surface |
+| Q16 | `biology-aerobic-respiration` | Identifying carbon dioxide with limewater |
+| Q17 | `biology-seed-germination-and-types` | Etiolation in darkness |
+| Q18 | `biology-mammalian-digestion-and-absorption` | Sucrose hydrolysis by invertase |
+| Q19 | `biology-anaerobic-respiration-and-fermentation` | Alcohol and carbon dioxide from anaerobic yeast |
+| Q20 | `biology-blood-lymph-and-circulatory-types` | Erythrocytes in oxygen and carbon dioxide transport |
+| Q21 | `biology-flowering-plant-leaf-structure` | Xylem and phloem in leaf veins |
+| Q22 | `biology-ear-skin-nose-and-tongue` | Sound pathway and oval-window transfer |
+| Q23 | `biology-ear-skin-nose-and-tongue` | The ear ossicle chain |
+| Q24 | `biology-food-tests` | Iodine test for starch |
+| Q25 | `biology-mammalian-skeleton-and-joints` | Transverse foramina of cervical vertebrae |
+| Q26 | `biology-mammalian-skeleton-and-joints` | Blood vessels through a transverse foramen |
+| Q27 | `biology-plant-transport` | Root water uptake and xylem bulk flow |
+| Q28 | `biology-population-density-and-overcrowding` | Relative abundance from individual counts |
+| Q30 | `biology-soil-conservation-and-farming-practices` | Mixed cropping and the risk of crop loss |
+| Q31 | `biology-arboreal-habitats` | Epiphytic plants in arboreal habitats |
+| Q32 | `biology-food-chains-food-webs-and-energy` | Energy availability at the producer level |
+| Q34 | `biology-aquatic-habitats-and-adaptations` | Possible animal and plant combinations in freshwater ponds |
+| Q36 | `biology-ecological-factors-and-distribution` | Hygrometer and relative humidity |
+| Q38 | `biology-heredity-dna-chromosomes-and-genes` | Alleles at corresponding loci on homologous chromosomes |
+| Q39 | `biology-sex-determination-and-x-linked-inheritance` | Sperm contribution in XX/XY sex determination |
+| Q40 | `biology-physiological-variation-and-abo` | ABO red-cell compatibility |
+| Q41 | `biology-flower-structure-and-pollination` | Self-pollination within and between flowers on the same plant |
+| Q42 | `biology-mendel-and-monohybrid-crosses` | Genotypes inferred from a 1:1 test-cross ratio |
+| Q43 | `biology-physiological-variation-and-abo` | Tongue rolling as variation in ability |
+| Q44 | `biology-organic-evolution-lamarck-and-darwin` | Darwin's explanation of organic evolution |
+| Q45 | `biology-aquatic-habitats-and-adaptations` | Air-filled intercellular cavities in aquatic stems |
+| Q46 | `biology-social-and-reproductive-behaviour` | Drone mating role in the honey-bee colony |
+| Q47 | `biology-natural-selection-and-adaptation` | Survival and reproduction as outcomes of adaptation |
+| Q48 | `biology-terrestrial-habitats` | Cellular tolerance of water loss in xerophytes |
+| Q49 | `biology-colouration-and-defence` | Background matching by cryptic colouration |
+| Q50 | `biology-population-competition-and-niches` | Limiting resources for heterotrophs |

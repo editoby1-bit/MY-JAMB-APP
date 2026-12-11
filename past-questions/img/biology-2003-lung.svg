@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 256" role="img">
+  <title>Bell jar, tubing, rubber sheet and thread</title>
+  <rect width="360" height="256" rx="12" fill="#fff"/>
+  <g stroke="#173249" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M34 169V88c0-19 25-29 46-38v-12h26v12c18 9 44 21 44 38v81" fill="#ecf6fb"/>
+    <path d="M36 166q56 20 113 0v16q-16 11-44 25l-11 11-12-11q-36-16-46-25Z" fill="#f0d3ac"/>
+    <path d="M94 218v23"/>
+    <path d="M91 63V18h7v45" stroke="#456b89"/>
+    <path d="M90 63h9v46m-7-46v44" stroke="#8d6275"/>
+    <path d="M95 109q-24 16-32 38m32-38q24 15 31 38" stroke="#8d6275"/>
+    <path d="M63 137q-28 11-15 28 11 13 20 2 0-9-5-30zm62 0q27 13 13 29-10 10-18 2-3-11 5-31z" fill="#f5e4eb" stroke="#8d6275"/>
+  </g>
+  <g stroke="#173249" stroke-width="1.7" fill="none"><path d="M98 24h80m-76 60h76m-28 58h28m-29 36h29m-84 52h84"/></g>
+  <g font-family="system-ui,sans-serif" font-weight="600" font-size="18" fill="#173249">
+    <text x="185" y="30">Glass tubing</text><text x="185" y="90">Rubber tubing</text><text x="185" y="148">Bell jar</text><text x="185" y="184">Rubber sheet</text><text x="185" y="236">Thread</text>
+  </g>
+</svg>

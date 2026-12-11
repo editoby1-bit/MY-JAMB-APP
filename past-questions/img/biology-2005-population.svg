@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 255" role="img">
+  <rect width="400" height="255" fill="#fff"/>
+  <defs>
+    <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6z" fill="#222"/></marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round">
+    <path d="M63 207V18M63 207H379" marker-end="url(#tip)"/>
+    <path d="M62 205v-7m44 9v6m42-6v6m42-6v6m42-6v6m42-6v6m42-6v6m42-6v6M63 172h-6m6-35h-6m6-35h-6m6-35h-6m6-35h-6"/>
+    <path d="M65 202Q103 195 131 158Q163 119 192 113Q204 109 214 114"/>
+    <path d="M65 202Q118 200 148 172Q178 145 210 100Q241 58 275 50"/>
+    <path d="M65 202Q121 202 171 201Q204 199 229 176Q257 139 287 137H337"/>
+    <path d="M65 202Q110 200 143 185Q187 167 208 167Q232 170 255 182Q289 202 298 207H355"/>
+  </g>
+  <g fill="#222" font-family="sans-serif" font-size="14">
+    <text x="51" y="212" text-anchor="end">0</text><text x="51" y="177" text-anchor="end">100</text><text x="51" y="142" text-anchor="end">200</text><text x="51" y="107" text-anchor="end">300</text><text x="51" y="72" text-anchor="end">400</text><text x="51" y="37" text-anchor="end">500</text>
+    <g text-anchor="middle"><text x="106" y="231">2</text><text x="148" y="231">4</text><text x="190" y="231">6</text><text x="232" y="231">8</text><text x="274" y="231">10</text><text x="316" y="231">12</text><text x="358" y="231">14</text></g>
+    <text x="338" y="248">Days</text><text x="15" y="132" text-anchor="middle" transform="rotate(-90 15 132)">Number of cockroaches</text>
+    <text x="161" y="105">33 °C</text><text x="240" y="47">24 °C</text><text x="292" y="129">19 °C</text><text x="267" y="181">15 °C</text>
+  </g>
+</svg>

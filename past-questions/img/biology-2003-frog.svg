@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 275" role="img">
+  <title>Frog at a water surface with arrows I and II</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#173249"/></marker>
+  <pattern id="water" width="39" height="23" patternUnits="userSpaceOnUse"><path d="M2 8h9m11 9h9" stroke="#6b899e" stroke-width="2" stroke-linecap="round"/></pattern></defs>
+  <rect width="460" height="275" rx="12" fill="#fff"/>
+  <rect x="13" y="111" width="434" height="138" fill="#e8f4fa"/>
+  <rect x="13" y="111" width="434" height="138" fill="url(#water)"/>
+  <path d="M13 111H447" stroke="#355b73" stroke-width="2"/>
+  <g fill="#e1e8df" stroke="#173249" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M223 137c-12-10-32-13-45-6-18 11-28 11-44 9l-12 4 13 3 21 1c20 1 41-7 51-5"/>
+    <path d="M278 141c28 13 46 38 58 51l17 16-16-4-12-12-2 12-11-21-22-15-27-10"/>
+    <path d="M126 98c-11-6-30-10-46-6l-23 5 18 3-16 3 32 1 42 10"/>
+    <path d="M123 75c3-7 11-13 22-18 11-8 28-7 40 3l12 10c12 8 32 10 53 12 23 2 37 10 43 28 8 18 14 37 1 52-5 7-17 10-30 10-13 0-28-4-44-4 11 9 29 19 43 29 10 7 11 16 12 24l3 19-7 16-6-16-8 8v-13l-8-8 1-16-12-12c-15-9-38-19-51-33-10-10-6-20 4-28 8-7 26-12 42-12-11-8-29-12-43-12l-19 1c-2 13-15 19-32 17l-23-3 12-5-20-4 22-4 26-6c-3-9-12-15-22-18-8-3-16-5-29-10-8-4-11-10-4-16Z"/>
+  </g>
+  <path d="M116 86q7 11 41 13m23-25q-10 8-21-2m29 42c16 2 26 7 34 14" stroke="#173249" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="150" cy="68" r="6" fill="#173249"/>
+  <g stroke="#173249" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M133 78 116 43"/><path d="M200 76 210 46"/><path d="M260 88 274 56"/><path d="M99 170 184 137"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-weight="700" font-size="17" fill="#173249"><text x="282" y="53">I</text><text x="80" y="178">II</text><text x="348" y="229">Water</text></g>
+</svg>

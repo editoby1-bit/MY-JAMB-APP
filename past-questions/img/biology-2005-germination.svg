@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" role="img">
+  <rect width="360" height="205" fill="#fff"/>
+  <g fill="none" stroke="#222" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 91Q92 89 124 91T190 89T253 90T339 89"/>
+    <path d="M94 108C72 117 82 147 101 145Q114 142 112 128Q112 108 94 108Z M96 109q-4 10 3 14t5 19"/>
+    <path d="M153 93q2-19 15-16 12 4 11 17-3 18-16 16-9-2-10-17zM154 96q13 2 23-11"/>
+    <path d="M177 80Q192 87 188 117Q184 148 188 172Q192 184 186 199M188 136q-15-3-24 17m24-8q15-1 24 10m-25-3q-11 1-17 17m18-13q13 2 18 18m-18-12-9 17"/>
+    <path d="M283 30q13 13 14 39l-5 57q1 24 7 58m-8-57q-21 5-32 27m32-18q17 0 22 16m-22-12q-14 7-17 30m17-25q13 10 13 27m-13-22q-5 16-1 29"/>
+    <path d="M285 30q-14-13-25 4-9 2-15 12 10 1 18-4m20-12q-7 20-19 26-9 3-14-4 4-8 13-10 12-4 22-12z"/>
+    <path d="M261 34q2-11 12-12l9 4 50-8"/>
+  </g>
+  <g fill="#222" font-family="sans-serif" font-size="16"><text x="7" y="88">Soil</text><text x="7" y="106">level</text><text x="339" y="23">I</text></g>
+</svg>

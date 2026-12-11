@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 239" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Ecological zones</title>
+  <desc id="figure-desc">Columns are ecological zone, temperature in degrees Celsius, and rainfall in millimetres. Zone I: 45 and 300. Zone II: 32 and 2,000. Zone III: 30 and 2,200. Zone IV: 15 and 800.</desc>
+  <rect width="435" height="239" fill="white"/>
+  <rect x="10" y="10" width="415" height="54" fill="#e9eff6"/>
+  <g fill="none" stroke="#334256" stroke-width="1.6">
+    <rect x="10" y="10" width="415" height="219"/>
+    <path d="M178 10V229M323 10V229M10 64H425M10 105H425M10 146H425M10 187H425"/>
+  </g>
+  <g fill="#243347" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">
+    <g font-weight="bold">
+      <text x="94" y="43">Ecological zone</text>
+      <text x="251" y="34">Temperature</text><text x="251" y="55">(°C)</text>
+      <text x="374" y="34">Rainfall</text><text x="374" y="55">(mm)</text>
+    </g>
+    <text x="94" y="91">I</text><text x="251" y="91">45</text><text x="374" y="91">300</text>
+    <text x="94" y="132">II</text><text x="251" y="132">32</text><text x="374" y="132">2 000</text>
+    <text x="94" y="173">III</text><text x="251" y="173">30</text><text x="374" y="173">2 200</text>
+    <text x="94" y="215">IV</text><text x="251" y="215">15</text><text x="374" y="215">800</text>
+  </g>
+</svg>

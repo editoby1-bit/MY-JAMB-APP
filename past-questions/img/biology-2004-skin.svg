@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 290" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Section through skin</title>
+  <desc id="figure-desc">A surface layer, a hair and follicle, and other structures in the layer below. Four numbered leaders point to structures at different depths.</desc>
+  <rect width="526" height="290" fill="white"/>
+  <defs>
+    <pattern id="lower-layer" width="27" height="24" patternUnits="userSpaceOnUse">
+      <ellipse cx="8" cy="8" rx="7" ry="6" fill="#edf0f5" stroke="#3e4c60"/>
+      <ellipse cx="22" cy="18" rx="6" ry="5" fill="#edf0f5" stroke="#3e4c60"/>
+    </pattern>
+  </defs>
+  <g stroke="#27364a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#f9f1e9" d="M16 49L68 52Q98 52 115 76Q124 86 139 71Q159 52 183 51L263 50Q283 52 290 62Q302 49 322 51L391 55V231Q344 226 312 236Q270 246 227 232Q199 219 173 234Q146 252 119 240Q69 227 16 240Z"/>
+    <path fill="#e7d5c7" d="M16 49L68 52Q98 52 115 76Q124 86 139 71Q159 52 183 51L263 50Q283 52 290 62Q302 49 322 51L391 55V78Q369 77 359 84Q350 92 341 88Q331 80 320 90Q305 99 296 82Q289 71 283 83Q275 96 262 86Q253 78 246 87Q236 98 226 85Q218 74 207 82Q199 91 190 81Q175 70 161 82L138 102Q126 114 116 95Q100 73 72 76L16 71Z"/>
+    <path fill="url(#lower-layer)" d="M16 222Q69 215 119 238Q146 250 173 230Q199 213 227 228Q270 243 312 229Q345 219 390 226L390 259Q340 252 306 268Q268 278 223 264Q199 249 172 267Q149 279 115 270Q70 250 16 264Z"/>
+    <path fill="#a8b6c6" d="M25 103Q57 117 93 143L135 176L128 187Q105 168 78 150Q47 129 20 113Z"/>
+    <path fill="#e9dce1" d="M113 86Q123 130 130 160Q137 169 135 185Q130 205 147 219Q162 229 178 218Q195 206 185 184Q178 174 172 166Q154 135 142 94Z"/>
+    <path fill="#415266" d="M111 18Q123 33 128 51Q133 67 142 89Q151 130 171 168Q187 190 174 205Q169 209 164 209Q151 208 151 194Q155 172 143 143Q130 115 120 80Q115 50 103 25Z"/>
+    <path fill="#e0d3d6" d="M144 114Q154 107 161 111Q165 113 162 121Q175 118 181 125Q183 131 176 136Q171 143 164 143Q157 144 156 137Q149 134 150 125Z"/>
+    <path fill="none" d="M132 239Q157 233 164 220Q168 211 165 204Q164 198 171 196Q178 198 174 207Q175 218 186 230L198 246"/>
+    <path fill="none" d="M294 64Q276 79 280 108Q281 120 288 126Q299 135 289 146Q287 151 294 163Q307 184 305 201Q302 208 300 214"/>
+    <path fill="#e6ebf1" d="M282 215Q291 208 301 216Q312 208 320 214Q334 225 320 233Q311 239 303 231Q289 242 279 231Q274 224 282 215Z"/>
+    <path fill="none" d="M282 221Q286 216 293 221L305 227Q314 232 321 222M281 229Q290 234 300 225Q309 218 322 221"/>
+    <path fill="none" stroke="#536578" stroke-dasharray="5 4" d="M372 218Q359 200 358 177Q357 155 367 134Q371 125 374 114Q380 104 385 104M373 116Q364 110 365 102Q368 97 373 101M382 106Q394 104 397 111"/>
+    <path fill="none" d="M173 126H455M352 150H455M177 198H455M329 225H455"/>
+  </g>
+  <g fill="#263547" font-family="Arial,sans-serif" font-size="22" font-weight="bold">
+    <text x="466" y="134">I</text>
+    <text x="466" y="158">II</text>
+    <text x="466" y="206">III</text>
+    <text x="466" y="233">IV</text>
+  </g>
+</svg>

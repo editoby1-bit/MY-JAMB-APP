@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img">
+  <rect width="360" height="250" fill="white"/>
+  <g stroke="#222" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="111" cy="119" rx="80" ry="82"/>
+    <ellipse cx="111" cy="119" rx="85" ry="87"/>
+    <path d="M62 45q-6-10 0-18m62 6q9-9 5-17m53 46 10-9m5 69 11-10m-20 62q12 0 10 9m-42 12 3 14m-54-3q-9 7-3 16m-53-35-9 8m-12-43-10 5m13-70-11-5"/>
+    <ellipse cx="111" cy="119" rx="32" ry="34"/>
+    <ellipse cx="111" cy="119" rx="27" ry="29"/>
+    <path d="M111 104q5-10 9-6 6 5 1 12 6 0 8 5 4 5-5 9l-7 1q-4 11-9 8l-6-8q-12 2-14-3t10-11q-2-8 2-12 5-2 11 5Z"/>
+    <circle cx="109" cy="102" r="3"/>
+    <circle cx="96" cy="119" r="3"/>
+    <circle cx="120" cy="118" r="3"/>
+    <circle cx="110" cy="132" r="3"/>
+    <path d="M187 57h121M140 108l168 13M133 128l175 18M108 139v28l200 26"/>
+  </g>
+  <g font-family="sans-serif" font-size="17" fill="#222">
+    <text x="317" y="63">I</text><text x="317" y="127">II</text>
+    <text x="317" y="152">III</text><text x="317" y="199">IV</text>
+  </g>
+</svg>

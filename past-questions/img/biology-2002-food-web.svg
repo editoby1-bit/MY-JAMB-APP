@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" role="img">
+  <rect width="440" height="330" fill="white"/>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g stroke="#222" stroke-width="2.5" fill="none" marker-end="url(#arrow)" stroke-linecap="round">
+    <path d="M109 85 187 44"/>
+    <path d="M91 217 87 109"/>
+    <path d="M181 289 117 246"/>
+    <path d="M262 288 347 242"/>
+    <path d="M363 217 327 132"/>
+    <path d="M305 100 248 43"/>
+    <path d="M349 216 239 43"/>
+    <path d="M220 287 220 179"/>
+    <path d="M220 148 220 43"/>
+  </g>
+  <g font-family="sans-serif" font-size="18" text-anchor="middle" fill="#222">
+    <text x="220" y="29">Hawk</text>
+    <text x="86" y="101">Lizard</text>
+    <text x="330" y="122">Snake</text>
+    <text x="91" y="237">Grasshopper</text>
+    <text x="364" y="236">Mouse</text>
+    <text x="220" y="310">Vegetation</text>
+  </g>
+</svg>

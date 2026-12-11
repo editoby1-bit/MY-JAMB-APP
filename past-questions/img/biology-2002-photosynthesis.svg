@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 285" role="img">
+  <rect width="465" height="285" fill="white"/>
+  <g stroke="#222" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M146 237V34Q151 29 155 34V237"/>
+    <path d="M140 81h21"/>
+    <path d="M157 134C121 140 78 144 44 153Q34 156 35 164l18 51q2 8 12 3l87-63"/>
+    <path d="M51 207q17 4 42-9l-27 20q-10 5-12-1Z" fill="#ddd"/>
+    <path d="m152 132 18-14 14 25-19 16Z" fill="#888"/>
+    <path d="M215 193C186 159 186 124 161 91M168 97l45-22m-13 84 40-54m-69 35-52 21"/>
+    <path d="M210 77C234 44 263 43 287 49q-28 39-77 28Zm1 0 76-28m-50 20 5-19m-5 19 20 2"/>
+    <path d="M228 122C234 99 254 79 276 73q-11 33-48 49Zm1-1 47-48m-31 28 1-15"/>
+    <path d="M121 158c-13-2-34 7-54 33 20-8 42-16 54-33Zm-54 33 54-33"/>
+    <path d="M180 109h115m-182 66 182 4m-234 31 234 4m-141 23 141 8"/>
+  </g>
+  <g font-family="sans-serif" font-size="17" fill="#222">
+    <text x="307" y="115">Live plant</text>
+    <text x="307" y="184">Conical flask</text>
+    <text x="307" y="219">Caustic soda</text>
+    <text x="307" y="251">Retort stand</text>
+  </g>
+</svg>
