@@ -49,6 +49,6 @@ for (const lesson of lessons) {
 const review = read('key-points-review-v2.html');
 for (const [, body] of review.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)) new vm.Script(body);
 assert(review.includes('key-points-review-biology.js?v='));
-assert(review.includes(`<option value="biology">Biology · Batches 1–${lessons.length / 4} (${lessons.length} lessons)</option>`));
+assert(review.includes(`<option value="biology">Biology · ${lessons.length} lessons</option>`));
 assert(review.includes("previewSubject==='biology'"));
 console.log(`Biology preview verified: ${lessons.length} lessons across ${lessons.length / 4} batches.`);

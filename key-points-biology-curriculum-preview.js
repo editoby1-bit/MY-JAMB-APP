@@ -2,21 +2,24 @@ function populateBiologyCurriculum() {
   const nav = document.getElementById('biologyCurriculum');
   const batches = document.getElementById('biologyReviewBatches');
   const batchLinks = document.getElementById('chemistryBatchLinks');
-  nav.hidden = batches.hidden = currentSubject !== 'biology';
-  if (nav.hidden && batchLinks.parentElement === batches) {
+  const syllabus = document.getElementById('biologySyllabus');
+  syllabus.hidden = batches.hidden = currentSubject !== 'biology';
+  if (syllabus.hidden && batchLinks.parentElement === batches) {
     document.querySelector('main.wrap').prepend(batchLinks);
-  } else if (!nav.hidden && batchLinks.parentElement !== batches) {
+  } else if (!syllabus.hidden && batchLinks.parentElement !== batches) {
     batches.appendChild(batchLinks);
   }
-  if (nav.hidden || nav.childElementCount) return;
+  if (syllabus.hidden || nav.childElementCount) return;
 
   const lessonById = new Map(lessons.map((lesson, index) => [lesson.id, { lesson, index }]));
 
   for (const section of window.BIOLOGY_CURRICULUM) {
     const sectionGroup = curriculumDisclosure(section.id + '. ' + section.title);
     sectionGroup.className = 'biology-curriculum-section';
+    sectionGroup.setAttribute('name', 'biology-section');
     for (const topic of section.topics) {
       const topicGroup = curriculumDisclosure(topic.title);
+      topicGroup.setAttribute('name', 'biology-topic-' + section.id);
       const lessonList = document.createElement('ul');
 
       for (const id of topic.lessonIds) {
@@ -38,6 +41,7 @@ function populateBiologyCurriculum() {
           if (location.href !== link.href) history.pushState(null, '', link.href);
           selectRequestedLesson();
           sel.dispatchEvent(new Event('change'));
+          syllabus.open = false;
           document.getElementById('grid').focus();
         });
         item.appendChild(link);
@@ -61,14 +65,22 @@ function curriculumDisclosure(title) {
 
 function markCurrentBiologyCurriculumLesson(lessonId) {
   const nav = document.getElementById('biologyCurriculum');
-  if (nav.hidden) return;
+  if (currentSubject !== 'biology') return;
   const previous = nav.querySelector('[aria-current]');
-  if (previous?.dataset.lessonId === lessonId) return;
-  previous?.removeAttribute('aria-current');
   const current = nav.querySelector(`[data-lesson-id="${CSS.escape(lessonId || '')}"]`);
-  if (!current) return;
-  current.setAttribute('aria-current', 'page');
+  const banner = document.getElementById('mathDiagramRelease');
+  if (!current) {
+    previous?.removeAttribute('aria-current');
+    banner.textContent = 'Biology';
+    return;
+  }
   const topic = current.closest('details');
-  topic.open = true;
-  topic.parentElement.open = true;
+  const section = topic.parentElement;
+  if (previous !== current) {
+    previous?.removeAttribute('aria-current');
+    current.setAttribute('aria-current', 'page');
+    section.open = true;
+    topic.open = true;
+  }
+  banner.textContent = 'Biology · ' + section.firstElementChild.textContent + ' › ' + topic.firstElementChild.textContent;
 }
