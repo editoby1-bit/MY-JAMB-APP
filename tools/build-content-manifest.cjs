@@ -20,7 +20,7 @@ delete manifest.version;
 for (const subject of subjects) {
   const scripts = fs.readdirSync(path.join(root, 'past-questions'))
     .filter(f => f.startsWith(subject + '-') && f.endsWith('.js')).sort().map(f => 'past-questions/' + f);
-  if (subject === 'physics' || subject === 'chemistry') {
+  if (['biology', 'chemistry', 'physics'].includes(subject)) {
     scripts.push(`key-points-review-${subject}.js`);
     if (subject === 'physics') scripts.push('key-points-physics-figures.js');
   }

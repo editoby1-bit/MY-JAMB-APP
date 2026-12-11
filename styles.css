@@ -2161,6 +2161,12 @@ input[type="datetime-local"].jqc-select::-webkit-calendar-picker-indicator:hover
 .kp-science-lesson .kp-example-solution{background:#f2faf4;color:#183f2b;border-top:1px solid #c5e3cb}
 .kp-science-lesson .kp-example-question strong,.kp-science-lesson .kp-example-solution strong{display:block;font-size:.84rem;margin-bottom:5px}
 .kp-science-lesson .physics-figure,.kp-science-lesson .chemistry-figure{white-space:normal;margin:20px 0;padding:14px;background:#f6fbff;border:1px solid #cbdceb;border-radius:15px;color:#152c46}
+.kp-definition-of-terms{margin:20px 0 0;padding:clamp(14px,3vw,22px);white-space:normal;overflow-wrap:anywhere;background:#f4f8fc;border:1px solid #cbd9e8;border-radius:14px;color:#1a344e}
+.kp-definition-of-terms h3{margin:0 0 14px;font-size:1.15rem;line-height:1.3}
+.kp-definition-of-terms dl{margin:0}
+.kp-definition-of-terms dt{font-weight:700}
+.kp-definition-of-terms dt:not(:first-child){margin-top:12px}
+.kp-definition-of-terms dd{margin:2px 0 0;line-height:1.55}
 .kp-science-lesson figure svg{display:block;width:100%;height:auto;max-height:310px}
 .kp-science-lesson figcaption{font-size:13px;line-height:1.5;margin-top:8px;color:#425b73}
 #jambKeyPointsBody .kp-inline-practice .attention-practice,#jambKeyPointsBody .kp-inline-practice #physicsClose{padding:11px 15px;border:1px solid #b7cce2;border-radius:10px;background:#eaf3ff;color:#173a60;font-weight:700;cursor:pointer}

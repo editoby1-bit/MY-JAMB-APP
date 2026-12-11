@@ -39,19 +39,27 @@ const passed = name => console.log('PASS ' + name);
   }
   try {
     const expected = reference();
-    const context = await create(); const page = await context.newPage();
+    const context = await create();
+    await context.addInitScript(() => {
+      window.addEventListener('DOMContentLoaded', () => {
+        if (!navigator.serviceWorker.controller) document.querySelector('#studentName').value = 'Offline test';
+      }, { once: true });
+    });
+    const page = await context.newPage();
     const errors = []; page.on('pageerror', e => errors.push(e.message));
     const requests = []; page.on('request', req => requests.push(req.url()));
     await ready(page);
     assert(!requests.some(url => /\/(past-questions|teach|booklet)\//.test(url)));
     assert.equal(await page.locator('#statQuestions').textContent(), String(Object.values(expected.bank).reduce((total, qs) => total + qs.length, 0)));
     passed('cold start fetches no subject content and retains full bank total');
+    await page.waitForFunction(() => navigator.serviceWorker.controller);
+    assert.equal(await page.locator('#studentName').inputValue(), 'Offline test');
     await choose(page, 'mathematics');
     const originalYearOptions = await page.locator('#yearSelect option').allTextContents();
     await page.locator('#yearSelect').selectOption('2008');
     await page.locator('#startBtn').click();
     await page.waitForFunction(() => JambContent.isLoaded('mathematics'));
-    await page.getByText('Question 1 of 10', { exact: true }).waitFor();
+    await page.getByText('Question 1 · 1/10 selected', { exact: true }).waitFor();
     assert.deepEqual(await page.evaluate(() => JSON.parse(JSON.stringify(QUESTION_BANK.mathematics))), expected.bank.mathematics);
     assert(!requests.some(url => /past-questions\/(english|economics)-/.test(url)));
     await page.evaluate(() => document.getElementById('subjectSelect').dispatchEvent(new Event('change')));
@@ -72,28 +80,28 @@ const passed = name => console.log('PASS ' + name);
       await navigator.serviceWorker.ready;
       if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }));
     });
+    await page.locator('#optionsList .option-btn').first().click();
     await context.setOffline(true);
     await ready(page);
-    await choose(page, 'mathematics');
-    await page.locator('#yearSelect').selectOption('2008');
-    await page.locator('#startBtn').click();
-    await page.getByText('Question 1 of 10', { exact: true }).waitFor();
+    await page.getByText('Question 1 · 1/10 selected', { exact: true }).waitFor();
+    assert(await page.locator('#optionsList .option-btn').first().evaluate(button => button.classList.contains('selected')));
     const image = manifest.subjects.mathematics.images[0];
     assert(image);
     assert.equal(await page.evaluate(async file => (await fetch(file)).status, image), 200);
     assert(await page.evaluate(() => caches.has('my-exams-app-test-sentinel')));
-    passed('fresh offline page opens saved paper and diagram; unrelated app cache survives');
+    passed('offline reload restores the saved paper, selected answer and diagram; unrelated app cache survives');
     await context.setOffline(false);
 
     // Upgrade an older installation without throwing away its downloaded files.
     const legacyContext = await create(); const legacy = await legacyContext.newPage();
-    await ready(legacy);
+    // Seed the legacy cache on the same origin before any worker can activate.
+    await legacy.goto(new URL('content-manifest.json', base).href);
     await legacy.evaluate(async files => {
-      await navigator.serviceWorker.ready;
-      if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }));
       const old = await caches.open('jamb-app-v1');
       for (const file of files) await old.put(file, await fetch(file));
     }, [...manifest.subjects.mathematics.scripts, ...manifest.subjects.mathematics.images]);
+    await ready(legacy);
+    await legacy.waitForFunction(() => navigator.serviceWorker.controller);
     await legacyContext.setOffline(true);
     assert(await legacy.evaluate(() => JambContent.run('Old saved papers', () => JambContent.ensure(['mathematics']))));
     assert.deepEqual(await legacy.evaluate(() => JSON.parse(JSON.stringify(QUESTION_BANK.mathematics))), expected.bank.mathematics);

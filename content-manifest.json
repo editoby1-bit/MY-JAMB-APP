@@ -246,7 +246,9 @@
         "past-questions/biology-2004.js",
         "past-questions/biology-2005.js",
         "past-questions/biology-2010.js",
+        "key-points-review-biology.js",
         "teach/biology.js",
+        "teach/biology-topics.js",
         "booklet/errors.js"
       ],
       "images": [
@@ -289,8 +291,8 @@
         "2010": 49
       },
       "count": 327,
-      "repeats": 0,
-      "lessons": 0,
+      "repeats": 5,
+      "lessons": 108,
       "traps": true,
       "tricky": {
         "multi": 12,
@@ -2478,7 +2480,15 @@
     "past-questions/img/biology-2005-water-cycle.svg": {
       "sha256": "c8e3311b5b3df6bbc0e2339fdf10ccd9bf2d77a8c5d7c6dd1dafdf8277c33239",
       "bytes": 1560
+    },
+    "key-points-review-biology.js": {
+      "sha256": "2c45e3bef6706a2ae0b44397c09459e5560cdcc960d4100185c9da61812eadac",
+      "bytes": 1103091
+    },
+    "teach/biology-topics.js": {
+      "sha256": "ba5c6c938a08d06c34f1b4e4932b22374bc7be7e45767797ee957b9ad2716463",
+      "bytes": 18776
     }
   },
-  "version": "8d14065b17cec9b7"
+  "version": "47d2b44f0b613b0c"
 }

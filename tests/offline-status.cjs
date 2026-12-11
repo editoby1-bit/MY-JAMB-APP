@@ -18,7 +18,9 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
     }
     await open();
     await page.locator('#subjectSelect').selectOption('mathematics');
-    assert.match(await page.locator('#subjectOfflineStatus').textContent(), /Not saved/);
+    assert.match(await page.locator('#subjectOfflineStatus').textContent(), /downloaded and saved for offline use/);
+    assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), false);
+    assert.doesNotMatch(await page.locator('#subjectSelect option[value="mathematics"]').textContent(), /Saved offline/);
     // One downloaded file is insufficient: a subject must be complete.
     await page.evaluate(async () => {
       const m = JambContent.manifest; const f = m.subjects.mathematics.scripts[0];
@@ -34,7 +36,7 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
     assert.match(await page.locator('#subjectOfflineStatus').textContent(), /all available years/);
     assert.match(await page.locator('#comboSubject1 option[value="mathematics"]').textContent(), /Saved offline/);
     await page.locator('#subjectOfflineStatus').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: '/workspace/artifacts/jamb-saved-offline-indicator.png' });
+    await page.screenshot({ path: '/tmp/jamb-saved-offline-indicator.png' });
     console.log('PASS completed subject is marked in single-subject and combo pickers');
     await context.setOffline(true); await open();
     await page.locator('#subjectSelect').selectOption('mathematics');
@@ -66,7 +68,10 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
     }, { file, originalHash });
     assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), true);
     await page.evaluate(async () => {
-      for (const name of await caches.keys()) if (/^jamb-app-v[0-9]+$/.test(name)) await caches.delete(name);
+      for (const name of await caches.keys()) {
+        if (!name.startsWith('jamb-app-')) continue;
+        await (await caches.open(name)).delete(new URL('index.html', document.baseURI));
+      }
       await JambContent.refreshSaved();
     });
     assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), false);
