@@ -5,7 +5,7 @@ const vm = require('node:vm');
 
 const read = name => fs.readFileSync(path.join(__dirname, '..', name), 'utf8');
 const context = vm.createContext({ window: {} });
-for (const file of ['key-points-review-biology.js', 'key-points-lesson-renderer.js']) {
+for (const file of ['key-points-review-biology.js', 'key-points-lesson-renderer.js', 'biology-curriculum.js', 'teach/biology-topics.js']) {
   vm.runInContext(read(file), context, { filename: file });
 }
 const { BIOLOGY_REVIEW_LESSONS: lessons, BIOLOGY_PREVIEW_FIGURES: figures } = context.window;
@@ -46,6 +46,23 @@ for (const lesson of lessons) {
     assert(html.includes('<figcaption>'), lesson.id + ' figure caption');
   }
 }
+const { BIOLOGY_CURRICULUM: sections, TEACH_TOPICS: { biology } } = context.window;
+assert.equal(sections.map(section => section.id).join(','), 'A,B,C,D,E');
+assert.equal(sections.map(section => section.topics.length).join(','), '3,9,7,3,2');
+const topics = sections.flatMap(section => section.topics);
+assert.equal(new Set(topics.map(topic => topic.id)).size, 24);
+const curriculumIds = topics.flatMap(topic => topic.lessonIds);
+assert.equal(curriculumIds.length, lessons.length);
+assert.deepEqual(new Set(curriculumIds), new Set(lessons.map(lesson => lesson.id)));
+const curriculumTopic = number => topics.find(topic => topic.lessonIds.includes(lessons[number - 1].id)).id;
+for (const [number, topic] of [[100, 'D2'], [105, 'C7'], [106, 'D3'], [107, 'D1'], [108, 'E2']]) {
+  assert.equal(curriculumTopic(number), topic);
+}
+assert.equal(Object.keys(biology.of).length, 49);
+for (const [key, id] of Object.entries(biology.of)) {
+  assert(curriculumIds.includes(id), key + ' resolves to a curriculum lesson');
+}
+
 const review = read('key-points-review-v2.html');
 for (const [, body] of review.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)) new vm.Script(body);
 assert(review.includes('key-points-review-biology.js?v='));
