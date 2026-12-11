@@ -38,3 +38,15 @@ Continue at Biology 2002 Q1 on PDF p. 1, below the 2002 heading. Continue with t
 - The content is uploaded to GitHub on `content/biology-2001`. The shared Biology manifest must be regenerated on the agreed integration base before merging to main. No live deployment was made.
 
 The 2002 scan places Q1–26 on PDF p. 1 and Q27–50 on p. 2. Shared figures appear at Q7–8, Q9–10, Q32–33, Q41–42 and Q43–44. Review Q8's printed use of “fertilization” for ovoviparity and Q42's label against its printed choices before assigning a scoring verdict.
+
+## Parallel audit follow-up
+
+Q34 and Q41 were released from the original review list as multiple-answer questions. Q34 now accepts A, B and C. The stem asks which set a pond *may* contain. The publisher and Myschool give C. Freshwater crabs and shrimps make A and B possible, respectively. Evidence includes the [Myschool parallel question](https://myschool.ng/classroom/biology/6636?exam_type=jamb&exam_year=2001), [FAO freshwater prawn manual](https://www.fao.org/4/y4100e/y4100e00.htm) and the [review of Afrotropical freshwater crabs](https://doi.org/10.1163/9789004207615_006).
+
+Q41 now accepts C and D. The supplied key gives C and [Myschool gives D](https://myschool.ng/classroom/biology/6648?exam_type=jamb&exam_year=2001). [OpenStax describes both routes to self-pollination](https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization), within one bisexual flower or between flowers on the same individual. The stem gives no barrier that eliminates either route.
+
+The [Q29](https://myschool.ng/classroom/biology/6623?exam_type=jamb&exam_year=2001), [Q33](https://myschool.ng/classroom/biology/6628?exam_type=jamb&exam_year=2001) and [Q37](https://myschool.ng/classroom/biology/6640?exam_type=jamb&exam_year=2001) parallel texts corroborate the supplied stems and choices but do not resolve the missing scale or comparison criteria. They remain held with Q35, which is absent from the supplied scan.
+
+Q22–23 were released from the hold list after comparing the uploaded scan with the [clearer parallel ear drawing](https://myschool.ng/storage/classroom/26084808018_waec%2044444.jpg) for [Q22](https://myschool.ng/classroom/biology/6606) and [Q23](https://myschool.ng/classroom/biology/6607). The redrawn figure serves both items. The answer is C for Q22 because the complete route includes the oval window (III), which option D omits. The answer is D for Q23 because II points to the ossicles. [OpenStax explains the mechanical transmission at the oval window](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception). Q22's prepared Teach Me records this Exam Trap and links to the ear lesson.
+
+The [unmatched niche item in the parallel listing](https://myschool.ng/classroom/biology/6630) has no verified printed slot and appears before the freshwater-pond item online. This does not establish that it is Q35. Final 2001 coverage is 46 of the 50 expected slots, with Q29, Q33, Q35 and Q37 held.

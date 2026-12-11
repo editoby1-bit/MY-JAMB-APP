@@ -246,6 +246,7 @@
         "booklet/errors.js"
       ],
       "images": [
+        "past-questions/img/biology-2001-ear.svg",
         "past-questions/img/biology-2001-egg.svg",
         "past-questions/img/biology-2001-fern.svg",
         "past-questions/img/biology-2001-vertebra.svg",
@@ -255,19 +256,19 @@
         "past-questions/img/biology-2010-vertebrates.svg"
       ],
       "years": {
-        "2001": 42,
+        "2001": 46,
         "2010": 49
       },
-      "count": 136,
+      "count": 140,
       "repeats": 0,
       "lessons": 0,
-      "traps": false,
+      "traps": true,
       "tricky": {
-        "multi": 2,
+        "multi": 4,
         "none": 2
       },
-      "gameCount": 132,
-      "memoryCount": 48
+      "gameCount": 134,
+      "memoryCount": 49
     },
     "government": {
       "scripts": [
@@ -2266,8 +2267,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "10261652850824dc6c034e58e11b894bc2675445d9c87d728da1cbbe058cc52b",
-      "bytes": 21058
+      "sha256": "c036b20d5e36ababab38a91e48bf4b02d5b4d3ff25e8351024b6d5665bdf23a0",
+      "bytes": 23401
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2330,8 +2331,8 @@
       "bytes": 629
     },
     "past-questions/biology-2001.js": {
-      "sha256": "06c927e55c51f5b5f69008e896d0477947ce62341b6344ac4e83598e34ecd9cd",
-      "bytes": 28616
+      "sha256": "811344344dfe09634720b6e1ca62143fc5098462aae2cfd2e4d2dfd8f3157c94",
+      "bytes": 32795
     },
     "past-questions/img/biology-2001-egg.svg": {
       "sha256": "c5b95813cb1620a1086029d5c5dadf984db4582de9c8bd0eec6d7fd46c41ff35",
@@ -2344,7 +2345,11 @@
     "past-questions/img/biology-2001-vertebra.svg": {
       "sha256": "6742c0d89180a70d533f37849ae929bc36b03fe4535ec55178e9c11b3d639890",
       "bytes": 1456
+    },
+    "past-questions/img/biology-2001-ear.svg": {
+      "sha256": "a41e9efbb44c04148e05139043f045b9e76d82836635112d42669b823a75426d",
+      "bytes": 5201
     }
   },
-  "version": "cf332632dff71fa0"
+  "version": "3c76d71253a40bd6"
 }

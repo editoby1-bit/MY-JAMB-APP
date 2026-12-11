@@ -467,6 +467,54 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "A"
   },
   {
+    "id": "biology-2001-q22",
+    "teachKey": "biology-2001-q22",
+    "paperQuestion": 22,
+    "question": "Use the diagram above.\nThe parts which function together to bring about hearing are labelled.",
+    "options": [
+      "IV, V and VI",
+      "I, II, IV and VI",
+      "I, II, III and IV",
+      "I, II and IV"
+    ],
+    "answer": 2,
+    "explanation": "I, II, III and IV trace the illustrated sound pathway from the external auditory canal to the cochlea.",
+    "printedKey": "C",
+    "year": 2001,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "lessonId": "biology-ear-skin-nose-and-tongue",
+    "diagram": "<img src=\"past-questions/img/biology-2001-ear.svg\" alt=\"Ear cross-section with six Roman numeral leaders showing positions in the diagram.\" loading=\"lazy\">",
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  },
+  {
+    "id": "biology-2001-q23",
+    "teachKey": "biology-2001-q23",
+    "paperQuestion": 23,
+    "question": "Use the diagram above.\nThe part labelled II is the",
+    "options": [
+      "fenestra ovalis",
+      "middle ear canal",
+      "internal auditory meatus",
+      "ear ossicles"
+    ],
+    "answer": 3,
+    "explanation": "Label II points to the ear ossicles, the three small bones that transmit vibrations through the middle ear.",
+    "printedKey": "D",
+    "year": 2001,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "lessonId": "biology-ear-skin-nose-and-tongue",
+    "diagram": "<img src=\"past-questions/img/biology-2001-ear.svg\" alt=\"Ear cross-section with six Roman numeral leaders showing positions in the diagram.\" loading=\"lazy\">",
+    "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  },
+  {
     "id": "biology-2001-q24",
     "teachKey": "biology-2001-q24",
     "year": 2001,
@@ -648,6 +696,36 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "C"
   },
   {
+    "id": "biology-2001-q34",
+    "teachKey": "biology-2001-q34",
+    "year": 2001,
+    "paperQuestion": 34,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "A freshwater pond may contain",
+    "options": [
+      "tadpole, water boatman, leeches and crab",
+      "water beetle, shrimps, water snail and water bug",
+      "water lily, fish, water scorpion and dragonfly larva",
+      "pond skater, water lily, shark and mosquito larva"
+    ],
+    "answer": 2,
+    "explanation": "C is the publisher’s set of typical pond organisms. A and B are also possible because some crabs and shrimps live in fresh water.",
+    "lessonId": "biology-aquatic-habitats-and-adaptations",
+    "printedKey": "C",
+    "keyAnswer": "C",
+    "alsoAccept": [
+      0,
+      1
+    ],
+    "keyVerdict": "multiple",
+    "answerNote": "The word ‘may’ asks about possibility. A fits with a freshwater crab and B fits with freshwater shrimp. C is a typical pond assemblage. The shark makes D unsuitable for an ordinary freshwater pond.",
+    "reference": "https://www.fao.org/4/y4100e/y4100e00.htm"
+  },
+  {
     "id": "biology-2001-q36",
     "teachKey": "biology-2001-q36",
     "year": 2001,
@@ -734,6 +812,36 @@ QUESTION_BANK.biology.push(...[
     "explanation": "In ABO red-cell compatibility alone, group AB can receive red cells from all four ABO groups.",
     "lessonId": "biology-physiological-variation-and-abo",
     "printedKey": "C"
+  },
+  {
+    "id": "biology-2001-q41",
+    "teachKey": "biology-2001-q41",
+    "year": 2001,
+    "paperQuestion": 41,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1,
+      2
+    ],
+    "question": "Which of the following is likely to encourage inbreeding in plants?",
+    "options": [
+      "Dioecious",
+      "Protandrous",
+      "Monoecious",
+      "Hermaphrodite"
+    ],
+    "answer": 2,
+    "explanation": "In a self-compatible plant, both monoecy and bisexual flowers can allow fertilisation using gametes from the same individual.",
+    "lessonId": "biology-flower-structure-and-pollination",
+    "printedKey": "C",
+    "keyAnswer": "C",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
+    "answerNote": "Monoecious plants can receive pollen from a different flower on the same individual. A bisexual flower can receive its own pollen. The stem does not specify a mating barrier that excludes either route.",
+    "reference": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
   },
   {
     "id": "biology-2001-q42",

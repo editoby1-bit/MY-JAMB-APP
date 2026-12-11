@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="376" viewBox="0 0 600 376" role="img" aria-label="Cross-section of an ear with leader labels I to VI">
+  <rect width="600" height="376" fill="white"/>
+  <g fill="none" stroke="#1c2530" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer ear and the upper and lower walls of its canal. -->
+    <path d="M425 31 C411 45 406 67 399 91 C391 117 378 138 356 145
+             C338 144 327 151 309 162
+             M432 30 C425 58 432 90 444 88 C457 85 459 63 473 55
+             C496 56 509 79 512 102 C515 125 507 149 497 169
+             C481 203 483 241 456 263 C439 274 421 267 417 249
+             C412 226 406 216 399 226 C393 233 393 243 388 254
+             M474 56 C477 69 476 84 477 93 C492 103 490 120 483 134
+             C472 149 471 165 470 184 C467 205 462 229 452 243
+             C444 255 433 256 428 245 C424 234 421 224 422 213
+             C416 206 430 202 432 195 C434 185 423 189 409 191
+             C394 195 385 204 370 202
+             C358 201 351 190 338 191 C321 193 310 201 298 213
+             M355 146 C371 151 388 151 399 157 C411 163 418 166 423 164
+             C428 161 432 154 438 156 C444 159 449 169 456 166
+             C462 163 456 150 451 142 C442 127 455 123 466 122 C470 112 467 101 478 94"/>
+    <!-- Cochlear spiral. -->
+    <path d="M192 153 C179 127 153 118 132 119 C94 118 74 141 68 165
+             C62 195 83 221 115 227 C143 232 169 218 181 199
+             C199 178 189 151 163 148 C141 143 118 159 111 172
+             C100 190 113 203 131 203 C146 203 156 195 157 183
+             C157 174 148 167 140 169 C131 170 127 177 131 181
+             C135 184 140 182 141 179"/>
+    <!-- Upper inner-ear loops and bands behind them. -->
+    <path d="M200 131 C196 111 198 78 207 57 C213 42 223 40 232 46
+             C246 54 251 72 247 89 C243 107 235 120 226 129
+             M214 125 C209 110 210 83 216 68 C219 59 225 58 229 62
+             C237 70 237 83 234 96 C232 106 227 115 223 121
+             M244 67 C258 63 279 68 291 79 C304 91 297 102 285 108
+             C270 117 258 122 245 129 L234 157
+             M250 108 C255 92 266 84 280 82 C286 81 288 86 285 91
+             C279 99 268 105 250 108
+             M142 98 C164 98 181 115 210 132
+             M148 90 C173 94 194 116 213 125
+             M137 104 C159 108 180 123 208 138"/>
+    <!-- Middle-ear chain; the base meets the inner-ear window left of it. -->
+    <path d="M232 158 C245 148 255 130 272 120 C289 108 303 110 311 119
+             C319 127 319 139 310 151 L303 168 L296 182 L298 213
+             M235 162 C246 169 256 159 264 148 L278 129
+             C283 123 292 122 299 127 C304 132 300 141 295 148
+             L286 163 L292 176 M286 163 C273 154 271 174 269 196
+             L267 238 M287 175 C282 194 276 208 269 223
+             M259 167 C266 183 267 214 263 239
+             M297 212 C287 220 276 228 265 236
+             M231 160 C226 166 227 174 233 177 C239 180 245 176 246 171
+             C246 165 239 161 231 160"/>
+    <!-- Passage below the middle ear and surrounding outline. -->
+    <path d="M34 354 C72 329 115 303 145 273 C167 252 183 220 211 195
+             C221 186 226 174 223 171 C216 165 206 180 198 191
+             C183 214 166 236 146 254
+             M28 355 C74 339 117 306 147 285 C173 266 194 245 218 236
+             C232 231 248 228 264 226"/>
+  </g>
+  <!-- Background stippling follows the surrounding region shown in the source. -->
+  <g fill="#1c2530">
+    <ellipse cx="77" cy="243" rx="4" ry="3"/><ellipse cx="89" cy="247" rx="3" ry="4"/>
+    <ellipse cx="104" cy="239" rx="4" ry="3"/><ellipse cx="71" cy="258" rx="4" ry="3"/>
+    <ellipse cx="89" cy="263" rx="4" ry="3"/><ellipse cx="110" cy="251" rx="4" ry="3"/>
+    <ellipse cx="94" cy="278" rx="4" ry="3"/><ellipse cx="75" cy="285" rx="3" ry="3"/>
+    <ellipse cx="82" cy="297" rx="3" ry="3"/><ellipse cx="61" cy="326" rx="4" ry="3"/>
+    <ellipse cx="80" cy="325" rx="3" ry="3"/><ellipse cx="95" cy="340" rx="4" ry="3"/>
+    <ellipse cx="173" cy="268" rx="3" ry="4"/><ellipse cx="187" cy="255" rx="4" ry="3"/>
+    <ellipse cx="183" cy="282" rx="4" ry="3"/><ellipse cx="203" cy="269" rx="4" ry="3"/>
+    <ellipse cx="205" cy="249" rx="4" ry="3"/><ellipse cx="242" cy="243" rx="4" ry="3"/>
+    <ellipse cx="253" cy="253" rx="3" ry="3"/><ellipse cx="294" cy="215" rx="4" ry="3"/>
+    <ellipse cx="304" cy="220" rx="3" ry="3"/><ellipse cx="321" cy="207" rx="4" ry="3"/>
+    <ellipse cx="329" cy="216" rx="3" ry="4"/><ellipse cx="342" cy="204" rx="4" ry="3"/>
+  </g>
+  <g fill="none" stroke="#1c2530" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M377 172 H535"/>
+    <path d="M279 157 L267 244 H535"/>
+    <path d="M232 172 V270 H535"/>
+    <path d="M157 183 V299 H535"/>
+    <path d="M123 302 L148 324 H535"/>
+    <path d="M102 318 L143 350 H535"/>
+  </g>
+  <g fill="#1c2530" font-family="sans-serif" font-size="23" font-weight="600">
+    <text x="549" y="180">I</text>
+    <text x="549" y="252">II</text>
+    <text x="549" y="278">III</text>
+    <text x="549" y="307">IV</text>
+    <text x="549" y="332">V</text>
+    <text x="549" y="358">VI</text>
+  </g>
+</svg>
