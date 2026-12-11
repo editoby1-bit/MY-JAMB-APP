@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Longitudinal section of a flower</title>
+  <desc id="figure-desc">Longitudinal section with four leader lines marked I, II, III and IV. The leaders extend toward different structures within the flower.</desc>
+  <rect width="600" height="430" fill="white"/>
+  <g stroke="#27364a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#e8edf4" d="M201 293Q154 229 100 153Q87 138 30 140Q10 134 12 109Q6 75 34 51Q47 33 72 25Q84 21 96 23Q116 27 125 51Q130 65 121 90Q112 112 124 138Q150 187 202 260Z"/>
+    <path fill="none" d="M26 125l53-7M17 106l54 6M19 88l46 19M24 73l29 29M36 57l24 35M51 47l25 43M61 36l23 42M78 30l18 47M104 31l8 48M97 98l-3 25m-21-17 30 33m-2-27 18 37m-35-31 13 14m1-61 8 18"/>
+    <path fill="#e8edf4" d="M258 260Q260 213 278 169Q288 144 279 126Q246 114 222 88Q198 63 230 41Q252 23 279 21Q305 16 328 31Q346 47 348 69L355 100Q350 115 334 122Q308 135 298 155Q282 194 274 258Z"/>
+    <path fill="none" d="M224 54l30 27m-17-37 25 32m-5-44 11 36m8-42 10 36m5-36 8 36m16-34 4 39m12-27-8 38m18-22-12 38m15-16-31 29m-6-25-9 28m-9-31 2 30m-15-30 10 34m-27-24 15 22"/>
+    <path fill="#e8edf4" d="M269 313Q307 273 354 234Q370 222 379 194Q391 153 430 134Q448 124 461 135Q467 145 459 157Q444 180 425 197Q409 214 382 229Q354 254 314 296Z"/>
+    <path fill="none" d="M275 299Q323 260 368 219Q389 195 410 168L435 143M387 209q22-19 44-38l20-26M403 178q5-15 24-28"/>
+    <path fill="#eef1e6" d="M215 314Q169 300 132 279Q107 258 89 232Q112 227 139 244Q164 262 191 274Q210 281 218 293ZM278 321Q320 293 344 280Q358 266 379 265Q398 267 385 290Q363 316 318 329L281 345Z"/>
+    <path fill="none" d="M197 285Q183 252 179 224Q159 171 157 120Q151 76 163 50M207 264Q198 228 206 205Q211 187 202 170Q186 149 192 102M215 242Q216 212 232 195Q243 180 241 154M239 282Q244 250 265 219Q288 181 288 130M252 296Q264 265 287 244Q309 224 314 146"/>
+    <path fill="#b2c2d2" d="M159 54Q151 48 157 43Q163 38 168 42Q178 43 179 50Q178 58 169 58Z"/>
+    <path fill="#b2c2d2" d="M186 99Q181 90 190 88Q201 86 204 95Q208 106 194 110Z"/>
+    <path fill="#b2c2d2" d="M233 151Q229 143 235 138Q242 132 245 139L244 153Z"/>
+    <path fill="#b2c2d2" d="M283 130Q277 124 282 119Q288 112 292 119Q300 126 293 133Z"/>
+    <path fill="#b2c2d2" d="M306 146Q302 142 310 133Q320 123 324 131Q328 141 315 149Z"/>
+    <path fill="#ecdfd4" d="M207 299Q197 280 202 257Q206 235 220 222Q232 218 236 208Q242 180 240 145L238 117Q232 107 234 94Q235 86 240 82Q248 77 251 88Q253 100 248 113L253 143Q255 190 249 217Q246 225 249 236Q256 260 253 288Q253 310 229 313Q217 313 207 299Z"/>
+    <path fill="none" d="M229 224Q221 237 222 258Q218 279 225 301"/>
+    <g fill="#b2c2d2">
+      <ellipse cx="217" cy="237" rx="4" ry="5"/>
+      <ellipse cx="214" cy="250" rx="4" ry="5"/>
+      <ellipse cx="214" cy="264" rx="4" ry="5"/>
+      <ellipse cx="214" cy="278" rx="4" ry="5"/>
+      <ellipse cx="220" cy="290" rx="4" ry="5"/>
+    </g>
+    <path fill="#eef1e6" d="M186 313Q216 331 239 334Q272 335 298 321Q291 336 284 353Q281 371 280 397L234 417Q222 370 204 339Z"/>
+    <path fill="none" d="M240 408Q243 387 238 352Q239 342 245 344Q255 346 258 365L268 400"/>
+    <path fill="none" d="M326 37L544 49M177 53L544 81M245 96L544 112M221 264L544 288"/>
+  </g>
+  <g fill="#263547" font-family="Arial,sans-serif" font-size="24" font-weight="bold">
+    <text x="555" y="55">I</text>
+    <text x="555" y="87">II</text>
+    <text x="555" y="118">III</text>
+    <text x="555" y="295">IV</text>
+  </g>
+</svg>

@@ -136,6 +136,60 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "C"
   },
   {
+    "id": "biology-2002-q7",
+    "teachKey": "biology-2002-q7",
+    "year": 2002,
+    "paperQuestion": 7,
+    "source": "UTME Biology 2002",
+    "sourceFile": "BIOLOGY QUESTIONS 2002.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "Use the diagram above.\nThe correct evolutionary sequence of the organisms represented is",
+    "options": [
+      "I, III, II, IV",
+      "II, III, IV, I",
+      "III, II, I, IV",
+      "IV, II, III, I"
+    ],
+    "answer": 3,
+    "explanation": "None of the sequences is supported. Vertebrate evolution branches, and the earliest mammals appeared before the earliest known birds.",
+    "lessonId": "biology-evolutionary-trends-in-plants-and-vertebrates",
+    "printedKey": "D",
+    "reference": "OpenStax Biology 2e, §29.5 Birds and §29.6 Mammals",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "The figures show a mammal (I), amphibian (II), bird (III) and fish (IV). The publisher’s D puts birds before mammals. That order does not match the fossil record for the origins of these groups, and living members of the four groups do not form a chain of direct ancestors. Birds and mammals are on separate branches that diverged from earlier amniotes.",
+    "diagram": "<img src=\"past-questions/img/biology-2002-vertebrates.svg\" alt=\"Four animal sketches numbered I, II, III and IV, left to right.\" loading=\"lazy\">"
+  },
+  {
+    "id": "biology-2002-q8",
+    "teachKey": "biology-2002-q8",
+    "year": 2002,
+    "paperQuestion": 8,
+    "source": "UTME Biology 2002",
+    "sourceFile": "BIOLOGY QUESTIONS 2002.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "Use the diagram above.\nOvoviparity is the type of fertilization exhibited by the organism labelled",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "answer": 0,
+    "explanation": "No option fits as written. Ovoviparity concerns how embryos develop and hatch, rather than how fertilisation occurs.",
+    "lessonId": "biology-mammalian-reproduction-and-development",
+    "printedKey": "A",
+    "reference": "Encyclopaedia Britannica, Ovoviviparity",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "In ovoviparity, often called ovoviviparity, fertilised eggs are retained in the parent’s body and the embryos feed on their yolk before hatching. Fertilisation instead refers to the union of gametes. The printed A points to a mammal of the kind shown, and the generic fish outline does not identify a particular egg-retaining species.",
+    "diagram": "<img src=\"past-questions/img/biology-2002-vertebrates.svg\" alt=\"Four animal sketches numbered I, II, III and IV, left to right.\" loading=\"lazy\">"
+  },
+  {
     "id": "biology-2002-q9",
     "teachKey": "biology-2002-q9",
     "year": 2002,
@@ -361,6 +415,32 @@ QUESTION_BANK.biology.push(...[
     "reference": "https://myschool.ng/classroom/biology/6846?exam_type=jamb&exam_year=2002"
   },
   {
+    "id": "biology-2002-q19",
+    "teachKey": "biology-2002-q19",
+    "year": 2002,
+    "paperQuestion": 19,
+    "source": "UTME Biology 2002",
+    "sourceFile": "BIOLOGY QUESTIONS 2002.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "The addition of lime to clay soil serve to",
+    "options": [
+      "aid water retention",
+      "close up the texture",
+      "prevent water logging",
+      "improve capillary action"
+    ],
+    "answer": 3,
+    "lessonId": "biology-soil-fertility-and-renewal",
+    "explanation": "Liming can change the way clay particles group together, but the effect on the movement and retention of water depends on the soil and the treatment.",
+    "printedKey": "D",
+    "keyAnswer": "D",
+    "keyVerdict": "noanswer",
+    "answerNote": "Research reports both dispersion and flocculation under different conditions. The stem gives no soil chemistry, amount of lime or timescale. It cannot establish improved capillary action or prevention of waterlogging as an unconditional outcome.",
+    "reference": "https://doi.org/10.1023/A:1009738307837"
+  },
+  {
     "id": "biology-2002-q20",
     "teachKey": "biology-2002-q20",
     "year": 2002,
@@ -476,6 +556,35 @@ QUESTION_BANK.biology.push(...[
     "explanation": "Workers are the normally non-reproductive caste in both colony systems.",
     "lessonId": "biology-social-and-reproductive-behaviour",
     "printedKey": "A"
+  },
+  {
+    "id": "biology-2002-q25",
+    "teachKey": "biology-2002-q25",
+    "year": 2002,
+    "paperQuestion": 25,
+    "source": "UTME Biology 2002",
+    "sourceFile": "BIOLOGY QUESTIONS 2002.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "The structure that is common in the embryos of mammals, amphibians, birds, fishes and reptiles and which is an evidence of their common ancestry is the",
+    "options": [
+      "eye",
+      "chorion",
+      "allantois",
+      "gill-slits"
+    ],
+    "answer": 3,
+    "explanation": "The intended answer is D, the shared pharyngeal structures. A is also defensible because the embryonic vertebrate eye is homologous across these groups.",
+    "lessonId": "biology-fossils-anatomy-and-embryology",
+    "printedKey": "D",
+    "reference": "OpenStax Biology 2e, §29.1 Chordates, and Lamb, Collin and Pugh (2007), Evolution of the vertebrate eye",
+    "keyVerdict": "multiple",
+    "keyAnswer": "D",
+    "answerNote": "School texts use “gill-slits” for the early pharyngeal structures that help identify common chordate ancestry. In fishes these are associated with gills, while in many land vertebrates the corresponding regions do not form functioning gills. The question does not limit the answer to a diagnostic chordate feature. The shared developmental origin of the vertebrate eye provides additional evidence of common ancestry. The chorion and allantois in this comparison are typical amniote membranes, not structures shared by all five listed groups.",
+    "alsoAccept": [
+      0
+    ]
   },
   {
     "id": "biology-2002-q26",
@@ -657,6 +766,32 @@ QUESTION_BANK.biology.push(...[
     "lessonId": "biology-testing-photosynthesis",
     "printedKey": "D",
     "diagram": "<img src=\"past-questions/img/biology-2002-photosynthesis.svg\" alt=\"A live plant with one leaf inside a conical flask held on a stand, with caustic soda in the flask.\" loading=\"lazy\">"
+  },
+  {
+    "id": "biology-2002-q34",
+    "teachKey": "biology-2002-q34",
+    "year": 2002,
+    "paperQuestion": 34,
+    "source": "UTME Biology 2002",
+    "sourceFile": "BIOLOGY QUESTIONS 2002.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "When a marine fish was taken from the ocean and put in a tank of fresh water, it died after a short period because",
+    "options": [
+      "the tank was too small compared to the large ocean",
+      "the body cells of the fish swelled and burst as a result of the hypotonic fresh water",
+      "the body cells of the fish shrank as their sap was hypertonic to the fresh water",
+      "there was no food in the tank, so the fish starved"
+    ],
+    "answer": 1,
+    "explanation": "The fresh water could cause acute osmotic and ion-regulation stress. None of the options states that mechanism accurately.",
+    "lessonId": "biology-homeostasis-temperature-salt-and-water",
+    "printedKey": "B",
+    "reference": "OpenStax Biology 2e, §41.1 Osmoregulation and Osmotic Balance",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "B",
+    "answerNote": "Fresh water is usually hypotonic to a marine fish’s body fluids. A fish transferred suddenly can take up excess water and lose salts, particularly across the gills, and a strictly marine species may fail to compensate. The tank water is outside the animal rather than directly bathing every body cell, so the stem does not establish that its body cells swelled and burst. Shrinkage has the wrong osmotic direction. Some fish can adjust their physiology and survive a change in salinity."
   },
   {
     "id": "biology-2002-q35",

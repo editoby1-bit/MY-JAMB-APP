@@ -91,6 +91,36 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "D"
   },
   {
+    "id": "biology-2003-q5",
+    "teachKey": "biology-2003-q5",
+    "year": 2003,
+    "paperQuestion": 5,
+    "source": "UTME Biology 2003",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "Hermaphroditic reproduction can be found among the",
+    "options": [
+      "annelids and molluscs",
+      "pisces and amphibians",
+      "coelenterates and platyhelminthes",
+      "arthropods and nematodes"
+    ],
+    "answer": 0,
+    "alsoAccept": [
+      2,
+      3
+    ],
+    "explanation": "Functional hermaphroditism occurs in members of the groups in A, C and D. The wording asks where it can be found, so the common textbook examples in A do not exclude C or D.",
+    "lessonId": "biology-molluscs-and-invertebrate-comparison",
+    "printedKey": "A",
+    "keyVerdict": "multiple",
+    "keyAnswer": "A",
+    "answerNote": "Hermaphroditic earthworms and gastropods support A. Hermaphroditic corals and many flatworms support C. Hermaphroditic barnacles and the self-fertilising form of Caenorhabditis elegans support D. Some fishes are functional hermaphrodites. Reports of amphibian intersex anatomy or sex reversal do not establish a corresponding normal mode of hermaphroditic reproduction in amphibians.",
+    "reference": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades"
+  },
+  {
     "id": "biology-2003-q6",
     "teachKey": "biology-2003-q6",
     "year": 2003,
@@ -644,6 +674,29 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "D"
   },
   {
+    "id": "biology-2003-q30",
+    "teachKey": "biology-2003-q30",
+    "year": 2003,
+    "paperQuestion": 30,
+    "source": "UTME Biology 2003",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "A limiting factor in a plant population near a chemical factory is likely to be",
+    "options": [
+      "humidity",
+      "pH",
+      "wind",
+      "light"
+    ],
+    "answer": 1,
+    "explanation": "pH is the most directly suggested factor because acidic or alkaline pollution can alter the rooting conditions and nutrient availability.",
+    "lessonId": "biology-ecological-factors-and-distribution",
+    "printedKey": "B",
+    "reference": "https://www.epa.gov/acidrain/effects-acid-rain"
+  },
+  {
     "id": "biology-2003-q31",
     "teachKey": "biology-2003-q31",
     "year": 2003,
@@ -730,6 +783,32 @@ QUESTION_BANK.biology.push(...[
     "explanation": "Recycling can recover usable material from persistent solid waste and reduce disposal.",
     "lessonId": "biology-air-water-and-soil-pollution",
     "printedKey": "D"
+  },
+  {
+    "id": "biology-2003-q35",
+    "teachKey": "biology-2003-q35",
+    "year": 2003,
+    "paperQuestion": 35,
+    "source": "UTME Biology 2003",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Soil fertility can best be conserved and renewed by the activities of",
+    "options": [
+      "microbes",
+      "earthworms",
+      "man",
+      "rodents"
+    ],
+    "answer": 0,
+    "explanation": "Microbes are the likely intended choice, but the stem gives no soil conditions or criterion for deciding what works best.",
+    "lessonId": "biology-soil-fertility-and-renewal",
+    "printedKey": "A",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "Microbes recycle nutrients, earthworms improve soil structure and nutrient cycling, and people can conserve soil or restore fertility by choosing suitable practices. Which activity contributes most depends on the problem and the soil, so the options cannot be ranked as the stem requires.",
+    "reference": "https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soils/soil-health"
   },
   {
     "id": "biology-2003-q36",
@@ -829,6 +908,30 @@ QUESTION_BANK.biology.push(...[
     "keyAnswer": "B",
     "answerNote": "Morgan’s fruit-fly crosses demonstrated sex-linked inheritance. Creighton and McClintock used maize to correlate genetic crossing-over with visible exchange of chromosome segments. B and C both satisfy the stem.",
     "reference": "https://doi.org/10.1073/pnas.17.8.492"
+  },
+  {
+    "id": "biology-2003-q40",
+    "teachKey": "biology-2003-q40",
+    "year": 2003,
+    "paperQuestion": 40,
+    "source": "UTME Biology 2003",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      2,
+      3
+    ],
+    "question": "A feature associated with the Y-chromosome in humans is",
+    "options": [
+      "facial hairs",
+      "prominent fingernails",
+      "long eyelashes",
+      "enlarged breast"
+    ],
+    "answer": 0,
+    "explanation": "In typical male development, testosterone promotes increased facial hair at puberty. This is an indirect association with the usual Y-linked SRY pathway.",
+    "lessonId": "biology-sex-determination-and-x-linked-inheritance",
+    "printedKey": "A",
+    "reference": "https://medlineplus.gov/genetics/gene/sry/"
   },
   {
     "id": "biology-2003-q41",

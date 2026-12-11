@@ -630,6 +630,32 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "C"
   },
   {
+    "id": "biology-2001-q29",
+    "teachKey": "biology-2001-q29",
+    "year": 2001,
+    "paperQuestion": 29,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "Carbon (IV) oxide content of the atmosphere is least affected by",
+    "options": [
+      "cutting down and clearing of forest",
+      "forest fires",
+      "burning of fossil fuels",
+      "plant and animal respiration"
+    ],
+    "answer": 0,
+    "explanation": "All four processes can affect atmospheric carbon dioxide. The stem does not specify a scale, time span or whether to compare gross release with net accumulation.",
+    "lessonId": "biology-carbon-cycle",
+    "printedKey": "A",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "All four processes can affect atmospheric carbon dioxide. The stem does not specify a scale, time span or whether to compare gross release with net accumulation.",
+    "reference": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/"
+  },
+  {
     "id": "biology-2001-q30",
     "teachKey": "biology-2001-q30",
     "year": 2001,
@@ -696,6 +722,32 @@ QUESTION_BANK.biology.push(...[
     "printedKey": "C"
   },
   {
+    "id": "biology-2001-q33",
+    "teachKey": "biology-2001-q33",
+    "year": 2001,
+    "paperQuestion": 33,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "The greatest influence on a stable ecosystem in nature is exerted by",
+    "options": [
+      "man",
+      "pollution",
+      "animals",
+      "rainfall"
+    ],
+    "answer": 0,
+    "explanation": "The greatest influence depends on the ecosystem, the disturbance and how stability is measured. No listed factor ranks first in every case.",
+    "lessonId": "biology-ecological-factors-and-distribution",
+    "printedKey": "A",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "The greatest influence depends on the ecosystem, the disturbance and how stability is measured. No listed factor ranks first in every case.",
+    "reference": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"
+  },
+  {
     "id": "biology-2001-q34",
     "teachKey": "biology-2001-q34",
     "year": 2001,
@@ -746,6 +798,32 @@ QUESTION_BANK.biology.push(...[
     "explanation": "A hygrometer measures humidity, usually expressed as relative humidity.",
     "lessonId": "biology-ecological-factors-and-distribution",
     "printedKey": "A"
+  },
+  {
+    "id": "biology-2001-q37",
+    "teachKey": "biology-2001-q37",
+    "year": 2001,
+    "paperQuestion": 37,
+    "source": "UTME Biology 2001",
+    "sourceFile": "BIOLOGY QUESTIONS 2001.pdf",
+    "sourcePages": [
+      1
+    ],
+    "question": "The distribution of plants in a rain forest is governed mainly by",
+    "options": [
+      "vegetation",
+      "soil types",
+      "amount of sunlight",
+      "rainfall pattern"
+    ],
+    "answer": 3,
+    "explanation": "The main factor depends on the distribution being compared. Light changes with canopy height, and rainfall and soils can shape patterns across sites. The question specifies no scale or comparison.",
+    "lessonId": "biology-nigerian-rainforest-and-guinea-savanna",
+    "printedKey": "D",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "The main factor depends on the distribution being compared. Light changes with canopy height, and rainfall and soils can shape patterns across sites. The question specifies no scale or comparison.",
+    "reference": "https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes"
   },
   {
     "id": "biology-2001-q38",

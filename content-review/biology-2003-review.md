@@ -103,3 +103,22 @@ Q39 accepts both B and C. The publisher B remains accepted for Morgan's Drosophi
 | Q48 | `biology-arthropods-and-insects` | Mandibulate insect mouthparts |
 | Q49 | `biology-colouration-and-defence` | Cryptic colouration matching the background |
 | Q50 | `biology-organic-evolution-lamarck-and-darwin` | Inheritance of acquired characters and the germ line |
+
+## Closure review
+
+Q5 accepts A, C and D because those pairs contain documented examples of functional hermaphroditism. The published comparative review records amphibian hermaphroditism as uncertain. Reports of intersex anatomy or sex reversal alone do not establish functional reproduction in both roles. [Comparative vertebrate review](https://doi.org/10.1098/rstb.2020.0426) · [OpenStax nematodes](https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades) · [Britannica barnacles](https://www.britannica.com/animal/barnacle)
+
+Q30 keeps B because pH is the most direct inference from the question's chemical clue. The teaching explains that measurements would be needed to establish a limiting factor at a particular site. [EPA acidity and plant effects](https://www.epa.gov/acidrain/effects-acid-rain)
+
+Q35 receives neutral credit. The question does not specify a soil problem or a criterion for ranking microbial activity, earthworm activity and human management. [USDA soil health](https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soils/soil-health)
+
+Q40 keeps A under the question's wording “associated with.” The teaching distinguishes an indirect hormonal association in typical male development from direct Y-linked inheritance of facial hair. [MedlinePlus SRY](https://medlineplus.gov/genetics/gene/sry/)
+
+| Slot | Stable lesson | Subtopic |
+| --- | --- | --- |
+| Q5 | `biology-molluscs-and-invertebrate-comparison` | Functional hermaphroditism across invertebrate groups |
+| Q30 | `biology-ecological-factors-and-distribution` | Chemical pollutants, soil pH and limiting factors |
+| Q35 | `biology-soil-fertility-and-renewal` | Microbial cycling, earthworms and soil management |
+| Q40 | `biology-sex-determination-and-x-linked-inheritance` | SRY, hormones and secondary sex characteristics |
+
+All 50 printed positions are represented.

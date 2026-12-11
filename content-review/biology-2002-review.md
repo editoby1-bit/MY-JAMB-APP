@@ -88,3 +88,23 @@ The [Q15 parallel copy](https://myschool.ng/classroom/biology/6839?exam_type=jam
 | Q48 | `biology-probability-in-genetic-crosses` | Independent probabilities across births |
 | Q49 | `biology-blood-group-and-sickle-cell-inheritance` | Rh incompatibility in pregnancy |
 | Q50 | `biology-mendel-and-monohybrid-crosses` | Recessive phenotype fraction in a two-heterozygote cross |
+
+## Closure review
+
+Q7 and Q8 share a new SVG redrawn in the upload's left-to-right I–IV order. A [clearer matching witness](https://myschool.ng/storage/classroom/5817665076_12666408_1008652832532717_1501152403_n.jpg) confirms the pictured mammal, amphibian, bird and fish. Q7 offers no defensible linear evolutionary order for these four groups. Q8 conflates egg retention with fertilisation, and the pictured animals do not establish the relevant reproductive mode. Both receive neutral credit. [Q7 parallel](https://myschool.ng/classroom/biology/41433) · [Q8 parallel](https://myschool.ng/classroom/biology/41432)
+
+Q19 also receives neutral credit. The [soil amendment review](https://doi.org/10.1023/A:1009738307837) describes dispersion and flocculation under different conditions. The unqualified item cannot choose a general capillary or drainage outcome.
+
+Q25 accepts D and A. The traditional wording in D refers to embryonic pharyngeal structures. Shared vertebrate eye development independently provides evidence of common ancestry. [OpenStax chordates](https://openstax.org/books/biology-2e/pages/29-1-chordates) · [Evolution of the vertebrate eye](https://doi.org/10.1038/nrn2283)
+
+Q34 receives neutral credit. Osmoregulatory failure is plausible after an abrupt freshwater transfer, but the printed B specifies rupture of the fish's body cells, which the stem does not establish. [Parallel stem](https://myschool.ng/classroom/biology/7197) · [OpenStax osmoregulation](https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance)
+
+| Slot | Stable lesson | Subtopic |
+| --- | --- | --- |
+| Q7 | `biology-evolutionary-trends-in-plants-and-vertebrates` | Branching relationships and vertebrate fossil sequence |
+| Q8 | `biology-bony-and-cartilaginous-fish` | Fertilisation and ovoviviparous development |
+| Q19 | `biology-soil-fertility-and-renewal` | Lime effects on clay structure and soil water |
+| Q25 | `biology-fossils-anatomy-and-embryology` | Embryonic homologies and common ancestry |
+| Q34 | `biology-osmoregulation-skin-and-lungs` | Osmotic stress and ion regulation in marine fish |
+
+All 50 printed positions are represented.

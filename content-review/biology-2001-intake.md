@@ -101,3 +101,15 @@ The [unmatched niche item in the parallel listing](https://myschool.ng/classroom
 | Q48 | `biology-terrestrial-habitats` | Cellular tolerance of water loss in xerophytes |
 | Q49 | `biology-colouration-and-defence` | Background matching by cryptic colouration |
 | Q50 | `biology-population-competition-and-niches` | Limiting resources for heterotrophs |
+
+## Closure review
+
+Q29, Q33 and Q37 now retain the supplied stems and choices with no-answer scoring. The carbon-cycle item supplies no time, scale or gross-versus-net comparison. The ecosystem-stability item supplies no ecosystem or measure of stability. The rainforest item provides no spatial scale for ranking light, rainfall or soil. Q37 normalises the obvious printed “in governed” to “is governed.” The [IPCC carbon-cycle assessment](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/) and the OpenStax sections on [ecosystem stability](https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems) and [forest stratification](https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes) support the distinctions in the teaching.
+
+The supplied question scan jumps directly from Q34 to Q36 and the answer key prints “35.” without a letter. The parallel niche item has no printed number and appears before that listing's freshwater-pond item. The source omission is documented. The original Q35 remains unrecovered and the released numbering preserves the gap.
+
+| Slot | Stable lesson | Subtopic |
+| --- | --- | --- |
+| Q29 | `biology-carbon-cycle` | Gross carbon release and net atmospheric accumulation |
+| Q33 | `biology-ecological-factors-and-distribution` | Disturbance, resistance and resilience |
+| Q37 | `biology-nigerian-rainforest-and-guinea-savanna` | Regional climate and within-forest layering |

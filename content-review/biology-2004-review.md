@@ -108,3 +108,20 @@ Q35 is included as no fully correct option. The source names four structures and
 | Q48 | `biology-ecological-interactions-and-symbiosis` | Mutualism and digestion in termite guts |
 | Q49 | `biology-nigerian-drylands-and-highlands` | Sahel-facing northern Nigeria and desert encroachment |
 | Q50 | `biology-soil-conservation-and-farming-practices` | Nutrient removal under continuous cropping |
+
+## Final closure review
+
+Q5 keeps the printed options and receives neutral credit. Development times and relative yolk quantities cannot be ranked across whole groups by these options. The intended longer-incubation claim is contradicted by about 21 days in chickens and about 65 days in American alligators. Egg-laying reptiles can also have shelled, internally fertilised eggs. [University of Illinois Extension](https://extension.illinois.edu/eggs/chick-incubation) · [Smithsonian American alligator](https://nationalzoo.si.edu/animals/american-alligator)
+
+Q12 and Q13 use a new shared SVG. A matching clearer flower figure shows II crossing the petal to the upper-left anther and III reaching the stigma over the ovary. This verifies Q12 A and Q13 C in the upload's option order. [Q12 parallel](https://myschool.ng/classroom/biology/41449) · [Q13 parallel](https://myschool.ng/classroom/biology/41448)
+
+Q33 receives neutral credit based on the identification the actual figure can support. IV ends at an isolated stack of membranes resembling Golgi profiles. The source and parallel drawing show no unmistakable labelled ER network or nuclear-envelope connection. The circulating B is retained for provenance and the app reuses the source-based cell redraw from Q32. [Parallel drawing and key](https://myschool.ng/classroom/biology/7460) · [OpenStax endomembrane system](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins)
+
+| Slot | Stable lesson | Subtopic |
+| --- | --- | --- |
+| Q5 | `biology-birds` | Yolk, incubation and variation among egg-laying vertebrates |
+| Q12 | `biology-flower-structure-and-pollination` | Identification of an anther |
+| Q13 | `biology-flower-structure-and-pollination` | Pollen transfer from anther to stigma |
+| Q33 | `biology-plant-and-animal-cells` | Endoplasmic reticulum versus Golgi membrane profiles |
+
+All 50 printed positions are represented.

@@ -2,6 +2,8 @@
 
 Four parallel workstreams verified 2002, 2003, 2004 and 2005. A fifth independently reviewed the existing 2001 import and its holds. The coordinator compared their findings with the scans, researched disputed and illegible items, reconciled the keys and linked the accepted records. The 2010 paper remains unchanged.
 
+## Initial review snapshot
+
 | Year | Expected slots | Accepted | Redrawn figures | Corrected keys | Multiple answers | No correct option | Exam Traps | Held slots |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [2001](biology-2001-intake.md) | 50 | 46 | 4 | 0 | 3 | 1 | 1 | Q29, Q33, Q35, Q37 |
@@ -27,7 +29,7 @@ These reviewed groups count two distinct dated occurrences each. Every occurrenc
 
 Cryptic colouration, carnivorous plant nutrition, germinal disc identification and desert-climate interpretation recur as related concepts with different tasks. They are documented in the affected year reviews. The comparison preview reads the reviewed groups, and the Biology integration candidate uses the same groups in student practice.
 
-## Remaining source and editorial checks
+## Initially held source and editorial checks
 
 The linked year reviews record the publisher's answer, evidence and recommendation. PDF pages below refer to the uploads. The source figures are identified by question pair for recovery.
 
@@ -51,9 +53,9 @@ The linked year reviews record the publisher's answer, evidence and recommendati
 | 2004 Q13, p. 3 | The process of pollination involves the transfer of pollens from. A III to IV, B IV to I, C II to III, D I to II. See the source flower figure shared with Q12. |
 | 2004 Q33, p. 4 | The endoplasmic reticulum is represented by the part labelled. A III, B IV, C I, D II. See the source cell figure shared with Q32. |
 
-Continue with the next supplied question scans from 2006 onward. The publisher key alone cannot establish a dated paper. Keep the 2012–2014 printed Q1 omission protocol for the applicable incoming papers.
+The publisher key alone cannot establish a dated paper. The 2012–2014 printed Q1 omission protocol applies to the corresponding future papers.
 
-## Verification and release handoff
+## Initial verification and release handoff
 
 - Static validation checked 417 content file sizes and SHA-256 hashes on the content branch, stable source and Teach Me IDs, printed order, answer indexes, lesson joins, held slots, asset references, group membership and unchanged non-Biology packages. Repository Biology, Chemistry and CRS preview checks and the topic-practice scoring check passed.
 - At a 390 × 844 viewport, Chromium opened all five years from the ordinary year selector and checked all 233 displayed stems, option sets and original question numbers. Figure assets decoded, prepared Teach Me opened, and every paper scored 100% using alternate options and neutral credit where applicable. The comparison preview showed 2001 and 2010 on the reviewed fermentation variant and placed the ear figure above its prompt.
@@ -61,3 +63,24 @@ Continue with the next supplied question scans from 2006 onward. The publisher k
 - The content branch and draft PR #3 differ in the generated manifest and shared comparison page. Reconcile those files on a jointly agreed release base, retaining the current syllabus navigation and Biology practice mappings, then regenerate the Biology package and rerun the same checks. Readiness for live Key Points and the live repeat hub depends on that integration. In an existing resumed offline session, the app can restore the paper without reloading Teach Me. The question badge can also show a printed question number alongside a smaller available-item total in an incomplete paper. Both are app behavior to verify with General Development before deployment.
 
 Mobile Chromium on PR #3's isolated overlay also confirmed the student-app hubs display five Biology repeat groups, the 2001–2005 batch's ten wrong-key entries and ten Exam Traps, and both Tricky Questions categories. The Tricky Questions totals include the already-verified 2010 cases.
+
+## Closure review and combined release candidate
+
+All 16 visible questions from the initial hold list now have source-based rulings. The year reviews explain the verified alternatives, defects and recovered diagrams. The data and teaching preserve the original printed slots and publisher provenance.
+
+| Year | Accepted | Redrawn figures | Corrected keys | Multiple answers | No correct option | Source gaps |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 2001 | 49 | 4 | 0 | 3 | 4 | Q35 |
+| 2002 | 50 | 5 | 2 | 2 | 7 | None |
+| 2003 | 50 | 5 | 1 | 5 | 2 | None |
+| 2004 | 50 | 6 | 3 | 3 | 3 | None |
+| 2005 | 50 | 7 | 4 | 0 | 3 | None |
+| Total | 249 of 250 | 27 | 10 | 13 | 19 | One |
+
+The combined release candidate incorporates the technical work of PR #3 and preserves the later syllabus navigation. The rebuilt Biology manifest now includes 298 dated questions across 2001–2005 and 2010, 108 lessons and the five reviewed repeat groups. One adapter supplies both the live and preview lesson links. Restored offline papers now load their cached subject teaching on demand. Incomplete-paper badges show the original printed number and the separate position among the available questions. Live Biology lesson practice places figures marked “above” before the question.
+
+**Remaining blocker:** The uploaded Biology 2001 scan jumps from Q34 to Q36, and the answer compilation shows “35.” with no letter. The unnumbered niche question in the parallel listing cannot establish Q35's original identity. The gap is preserved and Biology 2006 intake remains paused. A numbered matching source is needed to recover that question.
+
+The combined candidate passed the 421-file manifest integrity check, Biology, Chemistry and CRS preview regressions, topic-practice scoring, content loading and offline status suites. Mobile Chromium verified all 108 Biology lessons and their comparison parity, the restored 2010 session's Teach Me and answer state, the 2001 incomplete-paper badge, above-question placement in lesson practice, and the repeat, Tricky Questions, wrong-key and Exam Traps hubs. The paper tests opened the revised dated sets from the offline year selector and scored them through the student app.
+
+This is a combined draft review candidate. Production publication remains pending.

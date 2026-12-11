@@ -260,6 +260,7 @@
         "past-questions/img/biology-2002-food-web.svg",
         "past-questions/img/biology-2002-photosynthesis.svg",
         "past-questions/img/biology-2002-root.svg",
+        "past-questions/img/biology-2002-vertebrates.svg",
         "past-questions/img/biology-2003-frog.svg",
         "past-questions/img/biology-2003-lung.svg",
         "past-questions/img/biology-2003-neurone.svg",
@@ -267,6 +268,7 @@
         "past-questions/img/biology-2003-transpiration.svg",
         "past-questions/img/biology-2004-cell.svg",
         "past-questions/img/biology-2004-ecological-zones.svg",
+        "past-questions/img/biology-2004-flower.svg",
         "past-questions/img/biology-2004-osmosis.svg",
         "past-questions/img/biology-2004-skin.svg",
         "past-questions/img/biology-2004-vertebrae.svg",
@@ -283,23 +285,23 @@
         "past-questions/img/biology-2010-vertebrates.svg"
       ],
       "years": {
-        "2001": 46,
-        "2002": 45,
-        "2003": 46,
-        "2004": 46,
+        "2001": 49,
+        "2002": 50,
+        "2003": 50,
+        "2004": 50,
         "2005": 50,
         "2010": 49
       },
-      "count": 327,
+      "count": 343,
       "repeats": 5,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 12,
-        "none": 10
+        "multi": 14,
+        "none": 20
       },
-      "gameCount": 305,
-      "memoryCount": 111
+      "gameCount": 309,
+      "memoryCount": 113
     },
     "government": {
       "scripts": [
@@ -2298,8 +2300,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "7b66809c7f2fdd00e3dd034e2eb573d8fd038b361cade1c3912f218338596910",
-      "bytes": 92531
+      "sha256": "8d41a259faf6cc54369494462c698607d219b03e46e254760d1ed5ed5085b7b7",
+      "bytes": 101339
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2362,8 +2364,8 @@
       "bytes": 629
     },
     "past-questions/biology-2001.js": {
-      "sha256": "811344344dfe09634720b6e1ca62143fc5098462aae2cfd2e4d2dfd8f3157c94",
-      "bytes": 32795
+      "sha256": "2ebb92cf5242c4acec48943b03d8235b3562c494b7fdb97fa9e17411cf3ea0d5",
+      "bytes": 35953
     },
     "past-questions/img/biology-2001-egg.svg": {
       "sha256": "c5b95813cb1620a1086029d5c5dadf984db4582de9c8bd0eec6d7fd46c41ff35",
@@ -2382,8 +2384,8 @@
       "bytes": 5201
     },
     "past-questions/biology-2002.js": {
-      "sha256": "a7b4ca1078a4343fd08da716dec5907035f811ad4d8c40f2468e0402202fa149",
-      "bytes": 35137
+      "sha256": "8b1bff7914e4e8c789ef4fac59d0df1fdd778f43b4cc1ae2837ab82134c91e82",
+      "bytes": 42081
     },
     "past-questions/img/biology-2002-endocrine.svg": {
       "sha256": "3be48995ffaeca3a136431b2dcf39d06454269933e8d66bcaca8bfd265297886",
@@ -2402,8 +2404,8 @@
       "bytes": 1120
     },
     "past-questions/biology-2003.js": {
-      "sha256": "5a58f38c240ca428e3fcc6e7dfddd1fcc03bc2cf66cbdf5771dfc02428363ef8",
-      "bytes": 35161
+      "sha256": "ecc1add95300ec16b49e5bc29d38336b523a5ffa0dcb0aa7727005ce71fd5fb8",
+      "bytes": 39259
     },
     "past-questions/img/biology-2003-frog.svg": {
       "sha256": "ae3e5ba454c9ebb6f3b4c16ebe4e16bdb0b18c52a2f96d9f753a375a571602d2",
@@ -2426,8 +2428,8 @@
       "bytes": 1913
     },
     "past-questions/biology-2004.js": {
-      "sha256": "55991d8a9134e7b9d0b7321129d6b0a0e97832f07b11796512dd0027e8b1a85b",
-      "bytes": 36265
+      "sha256": "f6ab3387a01724e5ccfcd91a178e117518fafa0b69edfa0e74202f07e1a0d3b2",
+      "bytes": 40549
     },
     "past-questions/img/biology-2004-cell.svg": {
       "sha256": "d1deefb2ed770f108420b8ebafb03b1b0cf23fd90e10b52c0b20e5cc7961b852",
@@ -2486,9 +2488,17 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "ba5c6c938a08d06c34f1b4e4932b22374bc7be7e45767797ee957b9ad2716463",
-      "bytes": 18776
+      "sha256": "a031500c61f48a0f543b9a33a8f13c8d057293ec20800a1746a0858d1723f4a3",
+      "bytes": 19840
+    },
+    "past-questions/img/biology-2002-vertebrates.svg": {
+      "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
+      "bytes": 1717
+    },
+    "past-questions/img/biology-2004-flower.svg": {
+      "sha256": "df92cd87f79a6985f9993acc1ae85c0d860764601ce405c5e76bff1ad11130c1",
+      "bytes": 3602
     }
   },
-  "version": "47d2b44f0b613b0c"
+  "version": "a301cd32341c298c"
 }

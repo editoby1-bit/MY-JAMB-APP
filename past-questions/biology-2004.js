@@ -103,6 +103,32 @@ QUESTION_BANK.biology.push(...[
     "diagram": "<img src=\"past-questions/img/biology-2004-osmosis.svg\" alt=\"Hollowed yam tuber in a beaker. Water is in the hollow and salt solution surrounds it.\" loading=\"lazy\">"
   },
   {
+    "id": "biology-2004-q5",
+    "teachKey": "biology-2004-q5",
+    "year": 2004,
+    "paperQuestion": 5,
+    "source": "UTME Biology 2004",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The eggs of birds contain relatively larger quantities of yolk than those of amphibians and reptiles because",
+    "options": [
+      "embryonic development is longer in birds",
+      "birds lay shelled eggs",
+      "birds are generally bigger in size",
+      "those of birds are fertilized internally"
+    ],
+    "answer": 0,
+    "explanation": "None of the options explains the general comparison. Both birds and egg-laying reptiles use yolk to feed their embryos, and their incubation times vary by species.",
+    "lessonId": "biology-birds",
+    "printedKey": "A",
+    "reference": "https://nationalzoo.si.edu/animals/american-alligator",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "The key expects A, but incubation is not consistently longer in birds. An American alligator incubates for about 65 days and a chicken for about 21 days. Shells and internal fertilisation occur in reptiles too. Adult size does not establish yolk proportion."
+  },
+  {
     "id": "biology-2004-q6",
     "teachKey": "biology-2004-q6",
     "year": 2004,
@@ -236,6 +262,54 @@ QUESTION_BANK.biology.push(...[
     "explanation": "Sodium entry depolarises the neurone and potassium exit helps repolarise it.",
     "lessonId": "biology-nerve-impulses-and-reflexes",
     "printedKey": "D"
+  },
+  {
+    "id": "biology-2004-q12",
+    "teachKey": "biology-2004-q12",
+    "year": 2004,
+    "paperQuestion": 12,
+    "source": "UTME Biology 2004",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Use the diagram above.\nThe part labelled II is the",
+    "options": [
+      "anther",
+      "style",
+      "filament",
+      "stigma"
+    ],
+    "answer": 0,
+    "explanation": "Leader II points to the anther at the tip of a slender filament.",
+    "lessonId": "biology-flower-structure-and-pollination",
+    "printedKey": "A",
+    "reference": "https://myschool.ng/classroom/biology/41449?exam_type=jamb&exam_year=2004",
+    "diagram": "<img src=\"past-questions/img/biology-2004-flower.svg\" alt=\"A flower in section with four leader lines numbered I to IV.\" loading=\"lazy\">"
+  },
+  {
+    "id": "biology-2004-q13",
+    "teachKey": "biology-2004-q13",
+    "year": 2004,
+    "paperQuestion": 13,
+    "source": "UTME Biology 2004",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Use the diagram above.\nThe process of pollination involves the transfer of pollens from",
+    "options": [
+      "III to IV",
+      "IV to I",
+      "II to III",
+      "I to II"
+    ],
+    "answer": 2,
+    "explanation": "Pollination transfers pollen from the anther at II to the stigma at III.",
+    "lessonId": "biology-flower-structure-and-pollination",
+    "printedKey": "C",
+    "reference": "https://myschool.ng/classroom/biology/41448?exam_type=jamb&exam_year=2004",
+    "diagram": "<img src=\"past-questions/img/biology-2004-flower.svg\" alt=\"A flower in section with four leader lines numbered I to IV.\" loading=\"lazy\">"
   },
   {
     "id": "biology-2004-q14",
@@ -667,6 +741,33 @@ QUESTION_BANK.biology.push(...[
     "lessonId": "biology-plant-and-animal-cells",
     "printedKey": "A",
     "diagram": "<img src=\"past-questions/img/biology-2004-cell.svg\" alt=\"Cell diagram with leader lines I, II, III and IV. Line II points to the oval structure on the right.\" loading=\"lazy\">"
+  },
+  {
+    "id": "biology-2004-q33",
+    "teachKey": "biology-2004-q33",
+    "year": 2004,
+    "paperQuestion": 33,
+    "source": "UTME Biology 2004",
+    "sourceFile": "BIOLOGY QUESTIONS FOR 2003 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Use the diagram above.\nThe endoplasmic reticulum is represented by the part labelled",
+    "options": [
+      "III",
+      "IV",
+      "I",
+      "II"
+    ],
+    "answer": 1,
+    "lessonId": "biology-plant-and-animal-cells",
+    "explanation": "The supplied drawing does not establish a labelled endoplasmic reticulum. IV points to an isolated stack that resembles the Golgi apparatus.",
+    "printedKey": "B",
+    "keyAnswer": "B",
+    "keyVerdict": "noanswer",
+    "answerNote": "The publisher key gives B (IV). The figure shows curved, stacked profiles at IV without a clear network or a connection to the nuclear envelope. The other leaders do not identify an endoplasmic reticulum either. The limited drawing does not support treating any choice as a verified identification.",
+    "reference": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins",
+    "diagram": "<img src=\"past-questions/img/biology-2004-cell.svg\" alt=\"Cell diagram with four Roman numeral leaders.\" loading=\"lazy\">"
   },
   {
     "id": "biology-2004-q34",
