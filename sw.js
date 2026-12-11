@@ -1,6 +1,6 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v9-biology-key-points';
+const CACHE = 'jamb-app-v10-biology-papers';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 

@@ -11,15 +11,16 @@ const context = vm.createContext({ window: {}, QUESTION_BANK: { biology: [] } })
 for (const file of manifest.scripts) {
   vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), context, { filename: file });
 }
-const paper = context.QUESTION_BANK.biology;
+const bank = context.QUESTION_BANK.biology;
+const paper = bank.filter(question => question.year === 2010);
 const topics = context.window.TEACH_TOPICS.biology;
 const preview = context.window.BIOLOGY_REVIEW_LESSONS;
 assert.equal(paper.length, 49);
 assert.equal(manifest.lessons, 108);
-assert.equal(Object.keys(topics.of).length, paper.length);
+assert.equal(Object.keys(topics.of).length, bank.length);
 assert.equal(Object.keys(topics.lessons).join(','), preview.map(lesson => lesson.id).join(','));
-for (const [index, question] of paper.entries()) {
-  assert.equal(question.paperQuestion, index + 2);
+assert.deepEqual(Array.from(paper, question => question.paperQuestion), Array.from({ length: 49 }, (_, index) => index + 2));
+for (const question of bank) {
   assert.equal(question.teachKey, question.id);
   assert(topics.lessons[topics.of[question.teachKey]], question.id);
   assert(context.window.TEACH_ME.biology[question.teachKey], question.id);
@@ -93,19 +94,38 @@ async function run() {
       await page.locator('#physicsNext').click();
     }
     await page.locator('#physicsClose').click();
+    const findTopicQuestion = async question => {
+      const lessonId = topics.of[question.id];
+      const expected = bank.filter(item => topics.of[item.id] === lessonId);
+      const prompt = page.locator('.kp-inline-question');
+      for (let i = 0; i < expected.length; i++) {
+        if ((await prompt.innerText()).trim() === question.question) return;
+        if (i < expected.length - 1) await page.locator('[data-kp-next]').click();
+      }
+      assert.fail(`Mapped question missing from lesson practice: ${question.id}`);
+    };
     await page.locator('details[open] .kp-practice-btn').click();
-    assert.match(await page.locator('.kp-inline-meta').innerText(), /Question 1 of 2/);
-    await page.locator('.kp-inline-answer[data-answer="2"]').click();
-    await page.locator('[data-kp-next]').click();
+    await findTopicQuestion(paper[1]);
     await page.locator('.kp-inline-answer[data-answer="3"]').click();
     assert.match(await page.locator('.kp-inline-feedback').innerText(), /B or D/);
     await page.locator('[data-kp-next]').click();
     await selectLesson(45);
     await page.locator('details[open] .kp-practice-btn').click();
+    await findTopicQuestion(paper.find(question => question.paperQuestion === 23));
     await page.locator('.kp-inline-answer').first().click();
     assert.match(await page.locator('.kp-inline-feedback').innerText(), /Attempt credited/);
     assert.equal(await page.locator('.kp-inline-answer.correct, .kp-inline-answer.wrong').count(), 0);
     console.log('PASS five reveals, dated topic practice, alternate answer and neutral credit');
+
+    const earLessonIndex = preview.findIndex(lesson => lesson.id === 'biology-ear-skin-nose-and-tongue');
+    await selectLesson(earLessonIndex);
+    await page.locator('details[open] .kp-practice-btn').click();
+    await findTopicQuestion(bank.find(question => question.id === 'biology-2001-q22'));
+    const ear = page.locator('.kp-inline-diagram img');
+    await ear.evaluate(image => image.decode());
+    assert(await ear.evaluate(image => Boolean(image.parentElement.nextElementSibling?.classList.contains('kp-inline-question'))));
+    await page.locator('[data-kp-back]').click();
+    console.log('PASS Biology diagrams marked above appear before the live lesson practice prompt');
 
     await page.waitForFunction(() => JambContent.isSaved('biology'));
     await student.setOffline(true);
@@ -140,6 +160,9 @@ async function run() {
         await diagram.evaluate(image => image.decode());
       }
       if (index === 0) {
+        await page.reload();
+        await page.locator('#optionsList .option-btn.selected').waitFor();
+        await page.waitForFunction(() => window.JambContent?.manifest && !JambContent.isLoaded('biology'));
         await page.locator('#aiExplainBtn').click();
         await page.locator('#aiResponse .ai-text').waitFor();
         assert.match(await page.locator('#aiResponse .ai-text').innerText(), /cellulose/i);
@@ -153,7 +176,21 @@ async function run() {
     await page.locator('#resultScore').waitFor();
     assert.equal(await page.locator('#resultScore').textContent(), '100%');
     assert.deepEqual(errors, []);
-    console.log('PASS offline reload, topic diagram, prepared Teach Me, and all 49 Biology 2010 questions with 100% score');
+    console.log('PASS fresh offline start, resumed Teach Me, topic diagram, and all 49 Biology 2010 questions');
+
+    await page.goto(base);
+    await page.waitForFunction(() => window.JambContent?.manifest);
+    await page.locator('.config-btn[data-group="session"][data-value="single"]').click();
+    await page.locator('.config-btn[data-group="mode"][data-value="practice"]').click();
+    await page.locator('#subjectSelect').selectOption('biology');
+    await page.locator('#yearSelect').selectOption('2001');
+    await page.locator('#questionCountSelect').selectOption('all');
+    await page.locator('#startBtn').click();
+    const lastPill = page.locator('#questionPills .pill').last();
+    await lastPill.click();
+    const count = manifest.years['2001'];
+    assert.equal(await page.locator('#questionNumberBadge').textContent(), `Question 50 · ${count}/${count} available`);
+    console.log('PASS incomplete-paper question badge distinguishes the printed number from available items');
   } finally {
     await browser.close();
   }

@@ -1006,11 +1006,15 @@
     }
 
     const printedNo = originalPaperNumber(state.currentIndex);
-    const isFullPaper = state.paperYear && state.paperLength === state.currentQuestions.length;
+    const selectionSize = state.currentQuestions.length;
+    const isFullSelection = state.paperYear && state.paperLength === selectionSize;
+    const expectedLast = state.paperLength + state.paperStart - 1;
+    const lastPrinted = isFullSelection ? originalPaperNumber(selectionSize - 1) : null;
+    const hasNumberingGaps = isFullSelection && lastPrinted != null && lastPrinted !== expectedLast;
     el.questionNumberBadge.textContent = printedNo != null
-      ? (isFullPaper
-        ? `Question ${printedNo} of ${state.paperLength + state.paperStart - 1}`
-        : `Question ${printedNo} · ${state.currentIndex + 1}/${state.currentQuestions.length} selected`)
+      ? (isFullSelection && !hasNumberingGaps
+        ? `Question ${printedNo} of ${expectedLast}`
+        : `Question ${printedNo} · ${state.currentIndex + 1}/${selectionSize} ${hasNumberingGaps ? 'available' : 'selected'}`)
       : `Question ${state.currentIndex + 1} of ${state.currentQuestions.length}`;
     // In lesson practice, use the app's established repeat index, which
     // checks the complete loaded subject bank and handles reordered options.
@@ -2716,16 +2720,19 @@ function accountingFinancialQuestionHtml(value) {
     if (/^(19|20)\\d{2}$/.test(String(q.year))) years.add(Number(q.year));
     const yearText = [...years].sort((a,b) => a-b).join(' · ');
     const title = window.TEACH_TOPICS?.[p.subject]?.lessons?.[p.topic]?.title || 'Topic';
+    const questionHtml = '<div class="kp-inline-question">' + (['accounting','economics'].includes(p.subject) ? accountingFinancialQuestionHtml(q.question) : keyPointQuestionHtml(q.question)) + '</div>';
+    const diagramHtml = (q.diagram ? '<div class="kp-inline-diagram" role="group" aria-label="Diagram for this past question">' +
+        (/percentage for children is equivalent to/i.test(q.question) && p.subject === 'economics'
+          ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Pie chart showing children 40 percent, women 35 percent, men 25 percent"><circle cx="160" cy="160" r="145" fill="#fff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L160 15 A145 145 0 0 1 245.23 277.31 Z" fill="#d9ebff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L245.23 277.31 A145 145 0 0 1 15 160 Z" fill="#f9e8d5" stroke="#24344a" stroke-width="2"/><path d="M160 160 L15 160 A145 145 0 0 1 160 15 Z" fill="#e0f2e6" stroke="#24344a" stroke-width="2"/><g font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#14263c"><text x="205" y="84">Children</text><text x="205" y="106">40%</text><text x="97" y="217">Women</text><text x="97" y="239">35%</text><text x="246" y="188">Men</text><text x="246" y="210">25%</text></g></svg>'
+          : (p.subject === 'economics' ? economicsVectorDiagram(q.diagram) : q.diagram)) + '</div>' : '');
+    const questionWithDiagram = p.subject === 'biology' && /\b(?:diagram|table) above\b/i.test(q.question)
+      ? diagramHtml + questionHtml : questionHtml + diagramHtml;
     p.panel.innerHTML =
       '<h3>' + (p.mode === 'quick' ? '✨ Test Your Knowledge' : '📝 ' + escHtml(fmt(p.subject)) + ' · Topic Past Questions') + '</h3>' +
       '<p class="kp-inline-meta">' + escHtml(title) + ' · Question ' + (p.index + 1) + ' of ' +
       p.questions.length + ' · ' + Object.keys(p.answers).length + ' answered · ' + score + ' correct</p>' +
       (yearText ? '<span class="kp-inline-year">JAMB ' + escHtml(yearText) + '</span>' : '') +
-      '<div class="kp-inline-question">' + (['accounting','economics'].includes(p.subject) ? accountingFinancialQuestionHtml(q.question) : keyPointQuestionHtml(q.question)) + '</div>' +
-      (q.diagram ? '<div class="kp-inline-diagram" role="group" aria-label="Diagram for this past question">' +
-        (/percentage for children is equivalent to/i.test(q.question) && p.subject === 'economics'
-          ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Pie chart showing children 40 percent, women 35 percent, men 25 percent"><circle cx="160" cy="160" r="145" fill="#fff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L160 15 A145 145 0 0 1 245.23 277.31 Z" fill="#d9ebff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L245.23 277.31 A145 145 0 0 1 15 160 Z" fill="#f9e8d5" stroke="#24344a" stroke-width="2"/><path d="M160 160 L15 160 A145 145 0 0 1 160 15 Z" fill="#e0f2e6" stroke="#24344a" stroke-width="2"/><g font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#14263c"><text x="205" y="84">Children</text><text x="205" y="106">40%</text><text x="97" y="217">Women</text><text x="97" y="239">35%</text><text x="246" y="188">Men</text><text x="246" y="210">25%</text></g></svg>'
-          : (p.subject === 'economics' ? economicsVectorDiagram(q.diagram) : q.diagram)) + '</div>' : '') +
+      questionWithDiagram +
       q.options.map((option, i) => '<button type="button" class="kp-inline-answer' +
         (answered && !noAnswer && accepted.includes(i) ? ' correct' : answered && !noAnswer && selected === i ? ' wrong' : '') +
         '" data-answer="' + i + '"' + (answered ? ' disabled' : '') + '>' +
@@ -4502,7 +4509,14 @@ function accountingFinancialQuestionHtml(value) {
 
     // Layer 0: written in advance and shipped with the app (teach/<subject>.js)
     // — instant, offline, free.
-    const written = window.TEACH_ME?.[subject]?.[teachMeKey(q)];
+    const teachKey = teachMeKey(q);
+    // A restored paper can render from its saved question snapshots before
+    // the subject package has executed in the new page.
+    if (!window.TEACH_ME?.[subject]?.[teachKey] && !JambContent.isLoaded(subject)) {
+      await JambContent.ensure([subject]).catch(() => {});
+      if (document.getElementById('aiPanel')?.classList.contains('hidden')) return;
+    }
+    const written = window.TEACH_ME?.[subject]?.[teachKey];
     if (written) { show(written); return; }
 
     // Layer 1: this device already fetched it — show instantly, no credit,
