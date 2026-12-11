@@ -29,13 +29,12 @@ function populatePreviewBatchLinks() {
     nav.appendChild(link);
   }
 }
-function populateLessonOptions(batchFilter) {
+function populateLessonOptions() {
   sel.replaceChildren();
   const usesBatches = previewBatchSubjects.has(currentSubject);
   const usesLessonNumbers = ['mathematics', 'crs', 'english', 'literature', 'physics', 'chemistry', 'biology'].includes(currentSubject);
   let group = sel;
   lessons.forEach((lesson, index) => {
-    if (batchFilter && Math.floor(index / previewBatchSize) + 1 !== batchFilter) return;
     if (usesBatches && index % previewBatchSize === 0) {
       const batch = index / previewBatchSize + 1;
       const last = Math.min(index + previewBatchSize, lessons.length);
@@ -56,7 +55,6 @@ function selectRequestedLesson() {
   const requested = params.get('lesson');
   const requestedIndex = requested ? lessons.findIndex((lesson, index) => lesson.id === requested || String(index + 1) === requested) : -1;
   if (requestedIndex >= 0) {
-    if (currentSubject === 'biology') populateLessonOptions(Math.floor(requestedIndex / previewBatchSize) + 1);
     sel.value = String(requestedIndex);
     return;
   }
@@ -68,7 +66,6 @@ function selectRequestedLesson() {
       sel.selectedIndex = -1;
       return;
     }
-    if (currentSubject === 'biology') populateLessonOptions(Number(batch));
     sel.value = String((Number(batch) - 1) * previewBatchSize);
     return;
   }

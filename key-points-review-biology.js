@@ -6,7 +6,7 @@ window.BIOLOGY_REVIEW_LESSONS = [
     body: `1. HOW DO WE KNOW SOMETHING IS ALIVE?
 Leave a healthy bean on moist cotton. After a few days a root may emerge and the seedling begins to grow. A stone kept beside it does not produce a root or build new cells. Before germination, however, a viable dry seed may look just as inactive as the stone. Living things are organisms. They are made of cells and carry out life processes, although some processes can be very slow or hard to see.
 
-A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. Dormancy is a period when a viable seed does not germinate. A seed may also remain inactive simply because it lacks a condition such as water.
+A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. A dormant seed stays inactive even when ordinary conditions for germination are suitable. It may need a further cue to break dormancy. A viable seed that is inactive only because it lacks water may germinate as soon as it is watered.
 
 A useful memory aid is MRS GREN: movement, respiration, sensitivity, growth, reproduction, excretion and nutrition. Check several signs together. A moving object may be pushed by something else. A sterile individual can still be alive, even though reproduction is needed for the population to continue.
 
@@ -491,9 +491,9 @@ The sexual pathway is shown. The decisive clue is the joining of compatible hyph
 CHALLENGE EXAMPLES
 
 Example (ix)
-A mushroom cap is removed but the network of threads below the soil remains. Which activities could continue through the surviving network, and which spore-producing structure has been lost?
+A mushroom cap is removed but its stalk and the network of threads in the soil remain. Which activities could continue, and what would you expect if you placed the detached cap gill-side down on paper?
 Solution
-The surviving mycelium can keep absorbing nutrients and growing. The cap and its gills made up the raised spore-producing part that was removed.
+The surviving mycelium can keep absorbing nutrients and growing. A mature detached cap can still release spores from its gills. They fall onto the paper and form a spore print. The stalk alone lacks the gill surface that produces those spores.
 
 Example (x)
 Specimen A has downward rhizoids and raised round spore cases. Specimen B has a cap with gills and underground threads. Identify likely specimens and give one shared feature.
@@ -669,7 +669,7 @@ A fern spore grows into a small, green, often heart-shaped gametophyte called a 
 
 Follow the fern through both generations.
 
-In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes. A sporophyte produces spores.
+In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes, and a sporophyte produces spores. Follow the cycle from either point: a spore grows into a gametophyte, while the fusion of gametes starts a new sporophyte.
 
 Example (v)
 Where are gametes made in the fern life cycle?
@@ -1861,7 +1861,7 @@ A behavioural adaptation is an action or pattern of activity that helps an organ
 
 Compare the three main kinds of work in a termite colony.
 
-Workers gather food, feed other termites, care for the young and build or repair tunnels and nests. Soldiers defend the colony. Many soldiers have large jaws and depend on workers for food. Reproductives produce offspring. An established colony usually has a queen that lays eggs and a king that mates with her. Winged reproductives can leave to start new colonies and shed their wings after dispersing.
+Workers gather food, feed other termites, care for the young and build or repair tunnels and nests. Soldiers defend the colony. In many termites, the wingless soldiers have large heads and powerful jaws called mandibles. Workers often feed them. Reproductives produce offspring. An established colony usually has a queen that lays eggs and a king that mates with her. Winged reproductives can leave to start new colonies and shed their wings after dispersing.
 
 Example (i)
 Which caste repairs a broken section of a termite tunnel?
@@ -2009,7 +2009,7 @@ The reduced leaves provide less leaf surface for water loss. The thick cuticle s
 4. HOW LAND ANIMALS LIMIT WATER LOSS
 The outer layer of a mammal’s skin forms a barrier to water loss. Its surface has layers of cells rich in a tough protein called keratin. Fatty substances between the outer skin cells also limit the movement of water through that barrier. Some mammals have visibly scaly coverings. A pangolin has hard keratin scales that chiefly serve as armour. The scales cover much of the body, while an outer skin barrier limits water escaping through the skin. In reptiles such as lizards, dry scaly skin is a familiar comparison for a protective covering that helps reduce surface water loss.
 
-Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. Avoiding the hottest part of the day can reduce an animal’s need to cool by evaporation. Each adaptation acts on a different route by which water could be lost.
+Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. A desert animal may stay in a cool burrow during the day and forage at night. Changing its shelter and time of activity are behavioural adaptations. Both reduce exposure to daytime heat and can reduce the need for evaporative cooling. Each adaptation acts on a different route by which water could be lost.
 
 Example (vii)
 How does concentrated urine help a mammal conserve water?
@@ -2074,7 +2074,7 @@ Solution
 The cuts may be from different positions. Root hairs are extensions of cells in the absorption zone. A very young region near the tip can have an outer layer before hairs have developed.
 
 2. THE PATH FROM SOIL TO THE WATER-CARRYING TISSUE
-Inside the epidermis is the cortex, a broad region of mainly thin-walled living cells. Water passes across it, and some cortex cells may store food. The innermost layer of the cortex is the endodermis. It forms a ring around the central tissues. A waterproof strip in the walls of endodermal cells blocks the route between those cells. Water and dissolved minerals have to cross a cell membrane before entering the central transport region.
+Inside the epidermis is the cortex, a broad region of mainly thin-walled living cells. Water passes across it, and some cortex cells may store food. The innermost layer of the cortex is the endodermis. It forms a ring around the central tissues. A waterproof band called the Casparian strip blocks the route along the walls between endodermal cells. Water and dissolved minerals travelling along cell walls must enter a cell and cross its membrane to get past this barrier. Materials already inside living cells can continue towards the centre through connections between the cells.
 
 Follow the route from the root hair to the xylem.
 
@@ -2786,6 +2786,8 @@ A plant receives plenty of light and carbon dioxide but very little nitrogen. Ca
 Solution
 Growth can still slow. Sugars provide energy and carbon, while nitrogen is needed to make amino acids and proteins. One resource cannot supply all the materials required for growth.
 
+Some roots form a mycorrhiza, a partnership with a fungus. The fungus sends fine threads beyond the root surface and helps the plant take up mineral ions such as phosphate. The plant supplies the fungus with sugars.
+
 2. WHAT NITROGEN, PHOSPHORUS AND POTASSIUM DO
 A deficiency occurs when too little of a required element is available to the plant. Nitrogen is needed for amino acids, the building blocks of proteins, and is also part of chlorophyll. Nitrogen deficiency often causes slow growth and pale or yellow older leaves. In many plants, some nitrogen can move from older leaves to young growing tissues.
 
@@ -3412,7 +3414,7 @@ Solution
 Root pressure can push liquid water out through openings near leaf edges or tips. This is guttation. It differs from evaporation through stomata because the water leaves as liquid.
 
 3. USING A POTOMETER TO COMPARE CONDITIONS
-A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. If the tube width is fixed, bubble distance per unit time can compare uptake rates. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
+A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. With the same tube, compare bubble distance per unit time. A bubble that moves 12 mm in 3 minutes gives 4 mm per minute. If different tubes are used, distance alone cannot compare water volume because a wider tube contains more water along the same length. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
 
 Read bubble travel in the potometer tube.
 
@@ -3741,7 +3743,7 @@ Compare the open and narrowed pores at the leaf surface.
 
 Living plant cells respire in daylight and darkness. In daytime, a green leaf photosynthesising rapidly usually takes in more carbon dioxide than respiration supplies and releases more oxygen than it uses. In darkness, photosynthesis stops. A respiring leaf then takes in oxygen and gives out carbon dioxide overall. A lenticel is a small porous area in the protective outer layer of a woody stem that permits gas exchange with tissues inside.
 
-A stoma is a pore flanked by two guard cells. When guard cells take up water, their shape changes because the walls around the pore and on the outer sides stretch differently. The pore widens. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
+A stoma is a pore flanked by two guard cells. In the bean-shaped guard cells shown here, the inner walls next to the pore stretch less than the outer walls. As the cells take up water and become firm, they curve away from one another. This widens the pore between them. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
 
 Example (vii)
 What makes a stoma open as guard cells take up water?
@@ -4346,7 +4348,7 @@ Solution
 Carbon dioxide can build up in the alveoli, weakening the difference that drives diffusion from blood to air. Slow ventilation also moves less carbon dioxide out of the lungs per unit time.
 
 4. WHAT THE SKIN EXCRETES
-Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
 
 Compare the routes for carbon dioxide, sweat and urine.
 
@@ -4664,7 +4666,7 @@ CHALLENGE EXAMPLES
 Example (ix)
 A seedling is placed on its side in a dark box with damp material near one side. Its root turns diagonally down towards the damp side. How could you separate the effects of gravity and moisture?
 Solution
-Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient.
+Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient. Repeat with the moist side on the opposite side of the roots. A matching reversal of the sideways bend strengthens the evidence that moisture, rather than the side of the apparatus, affects direction.
 
 Example (x)
 A student records three changes. A bean leaflet folds each evening and reopens, a young shoot develops a lasting bend toward a lamp, and a swimming alga moves to the lit end of a chamber. Group them by what causes the visible change.
@@ -4795,7 +4797,7 @@ Use the position of the framework to distinguish an exoskeleton from an endoskel
     body: `1. THE AXIAL AND APPENDICULAR SKELETON
 The axial skeleton forms the central framework of a mammal. It includes the skull, vertebral column or backbone, ribs and sternum or breastbone. The skull protects the brain. The vertebral column supports the trunk and protects the spinal cord. The ribs and sternum form a cage that protects the heart and lungs. The ribs can move with muscle action during breathing.
 
-The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
+The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The two halves of the pelvic girdle meet at the front at the pubic symphysis, a joint joined by cartilage. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
 
 Locate the central framework, girdles and major limb bones.
 
@@ -6228,7 +6230,7 @@ Rainfall measures water arriving at a site. Coarse soil can drain rapidly, leavi
 3. WATER CONDITIONS AND FIELD INSTRUMENTS
 Salinity is the amount of dissolved salts in water. It helps distinguish freshwater, brackish water and seawater. Brackish water has a salt content between that of typical fresh water and seawater. Changes in salinity can affect water movement across the bodies of aquatic organisms. Turbidity is cloudiness caused by suspended particles. In turbid water, less light can penetrate, which can limit photosynthesis below the surface.
 
-A Secchi disc measures water transparency. Lower the disc until it disappears, then raise it until it reappears. Use the mean of the two depths as the Secchi depth. A smaller Secchi depth usually indicates lower transparency. Use a thermometer for temperature, a rain gauge for rainfall, a hygrometer for relative humidity, a wind vane for wind direction and an anemometer for wind speed. Use a pH meter or suitable indicator for pH, and a salinity meter or refractometer for salinity.
+A Secchi disc measures water transparency. Lower the disc until it disappears, then raise it until it reappears. Use the mean of the two depths as the Secchi depth. For example, disappearance at 80 cm and reappearance at 70 cm give (80 + 70) ÷ 2 = 75 cm. A smaller Secchi depth usually indicates lower transparency. When comparing sites, take readings under similar light conditions and away from strong surface glare. Use a thermometer for temperature, a rain gauge for rainfall, a hygrometer for relative humidity, a wind vane for wind direction and an anemometer for wind speed. Use a pH meter or suitable indicator for pH, and a salinity meter or refractometer for salinity.
 
 Read the Secchi disc at the two visibility depths.
 
@@ -7803,7 +7805,7 @@ Solution
 A retained 100 − 72 = 28 mL. B retained 100 − 41 = 59 mL. B retained 31 mL more during the test.
 
 2. ESTIMATE PORE SPACE WITH WATER
-Dry soil contains air in its pores. Adding water displaces some of that air, which can be seen as bubbles. In a simple classroom estimate, record the bulk volume of dry soil. Add water slowly until the pores are filled and the surface is just wet. Record the volume of water added. With the sample still at the same bulk volume, use that water volume as an estimate of the accessible pore space.
+Dry soil contains air in its pores. Adding water displaces some of that air, which can be seen as bubbles. In a simple classroom estimate, record the bulk volume of dry soil. Add water slowly until the pores are filled and the surface is just wet. Record the volume of water added. With the sample still at the same bulk volume, use that water volume as an estimate of the accessible pore space. Air trapped in a pore can prevent water from filling it, making the estimate too low. Water left pooled on top adds to the reading without filling pores, making it too high.
 
 Estimated porosity (%) = volume of water filling pores ÷ bulk soil volume × 100. Trapped air can give an underestimate, and swelling clay or changes in packing can distort results. Use the same packing procedure for comparisons. In moist soil, some pores are already filled with water, so extra water mainly measures unfilled accessible space.
 
@@ -8094,7 +8096,7 @@ An infectious disease is caused by an infectious agent such as a bacterium, viru
 
 A disease is endemic when it occurs regularly in a particular area or population. An outbreak occurs when cases exceed the number normally expected in a place and time. An endemic disease can still have an outbreak. A disease’s distribution depends on whether its agent and the conditions for its usual transmission route are present.
 
-A vector is a living organism that carries an infective agent between hosts. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
+A vector is a living organism that carries an infective agent between hosts. Different diseases can have different mosquito vectors. Aedes mosquitoes can transmit yellow fever. Female Anopheles mosquitoes transmit malaria. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
 
 Example (i)
 A mosquito carries a parasite to a person. Which is the vector and which is the disease agent?
@@ -9389,7 +9391,7 @@ When you see a cross, write the parental genotypes and list one allele per gamet
     id: 'biology-dihybrid-crosses-and-independent-assortment',
     title: 'Dihybrid Crosses: Following Two Characteristics Together',
     body: `1. SORT ALLELES BY GENE BEFORE BUILDING GAMETES
-A dihybrid cross follows two characteristics at once. Use seed shape and seed colour in peas. R gives round seeds and r gives wrinkled seeds when paired as rr. Y gives yellow seeds and y gives green seeds when paired as yy. R and r are alleles of one gene. Y and y are alleles of another. In this lesson, each gene shows complete dominance and the two genes assort independently.
+A dihybrid cross follows two characteristics at once. Use seed shape and seed colour in peas. R gives round seeds and r gives wrinkled seeds when paired as rr. Y gives yellow seeds and y gives green seeds when paired as yy. R and r are alleles of one gene. Y and y are alleles of another. In this lesson, each gene shows complete dominance and the two genes assort independently. The familiar 9:3:3:1 ratio therefore belongs to a cross between two double heterozygotes under these conditions. If close linkage makes some gamete combinations more common than others, the expected ratio can change.
 
 Every gamete carries one allele for shape and one allele for colour. A plant with RRyy can contribute only R for shape and only y for colour, so every gamete is Ry. A plant with RrYy can contribute R or r with Y or y. Listing one from each gene gives RY, Ry, rY and ry. Independent assortment means that receiving R does not make Y more or less likely for these genes. With genes on different chromosomes, this follows from how separate chromosome pairs line up during meiosis.
 
@@ -9729,7 +9731,7 @@ Solution
 The F₁ plants pass either T or t into their gametes. Combining two t gametes produces tt. Under the simple dominance model, Tt × Tt gives 1/4 late plants.
 
 4. USE REPEATED TRIALS TO DECIDE WHICH VARIETY FITS
-A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Repeating each variety across several plots helps show whether a result is consistent. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
+A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Allocate both varieties by chance within each set of similar plots, then repeat across several sets. If variety A grows only on the wetter side and B only on the drier side, a yield difference could come from water availability or from the variety. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
 
 Yield is only one breeding aim. A farmer may prefer dependable yield in dry years, lower grain losses after harvest or faster maturity. A breeding decision needs measurements that match the farmer’s goal.
 
@@ -10690,7 +10692,7 @@ Solution
 The first class contains 38, giving frequency 1. The second contains 40 and 43, giving frequency 2. The third contains 45, 47 and 48, giving frequency 3. The frequencies add to six.
 
 3. BUILD A HISTOGRAM AND READ IT BACK
-A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
+A histogram displays grouped measurements as adjoining bars. Put continuous measurement intervals on the horizontal axis. With equal-width intervals, the heights of bars can be the frequencies. If the intervals have different widths, use frequency density: divide each frequency by its class width so that the area of the bar represents the count. For example, 8 measurements spread over 10 kg give 0.8 measurements per kg, while 6 spread over 5 kg give 1.2 measurements per kg. The narrower class has the taller bar but contains fewer measurements. Label the horizontal axis with the variable and unit and the vertical axis with frequency. Empty intervals have zero height. The intervals touch because they meet along the continuous scale.
 
 Read the mass intervals and frequencies on the histogram.
 
@@ -12490,10 +12492,10 @@ Compare each feature across the organisms in the question. Use branch points to 
         255, `
         <path d="M132 92L152 59Q204 57 276 107Z M281 117L346 83Q330 124 350 165L280 139Z M202 149L235 184L275 157Z M146 156L157 182L181 158Z" fill="#80bcc5" stroke="#366d80" stroke-width="2"/>
         <path d="M27 128Q59 85 136 83Q219 81 292 124Q245 164 155 165Q73 167 27 128Z" fill="#c9e9e8" stroke="#366d80" stroke-width="2.5"/>
-        <path d="M66 130Q111 118 205 126L254 130M86 136L122 130L110 153L86 137" fill="none" stroke="#326e87" stroke-width="2"/>
-        <path d="M112 126L157 133M166 128L235 132" fill="none" stroke="#3d7858" stroke-width="3" stroke-dasharray="5 4"/>
+        <path d="M86 136L122 130L110 153L86 137" fill="none" stroke="#326e87" stroke-width="2"/>
+        <path d="M112 125Q133 124 157 127M166 133Q201 133 235 135" fill="none" stroke="#3d7858" stroke-width="3" stroke-dasharray="5 4"/>
         <circle cx="55" cy="118" r="4.5" fill="#17364e"/>
-        <path d="M180 61V29H219M342 123H387M229 176L249 217H292M155 171L158 210H181M115 141L82 204H18M200 130L226 99H285" fill="none" stroke="#345067" stroke-width="1.5"/>
+        <path d="M180 61V29H219M342 123H387M229 176L249 217H292M155 171L158 210H181M115 141L82 204H18M200 134L226 99H285" fill="none" stroke="#345067" stroke-width="1.5"/>
         <text x="224" y="35">Dorsal fin</text><text x="355" y="113">Caudal fin</text><text x="296" y="222">Anal fin</text>
         <text x="163" y="234">Pelvic fin</text><text x="17" y="221">Pectoral fin</text><text x="288" y="101">Lateral line</text>`,
         'The tail fin provides much of the forward push. The paired fins help control movement. The dashed lateral line detects nearby water movement.'),
