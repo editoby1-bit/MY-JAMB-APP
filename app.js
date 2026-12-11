@@ -6078,11 +6078,16 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         .then(registration => registration.update().catch(() => {}))
         .catch(() => {});
     });
-    // A newly activated shell worker means this tab may still be running
-    // an old script. Reload once to pick up the current lesson ordering.
+    // A first visit already loaded the network shell. Claim it without
+    // reloading, so activation cannot erase the student's in-progress setup.
+    let hasShellController = !!navigator.serviceWorker.controller;
     let shellReloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (shellReloaded) return;
+      if (!hasShellController) {
+        hasShellController = !!navigator.serviceWorker.controller;
+        return;
+      }
+      if (shellReloaded || !navigator.serviceWorker.controller) return;
       shellReloaded = true;
       location.reload();
     });

@@ -1,6 +1,6 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v8-biology-key-points';
+const CACHE = 'jamb-app-v9-biology-key-points';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 
@@ -32,7 +32,10 @@ self.addEventListener('activate', event => {
     // Retain downloaded subjects, but discard obsolete shell bundles so an
     // older offline index/app script cannot keep the previous topic order.
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('jamb-app-') && name !== CACHE).map(name => caches.delete(name)));
+    // The v1 cache can contain papers that content-loader.js still migrates.
+    await Promise.all(names.filter(name =>
+      name.startsWith('jamb-app-') && name !== CACHE && name !== 'jamb-app-v1'
+    ).map(name => caches.delete(name)));
     await self.clients.claim();
   })());
 });
