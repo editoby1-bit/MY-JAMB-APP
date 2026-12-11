@@ -240,29 +240,34 @@
     },
     "biology": {
       "scripts": [
+        "past-questions/biology-2001.js",
         "past-questions/biology-2010.js",
         "teach/biology.js",
         "booklet/errors.js"
       ],
       "images": [
+        "past-questions/img/biology-2001-egg.svg",
+        "past-questions/img/biology-2001-fern.svg",
+        "past-questions/img/biology-2001-vertebra.svg",
         "past-questions/img/biology-2010-bird.svg",
         "past-questions/img/biology-2010-plantations.svg",
         "past-questions/img/biology-2010-transport.svg",
         "past-questions/img/biology-2010-vertebrates.svg"
       ],
       "years": {
+        "2001": 42,
         "2010": 49
       },
-      "count": 94,
+      "count": 136,
       "repeats": 0,
       "lessons": 0,
       "traps": false,
       "tricky": {
-        "multi": 1,
-        "none": 1
+        "multi": 2,
+        "none": 2
       },
-      "gameCount": 92,
-      "memoryCount": 31
+      "gameCount": 132,
+      "memoryCount": 48
     },
     "government": {
       "scripts": [
@@ -2261,8 +2266,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "aee4248be12784de62dc86b6589d417cacadd52be502bf7af866b10175c48809",
-      "bytes": 6520
+      "sha256": "10261652850824dc6c034e58e11b894bc2675445d9c87d728da1cbbe058cc52b",
+      "bytes": 21058
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2323,7 +2328,23 @@
     "past-questions/img/physics-2004-q45.svg": {
       "sha256": "096f257e9f64e68386a9865ca5da445eb7806f689594158b37e0dbb56dd3e151",
       "bytes": 629
+    },
+    "past-questions/biology-2001.js": {
+      "sha256": "06c927e55c51f5b5f69008e896d0477947ce62341b6344ac4e83598e34ecd9cd",
+      "bytes": 28616
+    },
+    "past-questions/img/biology-2001-egg.svg": {
+      "sha256": "c5b95813cb1620a1086029d5c5dadf984db4582de9c8bd0eec6d7fd46c41ff35",
+      "bytes": 1095
+    },
+    "past-questions/img/biology-2001-fern.svg": {
+      "sha256": "15c9dbcf7ab410d469e2b762239b585907e0ab600964a63bb70efd68122c222c",
+      "bytes": 1542
+    },
+    "past-questions/img/biology-2001-vertebra.svg": {
+      "sha256": "6742c0d89180a70d533f37849ae929bc36b03fe4535ec55178e9c11b3d639890",
+      "bytes": 1456
     }
   },
-  "version": "2286e750c9a207ed"
+  "version": "cf332632dff71fa0"
 }
