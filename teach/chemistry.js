@@ -722,3 +722,21 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2012-q14": "A soluble sodium compound such as sodium carbonate can precipitate calcium and magnesium ions as insoluble salts.",
   "chemistry-2012-q15": "Chlorination disinfects water by killing or inactivating harmful microorganisms."
 });
+
+// 2012 candidate Q16–29.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2012-q16": "Plot the solubility curves on the same axes with consistent units, then compare their values at the same temperature.",
+  "chemistry-2012-q17": "The concentration difference is 1.0 mol dm⁻³. Multiplying by molar mass 122.5 g mol⁻¹ gives 122.5 g only if the solution volume is assumed to be 1 dm³ and unchanged. The source does not state the volume.",
+  "chemistry-2012-q18": "Carbon monoxide reduces oxygen delivery by binding haemoglobin; severe exposure can damage the brain.",
+  "chemistry-2012-q19": "The expected comparison is strong acid plus a weak base: magnesium chloride solution is more acidic than salts of a strong acid and strong base.",
+  "chemistry-2012-q20": "Acid basicity counts the replaceable or ionisable hydrogen ions per molecule; it is different from the degree of ionisation.",
+  "chemistry-2012-q21": "Volume = n × molar volume = 0.05 × 22.4 = 1.12 dm³.",
+  "chemistry-2012-q22": "Water solubility helps determine whether precipitation or a different salt-preparation method is appropriate.",
+  "chemistry-2012-q23": "In NaBH₄, sodium is +1 and each hydride hydrogen is −1. Thus +1 + B + 4(−1) = 0, giving B = +3.",
+  "chemistry-2012-q24": "Oxygen in peroxide rises from −1 to 0 in O₂, so sodium peroxide is oxidized. The printed option A does not match the peroxide formula in the equation.",
+  "chemistry-2012-q25": "Cu²⁺ needs two electrons. Moles of Cu = Q/(2F) = 360/(2 × 96,500) ≈ 1.87 × 10⁻³ mol.",
+  "chemistry-2012-q26": "M displaces zinc ions because it is more readily oxidised, indicating greater electropositivity and reactivity.",
+  "chemistry-2012-q27": "ΔH° = ΣΔH°f(products) − ΣΔH°f(reactants) = −394 − (−110 − 242) = −42 kJ mol⁻¹.",
+  "chemistry-2012-q28": "Mixing gases increases the number of possible particle arrangements. Freezing and condensation usually decrease entropy.",
+  "chemistry-2012-q29": "The most concentrated acid and powdered calcium carbonate give higher collision frequency and greater surface area."
+});

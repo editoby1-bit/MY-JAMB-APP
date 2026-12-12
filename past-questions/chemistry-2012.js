@@ -1,4 +1,4 @@
-// Partial candidate: Q2–15 only; Q1 omitted under project convention. Do not publish.
+// Partial candidate: Q2–29 only; Q1 omitted under project convention. Do not publish.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2012-q2",
@@ -301,5 +301,312 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 1,
     "explanation": "Chlorination disinfects water by killing or inactivating harmful microorganisms.",
     "topic": "town-water"
+  },
+  {
+    "id": "chemistry-2012-q16",
+    "teachKey": "chemistry-2012-q16",
+    "year": 2012,
+    "paperQuestion": 16,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2,
+      3
+    ],
+    "question": "The solubilities of different solutes in a given solvent can be compared by",
+    "options": [
+      "plotting their solubility curves on separate axes",
+      "plotting their solubility curves on the same axes",
+      "plotting some solubility curves on the x-axis and others on the y-axis",
+      "plotting their solubility curves on the x-axis only"
+    ],
+    "answer": 1,
+    "explanation": "Plot the solubility curves on the same axes with consistent units, then compare their values at the same temperature.",
+    "topic": "water-solubility"
+  },
+  {
+    "id": "chemistry-2012-q17",
+    "teachKey": "chemistry-2012-q17",
+    "year": 2012,
+    "paperQuestion": 17,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Potassium trioxochlorate(V) has a solubility of 1.5 mol dm⁻³ at 45 °C and 0.5 mol dm⁻³ at 20 °C. What mass of KClO₃ crystallizes on cooling? [K = 39, Cl = 35.5, O = 16]",
+    "options": [
+      "1.00 g",
+      "10.00 g",
+      "12.25 g",
+      "122.50 g"
+    ],
+    "answer": 3,
+    "explanation": "The concentration difference is 1.0 mol dm⁻³. Multiplying by molar mass 122.5 g mol⁻¹ gives 122.5 g only if the solution volume is assumed to be 1 dm³ and unchanged. The source does not state the volume.",
+    "topic": "water-solubility",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+  },
+  {
+    "id": "chemistry-2012-q18",
+    "teachKey": "chemistry-2012-q18",
+    "year": 2012,
+    "paperQuestion": 18,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which pollutant is associated with brain damage?",
+    "options": [
+      "Carbon(II) oxide",
+      "Radioactive fallout",
+      "Biodegradable waste",
+      "Sulphur(IV) oxide"
+    ],
+    "answer": 0,
+    "explanation": "Carbon monoxide reduces oxygen delivery by binding haemoglobin; severe exposure can damage the brain.",
+    "topic": "environmental-pollution"
+  },
+  {
+    "id": "chemistry-2012-q19",
+    "teachKey": "chemistry-2012-q19",
+    "year": 2012,
+    "paperQuestion": 19,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which combination produces a solution with pH less than 7 at equivalence?",
+    "options": [
+      "HNO₃ + NaOH",
+      "H₂SO₄ + KOH",
+      "HCl + Mg(OH)₂",
+      "HNO₃ + KOH"
+    ],
+    "answer": 2,
+    "explanation": "The expected comparison is strong acid plus a weak base: magnesium chloride solution is more acidic than salts of a strong acid and strong base.",
+    "topic": "titration",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+  },
+  {
+    "id": "chemistry-2012-q20",
+    "teachKey": "chemistry-2012-q20",
+    "year": 2012,
+    "paperQuestion": 20,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The number of hydronium ions produced by one molecule of an acid in aqueous solution is its",
+    "options": [
+      "basicity",
+      "acid strength",
+      "pH",
+      "concentration"
+    ],
+    "answer": 0,
+    "explanation": "Acid basicity counts the replaceable or ionisable hydrogen ions per molecule; it is different from the degree of ionisation.",
+    "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2012-q21",
+    "teachKey": "chemistry-2012-q21",
+    "year": 2012,
+    "paperQuestion": 21,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "During a titration, 0.05 mol of carbon(IV) oxide is liberated. What volume does it occupy at s.t.p.? [Molar volume = 22.4 dm³ mol⁻¹]",
+    "options": [
+      "22.40 dm³",
+      "11.20 dm³",
+      "2.24 dm³",
+      "1.12 dm³"
+    ],
+    "answer": 3,
+    "explanation": "Volume = n × molar volume = 0.05 × 22.4 = 1.12 dm³.",
+    "topic": "gases"
+  },
+  {
+    "id": "chemistry-2012-q22",
+    "teachKey": "chemistry-2012-q22",
+    "year": 2012,
+    "paperQuestion": 22,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "A major factor in selecting a suitable method of preparing a simple salt is its",
+    "options": [
+      "crystalline form",
+      "melting point",
+      "reactivity with dilute acids",
+      "solubility in water"
+    ],
+    "answer": 3,
+    "explanation": "Water solubility helps determine whether precipitation or a different salt-preparation method is appropriate.",
+    "topic": "salts"
+  },
+  {
+    "id": "chemistry-2012-q23",
+    "teachKey": "chemistry-2012-q23",
+    "year": 2012,
+    "paperQuestion": 23,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The oxidation number of boron in NaBH₄ is",
+    "options": [
+      "−3",
+      "−1",
+      "+1",
+      "+3"
+    ],
+    "answer": 3,
+    "explanation": "In NaBH₄, sodium is +1 and each hydride hydrogen is −1. Thus +1 + B + 4(−1) = 0, giving B = +3.",
+    "topic": "redox"
+  },
+  {
+    "id": "chemistry-2012-q24",
+    "teachKey": "chemistry-2012-q24",
+    "year": 2012,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "2Na₂O₂(s) + 2H₂O(l) → 4NaOH(aq) + O₂(g). Which substance is oxidized?",
+    "options": [
+      "2NaO₂(s)",
+      "NaOH(aq)",
+      "H₂O(l)",
+      "O₂(g)"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen in peroxide rises from −1 to 0 in O₂, so sodium peroxide is oxidized. The printed option A does not match the peroxide formula in the equation.",
+    "topic": "redox",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+  },
+  {
+    "id": "chemistry-2012-q25",
+    "teachKey": "chemistry-2012-q25",
+    "year": 2012,
+    "paperQuestion": 25,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "How many moles of copper are deposited from Cu²⁺ by 360 C of electricity? [F = 96,500 C mol⁻¹]",
+    "options": [
+      "5.36 × 10⁻⁴ mol",
+      "1.87 × 10⁻³ mol",
+      "9.35 × 10⁻⁴ mol",
+      "3.73 × 10⁻³ mol"
+    ],
+    "answer": 1,
+    "explanation": "Cu²⁺ needs two electrons. Moles of Cu = Q/(2F) = 360/(2 × 96,500) ≈ 1.87 × 10⁻³ mol.",
+    "topic": "electrolysis"
+  },
+  {
+    "id": "chemistry-2012-q26",
+    "teachKey": "chemistry-2012-q26",
+    "year": 2012,
+    "paperQuestion": 26,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "A metal M displaces zinc from ZnCl₂ solution. This shows that",
+    "options": [
+      "electrons flow from zinc to M",
+      "M is more electropositive than zinc",
+      "M is more electronegative than zinc",
+      "zinc is more electropositive than M"
+    ],
+    "answer": 1,
+    "explanation": "M displaces zinc ions because it is more readily oxidised, indicating greater electropositivity and reactivity.",
+    "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2012-q27",
+    "teachKey": "chemistry-2012-q27",
+    "year": 2012,
+    "paperQuestion": 27,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "CO(g) + H₂O(g) → CO₂(g) + H₂(g). Calculate ΔH° when formation enthalpies of CO₂, H₂O(g) and CO are −394, −242 and −110 kJ mol⁻¹ respectively.",
+    "options": [
+      "+262 kJ mol⁻¹",
+      "−262 kJ mol⁻¹",
+      "+42 kJ mol⁻¹",
+      "−42 kJ mol⁻¹"
+    ],
+    "answer": 3,
+    "explanation": "ΔH° = ΣΔH°f(products) − ΣΔH°f(reactants) = −394 − (−110 − 242) = −42 kJ mol⁻¹.",
+    "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2012-q28",
+    "teachKey": "chemistry-2012-q28",
+    "year": 2012,
+    "paperQuestion": 28,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "An increase in entropy can best be illustrated by",
+    "options": [
+      "mixing of gases",
+      "freezing of water",
+      "condensation of vapour",
+      "solidifying candle wax"
+    ],
+    "answer": 0,
+    "explanation": "Mixing gases increases the number of possible particle arrangements. Freezing and condensation usually decrease entropy.",
+    "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2012-q29",
+    "teachKey": "chemistry-2012-q29",
+    "year": 2012,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The highest rate of carbon(IV) oxide production is achieved using",
+    "options": [
+      "0.05 mol dm⁻³ HCl and 5 g powdered CaCO₃",
+      "0.05 mol dm⁻³ HCl and 5 g lump CaCO₃",
+      "0.10 mol dm⁻³ HCl and 5 g powdered CaCO₃",
+      "0.025 mol dm⁻³ HCl and 5 g powdered CaCO₃"
+    ],
+    "answer": 2,
+    "explanation": "The most concentrated acid and powdered calcium carbonate give higher collision frequency and greater surface area.",
+    "topic": "reaction-rates"
   }
 ]);

@@ -747,3 +747,20 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2012-q14": "chemistry-water-solubility",
   "chemistry-2012-q15": "chemistry-town-water"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2012-q16": "chemistry-water-solubility",
+  "chemistry-2012-q17": "chemistry-water-solubility",
+  "chemistry-2012-q18": "chemistry-environmental-pollution",
+  "chemistry-2012-q19": "chemistry-titration",
+  "chemistry-2012-q20": "chemistry-acids-bases",
+  "chemistry-2012-q21": "chemistry-gases",
+  "chemistry-2012-q22": "chemistry-salts",
+  "chemistry-2012-q23": "chemistry-redox",
+  "chemistry-2012-q24": "chemistry-redox",
+  "chemistry-2012-q25": "chemistry-electrolysis",
+  "chemistry-2012-q26": "chemistry-metals-sodium",
+  "chemistry-2012-q27": "chemistry-energetics",
+  "chemistry-2012-q28": "chemistry-energetics",
+  "chemistry-2012-q29": "chemistry-reaction-rates"
+});
