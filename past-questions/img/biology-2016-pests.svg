@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="220" viewBox="0 0 790 220" role="img">
+<title>Four organism illustrations labelled I to IV</title>
+<style>path,ellipse,rect.marker{fill:none;stroke:#222;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}text{font:16px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<g transform="translate(9,40)">
+<path d="M10 62q20-22 47-20q21 1 36-12q18-4 39 3l20 5q15-10 29-4q8 8 8 21q0 15-16 22l-9 18 3 21-6 5-12-35-19-8q-26 1-47 2l-21-4-15-2-31-2Z"/>
+<path d="M184 42l20-8m-16 13 20-7M150 35q8 17 2 45m-24-43q6 16 0 40m-13-44q-5 12-5 40m-12-41-6 43m-11-36-3 35m-10-33-3 29m-10-26-9 29m-9-26-6 25m-6-19-6 16M82 46q-8 19-34 29q21 4 33 13l-7 6-12-6-9 14m113-59 3 2M135 80l8 23"/>
+<text x="104" y="141">I</text>
+</g>
+<g transform="translate(222,7)">
+<path d="M60 42Q34 45 27 91Q25 127 38 157Q60 178 80 158Q99 126 91 87Q86 51 60 42ZM49 44Q40 34 26 29Q14 26 9 15m60 29q8-15 26-27q12-6 14-10M31 89q28-15 59 0m-58 15q30-13 58 0m-55 17q26-10 51-1m-45 16q18-9 40 0m-35 12q15-5 25 0"/>
+<path d="M29 82l-13 13-2 18m14-8-17 15-4 20m25-11-15 23 3 16m73-85 13 11 9 21m-24-9 19 15 10 20m-33-13 15 25-1 22"/>
+<text x="99" y="168">II</text>
+</g>
+<g transform="translate(366,35)">
+<path d="M12 46H192M12 55H192M12 64H192M12 73H192M12 82H192M12 91H192M12 100H192M12 109H192M12 118H192M12 127H192M12 136H192" stroke-dasharray="2 6"/>
+<rect x="65" y="50" width="92" height="60" fill="#fff"/>
+<path d="M69 45q12 9 11 22q-9 8-10 21q0 11 9 14m7-52q8 18 9 29q0 10-8 21m11-53q10 8 13 18q-8 19-4 34m14-55q-3 14 6 23q15 10 10 29m17-43q-13 16-4 29q5 11 3 32"/>
+<text x="74" y="126">Water</text><text x="88" y="158">III</text>
+</g>
+<g transform="translate(566,47)">
+<path d="M13 43q-4-20 11-21q13-3 22 13q11-2 20 8q13-1 23 13q12 0 23 16q12-1 24 15q17-1 23 11q14 4 24 20l12 10q-11 6-19-3q-13 5-25-4q-18 3-24-10q-19-1-29-13q-12 0-20-14q-12 0-18-14q-12-1-16-11q-16 7-25-8Z"/>
+<path d="M19 24l-5-13m18 13q1-9-7-17m25 32-8 21m20-16-2 25m19-20-1 34m18-21-1 34m18-23-1 31m16-19-1 23m16-16 1 23m16-15 1 21M73 80q-11 2-15 10m48 12-6 10m39 0-5 10m-12-16-4 12M26 35h2"/>
+<text x="58" y="132">IV</text>
+</g>
+</svg>

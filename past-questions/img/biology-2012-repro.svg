@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265" height="200" viewBox="0 0 265 200" role="img">
+<title>Female reproductive system with four labels</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M114 70q-20-15-40-7q-16 7-15 22m50-7q-14-13-27-9q-9 3-10 11m58-10q20-15 40-7q16 7 15 22m-50-7q14-13 27-9q9 3 10 11"/>
+<path d="M108 69Q122 77 137 69Q137 96 130 113L127 129V165H117V129L113 111Q107 93 108 69Z"/>
+<path d="M116 81q7 4 14-1q-1 17-7 26q-6-10-7-25ZM118 130h8"/>
+<ellipse cx="71" cy="87" rx="8" ry="6"/><ellipse cx="174" cy="87" rx="8" ry="6"/>
+<path d="M112 96Q84 107 89 126Q91 137 117 140m-10-39q-30 3-28 21q1 21 38 26"/>
+<path d="M149 64H223M132 77h91m-44 11h44m-95 52h95"/>
+<text x="229" y="68">I</text><text x="229" y="80">II</text><text x="229" y="94">III</text><text x="229" y="145">IV</text>
+</svg>

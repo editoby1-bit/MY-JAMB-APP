@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="220" viewBox="0 0 445 220" role="img">
+<title>Germinating seedlings on a klinostat and a stationary support</title>
+<style>path,circle,ellipse{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M179 48h49v47h-49Zm0 81h49v49h-49ZM228 71h58m-10-7 10 7-10 7M228 156h34m-173 22h229"/>
+<path d="M183 60q-15-9-23-4m23 5-15 7m16 14q-15 7-18 12m15-12-15-3m20 71q-15-7-24-5m23 5-14 10m16 0q-10 1-15 11"/>
+<path d="M191 53l12 34m0-34-12 32m24-30 10 31m-5-31-8 34m-20 47 14 33m3-33-13 34m18-31 8 31m1-27-9 28M90 115l77-37m-77 37 76 40m97 1 42-14"/>
+<text x="16" y="109">Germinating</text><text x="16" y="126">seedlings</text>
+<text x="291" y="56">Rotating arm of</text><text x="291" y="73">klinostat</text><text x="313" y="146">I</text>
+</svg>

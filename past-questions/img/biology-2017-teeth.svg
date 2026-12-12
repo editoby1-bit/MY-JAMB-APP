@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="199" viewBox="0 0 270 199" role="img">
+<title>Two opposing rows of teeth</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<defs>
+ <path id="molar" d="M0 15Q0 4 6 5l4 3 5-3 5 3 6-2q7 5 6 17q-2 6-4 11l-2 13-4 1-3-16h-5l-4 16-4-1-2-16Q0 24 0 15Z"/>
+ <path id="premolar" d="M0 16Q2 5 9 5q6 2 9 11q3 9-2 16l-2 15h-5L7 29Q1 26 0 16Z"/>
+ <path id="canine" d="M0 14q0-7 6-10q6 0 10 10l-1 8-5 12-5-9-3-5ZM5 4l1-10 4-1 4 13"/>
+ <path id="incisor" d="M0 2q7-4 14 0l-3 17-4 9-4-10Z"/>
+</defs>
+<g transform="translate(29,107) scale(1,-1.2)">
+<use href="#molar" x="0"/><use href="#molar" x="34"/><use href="#molar" x="68"/><use href="#premolar" x="104"/><use href="#premolar" x="127"/><use href="#canine" x="154"/><use href="#incisor" x="178"/><use href="#incisor" x="199"/>
+</g>
+<g transform="translate(25,109) scale(1,1.12)">
+<use href="#molar" x="0"/><use href="#molar" x="34"/><use href="#molar" x="68"/><use href="#premolar" x="103"/><use href="#premolar" x="127"/><use href="#canine" x="152"/><use href="#incisor" x="179"/><use href="#incisor" x="196"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="218" viewBox="0 0 300 218" role="img">
+<title>Cross section of a root with four numbered labels</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M80 117Q87 68 121 52Q151 43 184 67Q204 84 205 125Q199 173 158 183Q117 190 95 161Q83 146 80 117Z"/>
+<path d="M81 121q-15-7-22-1q-8 4-13-4m49 44q-17-1-17 12q0 8-11 10m52-2q-10 7-6 19q2 7-4 12m31-26q-8 14-3 22m27-26q10 9 6 19m22-37q16 4 17 18m-8-86q10-1 11-15m-19-11q9-17 2-24m-63 7q-8-10 3-19q6-6 5-15m-26 38q-8-6-4-16m-16 37q-13-17-20-2q-4 9-15 5m22 19q-21 8-26-6"/>
+<circle cx="150" cy="119" r="18"/><path d="M147 104l6 7 8 0-4 8 4 8-8 0-6 7-4-8-8-7 8-5Z"/>
+<path d="M143 23h106M168 91h81m-81 28h81m-94 14 49 23h45"/>
+<text x="256" y="28">I</text><text x="256" y="96">II</text><text x="256" y="124">III</text><text x="256" y="161">IV</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="250" viewBox="0 0 350 250" role="img">
+<title>Populations of P. aurelia and P. caudatum over time</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M53 199V21m-5 8 5-9 5 9M53 199H322m-8-5 9 5-9 5"/>
+<path d="M54 144q50 10 77-21c25-31 24-64 51-78q15-9 45-11M54 144q47-40 68-24c24 19 39 65 123 62q37 0 54-4"/>
+<text x="31" y="155" transform="rotate(-90 31 155)">No. of organism</text>
+<text x="213" y="222">Time (days)</text>
+<text x="140" y="104" transform="rotate(-66 140 104)" font-style="italic">P. aurelia</text>
+<text x="211" y="172" font-style="italic">P. caudatum</text>
+</svg>

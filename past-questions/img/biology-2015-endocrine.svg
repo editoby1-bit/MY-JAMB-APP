@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="290" viewBox="0 0 305 290" role="img">
+<title>Human outline with four numbered leader lines</title>
+<style>path,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M126 29q-12-9-23 1q-9 11-7 23q2 10 10 18q-1 9-16 14q-20 2-25 25l-7 32-3 42q1 10 6 1l8-32 16-38-1 42 5 18-7 45-3 38q-18 16-10 18q13 3 22-7l8-44 16-41 15 42 8 44q11 10 23 7q7-2-10-17l-1-39-9-45 5-19-1-41 16 38 8 32q6 9 6-1l-3-42-8-32q-5-23-23-25q-14-4-16-14q10-10 12-19q2-13-6-24Z"/>
+<circle cx="121" cy="42" r="2.5"/><path d="M116 75l9 2m-23 75q8-10 21 0q-12 12-21 0Zm11 18h3M124 42h105m-104 35 104 5m-107 69 107 5m-113 14 113 5"/>
+<text x="236" y="47">I</text><text x="236" y="87">II</text><text x="236" y="161">III</text><text x="236" y="180">IV</text>
+</svg>

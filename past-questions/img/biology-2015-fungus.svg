@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="220" viewBox="0 0 445 220" role="img">
+<title>Three stages of fungal reproduction</title>
+<style>path,circle,ellipse{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<defs>
+<path id="pair" d="M-64 126q-5-20 7-38q12-14 36-14h42q24 0 36 14q12 18 7 38m-123-1q1-26 18-30l22 1m77 29q-1-26-18-30l-22 1"/>
+</defs>
+<use href="#pair" x="80"/><use href="#pair" x="225"/><use href="#pair" x="367"/>
+<path d="M60 76q14-8 20 1q7-9 20-1l-4 19q-10 0-16-8q-7 8-16 8Z" fill="#404040"/>
+<path d="M204 75q13-8 21-2q10-5 22 2l-3 22-39 0Z" fill="#333"/>
+<ellipse cx="367" cy="82" rx="25" ry="16" fill="#444"/>
+<path d="M37 67h5m86-1h5m47 1h5m85-2h5m51 1h5m82-2h5M225 51v21m142-23v17"/>
+<text x="185" y="43">Gametangia</text><text x="360" y="39">I</text>
+</svg>

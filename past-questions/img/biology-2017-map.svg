@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="199" viewBox="0 0 270 199" role="img">
+<title>Map of Nigeria divided into four labelled vegetation zones</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<defs>
+<clipPath id="outline"><path d="M43 42Q52 33 67 36L84 43 115 46 134 42 147 29 170 23 183 27 201 43 205 55 193 66 188 86 177 105 173 123 163 134 155 150 139 148 128 166 111 178 91 176 84 157 62 151 64 135 45 137 42 125 37 121 32 106 34 92 40 79 40 64Z"/></clipPath>
+</defs>
+<g clip-path="url(#outline)">
+<rect x="30" y="22" width="180" height="158" fill="#f8f8f8"/>
+<path d="M31 40Q70 43 115 47Q144 55 165 47Q190 44 210 52V92Q191 96 178 97Q164 88 153 104Q144 116 139 102Q128 83 111 86L94 76Q68 77 58 92L31 113Z" style="fill:#575757;stroke:none"/>
+<path d="M35 124Q69 109 83 117Q98 117 112 132Q124 144 139 130Q149 119 165 126L169 182H34Z" style="fill:#8d8d8d;stroke:none"/>
+</g>
+<path d="M43 42Q52 33 67 36L84 43 115 46 134 42 147 29 170 23 183 27 201 43 205 55 193 66 188 86 177 105 173 123 163 134 155 150 139 148 128 166 111 178 91 176 84 157 62 151 64 135 45 137 42 125 37 121 32 106 34 92 40 79 40 64Z" fill="none"/>
+<text x="176" y="41">I</text><text x="143" y="76" style="fill:white">II</text><text x="114" y="114">III</text><text x="91" y="146" style="fill:white">IV</text>
+</svg>
