@@ -464,7 +464,7 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2007-q9": "Five p electrons occupy the three p orbitals with one electron unpaired, so the answer is one.",
   "chemistry-2007-q15": "A supersaturated solution contains more dissolved solute than a stable saturated solution at the same temperature. It is metastable.",
   "chemistry-2007-q24": "Dissolution of NaOH in water is exothermic. A spontaneous dissolution proceeds with decreasing Gibbs free energy under suitable constant-temperature and pressure conditions; entropy change cannot be assumed positive solely from dispersal.",
-  "chemistry-2007-q26": "Activation energy is measured from the reactants’ energy level to the peak. The catalysed path has the lower peak, approximately 45 kJ versus 50 kJ for the uncatalysed path. The source key gives no answer for this item.",
+  "chemistry-2007-q26": "Activation energy is the height from the reactants to the peak, not the peak energy alone. The reactants start at 15 kJ. Catalysed: 45 − 15 = 30 kJ. Uncatalysed: 50 − 15 = 35 kJ. This question uses our substituted Myschool graph.",
   "chemistry-2007-q27": "Increasing both temperature and reactant concentration generally increases the frequency of effective collisions and speeds this reaction.",
   "chemistry-2007-q32": "Passing steam over hot coke produces water gas, mainly carbon monoxide and hydrogen.",
   "chemistry-2007-q33": "Steam passed over hot coke forms water gas: C + H₂O(g) → CO + H₂.",
