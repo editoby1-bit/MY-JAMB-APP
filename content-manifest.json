@@ -2396,8 +2396,8 @@
       "bytes": 33288
     },
     "teach/chemistry.js": {
-      "sha256": "3d5e919ad527e2e2310c0afc913be721feb8131511e514f8477ae520c70d5d41",
-      "bytes": 77906
+      "sha256": "008052c645c2b3a600e413ef4f5ba91fb74076c4c63d53477ea1be6a571dc63f",
+      "bytes": 77855
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2760,8 +2760,8 @@
       "bytes": 787
     },
     "past-questions/chemistry-2007.js": {
-      "sha256": "872070d85c60f255f579d5b65fafe3d8547ed0ad39adf0816a7a6a7b789a6f19",
-      "bytes": 36337
+      "sha256": "686215d3b93eb6828c43a33d88e495ac4c43b54a53196097837afd859e3a7337",
+      "bytes": 36091
     },
     "past-questions/img/chemistry-2007-q26.svg": {
       "sha256": "2257599682b60e9ff2e3cd79c6bd3ea3de391b319afeb2e16115cff5ec5df71a",
@@ -2808,5 +2808,5 @@
       "bytes": 1019
     }
   },
-  "version": "d48023f775a067ff"
+  "version": "73c74e2263990deb"
 }

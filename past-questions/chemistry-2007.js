@@ -571,7 +571,7 @@ QUESTION_BANK.chemistry.push(...[
       3
     ],
     "printedKey": "*",
-    "question": "In the diagram, the respective activation energies for the catalysed and uncatalysed reactions in kJ are. Editorial note: We substituted this graph and question at our discretion using the Myschool version because the graph in the supplied paper is unclear.",
+    "question": "In the diagram, the respective activation energies for the catalysed and uncatalysed reactions in kJ are",
     "options": [
       "50 and 45",
       "45 and 50",
@@ -579,7 +579,7 @@ QUESTION_BANK.chemistry.push(...[
       "30 and 35"
     ],
     "answer": 3,
-    "explanation": "Activation energy is the difference between the peak and the reactants’ energy. Reactants start at 15 kJ. For the catalysed path, 45 − 15 = 30 kJ; for the uncatalysed path, 50 − 15 = 35 kJ. The graph has been redrawn from the Myschool version, which differs from the supplied paper.",
+    "explanation": "Activation energy is the difference between the peak and the reactants’ energy. Reactants start at 15 kJ. For the catalysed path, 45 − 15 = 30 kJ; for the uncatalysed path, 50 − 15 = 35 kJ.",
     "topic": "reaction-rates",
     "diagram": "<img src=\"past-questions/img/chemistry-2007-q26.svg\" alt=\"Energy profile: reactants at 15 kJ, catalysed peak at 45 kJ, uncatalysed peak at 50 kJ, and products near zero.\" loading=\"lazy\">",
     "reference": "https://myschool.ng/classroom/chemistry/72243?c_page=8&page=697",
