@@ -260,6 +260,11 @@
         "past-questions/biology-2018.js",
         "past-questions/biology-2019.js",
         "past-questions/biology-2020.js",
+        "past-questions/biology-2021.js",
+        "past-questions/biology-2022.js",
+        "past-questions/biology-2023.js",
+        "past-questions/biology-2024.js",
+        "past-questions/biology-2025.js",
         "key-points-review-biology.js",
         "teach/biology.js",
         "teach/biology-topics.js",
@@ -353,7 +358,16 @@
         "past-questions/img/biology-2017-teeth.svg",
         "past-questions/img/biology-2017-wind.svg",
         "past-questions/img/biology-2019-dna.svg",
-        "past-questions/img/biology-2020-vertebra.svg"
+        "past-questions/img/biology-2020-vertebra.svg",
+        "past-questions/img/biology-2021-digestive.svg",
+        "past-questions/img/biology-2021-dna.svg",
+        "past-questions/img/biology-2021-flower.svg",
+        "past-questions/img/biology-2021-liver.svg",
+        "past-questions/img/biology-2022-bird.svg",
+        "past-questions/img/biology-2022-cell.svg",
+        "past-questions/img/biology-2023-bird.svg",
+        "past-questions/img/biology-2023-vertebra.svg",
+        "past-questions/img/biology-2025-snail.svg"
       ],
       "years": {
         "2001": 49,
@@ -375,18 +389,23 @@
         "2017": 40,
         "2018": 40,
         "2019": 40,
-        "2020": 40
+        "2020": 40,
+        "2021": 40,
+        "2022": 40,
+        "2023": 41,
+        "2024": 40,
+        "2025": 40
       },
-      "count": 999,
-      "repeats": 109,
+      "count": 1200,
+      "repeats": 174,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 52,
-        "none": 50
+        "multi": 64,
+        "none": 63
       },
-      "gameCount": 897,
-      "memoryCount": 363
+      "gameCount": 1073,
+      "memoryCount": 448
     },
     "government": {
       "scripts": [
@@ -2385,8 +2404,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "8a85727b9c08cc309d4ea6a34b3c707a4dd9283bf6a53311cc1cde1ef9e031fd",
-      "bytes": 228556
+      "sha256": "192766098b99acf9c473165ba0369d0325c8ce71789670473c7efed0db3fa608",
+      "bytes": 258733
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2573,8 +2592,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "df03398d6b9dd07d05c4ab9dc9c3896803063d1caf533b24c6a30b20b47da917",
-      "bytes": 72058
+      "sha256": "81b98b6f7d83baa4e2983eaceb616c2137e0601ad74914962c85a153a4579f44",
+      "bytes": 93075
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2867,7 +2886,63 @@
     "past-questions/img/biology-2019-dna.svg": {
       "sha256": "bc9a6242e658cebf1a664fd0707d960f81039ac9c12e88a40142e2648dd2b0db",
       "bytes": 993
+    },
+    "past-questions/biology-2022.js": {
+      "sha256": "93dbd2d7835826538db5299f4025fa0895ec4bf2cdaa234a557126c1f4920eb9",
+      "bytes": 29775
+    },
+    "past-questions/img/biology-2022-bird.svg": {
+      "sha256": "cfe074a97e98d593173c465e0692ff4678cc6cf2cf01dc4fee123cbe48973c24",
+      "bytes": 837
+    },
+    "past-questions/img/biology-2022-cell.svg": {
+      "sha256": "33eae83e1dba8c49659ffb6e855afc52a9407ef7b33ee82be5db98f3ddf051c0",
+      "bytes": 825
+    },
+    "past-questions/biology-2021.js": {
+      "sha256": "68913891bf68d397976923349a76d2ca07f3bac56d1667cb0790df34c2175033",
+      "bytes": 30986
+    },
+    "past-questions/biology-2023.js": {
+      "sha256": "5a307756b01e9581a2f623a6a1ce32c8a731f114934cc29e1a155048c2589551",
+      "bytes": 28878
+    },
+    "past-questions/biology-2024.js": {
+      "sha256": "7f010520ba824290e7b66197572d88e8219b51960398f55f571ab9ddd7a7425b",
+      "bytes": 31572
+    },
+    "past-questions/biology-2025.js": {
+      "sha256": "2b4f160a1505446994bf342dfea6e66f7c56dac745b602ea8ae1e009221074cc",
+      "bytes": 29761
+    },
+    "past-questions/img/biology-2021-digestive.svg": {
+      "sha256": "6a5e48a6b4e962010fddd69a41a85ab098495fc2790f6a6ec775dc0929dbddb5",
+      "bytes": 853
+    },
+    "past-questions/img/biology-2021-dna.svg": {
+      "sha256": "a2e137c39102eb44068a8811ad111dd308f3ecc231c139266a775466d57de279",
+      "bytes": 697
+    },
+    "past-questions/img/biology-2021-flower.svg": {
+      "sha256": "24c0f0a543ed1517207db96010c007f4763037c00a138f7dd3644e3f555a57e1",
+      "bytes": 880
+    },
+    "past-questions/img/biology-2021-liver.svg": {
+      "sha256": "3ad1b69b9b5e7c604ee2fe02a1c07debb55960e60990625ebadcd04fb9811294",
+      "bytes": 827
+    },
+    "past-questions/img/biology-2023-bird.svg": {
+      "sha256": "1ca2c9fc860f3fbcceec564b378a84ca33dc22688f7add8a703243af68f529d7",
+      "bytes": 750
+    },
+    "past-questions/img/biology-2023-vertebra.svg": {
+      "sha256": "2ea7720dd01ded737c5edb60460d899983e8673f6ab154c8504e14786acf90f4",
+      "bytes": 1203
+    },
+    "past-questions/img/biology-2025-snail.svg": {
+      "sha256": "cc90f29d261ed983bfcdde0e6e25651563ffe7fe295d5bbb9cf618554e62e700",
+      "bytes": 1240
     }
   },
-  "version": "078810c3f4594d8b"
+  "version": "6b0117d583e6df47"
 }

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="226" viewBox="0 0 285 226">
+<title>Double helix with one label and two leaders</title><rect width="285" height="226" fill="#fff"/>
+<style>path{fill:none;stroke:#222;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}text{font:15px sans-serif;fill:#222}</style>
+<path d="M88 16q-67 44-24 70q64 40 36 71q-55 38-30 60M100 17Q135 43 82 78Q35 107 69 137q65 44 37 79M78 17q-66 45-19 73q62 40 32 65q-47 39-29 63M106 15q39 27-19 68q-49 31-12 57q66 48 37 77"/>
+<path d="m73 27 34 1m-43 12h46M54 55h44M50 67h36m-31 33 52 14m-56 2 59 15m-50 0 38 16m-28 30 40 2m-52 10 59 2m-58 10 54 5M94 60l94 13-91 38"/>
+<text x="198" y="77">I</text></svg>

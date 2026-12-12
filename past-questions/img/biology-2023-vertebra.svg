@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="215" viewBox="0 0 320 215">
+<title>Vertebra with the visible numbered leaders and two partly obscured leaders</title>
+<rect width="320" height="215" fill="#fff"/>
+<g fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M108 42q12-3 20-17q13 12 31 16q21 9 25 29l26-5q9 1 5 11l-11 14q-6 8 2 16q9 2 19-12q6-9 11-3l-4 15 17 2q6 5-3 9l-15 6q-5 3 0 9l9 3q5 4-2 9l-9 8-10 14q-11 1-19-10l-35-21q-28 11-61 0l-27 15q-10 8-19 21q-12 0-11-8l-10 5q-10-3-8-12l21-21q2-6-8-5l-5-8-4-7q-2-9 5-11l19 11q7 5 11-4l-10-12-1-11q1-8 10-6l15 7q5-12 25-26Z"/>
+<path d="M89 72q21-26 42-28q29 8 46 26M104 92q10-20 33-20q29 1 37 22q2 19-28 25q-23 7-41-7q-11-10-1-20Zm-4 39q3-15 32-13q25-1 38 12q8 13-16 22q-25 7-53-4q-13-7-1-17Z"/>
+<ellipse cx="90" cy="113" rx="5" ry="9" transform="rotate(24 90 113)"/>
+<ellipse cx="176" cy="113" rx="5" ry="9" transform="rotate(-24 176 113)"/>
+<path d="M130 25h142M172 75h100M236 109h36l-49 45M89 118v86h107M137 144v44h115"/>
+</g>
+<g fill="#222" font-family="sans-serif" font-size="16"><text x="280" y="30">I</text><text x="280" y="80">II</text><text x="280" y="114">III</text></g>
+</svg>
