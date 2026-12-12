@@ -47,7 +47,9 @@ QUESTION_BANK.chemistry.push(...[
     "teachKey": "chemistry-2019-q3",
     "year": 2019,
     "paperQuestion": 3,
-    "source": "UTME Chemistry 2019",
+    "source": "UTME Chemistry 2019 revised printing",
+    "sourceAttributionNote": "Stepwise classifies the parallel as Chemistry 2000 Q46; this occurrence follows the numbering of the 2019 revised printing.",
+    "parallelSource": "https://stepwise.ng/q/jamb-chemistry-2000-ume-q46/",
     "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
     "sourcePages": [
       5
@@ -110,7 +112,9 @@ QUESTION_BANK.chemistry.push(...[
     "teachKey": "chemistry-2019-q6",
     "year": 2019,
     "paperQuestion": 6,
-    "source": "UTME Chemistry 2019",
+    "source": "UTME Chemistry 2019 revised printing",
+    "sourceAttributionNote": "Myschool dates the parallel item to JAMB 2000. The scanned publisher labels this occurrence as the 2019 revised paper.",
+    "parallelSource": "https://myschool.ng/classroom/chemistry/1490",
     "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
     "sourcePages": [
       5

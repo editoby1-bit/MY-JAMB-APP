@@ -1,6 +1,6 @@
 # Chemistry 2021 source and marking review
 
-All 40 printed questions in the revised paper are included. Q1–34 are on page 1 of `CHEMISTRY QUESTIONS FROM 2021 TO 2025.pdf`. Q35–40 are on page 2. The matching heading `JAMB/UTME 2021 REVISED ANSWERS: CHEMISTRY` is visible on page 1 of the user's earlier `BIOLOGY QUESTIONS FROM 2011 TO 2020.pdf`, above the Biology 2021 heading. The supplied key is recorded as publisher provenance. The paper does not require a separate figure.
+All 40 printed questions in the revised paper are included. Q1–34 are on page 1 of `CHEMISTRY QUESTIONS FROM 2021 TO 2025.pdf`. Q35–40 are on page 2. The matching heading `JAMB/UTME 2021 REVISED ANSWERS: CHEMISTRY` is visible on page 1 of the user's earlier `BIOLOGY QUESTIONS FROM 2011 TO 2020.pdf`, above the Biology 2021 heading. Page 1 of the separately supplied `CHEMISTRY ANSWERS FROM 2021TO 2025.pdf` confirms all 40 letters. They are recorded as publisher provenance. The paper does not require a separate figure.
 
 | Printed items | Editorial ruling |
 | --- | --- |
@@ -15,4 +15,4 @@ All 40 questions have a stable ID, prepared Teach Me and a mapped Key Points les
 
 ## Later scan pages
 
-The same upload also includes 2022 on PDF pages 3–4, 2023 on pages 5–6, 2024 on pages 7–8, and 2025 on pages 9–10. The upload includes a visible key section for 2022, 2024 and 2025. The 2022 key clips at the bottom of page 4. A separate 2023 key is not evident on these pages. These later papers are outside the 2021 completion and have not been added to the release branch. The next intake is 2022, starting below the Physics key on page 3.
+The same upload also includes 2022 on PDF pages 3–4, 2023 on pages 5–6, 2024 on pages 7–8, and 2025 on pages 9–10. The separately supplied answer PDF includes complete blocks for all five papers. The 2022–2025 decisions and verification are documented in the [later batch review](chemistry-2022-2025-review.md).

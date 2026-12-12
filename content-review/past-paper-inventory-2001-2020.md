@@ -46,3 +46,6 @@ Biology 2021, 2022, 2024 and 2025 contain 40 imported questions each. Biology 20
 ## Chemistry checkpoint integration
 
 The recovered Chemistry checkpoint contains 2001–2020, including all 37 slots of its supplied 2019 printing. The [Chemistry integration record](chemistry-2001-2020-integration.md) supersedes the earlier Chemistry counts and lists the 952 playable questions by paper. The new scan also supplied [Chemistry 2021](chemistry-2021-review.md) with 40 playable questions, for 992 in Chemistry through 2021.
+
+
+The [Chemistry 2022–2025 intake](chemistry-2022-2025-review.md) adds 40 playable questions per year, bringing Chemistry through 2025 to 1,152 playable questions.

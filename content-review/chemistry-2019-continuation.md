@@ -11,3 +11,8 @@ Potential repeats for coordinated comparison include Q5 chromatography, Q7 Charl
 Q2: specified equal solution concentrations; D. Q3: selected historical tetrachloromethane A, supported by https://myschool.ng/classroom/chemistry/1571 and https://stepwise.ng/q/jamb-chemistry-2000-ume-q46/; the source section's historical-year attribution remains unresolved. Q13: replaced ethane with ethene to agree with the equation, giving A. Q18: D in the textbook fine/specialty-versus-bulk classification. Q20: specified Cu²⁺, giving C. Q29: source crop appears to show B and C as sp² and D as sp³; changed C to sp³d as an editorial distractor and selected D, rather than attributing that distractor to the source. Q30: accepted B and D because both acidified and dilute alkaline permanganate lose purple colour when reacting; alkaline solution can form brown MnO₂. See https://uou.ac.in/sites/default/files/slm/CHE%28N%29-101.pdf and https://www.chemguide.uk/organicprops/alkenes/kmno4.html.
 
 These rulings supersede conflicting pending lists above. Full independent paper review, source-year reconciliation where noted, diagram rendering and browser/offline checks remain outstanding.
+
+
+## Attribution resolution
+
+Q3 and Q6 are identified as occurrences in the publisher’s revised 2019 printing. The question metadata also records the parallel source that dates the material to 2000. The 2019 tag identifies the printing in this archive. An official first-use year remains unconfirmed. The revised printing ends at Q37. Chromium checks passed on the complete 37-item paper.

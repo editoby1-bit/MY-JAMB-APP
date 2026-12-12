@@ -17,6 +17,6 @@ The static checks cover duplicate IDs, numbering, provenance fields, answer inde
 
 ## Continuation
 
-A subsequent source upload supplied the missing 2021 paper. Its 40 questions and source rulings are recorded in the [2021 review](chemistry-2021-review.md). Together the two imports contain 992 playable questions. Continue at Chemistry 2022 in the new source.
+A subsequent source upload supplied the missing 2021 paper. Its 40 questions and source rulings are recorded in the [2021 review](chemistry-2021-review.md). Those two imports contain 992 playable questions. The [2022–2025 import](chemistry-2022-2025-review.md) adds another 160, for 1,152 through 2025.
 
 Chromium 156 passed all 20 printed paper flows at phone width after a fresh offline reload. Checks verified printed labels, option text and order, question figures, prepared Teach Me, mapped lesson access, and end-of-paper scoring with alternate and neutral credit. The repository’s content-loading, offline-status, Chemistry preview and topic-practice verdict tests also passed.
