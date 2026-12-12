@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 220">
+<rect width="455" height="220" fill="#fff"/>
+<g fill="none" stroke="#202b3c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 119C56 83 137 58 192 62c54-3 111 18 140 37 20 13 20 46-5 58-28 16-65-1-88 11-41 33-83 38-129 12-27-15-92-33-74-61z"/>
+<path d="M30 119C54 76 134 50 192 55c57-1 116 15 146 41 22 20 22 50-6 66-29 18-67 0-90 13-42 38-90 39-139 11-38-18-96-37-73-67z" stroke-dasharray="1 5"/>
+<path d="M101 138c24-20 56-15 80-3 14 7 33 7 52 12-15 11-30 17-55 13-21-7-46 13-65 10"/>
+<ellipse cx="204" cy="97" rx="27" ry="21"/><ellipse cx="234" cy="104" rx="10" ry="12"/>
+<circle cx="126" cy="98" r="5"/><circle cx="154" cy="117" r="5"/><circle cx="126" cy="151" r="4"/><circle cx="257" cy="137" r="5"/><circle cx="277" cy="103" r="4"/>
+<circle cx="75" cy="122" r="6"/><path d="m72 115-9-13m16 12 8-11m-6 20 12 6m-20-1-5 12m-1-16-12 5"/>
+<circle cx="308" cy="130" r="8"/><path d="m302 122-8-13m16 12 7-14m-2 22 14 1m-18 6 9 14m-17-13-8 12m5-20-12 1"/>
+<path d="M126 95V28m77 55V28m33 67 28-67m54 102h80"/>
+</g><g font-family="sans-serif" font-size="18" fill="#202b3c"><text x="121" y="20">I</text><text x="196" y="20">II</text><text x="259" y="20">III</text><text x="411" y="136">IV</text></g></svg>

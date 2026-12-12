@@ -137,13 +137,20 @@
       try {
         const storage = await cache();
         const urls = new Set(storage ? (await storage.keys()).map(req => req.url) : []);
-        const shell = await caches.open('jamb-app-v3');
-        const shellUrls = new Set((await shell.keys()).map(req => req.url));
         const localAssets = [...document.scripts].map(script => script.getAttribute('src'))
           .concat([...document.querySelectorAll('link[rel="stylesheet"][href]')].map(link => link.getAttribute('href')))
           .filter(src => src && new URL(src, base).origin === base.origin && !src.startsWith('blob:'));
         const shellFiles = ['index.html', 'content-manifest.json', ...localAssets];
-        const shellReady = shellFiles.every(file => shellUrls.has(urlFor(file)));
+        const shellCaches = (await caches.keys()).filter(name => name.startsWith('jamb-app-'));
+        let shellReady = false;
+        for (const name of shellCaches) {
+          const shell = await caches.open(name);
+          const shellUrls = new Set((await shell.keys()).map(req => req.url));
+          if (shellFiles.every(file => shellUrls.has(urlFor(file)))) {
+            shellReady = true;
+            break;
+          }
+        }
         for (const [subject, pkg] of Object.entries(manifest.subjects)) {
           if (shellReady && [...pkg.scripts, ...pkg.images].every(file => urls.has(urlFor(file) + '?content=' + manifest.files[file].sha256))
             && pkg.images.every(file => urls.has(urlFor(file)))) next.add(subject);
@@ -164,7 +171,7 @@
     if (data.schema !== 1 || !data.subjects || !data.files) throw new Error('Invalid content manifest');
     // Restrict manifest entries to this app's own files.
     for (const [file, entry] of Object.entries(data.files)) {
-      if (!(/^(past-questions|teach|booklet)\/[a-zA-Z0-9_./-]+$/.test(file) || /^key-points-(review-(literature|physics|chemistry)|physics-figures)\.js$/.test(file))
+      if (!(/^(past-questions|teach|booklet)\/[a-zA-Z0-9_./-]+$/.test(file) || /^key-points-(review-(biology|literature|physics|chemistry)|physics-figures)\.js$/.test(file))
         || file.includes('..') || !/^[a-f0-9]{64}$/.test(entry.sha256)) throw new Error('Invalid content path');
     }
     try { await storage?.put(urlFor('content-manifest.json'), response); } catch (_) { /* Online use still works. */ }

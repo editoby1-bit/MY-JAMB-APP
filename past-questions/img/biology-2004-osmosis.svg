@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 565 230" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Osmosis set-up</title>
+  <desc id="figure-desc">Beaker containing salt solution and a hollowed yam tuber. The tuber's hollow contains water.</desc>
+  <rect width="565" height="230" fill="white"/>
+  <g stroke="#253345" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#e2eef8" d="M41 127H268V183Q268 200 251 201H57Q41 200 41 183Z"/>
+    <path fill="#f0e6d4" d="M61 57H83L127 176H170L224 51H248L184 201H113Z"/>
+    <path fill="#d7eaf8" d="M91 79H212L170 176H127Z"/>
+    <path fill="none" d="M32 35Q41 35 41 44V183Q41 200 57 201H251Q268 200 268 183V44Q268 35 279 35M21 201H289"/>
+    <path fill="none" d="M107 97H131M153 97H178M112 115H133M148 115H184M121 135H145M153 151H177M50 145H70M55 163H83M62 181H86M229 171H254M213 187H247"/>
+    <path fill="none" d="M232 58H328M187 99H328M269 133H328M239 179H328"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="21" fill="#253345">
+    <text x="339" y="65">Hollowed yam tuber</text>
+    <text x="339" y="106">Water</text>
+    <text x="339" y="140">Beaker</text>
+    <text x="339" y="186">Salt solution</text>
+  </g>
+</svg>

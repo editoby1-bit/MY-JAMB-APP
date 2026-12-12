@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Mammalian vertebral column</title>
+  <desc id="figure-desc">A curved vertebral column with bracket I at the left-hand end and bracket II just after the stretch with long downward projections.</desc>
+  <rect width="520" height="242" fill="white"/>
+  <defs>
+    <path id="small" d="M-8 -4L-5 -9L0 -8L3 -13L5 -8L8 -5L7 4L2 6L-3 5L-8 3Z"/>
+    <path id="ribbed" d="M-10 0L-7 -7L-3 -6L0 -15L3 -7L8 -6L10 0L7 5L2 6L2 17L-2 25L-5 14L-4 5L-9 4Z"/>
+    <path id="wide" d="M-11 0L-8 -7L-3 -7L-2 -13L3 -13L4 -7L10 -7L12 -1L9 5L5 7L6 15L1 13L-3 7L-9 5Z"/>
+  </defs>
+  <g stroke="#263547" stroke-width="2" fill="#faf7ee" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#small" transform="translate(29 99) rotate(58)"/>
+    <use href="#small" transform="translate(41 114) rotate(42)"/>
+    <use href="#small" transform="translate(54 126) rotate(38)"/>
+    <use href="#small" transform="translate(68 134) rotate(25)"/>
+    <use href="#small" transform="translate(83 139) rotate(15)"/>
+    <use href="#small" transform="translate(99 141) rotate(-5)"/>
+    <use href="#ribbed" transform="translate(116 137) rotate(-22)"/>
+    <use href="#ribbed" transform="translate(133 128) rotate(-26)"/>
+    <use href="#ribbed" transform="translate(149 117) rotate(-31)"/>
+    <use href="#ribbed" transform="translate(165 105) rotate(-34)"/>
+    <use href="#ribbed" transform="translate(182 92) rotate(-36)"/>
+    <use href="#ribbed" transform="translate(198 81) rotate(-27)"/>
+    <use href="#ribbed" transform="translate(216 74) rotate(-15)"/>
+    <use href="#ribbed" transform="translate(232 70) rotate(-9)"/>
+    <use href="#wide" transform="translate(252 70) rotate(4)"/>
+    <use href="#wide" transform="translate(273 72) rotate(8)"/>
+    <use href="#wide" transform="translate(294 76) rotate(15)"/>
+    <use href="#wide" transform="translate(314 85) rotate(23)"/>
+    <use href="#wide" transform="translate(332 96) rotate(41)"/>
+    <use href="#wide" transform="translate(347 111) rotate(57)"/>
+    <use href="#wide" transform="translate(359 128) rotate(62)"/>
+    <use href="#small" transform="translate(370 145) rotate(60)"/>
+    <use href="#small" transform="translate(382 157) rotate(53)"/>
+    <use href="#small" transform="translate(393 170) rotate(43)"/>
+    <use href="#small" transform="translate(404 181) rotate(40)"/>
+    <use href="#small" transform="translate(415 190) rotate(31)"/>
+    <path d="M415 192Q432 206 445 192Q468 172 479 135" fill="none"/>
+    <path d="M22 90V59H92V128M243 56V43H367V133" fill="none"/>
+  </g>
+  <g fill="#263547" font-family="Arial,sans-serif" font-weight="bold" font-size="24" text-anchor="middle">
+    <text x="56" y="47">I</text>
+    <text x="303" y="31">II</text>
+  </g>
+</svg>

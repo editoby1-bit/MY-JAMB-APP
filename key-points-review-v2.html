@@ -303,7 +303,7 @@ function loadBiologyQuestions(){
    script.onerror=()=>{script.remove();reject(new Error('Unable to load '+src));};
    document.head.appendChild(script);
   });
-  if (!window.TEACH_TOPICS?.biology) await load('key-points-biology-preview-topics.js?v=1');
+  if (!window.TEACH_TOPICS?.biology) await load('teach/biology-topics.js?v=biology-papers-2001-2009');
   const files=await previewYearFiles('biology',['past-questions/biology-2010.js']);
   const loadedYears=new Set(window.QUESTION_BANK.biology.map(q=>q.year));
   for (const file of files) {
@@ -335,9 +335,15 @@ function verifiedQuestionYears(q, questions) {
  const signature = repeatSignature(q);
  const choices = new Set((q.options || []).map(norm));
  const years = new Set();
+ const reviewed = currentSubject === 'biology' ? window.TEACH_TOPICS?.biology?.repeats : null;
+ const group = reviewed?.[q.id];
  for (const item of questions) {
-  if (repeatSignature(item) !== signature) continue;
   if (!/^(19|20)\d{2}$/.test(String(item.year))) continue;
+  if (group) {
+   if (reviewed[item.id] === group) years.add(Number(item.year));
+   continue;
+  }
+  if (repeatSignature(item) !== signature) continue;
   const other = new Set((item.options || []).map(norm));
   let shared = 0;
   for (const choice of choices) if (other.has(choice)) shared++;
@@ -379,7 +385,14 @@ function renderTopicPractice(){
  const credit=q.keyVerdict==='noanswer';
  const correct=credit||right.includes(selected);
  const scored=Object.entries(p.answers).filter(([i,a])=>{const x=p.questions[Number(i)];return x.keyVerdict==='noanswer'||x.answer===a||(x.alsoAccept||[]).includes(a)}).length;
- panel.innerHTML='<h2>📝 '+(currentSubject==='economics'?'Economics':currentSubject==='commerce'?'Commerce':currentSubject==='accounting'?'Accounting':currentSubject==='mathematics'?'Mathematics':currentSubject==='english'?'English':currentSubject==='crs'?'CRS':currentSubject==='literature'?'Literature':currentSubject==='biology'?'Biology':'Government')+' · '+(p.mode==='quick'?'Quick Understanding Check':'Topic Past Questions')+'</h2><p class="small">'+escapePractice(lessons.find(x=>x.id===p.lesson)?.new.title)+' · Question '+(p.index+1)+' of '+p.questions.length+' · '+Object.keys(p.answers).length+' answered · '+scored+' correct</p>'+(verifiedQuestionYears(q,(window.QUESTION_BANK[currentSubject]||[])).length?'<span class="jamb-year">JAMB '+verifiedQuestionYears(q,(window.QUESTION_BANK[currentSubject]||[])).map(escapePractice).join(' · ')+'</span>':'')+(currentSubject==='accounting'?renderAccountingQuestion(q):'<p><strong>'+escapePractice(q.question)+'</strong></p>')+((cleanMusicHistoryVenn(q)||q.diagram)?'<div class="practice-diagram" style="margin:12px 0 18px;max-width:100%;overflow-x:auto">'+(cleanMusicHistoryVenn(q)||q.diagram)+'</div>':'')+
+ const years = verifiedQuestionYears(q, window.QUESTION_BANK[currentSubject] || []);
+ const stem = currentSubject === 'accounting' ? renderAccountingQuestion(q)
+  : '<p><strong>' + escapePractice(q.question).replace(/\n/g,'<br>') + '</strong></p>';
+ const figure = cleanMusicHistoryVenn(q) || q.diagram;
+ const diagram = figure ? '<div class="practice-diagram" style="margin:12px 0 18px;max-width:100%;overflow-x:auto">' + figure + '</div>' : '';
+ const prompt = currentSubject === 'biology' && /\b(?:diagram|table) above\b/i.test(q.question)
+  ? diagram + stem : stem + diagram;
+ panel.innerHTML='<h2>📝 '+(currentSubject==='economics'?'Economics':currentSubject==='commerce'?'Commerce':currentSubject==='accounting'?'Accounting':currentSubject==='mathematics'?'Mathematics':currentSubject==='english'?'English':currentSubject==='crs'?'CRS':currentSubject==='literature'?'Literature':currentSubject==='biology'?'Biology':'Government')+' · '+(p.mode==='quick'?'Quick Understanding Check':'Topic Past Questions')+'</h2><p class="small">'+escapePractice(lessons.find(x=>x.id===p.lesson)?.new.title)+' · Question '+(p.index+1)+' of '+p.questions.length+' · '+Object.keys(p.answers).length+' answered · '+scored+' correct</p>'+(years.length?'<span class="jamb-year">JAMB '+years.map(escapePractice).join(' · ')+'</span>':'')+prompt+
  q.options.map((o,i)=>'<button class="answer '+(done&&!credit?(right.includes(i)?'correct':selected===i?'wrong':''):'')+'" data-answer="'+i+'" '+(done?'disabled':'')+'>'+String.fromCharCode(65+i)+'. '+escapePractice(o)+'</button>').join('')+
  (done?'<div class="feedback"><strong>'+(credit?'Attempt credited':correct?'✓ Correct':'✗ Not correct')+'</strong><p>Answer: '+(credit?'Question reviewed: any attempted answer receives credit':right.map(i=>String.fromCharCode(65+i)).join(' or '))+'</p><p>'+escapePractice(q.explanation||q.answerNote||'Review the correct answer above.')+'</p></div>':'')+
  '<div class="nav"><button id="practiceBack">'+(p.index?'← Previous':'← Close practice')+'</button><button id="practiceNext">'+(p.index===p.questions.length-1?'Finish':'Next →')+'</button></div>';

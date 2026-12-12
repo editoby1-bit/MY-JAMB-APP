@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 245" role="img">
+  <rect width="285" height="245" fill="white"/>
+  <defs>
+    <pattern id="cells" width="10" height="9" patternUnits="userSpaceOnUse">
+      <path d="M1 2 5 0 9 2 9 6 5 9 1 6Z" fill="none" stroke="#222" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#cells)" d="M85 200C59 199 35 169 23 132 8 89 18 34 42 21 60 10 72 26 68 49 64 70 69 81 82 80 96 78 101 63 97 48 90 20 108 7 131 17 162 31 170 64 163 104 157 144 135 173 113 195 104 204 97 207 85 200Z"/>
+    <path fill="white" d="M85 188C61 179 47 147 37 115 29 86 32 46 51 39 58 39 53 52 54 65 54 86 66 95 83 95 105 95 119 71 112 50 108 34 118 29 128 38 150 55 149 93 142 121 134 154 113 180 102 191Z"/>
+    <path fill="none" d="M84 170C81 191 83 213 76 232M91 173C87 201 98 217 89 237M99 174C102 200 94 223 101 233M106 172C114 196 104 210 111 226M79 167C76 185 75 207 67 218"/>
+    <path fill="#222" d="m76 104 4 5-5 5-3-5zm20-2 4 4-3 6-4-3zm17 5 4 5-5 5-3-5zm-27 8 4 4-3 6-5-2z"/>
+    <g fill="white"><circle cx="77" cy="147" r="4"/><circle cx="90" cy="156" r="4"/><circle cx="109" cy="144" r="4"/><circle cx="97" cy="137" r="4"/><circle cx="107" cy="159" r="4"/></g>
+    <path fill="none" d="M96 102 222 88M112 145 222 141 111 159M103 221H222"/>
+  </g>
+  <g fill="#222" font-family="sans-serif" font-size="17"><text x="231" y="93">I</text><text x="231" y="146">II</text><text x="231" y="226">III</text></g>
+</svg>

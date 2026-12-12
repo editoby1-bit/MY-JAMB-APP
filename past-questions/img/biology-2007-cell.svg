@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 265">
+<rect width="390" height="265" fill="#fff"/>
+<g fill="none" stroke="#202b3c" stroke-width="3" stroke-linecap="round">
+<path d="M27 39q9 3 14-10l5-16m163 0 5 15q2 10 16 11h14M22 219q17 1 19-18V58q-1-15-17-15m2 177h13q10 1 11 12v14m159 0v-10q2-13 17-15h20m-12-7q-17-1-18-18V55q1-10 16-11"/>
+<rect x="49" y="37" width="160" height="184" rx="24"/>
+<rect x="55" y="43" width="148" height="171" rx="21"/>
+<rect x="63" y="50" width="132" height="156" rx="18" stroke-width="2"/>
+<path d="M149 161q1-16 16-20h27v47l-15 14q-10 5-20-3-14-7-8-38z"/>
+<path d="m154 169 9 5-9 4 12 8m1-29 5 3-4 6m4 20 6-5"/>
+<path d="M202 82h99m-134 65h134m-130 24h130m-124 25h124"/>
+</g><g fill="#202b3c"><ellipse cx="79" cy="71" rx="5" ry="2.7"/><ellipse cx="101" cy="61" rx="5" ry="2.7"/><ellipse cx="124" cy="65" rx="5" ry="2.7"/><ellipse cx="153" cy="60" rx="5" ry="2.7"/><ellipse cx="177" cy="73" rx="5" ry="2.7"/><ellipse cx="81" cy="157" rx="5" ry="2.7"/><ellipse cx="82" cy="186" rx="5" ry="2.7"/><ellipse cx="100" cy="191" rx="5" ry="2.7"/><ellipse cx="122" cy="196" rx="5" ry="2.7"/><ellipse cx="132" cy="135" rx="5" ry="2.7"/><ellipse cx="116" cy="110" rx="5" ry="2.7"/></g>
+<g fill="#202b3c" font-family="sans-serif" font-size="17"><text x="311" y="88">I</text><text x="311" y="153">II</text><text x="311" y="177">III</text><text x="311" y="203">IV</text></g></svg>

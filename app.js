@@ -1006,11 +1006,15 @@
     }
 
     const printedNo = originalPaperNumber(state.currentIndex);
-    const isFullPaper = state.paperYear && state.paperLength === state.currentQuestions.length;
+    const selectionSize = state.currentQuestions.length;
+    const isFullSelection = state.paperYear && state.paperLength === selectionSize;
+    const expectedLast = state.paperLength + state.paperStart - 1;
+    const lastPrinted = isFullSelection ? originalPaperNumber(selectionSize - 1) : null;
+    const hasNumberingGaps = isFullSelection && lastPrinted != null && lastPrinted !== expectedLast;
     el.questionNumberBadge.textContent = printedNo != null
-      ? (isFullPaper
-        ? `Question ${printedNo} of ${state.paperLength + state.paperStart - 1}`
-        : `Question ${printedNo} · ${state.currentIndex + 1}/${state.currentQuestions.length} selected`)
+      ? (isFullSelection && !hasNumberingGaps
+        ? `Question ${printedNo} of ${expectedLast}`
+        : `Question ${printedNo} · ${state.currentIndex + 1}/${selectionSize} ${hasNumberingGaps ? 'available' : 'selected'}`)
       : `Question ${state.currentIndex + 1} of ${state.currentQuestions.length}`;
     // In lesson practice, use the app's established repeat index, which
     // checks the complete loaded subject bank and handles reordered options.
@@ -1827,6 +1831,7 @@
   }
 
   /* ── Key Points: the topic lessons, browsable on their own ── */
+  const SCIENCE_KEY_POINTS = new Set(['physics', 'chemistry', 'biology']);
   const KP_FREE_TOPICS = 3; // free users can open this many topics per subject
   async function openKeyPoints() {
     const sel = document.getElementById('kpSubjectSelect');
@@ -1921,6 +1926,7 @@
   }
 
   let kpRenderGeneration = 0;
+  let kpPreparation;
   async function renderKeyPoints() {
     const generation = ++kpRenderGeneration;
     const subject = document.getElementById('kpSubjectSelect').value;
@@ -1934,7 +1940,11 @@
     }
     document.getElementById('jambKeyPointsBody').textContent = 'Preparing ' + fmt(subject || 'subject') + ' lessons…';
     if (!subject) return;
-    const ready = await prepareContent([subject], `Preparing ${fmt(subject)}…`);
+    // The shared content loader prepares one package at a time.
+    if (kpPreparation) await kpPreparation;
+    if (generation !== kpRenderGeneration) return;
+    kpPreparation = prepareContent([subject], `Preparing ${fmt(subject)}…`);
+    const ready = await kpPreparation.finally(() => { kpPreparation = null; });
     if (generation !== kpRenderGeneration || document.getElementById('kpSubjectSelect').value !== subject) return;
     if (!ready) {
       if (topicPicker) topicPicker.innerHTML = '<option value="">Lessons unavailable — choose a subject to retry</option>';
@@ -1943,7 +1953,7 @@
     const t = window.TEACH_TOPICS?.[subject];
     const body = document.getElementById('jambKeyPointsBody');
     if (!t) { body.innerHTML = '<p class="jqc-sub">No lessons for this subject yet.</p>'; if (topicPicker) topicPicker.innerHTML = '<option value="">No lessons available</option>'; return; }
-    const science = subject === 'physics' || subject === 'chemistry';
+    const science = SCIENCE_KEY_POINTS.has(subject);
     // Count only usable, loaded past questions, including new-year repeats.
     const counts = {};
     (QUESTION_BANK[subject] || []).forEach(q => {
@@ -2484,7 +2494,7 @@
   function startKeyPointPractice(subject, topic, mode = 'past') {
     if (subject === 'crs' && mode === 'quick') { startCrsUnderstandingCheck(topic); return; }
     if (subject === 'literature' && mode === 'quick') { startLiteratureUnderstandingCheck(topic); return; }
-    const science = subject === 'physics' || subject === 'chemistry';
+    const science = SCIENCE_KEY_POINTS.has(subject);
     if (science && mode === 'quick') {
       const lesson = window.TEACH_TOPICS[subject].lessons[topic];
       const items = scienceQuickCheckItems(lesson.body);
@@ -2710,16 +2720,19 @@ function accountingFinancialQuestionHtml(value) {
     if (/^(19|20)\\d{2}$/.test(String(q.year))) years.add(Number(q.year));
     const yearText = [...years].sort((a,b) => a-b).join(' · ');
     const title = window.TEACH_TOPICS?.[p.subject]?.lessons?.[p.topic]?.title || 'Topic';
+    const questionHtml = '<div class="kp-inline-question">' + (['accounting','economics'].includes(p.subject) ? accountingFinancialQuestionHtml(q.question) : keyPointQuestionHtml(q.question)) + '</div>';
+    const diagramHtml = (q.diagram ? '<div class="kp-inline-diagram" role="group" aria-label="Diagram for this past question">' +
+        (/percentage for children is equivalent to/i.test(q.question) && p.subject === 'economics'
+          ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Pie chart showing children 40 percent, women 35 percent, men 25 percent"><circle cx="160" cy="160" r="145" fill="#fff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L160 15 A145 145 0 0 1 245.23 277.31 Z" fill="#d9ebff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L245.23 277.31 A145 145 0 0 1 15 160 Z" fill="#f9e8d5" stroke="#24344a" stroke-width="2"/><path d="M160 160 L15 160 A145 145 0 0 1 160 15 Z" fill="#e0f2e6" stroke="#24344a" stroke-width="2"/><g font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#14263c"><text x="205" y="84">Children</text><text x="205" y="106">40%</text><text x="97" y="217">Women</text><text x="97" y="239">35%</text><text x="246" y="188">Men</text><text x="246" y="210">25%</text></g></svg>'
+          : (p.subject === 'economics' ? economicsVectorDiagram(q.diagram) : q.diagram)) + '</div>' : '');
+    const questionWithDiagram = p.subject === 'biology' && /\b(?:diagram|table) above\b/i.test(q.question)
+      ? diagramHtml + questionHtml : questionHtml + diagramHtml;
     p.panel.innerHTML =
       '<h3>' + (p.mode === 'quick' ? '✨ Test Your Knowledge' : '📝 ' + escHtml(fmt(p.subject)) + ' · Topic Past Questions') + '</h3>' +
       '<p class="kp-inline-meta">' + escHtml(title) + ' · Question ' + (p.index + 1) + ' of ' +
       p.questions.length + ' · ' + Object.keys(p.answers).length + ' answered · ' + score + ' correct</p>' +
       (yearText ? '<span class="kp-inline-year">JAMB ' + escHtml(yearText) + '</span>' : '') +
-      '<div class="kp-inline-question">' + (['accounting','economics'].includes(p.subject) ? accountingFinancialQuestionHtml(q.question) : keyPointQuestionHtml(q.question)) + '</div>' +
-      (q.diagram ? '<div class="kp-inline-diagram" role="group" aria-label="Diagram for this past question">' +
-        (/percentage for children is equivalent to/i.test(q.question) && p.subject === 'economics'
-          ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Pie chart showing children 40 percent, women 35 percent, men 25 percent"><circle cx="160" cy="160" r="145" fill="#fff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L160 15 A145 145 0 0 1 245.23 277.31 Z" fill="#d9ebff" stroke="#24344a" stroke-width="2"/><path d="M160 160 L245.23 277.31 A145 145 0 0 1 15 160 Z" fill="#f9e8d5" stroke="#24344a" stroke-width="2"/><path d="M160 160 L15 160 A145 145 0 0 1 160 15 Z" fill="#e0f2e6" stroke="#24344a" stroke-width="2"/><g font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#14263c"><text x="205" y="84">Children</text><text x="205" y="106">40%</text><text x="97" y="217">Women</text><text x="97" y="239">35%</text><text x="246" y="188">Men</text><text x="246" y="210">25%</text></g></svg>'
-          : (p.subject === 'economics' ? economicsVectorDiagram(q.diagram) : q.diagram)) + '</div>' : '') +
+      questionWithDiagram +
       q.options.map((option, i) => '<button type="button" class="kp-inline-answer' +
         (answered && !noAnswer && accepted.includes(i) ? ' correct' : answered && !noAnswer && selected === i ? ' wrong' : '') +
         '" data-answer="' + i + '"' + (answered ? ' disabled' : '') + '>' +
@@ -4496,7 +4509,14 @@ function accountingFinancialQuestionHtml(value) {
 
     // Layer 0: written in advance and shipped with the app (teach/<subject>.js)
     // — instant, offline, free.
-    const written = window.TEACH_ME?.[subject]?.[teachMeKey(q)];
+    const teachKey = teachMeKey(q);
+    // A restored paper can render from its saved question snapshots before
+    // the subject package has executed in the new page.
+    if (!window.TEACH_ME?.[subject]?.[teachKey] && !JambContent.isLoaded(subject)) {
+      await JambContent.ensure([subject]).catch(() => {});
+      if (document.getElementById('aiPanel')?.classList.contains('hidden')) return;
+    }
+    const written = window.TEACH_ME?.[subject]?.[teachKey];
     if (written) { show(written); return; }
 
     // Layer 1: this device already fetched it — show instantly, no credit,
@@ -4594,11 +4614,22 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
 
   function teachExtrasHtml(q, subject) {
     const lesson = topicLessonFor(q, subject);
+    let lessonHtml = '';
+    if (lesson) {
+      if (subject === 'biology') {
+        const lessonRoot = document.createElement('div');
+        lessonRoot.className = 'kp-science-lesson';
+        renderScienceLesson(lessonRoot, subject, mappedKeyPointTopic(subject, q), lesson.body);
+        lessonHtml = lessonRoot.outerHTML;
+      } else {
+        lessonHtml = subject === 'mathematics' ? mathTopicHtml(lesson.body, lesson.id) : fuText(lesson.body);
+      }
+    }
     const key = qHash(subject, teachMeKey(q));
     const left = followUpsLeft(key);
     const past = (fuHistory[key] || []).map(h =>
       `<div class="fu-q">${escHtml(h.q)}</div><div class="fu-a">${fuText(h.a)}</div>`).join('');
-    return `${lesson ? `<details class="topic-lesson"><summary>📘 Click here to learn the topic: ${escHtml(lesson.title)}</summary><div class="topic-body">${subject === "mathematics" ? mathTopicHtml(lesson.body, lesson.id) : fuText(lesson.body)}</div></details>` : ''}
+    return `${lesson ? `<details class="topic-lesson"><summary>📘 Click here to learn the topic: ${escHtml(lesson.title)}</summary><div class="topic-body">${lessonHtml}</div></details>` : ''}
       <div class="fu-box" data-key="${key}">
         <div class="fu-thread">${past}</div>
         <div class="fu-ask ${left > 0 ? '' : 'hidden'}">
@@ -6061,11 +6092,16 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         .then(registration => registration.update().catch(() => {}))
         .catch(() => {});
     });
-    // A newly activated shell worker means this tab may still be running
-    // an old script. Reload once to pick up the current lesson ordering.
+    // A first visit already loaded the network shell. Claim it without
+    // reloading, so activation cannot erase the student's in-progress setup.
+    let hasShellController = !!navigator.serviceWorker.controller;
     let shellReloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (shellReloaded) return;
+      if (!hasShellController) {
+        hasShellController = !!navigator.serviceWorker.controller;
+        return;
+      }
+      if (shellReloaded || !navigator.serviceWorker.controller) return;
       shellReloaded = true;
       location.reload();
     });

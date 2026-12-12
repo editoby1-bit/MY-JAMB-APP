@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 275" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Labelled cell diagram</title>
+  <desc id="figure-desc">Cell outline and four leader lines labelled I, II, III and IV. Line II points to the right-hand oval structure with folds inside.</desc>
+  <rect width="410" height="275" fill="white"/>
+  <g stroke="#27364a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#f5f7fb" d="M29 86Q31 52 67 39Q99 26 156 29Q215 30 226 43Q231 50 219 58Q209 65 212 73Q217 81 226 75Q234 68 234 59Q246 54 254 70Q264 94 261 137L258 183Q257 221 238 234Q222 246 172 248L145 247Q136 246 142 235Q147 225 137 221Q124 219 124 232Q124 243 113 244Q71 247 46 229Q27 215 25 181Z"/>
+    <path fill="#c8d8e8" d="M113 130Q108 113 124 99Q148 82 174 100Q189 114 187 138Q183 162 157 170Q137 171 122 154Q113 145 113 130Z"/>
+    <path fill="none" d="M129 119q10-9 18-5m3 14q12-8 21 3m-45 12q9-5 16 4m12 9q10-9 15-6"/>
+    <circle cx="148" cy="134" r="8" fill="#6b839d"/>
+    <path fill="#b6cbdf" d="M46 74Q53 57 70 51Q83 47 81 60Q77 76 59 88Q44 94 46 74Z"/>
+    <path fill="none" d="M50 78l9-2-2-7 9 1-1-8 8 1"/>
+    <path fill="#b6cbdf" d="M202 135Q193 124 202 108Q209 93 219 94Q230 97 226 112Q222 127 210 138Q205 140 202 135Z"/>
+    <path fill="none" d="M205 130l10-6-7-4 11-6-6-4 9-7"/>
+    <path fill="#586e87" d="M113 75l16-7 6 10-17 7Z"/>
+    <g fill="none">
+      <circle cx="187" cy="49" r="7"/>
+      <circle cx="235" cy="88" r="6"/>
+      <circle cx="194" cy="214" r="7"/>
+      <path d="M53 174q13 28 42 31m-43-13q14 28 50 28m-38-55q12 24 32 25m-25-31q6 16 26 21m-53 20q8 19 33 28"/>
+    </g>
+    <g fill="#53647a" stroke="none">
+      <circle cx="44" cy="121" r="2"/><circle cx="65" cy="102" r="2"/><circle cx="79" cy="123" r="2"/><circle cx="91" cy="73" r="2"/><circle cx="108" cy="59" r="2"/><circle cx="135" cy="49" r="2"/><circle cx="168" cy="67" r="2"/><circle cx="204" cy="76" r="2"/><circle cx="100" cy="101" r="2"/><circle cx="63" cy="153" r="2"/><circle cx="83" cy="147" r="2"/><circle cx="105" cy="166" r="2"/><circle cx="125" cy="182" r="2"/><circle cx="152" cy="192" r="2"/><circle cx="175" cy="181" r="2"/><circle cx="201" cy="159" r="2"/><circle cx="228" cy="143" r="2"/><circle cx="245" cy="119" r="2"/><circle cx="224" cy="190" r="2"/><circle cx="209" cy="228" r="2"/><circle cx="164" cy="229" r="2"/><circle cx="111" cy="227" r="2"/>
+    </g>
+    <path fill="none" d="M131 75H332M223 118H332M224 167H332M99 213H332"/>
+  </g>
+  <g fill="#27364a" font-family="Arial,sans-serif" font-size="21" font-weight="bold">
+    <text x="343" y="82">I</text>
+    <text x="343" y="125">II</text>
+    <text x="343" y="174">III</text>
+    <text x="343" y="220">IV</text>
+  </g>
+</svg>
