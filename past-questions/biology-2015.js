@@ -65,9 +65,15 @@ QUESTION_BANK.biology.push(...[
       "Earthworm"
     ],
     "answer": 3,
-    "explanation": "Earthworms exchange gases across their moist skin by diffusion; insects use tracheae and vertebrates use specialized lungs.",
+    "explanation": "Earthworms rely on diffusion across moist skin. Grasshoppers also exchange gases principally by diffusion at the fine ends of their tracheal system, although active ventilation can assist. The wording permits both as in the matching 2007 item.",
     "lessonId": "biology-respiratory-surfaces",
-    "printedKey": "D"
+    "printedKey": "D",
+    "keyVerdict": "multiple",
+    "keyAnswer": "D",
+    "alsoAccept": [
+      1
+    ],
+    "answerNote": "Earthworms rely on diffusion across moist skin. Grasshoppers also exchange gases principally by diffusion at the fine ends of their tracheal system, although active ventilation can assist. The wording permits both as in the matching 2007 item."
   },
   {
     "id": "biology-2015-q4",
@@ -272,15 +278,16 @@ QUESTION_BANK.biology.push(...[
       "Only one cell of the original organism is needed to initiate the process"
     ],
     "answer": 1,
-    "explanation": "Cloning can multiply tissues asexually.",
+    "explanation": "Cloning can multiply tissues asexually. In somatic-cell nuclear transfer a single donor cell supplies nuclear DNA, while the recipient egg supplies the cell machinery. Clones may still differ in phenotype because development and environment can affect their traits.",
     "lessonId": "biology-asexual-reproduction-and-propagation",
     "printedKey": "D",
     "keyVerdict": "multiple",
     "keyAnswer": "D",
     "alsoAccept": [
-      3
+      3,
+      2
     ],
-    "answerNote": "Cloning can multiply tissues asexually. In somatic-cell nuclear transfer, a single donor cell supplies nuclear DNA, and the procedure also needs a recipient egg. Both B and D can describe cloning processes."
+    "answerNote": "Cloning can multiply tissues asexually. In somatic-cell nuclear transfer a single donor cell supplies nuclear DNA, while the recipient egg supplies the cell machinery. Clones may still differ in phenotype because development and environment can affect their traits."
   },
   {
     "id": "biology-2015-q13",
@@ -526,15 +533,12 @@ QUESTION_BANK.biology.push(...[
       "convoluted tubule → Bowman's capsule → Henle's loop → glomerulus → collecting tubule"
     ],
     "answer": 0,
-    "explanation": "Urea in the glomerular filtrate passes into Bowman’s capsule, then through the nephron tubules and loop before reaching a collecting tubule.",
+    "explanation": "Glomerular filtrate passes from Bowman’s capsule through the proximal convoluted tubule, loop of Henle and distal convoluted tubule before entering a collecting tubule. Options A and C repeat the same abbreviated route and both omit the distal convoluted tubule. The matching 2007 paper offers the full sequence.",
     "lessonId": "biology-kidney-and-nephron",
     "printedKey": "A",
-    "keyVerdict": "multiple",
+    "keyVerdict": "noanswer",
     "keyAnswer": "A",
-    "alsoAccept": [
-      2
-    ],
-    "answerNote": "Urea in the glomerular filtrate passes into Bowman’s capsule, then through the nephron tubules and loop before reaching a collecting tubule. The printed A and C repeat the same sequence."
+    "answerNote": "Glomerular filtrate passes from Bowman’s capsule through the proximal convoluted tubule, loop of Henle and distal convoluted tubule before entering a collecting tubule. Options A and C repeat the same abbreviated route and both omit the distal convoluted tubule. The matching 2007 paper offers the full sequence."
   },
   {
     "id": "biology-2015-q24",
@@ -1138,13 +1142,11 @@ QUESTION_BANK.biology.push(...[
       "disruptive colouration"
     ],
     "answer": 1,
-    "explanation": "Countershading requires a darker upper surface and a lighter underside.",
+    "explanation": "The matching illustration preserves the darker upper surface and paler underside. This is countershading. The contrast helps an animal blend into different backgrounds when seen from above or below.",
     "lessonId": "biology-colouration-and-defence",
     "printedKey": "B",
-    "diagram": "<img src=\"past-questions/img/biology-2015-animal.svg\" alt=\"Small mammal with numbered leaders.\" loading=\"lazy\">",
-    "keyVerdict": "noanswer",
-    "keyAnswer": "B",
-    "answerNote": "Countershading requires a darker upper surface and a lighter underside. The monochrome source drawing does not show a distinguishable dorsal-versus-ventral colour pattern. The publisher’s B is retained as provenance."
+    "diagram": "<img src=\"past-questions/img/biology-2007-rodent.svg\" alt=\"Small mammal with numbered leaders.\" loading=\"lazy\">",
+    "reference": "https://myschool.ng/classroom/biology/31267"
   },
   {
     "id": "biology-2015-q50",
@@ -1167,6 +1169,6 @@ QUESTION_BANK.biology.push(...[
     "explanation": "Label I points to the whisker region.",
     "lessonId": "biology-ear-skin-nose-and-tongue",
     "printedKey": "A",
-    "diagram": "<img src=\"past-questions/img/biology-2015-animal.svg\" alt=\"Small mammal with numbered leaders.\" loading=\"lazy\">"
+    "diagram": "<img src=\"past-questions/img/biology-2007-rodent.svg\" alt=\"Small mammal with numbered leaders.\" loading=\"lazy\">"
   }
 ]);

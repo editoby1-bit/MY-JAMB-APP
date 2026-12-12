@@ -809,7 +809,7 @@ Object.assign(window.TEACH_ME.biology, {
 Object.assign(window.TEACH_ME.biology, {
   "biology-2015-q1": "The printed key selects insect. Insects have a specialised system of tracheae and tracheoles, while snails may use gills or a vascularised mantle cavity. The question gives no criterion for ranking these different systems as most primitive.",
   "biology-2015-q2": "Aquatic plants need less anchorage and water-conducting tissue because water is abundant and supports the plant.",
-  "biology-2015-q3": "Earthworms exchange gases across their moist skin by diffusion; insects use tracheae and vertebrates use specialized lungs.",
+  "biology-2015-q3": "Earthworms rely on diffusion across moist skin. Grasshoppers also exchange gases principally by diffusion at the fine ends of their tracheal system, although active ventilation can assist. The wording permits both as in the matching 2007 item.",
   "biology-2015-q4": "This is Lamarck’s inheritance of acquired characteristics hypothesis, although the proposed inheritance is not supported by modern genetics.",
   "biology-2015-q5": "Monerans are prokaryotes and lack a membrane-bound nucleus; their chromosome lies in the cytoplasm/nucleoid region.",
   "biology-2015-q6": "Nigerian mangroves occur along the southern coastal belt, within the humid rainforest region.",
@@ -818,7 +818,7 @@ Object.assign(window.TEACH_ME.biology, {
   "biology-2015-q9": "Ferns have motile sperm that require a film of water to reach the egg.",
   "biology-2015-q10": "A sex-linked gene is located on a sex chromosome. Adult facial hair is strongly influenced by sex hormones. None of the listed traits is a standard example of sex-linked Mendelian inheritance such as red-green colour vision deficiency.",
   "biology-2015-q11": "Montane vegetation occurs on the Jos Plateau in Plateau State and on highlands including the Mambilla Plateau in Taraba. Both states are defensible options.",
-  "biology-2015-q12": "Cloning can multiply tissues asexually. In somatic-cell nuclear transfer, a single donor cell supplies nuclear DNA, and the procedure also needs a recipient egg. Both B and D can describe cloning processes.",
+  "biology-2015-q12": "Cloning can multiply tissues asexually. In somatic-cell nuclear transfer a single donor cell supplies nuclear DNA, while the recipient egg supplies the cell machinery. Clones may still differ in phenotype because development and environment can affect their traits.",
   "biology-2015-q13": "Ecdysis is the shedding of the old exoskeleton during moulting.",
   "biology-2015-q14": "Low dietary fibre (roughage) can reduce stool bulk and contribute to constipation.",
   "biology-2015-q15": "Each adrenal gland sits on the superior pole of a kidney.",
@@ -829,7 +829,7 @@ Object.assign(window.TEACH_ME.biology, {
   "biology-2015-q20": "Vibrissae (whiskers) are tactile sensory hairs useful for detecting nearby surfaces in dark burrows.",
   "biology-2015-q21": "The fresh soil alone weighs 5 g and the dried soil weighs 3 g. The 2 g loss gives a wet-basis water fraction of 2/5, which is 0.4 or 40%. The options give fractions even though the stem asks for a percentage.",
   "biology-2015-q22": "Tannins from plant materials are used to tan animal hides into leather.",
-  "biology-2015-q23": "Urea in the glomerular filtrate passes into Bowman’s capsule, then through the nephron tubules and loop before reaching a collecting tubule. The printed A and C repeat the same sequence.",
+  "biology-2015-q23": "Glomerular filtrate passes from Bowman’s capsule through the proximal convoluted tubule, loop of Henle and distal convoluted tubule before entering a collecting tubule. Options A and C repeat the same abbreviated route and both omit the distal convoluted tubule. The matching 2007 paper offers the full sequence.",
   "biology-2015-q24": "Extending the gular fold advertises an animal in courtship and can also signal to rivals during territorial displays. The stem gives no species or behavioural context to distinguish those two functions.",
   "biology-2015-q25": "Chlorophylls and carotenoids are photosynthetic pigments that absorb light energy.",
   "biology-2015-q26": "The biosphere includes all ecosystems and regions of Earth where life exists.",
@@ -855,7 +855,7 @@ Object.assign(window.TEACH_ME.biology, {
   "biology-2015-q46": "Label I identifies the pituitary region. Its hormones include signals that regulate the thyroid, adrenal cortex and gonads.",
   "biology-2015-q47": "The accident removed the dog’s tail without changing the inherited tail-development information in its germ cells. The intended comparison is between an acquired injury and an inherited trait.\n\nThe trap: The drawing shows a dog with a missing tail, but the stem identifies an accident as the cause. Use the cause to decide whether the change can be inherited.",
   "biology-2015-q48": "Under the question’s model, G is dominant for a grey head. A dog with the recessive head phenotype must be gg. Dog IV has the unshaded head in the figure.",
-  "biology-2015-q49": "Countershading requires a darker upper surface and a lighter underside. The monochrome source drawing does not show a distinguishable dorsal-versus-ventral colour pattern. The publisher’s B is retained as provenance.",
+  "biology-2015-q49": "The matching illustration preserves the darker upper surface and paler underside. This is countershading. The contrast helps an animal blend into different backgrounds when seen from above or below.",
   "biology-2015-q50": "Label I points to the whisker region. Whiskers are tactile hairs. Their movement helps the animal detect contact with nearby surfaces."
 });
 
@@ -1036,7 +1036,7 @@ Object.assign(window.TEACH_ME.biology, {
   "biology-2019-q35": "Poikilotherms have body temperatures that vary with environmental temperature.",
   "biology-2019-q36": "During elbow flexion, the biceps contracts while the opposing triceps relaxes.",
   "biology-2019-q37": "Carbon dioxide reacts with lime water to form insoluble calcium carbonate, making it cloudy.",
-  "biology-2019-q38": "Sex-linked traits are determined by genes on sex chromosomes. An X-linked allele may be recessive, as in common red-green colour vision deficiency, or dominant, as in X-linked hypophosphataemia. The stem does not restrict the question to recessive traits.",
+  "biology-2019-q38": "Sex-linked traits depend on genes on sex chromosomes. X-linked traits can be dominant or recessive, and some genes are Y-linked. Each option describes or attempts to describe one subtype. No option defines the whole category asked for in the stem.",
   "biology-2019-q39": "The diagram shows a double-stranded helix, characteristic of DNA; RNA is usually single-stranded.",
   "biology-2019-q40": "Label II points to the backbone of the DNA model. Of the listed choices, phosphate is the backbone component. The other repeating component of the backbone is deoxyribose, while cytosine is a base."
 });

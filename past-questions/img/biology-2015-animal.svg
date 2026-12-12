@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="305" height="196" viewBox="0 0 305 196" role="img">
-<title>Small mammal with labels I and II</title>
-<style>path,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
-<rect width="100%" height="100%" rx="6" fill="#fff"/>
-<path d="M48 159Q55 139 67 136Q70 122 81 116Q103 115 125 101Q151 78 184 72Q225 64 244 98Q254 114 267 143Q271 154 267 164Q263 169 260 157Q244 161 233 166Q220 163 221 154Q201 171 174 166Q170 164 173 160Q181 154 172 147Q159 142 153 154Q150 164 139 166Q129 167 127 163Q134 155 131 148Q115 163 103 165Q91 167 78 162Q68 162 64 160Z"/>
-<path d="M100 120q-4-22 8-13q12 11-4 22q-6 2-4-9m-22 20h2m-27 15-7-2m4 3-8 2m11-1-7 6"/>
-<path d="M49 89v61m60-74v31M265 142l6 39m-116-31 1 24"/>
-<text x="45" y="81">I</text><text x="105" y="68">II</text><text x="263" y="193">III</text><text x="148" y="187">IV</text>
-</svg>

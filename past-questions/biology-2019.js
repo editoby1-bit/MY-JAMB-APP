@@ -837,12 +837,9 @@ QUESTION_BANK.biology.push(...[
     "explanation": "Sex-linked traits are determined by genes on sex chromosomes.",
     "lessonId": "biology-sex-determination-and-x-linked-inheritance",
     "printedKey": "D",
-    "keyVerdict": "multiple",
+    "keyVerdict": "noanswer",
     "keyAnswer": "D",
-    "alsoAccept": [
-      1
-    ],
-    "answerNote": "Sex-linked traits are determined by genes on sex chromosomes. An X-linked allele may be recessive, as in common red-green colour vision deficiency, or dominant, as in X-linked hypophosphataemia. The stem does not restrict the question to recessive traits."
+    "answerNote": "Sex-linked traits depend on genes on sex chromosomes. X-linked traits can be dominant or recessive, and some genes are Y-linked. Each option describes or attempts to describe one subtype. No option defines the whole category asked for in the stem."
   },
   {
     "id": "biology-2019-q39",

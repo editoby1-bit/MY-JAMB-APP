@@ -339,7 +339,6 @@
         "past-questions/img/biology-2014-euglena.svg",
         "past-questions/img/biology-2014-root.svg",
         "past-questions/img/biology-2014-tapeworm.svg",
-        "past-questions/img/biology-2015-animal.svg",
         "past-questions/img/biology-2015-cell.svg",
         "past-questions/img/biology-2015-dogs.svg",
         "past-questions/img/biology-2015-endocrine.svg",
@@ -379,12 +378,12 @@
         "2020": 40
       },
       "count": 999,
-      "repeats": 97,
+      "repeats": 109,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 53,
-        "none": 49
+        "multi": 52,
+        "none": 50
       },
       "gameCount": 897,
       "memoryCount": 363
@@ -2386,8 +2385,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "07f1f91762aaef8301ad3032c687c531adc09e3bb5dcd59b3455b8baf4022641",
-      "bytes": 228279
+      "sha256": "8a85727b9c08cc309d4ea6a34b3c707a4dd9283bf6a53311cc1cde1ef9e031fd",
+      "bytes": 228556
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2574,8 +2573,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "dc6da87b4a9b9304fd1065d28091124802bc34b6ad949946d008dd15b5af1f25",
-      "bytes": 65056
+      "sha256": "df03398d6b9dd07d05c4ab9dc9c3896803063d1caf533b24c6a30b20b47da917",
+      "bytes": 72058
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2794,12 +2793,8 @@
       "bytes": 838
     },
     "past-questions/biology-2015.js": {
-      "sha256": "3c5209cdb843e7d280e3760bae41a1d74756cdf6aaa4669b9ea0bb8e7e4db7e8",
-      "bytes": 39985
-    },
-    "past-questions/img/biology-2015-animal.svg": {
-      "sha256": "c7a67c7324329d40e6b5cac9eae7372cb897b9c69a974e6460cbd00e6b435d87",
-      "bytes": 950
+      "sha256": "2605b73ffed55b18374eda6b88344c742e674e482546f551e0d064013d0beb1d",
+      "bytes": 40913
     },
     "past-questions/img/biology-2015-cell.svg": {
       "sha256": "33eae83e1dba8c49659ffb6e855afc52a9407ef7b33ee82be5db98f3ddf051c0",
@@ -2866,13 +2861,13 @@
       "bytes": 740
     },
     "past-questions/biology-2019.js": {
-      "sha256": "cd4134cdfb0d0eabd73adb53da021e6a1dbe810940f069abc109d2f474b29c5e",
-      "bytes": 26933
+      "sha256": "a491cf19d20278ef053188e63045676ee43a149534da02cf29cc8c5ebe8ddf0a",
+      "bytes": 26890
     },
     "past-questions/img/biology-2019-dna.svg": {
       "sha256": "bc9a6242e658cebf1a664fd0707d960f81039ac9c12e88a40142e2648dd2b0db",
       "bytes": 993
     }
   },
-  "version": "332b3cb1b7b2ae35"
+  "version": "078810c3f4594d8b"
 }
