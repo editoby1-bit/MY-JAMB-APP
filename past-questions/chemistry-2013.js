@@ -1,4 +1,4 @@
-// Partial candidate Q2–21; Q1 omitted under project convention. Do not publish.
+// Partial candidate Q2–37; Q1 omitted under project convention. Do not publish.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2013-q2",
@@ -447,5 +447,345 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 1,
     "explanation": "Mixing appropriate soluble salts can produce an insoluble precipitate in a double decomposition reaction.",
     "topic": "salts"
+  },
+  {
+    "id": "chemistry-2013-q22",
+    "teachKey": "chemistry-2013-q22",
+    "year": 2013,
+    "paperQuestion": 22,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In 2H₂O(l) + 2F₂(g) → 4HF(aq) + O₂(g), which substance is reduced?",
+    "options": [
+      "O₂",
+      "H₂O",
+      "F₂",
+      "HF"
+    ],
+    "answer": 2,
+    "explanation": "Fluorine changes from oxidation number 0 in F₂ to −1 in HF; it gains electrons and is reduced.",
+    "topic": "redox"
+  },
+  {
+    "id": "chemistry-2013-q23",
+    "teachKey": "chemistry-2013-q23",
+    "year": 2013,
+    "paperQuestion": 23,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s), the oxidizing agent is",
+    "options": [
+      "CuSO₄",
+      "ZnSO₄",
+      "Cu",
+      "Zn"
+    ],
+    "answer": 0,
+    "explanation": "Cu²⁺ in copper(II) sulfate gains electrons and is reduced, so it is the oxidizing agent.",
+    "topic": "redox"
+  },
+  {
+    "id": "chemistry-2013-q24",
+    "teachKey": "chemistry-2013-q24",
+    "year": 2013,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In an electrochemical cell, polarization is caused by",
+    "options": [
+      "chlorine",
+      "oxygen",
+      "tetraoxosulphate(VI) acid",
+      "hydrogen"
+    ],
+    "answer": 3,
+    "explanation": "In a simple cell, hydrogen bubbles accumulating on the cathode can oppose the current: this is polarization.",
+    "topic": "electrolysis"
+  },
+  {
+    "id": "chemistry-2013-q25",
+    "teachKey": "chemistry-2013-q25",
+    "year": 2013,
+    "paperQuestion": 25,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Calculate the volume of oxygen at s.t.p. when 5 A passes through acidified water for 193 s. [F = 96,500 C mol⁻¹; molar gas volume = 22.4 dm³ mol⁻¹]",
+    "options": [
+      "224.000 cm³",
+      "0.056 cm³",
+      "0.224 cm³",
+      "56.000 cm³"
+    ],
+    "answer": 3,
+    "explanation": "Charge = 5 × 193 = 965 C = 0.010 mol electrons. Four mol electrons produce one mol O₂, giving 0.0025 × 22.4 dm³ = 56 cm³.",
+    "topic": "electrolysis"
+  },
+  {
+    "id": "chemistry-2013-q26",
+    "teachKey": "chemistry-2013-q26",
+    "year": 2013,
+    "paperQuestion": 26,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In an endothermic reaction, if there is a loss in entropy the reaction will",
+    "options": [
+      "be indeterminate",
+      "be spontaneous",
+      "not be spontaneous",
+      "be at equilibrium"
+    ],
+    "answer": 2,
+    "explanation": "At positive temperature, ΔG = ΔH − TΔS. With ΔH positive and ΔS negative, ΔG is positive, so the reaction is not spontaneous under those conditions.",
+    "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2013-q27",
+    "teachKey": "chemistry-2013-q27",
+    "year": 2013,
+    "paperQuestion": 27,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −395.7 kJ mol⁻¹. The concentration of SO₃ can be increased by",
+    "options": [
+      "decreasing pressure",
+      "decreasing temperature",
+      "increasing temperature",
+      "adding a catalyst"
+    ],
+    "answer": 1,
+    "explanation": "The forward reaction is exothermic; lowering temperature favours the forward equilibrium. A catalyst changes the rate, not the equilibrium composition.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2013-q28",
+    "teachKey": "chemistry-2013-q28",
+    "year": 2013,
+    "paperQuestion": 28,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "The minimum energy required for a reaction to take place is",
+    "options": [
+      "lattice energy",
+      "ionization energy",
+      "activation energy",
+      "kinetic energy"
+    ],
+    "answer": 2,
+    "explanation": "Activation energy is the energy barrier that reacting particles must overcome for a reaction to occur.",
+    "topic": "reaction-rates"
+  },
+  {
+    "id": "chemistry-2013-q29",
+    "teachKey": "chemistry-2013-q29",
+    "year": 2013,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In the graph, the activation energy of the catalysed reaction is",
+    "options": [
+      "100 kJ",
+      "300 kJ",
+      "250 kJ",
+      "200 kJ"
+    ],
+    "answer": 0,
+    "explanation": "Activation energy is the difference between the catalysed peak and the reactant energy. The scan and graph labels require careful comparison before final scoring.",
+    "topic": "reaction-rates",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source graph needs a faithful redraw and verification of curve labels and energy values before final scoring."
+  },
+  {
+    "id": "chemistry-2013-q30",
+    "teachKey": "chemistry-2013-q30",
+    "year": 2013,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "For 3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g), the equilibrium constant Kc is",
+    "options": [
+      "[Fe₃O₄][H₂]/([Fe][H₂O])",
+      "[H₂O]⁴/[H₂]⁴",
+      "[H₂]⁴/[H₂O]⁴",
+      "[Fe]³[H₂O]²/([Fe₃O₄][H₂]⁴)"
+    ],
+    "answer": 2,
+    "explanation": "Pure solids have constant activity and are omitted. Kc = [H₂]⁴/[H₂O]⁴.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2013-q31",
+    "teachKey": "chemistry-2013-q31",
+    "year": 2013,
+    "paperQuestion": 31,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Which compound is a neutral oxide?",
+    "options": [
+      "Carbon(IV) oxide",
+      "Sulphur(VI) oxide",
+      "Sulphur(IV) oxide",
+      "Carbon(II) oxide"
+    ],
+    "answer": 3,
+    "explanation": "Carbon monoxide is a neutral oxide, unlike acidic carbon dioxide and sulfur oxides.",
+    "topic": "carbon"
+  },
+  {
+    "id": "chemistry-2013-q32",
+    "teachKey": "chemistry-2013-q32",
+    "year": 2013,
+    "paperQuestion": 32,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "In the laboratory preparation of ammonia, the flask is placed in a slanting position to",
+    "options": [
+      "prevent condensed water from breaking the hot reaction flask",
+      "enable proper mixing of the reactants",
+      "enhance the reaction speed",
+      "prevent formation of a precipitate"
+    ],
+    "answer": 0,
+    "explanation": "Tilting the heated apparatus prevents condensed water from running back onto the hot flask and cracking it.",
+    "topic": "nitrogen"
+  },
+  {
+    "id": "chemistry-2013-q33",
+    "teachKey": "chemistry-2013-q33",
+    "year": 2013,
+    "paperQuestion": 33,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Which gas is employed as an anaesthetic?",
+    "options": [
+      "N₂O",
+      "NO₂",
+      "NH₃",
+      "NO"
+    ],
+    "answer": 0,
+    "explanation": "Nitrous oxide, N₂O, has been used as an anaesthetic and analgesic.",
+    "topic": "nitrogen"
+  },
+  {
+    "id": "chemistry-2013-q34",
+    "teachKey": "chemistry-2013-q34",
+    "year": 2013,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Sulphur(IV) oxide is a strong reducing agent in water due to formation of",
+    "options": [
+      "hydroxide ion",
+      "sulphur(VI) oxide",
+      "hydrogen sulphide",
+      "trioxosulphate(IV) ion"
+    ],
+    "answer": 3,
+    "explanation": "Dissolved sulfur dioxide establishes sulfite and hydrogensulfite species, which can be oxidized to sulfate while reducing another substance.",
+    "topic": "sulfur"
+  },
+  {
+    "id": "chemistry-2013-q35",
+    "teachKey": "chemistry-2013-q35",
+    "year": 2013,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "A metal that forms a soluble trioxosulphate(IV) salt is",
+    "options": [
+      "barium",
+      "potassium",
+      "manganese",
+      "aluminium"
+    ],
+    "answer": 1,
+    "explanation": "Potassium salts are generally soluble in water; potassium sulfite is soluble.",
+    "topic": "salts"
+  },
+  {
+    "id": "chemistry-2013-q36",
+    "teachKey": "chemistry-2013-q36",
+    "year": 2013,
+    "paperQuestion": 36,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "Copper is displaced from its salt solutions by most metals because it",
+    "options": [
+      "is a transition element",
+      "is near the bottom of the activity series",
+      "is very reactive",
+      "has completely filled 3d orbitals"
+    ],
+    "answer": 1,
+    "explanation": "Copper is less reactive than many metals, which can displace Cu²⁺ from solution.",
+    "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2013-q37",
+    "teachKey": "chemistry-2013-q37",
+    "year": 2013,
+    "paperQuestion": 37,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "The colours of transition-metal ions are associated with partially filled",
+    "options": [
+      "f orbitals",
+      "s orbitals",
+      "p orbitals",
+      "d orbitals"
+    ],
+    "answer": 3,
+    "explanation": "Partially filled d orbitals allow electronic transitions that can absorb visible light.",
+    "topic": "transition-metals"
   }
 ]);

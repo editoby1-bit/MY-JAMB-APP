@@ -812,3 +812,22 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2013-q20": "chemistry-salts",
   "chemistry-2013-q21": "chemistry-salts"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2013-q22": "chemistry-redox",
+  "chemistry-2013-q23": "chemistry-redox",
+  "chemistry-2013-q24": "chemistry-electrolysis",
+  "chemistry-2013-q25": "chemistry-electrolysis",
+  "chemistry-2013-q26": "chemistry-energetics",
+  "chemistry-2013-q27": "chemistry-equilibrium",
+  "chemistry-2013-q28": "chemistry-reaction-rates",
+  "chemistry-2013-q29": "chemistry-reaction-rates",
+  "chemistry-2013-q30": "chemistry-equilibrium",
+  "chemistry-2013-q31": "chemistry-carbon",
+  "chemistry-2013-q32": "chemistry-nitrogen",
+  "chemistry-2013-q33": "chemistry-nitrogen",
+  "chemistry-2013-q34": "chemistry-sulfur",
+  "chemistry-2013-q35": "chemistry-salts",
+  "chemistry-2013-q36": "chemistry-metals-sodium",
+  "chemistry-2013-q37": "chemistry-transition-metals"
+});

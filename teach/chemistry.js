@@ -809,3 +809,23 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2013-q20": "Aluminium oxide is an oxide. The other options are intended as salts, though the oxidation-state labels in the source need scrutiny.",
   "chemistry-2013-q21": "Mixing appropriate soluble salts can produce an insoluble precipitate in a double decomposition reaction."
 });
+
+// 2013 candidate Q22–37.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2013-q22": "Fluorine changes from oxidation number 0 in F₂ to −1 in HF; it gains electrons and is reduced.",
+  "chemistry-2013-q23": "Cu²⁺ in copper(II) sulfate gains electrons and is reduced, so it is the oxidizing agent.",
+  "chemistry-2013-q24": "In a simple cell, hydrogen bubbles accumulating on the cathode can oppose the current: this is polarization.",
+  "chemistry-2013-q25": "Charge = 5 × 193 = 965 C = 0.010 mol electrons. Four mol electrons produce one mol O₂, giving 0.0025 × 22.4 dm³ = 56 cm³.",
+  "chemistry-2013-q26": "At positive temperature, ΔG = ΔH − TΔS. With ΔH positive and ΔS negative, ΔG is positive, so the reaction is not spontaneous under those conditions.",
+  "chemistry-2013-q27": "The forward reaction is exothermic; lowering temperature favours the forward equilibrium. A catalyst changes the rate, not the equilibrium composition.",
+  "chemistry-2013-q28": "Activation energy is the energy barrier that reacting particles must overcome for a reaction to occur.",
+  "chemistry-2013-q29": "Activation energy is the difference between the catalysed peak and the reactant energy. The scan and graph labels require careful comparison before final scoring.",
+  "chemistry-2013-q30": "Pure solids have constant activity and are omitted. Kc = [H₂]⁴/[H₂O]⁴.",
+  "chemistry-2013-q31": "Carbon monoxide is a neutral oxide, unlike acidic carbon dioxide and sulfur oxides.",
+  "chemistry-2013-q32": "Tilting the heated apparatus prevents condensed water from running back onto the hot flask and cracking it.",
+  "chemistry-2013-q33": "Nitrous oxide, N₂O, has been used as an anaesthetic and analgesic.",
+  "chemistry-2013-q34": "Dissolved sulfur dioxide establishes sulfite and hydrogensulfite species, which can be oxidized to sulfate while reducing another substance.",
+  "chemistry-2013-q35": "Potassium salts are generally soluble in water; potassium sulfite is soluble.",
+  "chemistry-2013-q36": "Copper is less reactive than many metals, which can displace Cu²⁺ from solution.",
+  "chemistry-2013-q37": "Partially filled d orbitals allow electronic transitions that can absorb visible light."
+});
