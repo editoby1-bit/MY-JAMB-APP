@@ -666,3 +666,19 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2011-q19": "K₂SO₄ dissociates into 2K⁺ and SO₄²⁻. There are two potassium cations per formula unit.",
   "chemistry-2011-q20": "An alkali is a soluble base. Magnesium hydroxide is only sparingly soluble, unlike sodium hydroxide; dissolved ammonia and calcium hydroxide give alkaline solutions."
 });
+
+// 2011 candidate Q21–32.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q21": "Warmer water generally holds less dissolved oxygen, which can harm aquatic life.",
+  "chemistry-2011-q22": "Anhydrous calcium chloride absorbs enough water vapour from air to form a solution; it is deliquescent.",
+  "chemistry-2011-q23": "If hydration releases more energy than is required to separate the lattice, the overall enthalpy change is negative and dissolution is exothermic.",
+  "chemistry-2011-q24": "In a standard zinc galvanic-cell setup, zinc is oxidised at the anode: Zn → Zn²⁺ + 2e⁻. It supplies electrons to the external circuit.",
+  "chemistry-2011-q25": "Light starts the free-radical substitution by splitting chlorine molecules into chlorine radicals.",
+  "chemistry-2011-q26": "Ordinary rusting requires both water and oxygen. Carbon dioxide can accelerate corrosion but is not essential to rust formation.",
+  "chemistry-2011-q27": "X is the energy difference between products and reactants, the enthalpy change. Products are lower, so the reaction is exothermic.",
+  "chemistry-2011-q28": "A falling reaction rate can follow decreasing reactant concentration, but the graph alone does not identify which condition changed; further source review is needed.",
+  "chemistry-2011-q29": "Balancing oxygen as 4H₂O requires 8H⁺ on the left. In the redox equation Fe²⁺ is oxidised to Fe³⁺.",
+  "chemistry-2011-q30": "Faraday’s first law gives mass proportional to charge: M = EQ when E is the electrochemical equivalent.",
+  "chemistry-2011-q31": "Water removes hydrogen chloride impurity; concentrated sulfuric acid can remove moisture. The unspecified word impurities allows both purification steps.",
+  "chemistry-2011-q32": "Impurities influence the properties of iron; the source expects a lower melting point, though effects vary with composition and phase."
+});

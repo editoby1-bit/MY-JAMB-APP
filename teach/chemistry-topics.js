@@ -693,3 +693,18 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2011-q19": "chemistry-salts",
   "chemistry-2011-q20": "chemistry-acids-bases"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2011-q21": "chemistry-environmental-pollution",
+  "chemistry-2011-q22": "chemistry-water-solubility",
+  "chemistry-2011-q23": "chemistry-energetics",
+  "chemistry-2011-q24": "chemistry-electrolysis",
+  "chemistry-2011-q25": "chemistry-alkanes",
+  "chemistry-2011-q26": "chemistry-iron",
+  "chemistry-2011-q27": "chemistry-energetics",
+  "chemistry-2011-q28": "chemistry-reaction-rates",
+  "chemistry-2011-q29": "chemistry-redox",
+  "chemistry-2011-q30": "chemistry-electrolysis",
+  "chemistry-2011-q31": "chemistry-halogens",
+  "chemistry-2011-q32": "chemistry-iron"
+});
