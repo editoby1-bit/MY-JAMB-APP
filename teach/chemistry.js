@@ -642,3 +642,27 @@ Object.assign(window.TEACH_ME.chemistry, {
 });
 
 Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"Positional isomers have the same carbon skeleton but substituents in different positions. Corrected D is 1,2-dibromopropane; the other positions are 1,1, 1,3 and 2,2. The scan asks for two other isomers, so no option is exactly correct. An online version says “at least two”, which makes D correct."});
+
+// 2011 candidate Q1–20; full paper review remains.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q1": "The paper type is specific to the physical examination booklet.",
+  "chemistry-2011-q2": "NaOH has molar mass 40 g mol⁻¹. Moles = 2/40 = 0.05; volume = 0.100 dm³. Concentration = 0.05/0.100 = 0.50 mol dm⁻³.",
+  "chemistry-2011-q3": "Particles generally move less freely as a gas becomes a solid. Random motion does not increase in that direction.",
+  "chemistry-2011-q4": "Components move at different rates because they interact differently with the stationary and mobile phases.",
+  "chemistry-2011-q5": "At constant temperature, an ideal gas obeys PV = nRT. Its PV is constant as pressure changes, so the horizontal curve N represents it.",
+  "chemistry-2011-q6": "Across a main-group period, the number of outer-shell electrons generally increases. Elements in the same period share a principal shell, not a fixed valence-electron count.",
+  "chemistry-2011-q7": "Weighted mean = (0.90 × 7) + (0.10 × 6) = 6.9.",
+  "chemistry-2011-q8": "Atomic number equals the number of protons, so the isotope has 15 protons.",
+  "chemistry-2011-q9": "Iodine is a molecular solid. Weak London dispersion forces hold its I₂ molecules together in the lattice.",
+  "chemistry-2011-q10": "X-ray diffraction reveals crystal arrangements from the diffraction pattern produced by the lattice.",
+  "chemistry-2011-q11": "Read the solute values at both temperatures and compare them. The graph labels its vertical axis as number of moles rather than concentration, so applying the 200 cm³ volume needs clarification.",
+  "chemistry-2011-q12": "Aluminate can assist coagulation, bringing small suspended particles together so that they can be removed.",
+  "chemistry-2011-q13": "X is magnesium and Y is chlorine. Magnesium transfers electrons to chlorine, forming oppositely charged ions with an ionic (electrovalent) bond.",
+  "chemistry-2011-q14": "Water hardness is caused mainly by dissolved calcium and magnesium ions. The printed alternatives pair substances with different solubilities or effects, so the intended choice needs review.",
+  "chemistry-2011-q15": "Both iodine and naphthalene dissolve in carbon disulphide, ethanol and benzene. The options do not identify a single suitable solvent.",
+  "chemistry-2011-q16": "Argon makes up about 0.93% of dry air and is the most abundant noble gas in the atmosphere.",
+  "chemistry-2011-q17": "The forward reaction is endothermic. Raising temperature favours the forward direction and increases its equilibrium constant.",
+  "chemistry-2011-q18": "Ethanoic acid loses H⁺ to form ethanoate, CH₃COO⁻. The ethanoate ion is the conjugate base of the acid.",
+  "chemistry-2011-q19": "K₂SO₄ dissociates into 2K⁺ and SO₄²⁻. There are two potassium cations per formula unit.",
+  "chemistry-2011-q20": "An alkali is a soluble base. Magnesium hydroxide is only sparingly soluble, unlike sodium hydroxide; dissolved ammonia and calcium hydroxide give alkaline solutions."
+});

@@ -670,3 +670,26 @@ Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
   "chemistry-2008-q48": "chemistry-benzene-hydrogenation",
   "chemistry-2010-q43": "chemistry-benzene-hydrogenation"
 });
+
+// 2011 candidate Q1–20.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2011-q2": "chemistry-mole",
+  "chemistry-2011-q3": "chemistry-matter",
+  "chemistry-2011-q4": "chemistry-separation",
+  "chemistry-2011-q5": "chemistry-gas-measurements",
+  "chemistry-2011-q6": "chemistry-periodic",
+  "chemistry-2011-q7": "chemistry-atomic-models-quantum",
+  "chemistry-2011-q8": "chemistry-atomic-models-quantum",
+  "chemistry-2011-q9": "chemistry-bonding",
+  "chemistry-2011-q10": "chemistry-atomic",
+  "chemistry-2011-q11": "chemistry-water-solubility",
+  "chemistry-2011-q12": "chemistry-town-water",
+  "chemistry-2011-q13": "chemistry-bonding",
+  "chemistry-2011-q14": "chemistry-water-solubility",
+  "chemistry-2011-q15": "chemistry-water-solubility",
+  "chemistry-2011-q16": "chemistry-earth-spheres",
+  "chemistry-2011-q17": "chemistry-equilibrium",
+  "chemistry-2011-q18": "chemistry-acids-bases",
+  "chemistry-2011-q19": "chemistry-salts",
+  "chemistry-2011-q20": "chemistry-acids-bases"
+});
