@@ -296,17 +296,15 @@ QUESTION_BANK.chemistry.push(...[
     "question": "Hardness of water is mainly due to the presence of",
     "options": [
       "calcium hydroxide or magnesium hydroxide",
-      "calcium trioxocarbonate(IV) or calcium tetraoxosulphate(VI)",
+      "calcium hydrogentrioxocarbonate(IV) or calcium tetraoxosulphate(VI)",
       "sodium hydroxide or magnesium hydroxide",
       "calcium chloride or sodium chloride salts"
     ],
     "answer": 1,
-    "explanation": "Water hardness is caused mainly by dissolved calcium and magnesium ions. The printed alternatives pair substances with different solubilities or effects, so the intended choice needs review.",
+    "explanation": "Calcium hydrogencarbonate causes temporary hardness and calcium sulphate causes permanent hardness. Both supply dissolved calcium ions.",
     "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording, graph or options need independent source review before scoring is final."
+    "reference": "https://stepwise.ng/q/jamb-chemistry-2011-utme-q12/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2011-q15",
@@ -705,12 +703,9 @@ QUESTION_BANK.chemistry.push(...[
       "lowering its melting point"
     ],
     "answer": 3,
-    "explanation": "Impurities influence the properties of iron; the source expects a lower melting point, though effects vary with composition and phase.",
+    "explanation": "In common iron alloys, carbon and sulphur can lower the temperature at which melting begins. Their detailed effects on strength and melting behaviour depend on alloy composition.",
     "topic": "iron",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or graph does not establish a unique interpretation; review the source and answer before final scoring."
+    "reference": "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph18.pdf"
   },
   {
     "id": "chemistry-2011-q33",
@@ -852,17 +847,21 @@ QUESTION_BANK.chemistry.push(...[
     "question": "Which of the following compounds is used as a gaseous fuel?",
     "options": [
       "CH₃–C≡CH",
-      "CH₃–CH₂–CH₃ with OH attached at the first carbon (as printed)",
+      "CH₃–CH₂–CH₂OH",
       "CH₃–CH₂–CH₂–COOH",
       "CH₃–CH₂–CH₂–CH₃"
     ],
     "answer": 3,
-    "explanation": "Butane is a component of LPG. The alkynic option is also a combustible gas used in fuel mixtures; the scan’s structural bonds and intended answer need checking.",
+    "explanation": "Butane is used as a fuel in LPG. Propyne (methylacetylene) is also a fuel gas, so both A and D are valid.",
     "topic": "petroleum",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
     "keyAnswer": "not established",
-    "answerNote": "The scanned B structure has a valence error and the bond in A needs checking. Resolve the printed structures before final scoring."
+    "answerNote": "Butane is an LPG fuel, while propyne is also used as a fuel gas. Both A and D are accepted. The incomplete structures in A and B were repaired to satisfy carbon valence.",
+    "alsoAccept": [
+      0
+    ],
+    "reference": "https://www.cdc.gov/NIOSH/NPG/npgd0392.html",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2011-q40",

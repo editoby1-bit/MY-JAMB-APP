@@ -17,3 +17,11 @@ Q1 is omitted as required by the project convention. Q2–50 were transcribed fr
 - 2011 Q28 selects A for the usual declining reactant concentration in a closed reaction. Q33 selects D: the Nuffield advanced chemistry teachers’ guide describes brown iron nitrosyl formation when Fe²⁺ solution is warmed with concentrated nitric acid. Q47 restores the amide structure in C from a second copy; B is primary amine.
 - 2012 Q2 selects B as the more reliable preparation; water and methanoic acid have a maximum-boiling azeotrope, so the fractional-distillation option depends on composition. Q9 accepts A and C because ordinary hydrogen and deuterium differ in neutron count. Q19 selects C owing to magnesium-ion hydrolysis. Q24 restores Na₂O₂ in option A from a second copy; peroxide oxygen is oxidized from −1 to 0. Q48 is classified noanswer because no universal oxidation product is specified for all those compound classes.
 - Still pending after this pass: 2011 Q11, Q14, Q32 and Q39; 2012 Q17. Other questions remain candidate entries awaiting a full independent audit, repeat detection and rendered UI/offline testing.
+
+## Further rulings
+
+- 2011 Q14: corrected the source’s carbonate to hydrogencarbonate in B using the cited alternate copy; both components in B cause hardness.
+- 2011 Q32: D is supported for common iron–carbon and iron–sulphur alloys; note dependence on composition.
+- 2011 Q39: A and B were repaired for carbon valence, and both A (propyne) and D (butane) are accepted as gaseous fuels. CDC identifies methylacetylene as a fuel.
+- 2012 Q17: adapted the question to specify a 1 dm³ saturated solution and negligible volume change, as needed for the intended calculation; 122.5 g is D.
+- After this pass 2011 Q11 remains pending because the graph’s axis is labelled moles rather than concentration. Earlier notes of other pending items are superseded by this section. Remaining whole-paper independent review, repetitions and browser/offline tests still apply.

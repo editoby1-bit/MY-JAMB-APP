@@ -334,7 +334,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       3
     ],
-    "question": "Potassium trioxochlorate(V) has a solubility of 1.5 mol dm⁻³ at 45 °C and 0.5 mol dm⁻³ at 20 °C. What mass of KClO₃ crystallizes on cooling? [K = 39, Cl = 35.5, O = 16]",
+    "question": "Potassium trioxochlorate(V) has a solubility of 1.5 mol dm⁻³ at 45 °C and 0.5 mol dm⁻³ at 20 °C. Assuming a 1 dm³ saturated solution with negligible volume change, what mass of KClO₃ crystallizes on cooling? [K = 39, Cl = 35.5, O = 16]",
     "options": [
       "1.00 g",
       "10.00 g",
@@ -342,12 +342,10 @@ QUESTION_BANK.chemistry.push(...[
       "122.50 g"
     ],
     "answer": 3,
-    "explanation": "The concentration difference is 1.0 mol dm⁻³. Multiplying by molar mass 122.5 g mol⁻¹ gives 122.5 g only if the solution volume is assumed to be 1 dm³ and unchanged. The source does not state the volume.",
+    "explanation": "For a 1 dm³ solution, the fall of 1.0 mol dm⁻³ gives approximately 1.0 mol of crystals. Molar mass KClO₃ = 122.5 g mol⁻¹, so the mass is approximately 122.5 g.",
     "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+    "reference": "https://stepwise.ng/q/jamb-chemistry-2012-utme-q16/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2012-q18",

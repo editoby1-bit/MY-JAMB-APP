@@ -777,3 +777,11 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2012-q24": "In sodium peroxide oxygen has oxidation number −1; the portion forming oxygen gas increases to 0 and is oxidized. The peroxide also undergoes reduction to −2 in hydroxide.",
   "chemistry-2012-q48": "Primary alkanols and alkanals can oxidize to alkanoic acids. Secondary and tertiary alkanols and alkanones do not all yield one universal final product under unspecified conditions."
 });
+
+// Follow-up on source and chemistry defects.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q14": "Calcium hydrogencarbonate causes temporary hardness and calcium sulphate causes permanent hardness. Both supply dissolved calcium ions.",
+  "chemistry-2011-q32": "In common iron alloys, carbon and sulphur can lower the temperature at which melting begins. Their detailed effects on strength and melting behaviour depend on alloy composition.",
+  "chemistry-2011-q39": "Butane is used as a fuel in LPG. Propyne (methylacetylene) is also a fuel gas, so both A and D are valid.",
+  "chemistry-2012-q17": "For a 1 dm³ solution, the fall of 1.0 mol dm⁻³ gives approximately 1.0 mol of crystals. Molar mass KClO₃ = 122.5 g mol⁻¹, so the mass is approximately 122.5 g."
+});

@@ -807,10 +807,10 @@
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 33,
+        "multi": 34,
         "none": 13
       },
-      "gameCount": 600,
+      "gameCount": 603,
       "memoryCount": 257
     },
     "geography": {
@@ -2405,8 +2405,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "25d8f633ec2091da57414c41918aae7993efc3884e8415f4fb3a8b1bde345f3f",
-      "bytes": 94200
+      "sha256": "27acdfbdde82a9496a24e4f5d91329332727bacaca96d74c55e51af6f332f857",
+      "bytes": 94991
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2817,8 +2817,8 @@
       "bytes": 1019
     },
     "past-questions/chemistry-2011.js": {
-      "sha256": "bcf480a61e8154000a7dc9b76b1ca14f176b213ce3fc6d558d23d3dd0a589ed8",
-      "bytes": 36612
+      "sha256": "dfef68c75635ab52751eeec2faf9599e96dc5cb83b37d787dd29e3a7842cc71f",
+      "bytes": 36401
     },
     "past-questions/img/chemistry-2011-q11.svg": {
       "sha256": "f53ad1c586c90be021996b0952bdaf3891b1bf48a0f31446e5d048e4a380953b",
@@ -2837,13 +2837,13 @@
       "bytes": 596
     },
     "past-questions/chemistry-2012.js": {
-      "sha256": "0dbf8d3349670f0303bd7cf18ffd09ba23b5e5ba9da3a20a6c97f90045a15db6",
-      "bytes": 34826
+      "sha256": "f4fd3ee9524341f06a950237dace054e9d695dde2676c33b220592ff6998c73d",
+      "bytes": 34741
     },
     "past-questions/img/chemistry-2012-q30.svg": {
       "sha256": "4c5cde58770e2273a5e83756a310077b6515d7c4536c9e709a712b131e2356f6",
       "bytes": 1254
     }
   },
-  "version": "21d9999295a128c9"
+  "version": "ec3aa695df0e5cbd"
 }
