@@ -729,3 +729,21 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2011-q49": "chemistry-alkanes",
   "chemistry-2011-q50": "chemistry-alkanoates-soaps"
 });
+
+// 2012 candidate Q2–15.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2012-q2": "chemistry-separation",
+  "chemistry-2012-q3": "chemistry-mole",
+  "chemistry-2012-q4": "chemistry-gases",
+  "chemistry-2012-q5": "chemistry-gases",
+  "chemistry-2012-q6": "chemistry-gases",
+  "chemistry-2012-q7": "chemistry-matter",
+  "chemistry-2012-q8": "chemistry-bonding",
+  "chemistry-2012-q9": "chemistry-atomic",
+  "chemistry-2012-q10": "chemistry-atomic",
+  "chemistry-2012-q11": "chemistry-halogens",
+  "chemistry-2012-q12": "chemistry-atomic",
+  "chemistry-2012-q13": "chemistry-matter",
+  "chemistry-2012-q14": "chemistry-water-solubility",
+  "chemistry-2012-q15": "chemistry-town-water"
+});

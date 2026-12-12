@@ -704,3 +704,21 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2011-q49": "Both are alkanes with formula C₄H₁₀. They are structural isomers and members of the alkane homologous series.",
   "chemistry-2011-q50": "An acid and an alcohol form an ester and water. Esterification is the more specific description; it is also a condensation reaction."
 });
+
+// 2012 candidate Q2–15.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2012-q2": "Neutralize methanoic acid with sodium hydroxide, then distil the mixture to collect water. Check other proposed separation methods against the exact mixture and conditions.",
+  "chemistry-2012-q3": "Moles of magnesium = 6/24 = 0.25 mol. Atoms = 0.25 × 6.02 × 10²³ = 1.51 × 10²³.",
+  "chemistry-2012-q4": "Dry gas pressure is 765 − 5 = 760 mmHg. At constant pressure, V₂ = 50 × 273/283 ≈ 48.23 cm³.",
+  "chemistry-2012-q5": "Boyle’s law gives PV = constant for a fixed amount of gas at constant temperature. Increasing pressure decreases volume.",
+  "chemistry-2012-q6": "Two volumes of H₂ react with one volume of O₂. The oxygen uses 600 cm³ of hydrogen, leaving 1000 − 600 = 400 cm³.",
+  "chemistry-2012-q7": "Evaporation and sublimation involve particles escaping; diffusion and Brownian motion show particle movement.",
+  "chemistry-2012-q8": "X is sodium and Y is chlorine. Electron transfer gives Na⁺ and Cl⁻, held by ionic attraction.",
+  "chemistry-2012-q9": "A common hydrogen-1 atom loses its sole electron to leave one proton. Other hydrogen isotopes contain neutrons, so the unstated isotope creates ambiguity.",
+  "chemistry-2012-q10": "Magnesium has 12 electrons. Mg²⁺ loses its two 3s electrons, leaving 1s² 2s² 2p⁶.",
+  "chemistry-2012-q11": "Halogens readily gain electrons and therefore act as oxidizing agents.",
+  "chemistry-2012-q12": "X-ray diffraction gives a pattern from which the crystal lattice can be determined.",
+  "chemistry-2012-q13": "Variable composition and physical separation are properties of mixtures. Merely containing noble gases does not by itself establish that a material is a mixture.",
+  "chemistry-2012-q14": "A soluble sodium compound such as sodium carbonate can precipitate calcium and magnesium ions as insoluble salts.",
+  "chemistry-2012-q15": "Chlorination disinfects water by killing or inactivating harmful microorganisms."
+});

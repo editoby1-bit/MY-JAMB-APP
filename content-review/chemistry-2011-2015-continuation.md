@@ -7,3 +7,7 @@ Source: `CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf`, eight scanned pages. This i
 Q11 remains pending: the source's y-axis says moles, but the 200 cm³ volume would require a concentration or specified basis. Q28, Q32, Q33, Q39 and Q47 remain pending due to the ambiguous graph or wording; Q14 remains pending because the alternatives each mix substances with different solubilities or contributions to hardness. Check other source keys and references; do not guess. The redraws still require rendered mobile and independent source review.
 
 Next: all 2012–2015 substantive printed slots. Independently review all 50 staged items, mapping, repeat matches, special rulings and figure placement. Locate and reconcile the answer key without assuming online question numbers match the supplied paper. No 2011–2015 year is complete or ready for publication. The 2001–2010 review and browser/offline checks also remain outstanding.
+
+## 2012 incremental checkpoint
+
+Q1 is omitted as required by the project convention. Q2–15 were transcribed from page 2, provisionally marked and linked to lessons and Teach Me. Q2 (separation alternatives) and Q9 (unstated hydrogen isotope) remain under review. Source verification, repeats, diagrams, special verdicts and browser rendering are not complete. Continue at Q16; the end of Q16 and its options may require a higher-resolution view or another copy. The 2016–2020 source PDF has also been received; its seven pages remain to be processed after this batch.
