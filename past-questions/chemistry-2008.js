@@ -1021,20 +1021,16 @@ QUESTION_BANK.chemistry.push(...[
     "printedKey": "C",
     "question": "The major dehydration product of CH₃–C(OH)(CH₃)–CH₂–CH₃ is",
     "options": [
-      "CH₃–C(CH₂)–CH₂–CH₃",
-      "CH₃–CH–CH(CH₂)–CH₂",
+      "CH₃–C(=CH₂)–CH₂–CH₃",
+      "CH₃–CH(CH₃)–CH=CH₂",
       "CH₃–C(CH₃)=CH–CH₃",
       "CH₃–CH(CH₃)–CH₂–CH₃"
     ],
     "answer": 2,
-    "explanation": "Dehydration of 2-methylbutan-2-ol favours 2-methylbut-2-ene, CH₃–C(CH₃)=CH–CH₃. A university chemistry text confirms this major product, but the scan’s defective answer structures still need comparison with another copy of this paper.",
+    "explanation": "Dehydration of 2-methylbutan-2-ol removes water to form an alkene. The major product is the more substituted alkene, 2-methylbut-2-ene, CH₃–C(CH₃)=CH–CH₃.",
     "topic": "alkanols",
     "editedQuestion": true,
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "C",
-    "answerNote": "The major product is independently confirmed, but the printed structures in A–C have missing bonds or valence errors. A second copy of this paper is still needed to verify the options.",
-    "reference": "https://www.nou.edu.ng/coursewarecontent/CHM%20192_0.pdf"
+    "reference": "https://www.eduprep.ng/questions/2438676822-the-major-product-of-the-dehydration-of-the-comp"
   },
   {
     "id": "chemistry-2008-q47",

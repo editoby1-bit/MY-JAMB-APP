@@ -528,7 +528,7 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2008-q50": "Straight-chain detergents are generally more readily biodegraded than highly branched older formulations."
 });
 
-Object.assign(window.TEACH_ME.chemistry, {"chemistry-2008-q46":"Dehydration removes water from 2-methylbutan-2-ol. The more substituted alkene, 2-methylbut-2-ene, is the major product: CH₃–C(CH₃)=CH–CH₃. The printed option structures are defective and still require source comparison."});
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2008-q46":"Dehydration removes water from 2-methylbutan-2-ol. The more substituted alkene, 2-methylbut-2-ene, is the major product: CH₃–C(CH₃)=CH–CH₃."});
 
 Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2009-q1": "Dissolve the sugar in water, filter off insoluble sulfur, then evaporate the filtrate to recover sugar.",
