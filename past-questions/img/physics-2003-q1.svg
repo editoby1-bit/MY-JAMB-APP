@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 336" role="img" aria-label="Horizontal v₁ and rising v₂ with four labelled vector triangles.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M50 58L146 58m-7.3 3.3L146 58l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M183 90L231 5m-0.7 8.0L231 5l-6.5 4.7" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="98" y="48">v₁</text>
+<text x="249" y="42">v₂</text>
+<text x="18" y="101">A</text>
+<path d="M38 95L134 95m-7.3 3.3L134 95l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M86 180L134 95m-0.7 8.0L134 95l-6.5 4.7" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M86 180L38 95m6.5 4.7L38 95l0.7 8.0" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="86" y="88">v₁</text>
+<text x="128" y="147">v₂</text>
+<text x="46" y="149">W</text>
+<text x="178" y="101">B</text>
+<path d="M198 95L294 95m-7.3 3.3L294 95l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M246 180L294 95m-0.7 8.0L294 95l-6.5 4.7" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M198 95L246 180m-6.5 -4.7L246 180l-0.7 -8.0" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="246" y="88">v₁</text>
+<text x="288" y="147">v₂</text>
+<text x="206" y="149">W</text>
+<text x="18" y="231">C</text>
+<path d="M38 303L106 303m-7.3 3.3L106 303l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M106 303L148 225m-0.5 8.0L148 225l-6.4 4.8" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M148 225L38 303m4.0 -6.9L38 303l7.9 -1.5" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="71" y="323">v₁</text>
+<text x="146" y="275">v₂</text>
+<text x="63" y="263">W</text>
+<text x="178" y="231">D</text>
+<path d="M198 303L266 303m-7.3 3.3L266 303l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M266 303L308 225m-0.5 8.0L308 225l-6.4 4.8" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M198 303L308 225m-4.0 6.9L308 225l-7.9 1.5" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="231" y="323">v₁</text>
+<text x="306" y="275">v₂</text>
+<text x="223" y="263">W</text></g></svg>

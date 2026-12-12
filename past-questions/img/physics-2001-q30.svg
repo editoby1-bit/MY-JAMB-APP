@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 157" role="img" aria-label="Uniform horizontal field E crossing a closed cube of side 0.5 m.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M88 43H206V132H88ZM88 43L122 16H240L206 43M240 16V105L206 132" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M21 54L306 54m-7.3 3.3L306 54l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M21 86L306 86m-7.3 3.3L306 86l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M21 118L306 118m-7.3 3.3L306 118l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="42" y="39">E</text>
+<text x="149" y="149">0.5 m</text></g></svg>

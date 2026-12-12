@@ -767,6 +767,7 @@
         "past-questions/physics-2002.js",
         "past-questions/physics-2003.js",
         "past-questions/physics-2004.js",
+        "past-questions/physics-2005.js",
         "key-points-review-physics.js",
         "key-points-physics-figures.js",
         "teach/physics.js",
@@ -779,35 +780,52 @@
         "past-questions/img/physics-2001-q22.svg",
         "past-questions/img/physics-2001-q23.svg",
         "past-questions/img/physics-2001-q25.svg",
+        "past-questions/img/physics-2001-q30.svg",
         "past-questions/img/physics-2001-q32.svg",
         "past-questions/img/physics-2001-q37.svg",
         "past-questions/img/physics-2001-q38.svg",
+        "past-questions/img/physics-2001-q4.svg",
+        "past-questions/img/physics-2002-q1.svg",
         "past-questions/img/physics-2002-q10.svg",
         "past-questions/img/physics-2002-q31.svg",
         "past-questions/img/physics-2002-q37.svg",
         "past-questions/img/physics-2002-q38.svg",
         "past-questions/img/physics-2002-q48.svg",
+        "past-questions/img/physics-2002-q7.svg",
+        "past-questions/img/physics-2003-q1.svg",
+        "past-questions/img/physics-2003-q23.svg",
         "past-questions/img/physics-2003-q29.svg",
         "past-questions/img/physics-2003-q32.svg",
+        "past-questions/img/physics-2003-q8.svg",
+        "past-questions/img/physics-2004-q1.svg",
         "past-questions/img/physics-2004-q18.svg",
-        "past-questions/img/physics-2004-q45.svg"
+        "past-questions/img/physics-2004-q37.svg",
+        "past-questions/img/physics-2004-q45.svg",
+        "past-questions/img/physics-2005-q30.svg",
+        "past-questions/img/physics-2005-q4.svg",
+        "past-questions/img/physics-2005-q43.svg",
+        "past-questions/img/physics-2005-q50.svg",
+        "past-questions/img/physics-2005-q6.svg",
+        "past-questions/img/physics-2005-q7.svg",
+        "past-questions/img/physics-2005-q8.svg"
       ],
       "years": {
-        "2001": 44,
-        "2002": 41,
-        "2003": 43,
-        "2004": 40
+        "2001": 50,
+        "2002": 50,
+        "2003": 50,
+        "2004": 50,
+        "2005": 50
       },
-      "count": 223,
-      "repeats": 0,
+      "count": 305,
+      "repeats": 13,
       "lessons": 44,
       "traps": true,
       "tricky": {
-        "multi": 2,
-        "none": 4
+        "multi": 5,
+        "none": 11
       },
-      "gameCount": 217,
-      "memoryCount": 32
+      "gameCount": 289,
+      "memoryCount": 33
     },
     "chemistry": {
       "scripts": [
@@ -2405,8 +2423,8 @@
       "bytes": 239072
     },
     "teach/physics-topics.js": {
-      "sha256": "1d7da9c11e098f9c8863feb35833d1b892086d61add4b638afb822352e16b240",
-      "bytes": 9045
+      "sha256": "3e9d579e89a39c782b9ba1c25b68ad2aa589768a51e081d68ab8f7c261319e44",
+      "bytes": 15119
     },
     "key-points-review-chemistry.js": {
       "sha256": "42b1c9d35851cec5f8c312464ad04cca34b4a3340749865080f1a5a022ee5583",
@@ -2417,16 +2435,16 @@
       "bytes": 67236
     },
     "past-questions/physics-2001.js": {
-      "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
-      "bytes": 33253
+      "sha256": "987ee983dfe1f11bab86a16c12d846f80ee1b39228020c00f6f59a1c46c66be0",
+      "bytes": 39121
     },
     "past-questions/physics-2002.js": {
-      "sha256": "a3753bfd66f9cdd9a74b870d858f05599358055505ec5cbd17ff85b5d5d34d63",
-      "bytes": 29736
+      "sha256": "d688709396ecd69b173beb785b99c963bf11e9c2ac53fd08b16cb4c50eef72a2",
+      "bytes": 38471
     },
     "teach/physics.js": {
-      "sha256": "c120906670f8ca238116fe26a2377f161123ddaa840a8d8ead646d5dc78900cf",
-      "bytes": 33644
+      "sha256": "c6a09e4bcf746c36eafe9e31010367768887ee8b429768da442ed75c55c0f578",
+      "bytes": 50471
     },
     "past-questions/img/physics-2001-q1.svg": {
       "sha256": "fc8149384dde7e994edd40c988d30d296713f836bc10d5575108129cb829f887",
@@ -2525,12 +2543,12 @@
       "bytes": 2752
     },
     "past-questions/physics-2003.js": {
-      "sha256": "88eded15987e826a60278df46a2254af4b16f5741d3a4c2947ae0197c464c322",
-      "bytes": 29883
+      "sha256": "a2b5a13bd4b06545ad7ff5b2833ce20b9b9cd6204aeb8f0afdd063d8976660c4",
+      "bytes": 37529
     },
     "past-questions/physics-2004.js": {
-      "sha256": "21488674fe2cfa584e0e7c9dafcb440641a70cd8fa5854c94312e363be77b208",
-      "bytes": 24989
+      "sha256": "cee121d2cb68b2d61c0d0d08fd29b479e227fe613097eebe1a9a220d1357812e",
+      "bytes": 34553
     },
     "past-questions/img/physics-2003-q29.svg": {
       "sha256": "e8762d1bbc74c09f1c75404822ea9ba27d3c19df603579fd58d2e7aed22a0154",
@@ -3251,7 +3269,75 @@
     "past-questions/chemistry-2025.js": {
       "sha256": "02f09ac758653f1100da7fdfe8e09032bfa95acc36c34d9d62f22ccabb68d96d",
       "bytes": 29928
+    },
+    "past-questions/physics-2005.js": {
+      "sha256": "1319f08937f36d4be48bc04d38a799a666e9d1e6f32a8f4114a075c841c4a9f3",
+      "bytes": 40009
+    },
+    "past-questions/img/physics-2001-q30.svg": {
+      "sha256": "2f74499aebe78cd1a6d0a1ea49a18f46350ab17c00215c6fb2541227438fe8bb",
+      "bytes": 779
+    },
+    "past-questions/img/physics-2001-q4.svg": {
+      "sha256": "2000becfeeee5d0e60b177e3a8779ce3773a963b68cf6ed26fa7de96804eec6f",
+      "bytes": 1434
+    },
+    "past-questions/img/physics-2002-q1.svg": {
+      "sha256": "47beff4f3e5555f187d5bf3dd168b553817f5147c3683aca00d5ba7c4977195e",
+      "bytes": 1894
+    },
+    "past-questions/img/physics-2002-q7.svg": {
+      "sha256": "f1b8be2cf481338ecc84fc8d5d65cfec1c2b0ecd5835d0ffdf43b794c6ec19d9",
+      "bytes": 1074
+    },
+    "past-questions/img/physics-2003-q1.svg": {
+      "sha256": "fa3f8e6331a39bd91deb4f804506c3be543a20056d68dc01e7973adade845e7b",
+      "bytes": 2268
+    },
+    "past-questions/img/physics-2003-q8.svg": {
+      "sha256": "5a63a22503261d1d41730d672945bcd09de43686f42e3a6edd1f4e805582fec5",
+      "bytes": 2803
+    },
+    "past-questions/img/physics-2004-q1.svg": {
+      "sha256": "c4b44e6906c1220015d23ead10eaf67617d5affc8c024c25682c936eb7d9f7ad",
+      "bytes": 971
+    },
+    "past-questions/img/physics-2004-q37.svg": {
+      "sha256": "9950d0125357a1ab9544d3e0b868751b2eecd5c208c8ece78277684021918dd4",
+      "bytes": 5721
+    },
+    "past-questions/img/physics-2005-q30.svg": {
+      "sha256": "35b338960df379eb3d3b1249ecdb159c0183b5a2d694aafeb373da85271e5a27",
+      "bytes": 877
+    },
+    "past-questions/img/physics-2005-q4.svg": {
+      "sha256": "37f0ad80803e7e3d7f09d44b391d03a83658a5b62819c128fdc5013fd9ebaa92",
+      "bytes": 1071
+    },
+    "past-questions/img/physics-2005-q43.svg": {
+      "sha256": "ff3078df4468ffad4ef146b9fec345994be2b6d5840ad65892b811ad8268451e",
+      "bytes": 1952
+    },
+    "past-questions/img/physics-2005-q50.svg": {
+      "sha256": "2c43747e250fc1559ec115db1b8bc075e3282aa304e744db1d2351b7cc8e2e92",
+      "bytes": 695
+    },
+    "past-questions/img/physics-2005-q6.svg": {
+      "sha256": "25f9a094da6f7176c6eaf1a31bdb23f0b099f5cacf5da5a5621710dfeb665cc2",
+      "bytes": 830
+    },
+    "past-questions/img/physics-2005-q7.svg": {
+      "sha256": "91eb8a1e75527a3888723b1e10ba7bb7de97220b2814e50aacf153da58456c82",
+      "bytes": 896
+    },
+    "past-questions/img/physics-2005-q8.svg": {
+      "sha256": "d28c8b2628d8eaeacd1f953aa9c9503c2518d6b1a646f41b10d3aeba75aee8c9",
+      "bytes": 707
+    },
+    "past-questions/img/physics-2003-q23.svg": {
+      "sha256": "9b25d4feece69c932b6c295973a1be3bcf03a359dff4571af0c528700c746a35",
+      "bytes": 1115
     }
   },
-  "version": "97bc1c96c1ab7dd9"
+  "version": "f395c43f3c735673"
 }

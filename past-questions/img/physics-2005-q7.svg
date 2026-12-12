@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 208" role="img" aria-label="F acts left. Perpendicular 10 N and 17 N forces act up-right and down-right. The angle between F and 17 N is 150°.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M165 122L39 122m7.3 -3.3L39 122l7.3 3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M165 122L213 39m-0.8 8.0L213 39l-6.5 4.6" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M165 122L287 192m-8.0 -0.7L287 192l-4.6 -6.5" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M172 110L184 117L177 129M124 122A41 41 0 0 0 200.5 142.5" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="31" y="113">F</text>
+<text x="226" y="26">10 N</text>
+<text x="295" y="174">17 N</text>
+<text x="141" y="183">150°</text></g></svg>

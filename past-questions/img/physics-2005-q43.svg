@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 258" role="img" aria-label="Stopping potential versus frequency. A passes through zero, B has positive vertical intercept, C is horizontal and D crosses the positive frequency axis.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<g transform="translate(40 91)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">A</text>
+<text x="11" y="-71">V₀</text>
+<text x="100" y="18">f</text>
+<path d="M0 0L89 -60" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(204 91)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">B</text>
+<text x="11" y="-71">V₀</text>
+<text x="100" y="18">f</text>
+<path d="M0 -12L89 -60" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(40 221)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">C</text>
+<text x="11" y="-71">V₀</text>
+<text x="100" y="18">f</text>
+<path d="M0 -47H89" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(204 221)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">D</text>
+<text x="11" y="-71">V₀</text>
+<text x="100" y="18">f</text>
+<path d="M0 23L89 -60" fill="none" stroke="#00766c" stroke-width="3"/>
+</g></g></svg>

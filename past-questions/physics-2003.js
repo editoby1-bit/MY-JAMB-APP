@@ -1,5 +1,28 @@
-// Reviewed local paper. Original question numbering retained.
+// JAMB Physics. Original printed numbering retained.
 QUESTION_BANK.physics.push(...[
+  {
+    "id": "physics-2003-q1",
+    "teachKey": "physics-2003-q1",
+    "year": 2003,
+    "paperQuestion": 1,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "The figure above shows velocities v₁ and v₂. Which diagram represents W = v₁ − v₂?",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
+    ],
+    "answer": 1,
+    "explanation": "Rearrange to W + v₂ = v₁. In B, follow W down and right, then v₂ up and right. The start and finish match the horizontal arrow v₁.",
+    "diagram": "<img src=\"past-questions/img/physics-2003-q1.svg\" alt=\"Horizontal v₁ and rising v₂ with four labelled vector triangles.\" loading=\"lazy\">"
+  },
   {
     "id": "physics-2003-q2",
     "teachKey": "physics-2003-q2",
@@ -24,6 +47,31 @@ QUESTION_BANK.physics.push(...[
       1
     ],
     "answerNote": "At the onset of sliding, mg sin 30° = μmg cos 30°. Hence μ = tan 30° = 1/√3. A and B print the same expression."
+  },
+  {
+    "id": "physics-2003-q3",
+    "teachKey": "physics-2003-q3",
+    "year": 2003,
+    "paperQuestion": 3,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "A satellite is in a parking orbit if its period is",
+    "options": [
+      "More than the period of the Earth",
+      "Equal to the period of the Earth",
+      "The square of the period of the Earth",
+      "Less than the period of the Earth"
+    ],
+    "answer": 0,
+    "explanation": "A parking orbit is a temporary orbit before a transfer. Its purpose does not specify a period. Matching Earth’s rotation defines a geosynchronous orbit. None of the choices defines a parking orbit.",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "B",
+    "answerNote": "A parking orbit is a temporary orbit before a transfer. Its purpose does not specify a period. Matching Earth’s rotation defines a geosynchronous orbit. None of the choices defines a parking orbit."
   },
   {
     "id": "physics-2003-q4",
@@ -67,6 +115,28 @@ QUESTION_BANK.physics.push(...[
     "editedQuestion": true
   },
   {
+    "id": "physics-2003-q6",
+    "teachKey": "physics-2003-q6",
+    "year": 2003,
+    "paperQuestion": 6,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "The stylus of a phonograph record exerts a force of 7.7 × 10⁻² N over a circular contact of radius 10⁻⁵ m. Calculate the pressure on the groove.",
+    "options": [
+      "2.42 × 10⁹ N m⁻²",
+      "4.90 × 10⁹ N m⁻²",
+      "2.45 × 10⁸ N m⁻²",
+      "3.45 × 10⁸ N m⁻²"
+    ],
+    "answer": 2,
+    "explanation": "Area = πr² = π × 10⁻¹⁰ m². Divide 0.077 N by this area to obtain 2.45 × 10⁸ Pa."
+  },
+  {
     "id": "physics-2003-q7",
     "teachKey": "physics-2003-q7",
     "year": 2003,
@@ -85,6 +155,30 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 0,
     "explanation": "At the break the stone retains its instantaneous tangential velocity. The string can no longer pull it towards the centre."
+  },
+  {
+    "id": "physics-2003-q8",
+    "teachKey": "physics-2003-q8",
+    "year": 2003,
+    "paperQuestion": 8,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "A glass block is measured with a vernier calliper as shown in the diagram above. What is its length?",
+    "options": [
+      "1.65 cm",
+      "1.64 cm",
+      "1.66 cm",
+      "1.63 cm"
+    ],
+    "answer": 1,
+    "explanation": "The vernier zero is just past 1.6 cm. The fourth vernier line coincides with a main-scale line. Add 4 × 0.01 cm to 1.60 cm to get 1.64 cm.",
+    "reference": "https://myschool.ng/classroom/physics/12267",
+    "diagram": "<img src=\"past-questions/img/physics-2003-q8.svg\" alt=\"Main scale in centimetres with a sliding ten-division vernier.\" loading=\"lazy\">"
   },
   {
     "id": "physics-2003-q9",
@@ -312,7 +406,11 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 3,
     "explanation": "Energy is Pt = 2,000 × 600 = 1.2 × 10⁶ J. Heat capacity is energy divided by the 30 °C rise, or 4.0 × 10⁴ J/°C.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "printedKey": "A",
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "Energy is Pt = 2,000 × 600 = 1.2 × 10⁶ J. Heat capacity is energy divided by the 30 °C rise, or 4.0 × 10⁴ J/°C."
   },
   {
     "id": "physics-2003-q20",
@@ -333,6 +431,29 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 0,
     "explanation": "The magnitude of linear magnification is image distance divided by object distance, 25/10 = 2.5."
+  },
+  {
+    "id": "physics-2003-q21",
+    "teachKey": "physics-2003-q21",
+    "year": 2003,
+    "paperQuestion": 21,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      5
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "A steel railroad track is 20 m long at 20 °C. What is its length at 40 °C to the nearest millimetre? Take α = 11 × 10⁻⁶ K⁻¹.",
+    "options": [
+      "20.009 m",
+      "20.002 m",
+      "20.013 m",
+      "20.004 m"
+    ],
+    "answer": 3,
+    "explanation": "The temperature rise is 20 K. The extension is αLΔT = 11 × 10⁻⁶ × 20 × 20 = 0.0044 m. Add the original length and round 20.0044 m to 20.004 m.",
+    "reference": "https://myexamcompanion.com/ng/study/classroom/jamb/physics/discussion/12280?year=2003"
   },
   {
     "id": "physics-2003-q22",
@@ -365,7 +486,7 @@ QUESTION_BANK.physics.push(...[
     "sourcePages": [
       91
     ],
-    "question": "At 20 °C the actual water vapour pressure is 10 mmHg. The saturation vapour pressures at 0, 5, 10, 15, 20, 40 and 60 °C are respectively 4.58, 6.51, 8.94, 12.67, 17.50, 55.10 and 149.00 mmHg. What is the relative humidity?",
+    "question": "The table above shows saturation vapour pressures at different temperatures. At 20 °C the actual vapour pressure is 10 mmHg. What is the relative humidity?",
     "options": [
       "57.0%",
       "17.5%",
@@ -374,7 +495,8 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 0,
     "explanation": "Relative humidity is actual divided by saturation vapour pressure at the same temperature, times 100%. Here 10/17.50 × 100% is about 57%.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "diagram": "<img src=\"past-questions/img/physics-2003-q23.svg\" alt=\"Temperature in °C and saturation vapour pressure in mmHg. 0: 4.58, 5: 6.51, 10: 8.94, 15: 12.67, 20: 17.50, 40: 55.10, 60: 149.00.\" loading=\"lazy\">"
   },
   {
     "id": "physics-2003-q24",
@@ -435,7 +557,11 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 1,
     "explanation": "The wavelength is 1 m. The shortest resonant air column is 0.25 m, so the maximum water height is 1.20 − 0.25 = 0.95 m.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "printedKey": "A",
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "The wavelength is 340/340 = 1 m. The water surface closes one end, so the shortest resonant air column is λ/4 = 0.25 m. That leaves 1.20 − 0.25 = 0.95 m of water."
   },
   {
     "id": "physics-2003-q27",
@@ -487,7 +613,7 @@ QUESTION_BANK.physics.push(...[
     "sourcePages": [
       92
     ],
-    "question": "In the circuit shown, every resistor can dissipate at most 18 W. What is the maximum total power the circuit can dissipate?",
+    "question": "In the circuit diagram above, every resistor can dissipate at most 18 W. What is the maximum total power the circuit can dissipate?",
     "options": [
       "9 W",
       "27 W",
@@ -550,7 +676,7 @@ QUESTION_BANK.physics.push(...[
     "sourcePages": [
       92
     ],
-    "question": "What happens to the total current I if a resistor R₂ is connected in parallel with R₁ in the diagram, with the switch closed?",
+    "question": "What happens to the total current I if a resistor R₂ is connected in parallel with R₁ in the diagram above, with the switch closed?",
     "options": [
       "It decreases if R₂ is greater than R₁",
       "It increases because equivalent resistance increases",
@@ -665,6 +791,31 @@ QUESTION_BANK.physics.push(...[
     "explanation": "An ordinary fibre guides light by total internal reflection at the core–cladding boundary. None of the options names that principle.",
     "keyVerdict": "noanswer",
     "answerNote": "None of the listed options gives the principle. Any submitted choice receives neutral credit. A blank earns zero."
+  },
+  {
+    "id": "physics-2003-q38",
+    "teachKey": "physics-2003-q38",
+    "year": 2003,
+    "paperQuestion": 38,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      5
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "A positively charged rod X is held near an uncharged metal sphere Y. Y is touched by an earthed finger. Immediately after the finger is removed, with X still fixed in place, what are the charge and potential of Y relative to Earth?",
+    "options": [
+      "Negative charge and positive potential",
+      "No charge and zero potential",
+      "Negative charge and negative potential",
+      "Positive charge and zero potential"
+    ],
+    "answer": 0,
+    "explanation": "Electrons enter Y while it is earthed. Disconnecting the earth leaves excess electrons. With the rod unchanged, Y is still at zero potential in the ideal model. Removing the rod later would make Y negative in potential. No option gives negative charge and zero potential.",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "C",
+    "answerNote": "Electrons enter Y while it is earthed. Disconnecting the earth leaves excess electrons. With the rod unchanged, Y is still at zero potential in the ideal model. Removing the rod later would make Y negative in potential. No option gives negative charge and zero potential."
   },
   {
     "id": "physics-2003-q39",
@@ -809,6 +960,31 @@ QUESTION_BANK.physics.push(...[
     "answer": 0,
     "explanation": "Heating increases lattice scattering in a metal. In an intrinsic semiconductor, the increasing carrier density normally dominates and resistance falls.",
     "editedQuestion": true
+  },
+  {
+    "id": "physics-2003-q46",
+    "teachKey": "physics-2003-q46",
+    "year": 2003,
+    "paperQuestion": 46,
+    "source": "JAMB UTME Physics 2003",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      5
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "The uncertainty in a particle’s position is 5 × 10⁻¹⁰ m. What is the minimum uncertainty in its momentum? Take h = 6.6 × 10⁻³⁴ J s.",
+    "options": [
+      "3.30 × 10⁻⁴⁴ N s",
+      "3.30 × 10⁻²⁴ N s",
+      "1.32 × 10⁻⁴⁴ N s",
+      "1.32 × 10⁻²⁴ N s"
+    ],
+    "answer": 0,
+    "explanation": "Heisenberg’s relation is Δx Δp ≥ h/(4π). The minimum is 6.6 × 10⁻³⁴/(4π × 5 × 10⁻¹⁰) ≈ 1.05 × 10⁻²⁵ N s. None matches. Dividing h by Δx alone omits the factor 4π.",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "Heisenberg’s relation is Δx Δp ≥ h/(4π). The minimum is 6.6 × 10⁻³⁴/(4π × 5 × 10⁻¹⁰) ≈ 1.05 × 10⁻²⁵ N s. None matches. Dividing h by Δx alone omits the factor 4π."
   },
   {
     "id": "physics-2003-q47",

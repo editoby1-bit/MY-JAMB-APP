@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 185" role="img" aria-label="Transistor with Q on the left, R upper right and P on the inward arrow lead below.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<circle cx="165" cy="92" r="76" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M89 92H159M159 49V135M159 73L222 42M159 111L222 142" fill="none" stroke="#163451" stroke-width="3"/>
+<path d="M222 142L183 123m8.0 0.2L183 123l5.1 6.2" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="75" y="97">Q</text>
+<text x="235" y="37">R</text>
+<text x="236" y="158">P</text></g></svg>

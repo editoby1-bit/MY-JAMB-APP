@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 186" role="img" aria-label="Ray in air makes 30° with the surface. In M it makes 60° with the surface.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<rect x="10" y="90" width="310" height="94" fill="#d9edf8"/>
+<path d="M10 90H320" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M165 5V181" stroke="#163451" stroke-dasharray="5 4"/>
+<path d="M35 15L103 54m-8.0 -0.7L103 54l-4.6 -6.5" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M103 54L165 90L215 177M120 90A45 45 0 0 1 126 67.5M205 90A40 40 0 0 1 185 124.64" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M165 90L201 152m-6.5 -4.6L201 152l-0.8 -8.0" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="93" y="80">30°</text>
+<text x="217" y="122">60°</text>
+<text x="261" y="47">Air</text>
+<text x="72" y="148">M</text></g></svg>
