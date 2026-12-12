@@ -1029,3 +1029,52 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2016-q32": "chemistry-titration",
   "chemistry-2016-q49": "chemistry-gases"
 });
+
+// Partial 2017 candidate intake.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2017-q1": "chemistry-separation",
+  "chemistry-2017-q2": "chemistry-gases",
+  "chemistry-2017-q3": "chemistry-metals-sodium",
+  "chemistry-2017-q4": "chemistry-alkanoates-soaps",
+  "chemistry-2017-q5": "chemistry-alkanes",
+  "chemistry-2017-q6": "chemistry-energetics",
+  "chemistry-2017-q7": "chemistry-bonding",
+  "chemistry-2017-q8": "chemistry-water-solubility",
+  "chemistry-2017-q9": "chemistry-reaction-rates",
+  "chemistry-2017-q10": "chemistry-environmental-pollution",
+  "chemistry-2017-q11": "chemistry-gases",
+  "chemistry-2017-q13": "chemistry-water-solubility",
+  "chemistry-2017-q14": "chemistry-electrolysis",
+  "chemistry-2017-q15": "chemistry-nitrogen",
+  "chemistry-2017-q16": "chemistry-water-solubility",
+  "chemistry-2017-q17": "chemistry-salts",
+  "chemistry-2017-q18": "chemistry-organic-foundations",
+  "chemistry-2017-q19": "chemistry-tin",
+  "chemistry-2017-q20": "chemistry-alkanols",
+  "chemistry-2017-q21": "chemistry-redox",
+  "chemistry-2017-q22": "chemistry-iron",
+  "chemistry-2017-q23": "chemistry-organic-foundations",
+  "chemistry-2017-q24": "chemistry-aluminium",
+  "chemistry-2017-q25": "chemistry-copper-alloys",
+  "chemistry-2017-q26": "chemistry-alkenes",
+  "chemistry-2017-q27": "chemistry-gases",
+  "chemistry-2017-q28": "chemistry-nuclear-basics",
+  "chemistry-2017-q31": "chemistry-alkanols",
+  "chemistry-2017-q32": "chemistry-alkenes",
+  "chemistry-2017-q33": "chemistry-matter",
+  "chemistry-2017-q34": "chemistry-nitrogen",
+  "chemistry-2017-q35": "chemistry-acids-bases",
+  "chemistry-2017-q36": "chemistry-bonding",
+  "chemistry-2017-q37": "chemistry-electrolysis",
+  "chemistry-2017-q38": "chemistry-proteins-enzymes"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2017-q39": "chemistry-equilibrium"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2017-q40": "chemistry-nuclear-basics"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2017-q12": "chemistry-proteins-enzymes"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2017-q29": "chemistry-sulfur"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2017-q30": "chemistry-sulfur"});

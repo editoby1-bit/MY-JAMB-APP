@@ -1033,3 +1033,54 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2016-q32": "The graph shows low pH and a small rise as alkali is added, but the equivalence point and endpoint are insufficiently clear to determine the acid and base confidently.",
   "chemistry-2016-q49": "For a fixed amount of ideal gas at constant temperature, PV = nRT is constant as pressure changes; the horizontal line N shows this."
 });
+
+// Partial 2017 candidate intake.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2017-q1": "Sugar dissolves in water while sulphur does not. Filter off the sulphur and evaporate the filtrate to recover sugar.",
+  "chemistry-2017-q2": "Low pressure reduces intermolecular effects, while high temperature reduces the relative importance of attractions.",
+  "chemistry-2017-q3": "Paraffin oil excludes air and moisture, with which sodium reacts.",
+  "chemistry-2017-q4": "Concentrated sulfuric acid acts as a catalyst and dehydrating agent during ester formation; anhydrous calcium chloride also dries separated ester.",
+  "chemistry-2017-q5": "A halogen replaces hydrogen in a free-radical substitution reaction.",
+  "chemistry-2017-q6": "The Gibbs energy change depends on entropy, temperature and reaction conditions, which are not fully specified.",
+  "chemistry-2017-q7": "Electronegativity describes attraction for bonding electrons.",
+  "chemistry-2017-q8": "Aluminium hydroxide is essentially insoluble; calcium hydroxide is slightly soluble and the sodium and potassium hydroxides are highly soluble.",
+  "chemistry-2017-q9": "A catalyst provides an alternative pathway with lower activation energy.",
+  "chemistry-2017-q10": "Atmospheric particles can act as condensation nuclei; both dust and soot may do this, so the intended choice needs review.",
+  "chemistry-2017-q11": "Two volumes of hydrogen react with one volume of oxygen. Ten cm³ H₂ uses 5 cm³ O₂, leaving 5 cm³ O₂.",
+  "chemistry-2017-q13": "2.5/20 × 100 = 12.5 g per 100 g of water.",
+  "chemistry-2017-q14": "Charge = 0.5 × 2700 = 1350 C. Cu²⁺ requires two electrons per atom, so mass = 1350 × 64/(2 × 96500) ≈ 0.448 g.",
+  "chemistry-2017-q15": "Ammonium salts react with alkalis to release ammonia. The balanced equation contains 2NH₃.",
+  "chemistry-2017-q16": "Carbon dioxide and water react with limestone to form soluble calcium hydrogencarbonate.",
+  "chemistry-2017-q17": "The anion of the weak acid reacts with water and produces hydroxide ions.",
+  "chemistry-2017-q18": "Phenol is a disinfectant, though its use requires appropriate handling.",
+  "chemistry-2017-q19": "Tin resists further oxidation in air; the source attributes this to weak electropositive character and the wording merits verification.",
+  "chemistry-2017-q20": "Controlled oxidation of ethanol first produces ethanal, CH₃CHO.",
+  "chemistry-2017-q21": "Potassium is +1 and three oxygens total −6; iodine must be +5 for a neutral compound.",
+  "chemistry-2017-q22": "Rusting of iron requires both oxygen and water.",
+  "chemistry-2017-q23": "The printed wording describes resonance as equilibrium, but resonance structures are representations, not molecules interconverting in equilibrium.",
+  "chemistry-2017-q24": "The Bayer process uses sodium hydroxide to dissolve alumina from bauxite.",
+  "chemistry-2017-q25": "Both duralumin and alnico contain aluminium.",
+  "chemistry-2017-q26": "The longest chain containing the double bond has four carbons. Number from the double-bond end: 2-methylbut-1-ene.",
+  "chemistry-2017-q27": "PV/(RT) with the printed R gives approximately 0.254 mol, which is absent. The usual R is about 0.082; with it the result is approximately 2.54 mol, still not the printed option.",
+  "chemistry-2017-q28": "Conservation of nucleon and atomic numbers gives mass number 4 and atomic number 2, an alpha particle.",
+  "chemistry-2017-q31": "A primary alcohol undergoes controlled oxidation to an aldehyde: propan-1-ol gives propanal.",
+  "chemistry-2017-q32": "Cracking larger hydrocarbons produces smaller molecules including ethene.",
+  "chemistry-2017-q33": "Butter contains dispersed water droplets in a continuous semisolid fat phase.",
+  "chemistry-2017-q34": "A stream of air can remove dissolved brown nitrogen dioxide from the acid.",
+  "chemistry-2017-q35": "SO₂ forms weak sulfurous acid and CO₂ forms weak carbonic acid, so both C and D satisfy the question.",
+  "chemistry-2017-q36": "X forms a 2+ ion and Y a 2− ion; they combine in a 1:1 ratio.",
+  "chemistry-2017-q37": "9650 C is 0.10 mol of electrons. Ag⁺ needs one electron, producing 0.10 mol Ag.",
+  "chemistry-2017-q38": "Amylase hydrolyses starch; diastase is a name for starch-digesting amylase enzymes, so A and B are accepted."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q39": "Higher pressure favours the side with fewer gas molecules. In C, one mole of N₂O₄ is on the left and two moles of NO₂ on the right. The printed A and B equations require checking."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q40": "In β⁻ decay, the mass number remains 32 and the atomic number increases from 15 to 16, producing sulfur-32."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q12": "The xanthoproteic reaction can produce a yellow colour with proteins containing aromatic amino-acid residues. The source depicts generic structures, so check whether the options and inference are sufficiently specific."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q29": "Sodium sulphite reacts with dilute acid to form sulfur dioxide; concentrated sulfuric acid can dry the gas."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q30": "Acid reacts with sodium sulphite to release sulfur dioxide: Na₂SO₃ + 2HCl → 2NaCl + H₂O + SO₂."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2017-q27": "PV/(RT) with the printed R gives approximately 0.254 mol, which is absent. Using the usual value R ≈ 0.082 gives approximately 2.536 mol; the printed constant needs correction."});
