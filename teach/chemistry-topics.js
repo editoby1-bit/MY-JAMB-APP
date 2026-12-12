@@ -927,3 +927,26 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2015-q19": "chemistry-carbohydrates",
   "chemistry-2015-q20": "chemistry-redox"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2015-q21": "chemistry-alkanes",
+  "chemistry-2015-q22": "chemistry-alkanols",
+  "chemistry-2015-q23": "chemistry-industry",
+  "chemistry-2015-q24": "chemistry-acids-bases",
+  "chemistry-2015-q25": "chemistry-nuclear-basics",
+  "chemistry-2015-q26": "chemistry-metals-sodium",
+  "chemistry-2015-q27": "chemistry-redox",
+  "chemistry-2015-q28": "chemistry-water-solubility",
+  "chemistry-2015-q29": "chemistry-nitrogen",
+  "chemistry-2015-q30": "chemistry-industry",
+  "chemistry-2015-q31": "chemistry-gases",
+  "chemistry-2015-q32": "chemistry-electrolysis",
+  "chemistry-2015-q33": "chemistry-proteins-enzymes",
+  "chemistry-2015-q34": "chemistry-periodic",
+  "chemistry-2015-q35": "chemistry-matter",
+  "chemistry-2015-q36": "chemistry-carbon",
+  "chemistry-2015-q37": "chemistry-hydrogen-oxygen",
+  "chemistry-2015-q38": "chemistry-titration",
+  "chemistry-2015-q39": "chemistry-electrolysis",
+  "chemistry-2015-q40": "chemistry-sulfur"
+});

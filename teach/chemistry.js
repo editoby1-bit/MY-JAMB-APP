@@ -929,3 +929,27 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2015-q19": "Joining monosaccharides to form a polysaccharide is condensation polymerization; the reverse is hydrolysis. A and B are both valid.",
   "chemistry-2015-q20": "Iron changes from Fe³⁺ to Fe²⁺ and gains electrons; it is reduced."
 });
+
+// 2015 candidate Q21–40.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2015-q21": "Among the listed normal alkanes, propane has the lowest melting point.",
+  "chemistry-2015-q22": "The hydroxyl (–OH) group forms hydrogen bonds with water. The source calls it a hydroxide group.",
+  "chemistry-2015-q23": "Iron oxide catalysts are used in the high-temperature water-gas shift process.",
+  "chemistry-2015-q24": "Litmus is purple near neutral pH.",
+  "chemistry-2015-q25": "Radioactive radon was historically used in radiotherapy. The last printed option is not a gas.",
+  "chemistry-2015-q26": "Gold is very unreactive and is not dissolved by dilute hydrochloric acid alone.",
+  "chemistry-2015-q27": "Elemental carbon is 0; in CO₂, carbon is +4.",
+  "chemistry-2015-q28": "Bottling may use mineral-containing water, but the source does not specify the product or why hardness is required.",
+  "chemistry-2015-q29": "Quicklime, CaO, removes moisture without reacting with ammonia under the usual preparation conditions.",
+  "chemistry-2015-q30": "The Bosch process uses reactions of water gas to obtain hydrogen.",
+  "chemistry-2015-q31": "V₂ = 1000 × (400/1200) × (308/300) ≈ 342 cm³.",
+  "chemistry-2015-q32": "Ag⁺ needs one electron. Moles Ag = 0.2, charge = 19,300 C and time = 4320 s; I ≈ 4.47 A.",
+  "chemistry-2015-q33": "Amylase catalyses starch hydrolysis, producing smaller carbohydrates including maltose.",
+  "chemistry-2015-q34": "Group 2 metals have their outer electrons in an s subshell.",
+  "chemistry-2015-q35": "Butter is a water-in-oil emulsion with a semisolid continuous fat phase.",
+  "chemistry-2015-q36": "Diamond’s hardness makes it useful for abrasives, cutting and dies; it is unsuitable as the material for a flexible bicycle chain.",
+  "chemistry-2015-q37": "Ozone, O₃, and dioxygen, O₂, are allotropes of oxygen.",
+  "chemistry-2015-q38": "HCl and NaOH react 1:1. V(acid) = (0.25 × 15.0)/0.5 = 7.50 cm³.",
+  "chemistry-2015-q39": "156/39 = 4 mol K. Each K⁺ needs one electron, requiring 4 mol electrons or 4 F.",
+  "chemistry-2015-q40": "Sulfur dioxide forms acidic solutions in water and is an acidic oxide."
+});

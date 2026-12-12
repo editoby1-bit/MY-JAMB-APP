@@ -1,4 +1,4 @@
-// Partial candidate Q1–20; independent review required. Do not publish.
+// Partial candidate Q1–40; independent review required. Do not publish.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2015-q1",
@@ -452,5 +452,430 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 0,
     "explanation": "Iron changes from Fe³⁺ to Fe²⁺ and gains electrons; it is reduced.",
     "topic": "redox"
+  },
+  {
+    "id": "chemistry-2015-q21",
+    "teachKey": "chemistry-2015-q21",
+    "year": 2015,
+    "paperQuestion": 21,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which substance has the lowest melting point?",
+    "options": [
+      "Butane",
+      "Heptanes",
+      "Propane",
+      "Nonane"
+    ],
+    "answer": 2,
+    "explanation": "Among the listed normal alkanes, propane has the lowest melting point.",
+    "topic": "alkanes"
+  },
+  {
+    "id": "chemistry-2015-q22",
+    "teachKey": "chemistry-2015-q22",
+    "year": 2015,
+    "paperQuestion": 22,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Ethanol is soluble in water due to the presence of a",
+    "options": [
+      "hydroxide group",
+      "methyl group",
+      "carbonyl group",
+      "phenyl group"
+    ],
+    "answer": 0,
+    "explanation": "The hydroxyl (–OH) group forms hydrogen bonds with water. The source calls it a hydroxide group.",
+    "topic": "alkanols",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2015-q23",
+    "teachKey": "chemistry-2015-q23",
+    "year": 2015,
+    "paperQuestion": 23,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "For CO + H₂ + H₂O ⇌ CO₂ + 2H₂, the catalyst used is",
+    "options": [
+      "nickel",
+      "platinum",
+      "iron(III) oxide",
+      "manganese(IV) oxide"
+    ],
+    "answer": 2,
+    "explanation": "Iron oxide catalysts are used in the high-temperature water-gas shift process.",
+    "topic": "industry"
+  },
+  {
+    "id": "chemistry-2015-q24",
+    "teachKey": "chemistry-2015-q24",
+    "year": 2015,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "For HCl neutralized with NaOH using litmus, the colour at the neutral endpoint is",
+    "options": [
+      "orange",
+      "red",
+      "blue",
+      "purple"
+    ],
+    "answer": 3,
+    "explanation": "Litmus is purple near neutral pH.",
+    "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2015-q25",
+    "teachKey": "chemistry-2015-q25",
+    "year": 2015,
+    "paperQuestion": 25,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which gas has been used in cancer treatment?",
+    "options": [
+      "xenon",
+      "radon",
+      "neon",
+      "purple"
+    ],
+    "answer": 1,
+    "explanation": "Radioactive radon was historically used in radiotherapy. The last printed option is not a gas.",
+    "topic": "nuclear-basics"
+  },
+  {
+    "id": "chemistry-2015-q26",
+    "teachKey": "chemistry-2015-q26",
+    "year": 2015,
+    "paperQuestion": 26,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "The reaction between gold and dilute HCl is not feasible primarily because of",
+    "options": [
+      "absence of a catalyst",
+      "the nature of the reactants",
+      "decreased HCl concentration",
+      "low surface area of gold"
+    ],
+    "answer": 1,
+    "explanation": "Gold is very unreactive and is not dissolved by dilute hydrochloric acid alone.",
+    "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2015-q27",
+    "teachKey": "chemistry-2015-q27",
+    "year": 2015,
+    "paperQuestion": 27,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "In C(s) + 2ZnO(s) → CO₂(g) + 2Zn(s), the oxidation number of carbon changes from",
+    "options": [
+      "0 to +2",
+      "0 to +4",
+      "+1 to +2",
+      "+1 to +4"
+    ],
+    "answer": 1,
+    "explanation": "Elemental carbon is 0; in CO₂, carbon is +4.",
+    "topic": "redox"
+  },
+  {
+    "id": "chemistry-2015-q28",
+    "teachKey": "chemistry-2015-q28",
+    "year": 2015,
+    "paperQuestion": 28,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which process requires hard water in its operation?",
+    "options": [
+      "bottling",
+      "laundry",
+      "dyeing",
+      "tanning"
+    ],
+    "answer": 0,
+    "explanation": "Bottling may use mineral-containing water, but the source does not specify the product or why hardness is required.",
+    "topic": "water-solubility",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording or intended use requires additional verification."
+  },
+  {
+    "id": "chemistry-2015-q29",
+    "teachKey": "chemistry-2015-q29",
+    "year": 2015,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which drying agent is suitable for ammonia?",
+    "options": [
+      "phosphorus(V) oxide",
+      "concentrated H₂SO₄",
+      "calcium oxide",
+      "calcium chloride"
+    ],
+    "answer": 2,
+    "explanation": "Quicklime, CaO, removes moisture without reacting with ammonia under the usual preparation conditions.",
+    "topic": "nitrogen"
+  },
+  {
+    "id": "chemistry-2015-q30",
+    "teachKey": "chemistry-2015-q30",
+    "year": 2015,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Industrial preparation of hydrogen from water gas is called the",
+    "options": [
+      "Bayer process",
+      "Haber process",
+      "Contact process",
+      "Bosch process"
+    ],
+    "answer": 3,
+    "explanation": "The Bosch process uses reactions of water gas to obtain hydrogen.",
+    "topic": "industry"
+  },
+  {
+    "id": "chemistry-2015-q31",
+    "teachKey": "chemistry-2015-q31",
+    "year": 2015,
+    "paperQuestion": 31,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "1000 cm³ of gas at 27 °C and 400 mmHg is changed to 35 °C and 1200 mmHg. What is its volume?",
+    "options": [
+      "342 cm³",
+      "3080.00 cm³",
+      "1026.67 cm³",
+      "432.10 cm³"
+    ],
+    "answer": 0,
+    "explanation": "V₂ = 1000 × (400/1200) × (308/300) ≈ 342 cm³.",
+    "topic": "gases"
+  },
+  {
+    "id": "chemistry-2015-q32",
+    "teachKey": "chemistry-2015-q32",
+    "year": 2015,
+    "paperQuestion": 32,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "What current deposits 21.60 g of silver in 72 minutes? [Ag = 108; F = 96,500 C mol⁻¹]",
+    "options": [
+      "0.07 A",
+      "0.48 A",
+      "4.47 A",
+      "4.84 A"
+    ],
+    "answer": 2,
+    "explanation": "Ag⁺ needs one electron. Moles Ag = 0.2, charge = 19,300 C and time = 4320 s; I ≈ 4.47 A.",
+    "topic": "electrolysis"
+  },
+  {
+    "id": "chemistry-2015-q33",
+    "teachKey": "chemistry-2015-q33",
+    "year": 2015,
+    "paperQuestion": 33,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which enzyme hydrolyses starch to dextrin and maltose?",
+    "options": [
+      "amylase",
+      "zymase",
+      "lactase",
+      "sucrose"
+    ],
+    "answer": 0,
+    "explanation": "Amylase catalyses starch hydrolysis, producing smaller carbohydrates including maltose.",
+    "topic": "proteins-enzymes"
+  },
+  {
+    "id": "chemistry-2015-q34",
+    "teachKey": "chemistry-2015-q34",
+    "year": 2015,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Alkaline earth metals belong to which periodic-table block?",
+    "options": [
+      "p-block",
+      "f-block",
+      "d-block",
+      "s-block"
+    ],
+    "answer": 3,
+    "explanation": "Group 2 metals have their outer electrons in an s subshell.",
+    "topic": "periodic"
+  },
+  {
+    "id": "chemistry-2015-q35",
+    "teachKey": "chemistry-2015-q35",
+    "year": 2015,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "An example of a solid emulsion is",
+    "options": [
+      "milk",
+      "hair cream",
+      "butter",
+      "cod-liver oil"
+    ],
+    "answer": 2,
+    "explanation": "Butter is a water-in-oil emulsion with a semisolid continuous fat phase.",
+    "topic": "matter"
+  },
+  {
+    "id": "chemistry-2015-q36",
+    "teachKey": "chemistry-2015-q36",
+    "year": 2015,
+    "paperQuestion": 36,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Diamond cannot be used",
+    "options": [
+      "as abrasives",
+      "as dies for drawing wires",
+      "in making bicycle chains",
+      "in cutting glass and metals"
+    ],
+    "answer": 2,
+    "explanation": "Diamond’s hardness makes it useful for abrasives, cutting and dies; it is unsuitable as the material for a flexible bicycle chain.",
+    "topic": "carbon"
+  },
+  {
+    "id": "chemistry-2015-q37",
+    "teachKey": "chemistry-2015-q37",
+    "year": 2015,
+    "paperQuestion": 37,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Ozone is an allotrope of",
+    "options": [
+      "sulphur",
+      "oxygen",
+      "phosphorus",
+      "nitrogen"
+    ],
+    "answer": 1,
+    "explanation": "Ozone, O₃, and dioxygen, O₂, are allotropes of oxygen.",
+    "topic": "hydrogen-oxygen"
+  },
+  {
+    "id": "chemistry-2015-q38",
+    "teachKey": "chemistry-2015-q38",
+    "year": 2015,
+    "paperQuestion": 38,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "15.0 cm³ of 0.25 mol dm⁻³ NaOH neutralizes 0.5 mol dm⁻³ HCl. Find the acid volume.",
+    "options": [
+      "3.75 cm³",
+      "7.50 cm³",
+      "30.00 cm³",
+      "60.00 cm³"
+    ],
+    "answer": 1,
+    "explanation": "HCl and NaOH react 1:1. V(acid) = (0.25 × 15.0)/0.5 = 7.50 cm³.",
+    "topic": "titration"
+  },
+  {
+    "id": "chemistry-2015-q39",
+    "teachKey": "chemistry-2015-q39",
+    "year": 2015,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "How many faradays are required to deposit 156 g of potassium from its salt? [K = 39]",
+    "options": [
+      "2 F",
+      "4 F",
+      "6 F",
+      "8 F"
+    ],
+    "answer": 1,
+    "explanation": "156/39 = 4 mol K. Each K⁺ needs one electron, requiring 4 mol electrons or 4 F.",
+    "topic": "electrolysis"
+  },
+  {
+    "id": "chemistry-2015-q40",
+    "teachKey": "chemistry-2015-q40",
+    "year": 2015,
+    "paperQuestion": 40,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      7
+    ],
+    "question": "Which is an acidic oxide?",
+    "options": [
+      "CO",
+      "CuO",
+      "SO₂",
+      "NO"
+    ],
+    "answer": 2,
+    "explanation": "Sulfur dioxide forms acidic solutions in water and is an acidic oxide.",
+    "topic": "sulfur"
   }
 ]);
