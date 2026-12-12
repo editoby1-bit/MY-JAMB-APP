@@ -1215,3 +1215,16 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2020-q39": "Convert 30 °C to 303 K. Using PV = nRT, n = (6 × 10.5)/(0.082 × 303) ≈ 2.536 mol.",
   "chemistry-2020-q40": "Dissolved CO₂ reacts with calcium carbonate and water to form soluble calcium hydrogencarbonate, which causes temporary hardness."
 });
+
+// Source and chemistry review corrections.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q11": "At 55 °C the graph shows 7 mol per 1000 cm³; at 40 °C it shows 6 mol per 1000 cm³. The decrease is 1 mol per 1000 cm³, so 200 cm³ deposits 1 × 200/1000 = 0.20 mol.",
+  "chemistry-2013-q46": "Diesel or gas oils are relatively heavy petroleum fractions that can be fed to cracking units to make smaller hydrocarbons.",
+  "chemistry-2014-q35": "Chloride ions form chlorine at the anode. Platinum is selected for its resistance to attack by chlorine; option D describes that property.",
+  "chemistry-2015-q9": "The source graph rises from approximately pH 2 to pH 9. Its equivalence point and the nature of the acid and alkali need further verification; the differently shaped 2016 graph cannot establish this answer.",
+  "chemistry-2016-q32": "The source key identifies a weak acid and a weak base. The curve shows a gradual pH rise without a sharp vertical jump; the printed graph is only a schematic.",
+  "chemistry-2016-q45": "Butter is an emulsion of water droplets dispersed in a continuous semisolid fat phase. The other choices are not solid emulsions.",
+  "chemistry-2017-q4": "Concentrated sulfuric acid catalyses esterification and acts as a dehydrating agent, helping remove water from the reaction mixture.",
+  "chemistry-2017-q23": "Resonance uses several contributing structures to describe one electronic arrangement. The structures are representations, not molecules in equilibrium.",
+  "chemistry-2014-q17": "Education can reduce pollution by helping people understand its causes and effects. Other preventive and treatment approaches also matter, and the question does not specify how effectiveness is measured."
+});

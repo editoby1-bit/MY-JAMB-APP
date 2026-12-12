@@ -39,3 +39,11 @@ Q1 is omitted under project convention. Q2–50 are staged with draft marking, T
 ## 2015 incremental checkpoint
 
 Unlike 2012–2014, printed Q1 is a substantive bonding question and is included. Q1–50 are staged with draft answers, Teach Me and lesson links. Q9 has a recreated titration curve and remains pending; Q3, Q6, Q12 and Q14 also need source/chemistry review. Q11 and Q19 accept two answers. Q28, Q43, Q45 and Q50 are also pending. Q41 has a recreated solubility graph; verify it against the source and on mobile. Continue with 2016. Full independent source review, repeat detection and browser/offline checks remain outstanding.
+
+## Source review corrections — 12 December
+
+- 2011 Q11: source solution reads 7 and 6 mol per 1000 cm³ at 55 °C and 40 °C respectively, so 200 cm³ deposits 0.20 mol (B). Corrected the graph and made its concentration basis explicit as an editorial clarification. See https://www.surelearning.com.ng/past-questions/jamb/chemistry/2011.
+- 2013 Q46: diesel oil (D) is a cracking feedstock; retained the source choice.
+- 2014 Q35: restored D to “chlorine does not react with platinum” and marked D, supported by https://explanation.prep50.ng/subjects/chemistry/108-metals-and-their-compounds.
+- 2014 Q17: source keys disagree between education (C) and machinery (A); C is recorded as the proposed answer, but scoring remains pending because the general question lacks a defined criterion.
+- 2015 Q9 remains pending: the PDF page 7 curve rises roughly from pH 2 to 9, while 2016 Q32 has a visibly different low-pH curve; do not transfer the key between them.

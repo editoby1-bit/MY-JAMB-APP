@@ -81,12 +81,8 @@ QUESTION_BANK.chemistry.push(...[
       "concentrated H₂SO₄"
     ],
     "answer": 3,
-    "explanation": "Concentrated sulfuric acid acts as a catalyst and dehydrating agent during ester formation; anhydrous calcium chloride also dries separated ester.",
-    "topic": "alkanoates-soaps",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "explanation": "Concentrated sulfuric acid catalyses esterification and acts as a dehydrating agent, helping remove water from the reaction mixture.",
+    "topic": "alkanoates-soaps"
   },
   {
     "id": "chemistry-2017-q5",
@@ -492,7 +488,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The process that occurs when two equivalent forms of a compound are in equilibrium is",
+    "question": "Different valid electron-dot structures describing the same arrangement of atoms in a molecule illustrate",
     "options": [
       "isotopy",
       "resonance",
@@ -500,12 +496,8 @@ QUESTION_BANK.chemistry.push(...[
       "reforming"
     ],
     "answer": 1,
-    "explanation": "The printed wording describes resonance as equilibrium, but resonance structures are representations, not molecules interconverting in equilibrium.",
-    "topic": "organic-foundations",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "explanation": "Resonance uses several contributing structures to describe one electronic arrangement. The structures are representations, not molecules in equilibrium.",
+    "topic": "organic-foundations"
   },
   {
     "id": "chemistry-2017-q24",

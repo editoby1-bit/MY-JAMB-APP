@@ -194,7 +194,7 @@ QUESTION_BANK.chemistry.push(...[
       "weak acid and strong base"
     ],
     "answer": 3,
-    "explanation": "The expected interpretation is weak acid titrated with a strong base, giving an equivalence point above pH 7; the approximate graph needs review.",
+    "explanation": "The source graph rises from approximately pH 2 to pH 9. Its equivalence point and the nature of the acid and alkali need further verification; the differently shaped 2016 graph cannot establish this answer.",
     "topic": "titration",
     "reviewPending": true,
     "keyVerdict": "pending",

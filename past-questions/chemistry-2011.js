@@ -233,13 +233,9 @@ QUESTION_BANK.chemistry.push(...[
       "0.02 mole"
     ],
     "answer": 1,
-    "explanation": "Read the solute values at both temperatures and compare them. The graph labels its vertical axis as number of moles rather than concentration, so applying the 200 cm³ volume needs clarification.",
+    "explanation": "At 55 °C the graph shows 7 mol per 1000 cm³; at 40 °C it shows 6 mol per 1000 cm³. The decrease is 1 mol per 1000 cm³, so 200 cm³ deposits 1 × 200/1000 = 0.20 mol.",
     "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording, graph or options need independent source review before scoring is final.",
-    "diagram": "<img src=\"past-questions/img/chemistry-2011-q11.svg\" alt=\"Graph of number of moles of solute against temperature, increasing from about 3 at zero degrees to about 9 at 70 degrees.\" loading=\"lazy\">"
+    "diagram": "<img src=\"past-questions/img/chemistry-2011-q11.svg\" alt=\"Graph of solute in moles per 1000 cubic centimetres against temperature. At 40 degrees it is 6; at 55 degrees it is 7.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2011-q12",

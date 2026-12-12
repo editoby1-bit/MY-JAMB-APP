@@ -983,12 +983,8 @@ QUESTION_BANK.chemistry.push(...[
       "diesel oils"
     ],
     "answer": 3,
-    "explanation": "Heavier petroleum fractions such as gas oils can be cracked into smaller hydrocarbons. Feedstocks and the meaning of the listed fraction names require review.",
-    "topic": "petroleum",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+    "explanation": "Diesel or gas oils are relatively heavy petroleum fractions that can be fed to cracking units to make smaller hydrocarbons.",
+    "topic": "petroleum"
   },
   {
     "id": "chemistry-2013-q47",

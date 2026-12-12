@@ -711,14 +711,10 @@ QUESTION_BANK.chemistry.push(...[
       "weak acid and weak base",
       "weak acid and strong base"
     ],
-    "answer": 1,
-    "explanation": "The graph shows low pH and a small rise as alkali is added, but the equivalence point and endpoint are insufficiently clear to determine the acid and base confidently.",
+    "answer": 2,
+    "explanation": "The source key identifies a weak acid and a weak base. The curve shows a gradual pH rise without a sharp vertical jump; the printed graph is only a schematic.",
     "topic": "titration",
-    "diagram": "<img src=\"past-questions/img/chemistry-2016-q32.svg\" alt=\"Recreated graph for question 32.\" loading=\"lazy\">",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source graph or assumptions need further verification."
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q32.svg\" alt=\"Recreated graph for question 32.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2016-q33",
@@ -996,18 +992,14 @@ QUESTION_BANK.chemistry.push(...[
     ],
     "question": "Which is an example of a solid emulsion?",
     "options": [
-      "Hair",
-      "Cream",
+      "Butter",
+      "Hair cream",
       "Milk",
       "Cod-liver oil"
     ],
-    "answer": 1,
-    "explanation": "Milk and cream are emulsions, but cream is not clearly a solid emulsion. Check the printed options against a second source.",
-    "topic": "matter",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "answer": 0,
+    "explanation": "Butter is an emulsion of water droplets dispersed in a continuous semisolid fat phase. The other choices are not solid emulsions.",
+    "topic": "matter"
   },
   {
     "id": "chemistry-2016-q46",

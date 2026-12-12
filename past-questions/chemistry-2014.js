@@ -347,13 +347,13 @@ QUESTION_BANK.chemistry.push(...[
       "educate people on its causes and effects",
       "convert chemical wastes to harmless substances before releasing them"
     ],
-    "answer": 3,
-    "explanation": "Pollution control can involve prevention, treatment, laws and education. The question does not define the pollutant or criterion for most effective.",
+    "answer": 2,
+    "explanation": "Education can reduce pollution by helping people understand its causes and effects. Other preventive and treatment approaches also matter, and the question does not specify how effectiveness is measured.",
     "topic": "environmental-pollution",
     "reviewPending": true,
     "keyVerdict": "pending",
     "keyAnswer": "not established",
-    "answerNote": "The source wording, numerical assumption or choice needs further review before final scoring."
+    "answerNote": "Sources disagree on the intended answer; the question needs a defensible criterion before scoring."
   },
   {
     "id": "chemistry-2014-q18",
@@ -746,15 +746,11 @@ QUESTION_BANK.chemistry.push(...[
       "sodium is formed at the anode",
       "chlorine is formed at the anode",
       "sodium does not react with platinum",
-      "chlorine does not react with graphite rod"
+      "chlorine does not react with platinum"
     ],
-    "answer": 1,
-    "explanation": "Chloride is oxidized to chlorine at the anode, but chlorine production alone does not explain why platinum is selected; the printed electrode choices require review.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "answer": 3,
+    "explanation": "Chloride ions form chlorine at the anode. Platinum is selected for its resistance to attack by chlorine; option D describes that property.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2014-q36",
