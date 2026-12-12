@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="205" viewBox="0 0 290 205" role="img">
+<title>Animal cell with four labelled structures</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M35 170 Q26 135 29 61 Q31 25 64 22 H130 Q161 21 151 39 Q137 49 152 54 Q165 56 171 44 Q178 80 176 145 Q174 181 150 181 H113 Q103 169 98 184 Q94 193 80 181 H58 Q39 181 35 170Z"/>
+<ellipse cx="94" cy="100" rx="24" ry="27"/><ellipse cx="94" cy="100" rx="9" ry="11"/>
+<path d="M46 147q6 12 16 14m-13-20q7 12 16 14m-12-19q7 11 15 14M51 53q-8 2-10 19q2 7 7-4q9-8 7-14m86 96q-8-5-10 4t7 8q7-8 3-12"/>
+<circle cx="125" cy="92" r="6"/><circle cx="137" cy="64" r="4"/><circle cx="110" cy="45" r="4"/>
+<path d="M65 70l10-8m-6 14 12-7m-7 12 12-6"/>
+<path d="M172 51H245M96 99h149m-103 57h103M66 164h179"/>
+<text x="250" y="55">I</text><text x="250" y="104">II</text><text x="250" y="160">III</text><text x="250" y="177">IV</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="220" viewBox="0 0 338 220" role="img">
+<title>Plant diagram with four labelled positions and an arrow at the left leaf</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M164 177Q170 146 170 87Q169 60 154 59M180 178Q178 144 179 84Q182 68 196 62M173 169q-11 18-29 29m31-22-5 35m9-40 20 24"/>
+<path d="M162 64Q106 69 78 26Q99 36 121 31Q144 30 165 58M185 66Q215 21 268 26Q247 68 185 66"/>
+<path d="M86 32q40 18 75 27m-42-22 2 10m102-4-6 13m44-25q-30 21-70 34M170 91q-8-8 2-32q13 14 6 27"/>
+<path d="M20 173Q91 163 153 175m44 0q74-9 118 1M105 60l-11 12m1-7-2 8 8-1"/>
+<path d="M39 140h130m-3-42v31m-3-5 3 6 3-6m13 19v-34m-3 5 3-6 3 6M39 69l54 4m87 53 99-7M228 33l51-4"/>
+<text x="24" y="145">I</text><text x="20" y="72">II</text><text x="285" y="34">III</text><text x="285" y="124">IV</text>
+</svg>

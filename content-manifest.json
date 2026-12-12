@@ -251,6 +251,7 @@
         "past-questions/biology-2009.js",
         "past-questions/biology-2010.js",
         "past-questions/biology-2011.js",
+        "past-questions/biology-2012.js",
         "past-questions/biology-2013.js",
         "past-questions/biology-2020.js",
         "key-points-review-biology.js",
@@ -323,6 +324,11 @@
         "past-questions/img/biology-2010-vertebrates.svg",
         "past-questions/img/biology-2011-fermentation.svg",
         "past-questions/img/biology-2011-organisms.svg",
+        "past-questions/img/biology-2012-cell.svg",
+        "past-questions/img/biology-2012-height.svg",
+        "past-questions/img/biology-2012-plant.svg",
+        "past-questions/img/biology-2012-population.svg",
+        "past-questions/img/biology-2012-repro.svg",
         "past-questions/img/biology-2013-earthworm.svg",
         "past-questions/img/biology-2020-vertebra.svg"
       ],
@@ -338,19 +344,20 @@
         "2009": 50,
         "2010": 49,
         "2011": 49,
+        "2012": 49,
         "2013": 49,
         "2020": 40
       },
-      "count": 681,
-      "repeats": 23,
+      "count": 730,
+      "repeats": 26,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 37,
+        "multi": 39,
         "none": 37
       },
-      "gameCount": 607,
-      "memoryCount": 225
+      "gameCount": 654,
+      "memoryCount": 244
     },
     "government": {
       "scripts": [
@@ -2349,8 +2356,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "7faac4b9169d4e5049536f3545a01baf9e812ab88d5376f9a92609af2f5fccf1",
-      "bytes": 180489
+      "sha256": "087d7b2d7032bed7048f96461b2dac74d62017694015ed54534cf73422bf6c42",
+      "bytes": 188386
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2537,8 +2544,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "0036a24c3768687b61bf96a89143ff0dc5283f341feb4cdcc35c42a87dcba717",
-      "bytes": 42430
+      "sha256": "c3482add1ba0c60ce09d7dc4391aee7e70de16ad72d4c9c1b50c989800ea6552",
+      "bytes": 45908
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2715,7 +2722,31 @@
     "past-questions/img/biology-2013-earthworm.svg": {
       "sha256": "317ebb88b699e8269773347cf5c0fd620b98c3d2d30a91fc6b7766283c3c663c",
       "bytes": 1178
+    },
+    "past-questions/biology-2012.js": {
+      "sha256": "ee1c2742dda440738facff28422fc63bbbecf4176046c71e14e9c36419cf8571",
+      "bytes": 36408
+    },
+    "past-questions/img/biology-2012-cell.svg": {
+      "sha256": "da5f6cd0a33999cc7cda9017a361e265f0de29c1acc2c2bd0dfd1e54ed6dd2c4",
+      "bytes": 1095
+    },
+    "past-questions/img/biology-2012-height.svg": {
+      "sha256": "2908ad20b1372f32435f111723111a9d60e99f4d7c23bbd0d7322296d674d2da",
+      "bytes": 1621
+    },
+    "past-questions/img/biology-2012-plant.svg": {
+      "sha256": "7784e0131d205335003894984184c4481a891a3bd99963daea3c32457f5fcac2",
+      "bytes": 1027
+    },
+    "past-questions/img/biology-2012-population.svg": {
+      "sha256": "3310219acf1871fb7d4e4c7c846aa4144be2a34b5c5b49c0f828cc732df1fb1d",
+      "bytes": 817
+    },
+    "past-questions/img/biology-2012-repro.svg": {
+      "sha256": "7461dfae8d4a4dabb07d8e931cd3eeed9503f5fb1d68dad930a0a5a35c089d5a",
+      "bytes": 989
     }
   },
-  "version": "89d52100708f2573"
+  "version": "588c7f5214376a6e"
 }
