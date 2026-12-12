@@ -1,25 +1,24 @@
 # Chemistry 2001–2005 continuation checkpoint
 
-Source intake: `CHEMISTRY QUESTIONS 2001 TO 2005.pdf` (7 scanned pages) and `CHEMISTRY ANSWERS .pdf` (one scanned page), supplied 12 December 2026. The question scan contains 2001–2005, 50 numbered items per year. The answer sheet is an aid, not an authority; verify choices independently against the source and chemistry.
+Source: `CHEMISTRY QUESTIONS 2001 TO 2005.pdf` (seven scanned pages) and `CHEMISTRY ANSWERS .pdf` (one scanned page), supplied 12 December 2026. The source numbering is 1–50 for each year. Check equations and subscripts against the scans; the printed key is not authoritative.
 
-## Current coverage
+## Status — unfinished, do not merge or publish
 
-- 2001: the existing repository already has 50 items, mapped teaching and three redraws. The previous release review is `science-release-2001-2002-2010.md`. Preserve these records; a complete new source-to-record reconciliation remains outstanding.
-- 2002–2004: no items added in this checkpoint. Transcribe, mark and review all 50 in each year.
-- 2005: reviewed source-page 6 items 1–4, 6–12 and 14–18 have been prepared (16 items). Remaining: 5, 13, 19–50. These are not a full paper.
+- 2001: 50 questions already exist, with Teach Me, lesson links and three redraws. The prior review is `science-release-2001-2002-2010.md`. A full reconciliation with the new scans remains outstanding; preserve the existing work.
+- 2002: 35 candidate questions added. Still missing Q5, 13, 14, 17–19, 21, 23–24, 34–35, 42–43, 47–48. Q34 needs its source figure redrawn. Verify all items against the source, including corrections and multiple-answer decisions.
+- 2003–2004: no questions added. Process all 50 questions for each year.
+- 2005: 45 candidate questions added. Still missing Q5, 13, 23, 24 and 34. Q43 has a redrawn Arrhenius graph. Verify every item and the graph against the source.
 
-The 2005 prepared items retain the supplied booklet letters and source option order. Lesson links are explicit. Their Teach Me entries explain the relevant reasoning. No diagram is required for these 16: the molecular structure in Q11 is represented as a condensed formula. No repeat group was asserted without checking the complete set of other papers.
+The candidate questions have explicit Teach Me entries, lesson mappings, source page and printed key. No repeat groups have been asserted; compare all reviewed papers, including 2001, before grouping. The recorded verdicts are candidates that need independent end-to-end review before release.
 
-## Issues for continuation
+## Decisions needing particular care
 
-- 2005 Q5 resembles 2001 Q29 but the 2005 source prints different formulae in the halogen options. Inspect the source and reconcile the actual equations before a repeat or multi-answer ruling; online versions differ. 2001 Q29 was deliberately given neutral credit in the existing release.
-- 2005 Q13: permanganate can react with alkenes and other oxidisable compounds including alkanals; review the exact test conditions and alternatives before deciding scoring.
-- 2005 Q19: source key is A, whereas one online explanation supports B. Check the chemistry and source; do not adopt a letter without support.
-- 2005 Q20 spans pages 6 and 7; keep all four source options together. Examine the full scan and redraw any relevant figures in later items.
-- Verify all remaining scanned questions, choices and printed answers manually; OCR alone loses subscripts, equations and column order. Record special-segment decisions, independently mark and check repeats against the existing bank.
+- 2002 Q2: the printed key D conflicts with counting atoms; 7 mol monatomic Ar has fewer atoms than the other choices. Q20: carbon and nitrogen both exhibit catenation; nitrogen chain examples include azide. Q29, Q37 and Q38: printed key conflicts with the reviewed calculation or concept. Q39: Hg(I) and Hg(II) require different answers because the mercury ion is unspecified; both B and C are candidates for acceptance.
+- 2005 Q5 resembles 2001 Q29 but the 2005 source prints different halogen formulae. Online versions conflict; inspect the equations before deciding scoring and repeat grouping. Q13: permanganate can oxidise more than one class of substance; verify the conditions and alternatives. Q23: source explanation involving oil evaporation is questionable. Q24: toxicity comparison needs conditions; do not assert a definitive answer without support. Q34: the inclusion of preparation of drugs among uses of radioisotopes needs checking.
+- 2005 Q19: printed key A was corrected to B: calcium sulfate and magnesium silicate can both form scale. Reference in the question record. Q33: the scanned source says pressure is reduced **by** 100 mmHg; no listed answer matches approximately 115.4 cm³. Some online sources instead say reduced **to** 100 mmHg and give 750 cm³. Preserve the scanned wording and neutral-credit candidate unless a stronger source resolves it. Q44: oxygen is most abundant in the crust; source key A is wrong. Q48: the source specifies viewing through blue glass; candidate A follows the cobalt-glass table in the cited analytical text, while the source key D is the direct brick-red flame. Verify interpretation and filter assumption.
 
-## Release requirements
+## Checks and release
 
-Finish the outstanding items, regenerate `content-manifest.json`, verify lesson links and explanations, run repository regressions and exercise each paper, diagrams, special segments and offline use in the browser. Verify the actual deployment after publication. This checkpoint alone is not evidence that 2002–2005 are complete.
+The shared topic-practice verdict test and Chemistry preview check pass. Static checks verified candidate IDs, option indices, Teach Me joins, lesson IDs, manifest counts and hashes. These checks do not replace independent source review or browser testing. Chromium is absent here and its download was blocked by the network. A reset alone does not guarantee Chromium; on an environment where Playwright Chromium is installed or `CHROMIUM_PATH` points to a working browser, serve the repository and run `node tests/content-loading.cjs` and `node tests/offline-status.cjs`, then test the actual paper selectors, rulings, diagrams and offline restart.
 
-This branch is an **unfinished checkpoint**, not a release candidate. A Chemistry-only manifest rebuild preserves unrelated subjects. The previously observed full-rebuild changes to Economics image entries arise where live questions now use inline SVG diagrams; older image references remain in the separate preview/offline copies and the old manifest. All manifest file hashes were checked locally. The shared topic-practice verdict and Chemistry preview checks passed. The content-loading browser test could not run because the configured Chromium executable is missing and downloading it was blocked by the network; browser, offline and deployment verification remain outstanding. Do not merge or publish this checkpoint until the remaining work and release checks are complete.
+After finishing the papers and repeats, rebuild with `node tools/build-content-manifest.cjs chemistry`, review all manifest differences, run the required checks, deploy using the established release procedure and verify the served manifest and content. Do not publish the incomplete checkpoint.

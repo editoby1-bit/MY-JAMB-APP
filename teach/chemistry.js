@@ -71,3 +71,111 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2005-q17": "One mole of hydrogen iodide adds across one of the bonds of the ethyne triple bond, producing iodoethene, CH₂=CHI. Further addition requires another mole of HI.",
   "chemistry-2005-q18": "Ethene is a plant hormone that promotes ripening and can be used to help ripen harvested fruit."
 });
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q21": "A solubility curve plots the amount of solute that dissolves in a specified amount of solvent against temperature. Read the temperature on the horizontal axis.",
+  "chemistry-2005-q22": "Smelting sulphide ores can release sulphur dioxide, while fuel combustion produces carbon dioxide. Nitrogen is already the major component of air.",
+  "chemistry-2005-q25": "Atmospheric gases dissolve in natural water. In addition to oxygen and carbon dioxide, dissolved nitrogen is normally present.",
+  "chemistry-2005-q26": "CaCO₃ → CaO + CO₂, so one mole of limestone gives one mole of CaO. The molar mass of CaO is 56 g mol⁻¹; 5.6 ÷ 56 = 0.10 mol.",
+  "chemistry-2005-q27": "Methane has four bonding electron pairs around carbon and no lone pairs. They arrange tetrahedrally to minimise repulsion.",
+  "chemistry-2005-q28": "Strong attractive forces hold particles in fixed positions in a solid, though they vibrate. This helps the solid keep a definite shape.",
+  "chemistry-2005-q29": "Crystallisation separates a dissolved solid by forming crystals from a suitable concentrated solution. Some impurities remain dissolved in the mother liquor.",
+  "chemistry-2005-q30": "The electron has much less mass than either a proton or a neutron. Nearly all atomic mass is concentrated in the nucleus.",
+  "chemistry-2005-q31": "An atom with 2, 8, 1 can lose its one outer electron to form a positive ion with a stable outer shell. It readily forms ionic compounds with suitable non-metals.",
+  "chemistry-2005-q32": "A heterogeneous mixture has a non-uniform composition: different portions may contain different proportions or visibly different phases. A uniform mixture is homogeneous.",
+  "chemistry-2005-q33": "Boyle’s law gives P₁V₁ = P₂V₂. The new pressure is 750 − 100 = 650 mmHg, so V₂ = 750 × 100 ÷ 650 ≈ 115.4 cm³. None of the printed options matches.",
+  "chemistry-2005-q35": "Atomic number 17 identifies chlorine. Its full configuration is 1s² 2s² 2p⁶ 3s² 3p⁵; the outer shell alone is 3s² 3p⁵.",
+  "chemistry-2005-q36": "One mole occupies 22.4 dm³ under the stated conditions. Molar mass = density × molar volume = 1.98 × 22.4 = 44.35 g mol⁻¹, closest to 44.0.",
+  "chemistry-2005-q37": "Aluminium forms Al³⁺ and nitride is N³⁻, giving a 1:1 formula AlN. The balanced reaction is 2Al + N₂ → 2AlN.",
+  "chemistry-2005-q38": "Ammonia and hydrogen chloride form finely divided white solid ammonium chloride: NH₃(g) + HCl(g) → NH₄Cl(s).",
+  "chemistry-2005-q39": "The forward reaction is exothermic. Raising temperature favours the endothermic reverse reaction and decreases the equilibrium yield of ammonia. A catalyst changes rate, not equilibrium composition.",
+  "chemistry-2005-q40": "Concentrated sulfuric acid removes water without reacting with dry SO₂. It reacts with ammonia and can oxidise hydrogen bromide or hydrogen sulfide, so it is unsuitable for those gases.",
+  "chemistry-2005-q41": "The gases must be retained so the reverse reaction can occur. In a closed system the forward and reverse reactions can reach equal rates.",
+  "chemistry-2005-q42": "Copper conducts electricity well and resists corrosion; it is commonly used for lightning conductors. Silver is a better conductor but is much more costly.",
+  "chemistry-2005-q44": "Oxygen is the most abundant element in the Earth’s crust by mass, mainly combined in minerals such as silicates and oxides.",
+  "chemistry-2005-q45": "Metalloids are also called semimetals. They show properties intermediate between those of typical metals and non-metals.",
+  "chemistry-2005-q46": "Froth flotation is commonly used to concentrate sulphide ores: treated sulphide particles attach to bubbles and rise in the froth.",
+  "chemistry-2005-q47": "Liquefied air is separated by fractional distillation because its components have different boiling points. Nitrogen boils before oxygen.",
+  "chemistry-2005-q49": "Steel is an iron alloy. Permalloy is primarily a nickel–iron alloy, so both alloys in option C contain iron.",
+  "chemistry-2005-q50": "Sodium hydroxide absorbs carbon dioxide by reaction, while carbon monoxide is not removed in the same way. This separates CO from CO₂."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2005-q43": "The Arrhenius equation is ln k = ln A − Ea/(RT). A plot of ln k against 1/T is a straight line with negative slope −Ea/R, so the descending line X is correct."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q1": "Ethanoic acid has molecular formula C₂H₄O₂. Divide the numbers of atoms by two to get the simplest whole-number ratio, CH₂O: its empirical formula.",
+  "chemistry-2002-q2": "Count moles of atoms: Ar has 7; Cl₂ has 8; O₃ has 9; and C₄H₁₀ has 14. Seven moles of argon therefore contains the least number of atoms.",
+  "chemistry-2002-q3": "The components interact differently with the stationary phase and the solvent, so they travel at different rates and separate.",
+  "chemistry-2002-q4": "In 100 g the oxygen is 39.16 g. Dividing by atomic masses gives about 0.816 mol K, 0.816 mol Cl and 2.448 mol O. The simplest ratio is 1:1:3, or KClO₃.",
+  "chemistry-2002-q6": "Nitric oxide, NO, is involved in the formation of the brown nitrosyl iron complex at the interface during the nitrate brown-ring test. The ring is a complex, not simply brown gas.",
+  "chemistry-2002-q7": "Al³⁺ reacts with hydroxide ions to form white Al(OH)₃ precipitate. The amphoteric precipitate dissolves in excess sodium hydroxide.",
+  "chemistry-2002-q8": "Hydrogen adds across the carbon–carbon double bond to form an alkane. This is catalytic hydrogenation, an addition reaction.",
+  "chemistry-2002-q9": "Acid reacts with sulfite to release SO₂. Sulfur dioxide reduces orange acidified dichromate(VI) to green chromium(III).",
+  "chemistry-2002-q10": "Ethanol is a primary alcohol. Controlled oxidation first gives ethanal, CH₃CHO; further oxidation gives ethanoic acid.",
+  "chemistry-2002-q11": "The carbon bearing the OH group is attached to two other carbon atoms, so butan-2-ol is a secondary alkanol.",
+  "chemistry-2002-q12": "A terminal alkyne has hydrogen attached to a carbon of the triple bond. But-1-yne, CH₃CH₂C≡CH, forms a copper(I) acetylide precipitate; but-2-yne is internal.",
+  "chemistry-2002-q15": "Saponification is alkaline hydrolysis of fats or oils. It produces glycerol and salts of fatty acids, which are soaps.",
+  "chemistry-2002-q16": "Ordinary soda–lime glass uses silica, limestone and sodium carbonate (soda ash).",
+  "chemistry-2002-q20": "Catenation is bonding of atoms of the same element into chains or rings. Carbon is especially well known for forming long, stable chains.",
+  "chemistry-2002-q22": "Sodium reacts vigorously with dilute hydrochloric acid, forming sodium chloride and hydrogen. The other listed metals are below hydrogen in the usual reactivity series."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q20": "Catenation means atoms of an element bond to each other in chains or rings. Carbon does this extensively, and nitrogen can also form chains, such as the N₃⁻ azide ion."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q19": "Calcium sulfate and magnesium silicate can both form hard mineral deposits. Rust is primarily a corrosion product."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q20": "Noble gases make up approximately 1% of air by volume. Thus 25 cm³ is approximately 1% of the original volume: 25 ÷ 0.01 = 2500 cm³."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q48": "Calcium normally gives a brick-red flame when viewed directly. Through cobalt-blue glass the observed colour is light green; the filter changes what reaches the eye."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q25": "By Graham’s law, rate X/rate Y = √(Mᵧ/Mₓ). Thus 2² = Mᵧ/28, so Mᵧ = 112."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q26": "Al³⁺ has high charge density and strongly polarises the chloride electron cloud. Aluminium chloride consequently has substantial covalent character."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q27": "Use absolute temperatures in Charles’ law: V₂ = 92 × (291/276) = 97 cm³ approximately."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q28": "Respiration, decomposition and combustion release carbon dioxide. Photosynthesis normally takes carbon dioxide out of the air."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q29": "Atoms combine in simple whole-number ratios in compounds. Atoms contain subatomic particles, isotopes differ in mass, and nuclear reactions can change atoms."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q30": "Oxygen’s mole fraction is 0.66/(0.75 + 0.66). Its partial pressure is 0.7 × 0.66/1.41 ≈ 0.33 atmosphere."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q31": "Hydrogen sulfide reduces Fe³⁺ to Fe²⁺, which gives a pale green solution; sulfur is formed as H₂S is oxidised."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q32": "For a reaction at equilibrium under constant temperature and pressure, the reaction Gibbs energy ΔG is zero. This is not generally the same as the standard value ΔG°."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q33": "Sulfur has oxidation number −2 in Cu₂S, so each copper is +1. Free copper has oxidation number 0: copper is reduced from +1 to 0."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q36": "With inert electrodes, water is reduced to hydrogen at the cathode and hydroxide is oxidised to oxygen at the anode. Sodium stays in solution."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q37": "There are two gaseous moles on the right and one on the left. Lower pressure favours the side with more gas particles, increasing PCl₃ yield."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q38": "The Arrhenius equation k = A exp(−Ea/RT) relates the rate constant to temperature and activation energy Ea."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q39": "0.65 g of Zn is 0.010 mol. If both metals are deposited from their divalent ions, both require two electrons per atom, so 0.010 mol Hg is deposited: 0.010 × 201 = 2.01 g."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q40": "Dissolving sodium hydroxide releases heat to the surroundings, so the solution warms. This is an exothermic change."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q41": "Dry cobalt(II) chloride is blue; water changes it to hydrated cobalt(II) chloride, which is pink."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q44": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Carbonate is 0.025 × 0.2 = 0.005 mol, so HCl is 0.010 mol. Concentration = 0.010/0.020 = 0.5 mol dm⁻³."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q45": "Efflorescence is loss of water of crystallisation to air. Deliquescence is the opposite kind of moisture behaviour: a solid absorbs enough water to dissolve."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q46": "Sodium hydroxide supplies hydroxide ions. Adding this strong alkali increases pH above 8.4, assuming the stated solutions are mixed."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q49": "The hydroxyl group of an alcohol can form hydrogen bonds with water. Solubility generally falls as the non-polar carbon chain becomes longer."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q50": "On heating, dissolved calcium hydrogencarbonate decomposes to insoluble calcium carbonate, which deposits as kettle scale: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q39": "0.65 g Zn is 0.01 mol Zn, requiring 0.02 mol electrons. For Hg²⁺, this deposits 0.01 mol Hg = 2.01 g. For mercury(I), Hg₂²⁺, it deposits 0.02 mol Hg atoms = 4.02 g. Both answers depend on the unspecified mercury ion."
+});

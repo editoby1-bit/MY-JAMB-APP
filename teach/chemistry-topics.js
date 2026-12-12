@@ -79,3 +79,97 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2005-q17": "chemistry-alkynes",
   "chemistry-2005-q18": "chemistry-alkenes"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2005-q21": "chemistry-water-solubility",
+  "chemistry-2005-q22": "chemistry-environmental-pollution",
+  "chemistry-2005-q25": "chemistry-town-water",
+  "chemistry-2005-q26": "chemistry-mole",
+  "chemistry-2005-q27": "chemistry-bonding",
+  "chemistry-2005-q28": "chemistry-matter",
+  "chemistry-2005-q29": "chemistry-separation",
+  "chemistry-2005-q30": "chemistry-atomic",
+  "chemistry-2005-q31": "chemistry-bonding",
+  "chemistry-2005-q32": "chemistry-matter",
+  "chemistry-2005-q33": "chemistry-gases",
+  "chemistry-2005-q35": "chemistry-atomic-models-quantum",
+  "chemistry-2005-q36": "chemistry-gas-measurements",
+  "chemistry-2005-q37": "chemistry-aluminium",
+  "chemistry-2005-q38": "chemistry-nitrogen",
+  "chemistry-2005-q39": "chemistry-equilibrium",
+  "chemistry-2005-q40": "chemistry-sulfur",
+  "chemistry-2005-q41": "chemistry-equilibrium",
+  "chemistry-2005-q42": "chemistry-metals-sodium",
+  "chemistry-2005-q44": "chemistry-earth-spheres",
+  "chemistry-2005-q45": "chemistry-periodic",
+  "chemistry-2005-q46": "chemistry-industry",
+  "chemistry-2005-q47": "chemistry-separation",
+  "chemistry-2005-q49": "chemistry-iron",
+  "chemistry-2005-q50": "chemistry-carbon"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2005-q43": "chemistry-reaction-rates"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2002-q1": "chemistry-organic-foundations",
+  "chemistry-2002-q2": "chemistry-mole",
+  "chemistry-2002-q3": "chemistry-separation-extension",
+  "chemistry-2002-q4": "chemistry-mole",
+  "chemistry-2002-q6": "chemistry-qualitative-tests",
+  "chemistry-2002-q7": "chemistry-qualitative-tests",
+  "chemistry-2002-q8": "chemistry-alkenes",
+  "chemistry-2002-q9": "chemistry-qualitative-tests",
+  "chemistry-2002-q10": "chemistry-alkanols",
+  "chemistry-2002-q11": "chemistry-alkanols",
+  "chemistry-2002-q12": "chemistry-alkynes",
+  "chemistry-2002-q15": "chemistry-alkanoates-soaps",
+  "chemistry-2002-q16": "chemistry-industry",
+  "chemistry-2002-q20": "chemistry-carbon",
+  "chemistry-2002-q22": "chemistry-metals-sodium"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2005-q19":"chemistry-water-solubility"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2005-q20":"chemistry-earth-spheres"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2005-q48":"chemistry-qualitative-tests"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q25": "chemistry-gas-measurements"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q26": "chemistry-bonding"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q27": "chemistry-gases"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q28": "chemistry-carbon"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q29": "chemistry-atomic"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q30": "chemistry-gas-measurements"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q31": "chemistry-redox"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q32": "chemistry-energetics"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q33": "chemistry-redox"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q36": "chemistry-electrolysis"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q37": "chemistry-equilibrium"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q38": "chemistry-reaction-rates"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q39": "chemistry-electrolysis"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q40": "chemistry-energetics"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q41": "chemistry-qualitative-tests"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q44": "chemistry-titration"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q45": "chemistry-water-solubility"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q46": "chemistry-acids-bases"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q49": "chemistry-alkanols"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q50": "chemistry-water-solubility"});
