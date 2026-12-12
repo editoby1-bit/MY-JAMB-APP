@@ -641,7 +641,7 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2010-q46": "Butane boils far below either propanol or heptane. At ordinary pressure propanol boils slightly below heptane; alcohol isomers have different boiling points."
 });
 
-Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"Positional isomers have the same carbon skeleton but substituents in different positions. Corrected D is 1,2-dibromopropane; the other positions are 1,1, 1,3 and 2,2. The scan asks for two other isomers, so no option is exactly correct. An online version says “at least two”, which makes D correct."});
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"Positional isomers have the same carbon skeleton but substituents in different positions. Restored D is 1,2-dibromopropane; the other positions are 1,1, 1,3 and 2,2. It has three other positional isomers and therefore has at least two."});
 
 // 2011 candidate Q1–20; full paper review remains.
 Object.assign(window.TEACH_ME.chemistry, {
@@ -764,4 +764,16 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2012-q48": "Primary alcohols and aldehydes can oxidise to carboxylic acids, but ketones and other classes of alcohol do not all share one universal oxidation product.",
   "chemistry-2012-q49": "Concentrated sulfuric acid dehydrates ethanol at about 170 °C, producing ethene and water.",
   "chemistry-2012-q50": "Dehydrogenases catalyse oxidation–reduction reactions involving transfer of hydrogen or electrons."
+});
+
+// Resolved 2011–2012 question reviews.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q28": "As a reaction proceeds, reactant concentration commonly falls, so successful collisions become less frequent and the rate decreases. The curve illustrates this typical concentration effect.",
+  "chemistry-2011-q33": "Warming an iron(II) solution with concentrated nitric acid can produce a dark-brown nitrosyl iron complex. Fe²⁺ is the expected starting cation for this test.",
+  "chemistry-2011-q47": "CH₃NH₂ has one carbon group bonded to nitrogen, so it is a primary amine. Option C is an amide, not an amine.",
+  "chemistry-2012-q2": "Neutralizing methanoic acid with NaOH converts it to nonvolatile sodium methanoate; distillation can then collect water. Fractional distillation may produce water in suitable mixtures, but the water–methanoic acid azeotrope means the result depends on composition.\n\nThe trap: Fractional distillation is plausible, but the azeotrope and the unknown composition limit what it guarantees. Neutralization first provides the more reliable answer.",
+  "chemistry-2012-q9": "The common hydrogen-1 isotope leaves one proton after losing its electron. Hydrogen-2 (deuterium) leaves one proton and one neutron. Because the isotope is unspecified, both A and C are correct.",
+  "chemistry-2012-q19": "At equivalence, HCl and magnesium hydroxide form magnesium chloride. Hydrated Mg²⁺ weakly hydrolyses in water, making its solution slightly acidic; the other choices pair strong acids and bases.",
+  "chemistry-2012-q24": "In sodium peroxide oxygen has oxidation number −1; the portion forming oxygen gas increases to 0 and is oxidized. The peroxide also undergoes reduction to −2 in hydroxide.",
+  "chemistry-2012-q48": "Primary alkanols and alkanals can oxidize to alkanoic acids. Secondary and tertiary alkanols and alkanones do not all yield one universal final product under unspecified conditions."
 });

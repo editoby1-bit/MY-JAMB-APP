@@ -18,12 +18,9 @@ QUESTION_BANK.chemistry.push(...[
       "Filtration followed by distillation"
     ],
     "answer": 1,
-    "explanation": "Neutralize methanoic acid with sodium hydroxide, then distil the mixture to collect water. Check other proposed separation methods against the exact mixture and conditions.",
+    "explanation": "Neutralizing methanoic acid with NaOH converts it to nonvolatile sodium methanoate; distillation can then collect water. Fractional distillation may produce water in suitable mixtures, but the water–methanoic acid azeotrope means the result depends on composition.",
     "topic": "separation",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or alternative methods require further review before the answer is finalized."
+    "reference": "https://schneider.cheme.cmu.edu/Files/Perry%27s%20Chemical%20Engineers%27%20Handbook%207th%20Edition/13.%20Distillation.pdf"
   },
   {
     "id": "chemistry-2012-q3",
@@ -169,12 +166,15 @@ QUESTION_BANK.chemistry.push(...[
       "one proton, one electron and one neutron"
     ],
     "answer": 0,
-    "explanation": "A common hydrogen-1 atom loses its sole electron to leave one proton. Other hydrogen isotopes contain neutrons, so the unstated isotope creates ambiguity.",
+    "explanation": "The common hydrogen-1 isotope leaves one proton after losing its electron. Hydrogen-2 (deuterium) leaves one proton and one neutron. Because the isotope is unspecified, both A and C are correct.",
     "topic": "atomic",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
     "keyAnswer": "not established",
-    "answerNote": "The source wording or alternative methods require further review before the answer is finalized."
+    "answerNote": "A describes hydrogen-1; C describes hydrogen-2. Both atoms have lost their single electron.",
+    "alsoAccept": [
+      2
+    ],
+    "reference": "https://abc.lbl.gov/wallchart/chapters/02/3.html"
   },
   {
     "id": "chemistry-2012-q10",
@@ -388,12 +388,9 @@ QUESTION_BANK.chemistry.push(...[
       "HNO₃ + KOH"
     ],
     "answer": 2,
-    "explanation": "The expected comparison is strong acid plus a weak base: magnesium chloride solution is more acidic than salts of a strong acid and strong base.",
+    "explanation": "At equivalence, HCl and magnesium hydroxide form magnesium chloride. Hydrated Mg²⁺ weakly hydrolyses in water, making its solution slightly acidic; the other choices pair strong acids and bases.",
     "topic": "titration",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+    "reference": "https://www.jle.com/download/mrh-302391-28246-antimicrobial_properties_of_magnesium_chloride_at_low_ph_in_the_presence_of_anionic_bases-g.pdf"
   },
   {
     "id": "chemistry-2012-q20",
@@ -491,18 +488,16 @@ QUESTION_BANK.chemistry.push(...[
     ],
     "question": "2Na₂O₂(s) + 2H₂O(l) → 4NaOH(aq) + O₂(g). Which substance is oxidized?",
     "options": [
-      "2NaO₂(s)",
+      "2Na₂O₂(s)",
       "NaOH(aq)",
       "H₂O(l)",
       "O₂(g)"
     ],
     "answer": 0,
-    "explanation": "Oxygen in peroxide rises from −1 to 0 in O₂, so sodium peroxide is oxidized. The printed option A does not match the peroxide formula in the equation.",
+    "explanation": "In sodium peroxide oxygen has oxidation number −1; the portion forming oxygen gas increases to 0 and is oxidized. The peroxide also undergoes reduction to −2 in hydroxide.",
     "topic": "redox",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source data, option wording or chemistry needs further review before the answer is finalized."
+    "reference": "https://stepwise.ng/q/jamb-chemistry-2012-utme-q23/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2012-q25",
@@ -1012,12 +1007,12 @@ QUESTION_BANK.chemistry.push(...[
       "alkanamide"
     ],
     "answer": 0,
-    "explanation": "Primary alcohols and aldehydes can oxidise to carboxylic acids, but ketones and other classes of alcohol do not all share one universal oxidation product.",
+    "explanation": "Primary alkanols and alkanals can oxidize to alkanoic acids. Secondary and tertiary alkanols and alkanones do not all yield one universal final product under unspecified conditions.",
     "topic": "alkanals-alkanones",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "noanswer",
     "keyAnswer": "not established",
-    "answerNote": "The wording does not support a universal single answer; further review is required."
+    "answerNote": "The question combines compound classes with different oxidation behaviours; none of the choices is a universal product. Attempts receive neutral credit.",
+    "reference": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols"
   },
   {
     "id": "chemistry-2012-q49",

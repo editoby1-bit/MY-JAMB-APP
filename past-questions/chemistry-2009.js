@@ -965,11 +965,9 @@ QUESTION_BANK.chemistry.push(...[
       "CH₂BrCHBrCH₃"
     ],
     "answer": 3,
-    "explanation": "The corrected option D is 1,2-dibromopropane. It has three other positional isomers: 1,1-, 1,3- and 2,2-dibromopropane. Taking the printed wording “two other” to mean exactly two, none of the options fits. An online version instead says “at least two”, for which D is correct.",
+    "explanation": "The restored option D is 1,2-dibromopropane. It has three other positional isomers: 1,1-, 1,3- and 2,2-dibromopropane. It therefore has at least two other positional isomers.",
     "topic": "organic-foundations",
-    "keyVerdict": "noanswer",
-    "keyAnswer": "D",
-    "answerNote": "The scan prints incomplete formulas in C and D; these have been restored using an online version. The scan asks for two other isomers, whereas the online version says at least two. With the scan wording, attempts receive neutral credit.",
+    "answerNote": "The scan prints incomplete formulas in C and D; these have been restored using an online version. The scan says “two other” and that version says “at least two”. D has three other positional isomers, which includes two.",
     "editedQuestion": true,
     "reference": "https://stepwise.ng/papers/jamb-chemistry-2009-ume/"
   },

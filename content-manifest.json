@@ -807,11 +807,11 @@
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 32,
+        "multi": 33,
         "none": 13
       },
-      "gameCount": 593,
-      "memoryCount": 254
+      "gameCount": 600,
+      "memoryCount": 257
     },
     "geography": {
       "scripts": [
@@ -2405,8 +2405,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "f49c7ddaf5785da09410b592be18373695b4f8f5b86b6ed0c0ac3589cbec1dc0",
-      "bytes": 92301
+      "sha256": "25d8f633ec2091da57414c41918aae7993efc3884e8415f4fb3a8b1bde345f3f",
+      "bytes": 94200
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2793,8 +2793,8 @@
       "bytes": 900
     },
     "past-questions/chemistry-2009.js": {
-      "sha256": "e624f354652b95ea67bfe733dd48de434482d21ee7710020a7c498ac3023a490",
-      "bytes": 36160
+      "sha256": "1e336780c8e08af743861d7bd0ea8c08f5408d4dcba18b2ab80cbfccb4298a81",
+      "bytes": 35989
     },
     "past-questions/img/chemistry-2009-q27.svg": {
       "sha256": "76b6b1417452bbc5ee404a2c50c26adcb70aa10f2aed3cd75f0af544ab436f09",
@@ -2817,8 +2817,8 @@
       "bytes": 1019
     },
     "past-questions/chemistry-2011.js": {
-      "sha256": "4369a44bfd1e9527f99aa18934900e51eb1840b3e3b76f349dce63fd53204535",
-      "bytes": 36940
+      "sha256": "bcf480a61e8154000a7dc9b76b1ca14f176b213ce3fc6d558d23d3dd0a589ed8",
+      "bytes": 36612
     },
     "past-questions/img/chemistry-2011-q11.svg": {
       "sha256": "f53ad1c586c90be021996b0952bdaf3891b1bf48a0f31446e5d048e4a380953b",
@@ -2837,13 +2837,13 @@
       "bytes": 596
     },
     "past-questions/chemistry-2012.js": {
-      "sha256": "c634190a8d530915650b759398a0acffb3d3930dfa527b57d047672fb6b6ea72",
-      "bytes": 34600
+      "sha256": "0dbf8d3349670f0303bd7cf18ffd09ba23b5e5ba9da3a20a6c97f90045a15db6",
+      "bytes": 34826
     },
     "past-questions/img/chemistry-2012-q30.svg": {
       "sha256": "4c5cde58770e2273a5e83756a310077b6515d7c4536c9e709a712b131e2356f6",
       "bytes": 1254
     }
   },
-  "version": "119b31de41e93979"
+  "version": "21d9999295a128c9"
 }

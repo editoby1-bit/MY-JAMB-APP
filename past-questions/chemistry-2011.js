@@ -611,13 +611,10 @@ QUESTION_BANK.chemistry.push(...[
       "pressure"
     ],
     "answer": 0,
-    "explanation": "A falling reaction rate can follow decreasing reactant concentration, but the graph alone does not identify which condition changed; further source review is needed.",
+    "explanation": "As a reaction proceeds, reactant concentration commonly falls, so successful collisions become less frequent and the rate decreases. The curve illustrates this typical concentration effect.",
     "topic": "reaction-rates",
     "diagram": "<img src=\"past-questions/img/chemistry-2011-q28.svg\" alt=\"Reaction rate decreases over time.\" loading=\"lazy\">",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or graph does not establish a unique interpretation; review the source and answer before final scoring."
+    "reference": "https://edu.rsc.org/experiments/the-effect-of-concentration-and-temperature-on-reaction-rate/413.article"
   },
   {
     "id": "chemistry-2011-q29",
@@ -732,14 +729,10 @@ QUESTION_BANK.chemistry.push(...[
       "Fe³⁺",
       "Fe²⁺"
     ],
-    "answer": 2,
-    "explanation": "Iron(III) solutions can appear yellow-brown, and nitric acid may oxidise iron(II) to iron(III). The observation alone does not unambiguously establish the starting ion.",
+    "answer": 3,
+    "explanation": "Warming an iron(II) solution with concentrated nitric acid can produce a dark-brown nitrosyl iron complex. Fe²⁺ is the expected starting cation for this test.",
     "topic": "qualitative-tests",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source interpretation or possible alternatives require further review.",
-    "reference": "https://myschool.ng/classroom/chemistry/4789?page=126"
+    "reference": "https://issr.edu.kh/science/Textbooks_and_CDS/Nuffield/1998%20Revised%20Nuffield%20Advanced%20Chemistry%20Teachers%20guide.pdf"
   },
   {
     "id": "chemistry-2011-q34",
@@ -1040,17 +1033,14 @@ QUESTION_BANK.chemistry.push(...[
     "options": [
       "(CH₃)₃N",
       "CH₃NH₂",
-      "(CH₃C–N=O, structure incomplete in the scan)",
+      "CH₃C(=O)NH₂",
       "(CH₃)₂NH"
     ],
     "answer": 1,
-    "explanation": "In CH₃NH₂, nitrogen is bonded to one carbon group, making methylamine a primary amine.",
+    "explanation": "CH₃NH₂ has one carbon group bonded to nitrogen, so it is a primary amine. Option C is an amide, not an amine.",
     "topic": "alkanamines",
     "editedQuestion": true,
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Option C is incomplete or unclear in the scan and requires comparison with another copy."
+    "reference": "https://www.scribd.com/document/1022499440/Chemistry-2010-to-2018"
   },
   {
     "id": "chemistry-2011-q48",

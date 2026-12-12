@@ -11,3 +11,9 @@ Next: all 2012–2015 substantive printed slots. Independently review all 50 sta
 ## 2012 incremental checkpoint
 
 Q1 is omitted as required by the project convention. Q2–50 were transcribed from pages 2–3, provisionally marked and linked to lessons and Teach Me. Q2 (separation alternatives), Q9 (unstated isotope), Q17 (unstated solution volume), Q19 (equivalence assumptions), Q24 (peroxide formula mismatch), and Q48 (overgeneralised oxidation) remain under review. Q30 has a staged chlorine preparation redraw. Q42 accepts A and D because the pairs are reversed. Source verification, repeats, diagrams, special verdicts and browser rendering are not complete. Next: independent source and answer review of 2012, including the diagram; then continue with 2013 Q2. The 2016–2020 source PDF has also been received; its seven pages remain to be processed after this batch.
+
+## Follow-up ruling review
+
+- 2011 Q28 selects A for the usual declining reactant concentration in a closed reaction. Q33 selects D: the Nuffield advanced chemistry teachers’ guide describes brown iron nitrosyl formation when Fe²⁺ solution is warmed with concentrated nitric acid. Q47 restores the amide structure in C from a second copy; B is primary amine.
+- 2012 Q2 selects B as the more reliable preparation; water and methanoic acid have a maximum-boiling azeotrope, so the fractional-distillation option depends on composition. Q9 accepts A and C because ordinary hydrogen and deuterium differ in neutron count. Q19 selects C owing to magnesium-ion hydrolysis. Q24 restores Na₂O₂ in option A from a second copy; peroxide oxygen is oxidized from −1 to 0. Q48 is classified noanswer because no universal oxidation product is specified for all those compound classes.
+- Still pending after this pass: 2011 Q11, Q14, Q32 and Q39; 2012 Q17. Other questions remain candidate entries awaiting a full independent audit, repeat detection and rendered UI/offline testing.
