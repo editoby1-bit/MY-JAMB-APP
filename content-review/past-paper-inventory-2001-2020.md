@@ -38,3 +38,7 @@ Counts are dated question records in the content manifest for the Biology 2011�
 | Literature | Every year represented with shorter banks. Reconcile printed numbering and any passage omissions against the particular paper. | Original source papers for a full coverage comparison were not identified in the supplied files for this intake. |
 | Mathematics, Government, Economics, Accounting | Every year represented. The recurring 49-item pattern in 2010–2014 requires source-based confirmation before any supplementation. | Original source papers for full coverage verification were not identified in the supplied files for this intake. |
 | CRS and Commerce | Every year represented. Dated counts follow the 50-item or 40-item formats used for these banks. | Preserve the existing audits and approved decisions. [CRS coverage](crs-2017-2020-final-coverage.md) · [Commerce coverage](commerce-2017-2020-coverage.md) |
+
+## Later Biology papers
+
+Biology 2021, 2022, 2024 and 2025 contain 40 imported questions each. Biology 2023 contains 41 because the source prints two separate Q18 items before its genuine Q19. The supplied 2021–2025 material contains a publisher key for each year. This import takes the Biology total to 1,155. The source and decisions for each paper are in the [Biology 2021–2025 intake](biology-2021-2025-intake.md). This intake contains no paper source for other subjects after 2020.

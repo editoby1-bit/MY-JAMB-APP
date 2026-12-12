@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="210" viewBox="0 0 280 210">
+<title>Perched bird with a numbered leader</title>
+<rect width="280" height="210" fill="#fff"/>
+<g stroke="#222" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M83 57q18-29 43-24q19 1 22 15q-8 9-17 7q-7 51-53 70q-13 4-25 17l-11-3 13-26q7-34 28-56Z"/>
+<path d="M134 45q13-1 21 7q0 6-7 8l-4-8M122 44h3M102 65Q90 108 53 119q10-27 28-36m-17 24q15-4 27-17m-38 31-24 54 9-2 34-50m10 1 7 16-11 14m19-36 9 19-8 15m-20 1q-7-4-15 4m16-3q3 6-2 11m21-14q7-6 14 0m-16 2q5 4 4 10M48 173l80-43M60 183l76-48"/>
+<path d="M94 116h120"/>
+</g>
+<g fill="#222" font-family="sans-serif" font-size="16"><text x="223" y="121">I</text></g>
+</svg>

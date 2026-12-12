@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="226" viewBox="0 0 285 226">
+<title>Section of a flower with four labelled parts</title><rect width="285" height="226" fill="#fff"/>
+<style>path{fill:none;stroke:#222;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}text{font:15px sans-serif;fill:#222}</style>
+<path d="M62 153q-13-21-28-30q-22-9-27-30q5-11 13-5q-3-19 9-27q13-4 17 8q13-1 17 19l6 42m0 27q23-38 79-44q18-1 19 9q10 1 12 15q-9 7-26-1q-44-4-84 28m-9 8q24-67 65-70q22-4 25 10m-78 55q22-94 52-97q17 3 24 10q3 11-4 14m-77 78-5 19m11-19 3 16"/>
+<path d="M67 154l12-108m-6-5 6-4 9 2-1 6-11 2Zm3 104 11-77m-3-5q5-9 10-2l-2 7-7 1m-4 61q14-13 14-46m-5-1q3-8 10-4l2 6-11 4"/>
+<path d="M86 41h121M93 65h114m-109 23h109m-63 25h63"/>
+<text x="218" y="46">I</text><text x="218" y="70">II</text><text x="218" y="93">III</text><text x="218" y="118">IV</text></svg>
