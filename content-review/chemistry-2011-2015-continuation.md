@@ -31,3 +31,7 @@ Q1 is omitted as required by the project convention. Q2–50 were transcribed fr
 Q1 is omitted under project convention. Q2–50 are staged with draft marking, Teach Me and lesson mappings. Q4 has a recreated ideal-gas graph. Q5 uses neutral credit because Graham’s law gives 256, absent from the options. Q10 and Q14 have multiple-answer rulings; Q8, Q15, Q20, Q29, Q38, Q41 and Q46 remain pending; Q29 requires the original energy profile to be recreated and checked. These decisions and the figure require independent review. Continue with independent review and prepare 2014 Q2 onward. All 2014–2015 questions and the 2016–2020 source are still outstanding.
 
 2013 Q29: recreated the energy profile and corrected its horizontal-axis label to reaction progress; the source misleadingly labels it time. The catalysed peak is 200 kJ and reactants are at 100 kJ, giving A, 100 kJ; cross-checked with https://myschool.ng/classroom/chemistry/31680. This ruling supersedes its earlier pending status.
+
+## 2014 incremental checkpoint
+
+Q1 is omitted under project convention. Q2–23 are staged with draft marking, Teach Me and lesson links. Q6 accepts A and D under the singular wording of orbital; Q5, Q15, Q17, Q20 and Q21 remain pending due to wording, conditions or unclear symbols. Q5 was edited to say final volume 350 cm³ and must be checked against the source's ambiguous “increases 350 cm³”. Q20 requires close inspection of the printed logarithm signs. Continue at Q24 on page 6. Full independent source review and repeat checking remain.

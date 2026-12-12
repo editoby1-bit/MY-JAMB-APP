@@ -848,3 +848,29 @@ Object.assign(window.TEACH_ME.chemistry, {
 });
 
 Object.assign(window.TEACH_ME.chemistry, {"chemistry-2013-q29":"Activation energy is the energy gap from reactants to the peak. On the catalysed path, 200 − 100 = 100 kJ. A catalyst lowers the activation energy."});
+
+// 2014 candidate Q2–23.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2014-q2": "A compound contains elements chemically combined in fixed proportions; a mixture contains substances physically combined.",
+  "chemistry-2014-q3": "SO₂ has molar mass 32 + 2(16) = 64. Sulfur contributes 32/64 × 100 = 50%.",
+  "chemistry-2014-q4": "By Graham’s law, 2 = √(Mᵧ/32). Squaring gives Mᵧ = 4 × 32 = 128.",
+  "chemistry-2014-q5": "Using P₁V₁/T₁ = P₂V₂/T₂ with temperatures 298 K and 348 K gives approximately 467 mmHg if the final volume is 350 cm³.",
+  "chemistry-2014-q6": "The configuration is chlorine, a halogen with seven outer electrons. The singular wording in A is also true if it means an individual filled p orbital, so A and D are accepted.",
+  "chemistry-2014-q7": "Beryllium and aluminium show a diagonal relationship, including similarities in the behaviour of some of their compounds.",
+  "chemistry-2014-q8": "A large electronegativity difference generally indicates strongly ionic bonding.",
+  "chemistry-2014-q9": "Atomic number 27 gives 27 protons. Neutrons = 60 − 27 = 33; a neutral atom has 27 electrons.",
+  "chemistry-2014-q10": "X-ray diffraction is used to investigate molecular and crystal structures.",
+  "chemistry-2014-q11": "Weighted mean = 0.92(28) + 0.05(29) + 0.03(30) = 28.11.",
+  "chemistry-2014-q12": "Atmospheric nitrogen can contain argon and other noble gases, increasing its measured density.",
+  "chemistry-2014-q13": "Dissolved calcium and magnesium hydrogencarbonates cause temporary hardness.",
+  "chemistry-2014-q14": "Efflorescence is the loss of water of crystallization from a hydrated salt on exposure to air.",
+  "chemistry-2014-q15": "Molar mass = 331 g mol⁻¹, so moles = 16.55/331 = 0.05. Approximating the solution volume as 0.100 dm³ gives 0.50 mol dm⁻³.",
+  "chemistry-2014-q16": "An emulsion is a dispersion of droplets of one liquid in another liquid.",
+  "chemistry-2014-q17": "Pollution control can involve prevention, treatment, laws and education. The question does not define the pollutant or criterion for most effective.",
+  "chemistry-2014-q18": "Ethanoic acid has one ionisable hydrogen in its carboxyl group, so it is monobasic.",
+  "chemistry-2014-q19": "Litmus is purple in a neutral solution.",
+  "chemistry-2014-q20": "pH = −log₁₀[H₃O⁺] = log₁₀(1/[H₃O⁺]), for concentration expressed relative to the standard state. Check the printed minus signs in the scan.",
+  "chemistry-2014-q21": "Potassium hydrogensulfate gives an acidic solution. The oxidation-state label in the printed salt name needs confirmation.",
+  "chemistry-2014-q22": "Zinc is the reducing agent; it is oxidized from 0 in Zn to +2 in ZnSO₄.",
+  "chemistry-2014-q23": "Hydrogen in water goes from +1 to 0 in H₂. Water is reduced and acts as the oxidizing agent."
+});

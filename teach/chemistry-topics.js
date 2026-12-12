@@ -847,3 +847,29 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2013-q49": "chemistry-alkenes",
   "chemistry-2013-q50": "chemistry-mole"
 });
+
+// 2014 candidate Q2–23.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2014-q2": "chemistry-matter",
+  "chemistry-2014-q3": "chemistry-mole",
+  "chemistry-2014-q4": "chemistry-gases",
+  "chemistry-2014-q5": "chemistry-gases",
+  "chemistry-2014-q6": "chemistry-periodic",
+  "chemistry-2014-q7": "chemistry-periodic",
+  "chemistry-2014-q8": "chemistry-bonding",
+  "chemistry-2014-q9": "chemistry-atomic",
+  "chemistry-2014-q10": "chemistry-atomic",
+  "chemistry-2014-q11": "chemistry-atomic",
+  "chemistry-2014-q12": "chemistry-earth-spheres",
+  "chemistry-2014-q13": "chemistry-water-solubility",
+  "chemistry-2014-q14": "chemistry-water-solubility",
+  "chemistry-2014-q15": "chemistry-water-solubility",
+  "chemistry-2014-q16": "chemistry-matter",
+  "chemistry-2014-q17": "chemistry-environmental-pollution",
+  "chemistry-2014-q18": "chemistry-alkanoic-acids",
+  "chemistry-2014-q19": "chemistry-acids-bases",
+  "chemistry-2014-q20": "chemistry-acids-bases",
+  "chemistry-2014-q21": "chemistry-salts",
+  "chemistry-2014-q22": "chemistry-redox",
+  "chemistry-2014-q23": "chemistry-redox"
+});
