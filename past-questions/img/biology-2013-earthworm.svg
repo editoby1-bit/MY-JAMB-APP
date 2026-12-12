@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 154" role="img" aria-label="A narrow, segmented organism with three Roman numeral leaders.">
+  <defs><pattern id="segments" width="9" height="45" patternUnits="userSpaceOnUse"><path d="M3 0q5 20 0 45" stroke="#334155" stroke-width="1.2" fill="none"/></pattern><clipPath id="worm"><path d="M43 113Q75 55 163 72T247 65Q290 43 333 54Q385 72 453 55T519 40Q533 40 526 49Q479 77 436 78T337 70Q292 58 260 76T174 89Q90 73 43 113Z"/></clipPath></defs>
+  <rect width="550" height="154" fill="white"/>
+  <path d="M43 113Q75 55 163 72T247 65Q290 43 333 54Q385 72 453 55T519 40Q533 40 526 49Q479 77 436 78T337 70Q292 58 260 76T174 89Q90 73 43 113Z" fill="#eeece8" stroke="#23313e" stroke-width="2.6"/>
+  <rect width="550" height="154" fill="url(#segments)" clip-path="url(#worm)"/>
+  <path d="M353 57q21 5 43 5l-1 14q-21 0-42-4Z" fill="#d4c7a6" stroke="#23313e" stroke-width="1.8"/>
+  <path d="M43 113H20m350-52V28m72 29V25" stroke="#23313e" fill="none" stroke-width="2"/>
+  <g fill="#172331" font-family="sans-serif" font-size="17"><text x="7" y="118">I</text><text x="364" y="22">II</text><text x="432" y="20">III</text></g>
+</svg>

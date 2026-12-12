@@ -303,7 +303,7 @@ function loadBiologyQuestions(){
    script.onerror=()=>{script.remove();reject(new Error('Unable to load '+src));};
    document.head.appendChild(script);
   });
-  if (!window.TEACH_TOPICS?.biology) await load('teach/biology-topics.js?v=biology-papers-2001-2009');
+  if (!window.TEACH_TOPICS?.biology) await load('teach/biology-topics.js?v=biology-papers-2011-2020');
   const files=await previewYearFiles('biology',['past-questions/biology-2010.js']);
   const loadedYears=new Set(window.QUESTION_BANK.biology.map(q=>q.year));
   for (const file of files) {

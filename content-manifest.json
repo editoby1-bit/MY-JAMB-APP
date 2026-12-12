@@ -250,6 +250,9 @@
         "past-questions/biology-2008.js",
         "past-questions/biology-2009.js",
         "past-questions/biology-2010.js",
+        "past-questions/biology-2011.js",
+        "past-questions/biology-2013.js",
+        "past-questions/biology-2020.js",
         "key-points-review-biology.js",
         "teach/biology.js",
         "teach/biology-topics.js",
@@ -317,7 +320,11 @@
         "past-questions/img/biology-2010-bird.svg",
         "past-questions/img/biology-2010-plantations.svg",
         "past-questions/img/biology-2010-transport.svg",
-        "past-questions/img/biology-2010-vertebrates.svg"
+        "past-questions/img/biology-2010-vertebrates.svg",
+        "past-questions/img/biology-2011-fermentation.svg",
+        "past-questions/img/biology-2011-organisms.svg",
+        "past-questions/img/biology-2013-earthworm.svg",
+        "past-questions/img/biology-2020-vertebra.svg"
       ],
       "years": {
         "2001": 49,
@@ -329,18 +336,21 @@
         "2007": 50,
         "2008": 50,
         "2009": 50,
-        "2010": 49
+        "2010": 49,
+        "2011": 49,
+        "2013": 49,
+        "2020": 40
       },
-      "count": 543,
-      "repeats": 7,
+      "count": 681,
+      "repeats": 23,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 28,
-        "none": 24
+        "multi": 37,
+        "none": 37
       },
-      "gameCount": 491,
-      "memoryCount": 182
+      "gameCount": 607,
+      "memoryCount": 225
     },
     "government": {
       "scripts": [
@@ -2339,8 +2349,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "cff940938f40eb0dc3df8cfe78d05c3ceffdf5c1008a67c42b6f8087debae79e",
-      "bytes": 150338
+      "sha256": "7faac4b9169d4e5049536f3545a01baf9e812ab88d5376f9a92609af2f5fccf1",
+      "bytes": 180489
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2527,8 +2537,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "f902894c2b82d6cdbd42ea87c9faf85d090ee550cfd95cb19cd39c8582b3fddc",
-      "bytes": 32766
+      "sha256": "0036a24c3768687b61bf96a89143ff0dc5283f341feb4cdcc35c42a87dcba717",
+      "bytes": 42430
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2677,7 +2687,35 @@
     "past-questions/img/biology-2007-rodent.svg": {
       "sha256": "09e374e275cfbd1e81e0a698bf5b25db4fa15d4596c9baae100ca156471f02cd",
       "bytes": 1202
+    },
+    "past-questions/biology-2020.js": {
+      "sha256": "abb7e6f978dfa1d99b9bca2d036e55837381cac8ed8150af68dfa0d8d3864409",
+      "bytes": 31524
+    },
+    "past-questions/img/biology-2020-vertebra.svg": {
+      "sha256": "66991e87f94d0da8612ded64742f07f52697715e5f0e50f5619be8f85b51c08d",
+      "bytes": 1359
+    },
+    "past-questions/biology-2011.js": {
+      "sha256": "81fb37ef50d13f37ef232b53863f31099e5a33c5a41fffeddde61601e71c3793",
+      "bytes": 37470
+    },
+    "past-questions/img/biology-2011-fermentation.svg": {
+      "sha256": "d390a316dde40a69b19b1bdcce89f1987813c2c90054935cb011f4ff26873b67",
+      "bytes": 1065
+    },
+    "past-questions/img/biology-2011-organisms.svg": {
+      "sha256": "5fa9ac06d70b04b33453c9daf63e6e110abd39e8e022fbedbedad91fe46d4bc4",
+      "bytes": 1807
+    },
+    "past-questions/biology-2013.js": {
+      "sha256": "da4a6208b901d1bc9c35663a407d771af110c07f0d34a38adcf037b889458465",
+      "bytes": 34876
+    },
+    "past-questions/img/biology-2013-earthworm.svg": {
+      "sha256": "317ebb88b699e8269773347cf5c0fd620b98c3d2d30a91fc6b7766283c3c663c",
+      "bytes": 1178
     }
   },
-  "version": "2e1c24292d2378e6"
+  "version": "89d52100708f2573"
 }

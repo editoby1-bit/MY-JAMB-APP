@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" role="img" aria-label="Two inclined test tubes connected by a delivery tube and held by stands. The tubes contain sucrose and yeast, and lime water.">
+  <rect width="540" height="280" fill="white"/>
+  <g fill="none" stroke="#202936" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 240H468M143 238V72M415 238V77M128 238h31M400 238h31M145 130h57M415 130h-69"/>
+    <path d="M235 86l-49 69c-10 16 11 28 22 13l49-68M303 90l56 64c11 14 32 0 20-15l-55-62"/>
+    <path d="M233 91l13 10M308 88l13-11M193 144l18 13M348 139l23-9"/>
+    <path d="M245 92l17-28c10-15 19-14 33-3l28 24 34 50"/>
+  </g>
+  <g fill="#202936" font-size="16" font-family="sans-serif">
+    <text x="20" y="203">Tripod stand</text><text x="438" y="204">Tripod stand</text>
+    <text x="263" y="177">Lime water</text><text x="223" y="212">Sucrose and yeast</text>
+  </g>
+  <g fill="none" stroke="#202936" stroke-width="1.5">
+    <path d="M115 198h28M432 199h-17M341 171l20-19M223 207l-24-34"/>
+  </g>
+</svg>

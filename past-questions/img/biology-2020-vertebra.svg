@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-label="Vertebra drawing with leaders I, II, III, IV and V">
+  <rect width="440" height="360" fill="white"/>
+  <g fill="none" stroke="#202936" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M209 122c-16-16-19-33-11-48 5-9 15-23 11-32 8-6 17-6 23-2-6 13-4 31 2 42 6 8 3 18-6 22l-3 18"/>
+    <path d="M223 125c12-14 26-37 40-58 7-11 12-22 19-24 6 1 8 6 4 14l-31 68-13 29"/>
+    <path d="M194 142c-13-6-22-23-33-47-12-26-25-40-32-38-8 3-4 13 1 23l24 56c7 16 12 32 11 46-4 29-22 67-33 99-5 11-7 20-1 21 6 1 13-12 17-18 19-27 31-52 45-70"/>
+    <path d="M237 164c15 18 22 42 37 62 10 13 20 18 30 20 8 2 10 9 6 15-4 8-13 16-20 17-8 1-12-7-16-15-14-9-32-27-46-49"/>
+    <path d="M191 162c-13 11-19 29-9 46 7 14 22 20 39 14 16-6 25-20 24-34-1-15-7-26-16-29-8 3-22 4-38 3Z"/>
+    <path d="M195 160c-7-7-7-21 1-28 12-12 28-11 35-2 9 10 8 24-2 29"/>
+    <path d="M210 131c-3-4-5-8-3-12"/>
+  </g>
+  <g fill="none" stroke="#202936" stroke-width="2">
+    <path d="M229 40h133M271 102h91M230 146h132M243 186h119M306 256h56"/>
+  </g>
+  <g fill="#202936" font-family="sans-serif" font-size="20">
+    <text x="372" y="47">I</text><text x="372" y="109">V</text><text x="372" y="153">IV</text><text x="372" y="193">II</text><text x="372" y="263">III</text>
+  </g>
+</svg>
