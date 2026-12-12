@@ -751,6 +751,11 @@
         "past-questions/chemistry-2003.js",
         "past-questions/chemistry-2004.js",
         "past-questions/chemistry-2005.js",
+        "past-questions/chemistry-2006.js",
+        "past-questions/chemistry-2007.js",
+        "past-questions/chemistry-2008.js",
+        "past-questions/chemistry-2009.js",
+        "past-questions/chemistry-2010.js",
         "key-points-review-chemistry.js",
         "teach/chemistry.js",
         "teach/chemistry-topics.js",
@@ -764,25 +769,40 @@
         "past-questions/img/chemistry-2003-q22.svg",
         "past-questions/img/chemistry-2003-q39.svg",
         "past-questions/img/chemistry-2004-q36.svg",
-        "past-questions/img/chemistry-2005-q43.svg"
+        "past-questions/img/chemistry-2005-q43.svg",
+        "past-questions/img/chemistry-2006-q44.svg",
+        "past-questions/img/chemistry-2006-q45.svg",
+        "past-questions/img/chemistry-2007-q26.svg",
+        "past-questions/img/chemistry-2007-q32-33.svg",
+        "past-questions/img/chemistry-2008-q33-34.svg",
+        "past-questions/img/chemistry-2008-q9.svg",
+        "past-questions/img/chemistry-2009-q27.svg",
+        "past-questions/img/chemistry-2010-q29.svg",
+        "past-questions/img/chemistry-2010-q32.svg",
+        "past-questions/img/chemistry-2010-q34.svg"
       ],
       "years": {
         "2001": 50,
         "2002": 50,
         "2003": 50,
         "2004": 50,
-        "2005": 50
+        "2005": 50,
+        "2006": 50,
+        "2007": 50,
+        "2008": 50,
+        "2009": 50,
+        "2010": 50
       },
-      "count": 305,
-      "repeats": 1,
+      "count": 555,
+      "repeats": 13,
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 13,
-        "none": 10
+        "multi": 25,
+        "none": 15
       },
-      "gameCount": 282,
-      "memoryCount": 113
+      "gameCount": 510,
+      "memoryCount": 220
     },
     "geography": {
       "scripts": [
@@ -2280,8 +2300,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "7d9d6b229b22b005eaa4ebd0efa464c9405f7532fc949faccf628f4a28f6db26",
-      "bytes": 15282
+      "sha256": "7f517abad89359afbf0b07835021f6a46e15818c60dc28a7a613d878c557a6f5",
+      "bytes": 29835
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2376,8 +2396,8 @@
       "bytes": 33288
     },
     "teach/chemistry.js": {
-      "sha256": "6161ebb4bfe3400c4cb5261ddcf50c4b53addb5976baf9bd014738c382a2a643",
-      "bytes": 41903
+      "sha256": "23ffdbc573370dc354ff7933878c4dbccd7e39eba3b25c4f9887c2d1d4a0d6fb",
+      "bytes": 77881
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2726,7 +2746,67 @@
     "past-questions/img/chemistry-2003-q39.svg": {
       "sha256": "e699213f5db41ad40a9232a7236e436b10ace7f2aeb97d52a8fa20d7565b9ad8",
       "bytes": 1082
+    },
+    "past-questions/chemistry-2006.js": {
+      "sha256": "25afc9204e4e08ce86b4065286bce17d9a30ec995efc763192dde6d5a5f041c1",
+      "bytes": 37221
+    },
+    "past-questions/img/chemistry-2006-q44.svg": {
+      "sha256": "33b6a2ab8384ac7ff5c182efd38521c610f651625f20879ad55dbf13b8ab93d0",
+      "bytes": 851
+    },
+    "past-questions/img/chemistry-2006-q45.svg": {
+      "sha256": "b3d1dbbedd94a94007169e98893c1db9e2ea5b873018873ccc93468f7f5a5174",
+      "bytes": 787
+    },
+    "past-questions/chemistry-2007.js": {
+      "sha256": "73f25ba2efde8d2391828a623335a676e4b6edbd75bc5c8b5a9abd67c885dd61",
+      "bytes": 36227
+    },
+    "past-questions/img/chemistry-2007-q26.svg": {
+      "sha256": "450ce1cd3a9ecfa9b326151f1e3dbbcb2cea69d420ebe0ea8e176edfba6b4041",
+      "bytes": 1208
+    },
+    "past-questions/img/chemistry-2007-q32-33.svg": {
+      "sha256": "7accee494b9abeed17fe30a0237cfc5f830ab187ce2a8474dcf8397396ab81f2",
+      "bytes": 981
+    },
+    "past-questions/chemistry-2008.js": {
+      "sha256": "7b26d481c466f34e9f9d93b516e098bbb9202fdc8df405b3b4990b36fad57cea",
+      "bytes": 35280
+    },
+    "past-questions/img/chemistry-2008-q33-34.svg": {
+      "sha256": "c85e9e1ed2c36c827e4bfc7b73edc95a370bdd069b37c45fd375b2dd9cc16810",
+      "bytes": 868
+    },
+    "past-questions/img/chemistry-2008-q9.svg": {
+      "sha256": "735f458717120946be3594dbf00c5d9e5f244558d0dcc3fd225cd4ef425f8e8a",
+      "bytes": 900
+    },
+    "past-questions/chemistry-2009.js": {
+      "sha256": "aadeff5ed0186681dc959b4b97be1a39409acf4c14969f72bc75f116ec8cad5e",
+      "bytes": 35953
+    },
+    "past-questions/img/chemistry-2009-q27.svg": {
+      "sha256": "76b6b1417452bbc5ee404a2c50c26adcb70aa10f2aed3cd75f0af544ab436f09",
+      "bytes": 814
+    },
+    "past-questions/chemistry-2010.js": {
+      "sha256": "b0001649c8f24de83d8d225cad19dff6eaa8e643a42de5fedd7ff4ee834983d8",
+      "bytes": 34741
+    },
+    "past-questions/img/chemistry-2010-q29.svg": {
+      "sha256": "b49626256d955e2da53fc70bc9a3964e868cfea8ef49d6083c986a3cb5608d91",
+      "bytes": 880
+    },
+    "past-questions/img/chemistry-2010-q32.svg": {
+      "sha256": "9dd4404bb65fb7700e975b6d570abb7a4ba670e4e13d3cce33246724ecb92826",
+      "bytes": 885
+    },
+    "past-questions/img/chemistry-2010-q34.svg": {
+      "sha256": "e205ec16a1b260f10053ed763ced8315e789f86a994a163650397255c1866f2a",
+      "bytes": 1019
     }
   },
-  "version": "97a566b34afd0052"
+  "version": "436a296e9b020da7"
 }

@@ -1,0 +1,28 @@
+# Chemistry 2006–2010 checkpoint — review and release outstanding
+
+Source: `CHEMISTRY QUESTIONS FROM 2006 TO 2010.pdf`, eight scanned pages supplied 12 December 2026, plus the existing `CHEMISTRY ANSWERS .pdf`. Each of 2006, 2007, 2008, 2009 and 2010 now has 50 numbered candidate entries, source page, printed key, Teach Me and explicit lesson mapping for non-administrative items. 2010 Q1 is an administrative paper-type prompt and has neutral credit; it is not mapped to a lesson. The prior 2001–2005 candidate and its unresolved review are in `chemistry-2001-2005-continuation.md`.
+
+## Pending questions
+
+- 2007 Q26: the key contains an asterisk; graph peak values and redraw need a source and scoring review.
+- 2008 Q46: the source prints incomplete or invalid organic structures. The major product is reconstructed but the option list must be reconciled against a reliable second source before final scoring.
+- 2009 Q42: option D is an incomplete condensed formula and the number of positional isomers depends on the intended structure. Obtain a reliable source and resolve it.
+- 2010 Q32: the source describes copper and 50% nitric acid with a gas collected over water. The supplied key says NO; confirm expected gas composition and apparatus before final scoring.
+
+All four are marked `reviewPending` with provisional answers. Do not describe them as resolved. Some items with noanswer or multiple rulings also warrant a second subject review.
+
+## Important classifications to verify
+
+- 2006 Q1: ΔG at 25 °C is negative; C answers the stated temperature and corrects key B. Q2 has no matching option (0.00025 mol); neutral credit. Q3 accepts Fe³⁺ and Au³⁺ as oxidising agents. Q24 accepts butane and benzene formula because both have structural isomers. Q29: light crude means low density, not necessarily low sulfur; neutral credit. Q32 accepts CO₂ and CO products depending on complete versus incomplete combustion. Q44, Q46 and Q49 keys were rechecked against the enlarged key and match the selected answers.
+- 2007 Q13 accepts hygroscopic and deliquescent drying agents. Q24 selects decreasing free energy over the key's entropy claim, but the thermodynamic interpretation should be independently checked. Q26 pending. Q29 corrects the direction after Cu²⁺ removal. Q45 corrects the key to four chlorobutane structural isomers; Q46 corrects the key to wax esters. Q47 compares published octane values for the branched heptane isomers and corrects the key. Q43 preserves incomplete duplicated options from the scan.
+- 2008 Q6 uses neutral credit because none of the printed statements accurately gives the restricted-particle-motion reason. Q13 corrects the key to fine-particle coagulation. Q35 uses neutral credit because the printed acetic-acid solubility distinction is doubtful. Q46 pending. Some concentration calculations use explicit approximations of solution volume and need source review.
+- 2009 Q10 clarifies subshell versus orbital quantum numbers and corrects the supplied key. Q26 corrects mixing entropy, and Q27 corrects the oxygen-volume curve. Q30 accepts the duplicated B/C statements; Q31 accepts duplicated NO options; Q33 accepts producer and synthesis gas as coke-gasification products; Q39 accepts both cryolite roles; Q46 accepts both aldehyde and alkyne decolourisation of bromine water. Q41 uses neutral credit because the printed cracking products do not balance. Q42 pending.
+- 2010 Q1 is administrative. Q2 accepts blood and natural sand as mixtures; Q21 accepts both slightly soluble salts; Q49 accepts benzene and alkanes as not normally decolourising bromine water. Q13's treatment of permanent hardness with NaOH is limited and merits subject review. Q32 pending. Q34 distinguishes platinum catalyst from its asbestos support. Several source wording clarifications are marked `editedQuestion`.
+
+## Diagrams, repeats and tests
+
+Schematic redraws were added for 2006 Q44–45; 2007 Q26 and Q32–33; 2008 Q9 and Q33–34; 2009 Q27; and 2010 Q29, Q32 and Q34. Check every redraw against the scans and rendered placement before release. Explicit repeat groups cover reviewed instances of chlorine-water photolysis, gas pressure from wall collisions, physical freezing, ammonia–HCl entropy, aluminium hydroxide precipitation, oxygen-evolution curves, temporary-hardness kettle scale, terminal-alkyne copper test, dehydration of 2-methylbutan-2-ol, ethene fruit ripening and benzene hydrogenation. A similarity scan was used to find candidates; not every same-topic item is assumed a repeat. Broader review across the full bank remains.
+
+Static checks passed for 2006–2010: 50 unique ordered IDs per year, option and accepted-answer bounds, prepared Teach Me, lesson joins for non-administrative items, image presence, manifest counts and file SHA-256 hashes. `node tests/topic-practice-verdicts.cjs` and `node tests/chemistry-preview-release.cjs` passed. These do not prove that all 250 questions were independently verified against the scan or that UI and offline use work.
+
+Chromium is missing in this environment; a previous download attempt was blocked. On an environment where Playwright Chromium is installed or `CHROMIUM_PATH` points to a working browser, serve the repo and run `node tests/content-loading.cjs` and `node tests/offline-status.cjs`; test year selection, numbering, diagrams, Teach Me, Key Points, each verdict type and offline restart. Finish the pending rulings and independent source review, regenerate with `node tools/build-content-manifest.cjs chemistry`, run all release checks and verify deployed content. Do not publish the candidate until these are complete.

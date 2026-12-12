@@ -347,3 +347,326 @@ Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
   "chemistry-2001-q29": "chemistry-nitrogen-oxidation-no-reactions",
   "chemistry-2005-q5": "chemistry-nitrogen-oxidation-no-reactions"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2006-q1": "chemistry-energetics",
+  "chemistry-2006-q2": "chemistry-titration",
+  "chemistry-2006-q3": "chemistry-redox",
+  "chemistry-2006-q4": "chemistry-electrolysis",
+  "chemistry-2006-q5": "chemistry-nitrogen",
+  "chemistry-2006-q6": "chemistry-energetics",
+  "chemistry-2006-q7": "chemistry-electrolysis",
+  "chemistry-2006-q8": "chemistry-redox",
+  "chemistry-2006-q9": "chemistry-redox",
+  "chemistry-2006-q10": "chemistry-electrolysis",
+  "chemistry-2006-q11": "chemistry-mole",
+  "chemistry-2006-q12": "chemistry-separation",
+  "chemistry-2006-q13": "chemistry-mole",
+  "chemistry-2006-q15": "chemistry-mole",
+  "chemistry-2006-q16": "chemistry-atomic",
+  "chemistry-2006-q17": "chemistry-atomic-models-quantum",
+  "chemistry-2006-q18": "chemistry-matter",
+  "chemistry-2006-q19": "chemistry-periodic",
+  "chemistry-2006-q20": "chemistry-atomic-models-quantum",
+  "chemistry-2006-q21": "chemistry-gases",
+  "chemistry-2006-q22": "chemistry-alkanoic-acids",
+  "chemistry-2006-q23": "chemistry-alkanols",
+  "chemistry-2006-q24": "chemistry-alkanes",
+  "chemistry-2006-q25": "chemistry-alkenes",
+  "chemistry-2006-q27": "chemistry-gas-measurements",
+  "chemistry-2006-q28": "chemistry-alkynes",
+  "chemistry-2006-q30": "chemistry-carbon",
+  "chemistry-2006-q31": "chemistry-water-solubility",
+  "chemistry-2006-q32": "chemistry-carbon",
+  "chemistry-2006-q33": "chemistry-water-solubility",
+  "chemistry-2006-q34": "chemistry-environmental-pollution",
+  "chemistry-2006-q35": "chemistry-water-solubility",
+  "chemistry-2006-q36": "chemistry-alkanoates-soaps",
+  "chemistry-2006-q37": "chemistry-nitrogen",
+  "chemistry-2006-q38": "chemistry-equilibrium",
+  "chemistry-2006-q39": "chemistry-iron",
+  "chemistry-2006-q40": "chemistry-carbon",
+  "chemistry-2006-q41": "chemistry-qualitative-tests",
+  "chemistry-2006-q42": "chemistry-reaction-rates",
+  "chemistry-2006-q43": "chemistry-hydrogen-oxygen"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2006-q14": "chemistry-nuclear-basics",
+  "chemistry-2006-q29": "chemistry-petroleum",
+  "chemistry-2006-q44": "chemistry-nitrogen",
+  "chemistry-2006-q45": "chemistry-halogens",
+  "chemistry-2006-q46": "chemistry-reaction-rates",
+  "chemistry-2006-q47": "chemistry-periodic",
+  "chemistry-2006-q48": "chemistry-qualitative-tests",
+  "chemistry-2006-q49": "chemistry-qualitative-tests",
+  "chemistry-2006-q50": "chemistry-redox"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2006-q26":"chemistry-alkenes"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2001-q40": "chemistry-chlorine-water-sunlight",
+  "chemistry-2006-q45": "chemistry-chlorine-water-sunlight",
+  "chemistry-2001-q9": "chemistry-gas-kinetic-temperature",
+  "chemistry-2003-q8": "chemistry-gas-kinetic-temperature"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2007-q1": "chemistry-separation",
+  "chemistry-2007-q2": "chemistry-equations",
+  "chemistry-2007-q3": "chemistry-mole",
+  "chemistry-2007-q4": "chemistry-gases",
+  "chemistry-2007-q5": "chemistry-mole",
+  "chemistry-2007-q6": "chemistry-bonding",
+  "chemistry-2007-q7": "chemistry-atomic",
+  "chemistry-2007-q8": "chemistry-atomic-models-quantum",
+  "chemistry-2007-q10": "chemistry-periodic",
+  "chemistry-2007-q11": "chemistry-nitrogen",
+  "chemistry-2007-q12": "chemistry-water-solubility",
+  "chemistry-2007-q13": "chemistry-water-solubility",
+  "chemistry-2007-q14": "chemistry-mole",
+  "chemistry-2007-q16": "chemistry-environmental-pollution",
+  "chemistry-2007-q17": "chemistry-industry",
+  "chemistry-2007-q18": "chemistry-mole",
+  "chemistry-2007-q19": "chemistry-salts",
+  "chemistry-2007-q20": "chemistry-electrolysis",
+  "chemistry-2007-q21": "chemistry-redox",
+  "chemistry-2007-q22": "chemistry-electrolysis",
+  "chemistry-2007-q23": "chemistry-redox",
+  "chemistry-2007-q25": "chemistry-energetics"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2007-q28": "chemistry-equilibrium",
+  "chemistry-2007-q29": "chemistry-equilibrium",
+  "chemistry-2007-q30": "chemistry-qualitative-tests",
+  "chemistry-2007-q31": "chemistry-sulfur",
+  "chemistry-2007-q34": "chemistry-halogens",
+  "chemistry-2007-q35": "chemistry-halogens",
+  "chemistry-2007-q36": "chemistry-iron",
+  "chemistry-2007-q37": "chemistry-calcium",
+  "chemistry-2007-q38": "chemistry-metals-sodium",
+  "chemistry-2007-q39": "chemistry-metals-sodium",
+  "chemistry-2007-q40": "chemistry-copper-alloys",
+  "chemistry-2007-q41": "chemistry-petroleum",
+  "chemistry-2007-q42": "chemistry-alkanoates-soaps",
+  "chemistry-2007-q44": "chemistry-organic-foundations",
+  "chemistry-2007-q45": "chemistry-alkanes",
+  "chemistry-2007-q46": "chemistry-alkanoates-soaps",
+  "chemistry-2007-q49": "chemistry-benzene",
+  "chemistry-2007-q50": "chemistry-alkanes"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2007-q35": "chemistry-chlorine-water-sunlight",
+  "chemistry-2002-q50": "chemistry-kettle-temporary-hardness",
+  "chemistry-2007-q12": "chemistry-kettle-temporary-hardness"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2007-q9": "chemistry-atomic-models-quantum",
+  "chemistry-2007-q15": "chemistry-water-solubility",
+  "chemistry-2007-q24": "chemistry-energetics",
+  "chemistry-2007-q26": "chemistry-reaction-rates",
+  "chemistry-2007-q27": "chemistry-reaction-rates",
+  "chemistry-2007-q32": "chemistry-carbon",
+  "chemistry-2007-q33": "chemistry-carbon",
+  "chemistry-2007-q43": "chemistry-alkanols",
+  "chemistry-2007-q47": "chemistry-petroleum",
+  "chemistry-2007-q48": "chemistry-benzene"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2008-q1": "chemistry-separation",
+  "chemistry-2008-q2": "chemistry-water-solubility",
+  "chemistry-2008-q3": "chemistry-mole",
+  "chemistry-2008-q4": "chemistry-mole",
+  "chemistry-2008-q5": "chemistry-gases",
+  "chemistry-2008-q6": "chemistry-matter",
+  "chemistry-2008-q7": "chemistry-atomic-models-quantum",
+  "chemistry-2008-q8": "chemistry-atomic",
+  "chemistry-2008-q9": "chemistry-atomic-models-quantum",
+  "chemistry-2008-q10": "chemistry-periodic",
+  "chemistry-2008-q11": "chemistry-nuclear-basics",
+  "chemistry-2008-q12": "chemistry-town-water",
+  "chemistry-2008-q13": "chemistry-town-water",
+  "chemistry-2008-q14": "chemistry-qualitative-tests",
+  "chemistry-2008-q15": "chemistry-polymer-materials",
+  "chemistry-2008-q16": "chemistry-mole",
+  "chemistry-2008-q17": "chemistry-environmental-pollution",
+  "chemistry-2008-q18": "chemistry-acids-bases",
+  "chemistry-2008-q19": "chemistry-alkanoic-acids",
+  "chemistry-2008-q20": "chemistry-titration",
+  "chemistry-2008-q21": "chemistry-salts",
+  "chemistry-2008-q22": "chemistry-redox",
+  "chemistry-2008-q23": "chemistry-halogens",
+  "chemistry-2008-q24": "chemistry-electrolysis",
+  "chemistry-2008-q25": "chemistry-electrolysis",
+  "chemistry-2008-q26": "chemistry-energetics",
+  "chemistry-2008-q27": "chemistry-energetics",
+  "chemistry-2008-q28": "chemistry-reaction-rates",
+  "chemistry-2008-q29": "chemistry-reaction-rates",
+  "chemistry-2008-q30": "chemistry-equilibrium",
+  "chemistry-2008-q31": "chemistry-iron",
+  "chemistry-2008-q32": "chemistry-nitrogen",
+  "chemistry-2008-q33": "chemistry-halogens",
+  "chemistry-2008-q34": "chemistry-acids-bases",
+  "chemistry-2008-q36": "chemistry-periodic",
+  "chemistry-2008-q37": "chemistry-qualitative-tests",
+  "chemistry-2008-q38": "chemistry-iron",
+  "chemistry-2008-q39": "chemistry-organic-foundations",
+  "chemistry-2008-q40": "chemistry-alkanals-alkanones",
+  "chemistry-2008-q42": "chemistry-carbohydrates",
+  "chemistry-2008-q43": "chemistry-mole"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2008-q35": "chemistry-qualitative-tests",
+  "chemistry-2008-q41": "chemistry-alkenes",
+  "chemistry-2008-q44": "chemistry-alkynes",
+  "chemistry-2008-q45": "chemistry-alkanamines",
+  "chemistry-2008-q47": "chemistry-alkanals-alkanones",
+  "chemistry-2008-q48": "chemistry-benzene",
+  "chemistry-2008-q49": "chemistry-polymer-materials",
+  "chemistry-2008-q50": "chemistry-alkanoates-soaps"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2008-q46":"chemistry-alkanols"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2002-q17": "chemistry-dehydrate-2-methylbutan-2-ol",
+  "chemistry-2008-q46": "chemistry-dehydrate-2-methylbutan-2-ol",
+  "chemistry-2002-q12": "chemistry-terminal-alkyne-copper-test",
+  "chemistry-2008-q44": "chemistry-terminal-alkyne-copper-test"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2009-q1": "chemistry-separation",
+  "chemistry-2009-q2": "chemistry-matter",
+  "chemistry-2009-q3": "chemistry-mole",
+  "chemistry-2009-q4": "chemistry-mole",
+  "chemistry-2009-q5": "chemistry-gases",
+  "chemistry-2009-q6": "chemistry-gases",
+  "chemistry-2009-q7": "chemistry-atomic",
+  "chemistry-2009-q8": "chemistry-atomic",
+  "chemistry-2009-q9": "chemistry-atomic-models-quantum",
+  "chemistry-2009-q10": "chemistry-atomic-models-quantum",
+  "chemistry-2009-q11": "chemistry-transition-metals",
+  "chemistry-2009-q12": "chemistry-periodic",
+  "chemistry-2009-q13": "chemistry-water-solubility",
+  "chemistry-2009-q14": "chemistry-hydrogen-oxygen",
+  "chemistry-2009-q15": "chemistry-mole",
+  "chemistry-2009-q16": "chemistry-water-solubility",
+  "chemistry-2009-q17": "chemistry-environmental-pollution",
+  "chemistry-2009-q18": "chemistry-electrolysis",
+  "chemistry-2009-q19": "chemistry-mole",
+  "chemistry-2009-q20": "chemistry-salts",
+  "chemistry-2009-q21": "chemistry-qualitative-tests",
+  "chemistry-2009-q22": "chemistry-redox",
+  "chemistry-2009-q23": "chemistry-electrolysis",
+  "chemistry-2009-q24": "chemistry-electrolysis",
+  "chemistry-2009-q25": "chemistry-energetics",
+  "chemistry-2009-q26": "chemistry-energetics",
+  "chemistry-2009-q27": "chemistry-reaction-rates",
+  "chemistry-2009-q28": "chemistry-reaction-rates",
+  "chemistry-2009-q29": "chemistry-equilibrium"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2009-q30": "chemistry-equilibrium",
+  "chemistry-2009-q31": "chemistry-nitrogen",
+  "chemistry-2009-q32": "chemistry-sulfur",
+  "chemistry-2009-q33": "chemistry-carbon",
+  "chemistry-2009-q34": "chemistry-environmental-pollution",
+  "chemistry-2009-q35": "chemistry-carbon",
+  "chemistry-2009-q36": "chemistry-periodic",
+  "chemistry-2009-q37": "chemistry-nitrogen",
+  "chemistry-2009-q38": "chemistry-iron",
+  "chemistry-2009-q39": "chemistry-aluminium",
+  "chemistry-2009-q40": "chemistry-nitrogen",
+  "chemistry-2009-q41": "chemistry-petroleum",
+  "chemistry-2009-q43": "chemistry-proteins-enzymes",
+  "chemistry-2009-q44": "chemistry-alkanols",
+  "chemistry-2009-q45": "chemistry-alkanols",
+  "chemistry-2009-q46": "chemistry-qualitative-tests",
+  "chemistry-2009-q47": "chemistry-petroleum",
+  "chemistry-2009-q48": "chemistry-halogens",
+  "chemistry-2009-q49": "chemistry-alkanes",
+  "chemistry-2009-q50": "chemistry-alkenes"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2010-q2": "chemistry-matter",
+  "chemistry-2010-q3": "chemistry-mole",
+  "chemistry-2010-q4": "chemistry-matter",
+  "chemistry-2010-q5": "chemistry-gases",
+  "chemistry-2010-q6": "chemistry-periodic",
+  "chemistry-2010-q7": "chemistry-atomic-models-quantum",
+  "chemistry-2010-q8": "chemistry-periodic",
+  "chemistry-2010-q9": "chemistry-atomic",
+  "chemistry-2010-q10": "chemistry-periodic",
+  "chemistry-2010-q11": "chemistry-nuclear-basics",
+  "chemistry-2010-q12": "chemistry-periodic",
+  "chemistry-2010-q13": "chemistry-water-solubility",
+  "chemistry-2010-q14": "chemistry-water-solubility",
+  "chemistry-2010-q15": "chemistry-water-solubility",
+  "chemistry-2010-q16": "chemistry-industry",
+  "chemistry-2010-q17": "chemistry-environmental-pollution",
+  "chemistry-2010-q18": "chemistry-iron",
+  "chemistry-2010-q19": "chemistry-titration",
+  "chemistry-2010-q20": "chemistry-acids-bases",
+  "chemistry-2010-q21": "chemistry-water-solubility",
+  "chemistry-2010-q22": "chemistry-redox",
+  "chemistry-2010-q23": "chemistry-salts",
+  "chemistry-2010-q24": "chemistry-iron",
+  "chemistry-2010-q25": "chemistry-electrolysis",
+  "chemistry-2010-q26": "chemistry-energetics",
+  "chemistry-2010-q27": "chemistry-energetics",
+  "chemistry-2010-q28": "chemistry-reaction-rates",
+  "chemistry-2010-q30": "chemistry-equilibrium",
+  "chemistry-2010-q31": "chemistry-qualitative-tests",
+  "chemistry-2010-q33": "chemistry-nitrogen",
+  "chemistry-2010-q35": "chemistry-copper-alloys",
+  "chemistry-2010-q36": "chemistry-iron",
+  "chemistry-2010-q37": "chemistry-qualitative-tests",
+  "chemistry-2010-q38": "chemistry-iron",
+  "chemistry-2010-q39": "chemistry-petroleum",
+  "chemistry-2010-q40": "chemistry-alkanes",
+  "chemistry-2010-q41": "chemistry-alkynes",
+  "chemistry-2010-q42": "chemistry-alkanoic-acids",
+  "chemistry-2010-q43": "chemistry-benzene",
+  "chemistry-2010-q44": "chemistry-alkenes",
+  "chemistry-2010-q45": "chemistry-alkanes",
+  "chemistry-2010-q47": "chemistry-alkanes",
+  "chemistry-2010-q48": "chemistry-halogens",
+  "chemistry-2010-q49": "chemistry-qualitative-tests",
+  "chemistry-2010-q50": "chemistry-halogens"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2010-q29": "chemistry-reaction-rates",
+  "chemistry-2010-q32": "chemistry-nitrogen",
+  "chemistry-2010-q34": "chemistry-sulfur",
+  "chemistry-2010-q46": "chemistry-alkanols"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2009-q42":"chemistry-organic-foundations"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2003-q10": "chemistry-gas-wall-collisions",
+  "chemistry-2009-q5": "chemistry-gas-wall-collisions",
+  "chemistry-2003-q2": "chemistry-freezing-physical-change",
+  "chemistry-2009-q2": "chemistry-freezing-physical-change",
+  "chemistry-2001-q23": "chemistry-ammonia-hcl-entropy",
+  "chemistry-2008-q26": "chemistry-ammonia-hcl-entropy",
+  "chemistry-2002-q7": "chemistry-aluminium-hydroxide-precipitate",
+  "chemistry-2008-q37": "chemistry-aluminium-hydroxide-precipitate",
+  "chemistry-2002-q34": "chemistry-kclo3-oxygen-graph",
+  "chemistry-2009-q27": "chemistry-kclo3-oxygen-graph",
+  "chemistry-2005-q18": "chemistry-ethene-fruit-ripening",
+  "chemistry-2010-q44": "chemistry-ethene-fruit-ripening",
+  "chemistry-2001-q38": "chemistry-benzene-hydrogenation",
+  "chemistry-2008-q48": "chemistry-benzene-hydrogenation",
+  "chemistry-2010-q43": "chemistry-benzene-hydrogenation"
+});
