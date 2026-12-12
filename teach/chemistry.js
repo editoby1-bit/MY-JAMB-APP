@@ -905,3 +905,27 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2014-q49": "Catalytic reforming rearranges hydrocarbons and can increase petrol octane quality.",
   "chemistry-2014-q50": "Fuel oils and diesel-range fractions can be burned in industrial heating; verify the intended fraction because furnaces use several fuels."
 });
+
+// 2015 candidate Q1–20.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2015-q1": "P is magnesium and Q is chlorine. Electron transfer forms Mg²⁺ and Cl⁻, which are held by ionic attraction.",
+  "chemistry-2015-q2": "Chlorofluorocarbons can release chlorine radicals that catalyse stratospheric ozone depletion.",
+  "chemistry-2015-q3": "Mixing ideal gases has zero enthalpy change at a fixed temperature. The source does not specify ideal gases or the temperature, so the inference requires an assumption.",
+  "chemistry-2015-q4": "Cast iron can be moulded into rigid stove and cooker parts.",
+  "chemistry-2015-q5": "Sodium peroxide can react with sodium to produce sodium oxide: Na₂O₂ + 2Na → 2Na₂O.",
+  "chemistry-2015-q6": "Propan-1-ol can dehydrogenate to propanal and hydrogen. The source says propanol without distinguishing its isomers; propan-2-ol would give a different carbonyl compound.",
+  "chemistry-2015-q7": "The configuration occupies principal shells n = 1, 2, 3 and 4, so there are four occupied shells.",
+  "chemistry-2015-q8": "Replace one hydrogen of an alkane by –OH to obtain CₙH₂ₙ₊₁OH.",
+  "chemistry-2015-q9": "The expected interpretation is weak acid titrated with a strong base, giving an equivalence point above pH 7; the approximate graph needs review.",
+  "chemistry-2015-q10": "Strong acid and strong alkali neutralization is approximately constant per mole of water formed because the net reaction is H⁺ + OH⁻ → H₂O.",
+  "chemistry-2015-q11": "Propanal is an aldehyde and propanone is a ketone. Benedict’s solution and Tollens’ reagent can distinguish these under appropriate conditions, so A and C are accepted.",
+  "chemistry-2015-q12": "Cassiterite can be concentrated using magnetic separation to remove magnetic impurities; confirm the intended ore-separation wording.",
+  "chemistry-2015-q13": "The –COO– linkage identifies an ester, also called an alkanoate.",
+  "chemistry-2015-q14": "The configuration identifies magnesium, a metal. The printed options do not clearly state that property and need review.",
+  "chemistry-2015-q15": "Crystallization can recover a dissolved salt while avoiding prolonged heating to dryness.",
+  "chemistry-2015-q16": "Successive members differ by CH₂, whose relative mass is 12 + 2 = 14.",
+  "chemistry-2015-q17": "Pure water is a compound of hydrogen and oxygen; milk, blood and air are mixtures.",
+  "chemistry-2015-q18": "The forward side has fewer gas molecules, so increasing pressure favours SO₃ formation.",
+  "chemistry-2015-q19": "Joining monosaccharides to form a polysaccharide is condensation polymerization; the reverse is hydrolysis. A and B are both valid.",
+  "chemistry-2015-q20": "Iron changes from Fe³⁺ to Fe²⁺ and gains electrons; it is reduced."
+});

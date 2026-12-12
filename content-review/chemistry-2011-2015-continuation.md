@@ -35,3 +35,7 @@ Q1 is omitted under project convention. Q2–50 are staged with draft marking, T
 ## 2014 incremental checkpoint
 
 Q1 is omitted under project convention. Q2–50 are staged with draft marking, Teach Me and lesson links. Q6 accepts A and D under the singular wording of orbital; Q5, Q15, Q17, Q20 and Q21 remain pending due to wording, conditions or unclear symbols. Q5 was edited to say final volume 350 cm³ and must be checked against the source's ambiguous “increases 350 cm³”. Q20 requires close inspection of the printed logarithm signs. Q26 has an energy-profile redraw; Q32–33 reuse the same chlorine apparatus as 2012 Q30. Q24, Q25, Q35, Q37, Q39, Q48 and Q50 are also pending. Continue with independent review and prepare 2015. Full independent source review and repeat checking remain.
+
+## 2015 incremental checkpoint
+
+Unlike 2012–2014, printed Q1 is a substantive bonding question and is included. Q1–20 are staged with draft answers, Teach Me and lesson links. Q9 has a recreated titration curve and remains pending; Q3, Q6, Q12 and Q14 also need source/chemistry review. Q11 and Q19 accept two answers. Continue at Q21. Full independent source review, repeat detection and browser/offline checks remain outstanding.

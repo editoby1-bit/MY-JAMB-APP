@@ -903,3 +903,27 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2014-q49": "chemistry-petroleum",
   "chemistry-2014-q50": "chemistry-petroleum"
 });
+
+// 2015 candidate Q1–20.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2015-q1": "chemistry-bonding",
+  "chemistry-2015-q2": "chemistry-environmental-pollution",
+  "chemistry-2015-q3": "chemistry-energetics",
+  "chemistry-2015-q4": "chemistry-iron",
+  "chemistry-2015-q5": "chemistry-metals-sodium",
+  "chemistry-2015-q6": "chemistry-alkanols",
+  "chemistry-2015-q7": "chemistry-atomic",
+  "chemistry-2015-q8": "chemistry-alkanols",
+  "chemistry-2015-q9": "chemistry-titration",
+  "chemistry-2015-q10": "chemistry-energetics",
+  "chemistry-2015-q11": "chemistry-alkanals-alkanones",
+  "chemistry-2015-q12": "chemistry-tin",
+  "chemistry-2015-q13": "chemistry-alkanoates-soaps",
+  "chemistry-2015-q14": "chemistry-atomic",
+  "chemistry-2015-q15": "chemistry-separation-extension",
+  "chemistry-2015-q16": "chemistry-organic-foundations",
+  "chemistry-2015-q17": "chemistry-matter",
+  "chemistry-2015-q18": "chemistry-equilibrium",
+  "chemistry-2015-q19": "chemistry-carbohydrates",
+  "chemistry-2015-q20": "chemistry-redox"
+});
