@@ -1,4 +1,4 @@
-// Partial candidate: Q2–29 only; Q1 omitted under project convention. Do not publish.
+// Candidate paper: Q1 omitted under project convention; independent review required before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2012-q2",
@@ -608,5 +608,458 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 2,
     "explanation": "The most concentrated acid and powdered calcium carbonate give higher collision frequency and greater surface area.",
     "topic": "reaction-rates"
+  },
+  {
+    "id": "chemistry-2012-q30",
+    "teachKey": "chemistry-2012-q30",
+    "year": 2012,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "In the diagram, the function of the concentrated H₂SO₄ is to",
+    "options": [
+      "purify the gas",
+      "dry the gas",
+      "liquefy the gas",
+      "remove odour"
+    ],
+    "answer": 1,
+    "explanation": "Concentrated sulfuric acid absorbs water vapour and dries the chlorine gas.",
+    "topic": "halogens",
+    "diagram": "<img src=\"past-questions/img/chemistry-2012-q30.svg\" alt=\"Chlorine prepared in a flask passes through a water wash bottle then concentrated sulfuric acid before collection.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2012-q31",
+    "teachKey": "chemistry-2012-q31",
+    "year": 2012,
+    "paperQuestion": 31,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "For 2CO(g) + O₂(g) ⇌ 2CO₂(g), high pressure favours the forward reaction because",
+    "options": [
+      "high pressure favours gas formation",
+      "the reaction is in dynamic equilibrium",
+      "the reaction is exothermic",
+      "the process occurs with a decrease in volume"
+    ],
+    "answer": 3,
+    "explanation": "There are three moles of gas on the left and two on the right. Higher pressure favours the side with fewer gas molecules.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2012-q32",
+    "teachKey": "chemistry-2012-q32",
+    "year": 2012,
+    "paperQuestion": 32,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Filter paper moistened with lead(II) ethanoate turns black in an unknown gas. The gas is likely to be",
+    "options": [
+      "sulphur(VI) oxide",
+      "hydrogen chloride",
+      "sulphur(VI) oxide",
+      "hydrogen sulphide"
+    ],
+    "answer": 3,
+    "explanation": "Hydrogen sulphide forms black lead(II) sulphide with lead(II) ions.",
+    "topic": "qualitative-tests"
+  },
+  {
+    "id": "chemistry-2012-q33",
+    "teachKey": "chemistry-2012-q33",
+    "year": 2012,
+    "paperQuestion": 33,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which gas has a pungent smell, turns red litmus paper blue and forms dense white fumes with hydrogen chloride?",
+    "options": [
+      "N₂",
+      "N₂O",
+      "Cl₂",
+      "NH₃"
+    ],
+    "answer": 3,
+    "explanation": "Ammonia is basic and turns damp red litmus blue. It reacts with hydrogen chloride to give white ammonium chloride fumes.",
+    "topic": "nitrogen"
+  },
+  {
+    "id": "chemistry-2012-q34",
+    "teachKey": "chemistry-2012-q34",
+    "year": 2012,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Commercial bleaching can be carried out using",
+    "options": [
+      "sulphur(IV) oxide and ammonia",
+      "hydrogen sulphide and chlorine",
+      "chlorine and sulphur(IV) oxide",
+      "ammonia and chlorine"
+    ],
+    "answer": 2,
+    "explanation": "Chlorine compounds and sulfur dioxide are bleaching agents, though they work by different chemical processes.",
+    "topic": "halogens"
+  },
+  {
+    "id": "chemistry-2012-q35",
+    "teachKey": "chemistry-2012-q35",
+    "year": 2012,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Mineral acids are usually added to commercial hydrogen peroxide to",
+    "options": [
+      "oxidize it",
+      "decompose it",
+      "minimize its decomposition",
+      "reduce it to water and oxygen"
+    ],
+    "answer": 2,
+    "explanation": "Commercial hydrogen peroxide may be stabilised to slow its decomposition.",
+    "topic": "hydrogen-oxygen"
+  },
+  {
+    "id": "chemistry-2012-q36",
+    "teachKey": "chemistry-2012-q36",
+    "year": 2012,
+    "paperQuestion": 36,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which compound gives a brick-red colour in a non-luminous Bunsen flame?",
+    "options": [
+      "LiCl",
+      "NaCl",
+      "CaCl₂",
+      "MgCl₂"
+    ],
+    "answer": 2,
+    "explanation": "Calcium compounds produce a brick-red flame.",
+    "topic": "calcium"
+  },
+  {
+    "id": "chemistry-2012-q37",
+    "teachKey": "chemistry-2012-q37",
+    "year": 2012,
+    "paperQuestion": 37,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The purest form of iron listed, containing only about 0.1% carbon, is",
+    "options": [
+      "pig iron",
+      "wrought iron",
+      "cast iron",
+      "iron pyrite"
+    ],
+    "answer": 1,
+    "explanation": "Wrought iron contains very little carbon compared with pig iron and cast iron.",
+    "topic": "iron"
+  },
+  {
+    "id": "chemistry-2012-q38",
+    "teachKey": "chemistry-2012-q38",
+    "year": 2012,
+    "paperQuestion": 38,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "A common characteristic of zinc and other transition elements is the ability to",
+    "options": [
+      "have variable oxidation states",
+      "form complex ions",
+      "act as a catalyst",
+      "form coloured ions"
+    ],
+    "answer": 1,
+    "explanation": "Zinc forms complexes such as [Zn(NH₃)₄]²⁺, although Zn²⁺ generally has a filled d subshell and is not a transition ion under the strict definition.",
+    "topic": "transition-metals"
+  },
+  {
+    "id": "chemistry-2012-q39",
+    "teachKey": "chemistry-2012-q39",
+    "year": 2012,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which metal is least reactive?",
+    "options": [
+      "Pb",
+      "Sn",
+      "Hg",
+      "Au"
+    ],
+    "answer": 3,
+    "explanation": "Gold is the least reactive of these metals.",
+    "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2012-q40",
+    "teachKey": "chemistry-2012-q40",
+    "year": 2012,
+    "paperQuestion": 40,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Geometric isomerism can exist in",
+    "options": [
+      "hex-3-ene",
+      "hexane",
+      "prop-1-ene",
+      "3-methylbut-1-ene"
+    ],
+    "answer": 0,
+    "explanation": "Each carbon of the double bond in hex-3-ene has two different substituents, allowing geometric isomerism.",
+    "topic": "alkenes"
+  },
+  {
+    "id": "chemistry-2012-q41",
+    "teachKey": "chemistry-2012-q41",
+    "year": 2012,
+    "paperQuestion": 41,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Alkanals can be distinguished from alkanones using",
+    "options": [
+      "Sudan III stain",
+      "starch iodide paper",
+      "lithium tetrahydridoaluminate(III)",
+      "Fehling’s solution"
+    ],
+    "answer": 3,
+    "explanation": "Alkanals generally reduce Fehling’s solution to brick-red copper(I) oxide; ordinary alkanones do not.",
+    "topic": "alkanals-alkanones"
+  },
+  {
+    "id": "chemistry-2012-q42",
+    "teachKey": "chemistry-2012-q42",
+    "year": 2012,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which pair are isomers of C₃H₈O?",
+    "options": [
+      "1-propanol and 2-propanol",
+      "1-propanol and 1-propanol",
+      "2-propanol and 2-propanone",
+      "2-propanol and 1-propanol"
+    ],
+    "answer": 0,
+    "explanation": "Propan-1-ol and propan-2-ol share a molecular formula but differ in the position of –OH. Options A and D give the same pair in reverse order.",
+    "topic": "alkanols",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
+    "keyAnswer": "not established",
+    "answerNote": "A and D name the same pair in reverse order, so both are accepted."
+  },
+  {
+    "id": "chemistry-2012-q43",
+    "teachKey": "chemistry-2012-q43",
+    "year": 2012,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "For carbohydrates written Cₓ(H₂O)ᵧ, in which pair is x not equal to y?",
+    "options": [
+      "glucose and starch",
+      "maltose and fructose",
+      "sucrose and fructose",
+      "maltose and starch"
+    ],
+    "answer": 3,
+    "explanation": "Maltose is C₁₂H₂₂O₁₁, while a starch repeat unit is C₆H₁₀O₅. For each, carbon count differs from the water-unit count.",
+    "topic": "carbohydrates"
+  },
+  {
+    "id": "chemistry-2012-q44",
+    "teachKey": "chemistry-2012-q44",
+    "year": 2012,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "A compound contains 40.0% C, 6.7% H and 53.3% O and has molecular mass 180. What is its molecular formula? [C = 12, H = 1, O = 16]",
+    "options": [
+      "CH₂O",
+      "C₃H₆O₃",
+      "C₆H₆O₃",
+      "C₆H₁₂O₆"
+    ],
+    "answer": 3,
+    "explanation": "The empirical formula is CH₂O, mass 30. Since 180/30 = 6, multiply its subscripts by 6 to obtain C₆H₁₂O₆.",
+    "topic": "mole"
+  },
+  {
+    "id": "chemistry-2012-q45",
+    "teachKey": "chemistry-2012-q45",
+    "year": 2012,
+    "paperQuestion": 45,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Which alkyne gives a white precipitate with silver trioxonitrate(V)?",
+    "options": [
+      "CH₃CH₂C≡CCH₂CH₃",
+      "CH₃C≡CCH₂CH₂CH₃",
+      "CH₃CH₂CH₂CH₂C≡CH",
+      "CH₃CH₂CH₂C≡CCH₂CH₃"
+    ],
+    "answer": 2,
+    "explanation": "A terminal alkyne has a hydrogen on the triple-bonded end carbon and can form a silver acetylide precipitate with ammoniacal silver nitrate.",
+    "topic": "alkynes"
+  },
+  {
+    "id": "chemistry-2012-q46",
+    "teachKey": "chemistry-2012-q46",
+    "year": 2012,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Saponification of an alkanoate to produce soap and an alkanol involves",
+    "options": [
+      "dehydration",
+      "esterification",
+      "hydrolysis",
+      "oxidation"
+    ],
+    "answer": 2,
+    "explanation": "Saponification is alkaline hydrolysis of an ester, producing an alcohol and a carboxylate salt.",
+    "topic": "alkanoates-soaps"
+  },
+  {
+    "id": "chemistry-2012-q47",
+    "teachKey": "chemistry-2012-q47",
+    "year": 2012,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "2-methylpropan-2-ol is an example of a",
+    "options": [
+      "primary alkanol",
+      "secondary alkanol",
+      "tertiary alkanol",
+      "quaternary alkanol"
+    ],
+    "answer": 2,
+    "explanation": "The carbon bearing –OH is bonded to three other carbons, so it is a tertiary alkanol.",
+    "topic": "alkanols"
+  },
+  {
+    "id": "chemistry-2012-q48",
+    "teachKey": "chemistry-2012-q48",
+    "year": 2012,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "The final oxidation product of alkanol, alkanal and alkanones is",
+    "options": [
+      "alkanoic acid",
+      "alkanoyl halide",
+      "alkanoate",
+      "alkanamide"
+    ],
+    "answer": 0,
+    "explanation": "Primary alcohols and aldehydes can oxidise to carboxylic acids, but ketones and other classes of alcohol do not all share one universal oxidation product.",
+    "topic": "alkanals-alkanones",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The wording does not support a universal single answer; further review is required."
+  },
+  {
+    "id": "chemistry-2012-q49",
+    "teachKey": "chemistry-2012-q49",
+    "year": 2012,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "Ethanol reacts with concentrated tetraoxosulphate(VI) acid at a temperature above 170 °C to form",
+    "options": [
+      "ethanone",
+      "ethene",
+      "ethyne",
+      "ethanal"
+    ],
+    "answer": 1,
+    "explanation": "Concentrated sulfuric acid dehydrates ethanol at about 170 °C, producing ethene and water.",
+    "topic": "alkanols",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2012-q50",
+    "teachKey": "chemistry-2012-q50",
+    "year": 2012,
+    "paperQuestion": 50,
+    "source": "UTME Chemistry 2012",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      3
+    ],
+    "question": "An example of an oxidation–reduction enzyme is",
+    "options": [
+      "amylase",
+      "protease",
+      "lipase",
+      "dehydrogenase"
+    ],
+    "answer": 3,
+    "explanation": "Dehydrogenases catalyse oxidation–reduction reactions involving transfer of hydrogen or electrons.",
+    "topic": "proteins-enzymes"
   }
 ]);

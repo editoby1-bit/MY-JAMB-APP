@@ -740,3 +740,28 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2012-q28": "Mixing gases increases the number of possible particle arrangements. Freezing and condensation usually decrease entropy.",
   "chemistry-2012-q29": "The most concentrated acid and powdered calcium carbonate give higher collision frequency and greater surface area."
 });
+
+// 2012 candidate Q30–50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2012-q30": "Concentrated sulfuric acid absorbs water vapour and dries the chlorine gas.",
+  "chemistry-2012-q31": "There are three moles of gas on the left and two on the right. Higher pressure favours the side with fewer gas molecules.",
+  "chemistry-2012-q32": "Hydrogen sulphide forms black lead(II) sulphide with lead(II) ions.",
+  "chemistry-2012-q33": "Ammonia is basic and turns damp red litmus blue. It reacts with hydrogen chloride to give white ammonium chloride fumes.",
+  "chemistry-2012-q34": "Chlorine compounds and sulfur dioxide are bleaching agents, though they work by different chemical processes.",
+  "chemistry-2012-q35": "Commercial hydrogen peroxide may be stabilised to slow its decomposition.",
+  "chemistry-2012-q36": "Calcium compounds produce a brick-red flame.",
+  "chemistry-2012-q37": "Wrought iron contains very little carbon compared with pig iron and cast iron.",
+  "chemistry-2012-q38": "Zinc forms complexes such as [Zn(NH₃)₄]²⁺, although Zn²⁺ generally has a filled d subshell and is not a transition ion under the strict definition.",
+  "chemistry-2012-q39": "Gold is the least reactive of these metals.",
+  "chemistry-2012-q40": "Each carbon of the double bond in hex-3-ene has two different substituents, allowing geometric isomerism.",
+  "chemistry-2012-q41": "Alkanals generally reduce Fehling’s solution to brick-red copper(I) oxide; ordinary alkanones do not.",
+  "chemistry-2012-q42": "Propan-1-ol and propan-2-ol share a molecular formula but differ in the position of –OH. Options A and D give the same pair in reverse order.",
+  "chemistry-2012-q43": "Maltose is C₁₂H₂₂O₁₁, while a starch repeat unit is C₆H₁₀O₅. For each, carbon count differs from the water-unit count.",
+  "chemistry-2012-q44": "The empirical formula is CH₂O, mass 30. Since 180/30 = 6, multiply its subscripts by 6 to obtain C₆H₁₂O₆.",
+  "chemistry-2012-q45": "A terminal alkyne has a hydrogen on the triple-bonded end carbon and can form a silver acetylide precipitate with ammoniacal silver nitrate.",
+  "chemistry-2012-q46": "Saponification is alkaline hydrolysis of an ester, producing an alcohol and a carboxylate salt.",
+  "chemistry-2012-q47": "The carbon bearing –OH is bonded to three other carbons, so it is a tertiary alkanol.",
+  "chemistry-2012-q48": "Primary alcohols and aldehydes can oxidise to carboxylic acids, but ketones and other classes of alcohol do not all share one universal oxidation product.",
+  "chemistry-2012-q49": "Concentrated sulfuric acid dehydrates ethanol at about 170 °C, producing ethene and water.",
+  "chemistry-2012-q50": "Dehydrogenases catalyse oxidation–reduction reactions involving transfer of hydrogen or electrons."
+});

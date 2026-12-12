@@ -764,3 +764,27 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2012-q28": "chemistry-energetics",
   "chemistry-2012-q29": "chemistry-reaction-rates"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2012-q30": "chemistry-halogens",
+  "chemistry-2012-q31": "chemistry-equilibrium",
+  "chemistry-2012-q32": "chemistry-qualitative-tests",
+  "chemistry-2012-q33": "chemistry-nitrogen",
+  "chemistry-2012-q34": "chemistry-halogens",
+  "chemistry-2012-q35": "chemistry-hydrogen-oxygen",
+  "chemistry-2012-q36": "chemistry-calcium",
+  "chemistry-2012-q37": "chemistry-iron",
+  "chemistry-2012-q38": "chemistry-transition-metals",
+  "chemistry-2012-q39": "chemistry-metals-sodium",
+  "chemistry-2012-q40": "chemistry-alkenes",
+  "chemistry-2012-q41": "chemistry-alkanals-alkanones",
+  "chemistry-2012-q42": "chemistry-alkanols",
+  "chemistry-2012-q43": "chemistry-carbohydrates",
+  "chemistry-2012-q44": "chemistry-mole",
+  "chemistry-2012-q45": "chemistry-alkynes",
+  "chemistry-2012-q46": "chemistry-alkanoates-soaps",
+  "chemistry-2012-q47": "chemistry-alkanols",
+  "chemistry-2012-q48": "chemistry-alkanals-alkanones",
+  "chemistry-2012-q49": "chemistry-alkanols",
+  "chemistry-2012-q50": "chemistry-proteins-enzymes"
+});
