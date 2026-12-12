@@ -829,3 +829,20 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2013-q36": "Copper is less reactive than many metals, which can displace Cu²⁺ from solution.",
   "chemistry-2013-q37": "Partially filled d orbitals allow electronic transitions that can absorb visible light."
 });
+
+// 2013 candidate Q38–50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2013-q38": "Concentrated nitric acid can passivate aluminium by forming a protective oxide layer. The source does not state acid concentration and the two corrosion choices need review.",
+  "chemistry-2013-q39": "The carbon bearing –OH is attached to three other carbon atoms, making this a tertiary alkanol.",
+  "chemistry-2013-q40": "Ammonolysis of ethyl ethanoate gives ethanamide and ethanol.",
+  "chemistry-2013-q41": "In the standard soda-lime decarboxylation of sodium ethanoate, methane is produced. The precise products depend on the reaction conditions.",
+  "chemistry-2013-q42": "The carbonyl group lies between two carbon atoms, so propanone is an alkanone.",
+  "chemistry-2013-q43": "Propanoic acid neutralizes sodium hydroxide to form sodium propanoate and water.",
+  "chemistry-2013-q44": "Amines are bases and can produce hydroxide ions in water, turning red litmus blue.",
+  "chemistry-2013-q45": "An ammonium carboxylate can lose water on heating to form a primary amide, RCONH₂.",
+  "chemistry-2013-q46": "Heavier petroleum fractions such as gas oils can be cracked into smaller hydrocarbons. Feedstocks and the meaning of the listed fraction names require review.",
+  "chemistry-2013-q47": "Many esters have pleasant fruity smells; option C contains the ester group –COO–.",
+  "chemistry-2013-q48": "A primary amide contains the –CONH₂ group.",
+  "chemistry-2013-q49": "Number the five-carbon chain from the double-bond end. The double bond starts at carbon 1 and the methyl group is on carbon 4.",
+  "chemistry-2013-q50": "For 100 g, mole amounts are 5.0 C, 13.3 H and 1.67 O. Dividing by 1.67 gives approximately 3:8:1, so the empirical formula is C₃H₈O."
+});

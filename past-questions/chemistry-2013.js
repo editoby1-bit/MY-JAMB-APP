@@ -1,4 +1,4 @@
-// Partial candidate Q2–37; Q1 omitted under project convention. Do not publish.
+// Candidate paper: Q1 omitted under project convention; independent review required before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2013-q2",
@@ -787,5 +787,293 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Partially filled d orbitals allow electronic transitions that can absorb visible light.",
     "topic": "transition-metals"
+  },
+  {
+    "id": "chemistry-2013-q38",
+    "teachKey": "chemistry-2013-q38",
+    "year": 2013,
+    "paperQuestion": 38,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "question": "Aluminium containers are frequently used to transport trioxonitrate(V) acid because aluminium",
+    "options": [
+      "has a silvery-white appearance",
+      "has a low density",
+      "does not react with the acid",
+      "does not corrode"
+    ],
+    "answer": 3,
+    "explanation": "Concentrated nitric acid can passivate aluminium by forming a protective oxide layer. The source does not state acid concentration and the two corrosion choices need review.",
+    "topic": "aluminium",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+  },
+  {
+    "id": "chemistry-2013-q39",
+    "teachKey": "chemistry-2013-q39",
+    "year": 2013,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "2-methylbutan-2-ol is an example of a",
+    "options": [
+      "dihydric alkanol",
+      "tertiary alkanol",
+      "secondary alkanol",
+      "primary alkanol"
+    ],
+    "answer": 1,
+    "explanation": "The carbon bearing –OH is attached to three other carbon atoms, making this a tertiary alkanol.",
+    "topic": "alkanols"
+  },
+  {
+    "id": "chemistry-2013-q40",
+    "teachKey": "chemistry-2013-q40",
+    "year": 2013,
+    "paperQuestion": 40,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "The reaction between ammonia and ethyl ethanoate produces",
+    "options": [
+      "propanol and ethanamide",
+      "propanol and propanamide",
+      "ethanol and propanamide",
+      "ethanol and ethanamide"
+    ],
+    "answer": 3,
+    "explanation": "Ammonolysis of ethyl ethanoate gives ethanamide and ethanol.",
+    "topic": "alkanoates-soaps"
+  },
+  {
+    "id": "chemistry-2013-q41",
+    "teachKey": "chemistry-2013-q41",
+    "year": 2013,
+    "paperQuestion": 41,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "Decarboxylation of ethanoic acid produces carbon(IV) oxide and",
+    "options": [
+      "methane",
+      "ethane",
+      "propane",
+      "butane"
+    ],
+    "answer": 0,
+    "explanation": "In the standard soda-lime decarboxylation of sodium ethanoate, methane is produced. The precise products depend on the reaction conditions.",
+    "topic": "alkanoic-acids",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+  },
+  {
+    "id": "chemistry-2013-q42",
+    "teachKey": "chemistry-2013-q42",
+    "year": 2013,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "The compound CH₃–C(=O)–CH₃ is an",
+    "options": [
+      "alkanone",
+      "alkanoate",
+      "alkanal",
+      "alkanol"
+    ],
+    "answer": 0,
+    "explanation": "The carbonyl group lies between two carbon atoms, so propanone is an alkanone.",
+    "topic": "alkanals-alkanones",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2013-q43",
+    "teachKey": "chemistry-2013-q43",
+    "year": 2013,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "Which compound reacts with sodium hydroxide to form only salt and water?",
+    "options": [
+      "C₆H₁₂O₆",
+      "(CH₃)₃COH",
+      "CH₃CH=CH₂",
+      "CH₃CH₂COOH"
+    ],
+    "answer": 3,
+    "explanation": "Propanoic acid neutralizes sodium hydroxide to form sodium propanoate and water.",
+    "topic": "alkanoic-acids"
+  },
+  {
+    "id": "chemistry-2013-q44",
+    "teachKey": "chemistry-2013-q44",
+    "year": 2013,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "Which compound in solution turns red litmus paper blue?",
+    "options": [
+      "R′OR″",
+      "RNH₂",
+      "R–C(=O)–N(R)–R",
+      "R–C(=O)–R"
+    ],
+    "answer": 1,
+    "explanation": "Amines are bases and can produce hydroxide ions in water, turning red litmus blue.",
+    "topic": "alkanamines"
+  },
+  {
+    "id": "chemistry-2013-q45",
+    "teachKey": "chemistry-2013-q45",
+    "year": 2013,
+    "paperQuestion": 45,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "Dehydration of an ammonium salt of an alkanoic acid produces a compound with general formula",
+    "options": [
+      "R–C(=O)–OR",
+      "R–C(=O)–NH₂",
+      "R–NH₂",
+      "R–C(=O)–R"
+    ],
+    "answer": 1,
+    "explanation": "An ammonium carboxylate can lose water on heating to form a primary amide, RCONH₂.",
+    "topic": "alkanamines"
+  },
+  {
+    "id": "chemistry-2013-q46",
+    "teachKey": "chemistry-2013-q46",
+    "year": 2013,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "Which petroleum fraction is used as a raw material for cracking?",
+    "options": [
+      "kerosene",
+      "lubricating oil",
+      "bitumen",
+      "diesel oils"
+    ],
+    "answer": 3,
+    "explanation": "Heavier petroleum fractions such as gas oils can be cracked into smaller hydrocarbons. Feedstocks and the meaning of the listed fraction names require review.",
+    "topic": "petroleum",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+  },
+  {
+    "id": "chemistry-2013-q47",
+    "teachKey": "chemistry-2013-q47",
+    "year": 2013,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "A pleasant-smelling organic compound is likely to have the general formula",
+    "options": [
+      "CₙH₂ₙ₊₁CHO",
+      "CₙH₂ₙ₊₁COOH",
+      "CₙH₂ₙ₊₁COOCₙH₂ₙ₊₁",
+      "CₙH₂ₙ₊₁COCₙH₂ₙ₊₁"
+    ],
+    "answer": 2,
+    "explanation": "Many esters have pleasant fruity smells; option C contains the ester group –COO–.",
+    "topic": "alkanoates-soaps"
+  },
+  {
+    "id": "chemistry-2013-q48",
+    "teachKey": "chemistry-2013-q48",
+    "year": 2013,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "A primary amide is generally represented by",
+    "options": [
+      "RCOOR",
+      "RCONH₂",
+      "RCONHR",
+      "RCONR₂"
+    ],
+    "answer": 1,
+    "explanation": "A primary amide contains the –CONH₂ group.",
+    "topic": "alkanamines"
+  },
+  {
+    "id": "chemistry-2013-q49",
+    "teachKey": "chemistry-2013-q49",
+    "year": 2013,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "What is the IUPAC name of CH₃–CH(CH₃)–CH₂–CH=CH₂?",
+    "options": [
+      "4-methylpent-1-ene",
+      "3-methylpent-2-ene",
+      "2-methylpent-1-ene",
+      "2-methylpent-4-ene"
+    ],
+    "answer": 0,
+    "explanation": "Number the five-carbon chain from the double-bond end. The double bond starts at carbon 1 and the methyl group is on carbon 4.",
+    "topic": "alkenes",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2013-q50",
+    "teachKey": "chemistry-2013-q50",
+    "year": 2013,
+    "paperQuestion": 50,
+    "source": "UTME Chemistry 2013",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      5
+    ],
+    "question": "An organic compound contains 60% carbon, 13.3% hydrogen and 26.7% oxygen. What is its empirical formula? [C = 12, H = 1, O = 16]",
+    "options": [
+      "C₅H₁₂O",
+      "C₃H₈O",
+      "C₆H₁₃O₂",
+      "C₄H₉O"
+    ],
+    "answer": 1,
+    "explanation": "For 100 g, mole amounts are 5.0 C, 13.3 H and 1.67 O. Dividing by 1.67 gives approximately 3:8:1, so the empirical formula is C₃H₈O.",
+    "topic": "mole"
   }
 ]);

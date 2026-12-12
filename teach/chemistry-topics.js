@@ -831,3 +831,19 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2013-q36": "chemistry-metals-sodium",
   "chemistry-2013-q37": "chemistry-transition-metals"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2013-q38": "chemistry-aluminium",
+  "chemistry-2013-q39": "chemistry-alkanols",
+  "chemistry-2013-q40": "chemistry-alkanoates-soaps",
+  "chemistry-2013-q41": "chemistry-alkanoic-acids",
+  "chemistry-2013-q42": "chemistry-alkanals-alkanones",
+  "chemistry-2013-q43": "chemistry-alkanoic-acids",
+  "chemistry-2013-q44": "chemistry-alkanamines",
+  "chemistry-2013-q45": "chemistry-alkanamines",
+  "chemistry-2013-q46": "chemistry-petroleum",
+  "chemistry-2013-q47": "chemistry-alkanoates-soaps",
+  "chemistry-2013-q48": "chemistry-alkanamines",
+  "chemistry-2013-q49": "chemistry-alkenes",
+  "chemistry-2013-q50": "chemistry-mole"
+});
