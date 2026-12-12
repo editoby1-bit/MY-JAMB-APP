@@ -173,3 +173,142 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q46": "chemistr
 Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q49": "chemistry-alkanols"});
 
 Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q50": "chemistry-water-solubility"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2002-q18": "chemistry-alkanes",
+  "chemistry-2002-q21": "chemistry-industry",
+  "chemistry-2002-q23": "chemistry-atomic",
+  "chemistry-2002-q24": "chemistry-nuclear-basics",
+  "chemistry-2002-q35": "chemistry-equilibrium",
+  "chemistry-2002-q43": "chemistry-water-solubility",
+  "chemistry-2002-q47": "chemistry-sulfur",
+  "chemistry-2002-q48": "chemistry-environmental-pollution"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2003-q1": "chemistry-mole",
+  "chemistry-2003-q2": "chemistry-matter",
+  "chemistry-2003-q5": "chemistry-equations",
+  "chemistry-2003-q7": "chemistry-periodic",
+  "chemistry-2003-q8": "chemistry-gases",
+  "chemistry-2003-q10": "chemistry-gases",
+  "chemistry-2003-q11": "chemistry-atomic-models-quantum",
+  "chemistry-2003-q12": "chemistry-bonding",
+  "chemistry-2003-q14": "chemistry-acids-bases",
+  "chemistry-2003-q16": "chemistry-alkanoates-soaps",
+  "chemistry-2003-q17": "chemistry-mole",
+  "chemistry-2003-q18": "chemistry-environmental-pollution",
+  "chemistry-2003-q19": "chemistry-mole",
+  "chemistry-2003-q20": "chemistry-water-solubility",
+  "chemistry-2003-q21": "chemistry-equilibrium",
+  "chemistry-2003-q27": "chemistry-electrolysis",
+  "chemistry-2003-q28": "chemistry-energetics",
+  "chemistry-2003-q30": "chemistry-electrolysis",
+  "chemistry-2003-q32": "chemistry-transition-metals",
+  "chemistry-2003-q34": "chemistry-sulfur",
+  "chemistry-2003-q35": "chemistry-qualitative-tests",
+  "chemistry-2003-q36": "chemistry-calcium",
+  "chemistry-2003-q37": "chemistry-halogens",
+  "chemistry-2003-q38": "chemistry-iron",
+  "chemistry-2003-q40": "chemistry-alkenes",
+  "chemistry-2003-q41": "chemistry-carbohydrates",
+  "chemistry-2003-q42": "chemistry-alkanes"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2004-q2": "chemistry-equilibrium",
+  "chemistry-2004-q3": "chemistry-redox",
+  "chemistry-2004-q5": "chemistry-electrolysis",
+  "chemistry-2004-q6": "chemistry-redox",
+  "chemistry-2004-q7": "chemistry-equilibrium",
+  "chemistry-2004-q9": "chemistry-redox",
+  "chemistry-2004-q10": "chemistry-mole",
+  "chemistry-2004-q11": "chemistry-matter",
+  "chemistry-2004-q12": "chemistry-matter",
+  "chemistry-2004-q13": "chemistry-mole",
+  "chemistry-2004-q15": "chemistry-organic-foundations",
+  "chemistry-2004-q16": "chemistry-alkanols",
+  "chemistry-2004-q17": "chemistry-alkanoates-soaps",
+  "chemistry-2004-q18": "chemistry-alkynes",
+  "chemistry-2004-q20": "chemistry-alkanes",
+  "chemistry-2004-q21": "chemistry-alkanes",
+  "chemistry-2004-q22": "chemistry-alkanoates-soaps",
+  "chemistry-2004-q23": "chemistry-alkanoic-acids",
+  "chemistry-2004-q24": "chemistry-alkanes",
+  "chemistry-2004-q27": "chemistry-salts",
+  "chemistry-2004-q28": "chemistry-environmental-pollution",
+  "chemistry-2004-q29": "chemistry-titration",
+  "chemistry-2004-q31": "chemistry-water-solubility",
+  "chemistry-2004-q32": "chemistry-matter",
+  "chemistry-2004-q33": "chemistry-atomic-models-quantum"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2005-q13": "chemistry-qualitative-tests",
+  "chemistry-2005-q23": "chemistry-separation",
+  "chemistry-2005-q34": "chemistry-nuclear-basics"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2003-q3": "chemistry-mole",
+  "chemistry-2003-q45": "chemistry-benzene",
+  "chemistry-2003-q46": "chemistry-alkanols",
+  "chemistry-2003-q47": "chemistry-mole",
+  "chemistry-2003-q48": "chemistry-petroleum",
+  "chemistry-2003-q49": "chemistry-carbohydrates",
+  "chemistry-2003-q50": "chemistry-petroleum"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2004-q35": "chemistry-bonding",
+  "chemistry-2004-q38": "chemistry-atomic",
+  "chemistry-2004-q39": "chemistry-periodic",
+  "chemistry-2004-q40": "chemistry-nuclear-basics",
+  "chemistry-2004-q41": "chemistry-gases",
+  "chemistry-2004-q42": "chemistry-carbon",
+  "chemistry-2004-q43": "chemistry-aluminium",
+  "chemistry-2004-q44": "chemistry-transition-metals",
+  "chemistry-2004-q45": "chemistry-carbon",
+  "chemistry-2004-q46": "chemistry-bonding",
+  "chemistry-2004-q47": "chemistry-metals-sodium",
+  "chemistry-2004-q48": "chemistry-metals-sodium",
+  "chemistry-2004-q49": "chemistry-sulfur",
+  "chemistry-2004-q50": "chemistry-halogens"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2003-q6":"chemistry-atomic"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2004-q4":"chemistry-energetics"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2004-q34":"chemistry-hydrogen-oxygen"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2003-q23": "chemistry-electrolysis",
+  "chemistry-2003-q24": "chemistry-reaction-rates",
+  "chemistry-2003-q25": "chemistry-redox",
+  "chemistry-2003-q26": "chemistry-equilibrium"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2004-q8": "chemistry-energetics",
+  "chemistry-2004-q14": "chemistry-polymer-materials",
+  "chemistry-2004-q19": "chemistry-alkynes",
+  "chemistry-2004-q25": "chemistry-environmental-pollution",
+  "chemistry-2004-q26": "chemistry-water-solubility"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2002-q34":"chemistry-reaction-rates"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2003-q4": "chemistry-separation",
+  "chemistry-2003-q29": "chemistry-energetics",
+  "chemistry-2003-q31": "chemistry-halogens",
+  "chemistry-2003-q33": "chemistry-metals-sodium"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2004-q1": "chemistry-electrolysis",
+  "chemistry-2004-q37": "chemistry-gas-measurements"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2004-q36":"chemistry-hydrogen-oxygen"});

@@ -1,4 +1,4 @@
-// Reviewed source items; remaining questions are held for review.
+// Candidate source items; remaining questions are held for review.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2005-q1",
@@ -243,6 +243,36 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "carbohydrates"
   },
   {
+    "id": "chemistry-2005-q13",
+    "teachKey": "chemistry-2005-q13",
+    "year": 2005,
+    "paperQuestion": 13,
+    "source": "UTME Chemistry 2005",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "A",
+    "question": "The decolourization of the purple colour of tetraoxomanganate(VII) ion is a test for",
+    "options": [
+      "alkenes",
+      "alkanols",
+      "alkanals",
+      "alkanes"
+    ],
+    "answer": 0,
+    "explanation": "Permanganate can oxidise alkenes, aldehydes and some alcohols, depending on the test conditions. The unqualified question does not identify a unique class.",
+    "topic": "qualitative-tests",
+    "keyVerdict": "multiple",
+    "keyAnswer": "A",
+    "alsoAccept": [
+      1,
+      2
+    ],
+    "reference": "https://chem.libretexts.org/Courses/SUNY_Oneonta/Chem_221%3A_Organic_Chemistry_I_%28Bennett%29/2%3ALab_Textbook_%28Nichols%29/06%3A_Miscellaneous_Techniques/6.04%3A_Chemical_Tests/6.4D%3A_Individual_Tests",
+    "answerNote": "Permanganate can oxidise alkenes, aldehydes and some alcohols, depending on the test conditions. The unqualified question does not identify a unique class."
+  },
+  {
     "id": "chemistry-2005-q14",
     "teachKey": "chemistry-2005-q14",
     "year": 2005,
@@ -446,6 +476,31 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "environmental-pollution"
   },
   {
+    "id": "chemistry-2005-q23",
+    "teachKey": "chemistry-2005-q23",
+    "year": 2005,
+    "paperQuestion": 23,
+    "source": "UTME Chemistry 2005",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "C",
+    "question": "Kerosene is commonly used to remove the red colour stain of palm oil from clothes because it",
+    "options": [
+      "helps to spread the oil over a larger surface area",
+      "reacts with oil to form an odourless compound",
+      "makes the oil evaporate easily by dissolving it",
+      "helps to dilute the oil and reduce its colour"
+    ],
+    "answer": 3,
+    "explanation": "Kerosene can dissolve and dilute oil, helping it be removed. Dissolving palm oil does not make the oil itself readily evaporate.",
+    "topic": "separation",
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "Kerosene can dissolve and dilute oil, helping it be removed. Dissolving palm oil does not make the oil itself readily evaporate."
+  },
+  {
     "id": "chemistry-2005-q25",
     "teachKey": "chemistry-2005-q25",
     "year": 2005,
@@ -645,6 +700,31 @@ QUESTION_BANK.chemistry.push(...[
     "keyVerdict": "noanswer",
     "keyAnswer": "D",
     "answerNote": "The printed options do not contain the calculated value, approximately 115.4 cm³. Any submitted choice earns neutral credit; a blank earns zero."
+  },
+  {
+    "id": "chemistry-2005-q34",
+    "teachKey": "chemistry-2005-q34",
+    "year": 2005,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2005",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "C",
+    "question": "I. Treatment of cancer. II. Detection of leakages in water mains. III. Detection of the ages of ancient tools. IV. Preparation of drugs. Which combination refers to uses of radioactive isotopes?",
+    "options": [
+      "II and III",
+      "I and II",
+      "I, II and III",
+      "I, II, III and IV"
+    ],
+    "answer": 3,
+    "explanation": "Radioisotopes are used in cancer treatment, leak tracing, dating suitable organic materials and radiopharmaceuticals. D is the most complete list.\n\nThe trap: C lists three valid uses, but leaves out radiopharmaceuticals.",
+    "topic": "nuclear-basics",
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "The printed key gives C, but D is the more complete list: radioactive isotopes also occur in radiopharmaceuticals."
   },
   {
     "id": "chemistry-2005-q35",

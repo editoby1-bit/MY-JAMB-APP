@@ -1,4 +1,4 @@
-// Reviewed source items; remaining questions are held for review.
+// Candidate source items; remaining questions are held for review.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2002-q1",
@@ -290,6 +290,28 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "industry"
   },
   {
+    "id": "chemistry-2002-q18",
+    "teachKey": "chemistry-2002-q18",
+    "year": 2002,
+    "paperQuestion": 18,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "question": "The number of structural isomers formed by C₆H₁₄ is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Hexane has five constitutional isomers: hexane, two methylpentanes and two dimethylbutanes.",
+    "topic": "alkanes"
+  },
+  {
     "id": "chemistry-2002-q20",
     "teachKey": "chemistry-2002-q20",
     "year": 2002,
@@ -319,6 +341,28 @@ QUESTION_BANK.chemistry.push(...[
     "reference": "https://www.uou.ac.in/sites/default/files/slm/CHE%28N%29-102.pdf"
   },
   {
+    "id": "chemistry-2002-q21",
+    "teachKey": "chemistry-2002-q21",
+    "year": 2002,
+    "paperQuestion": 21,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "question": "Ethanol can easily be produced by",
+    "options": [
+      "distillation of starch solution",
+      "catalytic oxidation of methane",
+      "destructive distillation of wood",
+      "fermentation of starch"
+    ],
+    "answer": 3,
+    "explanation": "Starch is first broken down into fermentable sugars; yeast then converts sugars to ethanol and carbon dioxide.",
+    "topic": "industry"
+  },
+  {
     "id": "chemistry-2002-q22",
     "teachKey": "chemistry-2002-q22",
     "year": 2002,
@@ -339,6 +383,50 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Sodium reacts vigorously with dilute hydrochloric acid, forming sodium chloride and hydrogen. The other listed metals are below hydrogen in the usual reactivity series.",
     "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2002-q23",
+    "teachKey": "chemistry-2002-q23",
+    "year": 2002,
+    "paperQuestion": 23,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "C",
+    "question": "Which of the following statements is true of a proton?",
+    "options": [
+      "The mass of a proton is 1.0008 g",
+      "The mass of a proton is 1740",
+      "The mass of a proton is 1840 times the mass of an electron",
+      "The total mass of the protons in a nucleus is always half the nuclear mass"
+    ],
+    "answer": 2,
+    "explanation": "A proton is approximately 1836 times as massive as an electron, conventionally rounded to about 1840 in the question.",
+    "topic": "atomic"
+  },
+  {
+    "id": "chemistry-2002-q24",
+    "teachKey": "chemistry-2002-q24",
+    "year": 2002,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "A",
+    "question": "¹⁴₆C → X + β⁻. X in the nuclear equation represents",
+    "options": [
+      "¹⁴₇N",
+      "¹³₆C",
+      "¹²₆C",
+      "¹²₅B"
+    ],
+    "answer": 0,
+    "explanation": "In beta-minus decay a neutron becomes a proton. The mass number remains 14 and the atomic number rises from 6 to 7: nitrogen-14.",
+    "topic": "nuclear-basics"
   },
   {
     "id": "chemistry-2002-q25",
@@ -542,6 +630,54 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "redox"
   },
   {
+    "id": "chemistry-2002-q34",
+    "teachKey": "chemistry-2002-q34",
+    "year": 2002,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "A",
+    "question": "Which curve represents the production of oxygen gas from decomposition of KClO₃ in the presence of MnO₂ catalyst?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 1,
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "The source key gives P, but Q rises then levels off when the finite reactant is used up.",
+    "explanation": "Oxygen pressure begins at zero, increases as oxygen forms, then levels off when the reaction stops. The curve Q has that shape; a straight line rising indefinitely is not appropriate for a finite amount of reactant.",
+    "topic": "reaction-rates",
+    "diagram": "<img src=\"past-questions/img/chemistry-2002-q34.svg\" alt=\"Pressure against time: P rises straight, Q rises then levels off, R is constant and S falls then levels off.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2002-q35",
+    "teachKey": "chemistry-2002-q35",
+    "year": 2002,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "A",
+    "question": "In the reaction E + F ⇌ G + H₂, the backward reaction is favoured if the concentration of",
+    "options": [
+      "E is reduced",
+      "G is reduced",
+      "F is increased",
+      "E is increased"
+    ],
+    "answer": 0,
+    "explanation": "Removing E shifts the equilibrium towards the left to replace it, favouring the backward reaction.",
+    "topic": "equilibrium"
+  },
+  {
     "id": "chemistry-2002-q36",
     "teachKey": "chemistry-2002-q36",
     "year": 2002,
@@ -686,6 +822,28 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "qualitative-tests"
   },
   {
+    "id": "chemistry-2002-q43",
+    "teachKey": "chemistry-2002-q43",
+    "year": 2002,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "B",
+    "question": "The solubility of a salt of molar mass 101 g mol⁻¹ at 20 °C is 0.34 mol dm⁻³. If 3.40 g dissolves completely in 250 cm³ of water, the resulting solution is",
+    "options": [
+      "saturated",
+      "unsaturated",
+      "supersaturated",
+      "a suspension"
+    ],
+    "answer": 1,
+    "explanation": "3.40/101 ≈ 0.0337 mol. In approximately 0.250 dm³ this is 0.135 mol dm⁻³, below 0.34 mol dm⁻³, so it is unsaturated.",
+    "topic": "water-solubility"
+  },
+  {
     "id": "chemistry-2002-q44",
     "teachKey": "chemistry-2002-q44",
     "year": 2002,
@@ -750,6 +908,50 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 1,
     "explanation": "Sodium hydroxide supplies hydroxide ions. Adding this strong alkali increases pH above 8.4, assuming the stated solutions are mixed.",
     "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2002-q47",
+    "teachKey": "chemistry-2002-q47",
+    "year": 2002,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "A",
+    "question": "Tetraoxosulphate(VI) acid burns the skin by",
+    "options": [
+      "dehydration",
+      "hydrolysis",
+      "hydration",
+      "heating"
+    ],
+    "answer": 0,
+    "explanation": "Concentrated sulfuric acid is a strong dehydrating and corrosive agent. It removes water from tissue and causes severe burns.",
+    "topic": "sulfur"
+  },
+  {
+    "id": "chemistry-2002-q48",
+    "teachKey": "chemistry-2002-q48",
+    "year": 2002,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "D",
+    "question": "The substance least considered as a source of environmental pollution is",
+    "options": [
+      "uranium",
+      "lead compounds",
+      "organophosphorous compounds",
+      "silicate minerals"
+    ],
+    "answer": 3,
+    "explanation": "Ordinary silicate minerals are widespread natural rock constituents. Uranium, lead compounds and organophosphorus substances can be significant pollutants.",
+    "topic": "environmental-pollution"
   },
   {
     "id": "chemistry-2002-q49",

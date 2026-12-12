@@ -179,3 +179,146 @@ Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q50": "On heating, dis
 Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2002-q39": "0.65 g Zn is 0.01 mol Zn, requiring 0.02 mol electrons. For Hg²⁺, this deposits 0.01 mol Hg = 2.01 g. For mercury(I), Hg₂²⁺, it deposits 0.02 mol Hg atoms = 4.02 g. Both answers depend on the unspecified mercury ion."
 });
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q18": "Hexane has five constitutional isomers: hexane, two methylpentanes and two dimethylbutanes.",
+  "chemistry-2002-q21": "Starch is first broken down into fermentable sugars; yeast then converts sugars to ethanol and carbon dioxide.",
+  "chemistry-2002-q23": "A proton is approximately 1836 times as massive as an electron, conventionally rounded to about 1840 in the question.",
+  "chemistry-2002-q24": "In beta-minus decay a neutron becomes a proton. The mass number remains 14 and the atomic number rises from 6 to 7: nitrogen-14.",
+  "chemistry-2002-q35": "Removing E shifts the equilibrium towards the left to replace it, favouring the backward reaction.",
+  "chemistry-2002-q43": "3.40/101 ≈ 0.0337 mol. In approximately 0.250 dm³ this is 0.135 mol dm⁻³, below 0.34 mol dm⁻³, so it is unsaturated.",
+  "chemistry-2002-q47": "Concentrated sulfuric acid is a strong dehydrating and corrosive agent. It removes water from tissue and causes severe burns.",
+  "chemistry-2002-q48": "Ordinary silicate minerals are widespread natural rock constituents. Uranium, lead compounds and organophosphorus substances can be significant pollutants."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2003-q1": "2KClO₃ → 2KCl + 3O₂. Two moles of chlorate produce three moles of oxygen, occupying 3 × 22.4 = 67.2 dm³ at the stated conditions.",
+  "chemistry-2003-q2": "Freezing changes the physical state without creating a new substance. Burning and reaction of reactive elements involve chemical changes.",
+  "chemistry-2003-q5": "The balanced equation is 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 4H₂O + 2NO, so p = 8 and x = 2.",
+  "chemistry-2003-q7": "Their outer electron shells are filled, making the noble gases relatively unreactive. Helium is stable with a filled duet rather than an octet.",
+  "chemistry-2003-q8": "The average kinetic energy of gas particles increases with absolute temperature.",
+  "chemistry-2003-q10": "Gas particles repeatedly strike the walls and transfer momentum. The resulting force per unit area is pressure.",
+  "chemistry-2003-q11": "Cathode rays are streams of electrons. Electrons carry negative charge, so the receiving electrode becomes negatively charged.",
+  "chemistry-2003-q12": "Van der Waals forces are intermolecular attractions and are generally much weaker than ionic or covalent bonds.",
+  "chemistry-2003-q14": "Hydronium, H₃O⁺, is the characteristic acidic ion in aqueous solution and can donate a proton.",
+  "chemistry-2003-q16": "Fat is largely non-polar and dissolves in a non-polar solvent such as kerosene; it is poorly soluble in water.",
+  "chemistry-2003-q17": "Moles = 0.020 × 0.250 = 0.0050 mol. Mass = 0.0050 × 194.2 = 0.971 g, approximately 0.97 g.",
+  "chemistry-2003-q18": "Some aerobic microorganisms can break down petroleum hydrocarbons. This is bioremediation.",
+  "chemistry-2003-q19": "NaOH has molar mass 40 g mol⁻¹, so 10 g is 0.25 mol. Taking the solution volume as approximately 1 dm³ gives 0.25 mol dm⁻³.",
+  "chemistry-2003-q20": "A saturated solution in contact with excess solid has dynamic equilibrium between dissolving and crystallising solute. Temperature can change the solubility.",
+  "chemistry-2003-q21": "Positive ΔH means the forward reaction absorbs heat. Increasing temperature shifts equilibrium towards the endothermic direction.",
+  "chemistry-2003-q27": "In concentrated aqueous brine, hydrogen is produced at the cathode from water, while chloride is oxidised to chlorine at the anode.",
+  "chemistry-2003-q28": "ΔH° = sum for products minus sum for reactants = (−394 + 0) − (−110 − 242) = −42 kJ mol⁻¹.",
+  "chemistry-2003-q30": "Sodium acetate solution contains mobile ions that carry electric current. Solid KOH contains ions but they are not free to move through the solid.",
+  "chemistry-2003-q32": "Transition elements or their common ions have incomplete d subshells, contributing to properties such as variable oxidation states and coloured compounds.",
+  "chemistry-2003-q34": "SO₂ is an acidic oxide and forms sulfurous acid in water, so it can be described as an acid anhydride. It has a pungent smell.",
+  "chemistry-2003-q35": "Copper(II) ions first form a pale blue precipitate with ammonia solution; it dissolves in excess ammonia to give a deep blue complex.",
+  "chemistry-2003-q36": "Calcium reacts with cold water, producing hydrogen bubbles and calcium hydroxide. Sodium and potassium react much more vigorously.",
+  "chemistry-2003-q37": "Chlorine oxidises iodide ions to iodine, which forms a blue-black complex with starch.",
+  "chemistry-2003-q38": "Oxygen is blown through molten iron to oxidise excess carbon and other impurities in steelmaking.",
+  "chemistry-2003-q40": "HBr adds across ethene’s C=C bond to produce bromoethane, CH₃CH₂Br.",
+  "chemistry-2003-q41": "Many simple carbohydrates follow Cₙ(H₂O)ₙ and therefore have C:H:O = 1:2:1. Not every carbohydrate fits this empirical pattern.",
+  "chemistry-2003-q42": "Pentane has three: pentane, 2-methylbutane and 2,2-dimethylpropane."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2004-q2": "Lowering pressure favours the side with more gaseous moles. Two moles of NO₂ form from one mole of N₂O₄.",
+  "chemistry-2004-q3": "Let chlorine be x. Hydrogen is +1 and four oxygens total −8, so 1 + x − 8 = 0 and x = +7.",
+  "chemistry-2004-q5": "Charge = It = 48,300 C ≈ 0.5 mol electrons. Ag⁺ needs one electron, so 0.5 mol Ag deposits, with mass 54 g.",
+  "chemistry-2004-q6": "Sulfur is at oxidation state +4 in SO₂ and can be oxidised to +6 or reduced to a lower state.",
+  "chemistry-2004-q7": "The hydrogen–iodine reaction has two gas moles on each side, so pressure change does not favour either side on the gas-mole basis.",
+  "chemistry-2004-q9": "Zinc changes from +2 in ZnO to 0 in elemental zinc. A decrease in oxidation number is reduction.",
+  "chemistry-2004-q10": "2 g CaCO₃ is 0.02 mol. It produces 0.02 mol CO₂, occupying 0.02 × 22.4 dm³ = 448 cm³.",
+  "chemistry-2004-q11": "A chemical change produces one or more substances with different chemical identities. A volume change is not required.",
+  "chemistry-2004-q12": "Sublimation is direct change from solid to gas without first becoming liquid.",
+  "chemistry-2004-q13": "H₂SO₄ + CuO → CuSO₄ + H₂O. Acid moles = 4.9/98 = 0.05, requiring 0.05 mol CuO. Mass = 0.05 × 80 = 4.0 g.",
+  "chemistry-2004-q15": "An alkyl group comes from an alkane CₙH₂ₙ₊₂ by removing one hydrogen, leaving CₙH₂ₙ₊₁.",
+  "chemistry-2004-q16": "Concentrated sulfuric acid dehydrates ethanol at high temperature, producing ethene and water.",
+  "chemistry-2004-q17": "Adding brine reduces soap solubility so it separates from the aqueous mixture. This is salting out.",
+  "chemistry-2004-q18": "Ethyne burning in oxygen produces a very hot flame that can melt metal for welding.",
+  "chemistry-2004-q20": "The longest chain has six carbons. Number from the nearer end to give methyl substituents positions 2 and 3.",
+  "chemistry-2004-q21": "2-Methylbutane has five carbons and twelve hydrogens, the same molecular formula as pentane but a different structure.",
+  "chemistry-2004-q22": "Hydrolysis breaks an ester using water, producing the alcohol and carboxylic acid under appropriate conditions.",
+  "chemistry-2004-q23": "Decarboxylation removes a carboxyl group with release of carbon dioxide.",
+  "chemistry-2004-q24": "Alkanes typically undergo substitution reactions such as replacement of hydrogen by chlorine under ultraviolet light.",
+  "chemistry-2004-q27": "Na₂CO₃ is a normal salt of carbonic acid: both acidic hydrogens have been replaced by sodium. The others retain acidic hydrogen.",
+  "chemistry-2004-q28": "Inhaled asbestos fibres are a recognised cause of lung cancer and mesothelioma.",
+  "chemistry-2004-q29": "NaOH = 0.020 × 0.1 = 0.002 mol. H₂SO₄ needs half as many moles, 0.001; volume = 0.001/0.5 = 0.002 dm³ = 2.0 cm³.",
+  "chemistry-2004-q31": "Dissolved calcium and magnesium ions cause water hardness by interfering with lather formation and potentially producing scale.",
+  "chemistry-2004-q32": "Gas particles are widely separated and attractions are generally weak, so they move freely and do not maintain a fixed orderly arrangement.",
+  "chemistry-2004-q33": "An s-orbital is spherically symmetric around the nucleus."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q13": "Permanganate can oxidise alkenes, aldehydes and some alcohols, depending on the test conditions. The unqualified question does not identify a unique class.",
+  "chemistry-2005-q23": "Kerosene can dissolve and dilute oil, helping it be removed. Dissolving palm oil does not make the oil itself readily evaporate.",
+  "chemistry-2005-q34": "Radioisotopes have uses in cancer treatment, leak tracing and dating suitable organic materials; they are also used in radiopharmaceuticals. Both C and D list valid applications, though D is the more complete list."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q6":"SO₂ may be oxidised or reduced. Hydrogen can also be oxidised to H⁺ or reduced to hydride in suitable reactions, so both C and D can act as oxidising and reducing agents."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2003-q3": "The formula contains 14 oxygen atoms: oxygen mass = 224 g per mole. Total molar mass is 378 g mol⁻¹, so percentage = 224/378 × 100 ≈ 59.25%.",
+  "chemistry-2003-q45": "Benzene typically undergoes substitution, preserving its aromatic ring, rather than readily undergoing addition.",
+  "chemistry-2003-q46": "Excess acidified dichromate oxidises the primary alcohol ethanol through ethanal to ethanoic acid.",
+  "chemistry-2003-q47": "The percentage composition gives the empirical ratio CH₂O, of mass 30. The molecular mass is 180, six times that, giving C₆H₁₂O₆.",
+  "chemistry-2003-q48": "Reforming rearranges hydrocarbon structures, often producing branched or cyclic compounds that improve petrol quality.",
+  "chemistry-2003-q49": "Cotton fibre consists mainly of cellulose, a structural carbohydrate made of glucose units.",
+  "chemistry-2003-q50": "Natural gas is mainly methane, with smaller quantities of other gases."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2004-q35": "Chlorine attracts the shared electrons in H–Cl more strongly than hydrogen, making that bond polar; the Cl–Cl bond has no electronegativity difference.",
+  "chemistry-2004-q38": "The heavier isotope is one part out of four: 1/4 × 100 = 25%.",
+  "chemistry-2004-q39": "Halogens have seven outer electrons. Gaining one gives a full outer shell of eight.",
+  "chemistry-2004-q40": "An alpha particle has mass number 4. Conservation of mass number gives X = 226 − 4 = 222.",
+  "chemistry-2004-q41": "Extrapolating the ideal-gas volume–temperature relation gives zero volume at absolute zero, approximately −273 °C. Real gases liquefy before this extrapolation is reached.",
+  "chemistry-2004-q42": "The water-gas reaction is C + H₂O(g) → CO + H₂.",
+  "chemistry-2004-q43": "Aluminium hydroxide acts as a mordant, helping dyes bind to fibres.",
+  "chemistry-2004-q44": "The energies of outer s and d electrons are similar, so differing numbers of electrons can participate in bonding.",
+  "chemistry-2004-q45": "Activated charcoal adsorbs coloured impurities on its large surface.",
+  "chemistry-2004-q46": "Promotion and hybridisation models help explain carbon forming four bonds; hybrid orbitals can provide four bonding directions.",
+  "chemistry-2004-q47": "Oil keeps reactive sodium away from oxygen and moisture in air. Sodium can react vigorously with both.",
+  "chemistry-2004-q48": "A common way to make an alloy is to melt its components together and allow the mixture to solidify.",
+  "chemistry-2004-q49": "Sulfur dioxide acts as a reducing bleaching agent, changing coloured substances into less-coloured forms.",
+  "chemistry-2004-q50": "Chlorine is denser than air, so it can be collected by downward delivery into a suitable gas jar."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2003-q6":"Neon has 10 electrons. O²⁻ has 8 + 2 = 10, and Mg²⁺ has 12 − 2 = 10, so both A and D are isoelectronic with neon."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q4":"For the hydrogen halide gases at the same standard conditions, HI has the highest standard molar entropy among these choices; the printed key B is inconsistent with the standard values."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q34":"Hydrogen is combustible, whereas neon, helium and nitrogen are not normally combustible under these conditions. Hydrogen requires an oxidiser such as oxygen in air to burn."});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2005-q34":"Radioisotopes are used in cancer treatment, leak tracing, dating suitable organic materials and radiopharmaceuticals. D is the most complete list.\n\nThe trap: C lists three valid uses, but leaves out radiopharmaceuticals."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2003-q23": "Oxidation occurs at the anode. It releases electrons; whether the electrode dissolves depends on its material.",
+  "chemistry-2003-q24": "A catalyst provides an alternative reaction pathway with lower activation energy. It does not change the energies of reactants and products or their enthalpy difference.",
+  "chemistry-2003-q25": "An oxidising agent accepts electrons and is itself reduced; its oxidation number falls.",
+  "chemistry-2003-q26": "Increasing pressure favours fewer moles of gas. For C, three gaseous moles on the left become two on the right. Option B is transcribed as printed and is not a balanced chemical equation."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2004-q8": "For the reaction as written, ΔH° = 2(−393.0) − 2(−110.4) = −565.2 kJ. None of the printed options matches; −282.6 kJ is the change for half the reaction.",
+  "chemistry-2004-q14": "In the conventional description, sulfur introduces cross-links between rubber chains at some unsaturated sites. The question refers to changes involving double bonds.",
+  "chemistry-2004-q19": "Ammoniacal copper(I) chloride forms a precipitate with terminal alkynes. Bromine and permanganate also react with alkenes, so they do not distinguish a triple bond alone. This copper test does not detect all internal alkynes.",
+  "chemistry-2004-q25": "Acidic conditions can increase the solubility and mobility of many metal ions, encouraging leaching into groundwater.",
+  "chemistry-2004-q26": "20 g CuSO₄ is 20/160 = 0.125 mol. If 100 g water is approximated as 0.100 dm³ and volume change is neglected, this is about 1.25 mol dm⁻³. The source does not state final solution volume."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2002-q34":"Oxygen pressure begins at zero, increases as oxygen forms, then levels off when the reaction stops. The curve Q has that shape; a straight line rising indefinitely is not appropriate for a finite amount of reactant."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2003-q4": "A filter containing an adsorbent can retain substances on its surface. Adsorption occurs on a surface; absorption involves uptake into the bulk.",
+  "chemistry-2003-q29": "Dissolving disperses sugar molecules through the solution and commonly increases the number of possible arrangements, giving a positive entropy change.",
+  "chemistry-2003-q31": "Concentrated HCl can be oxidised to chlorine by manganese dioxide, permanganate or dichromate under suitable conditions. Concentrated sulfuric acid and sodium chloride mainly generate hydrogen chloride.",
+  "chemistry-2003-q33": "Tin is amphoteric and can react with hot alkali to give a soluble tin compound and hydrogen. Calcium also reacts with the water in an alkaline solution to release hydrogen, so both C and D are accepted."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2004-q1": "Both platinum and carbon can serve as inert anodes for brine electrolysis; chloride is oxidised there to chlorine.",
+  "chemistry-2004-q37": "Graham’s law gives t(SO₃)/t(CH₄) = √(80/16) = √5. The time is about 44.7 s, which is absent from the choices."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q36":"Alkaline pyrogallol absorbs oxygen, and anhydrous calcium chloride removes water vapour. Nitrogen, carbon dioxide and the noble gases remain among the gases leaving at X."});
