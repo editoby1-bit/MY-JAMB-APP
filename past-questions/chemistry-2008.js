@@ -1027,13 +1027,14 @@ QUESTION_BANK.chemistry.push(...[
       "CH₃–CH(CH₃)–CH₂–CH₃"
     ],
     "answer": 2,
-    "explanation": "Dehydration of 2-methylbutan-2-ol generally favours 2-methylbut-2-ene, CH₃–C(CH₃)=CH–CH₃. The printed answer structures have missing bonds or valence errors; the option reconstruction requires source comparison before final scoring.",
+    "explanation": "Dehydration of 2-methylbutan-2-ol favours 2-methylbut-2-ene, CH₃–C(CH₃)=CH–CH₃. A university chemistry text confirms this major product, but the scan’s defective answer structures still need comparison with another copy of this paper.",
     "topic": "alkanols",
     "editedQuestion": true,
     "reviewPending": true,
     "keyVerdict": "pending",
     "keyAnswer": "C",
-    "answerNote": "The printed structures in A–C have missing bonds or valence errors. Verify the option reconstruction against a reliable paper copy before final scoring."
+    "answerNote": "The major product is independently confirmed, but the printed structures in A–C have missing bonds or valence errors. A second copy of this paper is still needed to verify the options.",
+    "reference": "https://www.nou.edu.ng/coursewarecontent/CHM%20192_0.pdf"
   },
   {
     "id": "chemistry-2008-q47",

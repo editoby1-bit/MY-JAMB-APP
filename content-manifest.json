@@ -799,9 +799,9 @@
       "traps": true,
       "tricky": {
         "multi": 25,
-        "none": 15
+        "none": 16
       },
-      "gameCount": 510,
+      "gameCount": 511,
       "memoryCount": 220
     },
     "geography": {
@@ -2396,8 +2396,8 @@
       "bytes": 33288
     },
     "teach/chemistry.js": {
-      "sha256": "23ffdbc573370dc354ff7933878c4dbccd7e39eba3b25c4f9887c2d1d4a0d6fb",
-      "bytes": 77881
+      "sha256": "1f70fdeb8840a003f471e003f68a6182f942da471be5830bdd2f7b09a4107458",
+      "bytes": 77894
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2772,8 +2772,8 @@
       "bytes": 981
     },
     "past-questions/chemistry-2008.js": {
-      "sha256": "7b26d481c466f34e9f9d93b516e098bbb9202fdc8df405b3b4990b36fad57cea",
-      "bytes": 35280
+      "sha256": "117d6b3270081a3b47fc0331215564d87e52256e307e8c7e77ecc264a7c442cc",
+      "bytes": 35393
     },
     "past-questions/img/chemistry-2008-q33-34.svg": {
       "sha256": "c85e9e1ed2c36c827e4bfc7b73edc95a370bdd069b37c45fd375b2dd9cc16810",
@@ -2784,16 +2784,16 @@
       "bytes": 900
     },
     "past-questions/chemistry-2009.js": {
-      "sha256": "aadeff5ed0186681dc959b4b97be1a39409acf4c14969f72bc75f116ec8cad5e",
-      "bytes": 35953
+      "sha256": "e624f354652b95ea67bfe733dd48de434482d21ee7710020a7c498ac3023a490",
+      "bytes": 36160
     },
     "past-questions/img/chemistry-2009-q27.svg": {
       "sha256": "76b6b1417452bbc5ee404a2c50c26adcb70aa10f2aed3cd75f0af544ab436f09",
       "bytes": 814
     },
     "past-questions/chemistry-2010.js": {
-      "sha256": "b0001649c8f24de83d8d225cad19dff6eaa8e643a42de5fedd7ff4ee834983d8",
-      "bytes": 34741
+      "sha256": "d3ca63503b88a4e6222918fe754dd8996c3a246f7fd1e9ff17598ac70dc8e5e8",
+      "bytes": 34898
     },
     "past-questions/img/chemistry-2010-q29.svg": {
       "sha256": "b49626256d955e2da53fc70bc9a3964e868cfea8ef49d6083c986a3cb5608d91",
@@ -2808,5 +2808,5 @@
       "bytes": 1019
     }
   },
-  "version": "436a296e9b020da7"
+  "version": "15b334c4dc4d427c"
 }

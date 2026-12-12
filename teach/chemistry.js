@@ -528,7 +528,7 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2008-q50": "Straight-chain detergents are generally more readily biodegraded than highly branched older formulations."
 });
 
-Object.assign(window.TEACH_ME.chemistry, {"chemistry-2008-q46":"Dehydration of 2-methylbutan-2-ol generally favours 2-methylbut-2-ene, CH₃–C(CH₃)=CH–CH₃. The printed answer structures have missing bonds or valence errors; the option reconstruction requires source comparison before final scoring."});
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2008-q46":"Dehydration removes water from 2-methylbutan-2-ol. The more substituted alkene, 2-methylbut-2-ene, is the major product: CH₃–C(CH₃)=CH–CH₃. The printed option structures are defective and still require source comparison."});
 
 Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2009-q1": "Dissolve the sugar in water, filter off insoluble sulfur, then evaporate the filtrate to recover sugar.",
@@ -636,9 +636,9 @@ Object.assign(window.TEACH_ME.chemistry, {
 Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2010-q1": "This is an administrative paper-type prompt, not a chemistry knowledge question. The correct paper type depends on the original booklet.",
   "chemistry-2010-q29": "A finer solid has greater exposed surface area and can react faster, reaching the same endpoint sooner.",
-  "chemistry-2010-q32": "Copper reacting with nitric acid can produce nitrogen oxides. Dilute acid is commonly shown producing NO, but the source labels the acid 50%, so the expected gas composition and collection need careful verification.",
+  "chemistry-2010-q32": "Copper and aqueous nitric acid prepare nitrogen(II) oxide, NO. The gas is only slightly soluble in water, so it can be collected over water. NO reacts with oxygen in air to form brown nitrogen dioxide.",
   "chemistry-2010-q34": "The platinized asbestos assembly supplies a platinum catalyst for oxidation of sulfur dioxide. Asbestos is the support; platinum is the catalytic component.",
   "chemistry-2010-q46": "Butane boils far below either propanol or heptane. At ordinary pressure propanol boils slightly below heptane; alcohol isomers have different boiling points."
 });
 
-Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"The source’s option D appears to be a dibromopropane structure, but its printed formula is incomplete. Dibromopropane has several positional arrangements, so the exact intended structure and “two other” count must be checked against another reliable source."});
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"Positional isomers have the same carbon skeleton but substituents in different positions. Corrected D is 1,2-dibromopropane; the other positions are 1,1, 1,3 and 2,2. The scan asks for two other isomers, so no option is exactly correct. An online version says “at least two”, which makes D correct."});

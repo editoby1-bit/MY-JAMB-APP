@@ -961,16 +961,17 @@ QUESTION_BANK.chemistry.push(...[
     "options": [
       "CH₃CH₂Br",
       "CH₃CHBrCH₃",
-      "Br₂F₂",
-      "CH₂CHBrCH₂Br"
+      "CBr₂F₂",
+      "CH₂BrCHBrCH₃"
     ],
     "answer": 3,
-    "explanation": "The source’s option D appears to be a dibromopropane structure, but its printed formula is incomplete. Dibromopropane has several positional arrangements, so the exact intended structure and “two other” count must be checked against another reliable source.",
+    "explanation": "The corrected option D is 1,2-dibromopropane. It has three other positional isomers: 1,1-, 1,3- and 2,2-dibromopropane. Taking the printed wording “two other” to mean exactly two, none of the options fits. An online version instead says “at least two”, for which D is correct.",
     "topic": "organic-foundations",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "noanswer",
     "keyAnswer": "D",
-    "answerNote": "The source prints option D as an incomplete condensed formula. Resolve the intended structure and count before final scoring."
+    "answerNote": "The scan prints incomplete formulas in C and D; these have been restored using an online version. The scan asks for two other isomers, whereas the online version says at least two. With the scan wording, attempts receive neutral credit.",
+    "editedQuestion": true,
+    "reference": "https://stepwise.ng/papers/jamb-chemistry-2009-ume/"
   },
   {
     "id": "chemistry-2009-q43",

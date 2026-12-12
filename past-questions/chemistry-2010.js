@@ -720,13 +720,11 @@ QUESTION_BANK.chemistry.push(...[
       "N₂O₄"
     ],
     "answer": 0,
-    "explanation": "Copper reacting with nitric acid can produce nitrogen oxides. Dilute acid is commonly shown producing NO, but the source labels the acid 50%, so the expected gas composition and collection need careful verification.",
+    "explanation": "Copper reacts with aqueous nitric acid to produce nitrogen(II) oxide, NO, in this standard preparation. NO can be collected over water because it is only slightly soluble; any brown fumes initially seen arise when NO reacts with oxygen in the air.",
     "topic": "nitrogen",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "A",
-    "answerNote": "The source says 50% nitric acid. Confirm the expected gas and apparatus before final scoring.",
-    "diagram": "<img src=\"past-questions/img/chemistry-2010-q32.svg\" alt=\"Copper turnings react with nitric acid and gas is collected over water.\" loading=\"lazy\">"
+    "answerNote": "The apparatus depicts the standard preparation and collection of NO over water. Acid concentration and oxygen exposure can affect the mixture of nitrogen oxides.",
+    "diagram": "<img src=\"past-questions/img/chemistry-2010-q32.svg\" alt=\"Copper turnings react with nitric acid and gas is collected over water.\" loading=\"lazy\">",
+    "reference": "https://upload.wikimedia.org/wikipedia/commons/4/4d/The_tutorial_chemistry_%28IA_tutorialchemistr01bailrich%29.pdf"
   },
   {
     "id": "chemistry-2010-q33",
