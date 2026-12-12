@@ -7,3 +7,9 @@ Q6 historical use of neon beacons is supported by https://hansard.parliament.uk/
 Potential repeats: Q9 matches 2017 Q1; Q11 and Q25 in the same paper test the same Tollens’ reagent fact; Q18 matches 2017 Q2; Q28 matches 2017 Q25; Q30 matches 2017 Q15; Q39 matches 2017 Q27; Q40 matches 2017 Q16. These are candidates only, not yet entered in the app repeat registry. Q4 was checked against https://watertech.veolia.com/global/en/resources/handbook/chapter-12-boiler-deposits-occurrence-control and https://handbook.ashrae.org/handbooks/A23/IP/a23_ch50/a23_ch50_ip.aspx.
 
 No figure is required for the condensed molecular formula Q27; verify that formula and all source options against the scan. A separate coordinator must integrate Teach Me, lesson mappings, manifest, independently review all entries and check special rulings, repeats, rendered application and offline behavior before publication.
+
+## Review rulings — 12 December
+
+Q19: specified final volume 350 cm³, giving D. Q20, Q34 and Q38: specified Cu²⁺ and linked reviewed repeated pairs with 2014 Q25, 2019 Q20 and 2014 Q24 respectively. Q24: revised B to say two lighter nuclei and selected it, since fission fragments need not be nearly equal. The analogous 2014 copper items were also clarified.
+
+These rulings supersede conflicting pending lists above. Full independent paper review, source-year reconciliation where noted, diagram rendering and browser/offline checks remain outstanding.

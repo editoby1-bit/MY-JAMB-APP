@@ -1228,3 +1228,24 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2017-q23": "Resonance uses several contributing structures to describe one electronic arrangement. The structures are representations, not molecules in equilibrium.",
   "chemistry-2014-q17": "Education can reduce pollution by helping people understand its causes and effects. Other preventive and treatment approaches also matter, and the question does not specify how effectiveness is measured."
 });
+
+// 2018–2020 and matching copper-question rulings.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2014-q24": "Cu²⁺ needs two electrons per copper atom. Q = 2 × (10/64) × 96,500 ≈ 30,156.3 C.",
+  "chemistry-2014-q25": "Cu²⁺ requires two moles of electrons per mole of copper, so 0.25 mol requires 0.50 F.",
+  "chemistry-2018-q18": "Moles of Pb(NO₃)₂ = 22.5/331 ≈ 0.0680 mol. The 25 g of water occupies 0.025 dm³, so the solubility is 0.0680/0.025 = 2.72 mol per dm³ of water.",
+  "chemistry-2018-q22": "The products are about 150 kJ mol⁻¹ above the reactants. Thus ΔH = H(products) − H(reactants) ≈ +150 kJ mol⁻¹ and the reaction is endothermic.",
+  "chemistry-2018-q23": "Both sodium sulfonate and sodium alkyl sulfate contain ionic head groups that interact with water. Both A and C can occur in soapless detergents.",
+  "chemistry-2019-q2": "NaOH is a strong alkali and dissociates almost completely. Of these equal-concentration solutions it gives the highest hydroxide-ion concentration.",
+  "chemistry-2019-q3": "Tetrachloromethane was historically used as an industrial degreasing solvent. Its use has been restricted because of its toxicity.",
+  "chemistry-2019-q13": "Ethene has molar mass 28 g mol⁻¹, so 56 g is 2 mol. The equation produces 2 mol CO₂ per mol ethene, giving 4 mol CO₂.",
+  "chemistry-2019-q18": "In this school-level classification, dye is the fine or specialty chemical among the listed products; the acids and bases listed are bulk chemicals.",
+  "chemistry-2019-q20": "Cu²⁺ needs two electrons. 0.5 F deposits 0.5/2 = 0.25 mol Cu; the mass is 0.25 × 63.5 = 15.875 g, or 15.88 g.",
+  "chemistry-2019-q29": "In the school valence-bond model, methane’s carbon forms four sp³ hybrid orbitals arranged tetrahedrally.",
+  "chemistry-2019-q30": "Bromine water loses its colour when it reacts with an alkene. Both acidified and dilute alkaline permanganate lose their purple colour; the alkaline test can also form a brown MnO₂ precipitate. B and D are accepted.",
+  "chemistry-2020-q19": "P₂ = P₁V₁T₂/(T₁V₂) = 500 × 200 × 328/(298 × 350) ≈ 314.5 mmHg.",
+  "chemistry-2020-q20": "Cu²⁺ requires two moles of electrons per mole of copper. Therefore 0.25 mol Cu needs 0.50 F.",
+  "chemistry-2020-q24": "Nuclear fission divides a heavy nucleus into lighter nuclei and releases energy and radiation. The fragments do not need to have equal masses.",
+  "chemistry-2020-q34": "Cu²⁺ needs two electrons per atom. 0.5 F deposits 0.25 mol Cu, with mass 0.25 × 63.5 = 15.875 g ≈ 15.88 g.",
+  "chemistry-2020-q38": "Q = 2 × (10/64) × 96500 ≈ 30,156.3 C because each Cu²⁺ ion needs two electrons."
+});

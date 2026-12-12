@@ -1206,3 +1206,13 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2020-q39": "chemistry-gases",
   "chemistry-2020-q40": "chemistry-water-solubility"
 });
+
+// Reviewed repeated copper electrolysis questions.
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2014-q24": "chemistry-copper-two-plus-10g-charge",
+  "chemistry-2020-q38": "chemistry-copper-two-plus-10g-charge",
+  "chemistry-2014-q25": "chemistry-copper-two-plus-quarter-mole-faradays",
+  "chemistry-2020-q20": "chemistry-copper-two-plus-quarter-mole-faradays",
+  "chemistry-2019-q20": "chemistry-copper-two-plus-half-faraday-mass",
+  "chemistry-2020-q34": "chemistry-copper-two-plus-half-faraday-mass"
+});

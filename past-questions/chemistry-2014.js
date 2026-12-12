@@ -499,7 +499,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       6
     ],
-    "question": "Calculate the charge required to liberate 10 g of copper from a copper compound. [Cu = 64; F = 96,500 C mol⁻¹]",
+    "question": "Calculate the charge required to liberate 10 g of copper from a solution containing Cu²⁺ ions. [Cu = 64; F = 96,500 C mol⁻¹]",
     "options": [
       "32395.5 C",
       "30156.3 C",
@@ -507,12 +507,8 @@ QUESTION_BANK.chemistry.push(...[
       "15196.5 C"
     ],
     "answer": 1,
-    "explanation": "For Cu²⁺, Q = 2 × (10/64) × 96,500 ≈ 30,156.3 C. The source does not specify the copper ion charge.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "explanation": "Cu²⁺ needs two electrons per copper atom. Q = 2 × (10/64) × 96,500 ≈ 30,156.3 C.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2014-q25",
@@ -524,7 +520,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       6
     ],
-    "question": "How many faradays are needed to produce 0.25 mol of copper?",
+    "question": "How many faradays are needed to produce 0.25 mol of copper from Cu²⁺ ions?",
     "options": [
       "1.00 F",
       "0.01 F",
@@ -532,12 +528,8 @@ QUESTION_BANK.chemistry.push(...[
       "0.50 F"
     ],
     "answer": 3,
-    "explanation": "For Cu²⁺, two mol of electrons deposit one mol of copper; 0.25 mol requires 0.50 F. The copper ion charge is not stated.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "explanation": "Cu²⁺ requires two moles of electrons per mole of copper, so 0.25 mol requires 0.50 F.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2014-q26",

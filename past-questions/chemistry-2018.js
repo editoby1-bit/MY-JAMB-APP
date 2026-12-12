@@ -367,7 +367,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       4
     ],
-    "question": "22.5 g of lead(II) trioxonitrate(V) dissolves in 25 g of distilled water at 20 °C. Calculate its solubility in mol dm⁻³. [Pb = 207, N = 14, O = 16]",
+    "question": "22.5 g of lead(II) trioxonitrate(V) dissolves in 25 g of distilled water at 20 °C. Calculate its solubility in mol per dm³ of water, assuming the water has density 1.00 g cm⁻³. [Pb = 207, N = 14, O = 16]",
     "options": [
       "2.720",
       "3.350",
@@ -375,12 +375,8 @@ QUESTION_BANK.chemistry.push(...[
       "0.335"
     ],
     "answer": 0,
-    "explanation": "The mass of water does not establish the final solution volume; 2.72 mol dm⁻³ assumes 25 g water occupies 25 cm³ and no volume change.",
-    "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording or assumptions require further review."
+    "explanation": "Moles of Pb(NO₃)₂ = 22.5/331 ≈ 0.0680 mol. The 25 g of water occupies 0.025 dm³, so the solubility is 0.0680/0.025 = 2.72 mol per dm³ of water.",
+    "topic": "water-solubility"
   },
   {
     "id": "chemistry-2018-q19",
@@ -463,13 +459,9 @@ QUESTION_BANK.chemistry.push(...[
       "+300 kJ mol⁻¹"
     ],
     "answer": 2,
-    "explanation": "The product level is above the reactant level by about 150 kJ mol⁻¹, making ΔH positive. The printed graph has an ambiguous scale and needs closer source verification.",
+    "explanation": "The products are about 150 kJ mol⁻¹ above the reactants. Thus ΔH = H(products) − H(reactants) ≈ +150 kJ mol⁻¹ and the reaction is endothermic.",
     "topic": "energetics",
-    "diagram": "<img src=\"past-questions/img/chemistry-2018-q22.svg\" alt=\"Energy profile with reactants P and Q below products R and S.\" loading=\"lazy\">",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source graph, formulas or assumptions require further review."
+    "diagram": "<img src=\"past-questions/img/chemistry-2018-q22.svg\" alt=\"Energy profile with reactants P and Q below products R and S.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2018-q23",
@@ -489,12 +481,14 @@ QUESTION_BANK.chemistry.push(...[
       "–SO₃²⁻ OCa²⁺"
     ],
     "answer": 0,
-    "explanation": "Ionic sulfonate and sulfate head groups both interact with water; the source formulas and whether A and C are both valid require review.",
+    "explanation": "Both sodium sulfonate and sodium alkyl sulfate contain ionic head groups that interact with water. Both A and C can occur in soapless detergents.",
     "topic": "alkanoates-soaps",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      2
+    ],
     "keyAnswer": "not established",
-    "answerNote": "Source graph, formulas or assumptions require further review."
+    "answerNote": "Both sulfonate and sulfate head groups can make detergents water-compatible."
   },
   {
     "id": "chemistry-2018-q24",

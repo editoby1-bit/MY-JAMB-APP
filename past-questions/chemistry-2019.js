@@ -31,7 +31,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "Which of the following has the highest hydroxyl ion concentration?",
+    "question": "Which of the following has the highest hydroxide ion concentration in solutions of equal molar concentration?",
     "options": [
       "HCl",
       "NH₄OH",
@@ -39,12 +39,8 @@ QUESTION_BANK.chemistry.push(...[
       "NaOH"
     ],
     "answer": 3,
-    "explanation": "NaOH is a strong alkali and NH₄OH is weak, but the question gives no solution concentrations; strength alone cannot establish the highest hydroxyl concentration.",
-    "topic": "acids-bases",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "explanation": "NaOH is a strong alkali and dissociates almost completely. Of these equal-concentration solutions it gives the highest hydroxide-ion concentration.",
+    "topic": "acids-bases"
   },
   {
     "id": "chemistry-2019-q3",
@@ -64,12 +60,8 @@ QUESTION_BANK.chemistry.push(...[
       "dichloromethane"
     ],
     "answer": 0,
-    "explanation": "Tetrachloromethane was historically used as a degreasing solvent. The wording does not specify conditions or period.",
-    "topic": "alkanes",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "explanation": "Tetrachloromethane was historically used as an industrial degreasing solvent. Its use has been restricted because of its toxicity.",
+    "topic": "alkanes"
   },
   {
     "id": "chemistry-2019-q4",
@@ -271,7 +263,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g). From the reaction, how many moles of CO₂ are produced from 56 g of ethane? [C = 12, H = 1]",
+    "question": "C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g). From the reaction, how many moles of CO₂ are produced from 56 g of ethene? [C = 12, H = 1]",
     "options": [
       "4",
       "3",
@@ -279,12 +271,8 @@ QUESTION_BANK.chemistry.push(...[
       "1"
     ],
     "answer": 0,
-    "explanation": "The printed equation is for ethene, whereas the question says ethane. The result is 4 mol CO₂ for 56 g ethene, but 56 g ethane gives about 3.73 mol CO₂.",
-    "topic": "mole",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "explanation": "Ethene has molar mass 28 g mol⁻¹, so 56 g is 2 mol. The equation produces 2 mol CO₂ per mol ethene, giving 4 mol CO₂.",
+    "topic": "mole"
   },
   {
     "id": "chemistry-2019-q14",
@@ -388,12 +376,8 @@ QUESTION_BANK.chemistry.push(...[
       "Dye"
     ],
     "answer": 3,
-    "explanation": "The source contrasts a dye with bulk industrial chemicals. Whether a particular dye is a fine or specialty chemical depends on its manufacture and use.",
-    "topic": "industry",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "explanation": "In this school-level classification, dye is the fine or specialty chemical among the listed products; the acids and bases listed are bulk chemicals.",
+    "topic": "industry"
   },
   {
     "id": "chemistry-2019-q19",
@@ -426,7 +410,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "What mass of copper will be produced from 0.5 faraday of electricity? [Cu = 63.5]",
+    "question": "What mass of copper will be deposited from Cu²⁺ ions by 0.5 faraday of electricity? [Cu = 63.5]",
     "options": [
       "63.5 g",
       "31.75 g",
@@ -434,12 +418,8 @@ QUESTION_BANK.chemistry.push(...[
       "7.95 g"
     ],
     "answer": 2,
-    "explanation": "If copper is deposited from Cu²⁺, 2 F deposits 1 mol, so 0.5 F deposits 63.5 × 0.5/2 = 15.88 g. The ionic charge is not stated.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "explanation": "Cu²⁺ needs two electrons. 0.5 F deposits 0.5/2 = 0.25 mol Cu; the mass is 0.25 × 63.5 = 15.875 g, or 15.88 g.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2019-q21",
@@ -624,16 +604,12 @@ QUESTION_BANK.chemistry.push(...[
     "options": [
       "sp hybridized",
       "sp² hybridized",
-      "sp³ hybridized",
+      "sp³d hybridized",
       "sp³ hybridized"
     ],
-    "answer": 2,
-    "explanation": "The carbon in methane is conventionally described as sp³ hybridized. The source appears to duplicate the last two choices and requires a closer comparison.",
-    "topic": "bonding",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "answer": 3,
+    "explanation": "In the school valence-bond model, methane’s carbon forms four sp³ hybrid orbitals arranged tetrahedrally.",
+    "topic": "bonding"
   },
   {
     "id": "chemistry-2019-q30",
@@ -652,13 +628,15 @@ QUESTION_BANK.chemistry.push(...[
       "silver bromide solution and bromine water",
       "bromine water and alkaline potassium tetraoxomanganate(VII) solution"
     ],
-    "answer": 3,
-    "explanation": "Bromine water and alkaline permanganate are standard tests for unsaturation. Acidified permanganate can also oxidize unsaturated compounds; compare the stated alternatives.",
+    "answer": 1,
+    "explanation": "Bromine water loses its colour when it reacts with an alkene. Both acidified and dilute alkaline permanganate lose their purple colour; the alkaline test can also form a brown MnO₂ precipitate. B and D are accepted.",
     "topic": "alkenes",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
     "keyAnswer": "not established",
-    "answerNote": "The printed data, interpretation or answer options require further verification."
+    "answerNote": "Both acidified and dilute alkaline permanganate can lose their purple colour on reaction."
   },
   {
     "id": "chemistry-2019-q31",

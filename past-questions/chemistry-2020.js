@@ -389,7 +389,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       6
     ],
-    "question": "200 cm³ of gas at 25 °C exerts a pressure of 500 mmHg. Calculate its pressure if its volume increases 350 cm³ at 55 °C.",
+    "question": "200 cm³ of gas at 25 °C exerts a pressure of 500 mmHg. Calculate its pressure if its volume increases to 350 cm³ at 55 °C.",
     "options": [
       "342.53 mmHg",
       "1430.54 mmHg",
@@ -397,12 +397,8 @@ QUESTION_BANK.chemistry.push(...[
       "314.5 mmHg"
     ],
     "answer": 3,
-    "explanation": "If the final volume is 350 cm³, P₂ = 500 × 200 × 328/(298 × 350) ≈ 314.5 mmHg. The printed phrase “increases 350 cm³” is ambiguous about the final volume.",
-    "topic": "gases",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require additional verification."
+    "explanation": "P₂ = P₁V₁T₂/(T₁V₂) = 500 × 200 × 328/(298 × 350) ≈ 314.5 mmHg.",
+    "topic": "gases"
   },
   {
     "id": "chemistry-2020-q20",
@@ -414,7 +410,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       6
     ],
-    "question": "How many faradays are required to produce 0.25 mol of copper?",
+    "question": "How many faradays are required to produce 0.25 mol of copper from Cu²⁺ ions?",
     "options": [
       "1.00 F",
       "0.01 F",
@@ -422,12 +418,8 @@ QUESTION_BANK.chemistry.push(...[
       "0.50 F"
     ],
     "answer": 3,
-    "explanation": "For Cu²⁺ + 2e⁻ → Cu, 0.25 mol Cu needs 0.50 mol electrons, or 0.50 F. The ion charge is not stated.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require additional verification."
+    "explanation": "Cu²⁺ requires two moles of electrons per mole of copper. Therefore 0.25 mol Cu needs 0.50 F.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2020-q21",
@@ -502,20 +494,16 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       6
     ],
-    "question": "Nuclear fission involves splitting a heavy element into two nuclei of",
+    "question": "Nuclear fission involves splitting a heavy nucleus into",
     "options": [
-      "equal masses with release of energy",
-      "nearly equal masses with release of energy and radiation",
-      "equal masses with release of energy and radiation",
-      "unequal masses without release of energy"
+      "two nuclei of equal mass with release of energy",
+      "two lighter nuclei with release of energy and radiation",
+      "two nuclei of equal mass with release of energy and radiation",
+      "two nuclei of unequal mass without release of energy"
     ],
     "answer": 1,
-    "explanation": "Fission produces smaller nuclei and releases energy and radiation. The fragments are not always nearly equal in mass, so the wording needs review.",
-    "topic": "nuclear-basics",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require additional verification."
+    "explanation": "Nuclear fission divides a heavy nucleus into lighter nuclei and releases energy and radiation. The fragments do not need to have equal masses.",
+    "topic": "nuclear-basics"
   },
   {
     "id": "chemistry-2020-q25",
@@ -717,7 +705,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "What mass of copper is produced by 0.5 faraday? [Cu = 63.5]",
+    "question": "What mass of copper is deposited from Cu²⁺ ions by 0.5 faraday? [Cu = 63.5]",
     "options": [
       "63.5 g",
       "31.75 g",
@@ -725,12 +713,8 @@ QUESTION_BANK.chemistry.push(...[
       "7.95 g"
     ],
     "answer": 2,
-    "explanation": "If copper is deposited from Cu²⁺, 0.5 mol electrons deposits 0.25 mol Cu, or 15.875 g. The copper-ion charge is not specified.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require additional verification."
+    "explanation": "Cu²⁺ needs two electrons per atom. 0.5 F deposits 0.25 mol Cu, with mass 0.25 × 63.5 = 15.875 g ≈ 15.88 g.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2020-q35",
@@ -805,7 +789,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "Calculate the quantity of electricity required to liberate 10 g copper from a copper compound. [Cu = 64; F = 96500 C mol⁻¹]",
+    "question": "Calculate the quantity of electricity required to liberate 10 g copper from Cu²⁺ ions. [Cu = 64; F = 96500 C mol⁻¹]",
     "options": [
       "32395.5 C",
       "30156.3 C",
@@ -813,12 +797,8 @@ QUESTION_BANK.chemistry.push(...[
       "15196.5 C"
     ],
     "answer": 1,
-    "explanation": "For Cu²⁺, 10/64 mol Cu needs twice as many moles of electrons, giving Q = 2 × 10/64 × 96500 ≈ 30156.3 C. The source does not specify the copper ion’s charge.",
-    "topic": "electrolysis",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require additional verification."
+    "explanation": "Q = 2 × (10/64) × 96500 ≈ 30,156.3 C because each Cu²⁺ ion needs two electrons.",
+    "topic": "electrolysis"
   },
   {
     "id": "chemistry-2020-q39",
