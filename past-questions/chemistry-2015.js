@@ -178,7 +178,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "The titration curve shown depicts a titration between\n\nThis question uses an adapted titration graph because the equivalence point in the supplied scan is unclear.",
+    "question": "This question uses an adapted titration graph because the equivalence point in the supplied scan is unclear.\n\nThe titration curve shown depicts a titration between",
     "options": [
       "strong acid and strong base",
       "weak acid and weak base",

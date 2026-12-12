@@ -611,7 +611,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       4
     ],
-    "question": "At what temperature do substances J and M have the same solubility on the graph?\n\nThis question uses a replacement practice graph because the original graph is illegible in the supplied scan.",
+    "question": "This question uses a replacement practice graph because the original graph is illegible in the supplied scan.\n\nAt what temperature do substances J and M have the same solubility on the graph?",
     "options": [
       "37 °C",
       "40 °C",

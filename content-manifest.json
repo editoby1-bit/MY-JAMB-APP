@@ -3067,11 +3067,11 @@
       "bytes": 32070
     },
     "past-questions/chemistry-2015.js": {
-      "sha256": "211a54bf42ad1038e7753c9d3a8ee9ad805a72dc3937024a5849f10717deac72",
+      "sha256": "fd773f4fa356d65f37aafb71ad6893029fb89a510d25fc2abbf74b9d84a671f2",
       "bytes": 32312
     },
     "past-questions/chemistry-2016.js": {
-      "sha256": "4d13ba94c4d3be9fd5b2f8ca6c8c71f185ff59f42b0c6d277e979961da4a4657",
+      "sha256": "1c23f7fab458d8ca05cce0575d1ac97de52621b612bd685019338e7eea4e93a8",
       "bytes": 33773
     },
     "past-questions/chemistry-2017.js": {
@@ -3079,7 +3079,7 @@
       "bytes": 25947
     },
     "past-questions/chemistry-2018.js": {
-      "sha256": "d495ba6a1303214f98a11e8cf76fb996300c99a510367ac07408187e042f7b7c",
+      "sha256": "c65a2b2e8b7245407b37f9d6c2aff98b73dceb94e8fd6a5181e4daf37b7c3e21",
       "bytes": 25931
     },
     "past-questions/chemistry-2019.js": {
@@ -3223,5 +3223,5 @@
       "bytes": 1408
     }
   },
-  "version": "ef20d86ad25c7a8c"
+  "version": "23833269d97c32a9"
 }

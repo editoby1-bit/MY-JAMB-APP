@@ -694,7 +694,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       2
     ],
-    "question": "The titration curve shown depicts a titration between\n\nThis question uses an adapted titration graph. The curve is calculated for practice.",
+    "question": "This question uses an adapted titration graph. The curve is calculated for practice.\n\nThe titration curve shown depicts a titration between",
     "options": [
       "strong acid and strong base",
       "strong acid and weak base",

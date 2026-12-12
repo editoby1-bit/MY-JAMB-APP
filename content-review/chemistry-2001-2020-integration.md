@@ -18,3 +18,5 @@ The static checks cover duplicate IDs, numbering, provenance fields, answer inde
 ## Continuation
 
 Begin Chemistry 2021 with the original other-chat export or a branch containing it. Check printed numbers, answer provenance and source diagrams before app verification. The 2001–2020 integration does not add a 2021 placeholder or substitute a different edition.
+
+Chromium 156 passed all 20 printed paper flows at phone width after a fresh offline reload. Checks verified printed labels, option text and order, question figures, prepared Teach Me, mapped lesson access, and end-of-paper scoring with alternate and neutral credit. The repository’s content-loading, offline-status, Chemistry preview and topic-practice verdict tests also passed.
