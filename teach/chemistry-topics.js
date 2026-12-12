@@ -963,3 +963,15 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2015-q49": "chemistry-acids-bases",
   "chemistry-2015-q50": "chemistry-polymer-materials"
 });
+
+// Partial 2016 candidate Q21–28.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2016-q21": "chemistry-alkanes",
+  "chemistry-2016-q22": "chemistry-equilibrium",
+  "chemistry-2016-q23": "chemistry-water-solubility",
+  "chemistry-2016-q24": "chemistry-mole",
+  "chemistry-2016-q25": "chemistry-nuclear-basics",
+  "chemistry-2016-q26": "chemistry-metals-sodium",
+  "chemistry-2016-q27": "chemistry-environmental-pollution",
+  "chemistry-2016-q28": "chemistry-matter"
+});

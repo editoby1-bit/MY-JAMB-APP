@@ -967,3 +967,15 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2015-q49": "Litmus turns blue in an alkaline solution.",
   "chemistry-2015-q50": "Hexanedioic acid is one monomer used with hexane-1,6-diamine to make nylon-6,6. The source does not identify the nylon type."
 });
+
+// Partial 2016 candidate Q21–28.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2016-q21": "Both are alkanes with formula C₄H₁₀; they are structural isomers in the same homologous series.",
+  "chemistry-2016-q22": "The forward reaction is endothermic, so raising temperature favours products and increases the equilibrium constant.",
+  "chemistry-2016-q23": "Some mineral waters are bottled, but the question does not specify the product or establish that hardness is required.",
+  "chemistry-2016-q24": "Molar mass of NaOH = 40 g mol⁻¹. Moles = 2/40 = 0.05 mol; volume = 0.100 dm³, so concentration = 0.50 mol dm⁻³.",
+  "chemistry-2016-q25": "Cobalt-60 emits penetrating gamma rays that can reveal internal defects in welds.",
+  "chemistry-2016-q26": "Sodium reduces sodium peroxide to sodium oxide: Na₂O₂ + 2Na → 2Na₂O.",
+  "chemistry-2016-q27": "Chlorofluorocarbons release chlorine radicals that catalyse stratospheric ozone depletion.",
+  "chemistry-2016-q28": "Particles generally move more freely in a gas than in a solid; random motion does not increase from gas to solid."
+});

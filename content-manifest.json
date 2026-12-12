@@ -761,6 +761,7 @@
         "past-questions/chemistry-2013.js",
         "past-questions/chemistry-2014.js",
         "past-questions/chemistry-2015.js",
+        "past-questions/chemistry-2016.js",
         "key-points-review-chemistry.js",
         "teach/chemistry.js",
         "teach/chemistry-topics.js",
@@ -811,18 +812,19 @@
         "2012": 49,
         "2013": 49,
         "2014": 49,
-        "2015": 50
+        "2015": 50,
+        "2016": 8
       },
-      "count": 802,
-      "repeats": 14,
+      "count": 810,
+      "repeats": 18,
       "lessons": 56,
       "traps": true,
       "tricky": {
         "multi": 39,
         "none": 14
       },
-      "gameCount": 718,
-      "memoryCount": 316
+      "gameCount": 725,
+      "memoryCount": 317
     },
     "geography": {
       "scripts": [
@@ -2320,8 +2322,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "700c3e48531bf0c8bbd4201c20d5b723c1043d24e0199de002eac6c0174b6b84",
-      "bytes": 42635
+      "sha256": "d59b837333f2c2baf39deb7b8d1e2f4e30317eba8be086da5b263bf20baa35fa",
+      "bytes": 43123
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2416,8 +2418,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "d0ed5d0821f12272e433665b75d9345fdf143a286364d8e85ae6858db13fc465",
-      "bytes": 114693
+      "sha256": "eb8038722389d911ad2130a0a96497396c0bc5bfa76a1454bd23ffadbe129f62",
+      "bytes": 115813
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2886,7 +2888,11 @@
     "past-questions/img/chemistry-2015-q41.svg": {
       "sha256": "e858a96ee4fb4b6f62baa178ceb8746dd7e0b9464d5abf39f669eb89bf1190cb",
       "bytes": 909
+    },
+    "past-questions/chemistry-2016.js": {
+      "sha256": "b7330e6f4f3af4e73a1f8085165e0ed24113bcca3529230ad08c5e475103219e",
+      "bytes": 5636
     }
   },
-  "version": "804a80a3997f30b7"
+  "version": "9279be27ad153860"
 }
