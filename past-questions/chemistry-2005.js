@@ -1,4 +1,4 @@
-// Candidate source items; remaining questions are held for review.
+// Candidate source items; review source and rulings before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2005-q1",
@@ -87,6 +87,35 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Rusting is spontaneous under suitable moist, oxygen-containing conditions. A spontaneous change has negative Gibbs free-energy change under the stated conditions; it can still occur slowly.",
     "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2005-q5",
+    "teachKey": "chemistry-2005-q5",
+    "year": 2005,
+    "paperQuestion": 5,
+    "source": "UTME Chemistry 2005",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "A",
+    "question": "In which reactions does the oxidation number of nitrogen increase?",
+    "options": [
+      "2NO + O₂ → 2NO₂",
+      "NO + Cl₂ → NOCl₂",
+      "FeSO₄ + NO → Fe(NO)SO₄",
+      "NO + Br₂ → NOBr₂"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen is +2 in NO and +4 in NO₂. If the printed NOCl₂ and NOBr₂ formulae are interpreted with O = −2 and halogens = −1, nitrogen is also formally +4 in B and D. Those formulas differ from commonly published NOCl and NOBr versions.",
+    "topic": "redox",
+    "keyVerdict": "multiple",
+    "keyAnswer": "A",
+    "answerNote": "Nitrogen is +2 in NO and +4 in NO₂. If the printed NOCl₂ and NOBr₂ formulae are interpreted with O = −2 and halogens = −1, nitrogen is also formally +4 in B and D. Those formulas differ from commonly published NOCl and NOBr versions.",
+    "alsoAccept": [
+      1,
+      3
+    ]
   },
   {
     "id": "chemistry-2005-q6",
@@ -499,6 +528,31 @@ QUESTION_BANK.chemistry.push(...[
     "keyVerdict": "corrected",
     "keyAnswer": "C",
     "answerNote": "Kerosene can dissolve and dilute oil, helping it be removed. Dissolving palm oil does not make the oil itself readily evaporate."
+  },
+  {
+    "id": "chemistry-2005-q24",
+    "teachKey": "chemistry-2005-q24",
+    "year": 2005,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2005",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "D",
+    "question": "The gas that is the most dangerous pollutant to humans is",
+    "options": [
+      "sulphur(IV) oxide",
+      "carbon(IV) oxide",
+      "nitrogen(II) oxide",
+      "hydrogen sulphide"
+    ],
+    "answer": 3,
+    "explanation": "All listed gases can be hazardous at sufficient exposure. A claim that one is “most dangerous” depends on concentration, duration and other conditions, which the question does not state.",
+    "topic": "environmental-pollution",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "All listed gases can be hazardous at sufficient exposure. A claim that one is “most dangerous” depends on concentration, duration and other conditions, which the question does not state."
   },
   {
     "id": "chemistry-2005-q25",

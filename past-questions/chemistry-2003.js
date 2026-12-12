@@ -1,4 +1,4 @@
-// Candidate source items; remaining questions are held for review.
+// Candidate source items; review source and rulings before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2003-q1",
@@ -183,6 +183,34 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "gases"
   },
   {
+    "id": "chemistry-2003-q9",
+    "teachKey": "chemistry-2003-q9",
+    "year": 2003,
+    "paperQuestion": 9,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "B",
+    "question": "I. H = 1s¹; II. N = 1s²2s²2p³; III. O = 1s²2s²2p⁴; IV. Zn = 1s²2s²2p⁶3s²3p⁶4s²3d¹⁰. Which pairs are paramagnetic?",
+    "options": [
+      "I and II",
+      "I and III",
+      "I and IV",
+      "I and IV"
+    ],
+    "answer": 0,
+    "explanation": "H, N and O have unpaired electrons; Zn has filled subshells. Thus both I and II and I and III are paramagnetic pairs. The scan duplicates C and D.",
+    "topic": "atomic-models-quantum",
+    "keyVerdict": "multiple",
+    "keyAnswer": "B",
+    "answerNote": "H, N and O have unpaired electrons; Zn has filled subshells. Thus both I and II and I and III are paramagnetic pairs. The scan duplicates C and D.",
+    "alsoAccept": [
+      1
+    ]
+  },
+  {
     "id": "chemistry-2003-q10",
     "teachKey": "chemistry-2003-q10",
     "year": 2003,
@@ -249,6 +277,34 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "bonding"
   },
   {
+    "id": "chemistry-2003-q13",
+    "teachKey": "chemistry-2003-q13",
+    "year": 2003,
+    "paperQuestion": 13,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "D",
+    "question": "A consequence of global warming is",
+    "options": [
+      "air pollution",
+      "water pollution",
+      "increased humidity",
+      "flooding"
+    ],
+    "answer": 3,
+    "explanation": "Warming can increase atmospheric water vapour and can contribute to flooding through sea-level rise and heavier rainfall. Both C and D can occur.",
+    "topic": "environmental-pollution",
+    "keyVerdict": "multiple",
+    "keyAnswer": "D",
+    "answerNote": "Warming can increase atmospheric water vapour and can contribute to flooding through sea-level rise and heavier rainfall. Both C and D can occur.",
+    "alsoAccept": [
+      2
+    ]
+  },
+  {
     "id": "chemistry-2003-q14",
     "teachKey": "chemistry-2003-q14",
     "year": 2003,
@@ -269,6 +325,31 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Hydronium, H₃O⁺, is the characteristic acidic ion in aqueous solution and can donate a proton.",
     "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2003-q15",
+    "teachKey": "chemistry-2003-q15",
+    "year": 2003,
+    "paperQuestion": 15,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "A",
+    "question": "The structural component that makes detergent dissolve more quickly in water than soap is",
+    "options": [
+      "–SO₃⁻Na⁺",
+      "–COO⁻Na⁺",
+      "–SO₄⁻Na⁺",
+      "–COO⁻K⁺"
+    ],
+    "answer": 0,
+    "explanation": "Synthetic detergents may have sulfonate or sulfate ionic groups. The source does not specify enough conditions to distinguish both detergent groups or guarantee faster dissolving than every soap.",
+    "topic": "alkanoates-soaps",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "Synthetic detergents may have sulfonate or sulfate ionic groups. The source does not specify enough conditions to distinguish both detergent groups or guarantee faster dissolving than every soap."
   },
   {
     "id": "chemistry-2003-q16",
@@ -403,6 +484,32 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "equilibrium"
   },
   {
+    "id": "chemistry-2003-q22",
+    "teachKey": "chemistry-2003-q22",
+    "year": 2003,
+    "paperQuestion": 22,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "D",
+    "question": "2HCl + CaCO₃ → CaCl₂ + CO₂ + H₂O. Which curve represents production of carbon(IV) oxide as dilute HCl is added?",
+    "options": [
+      "L",
+      "M",
+      "N",
+      "P"
+    ],
+    "answer": 2,
+    "explanation": "Carbon dioxide starts at zero and increases as the reaction proceeds; for finite reactants it eventually levels off. Curve N shows that pattern.",
+    "topic": "reaction-rates",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "Carbon dioxide starts at zero and increases as the reaction proceeds; for finite reactants it eventually levels off. Curve N shows that pattern.",
+    "diagram": "<img src=\"past-questions/img/chemistry-2003-q22.svg\" alt=\"Concentration against time, with labelled curves L, M, N and P.\" loading=\"lazy\">"
+  },
+  {
     "id": "chemistry-2003-q23",
     "teachKey": "chemistry-2003-q23",
     "year": 2003,
@@ -467,6 +574,30 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 1,
     "explanation": "An oxidising agent accepts electrons and is itself reduced; its oxidation number falls.",
     "topic": "redox"
+  },
+  {
+    "id": "chemistry-2003-q26",
+    "teachKey": "chemistry-2003-q26",
+    "year": 2003,
+    "paperQuestion": 26,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "C",
+    "question": "Which equilibrium shifts to the right when pressure is increased at constant temperature?",
+    "options": [
+      "2SO₃(g) ⇌ 2SO₂(g) + O₂(g)",
+      "2CO₂(g) ⇌ 2CO(g) + O₂(g)",
+      "2H₂(g) + O₂(g) ⇌ 2H₂O(g)",
+      "2NO(g) ⇌ N₂(g) + O₂(g)"
+    ],
+    "answer": 2,
+    "explanation": "Higher pressure favours the side with fewer moles of gas. C goes from three moles to two. Option B is restored from another copy; the scan appears to contain an unbalanced misprint and option D is cut off.",
+    "topic": "equilibrium",
+    "reference": "https://stepwise.ng/papers/jamb-chemistry-2003-ume/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2003-q27",
@@ -748,6 +879,33 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "iron"
   },
   {
+    "id": "chemistry-2003-q39",
+    "teachKey": "chemistry-2003-q39",
+    "year": 2003,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "B",
+    "question": "In the experiment shown, Y is",
+    "options": [
+      "NO",
+      "NO₂",
+      "N₂O₃",
+      "N₂O₄"
+    ],
+    "answer": 3,
+    "explanation": "Heating lead nitrate produces NO₂ and oxygen. In the freezing mixture much of the NO₂ dimerises and condenses as N₂O₄, while oxygen passes on.",
+    "topic": "nitrogen",
+    "keyVerdict": "corrected",
+    "keyAnswer": "B",
+    "answerNote": "Heating lead nitrate produces NO₂ and oxygen. In the freezing mixture much of the NO₂ dimerises and condenses as N₂O₄, while oxygen passes on.",
+    "reference": "https://studylib.net/doc/28282375/12.-modern-inorganic-chemistry--intermediate-textbook",
+    "diagram": "<img src=\"past-questions/img/chemistry-2003-q39.svg\" alt=\"Heating lead nitrate; gases pass through a U-tube in a freezing mixture, where condensate Y collects and oxygen exits.\" loading=\"lazy\">"
+  },
+  {
     "id": "chemistry-2003-q40",
     "teachKey": "chemistry-2003-q40",
     "year": 2003,
@@ -815,6 +973,54 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "alkanes"
   },
   {
+    "id": "chemistry-2003-q43",
+    "teachKey": "chemistry-2003-q43",
+    "year": 2003,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "C",
+    "question": "The leachate of a certain plant ash is used in local soap making because it contains",
+    "options": [
+      "sodium chloride and potassium hydroxide",
+      "sodium hydroxide",
+      "potassium hydroxide",
+      "soluble carbonates and hydrogen carbonates"
+    ],
+    "answer": 3,
+    "explanation": "Plant-ash leachates commonly contain soluble alkaline potassium compounds, particularly potassium carbonate, used in traditional soap making. The exact composition varies with ash and preparation.",
+    "topic": "alkanoates-soaps",
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "Plant-ash leachates commonly contain soluble alkaline potassium compounds, particularly potassium carbonate, used in traditional soap making. The exact composition varies with ash and preparation.",
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/11396915/"
+  },
+  {
+    "id": "chemistry-2003-q44",
+    "teachKey": "chemistry-2003-q44",
+    "year": 2003,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2003",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      5
+    ],
+    "printedKey": "A",
+    "question": "The formula for ethyl butanoate is",
+    "options": [
+      "C₃H₇COOC₂H₅",
+      "C₂H₅COOC₃H₇",
+      "C₄H₉COOC₂H₅",
+      "C₂H₅COOC₄H₉"
+    ],
+    "answer": 0,
+    "explanation": "The butanoate portion is C₃H₇COO– and the ethyl portion is –C₂H₅, so the formula is C₃H₇COOC₂H₅.",
+    "topic": "alkanoates-soaps"
+  },
+  {
     "id": "chemistry-2003-q45",
     "teachKey": "chemistry-2003-q45",
     "year": 2003,
@@ -874,7 +1080,7 @@ QUESTION_BANK.chemistry.push(...[
       "CH₂O",
       "C₃H₆O₃",
       "C₆H₁₂O₆",
-      "C₄H₆O₃"
+      "C₆H₆O₃"
     ],
     "answer": 2,
     "explanation": "The percentage composition gives the empirical ratio CH₂O, of mass 30. The molecular mass is 180, six times that, giving C₆H₁₂O₆.",

@@ -312,3 +312,38 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
 });
 
 Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2004-q36":"chemistry-hydrogen-oxygen"});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2002-q5": "chemistry-separation",
+  "chemistry-2002-q13": "chemistry-hydrogen-oxygen",
+  "chemistry-2002-q14": "chemistry-polymer-materials",
+  "chemistry-2002-q17": "chemistry-alkanols",
+  "chemistry-2002-q19": "chemistry-polymer-materials",
+  "chemistry-2002-q42": "chemistry-acids-bases"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2003-q9": "chemistry-atomic-models-quantum",
+  "chemistry-2003-q13": "chemistry-environmental-pollution",
+  "chemistry-2003-q15": "chemistry-alkanoates-soaps",
+  "chemistry-2003-q22": "chemistry-reaction-rates",
+  "chemistry-2003-q26": "chemistry-equilibrium",
+  "chemistry-2003-q39": "chemistry-nitrogen",
+  "chemistry-2003-q43": "chemistry-alkanoates-soaps",
+  "chemistry-2003-q44": "chemistry-alkanoates-soaps"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2004-q30": "chemistry-water-solubility",
+  "chemistry-2004-q46": "chemistry-bonding"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2005-q5": "chemistry-redox",
+  "chemistry-2005-q24": "chemistry-environmental-pollution"
+});
+
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2001-q29": "chemistry-nitrogen-oxidation-no-reactions",
+  "chemistry-2005-q5": "chemistry-nitrogen-oxidation-no-reactions"
+});

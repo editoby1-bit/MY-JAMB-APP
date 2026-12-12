@@ -761,26 +761,28 @@
         "past-questions/img/chemistry-2001-shells.svg",
         "past-questions/img/chemistry-2001-solubility.svg",
         "past-questions/img/chemistry-2002-q34.svg",
+        "past-questions/img/chemistry-2003-q22.svg",
+        "past-questions/img/chemistry-2003-q39.svg",
         "past-questions/img/chemistry-2004-q36.svg",
         "past-questions/img/chemistry-2005-q43.svg"
       ],
       "years": {
         "2001": 50,
-        "2002": 44,
-        "2003": 42,
-        "2004": 48,
-        "2005": 48
+        "2002": 50,
+        "2003": 50,
+        "2004": 50,
+        "2005": 50
       },
-      "count": 287,
-      "repeats": 0,
+      "count": 305,
+      "repeats": 1,
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 8,
-        "none": 8
+        "multi": 13,
+        "none": 10
       },
-      "gameCount": 271,
-      "memoryCount": 109
+      "gameCount": 282,
+      "memoryCount": 113
     },
     "geography": {
       "scripts": [
@@ -2278,8 +2280,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "ac6a1c9ca83f8c280a38757e3301eb2578ec8d11b3b3f11afaea154eb0053bdb",
-      "bytes": 13935
+      "sha256": "7d9d6b229b22b005eaa4ebd0efa464c9405f7532fc949faccf628f4a28f6db26",
+      "bytes": 15282
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2370,12 +2372,12 @@
       "bytes": 1350
     },
     "past-questions/chemistry-2001.js": {
-      "sha256": "8952c56e369da4cd696a9768b1ba2ca5f8f50cb2245e28828007aeb07c519ce9",
-      "bytes": 33260
+      "sha256": "3b0ffdd501fb7fa91076394906ad7247e3704414bb1a5b6d89aad4a52f85cfa6",
+      "bytes": 33288
     },
     "teach/chemistry.js": {
-      "sha256": "9efa78f9b78657955b48adbf43ce824600cdcac6ac514cdf780f9b32cc634a0c",
-      "bytes": 37877
+      "sha256": "6161ebb4bfe3400c4cb5261ddcf50c4b53addb5976baf9bd014738c382a2a643",
+      "bytes": 41903
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2690,24 +2692,24 @@
       "bytes": 1202
     },
     "past-questions/chemistry-2005.js": {
-      "sha256": "401e070f63a3ebf8143b96ae5062ba239f18d8763f2a570930a312fe638c8266",
-      "bytes": 36617
+      "sha256": "8c250730c96766f3453f478d8cb050ee48993e37026c6ff98a06fc7ab90efa4c",
+      "bytes": 38815
     },
     "past-questions/img/chemistry-2005-q43.svg": {
       "sha256": "4a018033f61a22401d36090222bce876b879ebb7fd58bc2aeb5595ac0afabcb1",
       "bytes": 930
     },
     "past-questions/chemistry-2002.js": {
-      "sha256": "1990660ff1f07b59b68e2c8f3ee48f9f6961d7cfe4275db1821529f9feaeeee1",
-      "bytes": 32886
+      "sha256": "cc31083ea547793ca77391ef0846982022ddef6305ff5450edb7f82d4c250ccb",
+      "bytes": 39301
     },
     "past-questions/chemistry-2003.js": {
-      "sha256": "8659b6e147454094e201d6ab7034482c4a9feb85b49252c054eba287fae2a09e",
-      "bytes": 29588
+      "sha256": "7b115303768193d1e476d5324420a2dd3122ce09b846dbb22559bcb836d326f4",
+      "bytes": 37572
     },
     "past-questions/chemistry-2004.js": {
-      "sha256": "fb37fde8191a6e00056f9ca11892cafcd4f758d116e4ff62055e51757282f5ef",
-      "bytes": 33401
+      "sha256": "89308855b79e1f26590badea35939b3921e64bf1f937d9503bed912d402191c0",
+      "bytes": 35339
     },
     "past-questions/img/chemistry-2002-q34.svg": {
       "sha256": "0a5e7b8fbf7b83a1c3738199bf24fa537af4310857d7be05e351e8a62d2df7ec",
@@ -2716,7 +2718,15 @@
     "past-questions/img/chemistry-2004-q36.svg": {
       "sha256": "21e1d1171e2af607fe107fc804096fa0c5816c27519dc2f0e95712f04ea94047",
       "bytes": 1027
+    },
+    "past-questions/img/chemistry-2003-q22.svg": {
+      "sha256": "80759fba9f8d2a4a5c97c14aad2ac34720731c6272738912a18c9e23a0c81894",
+      "bytes": 921
+    },
+    "past-questions/img/chemistry-2003-q39.svg": {
+      "sha256": "e699213f5db41ad40a9232a7236e436b10ace7f2aeb97d52a8fa20d7565b9ad8",
+      "bytes": 1082
     }
   },
-  "version": "60dcd63438aa22b2"
+  "version": "97a566b34afd0052"
 }

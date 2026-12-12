@@ -624,8 +624,13 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 0,
     "explanation": "Nitrogen starts at +2 in NO. It rises to +3 in NOBr and NOCl and +4 in NO₂, so A, C and D all qualify.",
     "topic": "redox",
-    "keyVerdict": "noanswer",
-    "answerNote": "The original question does not have a uniquely defensible answer. Any submitted choice earns neutral credit. A blank earns zero."
+    "keyVerdict": "multiple",
+    "answerNote": "Nitrogen increases from +2 in NO to +3 in NOBr and NOCl and to +4 in NO₂; A, C and D are all accepted.",
+    "alsoAccept": [
+      2,
+      3
+    ],
+    "keyAnswer": "D"
   },
   {
     "id": "chemistry-2001-q30",
@@ -1068,9 +1073,13 @@ QUESTION_BANK.chemistry.push(...[
       "hydrogen"
     ],
     "answer": 0,
-    "explanation": "Complete combustion produces carbon dioxide and water. A and B give the identical carbon oxide, so no unique choice can be scored.",
+    "explanation": "Complete combustion produces carbon dioxide and water. Both A and B print carbon(IV) oxide, so either option is accepted.",
     "topic": "carbon",
-    "keyVerdict": "noanswer",
-    "answerNote": "The original question does not have a uniquely defensible answer. Any submitted choice earns neutral credit. A blank earns zero."
+    "keyVerdict": "multiple",
+    "answerNote": "Options A and B both print carbon(IV) oxide, so both are accepted.",
+    "alsoAccept": [
+      1
+    ],
+    "keyAnswer": "A"
   }
 ]);

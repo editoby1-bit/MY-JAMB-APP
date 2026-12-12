@@ -322,3 +322,35 @@ Object.assign(window.TEACH_ME.chemistry, {
 });
 
 Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q36":"Alkaline pyrogallol absorbs oxygen, and anhydrous calcium chloride removes water vapour. Nitrogen, carbon dioxide and the noble gases remain among the gases leaving at X."});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q5": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
+  "chemistry-2002-q13": "A major industrial use of hydrogen is the manufacture of ammonia by the Haber process. Hydrogen is also used for hydrogenating oils and making methanol.",
+  "chemistry-2002-q14": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice.",
+  "chemistry-2002-q17": "Dehydration of 2-methylbutan-2-ol favours the more substituted alkene 2-methylbut-2-ene. The scanned answer structures are damaged; these are reconstructed from a second copy.",
+  "chemistry-2002-q19": "Nylon and polyethylene are synthetic polymers; keratin and haemoglobin are naturally occurring proteins. The scan prints “creatine”; a second copy reads keratin, which fits the context.",
+  "chemistry-2002-q42": "At 25 °C, [H⁺][OH⁻] = 10⁻¹⁴. The first value gives [H⁺] = 10⁻² mol dm⁻³ and pH 2. The source wording “only hydroxyl ions” is chemically incomplete."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2003-q9": "H, N and O have unpaired electrons; Zn has filled subshells. Thus both I and II and I and III are paramagnetic pairs. The scan duplicates C and D.",
+  "chemistry-2003-q13": "Warming can increase atmospheric water vapour and can contribute to flooding through sea-level rise and heavier rainfall. Both C and D can occur.",
+  "chemistry-2003-q15": "Synthetic detergents may have sulfonate or sulfate ionic groups. The source does not specify enough conditions to distinguish both detergent groups or guarantee faster dissolving than every soap.",
+  "chemistry-2003-q22": "Carbon dioxide starts at zero and increases as the reaction proceeds; for finite reactants it eventually levels off. Curve N shows that pattern.",
+  "chemistry-2003-q26": "Higher pressure favours the side with fewer moles of gas. C goes from three moles to two. Option B is restored from another copy; the scan appears to contain an unbalanced misprint and option D is cut off.",
+  "chemistry-2003-q39": "Heating lead nitrate produces NO₂ and oxygen. In the freezing mixture much of the NO₂ dimerises and condenses as N₂O₄, while oxygen passes on.",
+  "chemistry-2003-q43": "Plant-ash leachates commonly contain soluble alkaline potassium compounds, particularly potassium carbonate, used in traditional soap making. The exact composition varies with ash and preparation.",
+  "chemistry-2003-q44": "The butanoate portion is C₃H₇COO– and the ethyl portion is –C₂H₅, so the formula is C₃H₇COOC₂H₅."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2004-q30": "The portion that dissolves forms a solution; excess undissolved solid may remain when the solution is saturated.",
+  "chemistry-2004-q46": "Carbon has four valence electrons and commonly forms four bonds. Hybridisation models explain bonding geometry, but the wording does not give a precise general explanation of tetravalence."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2005-q5": "Nitrogen is +2 in NO and +4 in NO₂. If the printed NOCl₂ and NOBr₂ formulae are interpreted with O = −2 and halogens = −1, nitrogen is also formally +4 in B and D. Those formulas differ from commonly published NOCl and NOBr versions.",
+  "chemistry-2005-q24": "All listed gases can be hazardous at sufficient exposure. A claim that one is “most dangerous” depends on concentration, duration and other conditions, which the question does not state."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2001-q50":"Complete combustion produces carbon dioxide and water. Both A and B print carbon(IV) oxide, so either option is accepted."});

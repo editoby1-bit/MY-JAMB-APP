@@ -1,4 +1,4 @@
-// Candidate source items; remaining questions are held for review.
+// Candidate source items; review source and rulings before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2002-q1",
@@ -90,6 +90,32 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 2,
     "explanation": "In 100 g the oxygen is 39.16 g. Dividing by atomic masses gives about 0.816 mol K, 0.816 mol Cl and 2.448 mol O. The simplest ratio is 1:1:3, or KClO₃.",
     "topic": "mole"
+  },
+  {
+    "id": "chemistry-2002-q5",
+    "teachKey": "chemistry-2002-q5",
+    "year": 2002,
+    "paperQuestion": 5,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "question": "A little trichloromethane (b.p. 60 °C) is added to a large quantity of ethanol (b.p. 78 °C). The most probable boiling range of the resultant mixture is",
+    "options": [
+      "60–78 °C",
+      "69–70 °C",
+      "70–74 °C",
+      "82–84 °C"
+    ],
+    "answer": 0,
+    "explanation": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
+    "topic": "separation",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
+    "reference": "https://www.thevespiary.org/library/Files_Uploaded_by_Users/Sedit/Journal%20of%20Chemical%20Education%20%28797Megs%29/Solvents/Industrial%20Solvent%20Handbook.pdf"
   },
   {
     "id": "chemistry-2002-q6",
@@ -246,6 +272,53 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "alkynes"
   },
   {
+    "id": "chemistry-2002-q13",
+    "teachKey": "chemistry-2002-q13",
+    "year": 2002,
+    "paperQuestion": 13,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "question": "The most important use of hydrogen is in the",
+    "options": [
+      "manufacture of methyl alcohol",
+      "manufacture of ethyl alcohol",
+      "hydrogenation of oils",
+      "manufacture of ammonia"
+    ],
+    "answer": 3,
+    "explanation": "A major industrial use of hydrogen is the manufacture of ammonia by the Haber process. Hydrogen is also used for hydrogenating oils and making methanol.",
+    "topic": "hydrogen-oxygen"
+  },
+  {
+    "id": "chemistry-2002-q14",
+    "teachKey": "chemistry-2002-q14",
+    "year": 2002,
+    "paperQuestion": 14,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "B",
+    "question": "Which of the following polymers is suitable for packaging and electrical insulation?",
+    "options": [
+      "Polyethene",
+      "Polystyrene",
+      "Polyamide",
+      "Polycarbonate"
+    ],
+    "answer": 0,
+    "explanation": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice.",
+    "topic": "polymer-materials",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "B",
+    "answerNote": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice."
+  },
+  {
     "id": "chemistry-2002-q15",
     "teachKey": "chemistry-2002-q15",
     "year": 2002,
@@ -290,6 +363,30 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "industry"
   },
   {
+    "id": "chemistry-2002-q17",
+    "teachKey": "chemistry-2002-q17",
+    "year": 2002,
+    "paperQuestion": 17,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "B",
+    "question": "The major product of dehydration of CH₃–C(OH)(CH₃)–CH₂–CH₃ is",
+    "options": [
+      "CH₃–CH(CH₃)–CH₂–CH₃",
+      "CH₃–C(CH₃)=CH–CH₃",
+      "CH₃–CH(CH₃)–CH=CH₂",
+      "CH₃–CH₂–C(=CH₂)–CH₃"
+    ],
+    "answer": 1,
+    "explanation": "Dehydration of 2-methylbutan-2-ol favours the more substituted alkene 2-methylbut-2-ene. The scanned answer structures are damaged; these are reconstructed from a second copy.",
+    "topic": "alkanols",
+    "reference": "https://stepwise.ng/papers/jamb-chemistry-2002-ume/",
+    "editedQuestion": true
+  },
+  {
     "id": "chemistry-2002-q18",
     "teachKey": "chemistry-2002-q18",
     "year": 2002,
@@ -310,6 +407,33 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Hexane has five constitutional isomers: hexane, two methylpentanes and two dimethylbutanes.",
     "topic": "alkanes"
+  },
+  {
+    "id": "chemistry-2002-q19",
+    "teachKey": "chemistry-2002-q19",
+    "year": 2002,
+    "paperQuestion": 19,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "B",
+    "question": "Which pairs are synthetic and natural macromolecules respectively?",
+    "options": [
+      "Nylon and polyethylene; keratin and haemoglobin",
+      "Nylon and keratin; polyethylene and haemoglobin",
+      "Polyethylene and keratin; nylon and haemoglobin",
+      "Haemoglobin and nylon; keratin and polyethylene"
+    ],
+    "answer": 0,
+    "explanation": "Nylon and polyethylene are synthetic polymers; keratin and haemoglobin are naturally occurring proteins. The scan prints “creatine”; a second copy reads keratin, which fits the context.",
+    "topic": "polymer-materials",
+    "keyVerdict": "corrected",
+    "keyAnswer": "B",
+    "answerNote": "Nylon and polyethylene are synthetic polymers; keratin and haemoglobin are naturally occurring proteins. The scan prints “creatine”; a second copy reads keratin, which fits the context.",
+    "reference": "https://stepwise.ng/papers/jamb-chemistry-2002-ume/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2002-q20",
@@ -820,6 +944,33 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 2,
     "explanation": "Dry cobalt(II) chloride is blue; water changes it to hydrated cobalt(II) chloride, which is pink.",
     "topic": "qualitative-tests"
+  },
+  {
+    "id": "chemistry-2002-q42",
+    "teachKey": "chemistry-2002-q42",
+    "year": 2002,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2002",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "D",
+    "question": "Which aqueous solution, identified by its hydroxide concentration, is most clearly acidic and reacts with magnesium to release hydrogen?",
+    "options": [
+      "1.0 × 10⁻¹² mol dm⁻³",
+      "1.0 × 10⁻⁶ mol dm⁻³",
+      "1.0 × 10⁻⁴ mol dm⁻³",
+      "1.0 × 10⁻² mol dm⁻³"
+    ],
+    "answer": 0,
+    "explanation": "At 25 °C, [H⁺][OH⁻] = 10⁻¹⁴. The first value gives [H⁺] = 10⁻² mol dm⁻³ and pH 2. The source wording “only hydroxyl ions” is chemically incomplete.",
+    "topic": "acids-bases",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "At 25 °C, [H⁺][OH⁻] = 10⁻¹⁴. The first value gives [H⁺] = 10⁻² mol dm⁻³ and pH 2. The source wording “only hydroxyl ions” is chemically incomplete.",
+    "reference": "https://stepwise.ng/q/jamb-chemistry-2002-ume-q42/",
+    "editedQuestion": true
   },
   {
     "id": "chemistry-2002-q43",

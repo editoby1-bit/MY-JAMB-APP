@@ -1,4 +1,4 @@
-// Candidate source items; remaining questions are held for review.
+// Candidate source items; review source and rulings before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2004-q1",
@@ -660,6 +660,31 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "titration"
   },
   {
+    "id": "chemistry-2004-q30",
+    "teachKey": "chemistry-2004-q30",
+    "year": 2004,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2004",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      5
+    ],
+    "printedKey": "C",
+    "question": "Calcium tetraoxosulphate(VI) dissolves in water only sparingly to form a",
+    "options": [
+      "colloid",
+      "solution",
+      "suspension",
+      "precipitate"
+    ],
+    "answer": 1,
+    "explanation": "The portion that dissolves forms a solution; excess undissolved solid may remain when the solution is saturated.",
+    "topic": "water-solubility",
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "The portion that dissolves forms a solution; excess undissolved solid may remain when the solution is saturated."
+  },
+  {
     "id": "chemistry-2004-q31",
     "teachKey": "chemistry-2004-q31",
     "year": 2004,
@@ -992,6 +1017,31 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Activated charcoal adsorbs coloured impurities on its large surface.",
     "topic": "carbon"
+  },
+  {
+    "id": "chemistry-2004-q46",
+    "teachKey": "chemistry-2004-q46",
+    "year": 2004,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2004",
+    "sourceFile": "CHEMISTRY QUESTIONS 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "D",
+    "question": "Carbon is tetravalent because",
+    "options": [
+      "the 2s and 2p atomic orbital hybridized",
+      "all the atomic orbitals of carbon hybridize",
+      "the electrons in all the orbitals of carbon are equivalent",
+      "the electrons in both the 2s and 2p orbital are equivalent"
+    ],
+    "answer": 0,
+    "explanation": "Carbon has four valence electrons and commonly forms four bonds. Hybridisation models explain bonding geometry, but the wording does not give a precise general explanation of tetravalence.",
+    "topic": "bonding",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "Carbon has four valence electrons and commonly forms four bonds. Hybridisation models explain bonding geometry, but the wording does not give a precise general explanation of tetravalence."
   },
   {
     "id": "chemistry-2004-q47",
