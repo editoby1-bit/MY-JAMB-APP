@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="220" viewBox="0 0 445 220" role="img">
+<title>Ciliated single-celled organism with four labelled structures</title>
+<style>path,circle,ellipse{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M45 112Q61 85 127 81Q212 67 288 92Q328 107 326 136Q320 167 264 160Q225 153 204 169Q175 189 126 180Q74 173 45 148Q27 131 45 112Z" stroke-dasharray="2 3" stroke-width="5"/>
+<path d="M45 112Q61 85 127 81Q212 67 288 92Q328 107 326 136Q320 167 264 160Q225 153 204 169Q175 189 126 180Q74 173 45 148Q27 131 45 112ZM165 158q20-16 45-13q8 1 17 6"/>
+<ellipse cx="177" cy="116" rx="14" ry="19"/><circle cx="201" cy="113" r="6"/>
+<path d="M71 142l20-19m-13-2 4 27m-12-12 23 3m-17-11 12 16m180-12 19-21m-14 0 9 27m-15-12 27-4m-25-8 21 17"/>
+<circle cx="111" cy="109" r="8"/><circle cx="132" cy="147" r="7"/><circle cx="231" cy="116" r="7"/><circle cx="251" cy="142" r="6"/>
+<path d="M111 101V52m66 44V52m24 55 17-55m67 72h88"/>
+<text x="108" y="45">I</text><text x="171" y="45">II</text><text x="211" y="45">III</text><text x="380" y="129">IV</text>
+</svg>

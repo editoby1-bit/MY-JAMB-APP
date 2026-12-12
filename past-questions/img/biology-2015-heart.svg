@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="196" viewBox="0 0 305 196" role="img">
+<title>Heart diagram with four labelled structures</title>
+<style>path,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M79 66Q58 80 60 110Q66 163 121 181Q155 185 182 148Q196 118 183 80Q173 57 142 61Q133 45 111 50Q91 50 79 66Z"/>
+<path d="M101 62Q81 70 83 98q20-9 34-2Q115 72 101 62m-14 39Q67 113 83 144Q105 165 120 158Q111 141 110 101m20-10Q134 69 159 72Q182 76 181 97Q157 89 140 98m18-3Q188 106 169 145Q155 169 127 166Q139 145 136 103m-12-12q-11 28 0 72M87 68L69 49l-2-24m23 37L78 40l-2-17m36 29q-11-22 3-30l6-16m1 47q-2-19 9-25l5-18m-4 49q9-20 24-24l5-18m-12 42q15-15 34-12l8 10"/>
+<path d="M34 95l53-12m-53 42 64-16m62-60 87-7m-69 77h69"/>
+<text x="19" y="99">I</text><text x="14" y="130">II</text><text x="254" y="46">III</text><text x="254" y="124">IV</text>
+</svg>

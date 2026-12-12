@@ -10,7 +10,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The part labelled II is the __.",
+    "question": "Use the diagram above.\nThe part labelled II is the __.",
     "options": [
       "nucleus",
       "eyespot",
@@ -33,7 +33,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The part responsible for photosynthesis is labelled __.",
+    "question": "Use the diagram above.\nThe part responsible for photosynthesis is labelled __.",
     "options": [
       "III",
       "IV",
@@ -100,7 +100,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The organs for attachments to the lining of the host’s intestine are labelled __.",
+    "question": "Use the diagram above.\nThe organs for attachments to the lining of the host’s intestine are labelled __.",
     "options": [
       "II and III",
       "III and IV",
@@ -123,7 +123,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The young proglottid is represented by __.",
+    "question": "Use the diagram above.\nThe young proglottid is represented by __.",
     "options": [
       "III",
       "IV",
@@ -234,7 +234,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The part labelled I is the __.",
+    "question": "Use the diagram above.\nThe part labelled I is the __.",
     "options": [
       "xylem",
       "phloem",
@@ -257,7 +257,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The diagram is the transverse section of a __.",
+    "question": "Use the diagram above.\nThe diagram is the transverse section of a __.",
     "options": [
       "monocotyledonous stem",
       "dicotyledonous stem",

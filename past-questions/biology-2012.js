@@ -10,7 +10,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       2
     ],
-    "question": "The organelle responsible for heredity is labelled __.",
+    "question": "Use the diagram above.\nThe organelle responsible for heredity is labelled __.",
     "options": [
       "I",
       "II",
@@ -33,7 +33,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       2
     ],
-    "question": "The part labelled IV is the __.",
+    "question": "Use the diagram above.\nThe part labelled IV is the __.",
     "options": [
       "mitochondrion",
       "cell wall",
@@ -389,7 +389,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "Arrows represent directional movement of materials. Transportation in the xylem is represented by __.",
+    "question": "Use the diagram above.\nArrows represent directional movement of materials. Transportation in the xylem is represented by __.",
     "options": [
       "I",
       "II",
@@ -412,7 +412,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The arrow labelled II represents the __.",
+    "question": "Use the diagram above.\nThe arrow labelled II represents the __.",
     "options": [
       "release of oxygen",
       "intake of carbon (IV) oxide",
@@ -501,7 +501,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The developing embryo is usually contained in the part labelled __.",
+    "question": "Use the diagram above.\nThe developing embryo is usually contained in the part labelled __.",
     "options": [
       "IV",
       "III",
@@ -524,7 +524,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The function of the part labelled III is to __.",
+    "question": "Use the diagram above.\nThe function of the part labelled III is to __.",
     "options": [
       "produce egg cells",
       "protect sperms during fertilization",
@@ -826,7 +826,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The graph illustrates __.",
+    "question": "Use the diagram above.\nThe graph illustrates __.",
     "options": [
       "the highest frequency for height of 2 metres",
       "a discontinuously varying character",
@@ -849,7 +849,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       3
     ],
-    "question": "The largest number of cassava plants has an approximate height of __.",
+    "question": "Use the diagram above.\nThe largest number of cassava plants has an approximate height of __.",
     "options": [
       "1.4 m",
       "1.6 m",
@@ -961,7 +961,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       4
     ],
-    "question": "The type of interaction shown is referred to as __.",
+    "question": "Use the diagram above.\nThe type of interaction shown is referred to as __.",
     "options": [
       "inter-specific competition",
       "intra-specific competition",
@@ -984,7 +984,7 @@ QUESTION_BANK.biology.push(...[
     "sourcePages": [
       4
     ],
-    "question": "In the diagram, which of the following statement is true of the interaction?",
+    "question": "Use the diagram above.\nIn the diagram, which of the following statement is true of the interaction?",
     "options": [
       "P. aurelia is better adapted for obtaining food than P. caudatum",
       "P. caudatum is better adapted for obtaining food than P. aurelia",

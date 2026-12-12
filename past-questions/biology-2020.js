@@ -614,7 +614,7 @@ QUESTION_BANK.biology.push(...[
     "keyVerdict": "noanswer",
     "keyAnswer": "C",
     "answerNote": "Darwin discussed variation, competition and differential survival in natural selection. He also explicitly considered effects of use and disuse in On the Origin of Species. Use and disuse is associated most strongly with Lamarck, but that is a different claim from saying Darwin did not consider it.",
-    "reference": "https://www.gutenberg.org/files/1228/1228-h/1228-h.htm"
+    "reference": "Charles Darwin, On the Origin of Species, Chapter V, Laws of Variation (https://www.gutenberg.org/files/1228/1228-h/1228-h.htm)"
   },
   {
     "id": "biology-2020-q28",

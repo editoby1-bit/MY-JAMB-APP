@@ -1,35 +1,27 @@
-# Biology 2011–2020 source intake
+# Biology 2011–2020 import
 
-The supplied `BIOLOGY QUESTIONS FROM 2011 TO 2020.pdf` contains 13 image-only scan pages. The publisher letters are in the separately supplied `BIOLOGY ANSWERS FROM 20012020.pdf`. The key is source provenance. Review every answer before assigning a scoring verdict.
+The supplied `BIOLOGY QUESTIONS FROM 2011 TO 2020.pdf` contains 13 scanned pages. The publisher key is in the separately supplied `BIOLOGY ANSWERS FROM 20012020.pdf`. Some scan pages contain the end of one paper and the start of the next. Both printed year headings and question ranges were checked, including the 2018–2020 shared pages.
 
-| Year | PDF pages | Numbering protocol |
-| --- | --- | --- |
-| 2011 | 1–2 | Exclude the printed Q1 booklet-type prompt. |
-| 2012 | 2–4 | Omit printed Q1. Preserve numbering from Q2. |
-| 2013 | 4–5 | Omit printed Q1. Preserve numbering from Q2. |
-| 2014 | 5–6 | Omit printed Q1. Preserve numbering from Q2. |
-| 2015 | 7–8 | Use printed numbers. |
-| 2016 | 8–9 | Use printed numbers. |
-| 2017 | 9–10 | Use printed numbers. |
-| 2018 | 10–11 | Use printed numbers. |
-| 2019 | 11–12 | Use printed numbers. |
-| 2020 | 12–13 | Use printed Q1–40. |
+| Year | PDF pages | Printed slots included | Playable | Figures used | Corrected keys | Multiple answers | Neutral credit |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| [2011](biology-2011-review.md) | 1–2 | Q2–50 | 49 | 2 | 1 | 0 | 3 |
+| [2012](biology-2012-review.md) | 2–4 | Q2–50 | 49 | 5 | 2 | 2 | 0 |
+| [2013](biology-2013-review.md) | 4–5 | Q2–50 | 49 | 1 | 1 | 6 | 4 |
+| [2014](biology-2014-review.md) | 5–6 | Q2–50 | 49 | 3 | 1 | 3 | 1 |
+| [2015](biology-2015-review.md) | 7–8 | Q1–50 | 50 | 9 | 2 | 5 | 5 |
+| [2016](biology-2016-review.md) | 8–9 | Q1–50 | 50 | 1 | 0 | 2 | 1 |
+| [2017](biology-2017-review.md) | 9–10 | Q1–40 | 40 | 4 | 3 | 1 | 2 |
+| [2018](biology-2018-review.md) | 10–11 | Q1–40 | 40 | 0 | 0 | 2 | 3 |
+| [2019](biology-2019-review.md) | 11–12 | Q1–40 | 40 | 2 | 0 | 1 | 0 |
+| [2020](biology-2020-review.md) | 12–13 | Q1–40 | 40 | 1 | 1 | 3 | 6 |
+| Total | | | **456** | **27 distinct** | **11** | **25** | **25** |
 
-A shared scan page can contain the preceding year's tail. Match the printed year heading before intake. This batch starts from the verified 2001–2010 release. Work on separate year files, retain the previous papers and mark genuine source gaps or defective scoring explicitly. Compare recurring questions with the existing repeat groups after scoring.
+The four excluded Q1 slots are booklet prompts for 2011–2014. No playable source slot is missing. The 2019 and 2020 vertebra questions share one SVG. Each occurrence has its own stable ID and retains its printed number. Every question has a prepared Teach Me explanation, a Key Points mapping and its publisher-key provenance. Verified alternatives and neutral cases use the app’s established scoring. The paper reviews give the individual decisions and evidence.
 
-## Verification checkpoint
+The supplied 2017 flower scan does not establish both labelled answers. Q35–36 are included with neutral credit. A clearer parallel copy would allow both leader positions to be checked. Similarly, 2015 Q49 uses neutral credit because the monochrome scan does not establish a colour pattern. The 2019 DNA figure retains its original backbone pointer and explains why phosphate is the only listed backbone constituent. These remaining source limitations do not require a provisional keyed mark.
 
-| Year | Status | Exact continuation point |
-| --- | --- | --- |
-| 2011 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2011-review.md). |
-| 2012 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2012-review.md). |
-| 2013 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2013-review.md). |
-| 2014 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2014-review.md). |
-| 2015 | All 50 printed items transcribed and independently drafted | Review disputed keys and complete scan-based redraws for Q33–50 on PDF pages 7–8. Then integrate and test the full paper. |
-| 2016 | Scan and key available | Begin item-level review at the 2016 heading on PDF page 8. |
-| 2017 | Scan and key available | Begin item-level review at the 2017 heading on PDF page 9. |
-| 2018 | Scan and key available | Begin item-level review at the 2018 heading on PDF page 10. |
-| 2019 | Scan and key available. Two figure groups located. | Begin item-level review at the 2019 heading on PDF page 11. Q18–19 share the 2020 Q16–17 illustration. For Q40, check whether the supplied DNA illustration identifies a specific chemical component at label II. |
-| 2020 | 40 playable questions verified | Included in local checkpoint. See [paper review](biology-2020-review.md). |
+## Verification and continuation
 
-The local manifest covers 236 questions added in this checkpoint. The mobile offline app check passed for those papers, including printed numbers, options, figures, prepared Teach Me and scoring with accepted alternatives and neutral credit. The Biology preview and topic-practice verdict regressions also passed. Finish each outstanding paper, extend repeat checks across the full batch, and rerun app checks before release. Production remains on the previous release.
+- Static checks cover all manifest hashes, stable ID uniqueness, printed numbering, option indexes, referenced images, repeat groups and the Key Points and Teach Me joins. The Biology-only regeneration was compared against the current main manifest for all other subjects.
+- Browser coverage uses the actual app at phone width. All ten papers entered through the year selector, after a fresh offline reload. The checks exercised question order, printed labels, options, diagram decoding and placement, prepared Teach Me and full-paper scoring. The live Biology regression covered all 108 lessons, lesson preview parity, a dated practice card, alternate answers, neutral credit and earlier Biology papers.
+- The subject and year coverage and the next available science intake are in the [repository inventory](past-paper-inventory-2001-2020.md). The next supplied paper outside the completed Biology range is Chemistry 2002, subject to retrieving its original scan. Physics source recovery remains specific to the recorded slots in the same inventory.

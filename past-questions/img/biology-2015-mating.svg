@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="220" viewBox="0 0 445 220" role="img">
+<title>Two frogs in water with numbered labels and eggs</title>
+<style>path,circle,ellipse{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M35 80l20 2 20-2 19 2 21-1 20 3 22-2 18 2 19-3 22 4 20-1 30 1"/>
+<path d="M141 84q-12-20-32-17q-15 2-25 17m44-2q-13 13-14 42q-9 12-22 5q-8-8-19-10q-7 2-7 14l17 14 16-3q13 3 17-7l11-13 14 4m21-43q7-13 21-9q15 3 16 12q-9 13-15 26l3 10 22 12m-37-45q-19 3-16 24q2 8 20 18l-13 16-17 8m31-25q10 3 2 17l-22 29 26 16 25-6 17 6m-46-49 9 1 13-3m-77-33q-13 18-40 38"/>
+<path d="M87 101q-18 3-32-4q12 19 18 37m-6-27-13 8m15 6-13 10"/>
+<circle cx="96" cy="153" r="3"/><circle cx="90" cy="158" r="3"/><circle cx="84" cy="163" r="3"/><circle cx="77" cy="165" r="3"/>
+<path d="M178 76l67-19m-60 54h60m-77 54h77M72 116H35m44 47-38 23"/>
+<text x="252" y="61">I</text><text x="252" y="115">II</text><text x="252" y="169">III</text><text x="12" y="120">IV</text>
+<text x="7" y="200">Eggs</text>
+</svg>

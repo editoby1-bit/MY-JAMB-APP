@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="196" viewBox="0 0 305 196" role="img">
+<title>Cell diagram with four labelled structures</title>
+<style>path,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M48 25q8 11 17 6h122q8 1 11-8m-9 3v134q1 14 12 17m-14-10H64q-13 0-18 12m10-14V41q0-10-9-16M65 42h114v115H65Z"/>
+<circle cx="157" cy="119" r="19"/><circle cx="157" cy="119" r="7"/>
+<path d="M172 85c-12 0-16 5-14 10s9 5 15 2m-71 33h1m6-53h1m26 20h1m-39 5h1m-10 35h1m-10-76h1"/>
+<path d="M179 72h78m-86 21h86m-101 27h101m-86 23h86"/>
+<text x="265" y="77">I</text><text x="265" y="98">II</text><text x="265" y="125">III</text><text x="265" y="148">IV</text>
+</svg>

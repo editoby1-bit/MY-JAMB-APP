@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="199" viewBox="0 0 270 199" role="img">
+<title>Longitudinal flower section with three readable leader labels</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M77 166Q53 154 37 125Q20 96 27 62m53 104q-25-14-37-45m42 45q31-16 40-36q18-24 18-63m-17 63q13-17 15-39M78 164q-16-19-7-32q-23-16-18-34q8-13 22-14l6-21-1-23 11 0 1 23 7 19q24 6 26 30q1 13-16 22q-1 13-15 30Z"/>
+<path d="M63 123q-15 0-18-23q-7-20 7-42m67 75q12-17 5-42q-2-23-14-36m-20 34q-13 13-9 28q5 13 14 12q8-5 5-15q-3-12-10-25"/>
+<ellipse cx="53" cy="50" rx="7" ry="15" transform="rotate(24 53 50)" fill="#333"/>
+<ellipse cx="108" cy="46" rx="7" ry="15" transform="rotate(-42 108 46)" fill="#333"/>
+<circle cx="151" cy="162" r="15"/>
+<path d="M125 70h55m-43 23h43m-47 20h47" stroke-dasharray="4 3"/>
+<text x="188" y="75">I</text><text x="188" y="98">II</text><text x="188" y="118">III</text>
+</svg>
