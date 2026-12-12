@@ -613,12 +613,11 @@ QUESTION_BANK.chemistry.push(...[
       "200 kJ"
     ],
     "answer": 0,
-    "explanation": "Activation energy is the difference between the catalysed peak and the reactant energy. The scan and graph labels require careful comparison before final scoring.",
+    "explanation": "Reactants start at about 100 kJ and the catalysed path peaks at about 200 kJ. Activation energy = 200 − 100 = 100 kJ.",
     "topic": "reaction-rates",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source graph needs a faithful redraw and verification of curve labels and energy values before final scoring."
+    "reference": "https://myschool.ng/classroom/chemistry/31680",
+    "editedQuestion": true,
+    "diagram": "<img src=\"past-questions/img/chemistry-2013-q29.svg\" alt=\"Energy profile: reactants at 100 kJ, catalysed peak at 200 kJ and uncatalysed peak at 300 kJ.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2013-q30",

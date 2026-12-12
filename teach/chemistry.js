@@ -846,3 +846,5 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2013-q49": "Number the five-carbon chain from the double-bond end. The double bond starts at carbon 1 and the methyl group is on carbon 4.",
   "chemistry-2013-q50": "For 100 g, mole amounts are 5.0 C, 13.3 H and 1.67 O. Dividing by 1.67 gives approximately 3:8:1, so the empirical formula is C₃H₈O."
 });
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2013-q29":"Activation energy is the energy gap from reactants to the peak. On the catalysed path, 200 − 100 = 100 kJ. A catalyst lowers the activation energy."});
