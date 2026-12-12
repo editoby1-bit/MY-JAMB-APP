@@ -747,6 +747,7 @@
     "chemistry": {
       "scripts": [
         "past-questions/chemistry-2001.js",
+        "past-questions/chemistry-2005.js",
         "key-points-review-chemistry.js",
         "teach/chemistry.js",
         "teach/chemistry-topics.js",
@@ -758,9 +759,10 @@
         "past-questions/img/chemistry-2001-solubility.svg"
       ],
       "years": {
-        "2001": 50
+        "2001": 50,
+        "2005": 16
       },
-      "count": 105,
+      "count": 121,
       "repeats": 0,
       "lessons": 56,
       "traps": false,
@@ -768,8 +770,8 @@
         "multi": 0,
         "none": 5
       },
-      "gameCount": 100,
-      "memoryCount": 35
+      "gameCount": 116,
+      "memoryCount": 42
     },
     "geography": {
       "scripts": [
@@ -2267,8 +2269,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "f0a6235a787efbd412cf1f61479bda48f92c00103ccc27f7a4847fa3b7d8af4a",
-      "bytes": 2910
+      "sha256": "df45924aed70ca5b6cc5268d8e5452a44c12dcac7889b0c027990861f5772679",
+      "bytes": 3724
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2363,8 +2365,8 @@
       "bytes": 33260
     },
     "teach/chemistry.js": {
-      "sha256": "9935a8d9b06bfd3e587ef097634aaa2bb74c3f55f3170937894f46cd9a7887b1",
-      "bytes": 5964
+      "sha256": "c7df389a186efde4326548349e343196a77ab47b66e3aa9c24c24bd4de7e215b",
+      "bytes": 8925
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2677,7 +2679,11 @@
     "past-questions/img/biology-2007-rodent.svg": {
       "sha256": "09e374e275cfbd1e81e0a698bf5b25db4fa15d4596c9baae100ca156471f02cd",
       "bytes": 1202
+    },
+    "past-questions/chemistry-2005.js": {
+      "sha256": "9a2f99500c4382b020e17554e623af70b344cd96f8eb737612c720fa5fbea37a",
+      "bytes": 11607
     }
   },
-  "version": "2e1c24292d2378e6"
+  "version": "f3cf008746271cba"
 }
