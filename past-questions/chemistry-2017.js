@@ -123,12 +123,8 @@ QUESTION_BANK.chemistry.push(...[
       "indeterminate"
     ],
     "answer": 3,
-    "explanation": "The Gibbs energy change depends on entropy, temperature and reaction conditions, which are not fully specified.",
-    "topic": "energetics",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "explanation": "ΔG = ΔH − TΔS. The problem does not specify the entropy change or enough conditions to calculate its sign.",
+    "topic": "energetics"
   },
   {
     "id": "chemistry-2017-q7",
@@ -211,12 +207,14 @@ QUESTION_BANK.chemistry.push(...[
       "Chlorofluorocarbons"
     ],
     "answer": 0,
-    "explanation": "Atmospheric particles can act as condensation nuclei; both dust and soot may do this, so the intended choice needs review.",
+    "explanation": "Both dust and suitably aged soot particles can provide surfaces on which atmospheric water vapour condenses.",
     "topic": "environmental-pollution",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      1
+    ],
+    "keyAnswer": "B",
+    "answerNote": "Both dust and soot can act as condensation nuclei."
   },
   {
     "id": "chemistry-2017-q11",
@@ -249,20 +247,16 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       3
     ],
-    "question": "A sample turns intense yellow when warmed with concentrated trioxonitrate(V) acid. Which functional group is likely present?",
+    "question": "A protein gives a yellow colour when warmed with concentrated nitric acid in the xanthoproteic test. Which constituent is responsible?",
     "options": [
-      "–CH(NH₂)–COOH",
-      "–CHO",
-      ">C=O",
-      "–CH–NH₂"
+      "Aromatic amino-acid residues",
+      "An aldehyde group in every protein",
+      "A ketone group in every protein",
+      "Any amino group regardless of structure"
     ],
     "answer": 0,
-    "explanation": "The xanthoproteic reaction can produce a yellow colour with proteins containing aromatic amino-acid residues. The source depicts generic structures, so check whether the options and inference are sufficiently specific.",
-    "topic": "proteins-enzymes",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Check whether the depicted groups support the test unambiguously."
+    "explanation": "The xanthoproteic test detects suitable aromatic amino-acid residues in proteins. Not every amino acid gives this reaction.",
+    "topic": "proteins-enzymes"
   },
   {
     "id": "chemistry-2017-q13",
@@ -400,20 +394,16 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       3
     ],
-    "question": "Tin is unaffected by air at ordinary temperature due to its",
+    "question": "Tin resists further oxidation in air at ordinary temperature mainly because it",
     "options": [
-      "low melting point",
-      "weak electropositive character",
-      "high boiling point",
-      "white lustrous appearance"
+      "has a low melting point",
+      "forms a protective surface oxide layer",
+      "has a high boiling point",
+      "has a white lustrous appearance"
     ],
     "answer": 1,
-    "explanation": "Tin resists further oxidation in air; the source attributes this to weak electropositive character and the wording merits verification.",
-    "topic": "tin",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "explanation": "A thin surface oxide layer protects tin against rapid further attack by air at ordinary temperatures.",
+    "topic": "tin"
   },
   {
     "id": "chemistry-2017-q20",

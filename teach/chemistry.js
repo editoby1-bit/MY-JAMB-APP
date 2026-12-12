@@ -1249,3 +1249,39 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2020-q34": "Cu²⁺ needs two electrons per atom. 0.5 F deposits 0.25 mol Cu, with mass 0.25 × 63.5 = 15.875 g ≈ 15.88 g.",
   "chemistry-2020-q38": "Q = 2 × (10/64) × 96500 ≈ 30,156.3 C because each Cu²⁺ ion needs two electrons."
 });
+
+// Chemistry review rulings and source clarifications.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2002-q5": "The boiling point of a mixture of two volatile liquids depends on composition and pressure; the information given does not determine a unique option.",
+  "chemistry-2013-q8": "Gamma rays are the least directly ionizing of the three conventional alpha, beta and gamma emissions.",
+  "chemistry-2013-q15": "42 g of water occupies 42 cm³. Solubility = 24.4 × 1000/42 ≈ 581 g per dm³ of water.",
+  "chemistry-2013-q20": "Aluminium oxide is an oxide; the other named substances are salts.",
+  "chemistry-2013-q38": "Concentrated nitric acid passivates aluminium by promoting a protective oxide layer. Aluminium can corrode in other conditions.\n\nThe trap: D is too broad because aluminium is not corrosion-proof under all conditions.",
+  "chemistry-2013-q41": "Soda-lime decarboxylation produces methane: CH₃COONa + NaOH → CH₄ + Na₂CO₃.",
+  "chemistry-2014-q5": "P₂ = P₁V₁T₂/(T₁V₂) = 700 × 200 × 348/(298 × 350) ≈ 467.11 mmHg.",
+  "chemistry-2014-q15": "Moles Pb(NO₃)₂ = 16.55/331 = 0.050. The water occupies 0.100 dm³, giving 0.50 mol per dm³ of water.",
+  "chemistry-2014-q20": "pH = −log₁₀[H₃O⁺] = log₁₀(1/[H₃O⁺]).",
+  "chemistry-2014-q37": "Iron can serve as the cathode in the stated electrolytic extraction of calcium from calcium chloride.",
+  "chemistry-2014-q39": "Replacing one hydrogen in an alkane, CₙH₂ₙ₊₂, with a halogen gives CₙH₂ₙ₊₁X.",
+  "chemistry-2014-q48": "Expanded polystyrene cushions fragile items: its compressible cellular structure absorbs impact.\n\nThe trap: Lightness reduces package weight, but compressibility more directly explains the protection.",
+  "chemistry-2014-q50": "Diesel oil can be used as a fuel for industrial furnaces.",
+  "chemistry-2015-q3": "For ideal gases, enthalpy depends on temperature. Mixing them at constant temperature gives no enthalpy change.",
+  "chemistry-2015-q6": "A primary alcohol undergoes dehydrogenation: CH₃CH₂CH₂OH → CH₃CH₂CHO + H₂. Propan-2-ol instead gives propanone.",
+  "chemistry-2015-q12": "Tin ore cassiterite may be concentrated by magnetic separation of associated magnetic wolframite impurities.",
+  "chemistry-2015-q14": "The configuration is magnesium, a metal. Elemental magnesium has metallic bonding; forming ionic compounds does not make the element itself ionic.",
+  "chemistry-2015-q43": "Strong electrostatic attractions between ions generally give ionic liquids low volatility and slower evaporation than typical molecular liquids.",
+  "chemistry-2015-q45": "Both anhydrous calcium chloride and concentrated sulfuric acid can remove moisture from chlorine without being consumed as the gas-drying reagent.",
+  "chemistry-2015-q50": "Hexanedioic acid reacts with hexane-1,6-diamine to form nylon-6,6.",
+  "chemistry-2016-q6": "Propan-1-ol dehydrogenates to propanal and hydrogen; propan-2-ol instead produces propanone.",
+  "chemistry-2016-q7": "Concentrated sulfuric acid and anhydrous calcium chloride can both dry chlorine.",
+  "chemistry-2016-q10": "Hexanedioic acid reacts with hexane-1,6-diamine to form nylon-6,6.",
+  "chemistry-2016-q33": "Across a main-group period the number of valence electrons generally increases, from one to eight (except the first period, which ends at two).",
+  "chemistry-2016-q34": "Magnetic separation can remove magnetic wolframite from cassiterite, an ore of tin.",
+  "chemistry-2016-q39": "Light initiates free-radical chlorination of methane by producing chlorine radicals.",
+  "chemistry-2017-q6": "ΔG = ΔH − TΔS. The problem does not specify the entropy change or enough conditions to calculate its sign.",
+  "chemistry-2017-q10": "Both dust and suitably aged soot particles can provide surfaces on which atmospheric water vapour condenses.",
+  "chemistry-2017-q12": "The xanthoproteic test detects suitable aromatic amino-acid residues in proteins. Not every amino acid gives this reaction.",
+  "chemistry-2017-q19": "A thin surface oxide layer protects tin against rapid further attack by air at ordinary temperatures."
+});
+
+Object.assign(window.TEACH_ME.chemistry, {"chemistry-2014-q21": "Potassium hydrogensulfate, KHSO₄, is acidic in water. The zinc-containing alternative and source wording need further review."});

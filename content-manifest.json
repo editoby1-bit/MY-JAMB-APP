@@ -831,15 +831,15 @@
         "2020": 40
       },
       "count": 1008,
-      "repeats": 42,
+      "repeats": 46,
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 48,
-        "none": 14
+        "multi": 51,
+        "none": 16
       },
-      "gameCount": 909,
-      "memoryCount": 416
+      "gameCount": 934,
+      "memoryCount": 424
     },
     "geography": {
       "scripts": [
@@ -2337,8 +2337,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "423e9cab5d63aa73dd325c9b82ef6468e595cddeb25fe2119aa71c9f8f257b44",
-      "bytes": 53927
+      "sha256": "55a6a079f626e3ec27c5ff2c7e2e2a74becdb56f82c9b63e4a351d6bbeb79546",
+      "bytes": 54535
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2433,8 +2433,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "a8135bc30a3687ef4938c9d3923d801e30b9251f89d2b111b3adede0e58a02df",
-      "bytes": 146709
+      "sha256": "a369e3773f1c2c489bd8ddd1d1e604483db7498b03626ae08955bd2de8d4b34c",
+      "bytes": 151081
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2757,8 +2757,8 @@
       "bytes": 930
     },
     "past-questions/chemistry-2002.js": {
-      "sha256": "5d930fe81f60ffd98acceb84dfd9b315243265eef5cfa205257d661bfbcca374",
-      "bytes": 39172
+      "sha256": "346dea5c868604c854002a6dc2d17f975bc8d22e959d1732abe28cfbf76b27b0",
+      "bytes": 38996
     },
     "past-questions/chemistry-2003.js": {
       "sha256": "7b115303768193d1e476d5324420a2dd3122ce09b846dbb22559bcb836d326f4",
@@ -2873,8 +2873,8 @@
       "bytes": 1254
     },
     "past-questions/chemistry-2013.js": {
-      "sha256": "9d435847146d84f8d6a44a47d4b55e827a1653ed7b5bfbe3a0f49b60ce41d356",
-      "bytes": 33315
+      "sha256": "d4b2585b4da7bd7c5e31861be5fcb629387b89428d8f4425197476cb5ad90378",
+      "bytes": 32280
     },
     "past-questions/img/chemistry-2013-q4.svg": {
       "sha256": "658b7332dbf85e13de1b4f8c6501f325b73ba5cf256f7850ec6adad470e58a95",
@@ -2885,16 +2885,16 @@
       "bytes": 1208
     },
     "past-questions/chemistry-2014.js": {
-      "sha256": "ce64ca305c9fb6c850823d0571da8b8ec73eacd0f32507069798af62f54e7102",
-      "bytes": 34156
+      "sha256": "c9c984c3f8d29839e09a622c8d8c1a573c2c19be18159ce6cecdd7c0990acd40",
+      "bytes": 32643
     },
     "past-questions/img/chemistry-2014-q26.svg": {
       "sha256": "b854d4184e2cc60d9054c9b8de049ea947927822d3e9e14e939261b8a67dc986",
       "bytes": 990
     },
     "past-questions/chemistry-2015.js": {
-      "sha256": "5fffcf94b25815c2e0ec0ae6682ab8a3eac73b93c66bbae25aa04e01156f0248",
-      "bytes": 33605
+      "sha256": "2abdf4455f38118a66197c3e0c9690601fe362e54b7dffa6569fa36d0a0420b5",
+      "bytes": 32640
     },
     "past-questions/img/chemistry-2015-q9.svg": {
       "sha256": "7b35383e7074741ee638a896b9ca69dd9cd1712c5bdf3d55396bc498c1483173",
@@ -2905,8 +2905,8 @@
       "bytes": 909
     },
     "past-questions/chemistry-2016.js": {
-      "sha256": "a32220ffea38bbae7200b16050e777d3acf40e49eaddcb7b4208ead94904924d",
-      "bytes": 34703
+      "sha256": "e05eca17292d618a20d34ab585209723cf7da4e74ece3a891bc58f3f41aaf07f",
+      "bytes": 33856
     },
     "past-questions/img/chemistry-2016-q29.svg": {
       "sha256": "ddaeb7d569cc514a223354eb396a5a2a60d24b2f4cf89ac52203328b22a4feff",
@@ -2925,8 +2925,8 @@
       "bytes": 663
     },
     "past-questions/chemistry-2017.js": {
-      "sha256": "9c37a86a0736a49d5909d673457a97e81fbe63cd5b925972f78349dcbe0f5b65",
-      "bytes": 26490
+      "sha256": "799bf675b4ef04f5a4b4f3fedc581dc52f92ace52bda446fc230708d6b161c31",
+      "bytes": 25947
     },
     "past-questions/img/chemistry-2017-q29-q30.svg": {
       "sha256": "22ff232bb804453d5feb2a8ae437224248c442c6374ffd3f9f93da84e9df01a4",
@@ -2953,5 +2953,5 @@
       "bytes": 1408
     }
   },
-  "version": "a8180f1c0c8b153a"
+  "version": "39171e4f2fd1041d"
 }

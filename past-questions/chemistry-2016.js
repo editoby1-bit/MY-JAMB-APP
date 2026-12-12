@@ -115,7 +115,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       1
     ],
-    "question": "What products form when propanol is heated over a copper catalyst in the absence of oxygen?",
+    "question": "What products form when propan-1-ol is heated over a copper catalyst in the absence of oxygen?",
     "options": [
       "CH₃CH₂CHO and H₂",
       "CH₃CHO and CO₂",
@@ -123,12 +123,8 @@ QUESTION_BANK.chemistry.push(...[
       "CH₃COOH and CO₂"
     ],
     "answer": 0,
-    "explanation": "A primary alcohol undergoes dehydrogenation over hot copper: propan-1-ol forms propanal and hydrogen.",
-    "topic": "alkanols",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Propan-1-ol dehydrogenates to propanal and hydrogen; propan-2-ol instead produces propanone.",
+    "topic": "alkanols"
   },
   {
     "id": "chemistry-2016-q7",
@@ -148,12 +144,14 @@ QUESTION_BANK.chemistry.push(...[
       "sodium hydroxide"
     ],
     "answer": 0,
-    "explanation": "Concentrated sulfuric acid dries chlorine. The suitability of anhydrous calcium chloride also needs review.",
+    "explanation": "Concentrated sulfuric acid and anhydrous calcium chloride can both dry chlorine.",
     "topic": "halogens",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      1
+    ],
     "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "answerNote": "Both A and B are suitable chlorine drying agents."
   },
   {
     "id": "chemistry-2016-q8",
@@ -213,7 +211,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       1
     ],
-    "question": "The monomer of nylon is",
+    "question": "One monomer used to make nylon-6,6 is",
     "options": [
       "hydroxybenzene",
       "hexanedioic acid",
@@ -221,12 +219,8 @@ QUESTION_BANK.chemistry.push(...[
       "ethane-1,2-diol"
     ],
     "answer": 1,
-    "explanation": "Hexanedioic acid combines with hexane-1,6-diamine to form nylon-6,6; the nylon type is not specified.",
-    "topic": "polymer-materials",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Hexanedioic acid reacts with hexane-1,6-diamine to form nylon-6,6.",
+    "topic": "polymer-materials"
   },
   {
     "id": "chemistry-2016-q11",
@@ -726,7 +720,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       2
     ],
-    "question": "Which statement about the periodic table is correct?",
+    "question": "Which statement about the main-group elements of a period is correct?",
     "options": [
       "Elements in the same group have the same number of electron shells",
       "Non-metallic properties tend to decrease across each period",
@@ -734,12 +728,8 @@ QUESTION_BANK.chemistry.push(...[
       "Valence electrons increase progressively across a period"
     ],
     "answer": 3,
-    "explanation": "Across a typical main-group period, the number of valence electrons increases. Transition series need separate treatment.",
-    "topic": "periodic",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Across a main-group period the number of valence electrons generally increases, from one to eight (except the first period, which ends at two).",
+    "topic": "periodic"
   },
   {
     "id": "chemistry-2016-q34",
@@ -759,12 +749,11 @@ QUESTION_BANK.chemistry.push(...[
       "Ca"
     ],
     "answer": 1,
-    "explanation": "Magnetic separation can remove magnetic impurities from cassiterite, an ore of tin; check the source and precise separation method.",
+    "explanation": "Magnetic separation can remove magnetic wolframite from cassiterite, an ore of tin.",
     "topic": "metals",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "The reported supplied key gives copper, but the intended ore is cassiterite, an ore of tin."
   },
   {
     "id": "chemistry-2016-q35",
@@ -860,7 +849,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       2
     ],
-    "question": "CH₄(g) + Cl₂(g) → CH₂Cl₂(g) + HCl(g). Which factor principally influences the rate?",
+    "question": "CH₄(g) + 2Cl₂(g) → CH₂Cl₂(g) + 2HCl(g). Which factor principally initiates this reaction?",
     "options": [
       "Concentration",
       "Catalyst",
@@ -868,12 +857,8 @@ QUESTION_BANK.chemistry.push(...[
       "Light"
     ],
     "answer": 3,
-    "explanation": "Light initiates the free-radical chlorination of methane. The printed equation is unbalanced and requires source review.",
-    "topic": "reaction-rates",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Light initiates free-radical chlorination of methane by producing chlorine radicals.",
+    "topic": "reaction-rates"
   },
   {
     "id": "chemistry-2016-q40",

@@ -81,12 +81,8 @@ QUESTION_BANK.chemistry.push(...[
       "400.00 mmHg"
     ],
     "answer": 2,
-    "explanation": "Using P₁V₁/T₁ = P₂V₂/T₂ with temperatures 298 K and 348 K gives approximately 467 mmHg if the final volume is 350 cm³.",
+    "explanation": "P₂ = P₁V₁T₂/(T₁V₂) = 700 × 200 × 348/(298 × 350) ≈ 467.11 mmHg.",
     "topic": "gases",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, numerical assumption or choice needs further review before final scoring.",
     "editedQuestion": true
   },
   {
@@ -294,7 +290,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "16.55 g of Pb(NO₃)₂ is dissolved in 100 g of water. Estimate the concentration in mol dm⁻³. [Pb = 207, N = 14, O = 16]",
+    "question": "16.55 g of Pb(NO₃)₂ dissolves in 100 g of water. Estimate moles per dm³ of water, assuming water density is 1 g cm⁻³. [Pb = 207, N = 14, O = 16]",
     "options": [
       "0.05",
       "2.00",
@@ -302,12 +298,8 @@ QUESTION_BANK.chemistry.push(...[
       "0.50"
     ],
     "answer": 3,
-    "explanation": "Molar mass = 331 g mol⁻¹, so moles = 16.55/331 = 0.05. Approximating the solution volume as 0.100 dm³ gives 0.50 mol dm⁻³.",
-    "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, numerical assumption or choice needs further review before final scoring."
+    "explanation": "Moles Pb(NO₃)₂ = 16.55/331 = 0.050. The water occupies 0.100 dm³, giving 0.50 mol per dm³ of water.",
+    "topic": "water-solubility"
   },
   {
     "id": "chemistry-2014-q16",
@@ -415,12 +407,8 @@ QUESTION_BANK.chemistry.push(...[
       "log₁₀[H₃O⁺]"
     ],
     "answer": 1,
-    "explanation": "pH = −log₁₀[H₃O⁺] = log₁₀(1/[H₃O⁺]), for concentration expressed relative to the standard state. Check the printed minus signs in the scan.",
-    "topic": "acids-bases",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, numerical assumption or choice needs further review before final scoring."
+    "explanation": "pH = −log₁₀[H₃O⁺] = log₁₀(1/[H₃O⁺]).",
+    "topic": "acids-bases"
   },
   {
     "id": "chemistry-2014-q21",
@@ -435,17 +423,17 @@ QUESTION_BANK.chemistry.push(...[
     "question": "Which salt will turn blue litmus red?",
     "options": [
       "Sodium tetrahydroxozincate(II)",
-      "Potassium hydrogentetraoxosulphate(IV)",
+      "Potassium hydrogentetraoxosulphate(VI)",
       "Sodium trioxocarbonate(IV)",
       "Zinc chloride hydroxide"
     ],
     "answer": 1,
-    "explanation": "Potassium hydrogensulfate gives an acidic solution. The oxidation-state label in the printed salt name needs confirmation.",
+    "explanation": "Potassium hydrogensulfate, KHSO₄, is acidic in water. The zinc-containing alternative and source wording need further review.",
     "topic": "salts",
     "reviewPending": true,
     "keyVerdict": "pending",
     "keyAnswer": "not established",
-    "answerNote": "The source wording, numerical assumption or choice needs further review before final scoring."
+    "answerNote": "The corrected potassium salt is acidic; check the zinc-containing alternative before assigning a unique answer."
   },
   {
     "id": "chemistry-2014-q22",
@@ -783,12 +771,8 @@ QUESTION_BANK.chemistry.push(...[
       "iron"
     ],
     "answer": 3,
-    "explanation": "An iron cathode is used in a commonly described molten calcium chloride electrolysis setup; confirm the intended apparatus.",
-    "topic": "calcium",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "explanation": "Iron can serve as the cathode in the stated electrolytic extraction of calcium from calcium chloride.",
+    "topic": "calcium"
   },
   {
     "id": "chemistry-2014-q38",
@@ -829,12 +813,8 @@ QUESTION_BANK.chemistry.push(...[
       "CₙH₂ₙ₊₁X"
     ],
     "answer": 3,
-    "explanation": "Replacing one hydrogen in alkane CₙH₂ₙ₊₂ gives monohaloalkane CₙH₂ₙ₊₁X. Check the printed subscripts in the source.",
-    "topic": "organic-foundations",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "explanation": "Replacing one hydrogen in an alkane, CₙH₂ₙ₊₂, with a halogen gives CₙH₂ₙ₊₁X.",
+    "topic": "organic-foundations"
   },
   {
     "id": "chemistry-2014-q40",
@@ -1022,12 +1002,11 @@ QUESTION_BANK.chemistry.push(...[
       "high compressibility"
     ],
     "answer": 3,
-    "explanation": "Foamed polystyrene cushions fragile goods through deformation, but lightness and low density are related advantages; the best-answer distinction needs checking.",
+    "explanation": "Expanded polystyrene cushions fragile items: its compressible cellular structure absorbs impact.\n\nThe trap: Lightness reduces package weight, but compressibility more directly explains the protection.",
     "topic": "polymer-materials",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "The supplied key gives A, but impact cushioning is better explained by D."
   },
   {
     "id": "chemistry-2014-q49",
@@ -1068,11 +1047,7 @@ QUESTION_BANK.chemistry.push(...[
       "lubricating oil"
     ],
     "answer": 0,
-    "explanation": "Fuel oils and diesel-range fractions can be burned in industrial heating; verify the intended fraction because furnaces use several fuels.",
-    "topic": "petroleum",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+    "explanation": "Diesel oil can be used as a fuel for industrial furnaces.",
+    "topic": "petroleum"
   }
 ]);

@@ -1216,3 +1216,15 @@ Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
   "chemistry-2019-q20": "chemistry-copper-two-plus-half-faraday-mass",
   "chemistry-2020-q34": "chemistry-copper-two-plus-half-faraday-mass"
 });
+
+// Reviewed repeated 2015–2016 test points.
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2015-q6": "chemistry-propanol-copper-dehydrogenation",
+  "chemistry-2016-q6": "chemistry-propanol-copper-dehydrogenation",
+  "chemistry-2015-q12": "chemistry-tin-ore-magnetic-separation",
+  "chemistry-2016-q34": "chemistry-tin-ore-magnetic-separation",
+  "chemistry-2015-q45": "chemistry-chlorine-drying-agents",
+  "chemistry-2016-q7": "chemistry-chlorine-drying-agents",
+  "chemistry-2015-q50": "chemistry-nylon-66-acid-monomer",
+  "chemistry-2016-q10": "chemistry-nylon-66-acid-monomer"
+});

@@ -139,7 +139,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       4
     ],
-    "question": "Which emission has the least ionizing power?",
+    "question": "Among the three conventional radioactive emissions α, β and γ, which has the least ionizing power?",
     "options": [
       "α-particles",
       "X-rays",
@@ -147,12 +147,8 @@ QUESTION_BANK.chemistry.push(...[
       "β-particles"
     ],
     "answer": 2,
-    "explanation": "Gamma rays generally ionize less strongly than alpha and beta particles. X-rays are also photons, however, so comparing ionizing ability requires energy and interaction conditions.",
-    "topic": "nuclear-basics",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or an assumption requires independent verification before scoring is final."
+    "explanation": "Gamma rays are the least directly ionizing of the three conventional alpha, beta and gamma emissions.",
+    "topic": "nuclear-basics"
   },
   {
     "id": "chemistry-2013-q9",
@@ -303,7 +299,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       4
     ],
-    "question": "If 24.4 g of lead(II) trioxonitrate(V) dissolves in 42 g of water at 20 °C, calculate its solubility in g dm⁻³.",
+    "question": "If 24.4 g of lead(II) trioxonitrate(V) dissolves in 42 g of water at 20 °C, calculate its solubility in g per dm³ of water, assuming water has density 1 g cm⁻³.",
     "options": [
       "581.000",
       "0.581",
@@ -311,12 +307,8 @@ QUESTION_BANK.chemistry.push(...[
       "58.100"
     ],
     "answer": 0,
-    "explanation": "Approximating 42 g of water as 0.042 dm³ gives 24.4/0.042 ≈ 581 g dm⁻³, but the volume of the resulting solution is not stated.",
-    "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or an assumption requires independent verification before scoring is final."
+    "explanation": "42 g of water occupies 42 cm³. Solubility = 24.4 × 1000/42 ≈ 581 g per dm³ of water.",
+    "topic": "water-solubility"
   },
   {
     "id": "chemistry-2013-q16",
@@ -415,17 +407,13 @@ QUESTION_BANK.chemistry.push(...[
     "question": "Which substance is not a salt?",
     "options": [
       "Aluminium oxide",
-      "Sodium hydrogentrioxosulphate(V)",
-      "Sodium trioxocarbonate(V)",
+      "Sodium hydrogentrioxosulphate(IV)",
+      "Sodium trioxocarbonate(IV)",
       "Zinc chloride"
     ],
     "answer": 0,
-    "explanation": "Aluminium oxide is an oxide. The other options are intended as salts, though the oxidation-state labels in the source need scrutiny.",
-    "topic": "salts",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or an assumption requires independent verification before scoring is final."
+    "explanation": "Aluminium oxide is an oxide; the other named substances are salts.",
+    "topic": "salts"
   },
   {
     "id": "chemistry-2013-q21",
@@ -798,20 +786,16 @@ QUESTION_BANK.chemistry.push(...[
       4,
       5
     ],
-    "question": "Aluminium containers are frequently used to transport trioxonitrate(V) acid because aluminium",
+    "question": "Aluminium containers can be used to transport concentrated trioxonitrate(V) acid because aluminium",
     "options": [
       "has a silvery-white appearance",
       "has a low density",
-      "does not react with the acid",
-      "does not corrode"
+      "forms a protective oxide layer in the acid",
+      "does not corrode under any conditions"
     ],
-    "answer": 3,
-    "explanation": "Concentrated nitric acid can passivate aluminium by forming a protective oxide layer. The source does not state acid concentration and the two corrosion choices need review.",
-    "topic": "aluminium",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+    "answer": 2,
+    "explanation": "Concentrated nitric acid passivates aluminium by promoting a protective oxide layer. Aluminium can corrode in other conditions.\n\nThe trap: D is too broad because aluminium is not corrosion-proof under all conditions.",
+    "topic": "aluminium"
   },
   {
     "id": "chemistry-2013-q39",
@@ -865,7 +849,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "Decarboxylation of ethanoic acid produces carbon(IV) oxide and",
+    "question": "Which hydrocarbon is produced when sodium ethanoate is heated with soda lime?",
     "options": [
       "methane",
       "ethane",
@@ -873,12 +857,8 @@ QUESTION_BANK.chemistry.push(...[
       "butane"
     ],
     "answer": 0,
-    "explanation": "In the standard soda-lime decarboxylation of sodium ethanoate, methane is produced. The precise products depend on the reaction conditions.",
-    "topic": "alkanoic-acids",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The conditions or alternative choices require additional review before final scoring."
+    "explanation": "Soda-lime decarboxylation produces methane: CH₃COONa + NaOH → CH₄ + Na₂CO₃.",
+    "topic": "alkanoic-acids"
   },
   {
     "id": "chemistry-2013-q42",

@@ -52,20 +52,16 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "In which situation is ΔH zero?",
+    "question": "In which situation is ΔH zero for ideal gases at constant temperature?",
     "options": [
-      "Mixing gases at constant volume",
+      "Mixing the gases at constant volume",
       "Burning magnesium in air",
       "Burning hydrogen in oxygen",
       "Mixing acid and base"
     ],
     "answer": 0,
-    "explanation": "Mixing ideal gases has zero enthalpy change at a fixed temperature. The source does not specify ideal gases or the temperature, so the inference requires an assumption.",
-    "topic": "energetics",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, graph or assumptions require further review before final scoring."
+    "explanation": "For ideal gases, enthalpy depends on temperature. Mixing them at constant temperature gives no enthalpy change.",
+    "topic": "energetics"
   },
   {
     "id": "chemistry-2015-q4",
@@ -119,7 +115,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "What products form when propanol is heated over copper without oxygen?",
+    "question": "What products form when propan-1-ol is heated over copper without oxygen?",
     "options": [
       "CH₃CHO + CO₂",
       "CH₃CH₂CHO + H₂",
@@ -127,12 +123,8 @@ QUESTION_BANK.chemistry.push(...[
       "CH₃COOH + CO₂"
     ],
     "answer": 1,
-    "explanation": "Propan-1-ol can dehydrogenate to propanal and hydrogen. The source says propanol without distinguishing its isomers; propan-2-ol would give a different carbonyl compound.",
-    "topic": "alkanols",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, graph or assumptions require further review before final scoring."
+    "explanation": "A primary alcohol undergoes dehydrogenation: CH₃CH₂CH₂OH → CH₃CH₂CHO + H₂. Propan-2-ol instead gives propanone.",
+    "topic": "alkanols"
   },
   {
     "id": "chemistry-2015-q7",
@@ -268,12 +260,11 @@ QUESTION_BANK.chemistry.push(...[
       "Cu"
     ],
     "answer": 1,
-    "explanation": "Cassiterite can be concentrated using magnetic separation to remove magnetic impurities; confirm the intended ore-separation wording.",
+    "explanation": "Tin ore cassiterite may be concentrated by magnetic separation of associated magnetic wolframite impurities.",
     "topic": "tin",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, graph or assumptions require further review before final scoring."
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "The supplied key reports zinc; magnetic separation can remove wolframite from cassiterite, an ore of tin."
   },
   {
     "id": "chemistry-2015-q13",
@@ -314,12 +305,11 @@ QUESTION_BANK.chemistry.push(...[
       "a non-metal"
     ],
     "answer": 0,
-    "explanation": "The configuration identifies magnesium, a metal. The printed options do not clearly state that property and need review.",
+    "explanation": "The configuration is magnesium, a metal. Elemental magnesium has metallic bonding; forming ionic compounds does not make the element itself ionic.",
     "topic": "atomic",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, graph or assumptions require further review before final scoring."
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "The element is metallic, but no option states that."
   },
   {
     "id": "chemistry-2015-q15",
@@ -931,7 +921,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       8
     ],
-    "question": "In electrovalent liquids, the rate of evaporation is usually",
+    "question": "Compared with typical molecular liquids, ionic liquids generally evaporate",
     "options": [
       "slower",
       "zero",
@@ -939,12 +929,8 @@ QUESTION_BANK.chemistry.push(...[
       "constant"
     ],
     "answer": 0,
-    "explanation": "Strong ionic attractions generally reduce volatility, but the comparison and conditions are not stated.",
-    "topic": "bonding",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
+    "explanation": "Strong electrostatic attractions between ions generally give ionic liquids low volatility and slower evaporation than typical molecular liquids.",
+    "topic": "bonding"
   },
   {
     "id": "chemistry-2015-q44",
@@ -984,13 +970,15 @@ QUESTION_BANK.chemistry.push(...[
       "sodium hydroxide",
       "concentrated tetraoxosulphate(VI) acid"
     ],
-    "answer": 3,
-    "explanation": "Concentrated sulfuric acid removes moisture from chlorine. The suitability of anhydrous calcium chloride as another drying agent needs comparison.",
+    "answer": 0,
+    "explanation": "Both anhydrous calcium chloride and concentrated sulfuric acid can remove moisture from chlorine without being consumed as the gas-drying reagent.",
     "topic": "halogens",
-    "reviewPending": true,
-    "keyVerdict": "pending",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
     "keyAnswer": "not established",
-    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
+    "answerNote": "Both A and D are suitable chlorine drying agents."
   },
   {
     "id": "chemistry-2015-q46",
@@ -1088,7 +1076,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       8
     ],
-    "question": "Which is a monomer used to make nylon?",
+    "question": "Which is a monomer used to make nylon-6,6?",
     "options": [
       "benzene acid",
       "hexanedioic acid",
@@ -1096,11 +1084,7 @@ QUESTION_BANK.chemistry.push(...[
       "ethane-1,2-diol"
     ],
     "answer": 1,
-    "explanation": "Hexanedioic acid is one monomer used with hexane-1,6-diamine to make nylon-6,6. The source does not identify the nylon type.",
-    "topic": "polymer-materials",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
+    "explanation": "Hexanedioic acid reacts with hexane-1,6-diamine to form nylon-6,6.",
+    "topic": "polymer-materials"
   }
 ]);

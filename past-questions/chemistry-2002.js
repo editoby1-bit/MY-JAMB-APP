@@ -109,14 +109,13 @@ QUESTION_BANK.chemistry.push(...[
       "70–74 °C",
       "82–84 °C"
     ],
-    "answer": 0,
-    "explanation": "Boiling temperature depends on composition and pressure. Ethanol and trichloromethane form an azeotrope; without the proportions and conditions the stated options do not determine a unique narrow range.",
+    "answer": 3,
+    "explanation": "The boiling point of a mixture of two volatile liquids depends on composition and pressure; the information given does not determine a unique option.",
     "topic": "separation",
-    "keyVerdict": "pending",
-    "keyAnswer": "D",
-    "answerNote": "The options overlap and the quantities are not specified. An ethanol–chloroform mixture can also form an azeotrope, so a unique range cannot be confirmed from the information given.",
     "reference": "https://doi.org/10.1016/j.fluid.2018.03.015",
-    "reviewPending": true
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "No unique boiling range can be established from the stated amounts and boiling points."
   },
   {
     "id": "chemistry-2002-q6",
