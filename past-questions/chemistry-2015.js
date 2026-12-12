@@ -1,4 +1,4 @@
-// Partial candidate Q1–40; independent review required. Do not publish.
+// Candidate paper: independent source and ruling review required before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2015-q1",
@@ -877,5 +877,230 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 2,
     "explanation": "Sulfur dioxide forms acidic solutions in water and is an acidic oxide.",
     "topic": "sulfur"
+  },
+  {
+    "id": "chemistry-2015-q41",
+    "teachKey": "chemistry-2015-q41",
+    "year": 2015,
+    "paperQuestion": 41,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "From the graph, which salt’s solubility is shown as unaffected by temperature?",
+    "options": [
+      "NaCl",
+      "KCl",
+      "Ca(OH)₂",
+      "KNO₃"
+    ],
+    "answer": 0,
+    "explanation": "The NaCl curve is horizontal in the supplied graph, indicating no change on this schematic.",
+    "topic": "water-solubility",
+    "diagram": "<img src=\"past-questions/img/chemistry-2015-q41.svg\" alt=\"Schematic solubility curves for potassium nitrate, potassium chloride, sodium chloride and calcium hydroxide.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2015-q42",
+    "teachKey": "chemistry-2015-q42",
+    "year": 2015,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "The degree of randomness generally increases from",
+    "options": [
+      "gas to solid",
+      "gas to liquid",
+      "liquid to solid",
+      "solid to gas"
+    ],
+    "answer": 3,
+    "explanation": "Particles have many more accessible arrangements in a gas than in a solid.",
+    "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2015-q43",
+    "teachKey": "chemistry-2015-q43",
+    "year": 2015,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "In electrovalent liquids, the rate of evaporation is usually",
+    "options": [
+      "slower",
+      "zero",
+      "higher",
+      "constant"
+    ],
+    "answer": 0,
+    "explanation": "Strong ionic attractions generally reduce volatility, but the comparison and conditions are not stated.",
+    "topic": "bonding",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
+  },
+  {
+    "id": "chemistry-2015-q44",
+    "teachKey": "chemistry-2015-q44",
+    "year": 2015,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "For N₂(g) + O₂(g) ⇌ 2NO(g), ΔH is positive. Increasing temperature shifts equilibrium",
+    "options": [
+      "right and increases the equilibrium constant",
+      "right and decreases the equilibrium constant",
+      "left and leaves the constant unchanged",
+      "left and decreases the equilibrium constant"
+    ],
+    "answer": 0,
+    "explanation": "The forward reaction is endothermic, so raising temperature favours it and increases its equilibrium constant.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2015-q45",
+    "teachKey": "chemistry-2015-q45",
+    "year": 2015,
+    "paperQuestion": 45,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "Chlorine prepared from concentrated HCl and potassium tetraoxomanganate(VII) is dried with",
+    "options": [
+      "anhydrous calcium chloride",
+      "calcium oxide",
+      "sodium hydroxide",
+      "concentrated tetraoxosulphate(VI) acid"
+    ],
+    "answer": 3,
+    "explanation": "Concentrated sulfuric acid removes moisture from chlorine. The suitability of anhydrous calcium chloride as another drying agent needs comparison.",
+    "topic": "halogens",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
+  },
+  {
+    "id": "chemistry-2015-q46",
+    "teachKey": "chemistry-2015-q46",
+    "year": 2015,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "Ethanoic acid reacts with propanol to give",
+    "options": [
+      "CH₃COOCH₃",
+      "CH₃COOC₃H₇",
+      "CH₃COOC₂H₅",
+      "CH₃COOC₄H₉"
+    ],
+    "answer": 1,
+    "explanation": "Ethanoic acid and propanol form propyl ethanoate, CH₃COOC₃H₇, and water.",
+    "topic": "alkanoates-soaps",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2015-q47",
+    "teachKey": "chemistry-2015-q47",
+    "year": 2015,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "Waste gas from the iron extraction furnace is a mixture of",
+    "options": [
+      "N₂, CO and CO₂",
+      "PH₃, CO and CO₂",
+      "PH₃ and CO",
+      "CO and C"
+    ],
+    "answer": 0,
+    "explanation": "Blast-furnace gas contains mainly nitrogen, carbon monoxide and carbon dioxide.",
+    "topic": "iron"
+  },
+  {
+    "id": "chemistry-2015-q48",
+    "teachKey": "chemistry-2015-q48",
+    "year": 2015,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "What is the IUPAC name of CH₃–CH₂–CH(CH₂CH₃)–CH₂–CH(CH₃)–CH₃?",
+    "options": [
+      "4-ethyl-2-methylhexane",
+      "3-ethyl-5-methylhexane",
+      "5-methyl-3-ethylhexane",
+      "2-methyl-4-ethylhexane"
+    ],
+    "answer": 0,
+    "explanation": "Numbering from the right gives substituents at 2 and 4. List ethyl before methyl alphabetically: 4-ethyl-2-methylhexane.",
+    "topic": "alkanes",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2015-q49",
+    "teachKey": "chemistry-2015-q49",
+    "year": 2015,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "Litmus is what colour in alkaline medium?",
+    "options": [
+      "pink",
+      "red",
+      "blue",
+      "yellow"
+    ],
+    "answer": 2,
+    "explanation": "Litmus turns blue in an alkaline solution.",
+    "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2015-q50",
+    "teachKey": "chemistry-2015-q50",
+    "year": 2015,
+    "paperQuestion": 50,
+    "source": "UTME Chemistry 2015",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      8
+    ],
+    "question": "Which is a monomer used to make nylon?",
+    "options": [
+      "benzene acid",
+      "hexanedioic acid",
+      "hydroxybenzene",
+      "ethane-1,2-diol"
+    ],
+    "answer": 1,
+    "explanation": "Hexanedioic acid is one monomer used with hexane-1,6-diamine to make nylon-6,6. The source does not identify the nylon type.",
+    "topic": "polymer-materials",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The wording or alternate interpretations require independent review before final scoring."
   }
 ]);

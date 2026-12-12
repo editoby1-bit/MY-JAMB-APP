@@ -38,4 +38,4 @@ Q1 is omitted under project convention. Q2–50 are staged with draft marking, T
 
 ## 2015 incremental checkpoint
 
-Unlike 2012–2014, printed Q1 is a substantive bonding question and is included. Q1–40 are staged with draft answers, Teach Me and lesson links. Q9 has a recreated titration curve and remains pending; Q3, Q6, Q12 and Q14 also need source/chemistry review. Q11 and Q19 accept two answers. Q28 is also pending. Continue at Q41 on page 8. Full independent source review, repeat detection and browser/offline checks remain outstanding.
+Unlike 2012–2014, printed Q1 is a substantive bonding question and is included. Q1–50 are staged with draft answers, Teach Me and lesson links. Q9 has a recreated titration curve and remains pending; Q3, Q6, Q12 and Q14 also need source/chemistry review. Q11 and Q19 accept two answers. Q28, Q43, Q45 and Q50 are also pending. Q41 has a recreated solubility graph; verify it against the source and on mobile. Continue with 2016. Full independent source review, repeat detection and browser/offline checks remain outstanding.

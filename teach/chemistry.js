@@ -953,3 +953,17 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2015-q39": "156/39 = 4 mol K. Each K⁺ needs one electron, requiring 4 mol electrons or 4 F.",
   "chemistry-2015-q40": "Sulfur dioxide forms acidic solutions in water and is an acidic oxide."
 });
+
+// 2015 candidate Q41–50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2015-q41": "The NaCl curve is horizontal in the supplied graph, indicating no change on this schematic.",
+  "chemistry-2015-q42": "Particles have many more accessible arrangements in a gas than in a solid.",
+  "chemistry-2015-q43": "Strong ionic attractions generally reduce volatility, but the comparison and conditions are not stated.",
+  "chemistry-2015-q44": "The forward reaction is endothermic, so raising temperature favours it and increases its equilibrium constant.",
+  "chemistry-2015-q45": "Concentrated sulfuric acid removes moisture from chlorine. The suitability of anhydrous calcium chloride as another drying agent needs comparison.",
+  "chemistry-2015-q46": "Ethanoic acid and propanol form propyl ethanoate, CH₃COOC₃H₇, and water.",
+  "chemistry-2015-q47": "Blast-furnace gas contains mainly nitrogen, carbon monoxide and carbon dioxide.",
+  "chemistry-2015-q48": "Numbering from the right gives substituents at 2 and 4. List ethyl before methyl alphabetically: 4-ethyl-2-methylhexane.",
+  "chemistry-2015-q49": "Litmus turns blue in an alkaline solution.",
+  "chemistry-2015-q50": "Hexanedioic acid is one monomer used with hexane-1,6-diamine to make nylon-6,6. The source does not identify the nylon type."
+});

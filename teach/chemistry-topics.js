@@ -950,3 +950,16 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2015-q39": "chemistry-electrolysis",
   "chemistry-2015-q40": "chemistry-sulfur"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2015-q41": "chemistry-water-solubility",
+  "chemistry-2015-q42": "chemistry-energetics",
+  "chemistry-2015-q43": "chemistry-bonding",
+  "chemistry-2015-q44": "chemistry-equilibrium",
+  "chemistry-2015-q45": "chemistry-halogens",
+  "chemistry-2015-q46": "chemistry-alkanoates-soaps",
+  "chemistry-2015-q47": "chemistry-iron",
+  "chemistry-2015-q48": "chemistry-alkanes",
+  "chemistry-2015-q49": "chemistry-acids-bases",
+  "chemistry-2015-q50": "chemistry-polymer-materials"
+});
