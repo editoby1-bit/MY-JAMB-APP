@@ -1025,3 +1025,11 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2016-q48": "Radioactive radon was historically used in radiation treatment of cancer.",
   "chemistry-2016-q50": "When the energy released by hydration exceeds the energy needed to separate the lattice, dissolution releases heat overall."
 });
+
+// 2016 candidate graph questions.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2016-q29": "X is the vertical difference between reactant and product energy levels, so it represents the enthalpy change.",
+  "chemistry-2016-q30": "The products lie at lower energy than the reactants, so the reaction is exothermic. Energy change alone does not determine spontaneity.",
+  "chemistry-2016-q32": "The graph shows low pH and a small rise as alkali is added, but the equivalence point and endpoint are insufficiently clear to determine the acid and base confidently.",
+  "chemistry-2016-q49": "For a fixed amount of ideal gas at constant temperature, PV = nRT is constant as pressure changes; the horizontal line N shows this."
+});

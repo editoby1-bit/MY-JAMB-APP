@@ -1,4 +1,4 @@
-// Partial candidate: four diagram questions still outstanding; review before release.
+// Candidate paper: independent source and ruling review required before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2016-q1",
@@ -630,6 +630,50 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "matter"
   },
   {
+    "id": "chemistry-2016-q29",
+    "teachKey": "chemistry-2016-q29",
+    "year": 2016,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2016",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "In the energy profile shown, what does X represent?",
+    "options": [
+      "Enthalpy",
+      "Activated complex",
+      "Activation energy",
+      "Enthalpy change"
+    ],
+    "answer": 3,
+    "explanation": "X is the vertical difference between reactant and product energy levels, so it represents the enthalpy change.",
+    "topic": "energetics",
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q29.svg\" alt=\"Recreated graph for question 29.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2016-q30",
+    "teachKey": "chemistry-2016-q30",
+    "year": 2016,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2016",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "What does the energy profile shown represent?",
+    "options": [
+      "A spontaneous reaction",
+      "An exothermic reaction",
+      "A non-spontaneous reaction",
+      "An endothermic reaction"
+    ],
+    "answer": 1,
+    "explanation": "The products lie at lower energy than the reactants, so the reaction is exothermic. Energy change alone does not determine spontaneity.",
+    "topic": "energetics",
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q30.svg\" alt=\"Recreated graph for question 30.\" loading=\"lazy\">"
+  },
+  {
     "id": "chemistry-2016-q31",
     "teachKey": "chemistry-2016-q31",
     "year": 2016,
@@ -649,6 +693,32 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 3,
     "explanation": "Aluminium hydroxide is amphoteric and is not an alkali: it is practically insoluble in water. Ammonia forms an alkaline solution in water.",
     "topic": "acids-bases"
+  },
+  {
+    "id": "chemistry-2016-q32",
+    "teachKey": "chemistry-2016-q32",
+    "year": 2016,
+    "paperQuestion": 32,
+    "source": "UTME Chemistry 2016",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The titration curve shown depicts a titration between",
+    "options": [
+      "strong acid and strong base",
+      "strong acid and weak base",
+      "weak acid and weak base",
+      "weak acid and strong base"
+    ],
+    "answer": 1,
+    "explanation": "The graph shows low pH and a small rise as alkali is added, but the equivalence point and endpoint are insufficiently clear to determine the acid and base confidently.",
+    "topic": "titration",
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q32.svg\" alt=\"Recreated graph for question 32.\" loading=\"lazy\">",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source graph or assumptions need further verification."
   },
   {
     "id": "chemistry-2016-q33",
@@ -1001,6 +1071,28 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 1,
     "explanation": "Radioactive radon was historically used in radiation treatment of cancer.",
     "topic": "nuclear-basics"
+  },
+  {
+    "id": "chemistry-2016-q49",
+    "teachKey": "chemistry-2016-q49",
+    "year": 2016,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2016",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Which curve represents an ideal gas in the graph of PV against P?",
+    "options": [
+      "K",
+      "M",
+      "L",
+      "N"
+    ],
+    "answer": 3,
+    "explanation": "For a fixed amount of ideal gas at constant temperature, PV = nRT is constant as pressure changes; the horizontal line N shows this.",
+    "topic": "gases",
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q49.svg\" alt=\"Recreated graph for question 49.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2016-q50",

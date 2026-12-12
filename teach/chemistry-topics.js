@@ -1021,3 +1021,11 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2016-q48": "chemistry-nuclear-basics",
   "chemistry-2016-q50": "chemistry-energetics"
 });
+
+// 2016 candidate graph questions.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2016-q29": "chemistry-energetics",
+  "chemistry-2016-q30": "chemistry-energetics",
+  "chemistry-2016-q32": "chemistry-titration",
+  "chemistry-2016-q49": "chemistry-gases"
+});
