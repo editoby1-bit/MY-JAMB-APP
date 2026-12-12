@@ -602,6 +602,28 @@ QUESTION_BANK.chemistry.push(...[
     "topic": "nitrogen"
   },
   {
+    "id": "chemistry-2018-q29",
+    "teachKey": "chemistry-2018-q29",
+    "year": 2018,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2018",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2016 TO 2020.pdf",
+    "sourcePages": [
+      4
+    ],
+    "question": "At what temperature do substances J and M have the same solubility on the graph?",
+    "options": [
+      "37 °C",
+      "40 °C",
+      "30 °C",
+      "28 °C"
+    ],
+    "answer": 3,
+    "explanation": "The two curves intersect at 28 °C. At this temperature both substances have the same solubility.",
+    "topic": "water-solubility",
+    "diagram": "<img src=\"past-questions/img/chemistry-2018-q29.svg\" alt=\"Solubility curves J and M against temperature.\" loading=\"lazy\">"
+  },
+  {
     "id": "chemistry-2018-q30",
     "teachKey": "chemistry-2018-q30",
     "year": 2018,

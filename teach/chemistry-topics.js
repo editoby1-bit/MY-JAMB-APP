@@ -1228,3 +1228,9 @@ Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
   "chemistry-2015-q50": "chemistry-nylon-66-acid-monomer",
   "chemistry-2016-q10": "chemistry-nylon-66-acid-monomer"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {"chemistry-2018-q29": "chemistry-water-solubility"});
+Object.assign(window.TEACH_TOPICS.chemistry.repeats, {
+  "chemistry-2015-q28": "chemistry-bottled-mineral-water-use",
+  "chemistry-2016-q23": "chemistry-bottled-mineral-water-use"
+});

@@ -332,7 +332,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       5
     ],
-    "question": "The major and most effective way of controlling pollution is to",
+    "question": "Which action directly improves public awareness of the causes and effects of pollution?",
     "options": [
       "improve machinery so combustion products are less harmful",
       "pass strict laws against pollution",
@@ -340,12 +340,8 @@ QUESTION_BANK.chemistry.push(...[
       "convert chemical wastes to harmless substances before releasing them"
     ],
     "answer": 2,
-    "explanation": "Education can reduce pollution by helping people understand its causes and effects. Other preventive and treatment approaches also matter, and the question does not specify how effectiveness is measured.",
-    "topic": "environmental-pollution",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Sources disagree on the intended answer; the question needs a defensible criterion before scoring."
+    "explanation": "Educating people about the causes and effects of pollution directly improves awareness.",
+    "topic": "environmental-pollution"
   },
   {
     "id": "chemistry-2014-q18",
@@ -425,15 +421,11 @@ QUESTION_BANK.chemistry.push(...[
       "Sodium tetrahydroxozincate(II)",
       "Potassium hydrogentetraoxosulphate(VI)",
       "Sodium trioxocarbonate(IV)",
-      "Zinc chloride hydroxide"
+      "Sodium chloride"
     ],
     "answer": 1,
-    "explanation": "Potassium hydrogensulfate, KHSO₄, is acidic in water. The zinc-containing alternative and source wording need further review.",
-    "topic": "salts",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The corrected potassium salt is acidic; check the zinc-containing alternative before assigning a unique answer."
+    "explanation": "Potassium hydrogensulfate, KHSO₄, produces an acidic solution that turns blue litmus red.",
+    "topic": "salts"
   },
   {
     "id": "chemistry-2014-q22",

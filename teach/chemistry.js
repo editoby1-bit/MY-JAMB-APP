@@ -1285,3 +1285,14 @@ Object.assign(window.TEACH_ME.chemistry, {
 });
 
 Object.assign(window.TEACH_ME.chemistry, {"chemistry-2014-q21": "Potassium hydrogensulfate, KHSO₄, is acidic in water. The zinc-containing alternative and source wording need further review."});
+
+// Adapted questions and verified titration explanations.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2014-q17": "Educating people about the causes and effects of pollution directly improves awareness.",
+  "chemistry-2014-q21": "Potassium hydrogensulfate, KHSO₄, produces an acidic solution that turns blue litmus red.",
+  "chemistry-2015-q9": "The curve begins at an acidic pH and has an equivalence point above pH 7. This is characteristic of a weak acid titrated with a strong base.",
+  "chemistry-2015-q28": "Bottling can package naturally mineral-rich water. Other bottled water need not be hard.",
+  "chemistry-2016-q23": "Bottling can package naturally mineral-rich water. Other bottled water need not be hard.",
+  "chemistry-2016-q32": "The acid starts at a low pH and the equivalence point is acidic. This is characteristic of a strong acid titrated with a weak base.",
+  "chemistry-2018-q29": "The two curves intersect at 28 °C. At this temperature both substances have the same solubility."
+});

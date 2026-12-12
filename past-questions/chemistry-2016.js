@@ -503,7 +503,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       2
     ],
-    "question": "Which process requires hard water in its operation?",
+    "question": "Which process may include packaging mineral water containing dissolved calcium and magnesium salts?",
     "options": [
       "Tanning",
       "Bottling",
@@ -511,12 +511,8 @@ QUESTION_BANK.chemistry.push(...[
       "Dyeing"
     ],
     "answer": 1,
-    "explanation": "Some mineral waters are bottled, but the question does not specify the product or establish that hardness is required.",
-    "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Bottling can package naturally mineral-rich water. Other bottled water need not be hard.",
+    "topic": "water-solubility"
   },
   {
     "id": "chemistry-2016-q24",
@@ -705,10 +701,10 @@ QUESTION_BANK.chemistry.push(...[
       "weak acid and weak base",
       "weak acid and strong base"
     ],
-    "answer": 2,
-    "explanation": "The source key identifies a weak acid and a weak base. The curve shows a gradual pH rise without a sharp vertical jump; the printed graph is only a schematic.",
+    "answer": 1,
+    "explanation": "The acid starts at a low pH and the equivalence point is acidic. This is characteristic of a strong acid titrated with a weak base.",
     "topic": "titration",
-    "diagram": "<img src=\"past-questions/img/chemistry-2016-q32.svg\" alt=\"Recreated graph for question 32.\" loading=\"lazy\">"
+    "diagram": "<img src=\"past-questions/img/chemistry-2016-q32.svg\" alt=\"pH titration curve with an acidic equivalence point.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2016-q33",

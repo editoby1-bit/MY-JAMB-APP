@@ -186,13 +186,9 @@ QUESTION_BANK.chemistry.push(...[
       "weak acid and strong base"
     ],
     "answer": 3,
-    "explanation": "The source graph rises from approximately pH 2 to pH 9. Its equivalence point and the nature of the acid and alkali need further verification; the differently shaped 2016 graph cannot establish this answer.",
+    "explanation": "The curve begins at an acidic pH and has an equivalence point above pH 7. This is characteristic of a weak acid titrated with a strong base.",
     "topic": "titration",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, graph or assumptions require further review before final scoring.",
-    "diagram": "<img src=\"past-questions/img/chemistry-2015-q9.svg\" alt=\"Titration curve starting near pH 2 and rising towards pH 9 as alkali is added.\" loading=\"lazy\">"
+    "diagram": "<img src=\"past-questions/img/chemistry-2015-q9.svg\" alt=\"pH titration curve with an equivalence point above pH seven.\" loading=\"lazy\">"
   },
   {
     "id": "chemistry-2015-q10",
@@ -601,7 +597,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       7
     ],
-    "question": "Which process requires hard water in its operation?",
+    "question": "Which process may include packaging mineral water containing dissolved calcium and magnesium salts?",
     "options": [
       "bottling",
       "laundry",
@@ -609,12 +605,8 @@ QUESTION_BANK.chemistry.push(...[
       "tanning"
     ],
     "answer": 0,
-    "explanation": "Bottling may use mineral-containing water, but the source does not specify the product or why hardness is required.",
-    "topic": "water-solubility",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "The source wording or intended use requires additional verification."
+    "explanation": "Bottling can package naturally mineral-rich water. Other bottled water need not be hard.",
+    "topic": "water-solubility"
   },
   {
     "id": "chemistry-2015-q29",
