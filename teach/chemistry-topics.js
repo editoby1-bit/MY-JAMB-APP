@@ -60,3 +60,22 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2001-q49": "chemistry-iron",
   "chemistry-2001-q50": "chemistry-carbon"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2005-q1": "chemistry-acids-bases",
+  "chemistry-2005-q2": "chemistry-electrolysis",
+  "chemistry-2005-q3": "chemistry-acids-bases",
+  "chemistry-2005-q4": "chemistry-energetics",
+  "chemistry-2005-q6": "chemistry-energetics",
+  "chemistry-2005-q7": "chemistry-electrolysis",
+  "chemistry-2005-q8": "chemistry-sulfur",
+  "chemistry-2005-q9": "chemistry-nitrogen",
+  "chemistry-2005-q10": "chemistry-redox",
+  "chemistry-2005-q11": "chemistry-alkenes",
+  "chemistry-2005-q12": "chemistry-carbohydrates",
+  "chemistry-2005-q14": "chemistry-alkanals-alkanones",
+  "chemistry-2005-q15": "chemistry-alkanoates-soaps",
+  "chemistry-2005-q16": "chemistry-alkanes",
+  "chemistry-2005-q17": "chemistry-alkynes",
+  "chemistry-2005-q18": "chemistry-alkenes"
+});
