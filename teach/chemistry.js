@@ -324,9 +324,9 @@ Object.assign(window.TEACH_ME.chemistry, {
 Object.assign(window.TEACH_ME.chemistry, {"chemistry-2004-q36":"Alkaline pyrogallol absorbs oxygen, and anhydrous calcium chloride removes water vapour. Nitrogen, carbon dioxide and the noble gases remain among the gases leaving at X."});
 
 Object.assign(window.TEACH_ME.chemistry, {
-  "chemistry-2002-q5": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
+  "chemistry-2002-q5": "A mixture’s boiling temperature depends on its composition and pressure. Ethanol and trichloromethane can form an azeotrope, so the individual boiling points alone cannot determine the answer. The stated ranges overlap and the quantities are not specified.",
   "chemistry-2002-q13": "A major industrial use of hydrogen is the manufacture of ammonia by the Haber process. Hydrogen is also used for hydrogenating oils and making methanol.",
-  "chemistry-2002-q14": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice.",
+  "chemistry-2002-q14": "All four polymers can be used in packaging and electrical insulation. The suitable grade and form depend on the application, so the question does not specify a single answer.",
   "chemistry-2002-q17": "Dehydration of 2-methylbutan-2-ol favours the more substituted alkene 2-methylbut-2-ene. The scanned answer structures are damaged; these are reconstructed from a second copy.",
   "chemistry-2002-q19": "Nylon and polyethylene are synthetic polymers; keratin and haemoglobin are naturally occurring proteins. The scan prints “creatine”; a second copy reads keratin, which fits the context.",
   "chemistry-2002-q42": "At 25 °C, [H⁺][OH⁻] = 10⁻¹⁴. The first value gives [H⁺] = 10⁻² mol dm⁻³ and pH 2. The source wording “only hydroxyl ions” is chemically incomplete."

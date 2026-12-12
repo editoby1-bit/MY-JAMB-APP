@@ -110,12 +110,13 @@ QUESTION_BANK.chemistry.push(...[
       "82–84 °C"
     ],
     "answer": 0,
-    "explanation": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
+    "explanation": "Boiling temperature depends on composition and pressure. Ethanol and trichloromethane form an azeotrope; without the proportions and conditions the stated options do not determine a unique narrow range.",
     "topic": "separation",
-    "keyVerdict": "corrected",
+    "keyVerdict": "pending",
     "keyAnswer": "D",
-    "answerNote": "Composition and intermolecular interactions affect a mixture’s boiling behaviour. The broad 60–78 °C range is more defensible than assigning one of the narrower ranges without a composition; the printed 82–84 °C is not supported.",
-    "reference": "https://www.thevespiary.org/library/Files_Uploaded_by_Users/Sedit/Journal%20of%20Chemical%20Education%20%28797Megs%29/Solvents/Industrial%20Solvent%20Handbook.pdf"
+    "answerNote": "The options overlap and the quantities are not specified. An ethanol–chloroform mixture can also form an azeotrope, so a unique range cannot be confirmed from the information given.",
+    "reference": "https://doi.org/10.1016/j.fluid.2018.03.015",
+    "reviewPending": true
   },
   {
     "id": "chemistry-2002-q6",
@@ -312,11 +313,17 @@ QUESTION_BANK.chemistry.push(...[
       "Polycarbonate"
     ],
     "answer": 0,
-    "explanation": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice.",
+    "explanation": "Polyethene, polystyrene, polyamide and polycarbonate can all be used for packaging and for electrical insulation. The question does not identify a single polymer.",
     "topic": "polymer-materials",
-    "keyVerdict": "noanswer",
+    "keyVerdict": "multiple",
     "keyAnswer": "B",
-    "answerNote": "Polyethene and polystyrene are both used for packaging and as electrical insulators. Other polymers can also be formulated for these purposes, so the question does not establish a unique choice."
+    "answerNote": "All four polymers can be used in packaging and as electrical insulators, although suitable grades and applications differ. All choices are accepted.",
+    "alsoAccept": [
+      1,
+      2,
+      3
+    ],
+    "reference": "https://www.bpf.co.uk/plastipedia/polymers/Polyamides.aspx"
   },
   {
     "id": "chemistry-2002-q15",
