@@ -169,11 +169,18 @@ QUESTION_BANK.chemistry.push(...[
       "gamma rays"
     ],
     "answer": 0,
-    "explanation": "Both X-rays and gamma rays are used in radiotherapy. The source options do not give a unique answer.",
+    "explanation": "X-rays and gamma rays are used in radiotherapy. Alpha- and beta-emitting radioactive medicines can also be used against certain cancers. The question does not specify the treatment, so all four can apply.",
     "topic": "nuclear-basics",
     "editedQuestion": true,
-    "keyVerdict": "noanswer",
-    "answerNote": "The original question does not have a uniquely defensible answer. Any submitted choice earns neutral credit. A blank earns zero."
+    "keyVerdict": "multiple",
+    "answerNote": "All four are accepted: X-rays and gamma rays can be used in radiotherapy; alpha- and beta-emitting medicines are used in specific cancer treatments.",
+    "alsoAccept": [
+      1,
+      2,
+      3
+    ],
+    "keyAnswer": "not established",
+    "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alpha-emitter-radiation-therapy"
   },
   {
     "id": "chemistry-2001-q9",
@@ -300,8 +307,13 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 0,
     "explanation": "Smoke and heavy-metal emissions can both contribute to pollution. The stem does not distinguish the type of pollutant.",
     "topic": "environmental-pollution",
-    "keyVerdict": "noanswer",
-    "answerNote": "The original question does not have a uniquely defensible answer. Any submitted choice earns neutral credit. A blank earns zero."
+    "keyVerdict": "multiple",
+    "answerNote": "Both heavy metals and smoke can contribute to pollution from vehicle exhausts; A and C are accepted.",
+    "alsoAccept": [
+      2
+    ],
+    "keyAnswer": "not established",
+    "reference": "https://www.ncbi.nlm.nih.gov/books/NBK531294/"
   },
   {
     "id": "chemistry-2001-q15",

@@ -8,7 +8,7 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2001-q5": "Atomic number 20 identifies calcium, a metal.",
   "chemistry-2001-q6": "The overlapping valence shells contain one electron from each atom. This shared pair is a covalent bond.",
   "chemistry-2001-q7": "The weighted mean is 0.90 × 16 + 0.10m = 16.2, so m = 18.",
-  "chemistry-2001-q8": "Both X-rays and gamma rays are used in radiotherapy. The source options do not give a unique answer.",
+  "chemistry-2001-q8": "X-rays and gamma rays are used in radiotherapy. Alpha- and beta-emitting radioactive medicines can also target certain cancers. The answer depends on the treatment, so all four options can apply.",
   "chemistry-2001-q9": "The mean translational kinetic energy is proportional to absolute temperature.",
   "chemistry-2001-q10": "Millikan’s oil-drop experiment measured the elementary electric charge.",
   "chemistry-2001-q11": "There is one more electron than proton, giving a net charge of −1.",

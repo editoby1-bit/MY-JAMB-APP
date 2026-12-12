@@ -9,6 +9,10 @@ The source is `CHEMISTRY QUESTIONS 2001 TO 2005.pdf` (seven scanned pages) and `
 - Diagrams added: 2002 Q34; 2003 Q22 and Q39; 2004 Q36; 2005 Q43. Verify each against the scan and rendered placement.
 - A reviewed repeat group connects 2001 Q29 with 2005 Q5, which both test oxidation-number increases in reactions of NO. A similarity scan was run, but a thorough semantic repeat review across the bank is outstanding.
 
+## Incremental review: 2001 Q1–35
+
+Compared the source image with the current stems and options for Q1–35; Q28 is an existing documented editorial rewrite. This comparison is not a complete independent marking, lesson-tag or rendered-UI audit. Corrected Q8 and Q14 from no-correct-answer to multiple-answer classification: [NCI](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alpha-emitter-radiation-therapy), [FDA](https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200029C.pdf) and [NCI](https://training.seer.cancer.gov/treatment/radiation/) support radiation therapies; [IARC](https://www.ncbi.nlm.nih.gov/books/NBK531294/) describes carbon particles and metallic compounds in vehicle exhaust. Q8 accepts all four for specific treatment contexts; Q14 accepts A and C. Publisher-key provenance for these particular rulings was not established. Continue with Q36–50 and independently check answers, mappings and figures throughout.
+
 ## Specific decisions to recheck
 
 - 2002 Q5: source gives overlapping boiling ranges and does not specify composition. A broad range is marked correct and source key D corrected; verify with phase data. Q14 has multiple suitable polymers and uses neutral credit. Q17 answer structures were reconstructed from a second copy because the scan prints incomplete structures. Q19 changes the source's “creatine/creative” to keratin based on another copy. Q42 makes the acid interpretation explicit; the source phrase “only hydroxyl ions” is chemically incomplete.
