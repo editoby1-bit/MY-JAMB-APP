@@ -1,4 +1,4 @@
-// Partial candidate Q2–23; Q1 omitted under project convention. Do not publish.
+// Candidate paper: Q1 omitted under project convention; independent review required before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2014-q2",
@@ -488,5 +488,603 @@ QUESTION_BANK.chemistry.push(...[
     "answer": 2,
     "explanation": "Hydrogen in water goes from +1 to 0 in H₂. Water is reduced and acts as the oxidizing agent.",
     "topic": "redox"
+  },
+  {
+    "id": "chemistry-2014-q24",
+    "teachKey": "chemistry-2014-q24",
+    "year": 2014,
+    "paperQuestion": 24,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Calculate the charge required to liberate 10 g of copper from a copper compound. [Cu = 64; F = 96,500 C mol⁻¹]",
+    "options": [
+      "32395.5 C",
+      "30156.3 C",
+      "60784.5 C",
+      "15196.5 C"
+    ],
+    "answer": 1,
+    "explanation": "For Cu²⁺, Q = 2 × (10/64) × 96,500 ≈ 30,156.3 C. The source does not specify the copper ion charge.",
+    "topic": "electrolysis",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q25",
+    "teachKey": "chemistry-2014-q25",
+    "year": 2014,
+    "paperQuestion": 25,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "How many faradays are needed to produce 0.25 mol of copper?",
+    "options": [
+      "1.00 F",
+      "0.01 F",
+      "0.05 F",
+      "0.50 F"
+    ],
+    "answer": 3,
+    "explanation": "For Cu²⁺, two mol of electrons deposit one mol of copper; 0.25 mol requires 0.50 F. The copper ion charge is not stated.",
+    "topic": "electrolysis",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q26",
+    "teachKey": "chemistry-2014-q26",
+    "year": 2014,
+    "paperQuestion": 26,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In the energy diagram, Z represents",
+    "options": [
+      "heat of reaction",
+      "activation energy",
+      "free energy",
+      "entropy of reaction"
+    ],
+    "answer": 0,
+    "explanation": "Z marks the energy difference between products and reactants: the reaction enthalpy change.",
+    "topic": "energetics",
+    "diagram": "<img src=\"past-questions/img/chemistry-2014-q26.svg\" alt=\"Energy profile with products above reactants and Z marking their energy difference.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2014-q27",
+    "teachKey": "chemistry-2014-q27",
+    "year": 2014,
+    "paperQuestion": 27,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "If ΔG = −899 J mol⁻¹ and ΔS = 10 J mol⁻¹ K⁻¹ at 25 °C, calculate ΔH.",
+    "options": [
+      "+2081 J mol⁻¹",
+      "−2081 J mol⁻¹",
+      "−649 J mol⁻¹",
+      "+649 J mol⁻¹"
+    ],
+    "answer": 0,
+    "explanation": "ΔH = ΔG + TΔS = −899 + 298 × 10 = +2081 J mol⁻¹.",
+    "topic": "energetics"
+  },
+  {
+    "id": "chemistry-2014-q28",
+    "teachKey": "chemistry-2014-q28",
+    "year": 2014,
+    "paperQuestion": 28,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Which condition indicates a maximum equilibrium yield of product?",
+    "options": [
+      "Equilibrium constant is very large",
+      "ΔH − TΔS = 0",
+      "ΔH > TΔS",
+      "Equilibrium constant is less than zero"
+    ],
+    "answer": 0,
+    "explanation": "A large equilibrium constant generally indicates a product-favoured equilibrium for the reaction as written.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2014-q29",
+    "teachKey": "chemistry-2014-q29",
+    "year": 2014,
+    "paperQuestion": 29,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In a chemical reaction, the change in concentration of a reactant with time is the",
+    "options": [
+      "entropy of reaction",
+      "enthalpy of reaction",
+      "rate of reaction",
+      "order of reaction"
+    ],
+    "answer": 2,
+    "explanation": "The reaction rate is the change in concentration per unit time, with an appropriate sign for a disappearing reactant.",
+    "topic": "reaction-rates"
+  },
+  {
+    "id": "chemistry-2014-q30",
+    "teachKey": "chemistry-2014-q30",
+    "year": 2014,
+    "paperQuestion": 30,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "For Cr₂O₇²⁻ + H₂O ⇌ 2CrO₄²⁻ + 2H⁺, what happens when hydrogen-ion concentration increases?",
+    "options": [
+      "More products form",
+      "The reaction will not proceed",
+      "Equilibrium shifts right",
+      "Equilibrium shifts left"
+    ],
+    "answer": 3,
+    "explanation": "Adding H⁺ favours the direction that consumes it, shifting equilibrium left.",
+    "topic": "equilibrium"
+  },
+  {
+    "id": "chemistry-2014-q31",
+    "teachKey": "chemistry-2014-q31",
+    "year": 2014,
+    "paperQuestion": 31,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Which metal liberates hydrogen from dilute tetraoxosulphate(VI) acid?",
+    "options": [
+      "Lead",
+      "Magnesium",
+      "Copper",
+      "Gold"
+    ],
+    "answer": 1,
+    "explanation": "Magnesium reacts with dilute sulfuric acid to give magnesium sulfate and hydrogen.",
+    "topic": "metals-sodium"
+  },
+  {
+    "id": "chemistry-2014-q32",
+    "teachKey": "chemistry-2014-q32",
+    "year": 2014,
+    "paperQuestion": 32,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In the diagram, the function of concentrated H₂SO₄ is to",
+    "options": [
+      "purify the gas",
+      "dry the gas",
+      "liquefy the gas",
+      "remove odour"
+    ],
+    "answer": 1,
+    "explanation": "Concentrated sulfuric acid removes water vapour and dries the chlorine.",
+    "topic": "halogens",
+    "diagram": "<img src=\"past-questions/img/chemistry-2012-q30.svg\" alt=\"Chlorine preparation: gas passes through water then concentrated sulfuric acid.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2014-q33",
+    "teachKey": "chemistry-2014-q33",
+    "year": 2014,
+    "paperQuestion": 33,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In the diagram, which gas is removed by water in the flask?",
+    "options": [
+      "O₂",
+      "SO₂",
+      "HCl",
+      "H₂"
+    ],
+    "answer": 2,
+    "explanation": "The water wash removes soluble hydrogen chloride from the gas mixture.",
+    "topic": "halogens",
+    "diagram": "<img src=\"past-questions/img/chemistry-2012-q30.svg\" alt=\"Chlorine preparation: gas passes through water then concentrated sulfuric acid.\" loading=\"lazy\">"
+  },
+  {
+    "id": "chemistry-2014-q34",
+    "teachKey": "chemistry-2014-q34",
+    "year": 2014,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Fluorine does not occur free in nature because",
+    "options": [
+      "it is poisonous",
+      "it belongs to the halogen family",
+      "it is inert",
+      "of its high reactivity"
+    ],
+    "answer": 3,
+    "explanation": "Fluorine is highly reactive and is usually found combined in compounds.",
+    "topic": "halogens"
+  },
+  {
+    "id": "chemistry-2014-q35",
+    "teachKey": "chemistry-2014-q35",
+    "year": 2014,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In extracting sodium from fused sodium chloride, the anode is made of platinum because",
+    "options": [
+      "sodium is formed at the anode",
+      "chlorine is formed at the anode",
+      "sodium does not react with platinum",
+      "chlorine does not react with graphite rod"
+    ],
+    "answer": 1,
+    "explanation": "Chloride is oxidized to chlorine at the anode, but chlorine production alone does not explain why platinum is selected; the printed electrode choices require review.",
+    "topic": "electrolysis",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q36",
+    "teachKey": "chemistry-2014-q36",
+    "year": 2014,
+    "paperQuestion": 36,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "A compound that gives a brick-red non-luminous flame likely contains",
+    "options": [
+      "copper ions",
+      "sodium ions",
+      "calcium ions",
+      "aluminium ions"
+    ],
+    "answer": 2,
+    "explanation": "Calcium ions produce a brick-red flame.",
+    "topic": "calcium"
+  },
+  {
+    "id": "chemistry-2014-q37",
+    "teachKey": "chemistry-2014-q37",
+    "year": 2014,
+    "paperQuestion": 37,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "In electrolytic extraction of calcium from calcium chloride, the cathode is",
+    "options": [
+      "zinc",
+      "graphite",
+      "platinum",
+      "iron"
+    ],
+    "answer": 3,
+    "explanation": "An iron cathode is used in a commonly described molten calcium chloride electrolysis setup; confirm the intended apparatus.",
+    "topic": "calcium",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q38",
+    "teachKey": "chemistry-2014-q38",
+    "year": 2014,
+    "paperQuestion": 38,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "A salt forms a white precipitate with NaOH that is insoluble in excess. The cation is likely to be",
+    "options": [
+      "Zn²⁺",
+      "Pb²⁺",
+      "Ca²⁺",
+      "Al³⁺"
+    ],
+    "answer": 2,
+    "explanation": "Calcium hydroxide gives a white precipitate that does not dissolve in excess sodium hydroxide under the usual test.",
+    "topic": "qualitative-tests"
+  },
+  {
+    "id": "chemistry-2014-q39",
+    "teachKey": "chemistry-2014-q39",
+    "year": 2014,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "The general formula of monohaloalkanes, where X is a halogen, is",
+    "options": [
+      "CₙH₂ₙ₋₁X",
+      "CₙH₂ₙX",
+      "CₙH₂ₙ₊₂X",
+      "CₙH₂ₙ₊₁X"
+    ],
+    "answer": 3,
+    "explanation": "Replacing one hydrogen in alkane CₙH₂ₙ₊₂ gives monohaloalkane CₙH₂ₙ₊₁X. Check the printed subscripts in the source.",
+    "topic": "organic-foundations",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q40",
+    "teachKey": "chemistry-2014-q40",
+    "year": 2014,
+    "paperQuestion": 40,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "What is the name of HOCH₂–CHCl–CHBr–CH₃?",
+    "options": [
+      "2-bromo-3-chlorobutanol",
+      "3-bromo-2-chlorobutanol",
+      "3-chloro-2-bromobutanol",
+      "2-chloro-3-bromobutanol"
+    ],
+    "answer": 1,
+    "explanation": "Number from the –OH end: chlorine is on C2 and bromine on C3. The systematic name is 3-bromo-2-chlorobutan-1-ol.",
+    "topic": "organic-foundations",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2014-q41",
+    "teachKey": "chemistry-2014-q41",
+    "year": 2014,
+    "paperQuestion": 41,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "The alkanol obtained from soap production is",
+    "options": [
+      "propanol",
+      "ethanol",
+      "glycerol",
+      "methanol"
+    ],
+    "answer": 2,
+    "explanation": "Hydrolysis of fats or oils during soap making produces glycerol along with fatty-acid salts.",
+    "topic": "alkanoates-soaps"
+  },
+  {
+    "id": "chemistry-2014-q42",
+    "teachKey": "chemistry-2014-q42",
+    "year": 2014,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Ethyne passed through a hot tube containing an organonickel catalyst produces",
+    "options": [
+      "isoprene",
+      "polyethene",
+      "ethanol",
+      "benzene"
+    ],
+    "answer": 3,
+    "explanation": "Three ethyne molecules can combine to form benzene in catalytic trimerization.",
+    "topic": "alkynes"
+  },
+  {
+    "id": "chemistry-2014-q43",
+    "teachKey": "chemistry-2014-q43",
+    "year": 2014,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Ethyne is stored dissolved in",
+    "options": [
+      "ethane-1,2-diol",
+      "propanol",
+      "ethanoic acid",
+      "propanone"
+    ],
+    "answer": 3,
+    "explanation": "Acetylene is dissolved in acetone (propanone) in appropriate cylinders for safer storage.",
+    "topic": "alkynes"
+  },
+  {
+    "id": "chemistry-2014-q44",
+    "teachKey": "chemistry-2014-q44",
+    "year": 2014,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "The process of converting starch to ethanol is",
+    "options": [
+      "cracking",
+      "distillation",
+      "fermentation",
+      "oxidation"
+    ],
+    "answer": 2,
+    "explanation": "Starch is first broken down into fermentable sugars; yeast fermentation then produces ethanol.",
+    "topic": "alkanols"
+  },
+  {
+    "id": "chemistry-2014-q45",
+    "teachKey": "chemistry-2014-q45",
+    "year": 2014,
+    "paperQuestion": 45,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "The polymer used in making car rear lights is",
+    "options": [
+      "Perspex",
+      "Bakelite",
+      "polystyrene"
+    ],
+    "answer": 0,
+    "explanation": "Perspex is a transparent acrylic plastic historically used for lighting covers; the source provides three choices.",
+    "topic": "polymer-materials"
+  },
+  {
+    "id": "chemistry-2014-q46",
+    "teachKey": "chemistry-2014-q46",
+    "year": 2014,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "For CH₃COOC₂H₅ + H₂O ⇌ CH₃COOH + C₂H₅OH, the purpose of H⁺ is to",
+    "options": [
+      "increase product yield",
+      "maintain constant pH",
+      "increase the rate of hydrolysis",
+      "decrease the reverse reaction rate"
+    ],
+    "answer": 2,
+    "explanation": "H⁺ catalyses ester hydrolysis, increasing the rate of the forward and reverse reactions without changing equilibrium yield.",
+    "topic": "alkanoates-soaps"
+  },
+  {
+    "id": "chemistry-2014-q47",
+    "teachKey": "chemistry-2014-q47",
+    "year": 2014,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "A hydrocarbon has empirical formula CH and vapour density 39. What is its molecular formula?",
+    "options": [
+      "C₂H₆",
+      "C₃H₈",
+      "C₃H₄",
+      "C₆H₆"
+    ],
+    "answer": 3,
+    "explanation": "Molar mass = 2 × 39 = 78. The empirical formula mass is 13, so the multiplier is 6 and the formula is C₆H₆.",
+    "topic": "mole"
+  },
+  {
+    "id": "chemistry-2014-q48",
+    "teachKey": "chemistry-2014-q48",
+    "year": 2014,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Polystyrene is used to package fragile objects because of its",
+    "options": [
+      "lightness",
+      "low density",
+      "high density",
+      "high compressibility"
+    ],
+    "answer": 3,
+    "explanation": "Foamed polystyrene cushions fragile goods through deformation, but lightness and low density are related advantages; the best-answer distinction needs checking.",
+    "topic": "polymer-materials",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
+  },
+  {
+    "id": "chemistry-2014-q49",
+    "teachKey": "chemistry-2014-q49",
+    "year": 2014,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Converting linear alkanes into branched-chain and cyclic hydrocarbons using heat and catalyst to improve petrol quality is",
+    "options": [
+      "refining",
+      "cracking",
+      "reforming",
+      "blending"
+    ],
+    "answer": 2,
+    "explanation": "Catalytic reforming rearranges hydrocarbons and can increase petrol octane quality.",
+    "topic": "petroleum"
+  },
+  {
+    "id": "chemistry-2014-q50",
+    "teachKey": "chemistry-2014-q50",
+    "year": 2014,
+    "paperQuestion": 50,
+    "source": "UTME Chemistry 2014",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      6
+    ],
+    "question": "Which petroleum fraction is used in heating furnaces in industries?",
+    "options": [
+      "diesel oil",
+      "gasoline",
+      "kerosene",
+      "lubricating oil"
+    ],
+    "answer": 0,
+    "explanation": "Fuel oils and diesel-range fractions can be burned in industrial heating; verify the intended fraction because furnaces use several fuels.",
+    "topic": "petroleum",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source wording, apparatus or assumptions require further review before final scoring."
   }
 ]);

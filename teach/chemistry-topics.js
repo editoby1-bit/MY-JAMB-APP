@@ -873,3 +873,33 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2014-q22": "chemistry-redox",
   "chemistry-2014-q23": "chemistry-redox"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2014-q24": "chemistry-electrolysis",
+  "chemistry-2014-q25": "chemistry-electrolysis",
+  "chemistry-2014-q26": "chemistry-energetics",
+  "chemistry-2014-q27": "chemistry-energetics",
+  "chemistry-2014-q28": "chemistry-equilibrium",
+  "chemistry-2014-q29": "chemistry-reaction-rates",
+  "chemistry-2014-q30": "chemistry-equilibrium",
+  "chemistry-2014-q31": "chemistry-metals-sodium",
+  "chemistry-2014-q32": "chemistry-halogens",
+  "chemistry-2014-q33": "chemistry-halogens",
+  "chemistry-2014-q34": "chemistry-halogens",
+  "chemistry-2014-q35": "chemistry-electrolysis",
+  "chemistry-2014-q36": "chemistry-calcium",
+  "chemistry-2014-q37": "chemistry-calcium",
+  "chemistry-2014-q38": "chemistry-qualitative-tests",
+  "chemistry-2014-q39": "chemistry-organic-foundations",
+  "chemistry-2014-q40": "chemistry-organic-foundations",
+  "chemistry-2014-q41": "chemistry-alkanoates-soaps",
+  "chemistry-2014-q42": "chemistry-alkynes",
+  "chemistry-2014-q43": "chemistry-alkynes",
+  "chemistry-2014-q44": "chemistry-alkanols",
+  "chemistry-2014-q45": "chemistry-polymer-materials",
+  "chemistry-2014-q46": "chemistry-alkanoates-soaps",
+  "chemistry-2014-q47": "chemistry-mole",
+  "chemistry-2014-q48": "chemistry-polymer-materials",
+  "chemistry-2014-q49": "chemistry-petroleum",
+  "chemistry-2014-q50": "chemistry-petroleum"
+});

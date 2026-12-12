@@ -790,7 +790,8 @@
         "past-questions/img/chemistry-2011-q5.svg",
         "past-questions/img/chemistry-2012-q30.svg",
         "past-questions/img/chemistry-2013-q29.svg",
-        "past-questions/img/chemistry-2013-q4.svg"
+        "past-questions/img/chemistry-2013-q4.svg",
+        "past-questions/img/chemistry-2014-q26.svg"
       ],
       "years": {
         "2001": 50,
@@ -806,9 +807,9 @@
         "2011": 50,
         "2012": 49,
         "2013": 49,
-        "2014": 22
+        "2014": 49
       },
-      "count": 725,
+      "count": 752,
       "repeats": 14,
       "lessons": 56,
       "traps": true,
@@ -816,8 +817,8 @@
         "multi": 37,
         "none": 14
       },
-      "gameCount": 659,
-      "memoryCount": 283
+      "gameCount": 679,
+      "memoryCount": 294
     },
     "geography": {
       "scripts": [
@@ -2315,8 +2316,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "e07716fe6447327cbd26cb584283f4cb29210a3d09181cab7bdc49ffb610a5b6",
-      "bytes": 38652
+      "sha256": "f09891ea56788ec98a666755ae55cb66272e483d0909d80289d4dfec42b978f8",
+      "bytes": 40040
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2411,8 +2412,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "0c95d07f9e6e145c399f669ed423e18ace1c1147bdf7bdcb07305cf37dc9b4a6",
-      "bytes": 104799
+      "sha256": "0a5ca119f7cfe5f9b3ed83d2ff52233d24aef94e20cc62e32f2577a2a4a9c164",
+      "bytes": 108380
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -2863,9 +2864,13 @@
       "bytes": 1208
     },
     "past-questions/chemistry-2014.js": {
-      "sha256": "5d5a3bf964a0b431aaa17493958e0cf95a045b2205a8fbae36f39a53e95c2dda",
-      "bytes": 15637
+      "sha256": "1bee3573d057f8c9bfd0d01a31b92f18363afefafa8fc8f8236e57d2bc87c970",
+      "bytes": 34755
+    },
+    "past-questions/img/chemistry-2014-q26.svg": {
+      "sha256": "b854d4184e2cc60d9054c9b8de049ea947927822d3e9e14e939261b8a67dc986",
+      "bytes": 990
     }
   },
-  "version": "029946a57b6baf46"
+  "version": "775d7919a9d511e4"
 }

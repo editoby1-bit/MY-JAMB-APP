@@ -874,3 +874,34 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2014-q22": "Zinc is the reducing agent; it is oxidized from 0 in Zn to +2 in ZnSO₄.",
   "chemistry-2014-q23": "Hydrogen in water goes from +1 to 0 in H₂. Water is reduced and acts as the oxidizing agent."
 });
+
+// 2014 candidate Q24–50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2014-q24": "For Cu²⁺, Q = 2 × (10/64) × 96,500 ≈ 30,156.3 C. The source does not specify the copper ion charge.",
+  "chemistry-2014-q25": "For Cu²⁺, two mol of electrons deposit one mol of copper; 0.25 mol requires 0.50 F. The copper ion charge is not stated.",
+  "chemistry-2014-q26": "Z marks the energy difference between products and reactants: the reaction enthalpy change.",
+  "chemistry-2014-q27": "ΔH = ΔG + TΔS = −899 + 298 × 10 = +2081 J mol⁻¹.",
+  "chemistry-2014-q28": "A large equilibrium constant generally indicates a product-favoured equilibrium for the reaction as written.",
+  "chemistry-2014-q29": "The reaction rate is the change in concentration per unit time, with an appropriate sign for a disappearing reactant.",
+  "chemistry-2014-q30": "Adding H⁺ favours the direction that consumes it, shifting equilibrium left.",
+  "chemistry-2014-q31": "Magnesium reacts with dilute sulfuric acid to give magnesium sulfate and hydrogen.",
+  "chemistry-2014-q32": "Concentrated sulfuric acid removes water vapour and dries the chlorine.",
+  "chemistry-2014-q33": "The water wash removes soluble hydrogen chloride from the gas mixture.",
+  "chemistry-2014-q34": "Fluorine is highly reactive and is usually found combined in compounds.",
+  "chemistry-2014-q35": "Chloride is oxidized to chlorine at the anode, but chlorine production alone does not explain why platinum is selected; the printed electrode choices require review.",
+  "chemistry-2014-q36": "Calcium ions produce a brick-red flame.",
+  "chemistry-2014-q37": "An iron cathode is used in a commonly described molten calcium chloride electrolysis setup; confirm the intended apparatus.",
+  "chemistry-2014-q38": "Calcium hydroxide gives a white precipitate that does not dissolve in excess sodium hydroxide under the usual test.",
+  "chemistry-2014-q39": "Replacing one hydrogen in alkane CₙH₂ₙ₊₂ gives monohaloalkane CₙH₂ₙ₊₁X. Check the printed subscripts in the source.",
+  "chemistry-2014-q40": "Number from the –OH end: chlorine is on C2 and bromine on C3. The systematic name is 3-bromo-2-chlorobutan-1-ol.",
+  "chemistry-2014-q41": "Hydrolysis of fats or oils during soap making produces glycerol along with fatty-acid salts.",
+  "chemistry-2014-q42": "Three ethyne molecules can combine to form benzene in catalytic trimerization.",
+  "chemistry-2014-q43": "Acetylene is dissolved in acetone (propanone) in appropriate cylinders for safer storage.",
+  "chemistry-2014-q44": "Starch is first broken down into fermentable sugars; yeast fermentation then produces ethanol.",
+  "chemistry-2014-q45": "Perspex is a transparent acrylic plastic historically used for lighting covers; the source provides three choices.",
+  "chemistry-2014-q46": "H⁺ catalyses ester hydrolysis, increasing the rate of the forward and reverse reactions without changing equilibrium yield.",
+  "chemistry-2014-q47": "Molar mass = 2 × 39 = 78. The empirical formula mass is 13, so the multiplier is 6 and the formula is C₆H₆.",
+  "chemistry-2014-q48": "Foamed polystyrene cushions fragile goods through deformation, but lightness and low density are related advantages; the best-answer distinction needs checking.",
+  "chemistry-2014-q49": "Catalytic reforming rearranges hydrocarbons and can increase petrol octane quality.",
+  "chemistry-2014-q50": "Fuel oils and diesel-range fractions can be burned in industrial heating; verify the intended fraction because furnaces use several fuels."
+});
