@@ -708,3 +708,24 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2011-q31": "chemistry-halogens",
   "chemistry-2011-q32": "chemistry-iron"
 });
+
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2011-q33": "chemistry-qualitative-tests",
+  "chemistry-2011-q34": "chemistry-halogens",
+  "chemistry-2011-q35": "chemistry-hydrogen-oxygen",
+  "chemistry-2011-q36": "chemistry-nitrogen",
+  "chemistry-2011-q37": "chemistry-copper-alloys",
+  "chemistry-2011-q38": "chemistry-carbon",
+  "chemistry-2011-q39": "chemistry-petroleum",
+  "chemistry-2011-q40": "chemistry-organic-foundations",
+  "chemistry-2011-q41": "chemistry-polymer-materials",
+  "chemistry-2011-q42": "chemistry-organic-foundations",
+  "chemistry-2011-q43": "chemistry-mole",
+  "chemistry-2011-q44": "chemistry-alkanols",
+  "chemistry-2011-q45": "chemistry-alkanes",
+  "chemistry-2011-q46": "chemistry-organic-foundations",
+  "chemistry-2011-q47": "chemistry-alkanamines",
+  "chemistry-2011-q48": "chemistry-alkanals-alkanones",
+  "chemistry-2011-q49": "chemistry-alkanes",
+  "chemistry-2011-q50": "chemistry-alkanoates-soaps"
+});

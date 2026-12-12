@@ -1,4 +1,4 @@
-// Partial candidate: Q1–32 only; further source, scoring and integration review required. Do not publish.
+// Candidate paper: source and rulings require independent review before release.
 QUESTION_BANK.chemistry.push(...[
   {
     "id": "chemistry-2011-q1",
@@ -714,5 +714,405 @@ QUESTION_BANK.chemistry.push(...[
     "keyVerdict": "pending",
     "keyAnswer": "not established",
     "answerNote": "The wording or graph does not establish a unique interpretation; review the source and answer before final scoring."
+  },
+  {
+    "id": "chemistry-2011-q33",
+    "teachKey": "chemistry-2011-q33",
+    "year": 2011,
+    "paperQuestion": 33,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "A few drops of concentrated HNO₃ are added to an unknown solution and boiled. If a brown solution is produced, the cation is likely to be",
+    "options": [
+      "Pb²⁺",
+      "Cu²⁺",
+      "Fe³⁺",
+      "Fe²⁺"
+    ],
+    "answer": 2,
+    "explanation": "Iron(III) solutions can appear yellow-brown, and nitric acid may oxidise iron(II) to iron(III). The observation alone does not unambiguously establish the starting ion.",
+    "topic": "qualitative-tests",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The source interpretation or possible alternatives require further review.",
+    "reference": "https://myschool.ng/classroom/chemistry/4789?page=126"
+  },
+  {
+    "id": "chemistry-2011-q34",
+    "teachKey": "chemistry-2011-q34",
+    "year": 2011,
+    "paperQuestion": 34,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The bleaching action of chlorine gas is effective in the presence of",
+    "options": [
+      "hydrogen chloride",
+      "water",
+      "air",
+      "oxygen"
+    ],
+    "answer": 1,
+    "explanation": "Chlorine reacts with water to form hypochlorous acid, which bleaches by oxidation.",
+    "topic": "halogens"
+  },
+  {
+    "id": "chemistry-2011-q35",
+    "teachKey": "chemistry-2011-q35",
+    "year": 2011,
+    "paperQuestion": 35,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "In the laboratory preparation of oxygen, dried oxygen is usually collected over",
+    "options": [
+      "hydrochloric acid",
+      "mercury",
+      "calcium chloride",
+      "tetraoxosulphate(VI) acid"
+    ],
+    "answer": 1,
+    "explanation": "Collecting over mercury avoids reintroducing water after the gas has been dried.",
+    "topic": "hydrogen-oxygen"
+  },
+  {
+    "id": "chemistry-2011-q36",
+    "teachKey": "chemistry-2011-q36",
+    "year": 2011,
+    "paperQuestion": 36,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The property of concentrated H₂SO₄ that makes it suitable for preparing HNO₃ is its",
+    "options": [
+      "boiling point",
+      "density",
+      "oxidizing properties",
+      "dehydrating properties"
+    ],
+    "answer": 0,
+    "explanation": "Concentrated sulfuric acid has a high boiling point and displaces the more volatile nitric acid from a nitrate on heating.",
+    "topic": "nitrogen"
+  },
+  {
+    "id": "chemistry-2011-q37",
+    "teachKey": "chemistry-2011-q37",
+    "year": 2011,
+    "paperQuestion": 37,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Bronze is preferred to copper for making medals because it",
+    "options": [
+      "is stronger",
+      "can withstand low temperature",
+      "is lighter",
+      "has low tensile strength"
+    ],
+    "answer": 0,
+    "explanation": "Bronze is an alloy and is generally harder and stronger than pure copper.",
+    "topic": "copper-alloys"
+  },
+  {
+    "id": "chemistry-2011-q38",
+    "teachKey": "chemistry-2011-q38",
+    "year": 2011,
+    "paperQuestion": 38,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The constituent of baking powder that makes dough rise is",
+    "options": [
+      "NaHCO₃",
+      "NaOH",
+      "Na₂CO₃",
+      "NaCl"
+    ],
+    "answer": 0,
+    "explanation": "Sodium hydrogencarbonate releases carbon dioxide under suitable baking conditions; the gas expands the dough.",
+    "topic": "carbon"
+  },
+  {
+    "id": "chemistry-2011-q39",
+    "teachKey": "chemistry-2011-q39",
+    "year": 2011,
+    "paperQuestion": 39,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Which of the following compounds is used as a gaseous fuel?",
+    "options": [
+      "CH₃–C≡CH",
+      "CH₃–CH₂–CH₃ with OH attached at the first carbon (as printed)",
+      "CH₃–CH₂–CH₂–COOH",
+      "CH₃–CH₂–CH₂–CH₃"
+    ],
+    "answer": 3,
+    "explanation": "Butane is a component of LPG. The alkynic option is also a combustible gas used in fuel mixtures; the scan’s structural bonds and intended answer need checking.",
+    "topic": "petroleum",
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "The scanned B structure has a valence error and the bond in A needs checking. Resolve the printed structures before final scoring."
+  },
+  {
+    "id": "chemistry-2011-q40",
+    "teachKey": "chemistry-2011-q40",
+    "year": 2011,
+    "paperQuestion": 40,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The ability of carbon to form long chains is called",
+    "options": [
+      "alkylation",
+      "acylation",
+      "catenation",
+      "carbonation"
+    ],
+    "answer": 2,
+    "explanation": "Catenation is the ability of atoms of an element to bond to one another in chains or rings.",
+    "topic": "organic-foundations"
+  },
+  {
+    "id": "chemistry-2011-q41",
+    "teachKey": "chemistry-2011-q41",
+    "year": 2011,
+    "paperQuestion": 41,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Which of the following compounds will undergo polymerization?",
+    "options": [
+      "C₂H₄",
+      "C₂H₅COOH",
+      "C₂H₆",
+      "C₂H₅OH"
+    ],
+    "answer": 0,
+    "explanation": "Ethene contains a C=C double bond. Many ethene molecules add together to form polyethene.",
+    "topic": "polymer-materials"
+  },
+  {
+    "id": "chemistry-2011-q42",
+    "teachKey": "chemistry-2011-q42",
+    "year": 2011,
+    "paperQuestion": 42,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The compound CH₃–CH(OH)–COOH exhibits",
+    "options": [
+      "geometric isomerism",
+      "optical isomerism",
+      "structural isomerism",
+      "positional isomerism"
+    ],
+    "answer": 1,
+    "explanation": "The middle carbon is attached to four different groups: H, OH, CH₃ and COOH. This chiral centre permits optical isomerism.",
+    "topic": "organic-foundations",
+    "editedQuestion": true
+  },
+  {
+    "id": "chemistry-2011-q43",
+    "teachKey": "chemistry-2011-q43",
+    "year": 2011,
+    "paperQuestion": 43,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "An organic compound has empirical formula CH₂O and vapour density 45. What is its molecular formula? [C = 12, H = 1, O = 16]",
+    "options": [
+      "C₃H₇OH",
+      "C₂H₅OH",
+      "C₃H₆O₃",
+      "C₂H₄O₂"
+    ],
+    "answer": 2,
+    "explanation": "Molar mass = 2 × 45 = 90. The empirical formula mass is 30, so the multiplier is 3 and the molecular formula is C₃H₆O₃.",
+    "topic": "mole"
+  },
+  {
+    "id": "chemistry-2011-q44",
+    "teachKey": "chemistry-2011-q44",
+    "year": 2011,
+    "paperQuestion": 44,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy, with zymase at 25 °C. The reaction is useful for producing",
+    "options": [
+      "propanol",
+      "butanol",
+      "methanol",
+      "ethanol"
+    ],
+    "answer": 3,
+    "explanation": "Fermentation converts glucose into ethanol and carbon dioxide in the presence of yeast enzymes.",
+    "topic": "alkanols"
+  },
+  {
+    "id": "chemistry-2011-q45",
+    "teachKey": "chemistry-2011-q45",
+    "year": 2011,
+    "paperQuestion": 45,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "How many structural isomers can be obtained from C₄H₁₀?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "C₄H₁₀ has two structural isomers: butane and 2-methylpropane.",
+    "topic": "alkanes"
+  },
+  {
+    "id": "chemistry-2011-q46",
+    "teachKey": "chemistry-2011-q46",
+    "year": 2011,
+    "paperQuestion": 46,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "The functional groups in CH₃–CH(OH)–CH₂–CHCl₂ are",
+    "options": [
+      "alkene and halo-group",
+      "hydroxyl and chloro-group",
+      "alkene and chloro-group",
+      "hydroxyl and halo-group"
+    ],
+    "answer": 1,
+    "explanation": "The molecule contains an –OH hydroxyl group and chlorine substituents. Chloro is a specific kind of halo group, so both B and D describe them.",
+    "topic": "organic-foundations",
+    "editedQuestion": true,
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
+    "keyAnswer": "not established",
+    "answerNote": "The chloro group is a type of halo group; both B and D describe the structure."
+  },
+  {
+    "id": "chemistry-2011-q47",
+    "teachKey": "chemistry-2011-q47",
+    "year": 2011,
+    "paperQuestion": 47,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Which of the following is a primary amine?",
+    "options": [
+      "(CH₃)₃N",
+      "CH₃NH₂",
+      "(CH₃C–N=O, structure incomplete in the scan)",
+      "(CH₃)₂NH"
+    ],
+    "answer": 1,
+    "explanation": "In CH₃NH₂, nitrogen is bonded to one carbon group, making methylamine a primary amine.",
+    "topic": "alkanamines",
+    "editedQuestion": true,
+    "reviewPending": true,
+    "keyVerdict": "pending",
+    "keyAnswer": "not established",
+    "answerNote": "Option C is incomplete or unclear in the scan and requires comparison with another copy."
+  },
+  {
+    "id": "chemistry-2011-q48",
+    "teachKey": "chemistry-2011-q48",
+    "year": 2011,
+    "paperQuestion": 48,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Organic compound K forms a brick-red precipitate with Fehling’s solution. K is an",
+    "options": [
+      "alkanol",
+      "alkane",
+      "alkanal",
+      "alkanone"
+    ],
+    "answer": 2,
+    "explanation": "An alkanal can reduce Fehling’s solution to brick-red copper(I) oxide.",
+    "topic": "alkanals-alkanones"
+  },
+  {
+    "id": "chemistry-2011-q49",
+    "teachKey": "chemistry-2011-q49",
+    "year": 2011,
+    "paperQuestion": 49,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "Which statement is true about 2-methylpropane and butane?",
+    "options": [
+      "They are members of the same homologous series",
+      "They have the same boiling point",
+      "They have different numbers of carbon atoms",
+      "They have the same chemical properties"
+    ],
+    "answer": 0,
+    "explanation": "Both are alkanes with formula C₄H₁₀. They are structural isomers and members of the alkane homologous series.",
+    "topic": "alkanes"
+  },
+  {
+    "id": "chemistry-2011-q50",
+    "teachKey": "chemistry-2011-q50",
+    "year": 2011,
+    "paperQuestion": 50,
+    "source": "UTME Chemistry 2011",
+    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
+    "sourcePages": [
+      2
+    ],
+    "question": "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, with concentrated H₂SO₄. The reaction is best described as",
+    "options": [
+      "esterification",
+      "condensation",
+      "saponification",
+      "neutralization"
+    ],
+    "answer": 0,
+    "explanation": "An acid and an alcohol form an ester and water. Esterification is the more specific description; it is also a condensation reaction.",
+    "topic": "alkanoates-soaps"
   }
 ]);

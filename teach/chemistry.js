@@ -682,3 +682,25 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2011-q31": "Water removes hydrogen chloride impurity; concentrated sulfuric acid can remove moisture. The unspecified word impurities allows both purification steps.",
   "chemistry-2011-q32": "Impurities influence the properties of iron; the source expects a lower melting point, though effects vary with composition and phase."
 });
+
+// 2011 candidate Q33–50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2011-q33": "Iron(III) solutions can appear yellow-brown, and nitric acid may oxidise iron(II) to iron(III). The observation alone does not unambiguously establish the starting ion.",
+  "chemistry-2011-q34": "Chlorine reacts with water to form hypochlorous acid, which bleaches by oxidation.",
+  "chemistry-2011-q35": "Collecting over mercury avoids reintroducing water after the gas has been dried.",
+  "chemistry-2011-q36": "Concentrated sulfuric acid has a high boiling point and displaces the more volatile nitric acid from a nitrate on heating.",
+  "chemistry-2011-q37": "Bronze is an alloy and is generally harder and stronger than pure copper.",
+  "chemistry-2011-q38": "Sodium hydrogencarbonate releases carbon dioxide under suitable baking conditions; the gas expands the dough.",
+  "chemistry-2011-q39": "Butane is a component of LPG. The alkynic option is also a combustible gas used in fuel mixtures; the scan’s structural bonds and intended answer need checking.",
+  "chemistry-2011-q40": "Catenation is the ability of atoms of an element to bond to one another in chains or rings.",
+  "chemistry-2011-q41": "Ethene contains a C=C double bond. Many ethene molecules add together to form polyethene.",
+  "chemistry-2011-q42": "The middle carbon is attached to four different groups: H, OH, CH₃ and COOH. This chiral centre permits optical isomerism.",
+  "chemistry-2011-q43": "Molar mass = 2 × 45 = 90. The empirical formula mass is 30, so the multiplier is 3 and the molecular formula is C₃H₆O₃.",
+  "chemistry-2011-q44": "Fermentation converts glucose into ethanol and carbon dioxide in the presence of yeast enzymes.",
+  "chemistry-2011-q45": "C₄H₁₀ has two structural isomers: butane and 2-methylpropane.",
+  "chemistry-2011-q46": "The molecule contains an –OH hydroxyl group and chlorine substituents. Chloro is a specific kind of halo group, so both B and D describe them.",
+  "chemistry-2011-q47": "In CH₃NH₂, nitrogen is bonded to one carbon group, making methylamine a primary amine.",
+  "chemistry-2011-q48": "An alkanal can reduce Fehling’s solution to brick-red copper(I) oxide.",
+  "chemistry-2011-q49": "Both are alkanes with formula C₄H₁₀. They are structural isomers and members of the alkane homologous series.",
+  "chemistry-2011-q50": "An acid and an alcohol form an ester and water. Esterification is the more specific description; it is also a condensation reaction."
+});
