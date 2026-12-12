@@ -788,3 +788,27 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2012-q49": "chemistry-alkanols",
   "chemistry-2012-q50": "chemistry-proteins-enzymes"
 });
+
+// 2013 candidate Q2–21.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2013-q2": "chemistry-separation",
+  "chemistry-2013-q3": "chemistry-gases",
+  "chemistry-2013-q4": "chemistry-gas-measurements",
+  "chemistry-2013-q5": "chemistry-gases",
+  "chemistry-2013-q6": "chemistry-nuclear-basics",
+  "chemistry-2013-q7": "chemistry-atomic-models-quantum",
+  "chemistry-2013-q8": "chemistry-nuclear-basics",
+  "chemistry-2013-q9": "chemistry-bonding",
+  "chemistry-2013-q10": "chemistry-bonding",
+  "chemistry-2013-q11": "chemistry-bonding",
+  "chemistry-2013-q12": "chemistry-earth-spheres",
+  "chemistry-2013-q13": "chemistry-qualitative-tests",
+  "chemistry-2013-q14": "chemistry-water-solubility",
+  "chemistry-2013-q15": "chemistry-water-solubility",
+  "chemistry-2013-q16": "chemistry-separation",
+  "chemistry-2013-q17": "chemistry-environmental-pollution",
+  "chemistry-2013-q18": "chemistry-mole",
+  "chemistry-2013-q19": "chemistry-acids-bases",
+  "chemistry-2013-q20": "chemistry-salts",
+  "chemistry-2013-q21": "chemistry-salts"
+});

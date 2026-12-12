@@ -25,3 +25,7 @@ Q1 is omitted as required by the project convention. Q2–50 were transcribed fr
 - 2011 Q39: A and B were repaired for carbon valence, and both A (propyne) and D (butane) are accepted as gaseous fuels. CDC identifies methylacetylene as a fuel.
 - 2012 Q17: adapted the question to specify a 1 dm³ saturated solution and negligible volume change, as needed for the intended calculation; 122.5 g is D.
 - After this pass 2011 Q11 remains pending because the graph’s axis is labelled moles rather than concentration. Earlier notes of other pending items are superseded by this section. Remaining whole-paper independent review, repetitions and browser/offline tests still apply.
+
+## 2013 incremental checkpoint
+
+Q1 is omitted under project convention. Q2–21 are staged with draft marking, Teach Me and lesson mappings. Q4 has a recreated ideal-gas graph. Q5 uses neutral credit because Graham’s law gives 256, absent from the options. Q10 and Q14 have multiple-answer rulings; Q8, Q15 and Q20 remain pending. These decisions and the figure require independent review. Continue at Q22. Later 2013 questions, all 2014–2015 questions and the 2016–2020 source are still outstanding.

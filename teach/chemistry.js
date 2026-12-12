@@ -785,3 +785,27 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2011-q39": "Butane is used as a fuel in LPG. Propyne (methylacetylene) is also a fuel gas, so both A and D are valid.",
   "chemistry-2012-q17": "For a 1 dm³ solution, the fall of 1.0 mol dm⁻³ gives approximately 1.0 mol of crystals. Molar mass KClO₃ = 122.5 g mol⁻¹, so the mass is approximately 122.5 g."
 });
+
+// 2013 candidate Q2–21.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2013-q2": "An impurity generally lowers the melting point and broadens the melting range of a crystalline substance.",
+  "chemistry-2013-q3": "2C + O₂ → 2CO. At the same temperature and pressure, one volume of O₂ produces two volumes of CO: 20 dm³.",
+  "chemistry-2013-q4": "At constant temperature, the product PV of an ideal gas is constant as pressure changes. Z is the horizontal curve.",
+  "chemistry-2013-q5": "By Graham’s law, 2 = √(MZ/64), so MZ = 256. No listed option matches.",
+  "chemistry-2013-q6": "Cobalt-60 emits penetrating gamma radiation used in industrial radiography.",
+  "chemistry-2013-q7": "Fluorine has a 2p⁵ configuration. Its three p orbitals contain one unpaired electron.",
+  "chemistry-2013-q8": "Gamma rays generally ionize less strongly than alpha and beta particles. X-rays are also photons, however, so comparing ionizing ability requires energy and interaction conditions.",
+  "chemistry-2013-q9": "CO₂ has two electron regions around its central carbon and is linear.",
+  "chemistry-2013-q10": "HF forms intermolecular hydrogen bonds. Sulfuric acid also contains O–H groups capable of hydrogen bonding, so C and D both qualify.",
+  "chemistry-2013-q11": "The configurations correspond to magnesium and oxygen. Electron transfer gives Mg²⁺ and O²⁻, which form an ionic bond.",
+  "chemistry-2013-q12": "Nitrogen makes up most of air and dilutes oxygen, moderating combustion.",
+  "chemistry-2013-q13": "Anhydrous cobalt(II) chloride is blue; hydration changes it to pink.",
+  "chemistry-2013-q14": "Magnesium chloride, calcium chloride and sodium hydroxide can absorb moisture from air; deliquescent substances are also hygroscopic. B, C and D qualify.",
+  "chemistry-2013-q15": "Approximating 42 g of water as 0.042 dm³ gives 24.4/0.042 ≈ 581 g dm⁻³, but the volume of the resulting solution is not stated.",
+  "chemistry-2013-q16": "Turpentine is an organic solvent that dissolves oily grease.",
+  "chemistry-2013-q17": "Microorganisms decomposing sewage consume dissolved oxygen; oxygen depletion harms aquatic life.",
+  "chemistry-2013-q18": "Initial moles = 2.0 × 2.5 = 5.0 mol. Approximating additive volumes gives 5.0/12.5 = 0.4 mol dm⁻³.",
+  "chemistry-2013-q19": "Adding strong acid increases acidity, so the pH is expected to fall below 6.4.",
+  "chemistry-2013-q20": "Aluminium oxide is an oxide. The other options are intended as salts, though the oxidation-state labels in the source need scrutiny.",
+  "chemistry-2013-q21": "Mixing appropriate soluble salts can produce an insoluble precipitate in a double decomposition reaction."
+});
