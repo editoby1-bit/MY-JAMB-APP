@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="180" viewBox="0 0 290 180" role="img">
+<title>Tapeworm head and neck with four numbered labels</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M75 147Q84 116 72 96Q60 80 65 59Q67 44 82 40Q87 22 114 24Q135 25 141 44Q155 48 155 68Q156 84 145 99Q132 117 135 148Z"/>
+<path d="M85 32q28 9 51 1M78 45q30 6 63-1M74 62q-8 12 0 23m72-24q8 12-2 26M78 141h56"/>
+<circle cx="110" cy="67" r="11"/><path d="M105 64l10 7m-10 0 10-7"/>
+<path d="M132 28h101M140 46h93M150 70h83m-99 73h99"/>
+<text x="241" y="33">I</text><text x="241" y="51">II</text><text x="241" y="75">III</text><text x="241" y="148">IV</text>
+</svg>

@@ -24,7 +24,7 @@ A shared scan page can contain the preceding year's tail. Match the printed year
 | 2011 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2011-review.md). |
 | 2012 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2012-review.md). |
 | 2013 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2013-review.md). |
-| 2014 | 43 text records staged for integration review | Complete figures and their six items (Q2–3, Q6–7, Q12–13), then validate all questions and scoring. |
+| 2014 | 49 playable questions verified | Included in local checkpoint. See [paper review](biology-2014-review.md). |
 | 2015 | Scan and key available | Begin item-level review at the 2015 heading on PDF page 7. |
 | 2016 | Scan and key available | Begin item-level review at the 2016 heading on PDF page 8. |
 | 2017 | Scan and key available | Begin item-level review at the 2017 heading on PDF page 9. |
@@ -32,4 +32,4 @@ A shared scan page can contain the preceding year's tail. Match the printed year
 | 2019 | Scan and key available | Begin item-level review at the 2019 heading on PDF page 11. Compare Q18–19 with 2020 Q16–17. |
 | 2020 | 40 playable questions verified | Included in local checkpoint. See [paper review](biology-2020-review.md). |
 
-The local manifest covers 187 questions added in this checkpoint. The mobile offline app check passed for those papers, including printed numbers, options, figures, prepared Teach Me and scoring with accepted alternatives and neutral credit. The Biology preview and topic-practice verdict regressions also passed. Finish each outstanding paper, extend repeat checks across the full batch, and rerun app checks before release. Production remains on the previous release.
+The local manifest covers 236 questions added in this checkpoint. The mobile offline app check passed for those papers, including printed numbers, options, figures, prepared Teach Me and scoring with accepted alternatives and neutral credit. The Biology preview and topic-practice verdict regressions also passed. Finish each outstanding paper, extend repeat checks across the full batch, and rerun app checks before release. Production remains on the previous release.

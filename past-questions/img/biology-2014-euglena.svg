@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="225" viewBox="0 0 295 225" role="img">
+<title>Euglena with four numbered labels</title>
+<style>path,ellipse,circle{fill:none;stroke:#222;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}text{font:14px sans-serif;fill:#222}</style>
+<rect width="100%" height="100%" rx="6" fill="#fff"/>
+<path d="M109 200Q70 143 80 94Q89 63 112 72Q146 84 143 125Q141 166 109 200ZM103 74Q98 69 87 81Q76 92 72 106Q66 119 75 129"/>
+<path d="M102 75Q75 73 67 53Q61 33 94 26Q127 22 143 10Q158 1 175 14Q186 27 164 35Q151 40 129 37Q107 37 103 75"/>
+<ellipse cx="106" cy="83" rx="6" ry="5"/><ellipse cx="112" cy="101" rx="7" ry="7"/>
+<path d="M97 141l19-12m-23 6 25 12m-19-20 4 25m9-27-2 22M118 169l-12 12"/>
+<path d="M112 80h119M119 101h112m-115 28 115 9m-113 9 113-9m-119 43h119"/>
+<text x="238" y="84">I</text><text x="238" y="105">II</text><text x="238" y="142">III</text><text x="238" y="185">IV</text>
+</svg>

@@ -253,6 +253,7 @@
         "past-questions/biology-2011.js",
         "past-questions/biology-2012.js",
         "past-questions/biology-2013.js",
+        "past-questions/biology-2014.js",
         "past-questions/biology-2020.js",
         "key-points-review-biology.js",
         "teach/biology.js",
@@ -330,6 +331,9 @@
         "past-questions/img/biology-2012-population.svg",
         "past-questions/img/biology-2012-repro.svg",
         "past-questions/img/biology-2013-earthworm.svg",
+        "past-questions/img/biology-2014-euglena.svg",
+        "past-questions/img/biology-2014-root.svg",
+        "past-questions/img/biology-2014-tapeworm.svg",
         "past-questions/img/biology-2020-vertebra.svg"
       ],
       "years": {
@@ -346,18 +350,19 @@
         "2011": 49,
         "2012": 49,
         "2013": 49,
+        "2014": 49,
         "2020": 40
       },
-      "count": 730,
-      "repeats": 26,
+      "count": 779,
+      "repeats": 28,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 39,
-        "none": 37
+        "multi": 42,
+        "none": 38
       },
-      "gameCount": 654,
-      "memoryCount": 244
+      "gameCount": 699,
+      "memoryCount": 271
     },
     "government": {
       "scripts": [
@@ -2356,8 +2361,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "087d7b2d7032bed7048f96461b2dac74d62017694015ed54534cf73422bf6c42",
-      "bytes": 188386
+      "sha256": "814e2eb125da1c345d957d328823b5cc6a7c94031270de38f9283f3daa400ea3",
+      "bytes": 195623
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2544,8 +2549,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "c3482add1ba0c60ce09d7dc4391aee7e70de16ad72d4c9c1b50c989800ea6552",
-      "bytes": 45908
+      "sha256": "0231e5d9f5fe73d75ec0330e2502ec25d54cfd827a16dfb66ef3c6c94143e0c7",
+      "bytes": 48967
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2746,7 +2751,23 @@
     "past-questions/img/biology-2012-repro.svg": {
       "sha256": "7461dfae8d4a4dabb07d8e931cd3eeed9503f5fb1d68dad930a0a5a35c089d5a",
       "bytes": 989
+    },
+    "past-questions/biology-2014.js": {
+      "sha256": "e3d883d105dd9f5d542360e4e003b07089733ffb1879fdd5a8a325156ef7f64b",
+      "bytes": 34845
+    },
+    "past-questions/img/biology-2014-euglena.svg": {
+      "sha256": "6cb9a88045c4f6b4c6568040fcc723862e935ae271859316370593593d9812bf",
+      "bytes": 957
+    },
+    "past-questions/img/biology-2014-root.svg": {
+      "sha256": "e1b3ac772787eade459b1eb5ae93f29a89c637170ecafafd4dd13eb0ec4f1281",
+      "bytes": 1027
+    },
+    "past-questions/img/biology-2014-tapeworm.svg": {
+      "sha256": "95d17797c7c0224188eeb939e40c20506de7f33dd78abdaac553fa61f1b2e8b2",
+      "bytes": 838
     }
   },
-  "version": "588c7f5214376a6e"
+  "version": "753ca590bda2fc82"
 }
