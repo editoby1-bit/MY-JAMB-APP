@@ -580,7 +580,7 @@ QUESTION_BANK.chemistry.push(...[
     "sourcePages": [
       3
     ],
-    "question": "Calculate the amount in moles of a gas occupying 10.5 dm³ at 6 atm and 30 °C. [R = 0.82 atm dm³ K⁻¹ mol⁻¹]",
+    "question": "Calculate the amount in moles of a gas occupying 10.5 dm³ at 6 atm and 30 °C. [R = 0.082 atm dm³ K⁻¹ mol⁻¹]",
     "options": [
       "2.536",
       "1.623",
@@ -588,12 +588,8 @@ QUESTION_BANK.chemistry.push(...[
       "0.394"
     ],
     "answer": 0,
-    "explanation": "PV/(RT) with the printed R gives approximately 0.254 mol, which is absent. Using the usual value R ≈ 0.082 gives approximately 2.536 mol; the printed constant needs correction.",
-    "topic": "gases",
-    "reviewPending": true,
-    "keyVerdict": "pending",
-    "keyAnswer": "not established",
-    "answerNote": "Source wording, conditions or options require further review."
+    "explanation": "Using PV = nRT, n = (6 × 10.5)/(0.082 × 303) ≈ 2.536 mol.",
+    "topic": "gases"
   },
   {
     "id": "chemistry-2017-q28",
