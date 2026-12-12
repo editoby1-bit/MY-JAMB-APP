@@ -831,6 +831,7 @@
         "past-questions/chemistry-2018.js",
         "past-questions/chemistry-2019.js",
         "past-questions/chemistry-2020.js",
+        "past-questions/chemistry-2021.js",
         "key-points-review-chemistry.js",
         "teach/chemistry.js",
         "teach/chemistry-topics.js",
@@ -894,18 +895,19 @@
         "2017": 40,
         "2018": 40,
         "2019": 37,
-        "2020": 40
+        "2020": 40,
+        "2021": 40
       },
-      "count": 1009,
-      "repeats": 45,
+      "count": 1049,
+      "repeats": 52,
       "lessons": 56,
       "traps": true,
       "tricky": {
-        "multi": 51,
-        "none": 16
+        "multi": 54,
+        "none": 22
       },
-      "gameCount": 940,
-      "memoryCount": 424
+      "gameCount": 971,
+      "memoryCount": 433
     },
     "geography": {
       "scripts": [
@@ -2403,8 +2405,8 @@
       "bytes": 711279
     },
     "teach/chemistry-topics.js": {
-      "sha256": "ae05c7a7f0a5a9dd6d5872c7d8a13ac46353a4aa4cfedd1dbb693e229df7dbe5",
-      "bytes": 54823
+      "sha256": "1380a9393e1e6500fd6c80cd12b828f7cd9345f8c0b45b92eb1d9b3ea3132e18",
+      "bytes": 57610
     },
     "past-questions/physics-2001.js": {
       "sha256": "42120f8ab90fd6242949e4cf1955694e0b180f3ad70306692dac6dfed3979e81",
@@ -2499,8 +2501,8 @@
       "bytes": 33728
     },
     "teach/chemistry.js": {
-      "sha256": "dcc0d9a8c3badd94a56b41a864d75a00f29c38edcd36e2feb33f09f483aa53ce",
-      "bytes": 152103
+      "sha256": "dc6ce1e0f965cd2f8fcad7fdf246e7bfd0e463b38218160a99beae4159c28d49",
+      "bytes": 158164
     },
     "past-questions/img/chemistry-2001-heating.svg": {
       "sha256": "ed3bd5c1f3160c71f1ece362ab9644a6c3916bb8300d3ad8a816a7385204a3e1",
@@ -3221,7 +3223,11 @@
     "past-questions/img/chemistry-2019-q26.svg": {
       "sha256": "83260aa2cac67b7353da63d0c550f0a8fd563924b5a0db19d88c7173fc2cbeca",
       "bytes": 1408
+    },
+    "past-questions/chemistry-2021.js": {
+      "sha256": "6ec6d7bc5e111e3d6636e48067c6c889dc3a07a198df7be9d633bc864e33c46a",
+      "bytes": 30201
     }
   },
-  "version": "23833269d97c32a9"
+  "version": "13bc47caf350a4f7"
 }
