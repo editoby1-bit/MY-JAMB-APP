@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 280">
+<rect width="470" height="280" fill="#fff"/>
+<g fill="none" stroke="#202b3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M71 78q34-8 67-2t61 0m85 0q30-5 60 0t58 0M65 90q27-5 54 0m250 0q22-6 46-2"/>
+<path d="M183 79q-11-24 12-27l13 3 8-11 19 3 4 11 18 8 14 14-13 6-38-4-17 12-17 35-19 19-2-20 9-24z"/>
+<path d="M216 89q-17 10-23 28l-16 28 8 21 14-6 9-20 28-18 21-20"/>
+<path d="M257 80q13-18 27 0l22 14-5 9-22 3-18 30-16 13 14 9 26 1-16 12-34 1-30-14-19 25-15 18-15-2 4-17-26-23-7-33-17-7 12-11 22 8 10 34 17 13 27-26 14-21 7-28"/>
+<path d="M224 174q-24 25 9 40l31 4 29-10 28 12-34 10-20 11 52 2-17 12-61-7-19-15-21-19-12-12"/>
+<path d="M257 168l24-17 12-21 7 4-5 18 17 7-18 7 22 13-24 1"/>
+<path d="m174 145-14-9-10-23 1-22m-8 33-19-27m45 90-16-6-17 7"/>
+<circle cx="224" cy="58" r="4"/><circle cx="276" cy="84" r="4"/>
+<path d="M230 55l57-37m-25 118 100-5m-96 114 94-11M140 129l-55 7m42 70-52 15"/>
+</g><g fill="none" stroke="#202b3c" stroke-width="1.8">
+<circle cx="131" cy="195" r="4"/><circle cx="142" cy="202" r="4"/><circle cx="122" cy="204" r="4"/><circle cx="135" cy="212" r="4"/><circle cx="149" cy="212" r="4"/><circle cx="119" cy="217" r="4"/><circle cx="129" cy="224" r="4"/><circle cx="141" cy="224" r="4"/>
+</g><g fill="#202b3c" font-family="sans-serif" font-size="17"><text x="293" y="22">I</text><text x="372" y="136">II</text><text x="369" y="241">III</text><text x="58" y="142">IV</text><text x="27" y="225">Eggs</text><text x="83" y="73">Water</text></g></svg>

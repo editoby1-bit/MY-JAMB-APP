@@ -245,6 +245,10 @@
         "past-questions/biology-2003.js",
         "past-questions/biology-2004.js",
         "past-questions/biology-2005.js",
+        "past-questions/biology-2006.js",
+        "past-questions/biology-2007.js",
+        "past-questions/biology-2008.js",
+        "past-questions/biology-2009.js",
         "past-questions/biology-2010.js",
         "key-points-review-biology.js",
         "teach/biology.js",
@@ -279,6 +283,37 @@
         "past-questions/img/biology-2005-reproductive.svg",
         "past-questions/img/biology-2005-shoot.svg",
         "past-questions/img/biology-2005-water-cycle.svg",
+        "past-questions/img/biology-2006-bird.svg",
+        "past-questions/img/biology-2006-dna.svg",
+        "past-questions/img/biology-2006-embryo.svg",
+        "past-questions/img/biology-2006-giraffes.svg",
+        "past-questions/img/biology-2006-insect-head.svg",
+        "past-questions/img/biology-2006-larva.svg",
+        "past-questions/img/biology-2006-lichen.svg",
+        "past-questions/img/biology-2006-rainfall.svg",
+        "past-questions/img/biology-2006-reproduction.svg",
+        "past-questions/img/biology-2007-cell.svg",
+        "past-questions/img/biology-2007-clinostat.svg",
+        "past-questions/img/biology-2007-dogs.svg",
+        "past-questions/img/biology-2007-endocrine.svg",
+        "past-questions/img/biology-2007-frog.svg",
+        "past-questions/img/biology-2007-heart.svg",
+        "past-questions/img/biology-2007-paramecium.svg",
+        "past-questions/img/biology-2007-rhizopus.svg",
+        "past-questions/img/biology-2007-rodent.svg",
+        "past-questions/img/biology-2008-cross.svg",
+        "past-questions/img/biology-2008-maize.svg",
+        "past-questions/img/biology-2008-organisms.svg",
+        "past-questions/img/biology-2008-organs.svg",
+        "past-questions/img/biology-2008-species-growth.svg",
+        "past-questions/img/biology-2008-temperatures.svg",
+        "past-questions/img/biology-2008-yeast-growth.svg",
+        "past-questions/img/biology-2009-digestive.svg",
+        "past-questions/img/biology-2009-eye.svg",
+        "past-questions/img/biology-2009-flower.svg",
+        "past-questions/img/biology-2009-leaf.svg",
+        "past-questions/img/biology-2009-scolex.svg",
+        "past-questions/img/biology-2009-stress.svg",
         "past-questions/img/biology-2010-bird.svg",
         "past-questions/img/biology-2010-plantations.svg",
         "past-questions/img/biology-2010-transport.svg",
@@ -290,18 +325,22 @@
         "2003": 50,
         "2004": 50,
         "2005": 50,
+        "2006": 50,
+        "2007": 50,
+        "2008": 50,
+        "2009": 50,
         "2010": 49
       },
-      "count": 343,
-      "repeats": 5,
+      "count": 543,
+      "repeats": 7,
       "lessons": 108,
       "traps": true,
       "tricky": {
-        "multi": 14,
-        "none": 20
+        "multi": 28,
+        "none": 24
       },
-      "gameCount": 309,
-      "memoryCount": 113
+      "gameCount": 491,
+      "memoryCount": 182
     },
     "government": {
       "scripts": [
@@ -2300,8 +2339,8 @@
       "bytes": 37485
     },
     "teach/biology.js": {
-      "sha256": "8d41a259faf6cc54369494462c698607d219b03e46e254760d1ed5ed5085b7b7",
-      "bytes": 101339
+      "sha256": "cff940938f40eb0dc3df8cfe78d05c3ceffdf5c1008a67c42b6f8087debae79e",
+      "bytes": 150338
     },
     "past-questions/img/biology-2010-bird.svg": {
       "sha256": "c04b0ec646a46bf199abe322387b5e9bf59401f5c5796ed756dcd2d805c9313c",
@@ -2488,8 +2527,8 @@
       "bytes": 1103091
     },
     "teach/biology-topics.js": {
-      "sha256": "a031500c61f48a0f543b9a33a8f13c8d057293ec20800a1746a0858d1723f4a3",
-      "bytes": 19840
+      "sha256": "f902894c2b82d6cdbd42ea87c9faf85d090ee550cfd95cb19cd39c8582b3fddc",
+      "bytes": 32766
     },
     "past-questions/img/biology-2002-vertebrates.svg": {
       "sha256": "9df7e9bec2fc948e96eb17e1a29609f7f47779cc168ea2307f543a0cbf7f13ff",
@@ -2498,7 +2537,147 @@
     "past-questions/img/biology-2004-flower.svg": {
       "sha256": "df92cd87f79a6985f9993acc1ae85c0d860764601ce405c5e76bff1ad11130c1",
       "bytes": 3602
+    },
+    "past-questions/biology-2009.js": {
+      "sha256": "9871da500244be3e3c02a3915a273bd5f61d75da651555c4c3d3a50ca89a27fc",
+      "bytes": 36296
+    },
+    "past-questions/img/biology-2009-digestive.svg": {
+      "sha256": "d5ca50cfc9344a2a18ee962247f062e9cc7d88e267fa8f3e0fc6ed04ab1cb0b0",
+      "bytes": 844
+    },
+    "past-questions/img/biology-2009-eye.svg": {
+      "sha256": "9bfaf6557e9348434d89c4870fc27f5399f22439b96e7117a7bac486cbe5841a",
+      "bytes": 676
+    },
+    "past-questions/img/biology-2009-flower.svg": {
+      "sha256": "bc2c9fbb7b0afd63bf7a8bf98c80879356966fa1d7fc396b7b3dd834bd368312",
+      "bytes": 943
+    },
+    "past-questions/img/biology-2009-leaf.svg": {
+      "sha256": "9cee56018669e3af0c843b66306334e17a81d770eaee1e2015b6739128105e9e",
+      "bytes": 1758
+    },
+    "past-questions/img/biology-2009-scolex.svg": {
+      "sha256": "620fb5ca0890c926ef03ca993069d2b6018e82b90c0a332fa80b95b8466dd69b",
+      "bytes": 690
+    },
+    "past-questions/img/biology-2009-stress.svg": {
+      "sha256": "b507b568a4bed42aebe2f9a9c51a48999696dc22391e6405b13720b110b41814",
+      "bytes": 896
+    },
+    "past-questions/biology-2008.js": {
+      "sha256": "35b853f89f0f3ee6a486ff934b1085f5c46c724c576d9061984dd2066541351b",
+      "bytes": 36457
+    },
+    "past-questions/img/biology-2008-cross.svg": {
+      "sha256": "92762f5e76337b4045c369fdb0c1b0bd80b7b1a56b8f25c2fc1a5085358af9d7",
+      "bytes": 1299
+    },
+    "past-questions/img/biology-2008-maize.svg": {
+      "sha256": "33683daf31b7bf75c0b820bbfa4171d62677fa46ead23179e155a351c22bb655",
+      "bytes": 1005
+    },
+    "past-questions/img/biology-2008-organisms.svg": {
+      "sha256": "2f0aa994166cfa39efa6146fd1ab77eacdd4708f540fd2c5e496c078aa7b9ec2",
+      "bytes": 1350
+    },
+    "past-questions/img/biology-2008-organs.svg": {
+      "sha256": "e3925ee7869467392be5ea3d1fc659737e60a60fb733d7d40ef66a6e3911dc9d",
+      "bytes": 1207
+    },
+    "past-questions/img/biology-2008-species-growth.svg": {
+      "sha256": "b265a67446a68e32f6cc5738a940569063dd1ca9e097025614838989f66a4c39",
+      "bytes": 3550
+    },
+    "past-questions/img/biology-2008-temperatures.svg": {
+      "sha256": "253a78178ab830fcfc29a69ac87eab1cc1e70bf60a4dec1871ae2cbf00b65950",
+      "bytes": 1510
+    },
+    "past-questions/img/biology-2008-yeast-growth.svg": {
+      "sha256": "3bf9703fe5eb5c5655a09d73a348b821d97d18a7c1e026695f46c9996289931a",
+      "bytes": 926
+    },
+    "past-questions/biology-2006.js": {
+      "sha256": "397a74df5532fc20c86145fa4754555ac723041dae291fce86a5801750d4b3f2",
+      "bytes": 42744
+    },
+    "past-questions/biology-2007.js": {
+      "sha256": "fcfc41e134dbdf6c821217eddee1ec3bc8e471d1f061665f92b15b4ac3b2bee3",
+      "bytes": 45075
+    },
+    "past-questions/img/biology-2006-bird.svg": {
+      "sha256": "5616113ac5cc912081b8cc065793e1f5ce0a2aa4b7fe98e4e6ce1a4c1839e5d0",
+      "bytes": 734
+    },
+    "past-questions/img/biology-2006-dna.svg": {
+      "sha256": "0ed418dd7d9b31fd1c43120af3167c1eb4d4a97b0e2b578d1a07e21b2907526a",
+      "bytes": 570
+    },
+    "past-questions/img/biology-2006-embryo.svg": {
+      "sha256": "962b29224289797b539afcec087b662847df5e51076a2e6110aa15cfe7a9ead6",
+      "bytes": 1129
+    },
+    "past-questions/img/biology-2006-giraffes.svg": {
+      "sha256": "84d5eb9a15454a1f20d133e2e45094c69b11af9be0bb0dcda0ede718547a6194",
+      "bytes": 1029
+    },
+    "past-questions/img/biology-2006-insect-head.svg": {
+      "sha256": "5629e6d56c8b60ca07d765f7f8336f86a22e4aa8ce1edb54d4864acb5a792062",
+      "bytes": 839
+    },
+    "past-questions/img/biology-2006-larva.svg": {
+      "sha256": "37d6099217c850b87abc39a0501c5c78233dce077cc8297af0d2923e22c43ef1",
+      "bytes": 541
+    },
+    "past-questions/img/biology-2006-lichen.svg": {
+      "sha256": "09384fbf898dc2b6fbb4a87e376de16552dff6a858ae42a345f136c8e234f498",
+      "bytes": 1083
+    },
+    "past-questions/img/biology-2006-rainfall.svg": {
+      "sha256": "6088d573247f441f2b1b4a9d63bcec6a2b755e3dcc83304b915eb9b88fbac644",
+      "bytes": 985
+    },
+    "past-questions/img/biology-2006-reproduction.svg": {
+      "sha256": "4ebceb9f6ce2e5b47ddb001f81bcbf8fbaf40baf623df14fe66e4005e3276fed",
+      "bytes": 1431
+    },
+    "past-questions/img/biology-2007-cell.svg": {
+      "sha256": "20662f8fd8a7f1f52ee6b841bb6f89dedbf26d9070d06237d00eecd9c147e3f3",
+      "bytes": 1411
+    },
+    "past-questions/img/biology-2007-clinostat.svg": {
+      "sha256": "c3faab8a996697f1bbae4694b504152b7ee6a503d1e8f79fad6c5fbfd52c9bbf",
+      "bytes": 971
+    },
+    "past-questions/img/biology-2007-dogs.svg": {
+      "sha256": "82b151e6a75758c7ed36266a902431e39b0e64e278ab6adc8051eee38f7959d4",
+      "bytes": 1184
+    },
+    "past-questions/img/biology-2007-endocrine.svg": {
+      "sha256": "99a396afe32e379b2f403501fd525c342135b1d06447dc6034e204cfa4ff6238",
+      "bytes": 783
+    },
+    "past-questions/img/biology-2007-frog.svg": {
+      "sha256": "81902edabaae59c9b51db33efbcadb1b5d5cc197773db18bf8ce41c03a5cecdc",
+      "bytes": 1573
+    },
+    "past-questions/img/biology-2007-heart.svg": {
+      "sha256": "cefb02659115fda4da3d4c0db58263d40a45f34f73697863e5795d4939b534db",
+      "bytes": 985
+    },
+    "past-questions/img/biology-2007-paramecium.svg": {
+      "sha256": "759790286d0fa3d3d3ac2e4c3b479d7a611d979de9029b5d6c2dedf12cc2640c",
+      "bytes": 1297
+    },
+    "past-questions/img/biology-2007-rhizopus.svg": {
+      "sha256": "e4f840b06086fcc69de38ba19be6b5b258e9f10f9993f1ad9aa304121b4d772b",
+      "bytes": 1126
+    },
+    "past-questions/img/biology-2007-rodent.svg": {
+      "sha256": "09e374e275cfbd1e81e0a698bf5b25db4fa15d4596c9baae100ca156471f02cd",
+      "bytes": 1202
     }
   },
-  "version": "a301cd32341c298c"
+  "version": "2e1c24292d2378e6"
 }

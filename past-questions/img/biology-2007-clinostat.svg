@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230">
+<rect width="460" height="230" fill="#fff"/>
+<g fill="none" stroke="#202b3c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M227 36h61l-4 42h-55zM227 144h61l-4 42h-55z"/>
+<path d="M229 56h55m-54 107h54m-49-124 4 15m9-14 8 13m10-14 6 13m-36 8 10 13m7-14 10 14m-27 74 4 13m8-13 7 13m9-14 8 14m-35 8 9 12m9-12 9 11"/>
+<path d="M228 57h-52m52 107h-31q-10-1-15-10"/>
+<path d="M289 51h19v12h-19m19-6h21m-31-18a20 20 0 0 1 19 1m0 27a20 20 0 0 1-19 2"/>
+<path d="M121 195h229m-190 0-10 12m36-12-10 11m38-11-10 11m39-11-10 11m37-11-10 11m36-11-10 11m40-11-10 11"/>
+<path d="m143 91 35-34m-35 34 40 64m147-114-20 12m15 92-38 15"/>
+</g><g fill="#202b3c" font-size="17" font-family="sans-serif"><text x="27" y="82">Germinating</text><text x="39" y="103">seedlings</text><text x="332" y="37">Rotating arm</text><text x="332" y="59">of clinostat</text><text x="335" y="145">I</text></g></svg>

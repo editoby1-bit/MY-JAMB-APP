@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150">
+<rect width="600" height="150" fill="#fff"/>
+<defs><path id="dog" d="M25 69q-15-7-11-33 3-7 4 2 0 16 10 22 20 3 43 2 15 0 22-17 6-14 17-12 8-1 13 7l9 4 1 8-19 7-8 14v38l7 9-13 1-7-22-2-20-23 4-21-6-8 17-4 18 5 8-13 1-2-14 3-24-7-11z"/></defs>
+<g fill="#d7dbe0"><path d="M101 37q12-7 22 3l9 4 1 8-20 6-6-7-10-1z"/><path d="M247 37q12-7 22 3l9 4 1 8-20 6-6-7-10-1z"/><path d="M393 37q12-7 22 3l9 4 1 8-20 6-6-7-10-1z"/></g>
+<g fill="#303747"><path d="M25 65q14 1 29-3 20 1 36-11-3 14-18 25-23 3-47-11z"/><path d="M174 62q24 0 39 0 9 1 21-4-6 14-21 14-31 1-39-10z"/><path d="M324 62q14-3 23 5-2 8-16 8-10-2-7-13zm23 12 13-5 12 4-4 9-13 1z"/><path d="M481 70q6-5 12-2l6 6-7 6-10-2z"/></g>
+<g fill="none" stroke="#202b3c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><use href="#dog"/><use href="#dog" x="146"/><use href="#dog" x="292"/><use href="#dog" x="438"/><path d="M118 44h1m145 0h1m145 0h1m145 0h1"/></g>
+<g fill="#202b3c" font-family="sans-serif" font-size="16"><text x="67" y="143">I</text><text x="213" y="143">II</text><text x="359" y="143">III</text><text x="505" y="143">IV</text></g></svg>
