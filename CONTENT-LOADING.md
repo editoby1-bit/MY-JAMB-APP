@@ -66,8 +66,10 @@ Playwright and Chromium installed in the development environment:
 node tests/content-loading.cjs
 ```
 
-Defaults: app at port 8001, Chromium at `/usr/bin/chromium`. Override with
-`JAMB_TEST_URL` (including a trailing slash) and `CHROMIUM_PATH` if needed.
+Defaults: app at port 8001; the test uses Playwright's installed Chromium when
+present, otherwise `/usr/bin/chromium`. Override with `JAMB_TEST_URL` (including
+a trailing slash) and `CHROMIUM_PATH` if needed. The offline-status test also
+honours `CHROMIUM_PATH`.
 Playwright is a development-only test dependency, available in the cloud
 workspace; it is not needed to run or deploy the app.
 
