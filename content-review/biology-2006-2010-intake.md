@@ -27,3 +27,5 @@ All 200 new records have prepared Teach Me and stable lesson links. Four are tag
 Verified repeat groups now include the Bowman capsule's location in the kidney cortex (2008 Q21 and 2010 Q22), natural selection as the driver of adaptive change (2008 Q50 and 2009 Q50), and the 2009 Q49 occurrence of aestivation, joining 2002 Q26 and 2003 Q47.
 
 The regenerated manifest includes 498 dated Biology questions. The 49 existing 2010 question records and their teaching remain intact. The next source intake is Biology 2011.
+
+Static checks passed for all 456 manifest files, source IDs, lesson and teaching joins, scoring indexes and referenced images. Mobile-sized Chromium opened all four papers via the offline year selector and verified 200 printed labels and option sets, figure loading, prepared Teach Me and full-paper scoring. Biology preview and topic-practice verdict checks passed.
