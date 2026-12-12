@@ -585,7 +585,7 @@ QUESTION_BANK.chemistry.push(...[
     "reviewPending": true,
     "keyVerdict": "pending",
     "keyAnswer": "*",
-    "answerNote": "The supplied key marks this item with an asterisk. The approximate plotted peak values and redraw require visual verification before scoring is final."
+    "answerNote": "The supplied key marks this item with an asterisk. A Myschool version has a differently scaled graph and gives 30 and 35 kJ; its answer cannot be transferred to this scan. The approximate values and redraw remain under review."
   },
   {
     "id": "chemistry-2007-q27",
