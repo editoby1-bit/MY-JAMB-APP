@@ -42,3 +42,10 @@ Counts are dated question records in the content manifest for the Biology 2011�
 ## Later Biology papers
 
 Biology 2021, 2022, 2024 and 2025 contain 40 imported questions each. Biology 2023 contains 41 because the source prints two separate Q18 items before its genuine Q19. The supplied 2021–2025 material contains a publisher key for each year. This import takes the Biology total to 1,155. The source and decisions for each paper are in the [Biology 2021–2025 intake](biology-2021-2025-intake.md). This intake contains no paper source for other subjects after 2020.
+
+## Chemistry checkpoint integration
+
+The recovered Chemistry checkpoint contains 2001–2020, including all 37 slots of its supplied 2019 printing. The [Chemistry integration record](chemistry-2001-2020-integration.md) supersedes the earlier Chemistry counts and lists the 952 playable questions by paper. The new scan also supplied [Chemistry 2021](chemistry-2021-review.md) with 40 playable questions, for 992 in Chemistry through 2021.
+
+
+The [Chemistry 2022–2025 intake](chemistry-2022-2025-review.md) adds 40 playable questions per year, bringing Chemistry through 2025 to 1,152 playable questions.

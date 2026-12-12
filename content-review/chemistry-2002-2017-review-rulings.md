@@ -1,0 +1,9 @@
+# Chemistry review decisions: 2002–2017
+
+Reviewed against the supplied decisions on 12 December. Editorial clarifications specify solvent-volume assumptions in 2013 Q15 and 2014 Q15, propan-1-ol in 2015 Q6 / 2016 Q6, the relevant main-group period in 2016 Q33, and nylon-6,6 in 2015 Q50 / 2016 Q10. 2013 Q41 now asks about sodium ethanoate and soda lime, correctly yielding methane and sodium carbonate rather than carbon dioxide. 2013 Q38 explains passivation by concentrated nitric acid and its distractor no longer asserts absolute nonreactivity. 2016 Q39 balances methane chlorination. 2017 Q12 specifically tests aromatic amino-acid residues, and Q19 explains the protective oxide layer.
+
+2015 Q12 and 2016 Q34 use tin and record the reported supplied keys A and C as corrected. 2014 Q48 records the reported booklet A as corrected to D and has a trap explanation. 2013 Q38 has a trap explanation. 2002 Q5 and 2015 Q14 use neutral-credit no-answer handling. 2015 Q45 and 2016 Q7 accept calcium chloride and sulfuric acid for drying chlorine, supported by https://www.alevelcopilot.com/whfile/6e/85/33/2b/7a/02/8f/90/1c/7d/34/d2/f2/1a/0f/2c.pdf and https://fresh-teacher.github.io/s4/CHEMISTRY%20FORM%201-4%20NOTES%20BOOKLET.pdf. 2017 Q10 accepts dust and soot.
+
+Holds retained: 2015 Q9 and 2018 Q29 lack reliably determinable graphs; 2014 Q17 lacks an objective criterion for 'most effective'; 2014 Q21 has a corrected proposed formula but requires review of the zinc-containing alternative; 2015 Q28 / 2016 Q23 say bottling requires hard water, which is not generally true even if mineral water may be bottled. No final key or claim that hard water is required has been imposed for those items.
+
+All candidate years still require full independent source/answer, diagram, repeat, browser and offline verification before publication.

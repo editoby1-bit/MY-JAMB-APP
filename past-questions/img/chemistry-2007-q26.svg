@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="title desc">
+<title id="title">Energy profiles with and without a catalyst</title>
+<desc id="desc">Reactants start at 15 kilojoules. The dashed catalysed curve peaks at 45 kilojoules. The solid uncatalysed curve peaks at 50 kilojoules. Both end near zero.</desc>
+<rect width="720" height="390" fill="white"/>
+<g stroke="#233b56" fill="none" stroke-width="3"><path d="M95 320V55 M95 320H660 M87 69L95 55L103 69 M646 312L660 320L646 328"/><path d="M89 275h12 M89 230h12 M89 185h12 M89 140h12 M89 95h12"/><path d="M95 252.5C155 252.5 175 252.5 205 180C234 110 252 95 300 95C350 95 352 125 365 200C375 270 390 311 445 311"/><path d="M95 252.5C160 252.5 185 250 212 185C242 120 267 117.5 300 117.5C330 117.5 335 150 345 205C357 273 383 311 445 311" stroke-dasharray="9 6"/><path d="M95 95H300 M95 117.5H300 M95 252.5H150" stroke="#9bacbf" stroke-width="1.5" stroke-dasharray="5 5"/></g>
+<g fill="#233b56" font-family="Arial,sans-serif" font-size="18"><text x="18" y="46">P.E. (kJ)</text><text x="66" y="326">0</text><text x="56" y="281">10</text><text x="56" y="236">20</text><text x="56" y="191">30</text><text x="56" y="146">40</text><text x="56" y="101">50</text><text x="106" y="245">Reactants</text><text x="450" y="315">Products</text><text x="385" y="90">Uncatalysed</text><text x="385" y="126">Catalysed</text><text x="405" y="360">Reaction coordinate</text></g>
+</svg>

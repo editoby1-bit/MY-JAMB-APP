@@ -30,7 +30,8 @@ async function choose(page, subject) {
 }
 const passed = name => console.log('PASS ' + name);
 (async () => {
-  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium', args: ['--no-sandbox'] });
+  const executablePath = process.env.CHROMIUM_PATH || (fs.existsSync(chromium.executablePath()) ? chromium.executablePath() : '/usr/bin/chromium');
+  const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
   const contexts = [];
   async function create(options = {}) {
     const context = await browser.newContext(options); contexts.push(context);

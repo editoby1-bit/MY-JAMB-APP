@@ -2,7 +2,8 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
 (async () => {
-  const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] });
+  const executablePath = process.env.CHROMIUM_PATH || (require('node:fs').existsSync(chromium.executablePath()) ? chromium.executablePath() : '/usr/bin/chromium');
+  const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
   try {
     const context = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     await context.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
