@@ -979,3 +979,49 @@ Object.assign(window.TEACH_ME.chemistry, {
   "chemistry-2016-q27": "Chlorofluorocarbons release chlorine radicals that catalyse stratospheric ozone depletion.",
   "chemistry-2016-q28": "Particles generally move more freely in a gas than in a solid; random motion does not increase from gas to solid."
 });
+
+// 2016 candidate Q1–20.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2016-q1": "The middle carbon is attached to four different groups, so the molecule has optical isomers.",
+  "chemistry-2016-q2": "Four water molecules contain eight hydrogen atoms, so 8H⁺ balances hydrogen and charge.",
+  "chemistry-2016-q3": "Hydrogen bubbles can collect on the positive electrode in a simple cell, increasing resistance and reducing its voltage.",
+  "chemistry-2016-q4": "For ordinary rusting of iron, both water and oxygen are needed.",
+  "chemistry-2016-q5": "Amylase breaks starch down into smaller carbohydrates, including dextrins and maltose.",
+  "chemistry-2016-q6": "A primary alcohol undergoes dehydrogenation over hot copper: propan-1-ol forms propanal and hydrogen.",
+  "chemistry-2016-q7": "Concentrated sulfuric acid dries chlorine. The suitability of anhydrous calcium chloride also needs review.",
+  "chemistry-2016-q8": "Propyne and butane are both gaseous fuels under ordinary conditions; both B and C are accepted.",
+  "chemistry-2016-q9": "Cast iron is cast into rigid products such as stove parts and cookers.",
+  "chemistry-2016-q10": "Hexanedioic acid combines with hexane-1,6-diamine to form nylon-6,6; the nylon type is not specified.",
+  "chemistry-2016-q11": "Constituents interact differently with the stationary and mobile phases and therefore travel through the column at different rates.",
+  "chemistry-2016-q12": "On heating, ammonium chloride sublimes and can be collected separately from sodium chloride.",
+  "chemistry-2016-q13": "The structure has hydroxyl and chloro groups; chloro is a halo group, so B and D describe the same groups.",
+  "chemistry-2016-q14": "Catenation is the ability of atoms of the same element to bond into chains or rings.",
+  "chemistry-2016-q15": "A saturated monohydric alkanol contains an alkyl group CₙH₂ₙ₊₁ attached to OH.",
+  "chemistry-2016-q16": "In the Bosch process, water gas is processed to obtain hydrogen.",
+  "chemistry-2016-q17": "Weighted mean = (0.90 × 7) + (0.10 × 6) = 6.9.",
+  "chemistry-2016-q18": "Litmus is blue in alkaline solution and red in acidic solution.",
+  "chemistry-2016-q19": "Monosaccharides join through condensation polymerization; hydrolysis reverses the process. A and C are accepted.",
+  "chemistry-2016-q20": "Propanal is an aldehyde and propanone is a ketone. Benedict’s solution and Tollens’ reagent distinguish them under suitable conditions."
+});
+
+// 2016 candidate Q31, Q33–48 and Q50.
+Object.assign(window.TEACH_ME.chemistry, {
+  "chemistry-2016-q31": "Aluminium hydroxide is amphoteric and is not an alkali: it is practically insoluble in water. Ammonia forms an alkaline solution in water.",
+  "chemistry-2016-q33": "Across a typical main-group period, the number of valence electrons increases. Transition series need separate treatment.",
+  "chemistry-2016-q34": "Magnetic separation can remove magnetic impurities from cassiterite, an ore of tin; check the source and precise separation method.",
+  "chemistry-2016-q35": "Sulfur dioxide is an acidic oxide. NO and CO are neutral oxides; CuO is basic.",
+  "chemistry-2016-q36": "H₂SO₄ reacts with NaOH in a 1:2 ratio. Moles NaOH = 0.1 × 0.020 = 0.002 mol; acid volume = 0.001/0.5 = 0.002 dm³ = 2.0 cm³.",
+  "chemistry-2016-q37": "Diamond is hard and useful for cutting and abrasive tools, but not for making flexible bicycle chains.",
+  "chemistry-2016-q38": "The hydroxyl group can form hydrogen bonds with water.",
+  "chemistry-2016-q39": "Light initiates the free-radical chlorination of methane. The printed equation is unbalanced and requires source review.",
+  "chemistry-2016-q40": "The highest principal shell number present is 4, and shells 1 through 4 contain electrons.",
+  "chemistry-2016-q41": "Quicklime removes moisture without neutralizing ammonia under the usual preparation conditions.",
+  "chemistry-2016-q42": "X-ray diffraction patterns reveal the regular arrangement of particles in crystals.",
+  "chemistry-2016-q43": "Blast-furnace gas contains mainly nitrogen, carbon monoxide and carbon dioxide.",
+  "chemistry-2016-q44": "A neutral solution gives the intermediate purple colour with litmus.",
+  "chemistry-2016-q45": "Milk and cream are emulsions, but cream is not clearly a solid emulsion. Check the printed options against a second source.",
+  "chemistry-2016-q46": "The atomic number is the proton number, which is 15.",
+  "chemistry-2016-q47": "Charge = 5 × 193 = 965 C = 0.010 mol electrons. Oxygen formation needs 4 mol electrons per mol O₂, so volume = 0.0025 × 22.4 dm³ = 56 cm³.",
+  "chemistry-2016-q48": "Radioactive radon was historically used in radiation treatment of cancer.",
+  "chemistry-2016-q50": "When the energy released by hydration exceeds the energy needed to separate the lattice, dissolution releases heat overall."
+});

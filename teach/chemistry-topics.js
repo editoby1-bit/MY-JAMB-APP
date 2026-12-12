@@ -975,3 +975,49 @@ Object.assign(window.TEACH_TOPICS.chemistry.of, {
   "chemistry-2016-q27": "chemistry-environmental-pollution",
   "chemistry-2016-q28": "chemistry-matter"
 });
+
+// 2016 candidate Q1–20.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2016-q1": "chemistry-organic-foundations",
+  "chemistry-2016-q2": "chemistry-redox",
+  "chemistry-2016-q3": "chemistry-electrolysis",
+  "chemistry-2016-q4": "chemistry-iron",
+  "chemistry-2016-q5": "chemistry-proteins-enzymes",
+  "chemistry-2016-q6": "chemistry-alkanols",
+  "chemistry-2016-q7": "chemistry-halogens",
+  "chemistry-2016-q8": "chemistry-alkanes",
+  "chemistry-2016-q9": "chemistry-iron",
+  "chemistry-2016-q10": "chemistry-polymer-materials",
+  "chemistry-2016-q11": "chemistry-separation",
+  "chemistry-2016-q12": "chemistry-separation",
+  "chemistry-2016-q13": "chemistry-organic-foundations",
+  "chemistry-2016-q14": "chemistry-carbon",
+  "chemistry-2016-q15": "chemistry-alkanols",
+  "chemistry-2016-q16": "chemistry-industry",
+  "chemistry-2016-q17": "chemistry-atomic",
+  "chemistry-2016-q18": "chemistry-acids-bases",
+  "chemistry-2016-q19": "chemistry-carbohydrates",
+  "chemistry-2016-q20": "chemistry-alkanals-alkanones"
+});
+
+// 2016 candidate Q31, Q33–48 and Q50.
+Object.assign(window.TEACH_TOPICS.chemistry.of, {
+  "chemistry-2016-q31": "chemistry-acids-bases",
+  "chemistry-2016-q33": "chemistry-periodic",
+  "chemistry-2016-q34": "chemistry-tin",
+  "chemistry-2016-q35": "chemistry-sulfur",
+  "chemistry-2016-q36": "chemistry-titration",
+  "chemistry-2016-q37": "chemistry-carbon",
+  "chemistry-2016-q38": "chemistry-alkanols",
+  "chemistry-2016-q39": "chemistry-reaction-rates",
+  "chemistry-2016-q40": "chemistry-atomic",
+  "chemistry-2016-q41": "chemistry-nitrogen",
+  "chemistry-2016-q42": "chemistry-atomic",
+  "chemistry-2016-q43": "chemistry-iron",
+  "chemistry-2016-q44": "chemistry-acids-bases",
+  "chemistry-2016-q45": "chemistry-matter",
+  "chemistry-2016-q46": "chemistry-atomic",
+  "chemistry-2016-q47": "chemistry-electrolysis",
+  "chemistry-2016-q48": "chemistry-nuclear-basics",
+  "chemistry-2016-q50": "chemistry-energetics"
+});
