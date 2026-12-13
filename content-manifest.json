@@ -783,6 +783,11 @@
         "past-questions/physics-2018.js",
         "past-questions/physics-2019.js",
         "past-questions/physics-2020.js",
+        "past-questions/physics-2021.js",
+        "past-questions/physics-2022.js",
+        "past-questions/physics-2023.js",
+        "past-questions/physics-2024.js",
+        "past-questions/physics-2025.js",
         "key-points-review-physics.js",
         "key-points-physics-figures.js",
         "teach/physics.js",
@@ -889,7 +894,11 @@
         "past-questions/img/physics-2018-q5.svg",
         "past-questions/img/physics-2019-q16.svg",
         "past-questions/img/physics-2019-q17.svg",
-        "past-questions/img/physics-2020-q31.svg"
+        "past-questions/img/physics-2020-q31.svg",
+        "past-questions/img/physics-2021-q11.svg",
+        "past-questions/img/physics-2021-q5.svg",
+        "past-questions/img/physics-2021-q7.svg",
+        "past-questions/img/physics-2023-q35.svg"
       ],
       "years": {
         "2001": 50,
@@ -911,18 +920,23 @@
         "2017": 40,
         "2018": 40,
         "2019": 40,
-        "2020": 40
+        "2020": 40,
+        "2021": 40,
+        "2022": 40,
+        "2023": 40,
+        "2024": 40,
+        "2025": 40
       },
-      "count": 1010,
-      "repeats": 157,
+      "count": 1210,
+      "repeats": 206,
       "lessons": 44,
       "traps": true,
       "tricky": {
-        "multi": 23,
-        "none": 46
+        "multi": 36,
+        "none": 55
       },
-      "gameCount": 940,
-      "memoryCount": 178
+      "gameCount": 1118,
+      "memoryCount": 227
     },
     "chemistry": {
       "scripts": [
@@ -2520,8 +2534,8 @@
       "bytes": 239072
     },
     "teach/physics-topics.js": {
-      "sha256": "e98d74cc4ce4779df43d96f02c0aededd443bc70c7af1218e4f8f0a77ede1419",
-      "bytes": 72728
+      "sha256": "0b77439625fb4faa83bec98dbad30b98dbc3d08032334f5863319fdc1c85e36c",
+      "bytes": 92842
     },
     "key-points-review-chemistry.js": {
       "sha256": "42b1c9d35851cec5f8c312464ad04cca34b4a3340749865080f1a5a022ee5583",
@@ -2540,8 +2554,8 @@
       "bytes": 38471
     },
     "teach/physics.js": {
-      "sha256": "966449e66ec6aad1ebdb1ea49daf5d8047c6ed7991b869c3dbd831acd1cb09eb",
-      "bytes": 144277
+      "sha256": "e85ec88d2bcc8c28eb963d8532474e746d62b3a7d1dd9147116f78c6d0118612",
+      "bytes": 173136
     },
     "past-questions/img/physics-2001-q1.svg": {
       "sha256": "fc8149384dde7e994edd40c988d30d296713f836bc10d5575108129cb829f887",
@@ -3762,7 +3776,43 @@
     "past-questions/img/physics-2020-q31.svg": {
       "sha256": "67fa739d877e711f4ce5950e67f5fad11229dfa26dc5fa78abddbbd296418364",
       "bytes": 675
+    },
+    "past-questions/physics-2021.js": {
+      "sha256": "55cfde67a2c06d682ed36dc4de0a78040042a854a4cfb1dfba052ec1a4d68fa5",
+      "bytes": 28496
+    },
+    "past-questions/physics-2022.js": {
+      "sha256": "022dd65c13c6407a757827e43999f227a0cc6e0d3d4309782c76d225cacc497d",
+      "bytes": 28353
+    },
+    "past-questions/physics-2023.js": {
+      "sha256": "7a7a931b57759a6837df81d7b5fe0f151575c8ac7fb7e47794e582b9e13632b2",
+      "bytes": 30034
+    },
+    "past-questions/physics-2024.js": {
+      "sha256": "61e9f63ab683e9f4e25fcef4ac269c64b6caa03b6faf9cd46a05a3cdab59ff86",
+      "bytes": 29240
+    },
+    "past-questions/physics-2025.js": {
+      "sha256": "8599db711187ebc0806ff92449b9be65346537599a25bdd3b05840d4baae91a0",
+      "bytes": 26465
+    },
+    "past-questions/img/physics-2021-q11.svg": {
+      "sha256": "dd0e5b390f84d27d9bb7c055b182e43f9e99bd7a3c72ef03e8b4fcdc94eccace",
+      "bytes": 1335
+    },
+    "past-questions/img/physics-2021-q5.svg": {
+      "sha256": "67fa739d877e711f4ce5950e67f5fad11229dfa26dc5fa78abddbbd296418364",
+      "bytes": 675
+    },
+    "past-questions/img/physics-2021-q7.svg": {
+      "sha256": "215a9e7aa0920d98b02d1191cca650277d4657241883cfc76c0a7688ff11b431",
+      "bytes": 1453
+    },
+    "past-questions/img/physics-2023-q35.svg": {
+      "sha256": "361c540740289a370297b3e1f128ba97adfbfd281dc996997b1ca7cd0c688027",
+      "bytes": 767
     }
   },
-  "version": "46becce72c07005f"
+  "version": "446a3d27de86f6dd"
 }
