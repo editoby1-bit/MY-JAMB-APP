@@ -9479,15 +9479,21 @@ A disease is endemic when it occurs regularly in a particular area or population
 
 A vector is a living organism that carries an infective agent between hosts. Different diseases can have different mosquito vectors. Aedes mosquitoes can transmit yellow fever. Female Anopheles mosquitoes transmit malaria. For malaria, the mosquito is the vector and the parasite is the agent. A person who develops malaria is a host. Use a separate label for the setting where exposure is more likely. Calling a place wet describes an environmental condition, while naming the vector identifies an organism in the route. In a prevention question, match the action to the link it interrupts, such as preventing bites with a bed net.
 
+Start with the wording of the question. “Which organism causes the illness?” asks for the agent. “Which animal carries it from one host to another?” asks for the vector. “How does it enter the body?” asks for the route.
+
+For example, a tsetse fly can transmit Trypanosoma, a single-celled parasite that causes African sleeping sickness. Both Trypanosoma and Plasmodium are protozoa. Each lives inside a host, so each is also an endoparasite. A blackfly can transmit a worm, while an Aedes mosquito can transmit a virus. The fact that an insect is involved does not identify the type of agent.
+
+Match each disease to a biting insect associated with it.
+
 Example (i)
 A mosquito carries a parasite to a person. Which is the vector and which is the disease agent?
 Solution
 The mosquito is the vector. The parasite is the agent that causes the disease.
 
 Example (ii)
-A district reports malaria every year, but one season has far more cases than expected. What terms describe these two facts?
+A district usually records 30 to 45 cases of a disease in June. This June it records 140. Can a disease be endemic there and still cause an outbreak?
 Solution
-Regular occurrence describes endemic malaria. The unusual seasonal rise can be an outbreak.
+Yes. Endemic describes the usual continuing presence of disease. The new count exceeds the normal June range by at least 140 − 45 = 95 cases. This suggests an outbreak. Investigators would also check for changes in population size, testing or reporting.
 
 2. MALARIA AND THE MOSQUITO
 Malaria is caused by Plasmodium parasites. It usually spreads through bites from infected female Anopheles mosquitoes. The mosquito carries the parasite. The parasite enters a person and later infects red blood cells. Fever, chills and headache can occur, but those symptoms can have other causes. Malaria testing helps identify the infection.
@@ -9496,15 +9502,19 @@ Anopheles mosquitoes need water for their immature stages. Rainfall and local wa
 
 In the malaria cycle, the malaria parasite is the disease-causing organism. A female Anopheles mosquito can transmit it when it bites. The mosquito and the parasite have different roles, so controlling one stage can interrupt the route. Sleeping under an insecticide-treated net reduces contact with biting mosquitoes. Reducing suitable breeding sites can help reduce mosquito populations. A sick person also needs appropriate diagnosis and treatment. In a question, connect the measure to the stage it addresses.
 
+The word erythrocyte means red blood cell. In a question about malaria, “exo” means outside and “erythrocytic” refers to red blood cells. The early exo-erythrocytic stage in humans occurs in liver cells. Later, parasites enter red blood cells. Damage to these cells contributes to anaemia, a reduction in the capacity of blood to carry oxygen.
+
+A mosquito goes through egg, larva, pupa and adult stages. The immature stages develop in water. The adult female takes blood meals. A diagram of an aquatic stage may ask which disease the adult can transmit. Identify the insect first and then check which stage the question asks about.
+
 Example (iii)
 Which organism directly causes malaria?
 Solution
 Plasmodium. An infected female Anopheles mosquito can transmit it.
 
 Example (iv)
-Two people drink from the same treated water supply, but one sleeps under an insecticide-treated net. Which malaria exposure does the net change?
+A question names Plasmodium falciparum, a female Anopheles mosquito, the liver and a red blood cell. Which is the agent, which is the vector and where does the early exo-erythrocytic stage occur?
 Solution
-It reduces exposure to mosquito bites at night. Drinking-water treatment does not address that usual malaria route.
+Plasmodium falciparum is the parasite. The female Anopheles mosquito is the vector. Exo-erythrocytic means outside the red blood cells. Of the two sites listed, the liver is the site of this early stage in humans.
 
 3. ONCHOCERCIASIS AND SCHISTOSOMIASIS
 Onchocerciasis, also called river blindness, is caused by the worm Onchocerca volvulus. Infected blackflies transmit it by biting. The blackflies that carry it are associated with fast-flowing rivers and streams. Infection can cause itching, skin changes or eye damage. Bite prevention and public-health treatment programmes help reduce its impact.
@@ -9528,15 +9538,19 @@ Dracunculiasis, commonly called Guinea-worm disease, is caused by the worm Dracu
 
 Safe drinking water and suitable filters that remove copepods can interrupt this route. Public-health programmes also work to keep infected people and animals from entering drinking-water sources while worms emerge. A pond can be linked to several diseases. The correct prevention depends on how the agent reaches the person.
 
+Imagine two pupils approaching the same stream. One needs drinking water. The other needs a safe place to wash. Protecting the drinking supply addresses what people swallow. Providing safe washing facilities also reduces the need for skin contact with unsafe fresh water. This distinction explains why one improvement may reduce some illnesses while others persist.
+
+Compare how water is involved in these two parasitic diseases.
+
 Example (vii)
 How does a person usually encounter the agent of Guinea-worm disease?
 Solution
 By swallowing untreated drinking water containing infected copepods.
 
 Example (viii)
-A village provides safe drinking water but some residents still wade in affected freshwater. Which route is directly reduced, swallowing infected copepods or entry of schistosome larvae through skin?
+A village provides protected drinking water, but residents still wade into the river to wash clothes. Which exposure in the comparison has been reduced? Which may remain?
 Solution
-Safe drinking water directly reduces swallowing infected copepods. It does not directly protect exposed skin when someone wades in affected water.
+Using protected drinking water reduces the risk of swallowing infected copepods. Wading still allows skin contact with water that may contain schistosome larvae. A safe alternative for washing would address this second exposure.
 
 CHALLENGE EXAMPLES
 
@@ -9559,13 +9573,22 @@ Endemic — Regularly present in a particular area or population.
 Outbreak — More cases than usually expected in a place and time.
 Copepod — A small aquatic crustacean.
 Schistosomiasis — An infection caused by Schistosoma worms after their larvae enter through skin in affected freshwater.
+Protozoan — Single-celled organism such as Plasmodium.
+Endoparasite — Parasite living inside its host.
+Erythrocyte — Red blood cell.
+Exo-erythrocytic — Occurring outside red blood cells.
+Anaemia — Condition in which blood carries less oxygen than normal because of low haemoglobin or too few healthy red cells.
+Onchocerciasis — Parasitic disease also called river blindness.
+Dracunculiasis — Guinea-worm disease.
+Larva — Immature form of an animal that differs from the adult.
+Pupa — Stage between the larva and adult in insects such as mosquitoes.
 
 QUICK UNDERSTANDING CHECK
 1. Which parasite causes malaria? Answer: Plasmodium.
 2. Which insect transmits onchocerciasis? Answer: An infected blackfly.
 3. Which organisms act as intermediate hosts in schistosomiasis? Answer: Certain freshwater snails.
 4. Are infected copepods involved in Guinea-worm transmission by biting or being swallowed? Answer: Being swallowed in untreated water.
-5. What term describes a disease regularly present in an area? Answer: Endemic.
+5. Which insect carries the parasite that causes African sleeping sickness? Answer: The tsetse fly. The parasite is Trypanosoma.
 
 PRACTICE CONNECTION
 Name the agent, what carries it and how it enters the body. Use the entry route to explain the preventive measure.`
@@ -9578,6 +9601,10 @@ The faecal–oral route occurs when an infectious agent passed in faeces reaches
 
 An infection’s incubation period is the time between infection and the appearance of symptoms. People who carry an agent may sometimes pass it on before they notice illness or without becoming visibly ill. Knowing the route helps choose prevention even when a person’s appearance gives little information about infection.
 
+Faecal refers to faeces and oral refers to the mouth. A question may describe a person eating fruit without ever drinking from a polluted source. If the fruit was washed with unsafe water, the person can still swallow a disease-causing organism. Food and water are possible vehicles, meaning materials that carry the agent.
+
+Exposure means coming into contact with a possible source. Infection means an agent has established itself in the body. Illness refers to the resulting disturbance of health. An exposed person may escape infection, and someone with an infection may have no obvious symptoms.
+
 Trace the route from unsafe sewage to exposure through drinking water.
 
 Trace the route in small steps. An infected person’s faeces can contaminate water or food if sanitation and hygiene are poor. Another person may then swallow an infectious agent in the contaminated material. Handwashing and safe disposal interrupt contamination. Treating or using safe water reduces exposure at the drinking stage. The term faecal–oral describes the route between hosts, while a bacterium or virus names the agent travelling along it.
@@ -9588,9 +9615,9 @@ Solution
 Disease agents can be too small to see. Clarity does not establish that the water is free of contamination.
 
 Example (ii)
-After a flood, an unsafe toilet leaks into a well. Which two changes interrupt different parts of the exposure route?
+A school obtains safe water but serves it from an open bucket using a cup handled by many pupils. Why could illness continue even if the source is safe?
 Solution
-Safe containment of waste prevents it reaching the water, and supplying safe drinking water prevents people from swallowing contaminated water. These act at different points.
+Water can become contaminated during storage or serving. A covered container with a tap allows water to be drawn without dipping a shared cup into it. Handwashing also reduces transfer from hands to drinking vessels.
 
 2. CHOLERA AND WATER LOSS
 Cholera is caused by the bacterium Vibrio cholerae. It is usually acquired by consuming contaminated water or food. Some infected people develop sudden watery diarrhoea. Repeated watery stools can lead to dehydration, which is the loss of too much body water and salts. Severe dehydration is an emergency. Prompt rehydration is central to care, and severe cases need urgent medical attention.
@@ -9599,20 +9626,28 @@ Safe water, sanitation, handwashing and safe food handling reduce exposure. Oral
 
 Water and dissolved salts are both lost in severe diarrhoea. If they are not replaced, the circulating blood volume can fall and the body cannot supply organs normally. That explains why rehydration and prompt medical care are important for cholera. Safe water and sanitation serve a different purpose. They reduce the chance of a new exposure. For an exam stem, check whether it describes someone who is already ill or a measure to protect other people.
 
+The small intestine normally absorbs water and dissolved substances. In cholera, a toxin made by the bacteria causes the intestine to release large amounts of salts into its cavity. Water follows by osmosis. Frequent watery stools can therefore remove a large volume of fluid in a short time.
+
+Why can oral rehydration solution still help? The small intestine can continue to absorb glucose together with sodium. Water follows the absorbed substances. This is why the solution contains both sugar and salts. Severe watery diarrhoea needs urgent medical attention.
+
+Follow the effect of cholera on water balance.
+
 Example (iii)
 What immediate danger can follow severe watery diarrhoea in cholera?
 Solution
 Dehydration from rapid loss of water and salts.
 
 Example (iv)
-Explain why rehydration helps a person who is ill while repairing a contaminated water supply protects the community.
+Why can someone with severe watery diarrhoea lose both fluid and salts even after drinking plain water? Explain the purpose of oral rehydration solution.
 Solution
-Rehydration replaces losses in the person. Repairing the water supply reduces exposure for people who would otherwise drink contaminated water.
+Watery stools remove dissolved salts as well as water. Plain water cannot replace all those salts. Oral rehydration solution supplies salts and glucose, which help the intestine absorb water. Rehydration addresses the loss of fluid. Urgent medical assessment is still needed for severe illness.
 
 3. TYPHOID FEVER AND FOOD HYGIENE
 Typhoid fever is caused by the bacterium Salmonella Typhi. It spreads when people swallow food or water contaminated by faeces from an infected person. Prolonged fever, headache, weakness and stomach symptoms can occur. Some people who have recovered can continue carrying and shedding the bacteria. A carrier can be a source of contamination even when the person feels well.
 
 Safe drinking water, sanitation and handwashing help prevent typhoid. Vaccines can provide protection. Health professionals use tests and choose treatment according to the clinical situation and local patterns of antibiotic resistance. Resistance means bacteria are less affected by an antibiotic that would otherwise work. The name typhoid is distinct from typhus, which refers to different diseases.
+
+A person who feels well after typhoid may still carry the bacteria. This helps explain why handwashing after using the toilet and before preparing food is a routine precaution for everyone. Clean hands can also become contaminated again through contact with a dirty surface.
 
 Example (v)
 What kind of agent causes typhoid fever?
@@ -9629,15 +9664,19 @@ Poliomyelitis, or polio, is caused by poliovirus. It usually spreads through the
 
 Polio vaccination helps prevent disease and is central to preventing outbreaks. Safe water, sanitation and hygiene also reduce exposure. Vaccines train the immune system to respond to a particular agent. An antibiotic used against a bacterial infection cannot cure an infection caused by poliovirus.
 
+A shared route of transmission does not imply a shared cause. Cholera and typhoid are bacterial diseases. Polio is viral. Antibiotics target bacteria and cannot treat the poliovirus. A measure that protects drinking water can reduce exposure to several agents, while a polio vaccine trains the immune system specifically against poliovirus.
+
+Compare illness reports from two groups after a school event.
+
 Example (vii)
 What severe outcome can result if poliovirus damages nerve cells controlling muscles?
 Solution
 Paralysis. Affected muscles may lose their ability to move.
 
 Example (viii)
-Cholera and polio can both spread through contamination involving faeces. Why do they need different vaccines?
+Use the school reports. Which group had the higher percentage of illness? Can these figures identify the organism responsible?
 Solution
-They are caused by different agents. A vaccine teaches the immune system to recognise particular features of its target, so protection against one does not automatically cover the other.
+Percentage ill = number ill ÷ number in the group × 100%. Group A = 12 ÷ 60 × 100% = 20%. Group B = 15 ÷ 150 × 100% = 10%. B recorded more cases, but A had twice the proportion ill. The figures alone cannot establish the cause. Investigators need exposure histories and appropriate tests.
 
 CHALLENGE EXAMPLES
 
@@ -9660,13 +9699,21 @@ Carrier — A person or organism that harbours and may pass on an infectious age
 Antibiotic resistance — Reduced susceptibility of bacteria to an antibiotic.
 Paralysis — Loss of the ability to move affected muscles.
 Sanitation — Measures for safely managing human waste and maintaining hygienic surroundings.
+Vehicle — Material such as food or water that carries an infectious agent.
+Exposure — Contact with a possible source of infection.
+Toxin — Harmful substance produced by a living organism.
+Electrolyte — Substance that forms ions in solution, such as a dissolved salt.
+Osmosis — Net movement of water through a partially permeable membrane from higher to lower water potential.
+Oral rehydration solution — Glucose and salt solution used to replace fluid and electrolytes lost in diarrhoea.
+Poliovirus — Virus responsible for poliomyelitis.
+Epidemic — Occurrence of more cases than expected in a population over a particular period.
 
 QUICK UNDERSTANDING CHECK
 1. Which route links unsafe sewage to contaminated drinking water? Answer: The faecal–oral route.
 2. Which bacterium causes cholera? Answer: Vibrio cholerae.
 3. Which bacterium causes typhoid fever? Answer: Salmonella Typhi.
 4. Is polio caused by a virus or a bacterium? Answer: A virus.
-5. What risk rises when watery diarrhoea causes heavy loss of water and salts? Answer: Dehydration.
+5. Why can two groups with the same case count have different percentages ill? Answer: Their total numbers of people may differ.
 
 PRACTICE CONNECTION
 For a shared route, explain the measure that stops exposure. Then identify the agent before comparing disease-specific measures.`
@@ -9681,20 +9728,30 @@ A person can have TB infection without signs of active disease and without being
 
 Health measures can act at several points. Identifying and treating tuberculosis supports the person who has the illness and helps reduce spread. In an indoor setting, bringing in fresh air reduces the amount of shared exhaled air. A person’s symptoms alone cannot tell you whether it is tuberculosis. This is why the classroom distinction between symptoms, testing and prevention matters. Each gives a different part of the answer when a question asks how a disease is controlled.
 
+Pulmonary means relating to the lungs. When a person with infectious pulmonary TB releases tiny particles into the air, people sharing that air can breathe them in. Ventilation brings in outdoor air and dilutes particles indoors. This explains why improving airflow and providing safe drinking water address different risks.
+
+The name of a disease can suggest the organ affected without identifying the type of organism responsible. TB is bacterial. Bird flu, also called avian influenza, is caused by influenza A viruses. An antibiotic that acts on a bacterial cell wall has no corresponding target in an influenza virus.
+
+Compare infection with TB bacteria and infectious disease of the lungs.
+
 Example (i)
 Which route usually spreads infectious pulmonary TB?
 Solution
 People can inhale bacteria in air shared with someone who has infectious TB of the lungs.
 
 Example (ii)
-Why does a room with good ventilation address TB exposure more directly than treating its drinking water?
+One pupil has inactive TB infection. Another has confirmed infectious pulmonary TB. Why do these descriptions imply different risks to classmates?
 Solution
-Ventilation reduces the amount of potentially contaminated air that builds up indoors. TB usually spreads by inhalation rather than by drinking water.
+In inactive TB infection the bacteria are present but the person does not spread TB. In infectious pulmonary TB, bacteria can enter shared air. Better ventilation reduces exposure to that air, while medical care addresses the illness itself.
 
 2. MENINGITIS AND CLOSE CONTACT
 Meningitis is inflammation of the protective membranes around the brain and spinal cord. Different agents can cause it. Meningococcal meningitis is a bacterial form caused by Neisseria meningitidis. These bacteria can spread through respiratory or throat secretions during close contact. Crowding can increase opportunities for such contact. In the African meningitis belt, outbreaks often occur during the dry season.
 
 Fever, severe headache and stiffness of the neck can occur. Suspected meningitis needs urgent medical assessment. Vaccines can protect against particular causes or groups of meningococcal bacteria. Public-health teams can investigate clusters and advise on vaccination or other measures for affected communities.
+
+The meninges are protective membranes. The ending “itis” means inflammation. Together they explain the name meningitis. A person can carry meningococcal bacteria in the nose or throat without inflammation of the meninges. Carriage and meningitis describe different conditions.
+
+In a question about prevention, identify which cause is specified. Protection against meningococcal disease does not cover every other bacterial or viral cause of meningitis.
 
 Example (iii)
 What structures are inflamed in meningitis?
@@ -9702,9 +9759,9 @@ Solution
 The membranes around the brain and spinal cord.
 
 Example (iv)
-Why does vaccination against one group of meningococcal bacteria fail to prevent every case of meningitis?
+A report says a person carries Neisseria meningitidis in the throat. A second report confirms inflammation of the meninges but gives no cause. Which report establishes meningitis? Which identifies a bacterium?
 Solution
-Meningitis has several causes. The vaccine provides protection against the causes or bacterial groups it targets.
+The second establishes meningitis because the meninges are inflamed. The first names a bacterium but establishes only carriage. Neither report on its own establishes meningococcal meningitis.
 
 3. GONORRHOEA, SYPHILIS AND ASYMPTOMATIC INFECTION
 A sexually transmitted infection, or STI, is an infection that can pass through sexual contact. Some can also pass from mother to baby during pregnancy or birth. Gonorrhoea and syphilis are bacterial infections. Gonorrhoea may cause pain when passing urine or unusual discharge. Early syphilis may cause a painless sore. Both can occur without obvious symptoms, so appearance alone cannot establish whether someone has an infection.
@@ -9713,20 +9770,28 @@ Correct and consistent condom use reduces the risk of many STIs. Testing and app
 
 An infection is asymptomatic when a person has the infection without noticeable symptoms. That person may still be able to pass it on. Symptoms can help someone recognise that medical advice is needed, but their absence cannot establish that an infection is absent. Gonorrhoea and syphilis are bacterial infections. Testing and appropriate medical treatment help identify and address them.
 
+Look closely at the two-part names. Neisseria gonorrhoeae causes gonorrhoea. Neisseria meningitidis can cause meningococcal meningitis. The shared first word places them in the same genus. The second word distinguishes the species. Treponema pallidum, the bacterium that causes syphilis, belongs to a different genus.
+
+Match the complete name of each agent to its disease.
+
 Example (v)
 Does the absence of visible symptoms rule out gonorrhoea or syphilis?
 Solution
 No. A person can have an infection without noticing symptoms.
 
 Example (vi)
-Two people assume there is no need for testing because a painless sore healed. Why is this reasoning unreliable?
+A student groups Neisseria gonorrhoeae with Neisseria meningitidis because of their names, then groups gonorrhoea with syphilis because of transmission. Can both groupings make sense?
 Solution
-Symptoms can disappear while an infection remains. Testing through a health service can help establish the cause and guide treatment.
+Yes. The first uses classification because both bacteria belong to the genus Neisseria. The second uses a shared route because gonorrhoea and syphilis can both spread through sexual contact. The cause of syphilis is Treponema pallidum.
 
 4. HIV, AIDS AND PREVENTION
 HIV is the human immunodeficiency virus. It damages parts of the immune system, including CD4 cells that help coordinate responses to infection. AIDS is the most advanced stage of HIV infection. With effective treatment, people with HIV can live healthy lives and may never develop AIDS. Antiretroviral therapy controls HIV by reducing the amount of virus in the body.
 
 HIV can pass through certain body fluids, including through sexual contact, use of shared contaminated needles and transmission from mother to child. It does not spread through ordinary social contact such as sharing a classroom, shaking hands or eating together. HIV testing, prevention and ongoing treatment services protect health and help prevent transmission.
+
+CD4 helper T cells act like coordinators. They send signals that help other immune cells respond. A serious loss of these cells can leave a person vulnerable to opportunistic infections, illnesses that take advantage of weakened defences.
+
+An older examination question may use the phrase “transmission of AIDS”. Read it as a question about how HIV passes between people. HIV is the infectious agent. AIDS describes an advanced stage that can develop after immune damage. A positive HIV test alone does not establish that a person has AIDS.
 
 Match each infection to the route that matters for prevention.
 
@@ -9736,9 +9801,9 @@ Solution
 HIV is the virus. AIDS is the most advanced stage of the infection it causes.
 
 Example (viii)
-A learner thinks sharing an ordinary meal spreads HIV because other infections can spread through food. What is wrong with that comparison?
+A question asks for the agent, an affected immune cell and the advanced stage of one infection. Put AIDS, CD4 helper T cell and HIV in the correct order. Would sharing a desk with someone living with HIV transmit it?
 Solution
-HIV’s usual transmission routes require particular forms of contact with certain body fluids. Eating an ordinary meal together is not one of those routes.
+Agent = HIV. Affected cell = CD4 helper T cell. Advanced stage = AIDS. Sharing a desk is ordinary social contact and does not transmit HIV. There is no reason to exclude a classmate on that basis.
 
 CHALLENGE EXAMPLES
 
@@ -9762,13 +9827,21 @@ Asymptomatic — Having an infection without noticeable symptoms.
 HIV — A virus that damages key parts of the immune system.
 AIDS — The most advanced stage of HIV infection.
 Antiretroviral therapy — Treatment that uses medicines to control HIV.
+Inactive TB infection — TB bacteria are present without active disease or transmission to others.
+Meninges — Membranes surrounding the brain and spinal cord.
+Inflammation — Response of tissues to injury or infection.
+Carriage — Presence of an organism in or on the body, often without illness.
+Genus — Classification group that includes closely related species.
+CD4 helper T cell — White blood cell that helps coordinate immune responses.
+Opportunistic infection — Infection that takes advantage of weakened defences.
+Avian influenza — Disease of birds caused by influenza A viruses.
 
 QUICK UNDERSTANDING CHECK
 1. Is pulmonary TB usually spread by inhaling shared air or by drinking water? Answer: Inhaling shared air.
 2. What is inflammation of the membranes around the brain and spinal cord called? Answer: Meningitis.
 3. Are gonorrhoea and syphilis bacterial infections? Answer: Yes.
 4. Does ordinary social contact spread HIV? Answer: No.
-5. What is the name of the advanced stage of HIV infection? Answer: AIDS.
+5. Which bacterium causes syphilis? Answer: Treponema pallidum.
 
 PRACTICE CONNECTION
 Separate the agent, route and symptoms. Choose prevention for the route described. Treat symptoms as clues because they can overlap.`
@@ -9781,15 +9854,21 @@ Immunity is the ability to resist or respond to infection. Skin and mucus help s
 
 During an immune response, some cells become memory cells. They can help the body respond more quickly when it meets the same antigen again. This ability is called immune memory. Because different agents have different antigens, a response prepared against one agent may do little against another.
 
+Think of a splinter breaking the skin. Intact skin normally acts as a physical barrier. If microbes enter, phagocytes can surround and digest them. These cells form part of innate immunity, the general defences available before the body learns to recognise a particular antigen.
+
+Adaptive immunity is more specific. A B lymphocyte with a matching receptor can be activated and divide. Some of its descendants become plasma cells, which release antibodies. Others become memory cells. An antibody can bind a matching target and block its action or help other cells remove it. A memory cell is a living cell that can respond again later.
+
+Follow the two possible roles of descendants of an activated B cell.
+
 Example (i)
 What is the difference between an antigen and an antibody?
 Solution
 An antigen is a feature the immune system can recognise. An antibody is a protein that binds to a matching antigen.
 
 Example (ii)
-Someone has immune memory against one virus. Why may that memory do little when they meet a different virus?
+Blood contains antibodies that bind antigen P. At a later date, the amount of antibody falls. Does this prove that the person has lost every defence against P? Would the same antibody necessarily bind antigen Q?
 Solution
-The new virus may have different antigens. Memory cells prepared for the first virus may not recognise the second well.
+Antibody concentration and memory cell number are different measurements. Memory cells may persist and help the body respond again to P. Antibody binding depends on the shape and chemical properties of the target. An unrelated Q may have no matching site.
 
 2. WHAT VACCINATION AND INOCULATION MEAN
 A vaccine presents antigens or gives the body instructions to make an antigen, so the immune system can practise recognising it. Vaccination means giving a vaccine. In school health questions, inoculation often means the deliberate introduction of vaccine material to produce protection. Vaccines can be given in different ways, including by mouth or by injection, depending on the vaccine.
@@ -9798,7 +9877,11 @@ Vaccination usually gives active immunity because the person’s own immune syst
 
 Follow the sequence from vaccination to a faster later immune response.
 
-A vaccine presents the immune system with a harmless form, part or instruction related to an infectious agent. The immune system responds and can form memory cells. If the person later encounters the agent, that memory can help the body respond more quickly. A vaccine is used before exposure or disease to build protection. Treatment addresses a person who is already ill. The specific vaccine and disease determine how much protection is produced.
+A first encounter with an antigen takes time to produce a large response. When the same antigen is encountered again, memory cells can respond quickly. A booster dose uses this ability. Blood antibody levels may fall between doses while memory cells remain.
+
+A graph of antibody levels shows the amount present at a particular time. The slope tells you how quickly the level changes. To compare two responses fairly, count time from each exposure.
+
+Compare responses measured from the day of each exposure.
 
 Example (iii)
 Why is immunity from vaccination called active?
@@ -9806,9 +9889,9 @@ Solution
 The vaccinated person’s own immune system responds and makes antibodies or other protective responses and memory cells.
 
 Example (iv)
-Why can a learner receive a vaccine today and still need protection from exposure tomorrow?
+Read the graph at day 4 after each exposure. How many times as high is the repeat response? Which line reaches 40 units first?
 Solution
-Immune responses take time to develop. Vaccination does not guarantee immediate or complete protection.
+The first response is 10 units and the repeat response is 60 units. Ratio = repeat level ÷ first level = 60 ÷ 10 = 6. The repeat response is six times as high. It passes 40 units between days 2 and 4. The first reaches 40 on day 8. The earlier rise is consistent with immune memory.
 
 3. ACTIVE IMMUNITY, PASSIVE IMMUNITY AND COMMUNITY PROTECTION
 In passive immunity, a person receives ready-made antibodies. For example, some antibodies pass from mother to baby during pregnancy. They can provide immediate temporary protection but do not by themselves create long-lasting immune memory in the baby. With active immunity, the body makes the response and may develop memory cells. Vaccination helps a person gain such protection without first having the disease.
@@ -9817,20 +9900,28 @@ Community protection can occur when vaccination reduces transmission enough to m
 
 Think about getting protection now and keeping protection later. When prepared antibodies are supplied, they can act without waiting for the recipient to make new antibodies, but they are gradually broken down. Vaccination generally gives the immune system time to build its own response and immune memory. Future protection depends on the vaccine and disease. Coverage in a community can reduce opportunities for spread for some diseases. Individual immunity and changes in community spread are connected ideas with different meanings.
 
+Use two separate questions to classify immunity. First ask who made the antibodies. An immune response produced by the person is active. Receiving antibodies made elsewhere gives passive protection. Then ask how the protection arose. School questions call it natural when it follows infection or maternal transfer, and artificial when it follows a medical intervention.
+
+Recovery from an infection can produce natural active immunity. Vaccination produces artificial active immunity. Maternal antibodies crossing the placenta give natural passive immunity. An injection of prepared antibodies provides artificial passive immunity. An injection alone is therefore insufficient evidence to classify the response.
+
 Example (v)
 A newborn receives some antibodies from its mother. Is this active or passive immunity?
 Solution
 Passive immunity. The antibodies are already made when the baby receives them.
 
 Example (vi)
-Two districts have the same overall vaccination coverage. One has pockets with very low coverage. Why can outbreaks still occur there?
+School A has 90 of 100 eligible pupils vaccinated. School B has 120 of 200. What is their combined coverage? Why would the simple mean of the school percentages be misleading?
 Solution
-People with less protection are clustered together. If infection reaches one of those groups, it may find more people it can infect despite the district-wide average.
+Coverage = vaccinated pupils ÷ eligible pupils × 100%. A has 90% and B has 60%. Combined coverage = (90 + 120) ÷ (100 + 200) × 100% = 70%. The simple mean of 75% gives both schools equal weight even though B has twice as many pupils. B also has 80 unvaccinated pupils compared with 10 in A.
 
 4. MATCH MEASURES TO THE ROUTE
 Community disease control uses several measures together. Safe water and sanitation reduce faecal–oral exposure. Ventilation reduces the build-up of infectious particles in shared air. Bed nets reduce mosquito bites. Vaccines can prevent particular diseases, while testing and appropriate treatment can identify and help manage existing infections. These measures work at different points.
 
 Surveillance means collecting and reviewing health data to detect patterns and changes. If cases rise, health workers can compare the number with what is expected, check locations and possible exposures, and use testing to investigate the cause. A rise in reports may reflect more illness or improved detection, so look for more than one clue.
+
+Vaccination coverage is the percentage of the intended group that has received the specified dose. A community average can conceal a school or neighbourhood with low coverage. A cluster of susceptible people can still experience an outbreak. Protection also depends on the disease and how well vaccination reduces transmission.
+
+Control means reducing disease to an acceptable level through continuing measures. Elimination of transmission means local spread has stopped in a defined area, although imported cases remain possible. Eradication applies worldwide. Smallpox, caused by variola virus, is an example of an eradicated human disease.
 
 Example (vii)
 Which measure is more directly matched to a mosquito-borne infection, a bed net or improved room ventilation?
@@ -9838,9 +9929,9 @@ Solution
 A bed net directly reduces mosquito bites while people sleep. Ventilation addresses infections spread through shared air.
 
 Example (viii)
-A town reports more cases after opening more testing clinics. Why is the rise alone insufficient to show that transmission increased?
+Last month 20 out of 100 people tested positive. This month 30 out of 300 tested positive. Did both the number and the proportion testing positive rise? Can these figures establish the trend in the whole town?
 Solution
-Better access to testing can find cases that would previously have been missed. Compare trends with testing activity and other evidence.
+The count rose from 20 to 30. The proportion fell from 20 ÷ 100 × 100% = 20% to 30 ÷ 300 × 100% = 10%. The people tested may differ between months. Check who was tested and how they were selected before drawing a conclusion about the town.
 
 CHALLENGE EXAMPLES
 
@@ -9863,13 +9954,22 @@ Vaccination — Giving a vaccine to stimulate protection.
 Active immunity — Protection produced by the body’s own immune response.
 Passive immunity — Protection gained by receiving ready-made antibodies.
 Surveillance — Collection and review of health data to identify patterns or changes.
+Innate immunity — General defences present before a specific encounter.
+Adaptive immunity — Targeted immune response that can produce memory.
+Phagocyte — Cell that engulfs and digests particles or microbes.
+B lymphocyte — Immune cell that can give rise to plasma cells and memory cells.
+Plasma cell — Cell that releases antibodies.
+Booster dose — Later vaccine dose that strengthens or renews protection.
+Vaccination coverage — Percentage of the intended population receiving a specified dose.
+Susceptible — Able to become infected when exposed.
+Eradication — Worldwide interruption of natural transmission of an infection.
 
 QUICK UNDERSTANDING CHECK
 1. What protein binds to a matching antigen? Answer: An antibody.
 2. Which cells help the body respond faster to a familiar antigen? Answer: Memory cells.
 3. Does vaccination usually give active or passive immunity? Answer: Active immunity.
 4. What form of immunity comes from receiving ready-made antibodies? Answer: Passive immunity.
-5. What is the collection and review of health data to detect change called? Answer: Surveillance.
+5. An injection contains ready-made antibodies. Which type of protection does it give? Answer: Artificial passive immunity because the recipient receives antibodies made elsewhere.
 
 PRACTICE CONNECTION
 Identify whether the question asks about reducing exposure, preparing immunity, or helping someone with an existing infection.`
@@ -12702,6 +12802,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M119 87v43m-5-7 5 7 5-7 M340 87v43m-5-7 5 7 5-7" stroke="#527088" stroke-width="2" fill="none"/>
         <g text-anchor="middle"><g font-size="16" font-weight="700"><text x="119" y="42">Onchocerciasis</text><text x="340" y="42">Schistosomiasis</text></g><g font-size="14"><text x="119" y="78">Infected blackfly</text><text x="340" y="78">Larvae in affected water</text><text x="119" y="155">Entry through a bite</text><text x="340" y="155">Entry through exposed skin</text></g></g>`,
         'A blackfly is a vector. A freshwater snail is an intermediate host for schistosomes. These two infections involve different exposures.'),
+      figure('Match each disease to a biting insect associated with it.',
+        'Disease · Vector. Malaria · Female Anopheles. Yellow fever · Aedes mosquito. Sleeping sickness · Tsetse fly. River blindness · Blackfly',
+        274, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Disease</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Vector</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Malaria</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Female Anopheles</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Yellow fever</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Aedes mosquito</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Sleeping sickness</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Tsetse fly</text>
+        <rect x="7" y="220" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="249" text-anchor="middle" font-size="15">River blindness</text>
+        <rect x="235" y="220" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="249" text-anchor="middle" font-size="15">Blackfly</text>`,
+        'Read across each row. The right column names the vector. The disease-causing organism is a separate answer.'),
+      figure('Compare how water is involved in these two parasitic diseases.',
+        'Guinea-worm disease · Schistosomiasis. Copepod involved · Freshwater snail involved. Unsafe drinking water · Contact with fresh water. Entry through mouth · Entry through skin',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Guinea-worm disease</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Schistosomiasis</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Copepod involved</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Freshwater snail involved</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Unsafe drinking water</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Contact with fresh water</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Entry through mouth</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Entry through skin</text>`,
+        'Ask what enters the body. In the first case a person swallows an infected copepod. In the second, larvae penetrate skin.')
     ],
     'biology-food-and-waterborne-infections': [
       figure('Trace the route from unsafe sewage to exposure through drinking water.',
@@ -12712,6 +12838,21 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M140 54v31m-5-7 5 7 5-7 M140 131v31m-5-7 5 7 5-7 M156 70h126m-126 77h126" stroke="#527088" stroke-width="2" fill="none"/>
         <g text-anchor="middle" font-size="15"><text x="140" y="37">Unsafe sewage</text><text x="140" y="114">Contaminated water</text><text x="140" y="191">Water is swallowed</text><text x="369" y="72" font-size="13">Safe sewage disposal</text><text x="369" y="89" font-size="13">helps block this step.</text><text x="369" y="150" font-size="13">Safe drinking water</text><text x="369" y="167" font-size="13">prevents this exposure.</text><text x="230" y="231" font-size="14">Handwashing with soap also reduces transfer.</text></g>`,
         'Water is one route. Contaminated food or hands can also carry infectious agents to the mouth.'),
+      figure('Follow the effect of cholera on water balance.',
+        'Bacterial toxin acts on the intestine. More salts enter the intestinal cavity. Water follows by osmosis. Watery stools remove water and salts. Dehydration can follow',
+        325, `
+        <rect x="24" y="9" width="412" height="41" rx="8" fill="#deedf9"/><text x="230" y="35" text-anchor="middle" font-size="16">Bacterial toxin acts on the intestine</text><rect x="24" y="74" width="412" height="41" rx="8" fill="#d5efdf"/><text x="230" y="100" text-anchor="middle" font-size="16">More salts enter the intestinal cavity</text><path d="M230 50v21l-6-7m6 7 6-7" stroke="#345e80" fill="none" stroke-width="2"/><rect x="24" y="139" width="412" height="41" rx="8" fill="#deedf9"/><text x="230" y="165" text-anchor="middle" font-size="16">Water follows by osmosis</text><path d="M230 115v21l-6-7m6 7 6-7" stroke="#345e80" fill="none" stroke-width="2"/><rect x="24" y="204" width="412" height="41" rx="8" fill="#d5efdf"/><text x="230" y="230" text-anchor="middle" font-size="16">Watery stools remove water and salts</text><path d="M230 180v21l-6-7m6 7 6-7" stroke="#345e80" fill="none" stroke-width="2"/><rect x="24" y="269" width="412" height="41" rx="8" fill="#deedf9"/><text x="230" y="295" text-anchor="middle" font-size="16">Dehydration can follow</text><path d="M230 245v21l-6-7m6 7 6-7" stroke="#345e80" fill="none" stroke-width="2"/>`,
+        'The danger increases when fluid loss exceeds replacement.'),
+      figure('Compare illness reports from two groups after a school event.',
+        'Group A · Group B. 60 pupils attended · 150 pupils attended. 12 became ill · 15 became ill',
+        168, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Group A</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Group B</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">60 pupils attended</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">150 pupils attended</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">12 became ill</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">15 became ill</text>`,
+        'Both groups were followed for the same period. Compare the proportion ill in each group.')
     ],
     'biology-respiratory-and-sexually-transmitted-infections': [
       figure('Match each infection to the route that matters for prevention.',
@@ -12719,8 +12860,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         230, `
         <rect x="15" y="15" width="430" height="185" rx="8" fill="#eef3f7" stroke="#8babc1"/>
         <path d="M15 53h430m-430 45h430m-430 51h430M182 15v185" stroke="#8babc1" fill="none"/>
-        <g font-size="14"><text x="28" y="39" font-weight="700">Example</text><text x="194" y="39" font-weight="700">Route to think about</text><text x="28" y="81">Pulmonary TB</text><text x="194" y="81">Breathing contaminated shared air</text><text x="28" y="122">Meningococcal infection</text><text x="194" y="116">Respiratory or throat secretions</text><text x="194" y="135">during close contact</text><text x="28" y="181">Gonorrhoea</text><text x="194" y="181">Sexual contact</text></g>`,
+        <g font-size="14"><text x="28" y="39" font-weight="700">Example</text><text x="194" y="39" font-weight="700">Route to think about</text><text x="28" y="81">Pulmonary TB</text><text x="194" y="81">Breathing contaminated shared air</text><text x="28" y="116">Meningococcal</text><text x="28" y="135">infection</text><text x="194" y="116">Respiratory or throat secretions</text><text x="194" y="135">during close contact</text><text x="28" y="181">Gonorrhoea</text><text x="194" y="181">Sexual contact</text></g>`,
         'The word infectious does not imply a single route. Use the route described to choose a prevention measure.'),
+      figure('Compare infection with TB bacteria and infectious disease of the lungs.',
+        'Inactive TB infection · Infectious pulmonary TB. Bacteria present · Bacteria present. No active TB disease · Active disease in lungs. Does not spread TB · Can spread through air',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Inactive TB infection</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Infectious pulmonary TB</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Bacteria present</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Bacteria present</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">No active TB disease</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Active disease in lungs</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Does not spread TB</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Can spread through air</text>`,
+        'A person with inactive infection may develop active disease later. Health professionals use tests and assessment to distinguish these states.'),
+      figure('Match the complete name of each agent to its disease.',
+        'Bacterium · Disease. Neisseria gonorrhoeae · Gonorrhoea. Neisseria meningitidis · Meningococcal meningitis. Treponema pallidum · Syphilis',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Bacterium</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Disease</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Neisseria gonorrhoeae</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Gonorrhoea</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Neisseria meningitidis</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Meningococcal meningitis</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Treponema pallidum</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Syphilis</text>`,
+        'The first two names share a genus. Read the second word as well.')
     ],
     'biology-vaccination-and-community-disease-control': [
       figure('Follow the sequence from vaccination to a faster later immune response.',
@@ -12730,6 +12895,21 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M230 49v17m-5-6 5 6 5-6 M230 107v17m-5-6 5 6 5-6 M230 165v17m-5-6 5 6 5-6" stroke="#527088" stroke-width="2" fill="none"/>
         <g text-anchor="middle" font-size="15"><text x="230" y="35">Vaccine presents an antigen or its instructions</text><text x="230" y="93">The immune system responds</text><text x="230" y="151">Memory cells can remain afterwards</text><text x="230" y="209">A later response can be faster</text></g>`,
         'This is active immunity because the person’s own immune system learns to recognise the antigen.'),
+      figure('Follow the two possible roles of descendants of an activated B cell.',
+        'Plasma cell · Memory B cell. Releases antibodies · Remains ready to respond. Helps in current response · Helps on later exposure',
+        168, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Plasma cell</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Memory B cell</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Releases antibodies</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Remains ready to respond</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Helps in current response</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Helps on later exposure</text>`,
+        'Both arise from activated B cells. An antibody is a protein released by a cell.'),
+      figure('Compare responses measured from the day of each exposure.',
+        'Days 0, 2, 4, 6 and 8. First response 0, 0, 10, 25 and 40 units. Repeat response 5, 30, 60, 80 and 70 units.',
+        282, `
+        <g font-size="15" text-anchor="middle"><text x="130" y="24" fill="#176d54">First · solid</text><text x="330" y="24" fill="#995113">Repeat · dashed</text><path d="M75 224H419" stroke="#bdcdda"/><text x="54" y="229">0</text><text x="75" y="246">0</text><path d="M75 184H419" stroke="#bdcdda"/><text x="54" y="189">20</text><text x="161" y="246">2</text><path d="M75 144H419" stroke="#bdcdda"/><text x="54" y="149">40</text><text x="247" y="246">4</text><path d="M75 104H419" stroke="#bdcdda"/><text x="54" y="109">60</text><text x="333" y="246">6</text><path d="M75 64H419" stroke="#bdcdda"/><text x="54" y="69">80</text><text x="419" y="246">8</text><path d="M75 60V224H422" fill="none" stroke="#345677" stroke-width="2"/><text x="247" y="272">Days since exposure</text><text transform="translate(19 143) rotate(-90)">Antibody level (units)</text><path d="M75 224H161L247 204 333 174 419 144" fill="none" stroke="#176d54" stroke-width="3"/><path d="M75 214L161 164 247 104 333 64 419 84" stroke-dasharray="7 4" fill="none" stroke="#995113" stroke-width="3"/><circle cx="75" cy="224" r="4" fill="#176d54"/><circle cx="161" cy="224" r="4" fill="#176d54"/><circle cx="247" cy="204" r="4" fill="#176d54"/><circle cx="333" cy="174" r="4" fill="#176d54"/><circle cx="419" cy="144" r="4" fill="#176d54"/><circle cx="75" cy="214" r="4" fill="#995113"/><circle cx="161" cy="164" r="4" fill="#995113"/><circle cx="247" cy="104" r="4" fill="#995113"/><circle cx="333" cy="64" r="4" fill="#995113"/><circle cx="419" cy="84" r="4" fill="#995113"/></g>`,
+        'Illustrative readings for the same antigen. Day zero is reset for each encounter. These values are not a vaccine schedule.')
     ],
     'biology-soil-types-and-components': [
       figure('Compare the size of sand, silt and clay particles.',
