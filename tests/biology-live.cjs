@@ -49,7 +49,7 @@ async function run() {
     await page.waitForFunction(() => window.JambContent?.manifest && document.querySelector('#subjectSelect').options.length > 1);
 
     const openBiology = async () => {
-      await page.locator('#jambKeyPointsBanner').click();
+      await page.locator(':is(#jambKeyPointsBanner, #quickLessons):visible').click();
       await page.locator('#kpSubjectSelect').selectOption('biology');
       await page.waitForFunction(() => document.querySelector('#kpTopicSelect').options.length === 109);
     };

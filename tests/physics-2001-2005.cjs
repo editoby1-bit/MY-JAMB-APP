@@ -83,7 +83,7 @@ console.log('PASS 1155 dated records, Teach Me, lesson links, scoring and', grou
         await find('#jambBookletBody .trap-q').filter({hasText:'The figure above shows forces'}).waitFor({state:'attached'});
         await find('#jambBookletClose').evaluate(e => e.click());
         console.log('PASS tricky counts, traps and corrected booklet choices');
-        await find('#jambKeyPointsBanner').click();
+        await find(':is(#jambKeyPointsBanner, #quickLessons):visible').click();
         await find('#kpSubjectSelect').selectOption('physics');
         await page.waitForFunction(() => document.querySelector('#kpTopicSelect').options.length >= 44);
         const lesson = topics.of['physics-2010-q49'];

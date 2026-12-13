@@ -51,7 +51,7 @@ const passed = name => console.log('PASS ' + name);
     const requests = []; page.on('request', req => requests.push(req.url()));
     await ready(page);
     assert(!requests.some(url => /\/(past-questions|teach|booklet)\//.test(url)));
-    assert.equal(await page.locator('#statQuestions').textContent(), String(Object.values(expected.bank).reduce((total, qs) => total + qs.length, 0)));
+    assert.equal(await page.locator('#statQuestions').textContent(), Object.values(expected.bank).reduce((total, qs) => total + qs.length, 0).toLocaleString('en-NG'));
     passed('cold start fetches no subject content and retains full bank total');
     await page.waitForFunction(() => navigator.serviceWorker.controller);
     assert.equal(await page.locator('#studentName').inputValue(), 'Offline test');

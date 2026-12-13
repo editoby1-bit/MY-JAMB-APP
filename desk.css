@@ -1,0 +1,522 @@
+/* The study desk shares type and colours with practice, review and the readers. */
+:root {
+  --ink: #152f2b;
+  --quiet: #586d66;
+  --pine: #114c40;
+  --accent: #08664e;
+  --mint: #ebf6f0;
+  --line: #dee6e1;
+  --paper: #f6f8f6;
+  --navy: #113f37;
+  --navy-mid: #195244;
+  --navy-light: #236457;
+  --text-main: var(--ink);
+  --text-mid: #38534b;
+  --text-muted: var(--quiet);
+  --cream: var(--paper);
+  --cream-dark: #eaf0ec;
+  --amber: #f8bc46;
+  --border: var(--line);
+  --shadow-sm: 0 2px 5px #123c3010;
+  --shadow-md: 0 6px 22px #123c3012;
+  --rail: clamp(14.25rem, 18vw, 16rem);
+  --gutter: clamp(1.4rem, 3.2vw, 4.25rem);
+  --workspace: 76rem;
+  --panel-pad: clamp(1.15rem, 1.8vw, 1.85rem);
+  --gap: clamp(1rem, 1.8vw, 1.6rem);
+}
+body {background:var(--paper)}
+[hidden] {display:none!important}
+:where(button, a, summary, input, select, [tabindex]):focus-visible {
+  outline:3px solid #d59320;
+  outline-offset:3px;
+}
+.desk-icon {
+  width:1.28rem; height:1.28rem; fill:none; stroke:currentColor; stroke-width:1.8;
+  flex:none; stroke-linecap:round; stroke-linejoin:round; vertical-align:middle;
+}
+.desk-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:is(.desk-header, #homeScreen) :where(button,summary,a) {
+  cursor:pointer; font:inherit; color:inherit; text-decoration:none;
+  background:none; border:0; transition:background-color .16s, color .16s, box-shadow .16s, border-color .16s;
+}
+#app:has(#homeScreen.active) {padding-left:var(--rail)}
+#app:has(#homeScreen.active) > main {max-width:none;padding:0}
+.desk-content, .desk-header {
+  max-width:calc(var(--workspace) + 2 * var(--gutter)); margin-inline:auto;
+  padding-inline:var(--gutter);
+}
+.desk-content {padding-bottom:2rem}
+.desk-header, .desk-date, .desk-brand, .desk-tools, .desk-profile, .desk-upgrade,
+.rail-top, .rail-link, .desk-panel h2, .desk-pass strong {display:flex;align-items:center}
+.desk-header {height:5.25rem;justify-content:space-between;gap:1rem}
+.desk-date {gap:.65rem;font-size:.93rem;color:var(--quiet);font-weight:500}
+.desk-date svg {color:var(--accent);width:1.15rem}
+.desk-brand {
+  white-space:nowrap; gap:.55rem; color:var(--pine); line-height:1;
+  font:400 1.8rem var(--font-serif); letter-spacing:-.055em;
+}
+.desk-tools {position:relative;gap:1.3rem}
+#jambUpgradeBar .desk-upgrade {
+  color:#684711; font-weight:700; background:#fff2cf; border:1px solid #f7df9f;
+  padding:.45rem .9rem; gap:.45rem; border-radius:2rem; font-size:.88rem;
+}
+.desk-upgrade svg {color:#996208; width:1.1rem; fill:#ffd466}
+#jambUpgradeBar .desk-upgrade:hover {background:#ffe6a5}
+#jambUpgradeBar:not(.hidden) + button {border-left:1px solid #d9e1dd;padding-left:1.3rem}
+#app .desk-profile {gap:.6rem;font-size:.93rem;font-weight:650}
+#studentDisplay {white-space:nowrap;max-width:11rem;overflow:hidden;text-overflow:ellipsis}
+#profileIcon {
+  width:2.4rem; height:2.4rem; display:grid; place-items:center; font-weight:700;
+  background:#d7ebe1; color:var(--pine); border-radius:50%;
+}
+.desk-profile > svg, summary.rail-link > svg:last-child {width:1rem}
+.desk-profile[aria-expanded="true"]>svg, details[open] summary.rail-link svg:last-child {transform:rotate(180deg)}
+#profileMenu {
+  position:absolute; top:calc(100% + .7rem); right:0; padding:.6rem; z-index:55;
+  width:min(18rem,90vw); border:1px solid var(--line); border-radius:1rem;
+  background:white; box-shadow:0 12px 32px #12382e22;
+}
+#profileMenu #currentStudentBox {
+  display:block;padding:.75rem; color:var(--pine); font-size:.9rem; background:var(--mint);
+  overflow-wrap:anywhere; border:0; border-radius:.6rem; margin:0 0 .25rem;
+}
+#profileMenu #resetProgressBtn {color:#a3392b}
+#app:has(#homeScreen.active) .desk-header .desk-brand,
+#app:not(:has(#homeScreen.active)) .desk-header :is(.desk-tools,.desk-date),
+#app .desk-plain, .phone-tabs {display:none}
+#app:not(:has(#homeScreen.active)) .desk-header {height:4.4rem; max-width:1200px;padding:0 2rem}
+#app:not(:has(#homeScreen.active)) > main {padding-top:.5rem}
+
+/* The navigation scrolls independently on short laptops. */
+#studyRail {
+  position:fixed; inset:0 auto 0 0; width:var(--rail); z-index:65;
+  background:#fff; border-right:1px solid var(--line); display:flex; flex-direction:column;
+  overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; padding:0 1rem 1.2rem;
+}
+.rail-top {min-height:5.25rem;padding-left:.55rem;justify-content:space-between}
+#studyRail nav {margin-bottom:1.8rem}
+#studyRail h2 {
+  text-transform:uppercase; font-size:.75rem; font-weight:700; color:#6b7c75;
+  letter-spacing:.12em; margin:1.65rem .86rem .5rem; line-height:1.3;
+}
+#studyRail nav h2:first-child {margin-top:1rem}
+#app .rail-link {
+  width:100%; border-radius:.62rem; font-weight:550; text-align:left; list-style:none;
+  color:#425a53; font-size:.94rem; padding:.7rem .82rem; gap:.78rem; line-height:1.4;
+  margin-top:.2rem; min-height:2.85rem;
+}
+#app .rail-link:hover {background:#f0f6f2;color:var(--accent)}
+#app .rail-link[aria-current] {background:var(--pine);color:white;font-weight:650}
+#app .rail-link[aria-current] svg {stroke-width:2}
+#app .rail-link svg:first-child {width:1.22rem; height:1.22rem}
+#app #jambChallengeBadge {position:static;margin-left:auto}
+summary.rail-link::-webkit-details-marker {display:none}
+summary.rail-link svg:last-child {margin-left:auto}
+#previewLinks a {
+  display:block;padding:.5rem .5rem .5rem 1rem; border-left:2px solid var(--line);
+  margin-left:1.44rem; color:var(--pine); font-weight:650; font-size:.875rem;
+}
+#previewLinks a:hover {background:var(--mint);border-color:var(--accent)}
+#previewLinks small {display:block;color:var(--quiet);font-size:.77rem;font-weight:400}
+.desk-pass {
+  margin-top:auto; border-radius:.9rem; background:#fff7e4;
+  padding:1rem; font-size:.875rem; line-height:1.5; border:1px solid #f6e8c8;
+}
+.desk-pass strong {gap:.45rem; font-size:1rem; color:#614517}
+.desk-pass svg {stroke:#9b6911;fill:#ffcf66}
+.desk-pass p {margin:.35rem 0;color:#605842}
+#jambUpgradeText {color:#736644; font-size:.8rem}
+#app .desk-pass button {
+  display:block; width:100%; background:#ffce62; color:#483206;
+  border-radius:.5rem; padding:.52rem .2rem; margin-top:.8rem; font-weight:700;
+}
+#app .desk-pass button:hover {background:#ffc13c}
+
+/* The unprinted side of the panorama blends into the paper behind the greeting. */
+.desk-welcome {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  background:linear-gradient(95deg,#e5f3ea,#d9efdf 65%);
+  min-height:clamp(13rem,16.1vw,15.5rem); border-radius:1.2rem;
+  box-shadow:inset 0 0 0 1px #1148360c;
+}
+.campus {
+  position:absolute; inset:0 0 0 auto; width:63%; height:100%; z-index:-1;
+  object-fit:cover; object-position:75% 50%;
+  mask-image:linear-gradient(90deg,transparent,#000 30%);
+}
+.welcome-copy {width:55%;padding:1.55rem 0 1.6rem clamp(1.6rem,2.6vw,2.5rem)}
+#greeting {
+  font:400 clamp(2.05rem,3.2vw,3.05rem)/1.15 var(--font-serif);
+  letter-spacing:-.036em; color:#0b4335; overflow-wrap:anywhere;
+}
+#welcomeLine {font-size:1rem;color:#356050;margin:.4rem 0 1.65rem; line-height:1.5}
+.desk-stats {display:flex;align-items:center;line-height:1.3}
+.desk-stats div {display:flex; flex-direction:column-reverse; gap:.12rem}
+.desk-stats div+div {padding-left:clamp(.85rem,1.6vw,1.55rem);margin-left:clamp(.85rem,1.6vw,1.55rem);border-left:1px solid #b5d3c1}
+.desk-stats dd {font-size:1.45rem;font-weight:750;letter-spacing:-.035em;color:var(--pine);font-variant-numeric:tabular-nums}
+.desk-stats dt {font-weight:500;color:#406254;font-size:.85rem}
+.desk-grid {display:grid; gap:var(--gap); grid-template-columns:minmax(0,1.47fr) minmax(21.3rem,1fr); align-items:start; margin-top:var(--gap)}
+.desk-panel {background:white;padding:var(--panel-pad); border-radius:1.06rem;border:1px solid var(--line);box-shadow:0 3px 6px #142f2605;scroll-margin:1.2rem}
+.desk-panel h2 {gap:.7rem;color:var(--ink);font:400 1.55rem/1.3 var(--font-serif);letter-spacing:-.022em}
+.desk-panel h2 svg {color:var(--accent);width:1.4rem;height:1.4rem}
+.desk-panel:focus {outline:none}
+.desk-panel:focus-visible {outline:3px solid #d59320;outline-offset:2px}
+.desk-side {display:grid;min-width:0;gap:var(--gap)}
+#collections {padding-bottom:.7rem}
+#collectionsTitle {margin-bottom:.55rem}
+#collections .collection {
+  display:grid; align-items:center; grid-template-columns:auto 1fr auto; text-align:left;
+  width:100%;gap:.94rem; padding:1rem 0;line-height:1.35;
+}
+#collections .collection+.collection {border-top:1px solid #e8eeea}
+.collection strong {display:block;font-size:1rem;font-weight:680;letter-spacing:-.015em}
+.collection small {display:block;font-size:.845rem;color:var(--quiet);margin-top:.22rem}
+.collection>svg {color:#6a7d77;width:1rem}
+.collection .token {width:2.87rem;height:2.87rem;border-radius:.8rem;display:grid;place-items:center;transition:transform .2s}
+.token svg {width:1.5rem;height:1.5rem}
+#jambRepeatBanner .token {color:#087353; background:#def4e9}
+#jambTrickyBanner .token {color:#7450b0; background:#f0eafb}
+#jambTrapsBanner .token {color:#ac6009; background:#fff0d8}
+#jambBookletBanner .token {color:#2f65ae; background:#e5f0ff}
+#collections .collection:hover strong {color:var(--accent)}
+.collection:hover .token {transform:translateY(-2px) rotate(-5deg)}
+#sessionHistory {min-width:0}
+#sessionHistory .empty-state {
+  padding:.85rem 0 0; text-align:left; line-height:1.55; font-size:.94rem;
+}
+#historyList:not(.empty-state) {margin-top:1rem;max-height:24rem;overflow-y:auto;padding-right:.25rem}
+#historyList .history-item {grid-template-columns:repeat(4,auto);gap:.5rem;border:0;padding:.82rem}
+#historyList .history-item>div:first-child {grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+#historyList .history-item>div:first-child br {display:none}
+#historyList .history-item .muted {font-size:.8rem}
+#historyList .history-item>div:first-child .muted {text-align:right}
+#historyList .history-item>div:nth-child(2) strong {color:var(--accent)}
+
+/* The session controls stay in the same order at every width. */
+#sessionTypeBtns {
+  margin-top:1.2rem; background:#f0f3f1; display:grid; grid-template-columns:1fr 1fr;
+  padding:4px; gap:3px; border-radius:.82rem;
+}
+#sessionSetup .config-btn {
+  min-width:0; gap:.5rem; font:650 .94rem/1.3 var(--font-sans); padding:.72rem .4rem;
+  box-shadow:none; color:#50655e; flex-direction:row; justify-content:center;
+  border:1px solid transparent; border-radius:.61rem;
+}
+#sessionTypeBtns .config-btn:hover {color:var(--accent);background:#ffffff89}
+#sessionTypeBtns .config-btn.active {background:white; color:var(--accent); border-color:#d9e4dd;box-shadow:0 2px 5px #1037280e}
+#sessionSetup h3, #sessionSetup .field-label, #nameField label {
+  color:#314a42; font-size:.91rem; font-weight:650; text-transform:none; letter-spacing:0;line-height:1.4;
+}
+#sessionSetup h3 {margin:1.2rem 0 .52rem}
+#modeBtns {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.72rem}
+#modeBtns .config-btn {
+  flex-direction:column; align-items:flex-start; justify-content:flex-start;
+  position:relative; text-align:left; padding:.95rem .85rem .85rem;
+  border-color:#d9e2dc; gap:.22rem; color:var(--ink); border-radius:.78rem;
+}
+#modeBtns .config-btn>svg {color:#506a61;width:1.44rem;height:1.44rem;margin-bottom:.38rem}
+#modeBtns .config-btn small {color:var(--quiet);font-size:.79rem;font-weight:450}
+#modeBtns .config-btn:after {
+  content:""; position:absolute; top:.88rem; right:.88rem;
+  height:.96rem; width:.96rem; border-radius:50%; border:1.5px solid #bac7c1;
+}
+#modeBtns .config-btn:hover {border-color:#7eaf9c;background:#f9fcfa}
+#modeBtns .config-btn.active {background:#edf8f2; color:var(--accent); border-color:#13835f; box-shadow:inset 0 0 0 .5px #13835f}
+#modeBtns .config-btn.active:after {border:5px solid #077255; background:white}
+#modeBtns .active>svg {color:var(--accent)}
+#workingHint,.combo-hint {font-size:.9rem;line-height:1.5; margin-top:1rem; color:var(--quiet)}
+.desk-fields, #durationField, #nameField {margin-top:1.2rem}
+.desk-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#app .text-input, #app .select-input {
+  border:1px solid #cfdad4; background-color:white; border-radius:.65rem;
+  min-height:2.96rem; color:var(--ink); font-size:1rem; padding-block:.62rem;
+}
+#app .select-input {
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 6 8 10.5 12.5 6' fill='none' stroke='%23405c52' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-position:right .8rem center; padding-right:2.15rem; text-overflow:ellipsis;
+}
+#app :is(.select-input, .text-input):focus {border-color:var(--accent);box-shadow:0 0 0 3px #0873531e}
+#app .text-input::placeholder {color:#697b73;font-size:.94rem}
+#sessionSetup .field-label {min-width:0;gap:.42rem}
+#subjectOfflineStatus {color:var(--quiet);font:400 .85rem/1.4 var(--font-sans)}
+#subjectOfflineStatus.is-saved {color:var(--accent)}
+#nameField label {display:block;margin-bottom:.42rem}
+.desk-login {display:flex;gap:.55rem}
+.desk-login input {flex:1;min-width:0}
+#loginBtn {
+  background:var(--mint);color:var(--accent);border-radius:.62rem;padding:.55rem 1.05rem;
+  border:1px solid #cadfd3;font-size:.94rem;font-weight:700;
+}
+#loginBtn:hover {background:#dbefe3}
+#startBtn, #quizScreen .primary-btn, #resultScreen .start-btn {
+  color:white; background:var(--accent); border-radius:.7rem; font-weight:700;
+  box-shadow:0 2px 4px #0a512515; letter-spacing:.005em;
+}
+#startBtn {display:flex;width:100%;justify-content:center;align-items:center;gap:.65rem;padding:.86rem 1rem; margin-top:1.4rem;min-height:3.3rem;line-height:1.35}
+#startBtn svg {width:1.13rem;fill:currentColor}
+#startBtn:hover, #quizScreen .primary-btn:hover, #resultScreen .start-btn:hover {background:#064b39}
+#startBtn:active {transform:translateY(1px)}
+
+/* Continue the study desk colours without changing answer verdicts. */
+.quiz-sidebar {background:var(--pine)}
+.quiz-main .q-badge {background:var(--mint);color:var(--accent)}
+.quiz-main .question-head {background:#fff}
+#quizScreen .option-btn:not(.selected,.wrong,.correct,.no-answer):hover {border-color:var(--accent);background:var(--mint)}
+#quizScreen .option-btn.selected:not(.correct,.wrong,.no-answer) {border-color:var(--accent);background:#e3f4e9;color:var(--pine)}
+.quiz-sidebar .submit-btn {background:#ffcd64;color:#362705}
+.quiz-sidebar .submit-btn:hover {background:var(--amber);box-shadow:none}
+#quizScreen .option-btn, #quizScreen .question-text {line-height:1.58}
+#resultScreen .result-score {color:var(--accent)}
+#app .jqc-overlay, #app #jambKeyPointsModal {background:rgba(12,35,29,.65)}
+.jqc-overlay .jqc-card {background:#103f36; color:#fff; border:1px solid #96b6a7; border-radius:1.15rem}
+.jqc-overlay :is(.jqc-title,.jqc-section) {color:white;font-family:var(--font-serif);font-weight:400}
+.jqc-overlay .jqc-title {font-size:1.65rem}
+.jqc-overlay .jqc-icon svg {color:var(--amber);width:2rem;height:2rem}
+.jqc-overlay .jqc-sub {font-size:.92rem;color:#dcebe3}
+.jqc-overlay .jqc-close {width:2.6rem;height:2.6rem;border-radius:50%;color:#fff;background:#ffffff14;font-size:1rem}
+.jqc-overlay .jqc-btn {border-radius:.75rem}
+.jqc-overlay .jqc-ghost {color:#c8ded4}
+:is(#jambRepeatModal,#jambTrickyModal,#jambGamesModal,#jambDashModal) .jqc-card {max-width:32rem}
+:is(#jambBookletModal,#jambTrapsModal) .jqc-card {max-width:43rem}
+#jambKeyPointsModal .kp-card {background:var(--paper);color:var(--ink)}
+#jambKeyPointsModal .kp-panel-heading .jqc-title {color:var(--pine); font:400 1.45rem var(--font-serif)}
+#jambKeyPointsModal .kp-panel-heading>svg {color:var(--accent)}
+#jambKeyPointsModal .kp-panel-close {background:var(--mint);color:var(--pine);border-color:var(--line)}
+
+/* Small desktops and landscape tablets */
+@media (max-width:74rem) {
+  :root {--gutter:1.45rem;--rail:13.5rem;--gap:1rem;--panel-pad:1.2rem}
+  #studyRail {padding-inline:.7rem}
+  #app .rail-link {gap:.65rem;font-size:.91rem;padding-inline:.65rem}
+  #collections .collection {gap:.65rem}
+  .collection strong {font-size:.96rem}
+  .collection small {font-size:.81rem}
+  .collection .token {width:2.5rem;height:2.5rem}
+  .desk-grid {grid-template-columns:minmax(0,1.4fr) minmax(20rem,1fr)}
+  #modeBtns {gap:.45rem}
+  #modeBtns .config-btn {padding:.75rem .55rem;font-size:.89rem}
+  #modeBtns .config-btn:after {right:.55rem;top:.7rem}
+  #modeBtns .config-btn small {font-size:.76rem}
+  .campus {width:56%;object-position:65% center;mask-image:linear-gradient(90deg,transparent,#000 26%)}
+  .welcome-copy {width:60%;padding-left:1.4rem}
+  .desk-stats div+div {margin-left:1rem;padding-left:1rem}
+  .desk-stats dt {font-size:.8rem}
+  #sessionTypeBtns .config-btn {font-size:.87rem}
+}
+@media (max-width:65rem) {
+  :root {--gutter:1.2rem}
+  #app:has(#homeScreen.active) {padding-left:0}
+  #studyRail {display:none;width:min(18.5rem,86vw);padding-inline:1rem}
+  #app:has(#homeScreen.active) .desk-header .desk-brand {display:flex}
+  #app:has(#homeScreen.active) .desk-plain {display:grid;place-items:center;width:2.6rem;height:2.6rem;flex:none}
+  .desk-plain svg {width:1.5rem;height:1.5rem}
+  #app .desk-header {height:4.5rem;justify-content:flex-start;gap:.45rem;padding:0 var(--gutter)}
+  .desk-tools {margin-left:auto}
+  .desk-date {display:none}
+  #deskScrim {position:fixed;inset:0;background:#08281f70;z-index:64}
+  body:has(#studyRail.open) {overflow:hidden}
+  #studyRail.open {display:flex}
+  #drawerToggle {margin-left:-.45rem}
+  #studyRail .rail-link {font-size:1rem}
+  #studyRail .desk-pass {margin-bottom:env(safe-area-inset-bottom)}
+}
+@media (max-width:51rem) {
+  .desk-grid {grid-template-columns:minmax(0,1fr)}
+  #modeBtns .config-btn {padding:1rem}
+  .desk-header, .desk-content {max-width:44rem}
+  .desk-header .desk-tools {gap:.7rem}
+  #jambUpgradeBar:not(.hidden) + button {padding-left:.7rem}
+  #studentDisplay {max-width:7rem}
+  .desk-panel {scroll-margin-top:1rem}
+  .desk-content {padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}
+  .campus {width:54%;object-position:63%;mask-image:linear-gradient(90deg,transparent,#000 35%)}
+  .welcome-copy {width:62%}
+  .desk-stats div+div {margin-left:.64rem;padding-left:.64rem}
+  #welcomeLine {max-width:19rem;margin-bottom:1.25rem}
+  .phone-tabs {
+    display:grid;grid-template-columns:repeat(5,1fr);background:white;
+    border-top:1px solid var(--line); position:fixed; bottom:0; left:0; right:0;z-index:50;
+    padding:.35rem 0 calc(.35rem + env(safe-area-inset-bottom)); box-shadow:0 -3px 18px #14352909;
+  }
+  #app .phone-tabs button {
+    display:flex; flex-direction:column; gap:.25rem; align-items:center; justify-content:center;
+    font-size:.77rem; color:var(--quiet);min-height:3.35rem;font-weight:550;
+  }
+  #app .phone-tabs [aria-current] {color:var(--accent);font-weight:800}
+  .phone-tabs [aria-current] svg {stroke-width:2.4}
+}
+@media (max-width:38rem) {
+  :root {--gutter:.95rem;--panel-pad:1.05rem;--gap:.95rem}
+  #app .desk-header {height:4.1rem;gap:.22rem}
+  .desk-header .desk-brand {gap:.32rem;font-size:1.4rem}
+  .desk-header .desk-brand svg {width:2.25rem}
+  #app .desk-tools {gap:.52rem}
+  #jambUpgradeBar:not(.hidden) + button {padding-left:0;border:0}
+  #jambUpgradeBar .desk-upgrade {font-size:.81rem;padding:.38rem .6rem;gap:.3rem}
+  #profileIcon {height:2.15rem;width:2.15rem}
+  #studentDisplay, .desk-profile>svg {display:none}
+  .desk-welcome {min-height:0; border-radius:1rem; background:#dff1e5}
+  .campus {height:68%;width:52%;right:-4%;object-position:64% center;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+  .welcome-copy {width:100%;padding:1.15rem 1rem 0}
+  #greeting {font-size:clamp(1.55rem,6.2vw,2rem);max-width:63%}
+  #welcomeLine {max-width:53%;font-size:.85rem;line-height:1.42; margin:.4rem 0 1.05rem;min-height:3.65rem}
+  .desk-stats {
+    justify-content:space-between; padding:.7rem 1rem .8rem;
+    margin-inline:-1rem; background:#eaf6ef; border-top:1px solid #cde5d6;
+  }
+  .desk-stats dd {font-size:1.15rem}
+  .desk-stats dt {font-size:.75rem}
+  .desk-stats div+div {padding-left:clamp(.5rem,3vw,1.2rem);margin-left:0}
+  .desk-panel h2 {font-size:1.36rem;gap:.58rem}
+  .desk-panel h2 svg {width:1.24rem}
+  #sessionTypeBtns {margin-top:.9rem}
+  #sessionTypeBtns .config-btn {gap:.38rem;font-size:.85rem;padding:.68rem .15rem}
+  #sessionTypeBtns .config-btn svg {width:1rem}
+  #sessionSetup h3, .desk-fields, #nameField, #durationField {margin-top:.95rem}
+  #sessionSetup h3,#sessionSetup .field-label,#nameField label {font-size:.875rem}
+  #modeBtns {gap:.4rem}
+  #modeBtns .config-btn {padding:.7rem .25rem;align-items:center;text-align:center;gap:.1rem;font-size:.84rem}
+  #modeBtns .config-btn:after {display:none}
+  #modeBtns .config-btn small {font-size:.75rem}
+  #modeBtns .config-btn svg {width:1.33rem;margin-bottom:.25rem}
+  #modeBtns .config-btn.active {box-shadow:inset 0 -3px 0 var(--accent)}
+  .desk-fields {gap:.7rem}
+  #app .select-input {padding-left:.62rem;padding-right:1.68rem;background-position:right .52rem center}
+  #loginBtn {padding-inline:.65rem;font-size:.86rem}
+  #startBtn {margin-top:1.05rem;min-height:3.1rem}
+  #collections .collection {padding-block:.9rem;gap:.8rem}
+  #collections .collection small {font-size:.82rem}
+  #historyList .history-item {grid-template-columns:1fr 1fr}
+}
+@media (max-width:25rem) {
+  :root {--gutter:.72rem;--panel-pad:.85rem}
+  #sessionTypeBtns .config-btn svg {display:none}
+  #app .phone-tabs button {font-size:.75rem}
+  #jambUpgradeBar .desk-upgrade svg {display:none}
+  #modeBtns .config-btn small {display:none}
+  #modeBtns .config-btn {font-size:.8rem}
+  .desk-stats {padding-inline:.85rem}
+  .desk-stats div+div {padding-left:.47rem}
+  #greeting {font-size:1.45rem}
+}
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  #app *,#app *:before,#app *:after {transition:none!important;animation:none!important}
+}
+#profileIcon span:empty {display:none}
+
+/* Subject pickers and study tools */
+.jqc-card .game-type-card {text-align:left;width:100%;font-family:inherit;padding:.85rem;gap:.8rem}
+.gtc-title,.gtc-sub {display:block}
+.jqc-card .gtc-sub,.jqc-card .tricky-sub {color:#cce2d8;font-size:.86rem;line-height:1.4}
+.jqc-card .gtc-icon {display:grid;place-items:center;width:2.65rem;height:2.65rem;color:#ffda82;background:#ffffff12;border-radius:.8rem}
+.gtc-icon svg {width:1.45rem;height:1.45rem}
+:is(#jambRepeatModal,#jambTrickyModal) .jqc-card {max-width:39rem;background:white;color:var(--ink)}
+:is(#jambRepeatModal,#jambTrickyModal) :is(.jqc-title,.gtc-title,.tricky-h) {color:var(--pine)}
+:is(#jambRepeatModal,#jambTrickyModal) :is(.jqc-sub,.gtc-sub,.tricky-sub) {color:var(--quiet)}
+:is(#jambRepeatModal,#jambTrickyModal) .jqc-close {background:var(--mint);color:var(--pine)}
+:is(#jambRepeatModal,#jambTrickyModal) .jqc-icon svg {color:var(--accent)}
+#jambRepeatBody,#jambTrickyBody {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.jqc-card :is(.repeat-subject,.tricky-subject) {
+  border:1px solid var(--line); margin:0; background:var(--paper);
+}
+.jqc-card :is(.repeat-subject,.tricky-subject):hover {border-color:var(--accent);background:var(--mint)}
+#jambTrickyBody :is(h3,p) {grid-column:1/-1;margin:0}
+#jambTrickyBody h3:not(:first-child) {margin-top:1rem}
+#jambKeyPointsModal .kp-topic-select {margin-top:.5rem}
+#jambKeyPointsBody .kp-topic summary {color:var(--pine);background:#e7f4eb}
+#jambKeyPointsBody .kp-highlight-toolbar {background:#f8fcfa;border-color:var(--line)}
+#jambKeyPointsBody .kp-count {color:var(--quiet)}
+#jambKeyPointsBody .kp-topic {border-color:var(--line)}
+:is(#jambBookletBody,#jambTrapsBody) .kp-topic summary {color:#f4f9f6;font-size:1rem}
+:is(#jambBookletBody,#jambTrapsBody) :is(.kp-count,.kp-locked) {color:#c3dacd}
+.jqc-card .jqc-title,.jpw-card .jpw-title {letter-spacing:-.02em}
+.jpw-card {background:#113e35;color:white}
+#jambPaywallClose {width:2.6rem;height:2.6rem;color:white}
+body:has(.jqc-overlay:not(.hidden),.jpw-overlay:not(.hidden)) {overflow:hidden}
+
+/* Answering and reviewing */
+.quiz-sidebar :is(.meta-label,.timer-label,.progress-label) {font-size:.76rem;color:#c7e0d6}
+.quiz-sidebar .pill {font-size:.82rem;width:2.1rem;height:2.1rem}
+.quiz-sidebar .pill:not(.answered,.current) {color:#fff}
+.quiz-sidebar .sidebar-meta {overflow-wrap:anywhere}
+.quiz-sidebar .progress-wrap {min-width:7rem}
+.quiz-main .q-subject-tag,.result-card .chip {color:#875207}
+.quiz-main .qhead-left {flex-wrap:wrap}
+.quiz-main .qhead-left span {font-size:.79rem}
+#nextBtn {margin-left:auto}
+.quiz-main .nav-row {justify-content:space-between}
+.quiz-main .explanation-box {font-size:1rem;border-color:var(--accent);color:var(--pine);background:var(--mint)}
+.result-card .nav-row {display:grid;grid-template-columns:repeat(3,1fr);background:none;gap:.6rem;padding:1.25rem 0 0}
+#resultScreen .nav-row button {font-size:.9rem;padding:.85rem .5rem;min-height:2.9rem;border-radius:.65rem;margin:0}
+#resultScreen #reviewBtn {color:var(--pine);background:#fff;border:1px solid #b4c8be}
+#resultScreen #reviewBtn:hover {background:var(--mint)}
+#resultScreen #shareResultBtn {color:var(--pine);background:var(--mint)}
+#resultScreen #shareResultBtn:hover {background:#d8eae0}
+#historyList .history-item>div {display:block}
+
+@media (max-width:820px) {
+  .quiz-sidebar {gap:.8rem;align-items:center}
+  .quiz-sidebar .sidebar-top {width:100%; justify-content:space-between;align-items:center}
+  .quiz-sidebar .sidebar-pills-label {display:none}
+  .quiz-sidebar .question-pills {width:100%;max-height:5rem;flex-wrap:wrap}
+  .quiz-sidebar #submitBtn {margin:0;width:100%}
+  .quiz-sidebar .subject-switcher {width:100%}
+  .quiz-sidebar .subject-tabs {display:grid;grid-template-columns:1fr 1fr}
+  .quiz-shell {gap:.85rem;grid-template-columns:minmax(0,1fr)}
+  .quiz-main :is(.question-head,.nav-row,.question-body) {padding:1rem}
+  .quiz-main .question-head {gap:.45rem}
+  .quiz-main .qhead-left {gap:.42rem}
+  .quiz-main .nav-btn {min-width:0;flex:1}
+  .quiz-main .exit-btn {flex:none}
+  .quiz-main .option-btn {padding:.8rem .7rem}
+  .quiz-sidebar .timer-block {padding:.5rem}
+  .quiz-sidebar .timer-digits {font-size:1.3rem}
+  .quiz-main .question-text {font-size:1.03rem}
+}
+@media(max-width:38rem) {
+  .jqc-overlay .jqc-card {padding:1.25rem 1rem}
+  .jqc-overlay .jqc-title {font-size:1.42rem}
+  .jqc-card :is(.tricky-subject,.repeat-subject) {padding:.72rem .5rem}
+  .jqc-card .gtc-title {font-size:.9rem;overflow-wrap:anywhere}
+  .jqc-card .gtc-sub {font-size:.8rem}
+  .result-card .nav-row {grid-template-columns:1fr 1fr}
+  .result-card #restartBtn {grid-column:1/-1}
+  .result-card #resultBreakdown {display:grid;grid-template-columns:1fr 1fr}
+  .result-card .stat-box {padding:.6rem}
+  #app .result-card {padding:1.1rem}
+  .quiz-sidebar .sidebar-top {display:grid; grid-template-columns:1fr 1fr}
+  .quiz-sidebar .progress-wrap {grid-column:1/-1}
+  .quiz-sidebar .sidebar-top:has(#timerBlock:not([hidden])) .progress-wrap {grid-column:auto}
+  .quiz-main .q-subject-pos {display:none}
+}
+@media(max-width:22rem) {
+  #app .desk-header {gap:.05rem}
+  #jambUpgradeBar .desk-upgrade {padding:.25rem .45rem;font-size:.78rem}
+  #app .desk-header .desk-brand {font-size:1.25rem}
+  #app .desk-header .desk-brand svg {width:1.85rem}
+  #app .desk-tools {gap:.28rem}
+  #modeBtns .config-btn {font-size:.76rem}
+  #app .phone-tabs button {font-size:.75rem;letter-spacing:-.035em}
+  #app .phone-tabs {grid-template-columns:.85fr 1fr 1.25fr 1.25fr .85fr}
+  #app #sessionSetup .select-input {padding-left:.45rem;font-size:.93rem}
+  #greeting {font-size:1.38rem}
+}
+
+@media (min-width:100rem) {
+  html:has(#homeScreen.active) {font-size:clamp(100%,1vw,125%)}
+}
+@media (max-width:38rem) {
+  #singleSubjectWrap .desk-fields {grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+  #comboConfig .desk-fields {grid-template-columns:minmax(0,1fr)}
+  .attribution {flex-direction:column;align-items:center;gap:.42rem}
+  #app:not(:has(#homeScreen.active)) .desk-header {height:3.45rem;padding:0 1rem}
+  .quiz-sidebar .sidebar-meta>strong {font-size:.87rem}
+  .quiz-sidebar .question-pills {flex-wrap:nowrap;overflow-x:auto;max-height:none;gap:.42rem}
+  .quiz-sidebar .pill {flex:none;height:2.35rem;width:2.35rem}
+  .quiz-sidebar .sidebar-top {gap:.5rem}
+  .quiz-sidebar {padding:.95rem}
+  .quiz-main .question-head {padding:.8rem}
+  .quiz-main .qhead-left span {letter-spacing:0;padding-inline:.5rem;font-size:.75rem}
+}

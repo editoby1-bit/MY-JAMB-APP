@@ -161,7 +161,7 @@ console.log('PASS all 960 source items, printed-key provenance, 50 starter expla
     await page.locator('#bkSubjectSelect').selectOption('crs');
     await page.waitForFunction(() => document.querySelectorAll('#jambBookletBody .trap-item').length === 46);
     await page.locator('#jambBookletClose').click();
-    await page.locator('#jambKeyPointsBanner').click();
+    await page.locator(':is(#jambKeyPointsBanner, #quickLessons):visible').click();
     await page.locator('#kpSubjectSelect').selectOption('crs');
     await page.waitForFunction(() => document.querySelectorAll('#jambKeyPointsBody details, #jambKeyPointsBody [data-locked]').length === 36);
     await page.locator('#jambKeyPointsClose').click();

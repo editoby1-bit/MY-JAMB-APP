@@ -161,7 +161,7 @@ console.log(`PASS Commerce data: 960 source records, keys, prepared teaching, ${
     assert.equal((await page.locator('.tricky-subject[data-subject="commerce"][data-kind="multi"] .gtc-sub').innerText()).trim(), `${manifest.subjects.commerce.tricky.multi} questions`);
     assert.equal((await page.locator('.tricky-subject[data-subject="commerce"][data-kind="none"] .gtc-sub').innerText()).trim(), `${manifest.subjects.commerce.tricky.none} questions`);
     await page.locator('#jambTrickyClose').click();
-    await page.locator('#jambKeyPointsBanner').click();
+    await page.locator(':is(#jambKeyPointsBanner, #quickLessons):visible').click();
     await page.locator('#kpSubjectSelect').selectOption('commerce');
     await page.locator('#jambKeyPointsBody details, #jambKeyPointsBody [data-locked]').first().waitFor();
     await page.locator('#jambKeyPointsClose').click();

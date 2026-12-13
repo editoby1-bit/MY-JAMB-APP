@@ -1,6 +1,6 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v11-science-numbering';
+const CACHE = 'jamb-app-v12-study-desk-3';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 
@@ -23,7 +23,7 @@ self.addEventListener('install', event => {
     await storage.put('./', new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } }));
     const local = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css)(?:[?#][^"]*)?)"/g)]
       .map(m => m[1]).filter(url => !/^(?:https?:)?\/\//.test(url));
-    await storage.addAll([...new Set([...local, './content-manifest.json'])]);
+    await storage.addAll([...new Set([...local, './campus.webp', './content-manifest.json'])]);
     await self.skipWaiting();
   })());
 });
@@ -57,7 +57,7 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin || !url.pathname.startsWith(new URL('./', self.location).pathname)) return;
   // The shell must be network-first. A cached index.html can otherwise
   // continue referencing an old app.js even after a newer deployment.
-  if (req.mode === 'navigate' && (url.pathname.endsWith('/MY-JAMB-APP/') || /\/index\.html$/.test(url.pathname))) {
+  if (req.mode === 'navigate' && (url.pathname === new URL('./', self.location).pathname || /\/index\.html$/.test(url.pathname))) {
     event.respondWith((async () => {
       const storage = await caches.open(CACHE);
       try {

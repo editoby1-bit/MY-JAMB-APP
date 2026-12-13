@@ -274,13 +274,7 @@
     if(card) card.classList.remove('hidden');
     if(txt){
       const used=getFreeUsedCount();
-      const msgs=[
-        `⚡ ${used} of 10 free sessions used — unlock everything till the exams, from ₦2,000`,
-        `🧠 The only JAMB app where AI explains every answer — unlimited`,
-        `🏆 Subscribe to challenge friends and unlock community quiz`,
-        `📅 ${10-used} free session${10-used===1?'':'s'} remaining — upgrade anytime`,
-      ];
-      txt.textContent=msgs[Math.floor(Date.now()/30000)%msgs.length];
+      txt.textContent = `${used} of ${JAMB_FREE_LIMIT} free sessions used`;
     }
   }
 
@@ -476,7 +470,7 @@
     const subjects = Object.keys(QUESTION_BANK);
     // Single subject — no default, force conscious selection
     el.subjectSelect.innerHTML =
-      '<option value="" disabled>— Select Subject —</option>' +
+      '<option value="" disabled>Choose…</option>' +
       subjects.map(s => `<option value="${escHtml(s)}">${fmt(s)}</option>`).join('');
     // Force browser to show placeholder — must set value after innerHTML
     el.subjectSelect.value = '';
@@ -491,7 +485,7 @@
     if (QUESTION_BANK['chemistry'])   el.comboSubject3.value = 'chemistry';
 
     const total = subjects.reduce((sum, s) => sum + (JambContent.manifest?.subjects?.[s]?.count || QUESTION_BANK[s].length), 0);
-    el.statQuestions.textContent = String(total);
+    el.statQuestions.textContent = total.toLocaleString('en-NG');
     // Plan cards quote the live bank size, so it never goes stale.
     document.querySelectorAll('[data-qcount]').forEach(n => { n.textContent = String(total); });
     populateYears();
@@ -503,7 +497,7 @@
       ...['kpSubjectSelect', 'trapSubjectSelect', 'bkSubjectSelect'].map(id => document.getElementById(id))];
     for (const select of selectors) for (const option of select?.options || []) {
       if (JambContent.manifest?.subjects[option.value]) {
-        option.textContent = fmt(option.value) + (JambContent.isSaved(option.value) ? ' · Saved offline' : '');
+        option.textContent = (option.value === 'crs' ? 'CRS' : fmt(option.value)) + (JambContent.isSaved(option.value) ? ' · Saved offline' : '');
       }
     }
     let note = document.getElementById('subjectOfflineStatus');
@@ -520,7 +514,7 @@
     note.classList.toggle('is-saved', !!saved);
     note.textContent = !subject ? '' : saved
       ? '✓ Saved offline — all available years, diagrams and study notes.'
-      : 'When you start practice or an exam, this subject’s content will be downloaded and saved for offline use.';
+      : 'When you start, this subject will be downloaded and saved for offline use.';
   }
 
   // Year picker for single-subject sessions. Lists only the years that have
@@ -556,7 +550,7 @@
     el.startBtn.addEventListener('click', startSession);
     el.prevBtn.addEventListener('click', () => moveQuestion(-1));
     el.nextBtn.addEventListener('click', () => moveQuestion(1));
-    el.submitBtn.addEventListener('click', finishQuiz);
+    el.submitBtn.addEventListener('click', () => finishQuiz(false));
     el.backHomeBtn.addEventListener('click', confirmExit);
     el.reviewBtn.addEventListener('click', enterReviewMode);
     el.restartBtn.addEventListener('click', () => showScreen('home'));
@@ -566,8 +560,10 @@
     document.querySelectorAll('.config-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const group = btn.dataset.group;
-        document.querySelectorAll(`.config-btn[data-group="${group}"]`).forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+        document.querySelectorAll(`.config-btn[data-group="${group}"]`).forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
         const hiddenId = group === 'session' ? 'sessionTypeSelect' : 'modeSelect';
         const hidden = document.getElementById(hiddenId);
         if (hidden) hidden.value = btn.dataset.value;
@@ -613,7 +609,11 @@
   // ─── SESSION START ────────────────────────────────
   function loginStudent() {
     const name = normalizeName(el.studentName.value);
-    if (!name) { alert('Enter a student name to continue.'); return; }
+    if (!name) {
+      el.studentName.focus();
+      showGentlePopup('Enter a name to save your progress.', el.studentName);
+      return;
+    }
     if (!state.users[name]) state.users[name] = { history: [] };
     state.currentUser = name;
     saveUsers(state.users);
@@ -649,7 +649,7 @@
         return;
       }
       if (sessionType === 'single' && !subject) {
-        showGentlePopup('👇 Please select a Subject first', el.subjectSelect);
+        showGentlePopup('Select a subject first.', el.subjectSelect);
         return;
       }
 
@@ -963,8 +963,19 @@
   function syncPills() {
     [...el.questionPills.children].forEach((pill, idx) => {
       pill.classList.toggle('current', idx === state.currentIndex);
+      if (idx === state.currentIndex) pill.setAttribute('aria-current','step');
+      else pill.removeAttribute('aria-current');
       pill.classList.toggle('answered', state.answers[idx] !== null);
     });
+    const strip = el.questionPills;
+    if (strip.scrollWidth > strip.clientWidth) {
+      const current = strip.children[state.currentIndex];
+      if (!current) return;
+      const shift = current.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+      if (shift < 0 || shift + current.offsetWidth > strip.clientWidth) {
+        strip.scrollLeft += shift - (strip.clientWidth - current.offsetWidth) / 2;
+      }
+    }
   }
 
   // ─── RENDER QUESTION ─────────────────────────────
@@ -1123,13 +1134,13 @@
       el.explanationBox.querySelector('.key-check-teach-btn')?.addEventListener('click', triggerAIExplain);
     }
 
-    // Nav buttons — on the very first question, "Previous" has nowhere to
-    // go, so it becomes the exit action instead of just being greyed out.
-    el.prevBtn.disabled = false;
-    el.prevBtn.textContent = state.currentIndex === 0 ? '✕ Exit' : '← Previous';
+    // Exit is always available in the question header.
+    el.prevBtn.hidden = state.currentIndex === 0;
+    document.getElementById('timerBlock').hidden = state.mode !== 'exam' || state.reviewMode;
+    if (state.mode === 'showworking') el.sidebarMode.textContent = 'Show working';
     el.nextBtn.textContent = state.currentIndex === state.currentQuestions.length - 1
-      ? 'Finish ✓'
-      : 'Next →';
+      ? 'Finish'
+      : 'Next';
 
     // Progress
     const answered = state.answers.filter(a => a !== null).length;
@@ -1771,9 +1782,9 @@
     document.getElementById('jambRepeatModal')?.classList.remove('hidden');
     const body = document.getElementById('jambRepeatBody');
     const subjects = Object.keys(JambContent.manifest.subjects).filter(s => JambContent.manifest.subjects[s].repeats);
-    body.innerHTML = subjects.map(s => `<div class="game-type-card repeat-subject" data-subject="${s}">
-      <span class="gtc-icon">🔁</span><div class="gtc-body"><div class="gtc-title">${fmt(s)}</div>
-      <div class="gtc-sub">${JambContent.manifest.subjects[s].repeats} repeated questions across this subject's papers</div></div></div>`).join('');
+    body.innerHTML = subjects.map(s => `<button type="button" class="game-type-card repeat-subject" data-subject="${s}">
+      <span class="gtc-body"><span class="gtc-title">${s === 'crs' ? 'CRS' : fmt(s)}</span>
+      <span class="gtc-sub">${JambContent.manifest.subjects[s].repeats} repeated questions</span></span></button>`).join('');
     body.querySelectorAll('.repeat-subject').forEach(c => c.addEventListener('click', () => startRepeatPractice(c.dataset.subject)));
   }
   function closeRepeatHub() { document.getElementById('jambRepeatModal')?.classList.add('hidden'); }
@@ -1810,12 +1821,10 @@
     body.innerHTML = subjects.length ? Object.keys(TRICKY).map(kind => {
       const t = TRICKY[kind];
       const cards = subjects.map(s => ({ s, n: JambContent.manifest.subjects[s].tricky[kind] })).filter(x => x.n).map(x =>
-        `<div class="game-type-card tricky-subject" data-subject="${x.s}" data-kind="${kind}">
-          <span class="gtc-icon">${t.icon}</span>
-          <div class="gtc-body"><div class="gtc-title">${fmt(x.s)}</div>
-          <div class="gtc-sub">${x.n} question${x.n === 1 ? '' : 's'}</div></div>
-        </div>`).join('');
-      return cards ? `<h3 class="tricky-h">${t.icon} ${t.label}</h3><p class="tricky-sub">${t.sub}</p>${cards}` : '';
+        `<button type="button" class="game-type-card tricky-subject" data-subject="${x.s}" data-kind="${kind}">
+          <span class="gtc-body"><span class="gtc-title">${x.s === 'crs' ? 'CRS' : fmt(x.s)}</span>
+          <span class="gtc-sub">${x.n} question${x.n === 1 ? '' : 's'}</span></span></button>`).join('');
+      return cards ? `<h3 class="tricky-h">${t.label}</h3><p class="tricky-sub">${t.sub}</p>${cards}` : '';
     }).join('') : '<p class="jqc-sub">No tricky questions yet.</p>';
     body.querySelectorAll('.tricky-subject').forEach(c => c.addEventListener('click', () => startTrickyPractice(c.dataset.subject, c.dataset.kind)));
     document.getElementById('jambTrickyModal')?.classList.remove('hidden');
@@ -2926,30 +2935,24 @@ function accountingFinancialQuestionHtml(value) {
   function renderGamesHub() {
     const body = document.getElementById('jambGamesBody');
     body.innerHTML = `
-      <div class="game-type-card" data-game="speed">
-        <span class="gtc-icon">⚡</span>
-        <div class="gtc-body"><div class="gtc-title">Speed Round</div><div class="gtc-sub">12 questions, 8 seconds each</div></div>
-      </div>
-      <div class="game-type-card" data-game="tf">
-        <span class="gtc-icon">✅</span>
-        <div class="gtc-body"><div class="gtc-title">True or False</div><div class="gtc-sub">Quick-fire judgment calls, 6 seconds each</div></div>
-      </div>
-      <div class="game-type-card" data-game="memory">
-        <span class="gtc-icon">🧠</span>
-        <div class="gtc-body"><div class="gtc-title">Memory Match</div><div class="gtc-sub">Match each question to its correct answer</div></div>
-      </div>
-      <div class="game-type-card" data-game="sequence">
-        <span class="gtc-icon">🔢</span>
-        <div class="gtc-body"><div class="gtc-title">Sequence</div><div class="gtc-sub">60 seconds — spot the pattern, pick what comes next</div></div>
-      </div>
-      <div class="game-type-card" data-game="equation">
-        <span class="gtc-icon">🧩</span>
-        <div class="gtc-body"><div class="gtc-title">Equation Builder</div><div class="gtc-sub">60 seconds — solve for x, watch for common-mistake decoys</div></div>
-      </div>
-      <div class="game-type-card" data-game="recent">
-        <span class="gtc-icon">🕹</span>
-        <div class="gtc-body"><div class="gtc-title">Recent Games</div><div class="gtc-sub">Your last 5 games on this device</div></div>
-      </div>
+      <button type="button" class="game-type-card" data-game="speed">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-13h-8z"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Speed Round</span><span class="gtc-sub">12 questions, 8 seconds each</span></span></button>
+      <button type="button" class="game-type-card" data-game="tf">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 10l3 3 6-7m2 5 8 8m0-8-8 8"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">True or False</span><span class="gtc-sub">Quick-fire judgment calls, 6 seconds each</span></span></button>
+      <button type="button" class="game-type-card" data-game="memory">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 7h12v14H8zM5 17H3V3h13v1"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Memory Match</span><span class="gtc-sub">Match each question to its correct answer</span></span></button>
+      <button type="button" class="game-type-card" data-game="sequence">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19V13H7V19z M10 19V9H14V19z M17 19V4H21V19z"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Sequence</span><span class="gtc-sub">60 seconds — spot the pattern, pick what comes next</span></span></button>
+      <button type="button" class="game-type-card" data-game="equation">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h5a3 3 0 1 1 6 0h5v6a3 3 0 1 1 0 6v4h-6a3 3 0 1 0-6 0H4v-5a3 3 0 1 0 0-6z"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Equation Builder</span><span class="gtc-sub">60 seconds — solve for x, watch for common-mistake decoys</span></span></button>
+      <button type="button" class="game-type-card" data-game="recent">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v5h5 M3.6 9A9 9 0 1 1 4 16 M12 7v5l3 2"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Recent Games</span><span class="gtc-sub">Your last 5 games on this device</span></span></button>
       <div id="gamesSubjectPicker"></div>
     `;
     document.querySelectorAll('#jambGamesBody .game-type-card').forEach(card => {
@@ -3505,14 +3508,12 @@ function accountingFinancialQuestionHtml(value) {
       <div class="jqc-icon">✍️</div>
       <h2 class="jqc-title">Community</h2>
       <p class="jqc-sub" style="margin-bottom:1rem;">You're an approved contributor. ${c.acceptedCount || 0} accepted${c.flaggedCount ? ` · ${c.flaggedCount} under review` : ''}${c.rejectedCount ? ` · ${c.rejectedCount} rejected` : ''}.</p>
-      <div class="game-type-card" id="communitySubmitCard">
-        <span class="gtc-icon">📝</span>
-        <div class="gtc-body"><div class="gtc-title">Submit a question or explanation</div><div class="gtc-sub">Add a new question, or explain one for other students.</div></div>
-      </div>
-      <div class="game-type-card" id="communityPracticeCard">
-        <span class="gtc-icon">🌍</span>
-        <div class="gtc-body"><div class="gtc-title">Practice Community Questions</div><div class="gtc-sub">Try questions other students have contributed.</div></div>
-      </div>
+      <button type="button" class="game-type-card" id="communitySubmitCard">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6 M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5z M15 5l4 4"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Submit a question or explanation</span><span class="gtc-sub">Add a new question, or explain one for other students.</span></span></button>
+      <button type="button" class="game-type-card" id="communityPracticeCard">
+        <span class="gtc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M4 21v-2a4 4 0 0 1 4-4h5a4 4 0 0 1 4 4v2 M18 5c3 2 3 5 0 7m1 3c2 1 3 2 3 5"/></svg></span>
+        <span class="gtc-body"><span class="gtc-title">Practice Community Questions</span><span class="gtc-sub">Try questions other students have contributed.</span></span></button>
     `;
     document.getElementById('communitySubmitCard').addEventListener('click', openCommunitySubmit);
     document.getElementById('communityPracticeCard').addEventListener('click', openCommunityPractice);
@@ -3621,8 +3622,10 @@ function accountingFinancialQuestionHtml(value) {
     renderFields();
     document.querySelectorAll('.comm-type-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.comm-type-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+        document.querySelectorAll('.comm-type-btn').forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
         currentType = btn.dataset.type;
         document.getElementById('commSubmitResult').innerHTML = '';
         renderFields();
@@ -3954,11 +3957,13 @@ function accountingFinancialQuestionHtml(value) {
   function syncDurationUi() {
     const mode = el.modeSelect.value;
     el.durationSelect.disabled = mode !== 'exam';
+    document.getElementById('durationField').hidden = mode !== 'exam';
+    document.getElementById('workingHint').hidden = mode !== 'showworking';
     // Show working mode — show subject restriction note
     const swNote = document.getElementById('swSubjectsNote');
     if (swNote) {
       if (mode === 'showworking') {
-        swNote.textContent = '⚠️ Show Working is available for: Mathematics, Physics, Chemistry, Economics only.';
+        swNote.textContent = '⚠️ Show Working is available for Mathematics, Physics, Chemistry, Economics and Accounting.';
         swNote.style.display = 'block';
       } else {
         swNote.style.display = 'none';
@@ -3967,25 +3972,9 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   function syncStartButton() {
-    const mode    = document.getElementById('modeSelect')?.value || '';
-    const session = document.getElementById('sessionTypeSelect')?.value || '';
-    const subject = el.subjectSelect?.value || '';
-    const needsSubject = session === 'single' && !subject;
-
-    // Never disable — always clickable so popup can guide the user
-    el.startBtn.disabled = false;
-
-    if (!session && !mode) {
-      el.startBtn.textContent = 'Choose Session Type & Mode →';
-    } else if (!session) {
-      el.startBtn.textContent = 'Choose Session Type →';
-    } else if (!mode) {
-      el.startBtn.textContent = 'Choose a Mode →';
-    } else if (needsSubject) {
-      el.startBtn.textContent = 'Choose a Subject →';
-    } else {
-      el.startBtn.textContent = mode === 'exam' ? 'Start Exam' : mode === 'showworking' ? 'Start Show Working ✍️' : 'Start Practice';
-    }
+    const mode = el.modeSelect.value;
+    document.getElementById('startLabel').textContent = mode === 'exam' ? 'Start exam'
+      : mode === 'showworking' ? 'Start show working' : 'Start practice';
   }
 
   function syncSessionTypeUi() {
@@ -3997,13 +3986,27 @@ function accountingFinancialQuestionHtml(value) {
 
   // ─── RENDER UI ────────────────────────────────────
   function renderCurrentUser() {
+    const loggedIn = !!state.currentUser;
+    document.getElementById('nameField').hidden = loggedIn;
+    document.getElementById('nameLink').hidden = loggedIn;
+    el.switchUserBtn.hidden = el.resetProgressBtn.hidden = !loggedIn;
+    document.getElementById('studentDisplay').textContent = state.currentUser || 'Guest';
+    const first = state.currentUser?.trim().split(/\s+/)[0] || '';
+    document.getElementById('profileBtn').setAttribute('aria-label', 'Student menu, ' + (state.currentUser || 'Guest'));
+    const avatar = document.getElementById('profileIcon');
+    avatar.querySelector('svg').style.display = loggedIn ? 'none' : '';
+    avatar.querySelector('span').textContent = first.slice(0, 1).toLocaleUpperCase();
+    const greeting = document.getElementById('greeting');
+    greeting.textContent = loggedIn
+      ? (first && first.length <= 16 ? `Welcome back, ${first[0].toLocaleUpperCase() + first.slice(1)}!` : 'Welcome back!')
+      : 'Ready to practise?';
     if (state.currentUser) {
-      el.currentStudentBox.textContent = `✓ Logged in as: ${state.currentUser}`;
+      el.currentStudentBox.textContent = `Signed in as ${state.currentUser}`;
       el.currentStudentBox.className = 'student-pill logged-in';
       el.studentName.value = state.currentUser;
       el.historyTitle.textContent = state.currentUser;
     } else {
-      el.currentStudentBox.textContent = 'No student logged in';
+      el.currentStudentBox.textContent = 'Guest profile';
       el.currentStudentBox.className = 'student-pill';
       el.historyTitle.textContent = 'No student selected';
     }
@@ -4026,12 +4029,12 @@ function accountingFinancialQuestionHtml(value) {
     const history = getCurrentHistory();
     if (!state.currentUser) {
       el.historyList.className = 'history-list empty-state';
-      el.historyList.textContent = 'Login with a student name to view history.';
+      el.historyList.textContent = 'Enter your name to see past sessions on this device.';
       return;
     }
     if (!history.length) {
       el.historyList.className = 'history-list empty-state';
-      el.historyList.textContent = 'No practice history yet. Start your first session!';
+      el.historyList.textContent = 'Your results will appear here after your first session.';
       return;
     }
     el.historyList.className = 'history-list';
@@ -4043,7 +4046,7 @@ function accountingFinancialQuestionHtml(value) {
         </div>
         <div><strong>${item.percent}%</strong><br><span class="muted">Score</span></div>
         <div><strong>${item.correct}/${item.total}</strong><br><span class="muted">Correct</span></div>
-        <div><strong>${item.mode === 'exam' ? 'Exam' : 'Practice'}</strong><br><span class="muted">Mode</span></div>
+        <div><strong>${item.mode === 'exam' ? 'Exam' : item.mode === 'showworking' ? 'Show working' : 'Practice'}</strong><br><span class="muted">Mode</span></div>
         <div><strong>${item.mode === 'exam' ? (item.durationMinutes || '—') + ' min' : '—'}</strong><br><span class="muted">Time</span></div>
       </div>
     `).join('');
@@ -5725,16 +5728,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   }
 
   /* ════════════════════════════════════════════════════
-     UPGRADE BAR + CROSS-SELL
+     UPGRADE CONTROLS
   ════════════════════════════════════════════════════ */
-  const CROSSSELL_MSGS = [
-    { title: 'Writing WAEC this year?',      sub: 'My Exams App is coming: 15 subjects across WAEC, NECO, GCE and NABTEB, with the same AI explanations.' },
-    { title: 'NECO coming up next?',          sub: 'My Exams App is coming, with NECO past questions and full marking schemes.' },
-    { title: 'Done with JAMB prep?',          sub: 'My Exams App is coming, with past questions from WAEC, NECO, GCE and NABTEB. We will let you know when it opens.' },
-    { title: 'Score high in JAMB. Ace WAEC too.', sub: 'My Exams App is coming for WAEC and NECO, built the same way as this app.' },
-    { title: 'Theory giving you trouble?',    sub: 'My Exams App is coming with snap-and-mark: write your theory answer, snap it, get marked against the official scheme.' },
-  ];
-
   function initUpgradeBar() {
     const btn = document.getElementById('jambUpgradeBarBtn');
     if (btn) btn.addEventListener('click', () => showPaywall('upgrade'));
@@ -5742,19 +5737,6 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (cardBtn) cardBtn.addEventListener('click', () => showPaywall('upgrade'));
     refreshUpgradeBar();
     setInterval(refreshUpgradeBar, 30000);
-    rotateCrosssell();
-    setInterval(rotateCrosssell, 45000);
-  }
-
-  function rotateCrosssell() {
-    const card  = document.getElementById('jambCrosssell');
-    if (!card) return;
-    const idx   = Math.floor(Date.now() / 45000) % CROSSSELL_MSGS.length;
-    const msg   = CROSSSELL_MSGS[idx];
-    const title = document.getElementById('jcsTitleText');
-    const sub   = card.querySelector('.jcs-sub');
-    if (title) title.textContent = msg.title;
-    if (sub)   sub.textContent   = msg.sub;
   }
 
   /* ════════════════════════════════
@@ -6064,10 +6046,6 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   window.showPaywall       = showPaywall;
   window.handleJambPayment = handleJambPayment;
 
-  // Called here, at the very end, so every const declared anywhere in this
-  // file (like CROSSSELL_MSGS) has already been initialized by the time
-  // init() and anything it calls actually runs. Calling init() earlier in
-  // the file caused "Cannot access 'CROSSSELL_MSGS' before initialization".
   async function prepareContent(subjects, label) {
     return JambContent.run(label, () => JambContent.ensure(subjects));
   }
