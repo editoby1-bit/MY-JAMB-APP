@@ -442,6 +442,7 @@
       ['subjects', populateSubjects],
       ['student', renderCurrentUser],
       ['stats', renderStats],
+      ['daily goal', initDailyGoal],
       ['history', renderHistory],
       ['session UI', syncSessionTypeUi],
       ['start button', syncStartButton],
@@ -457,7 +458,7 @@
       ['challenge reminders', checkScheduledChallengeReminders]
     ];
     for (const [name, fn] of steps) {
-      try { fn(); } catch (err) { console.error('My JAMB optional startup step failed:', name, err); }
+      try { fn(); } catch (err) { console.error('My Exams App optional startup step failed:', name, err); }
     }
     setInterval(() => {
       if (!state.currentUser) return;
@@ -468,26 +469,34 @@
 
   function populateSubjects() {
     const subjects = Object.keys(QUESTION_BANK);
-    // Single subject — no default, force conscious selection
+    // Refreshing the manifest must not undo a selection made during download.
+    const selected = el.subjectSelect.value;
+    const comboFields = [el.comboSubject1, el.comboSubject2, el.comboSubject3];
+    const previous = comboFields.map(field => field.value);
     el.subjectSelect.innerHTML =
       '<option value="" disabled>Choose…</option>' +
       subjects.map(s => `<option value="${escHtml(s)}">${fmt(s)}</option>`).join('');
     // Force browser to show placeholder — must set value after innerHTML
-    el.subjectSelect.value = '';
+    el.subjectSelect.value = subjects.includes(selected) ? selected : '';
 
     // Combo — English is always first fixed subject, no change needed
     const combo = subjects.filter(s => s !== 'english');
     const opts = combo.map(s => `<option value="${escHtml(s)}">${fmt(s)}</option>`).join('');
-    [el.comboSubject1, el.comboSubject2, el.comboSubject3].forEach(sel => { sel.innerHTML = opts; });
+    comboFields.forEach(sel => { sel.innerHTML = opts; });
 
     if (QUESTION_BANK['mathematics']) el.comboSubject1.value = 'mathematics';
     if (QUESTION_BANK['physics'])     el.comboSubject2.value = 'physics';
     if (QUESTION_BANK['chemistry'])   el.comboSubject3.value = 'chemistry';
 
+    previous.forEach((subject, i) => {
+      if (combo.includes(subject)) comboFields[i].value = subject;
+    });
     const total = subjects.reduce((sum, s) => sum + (JambContent.manifest?.subjects?.[s]?.count || QUESTION_BANK[s].length), 0);
-    el.statQuestions.textContent = total.toLocaleString('en-NG');
+    el.statQuestions.textContent = JambContent.manifest && total ? total.toLocaleString('en-NG') : 'Explore';
+    document.getElementById('subjectCount').textContent = subjects.length;
+    refreshSubjectCards();
     // Plan cards quote the live bank size, so it never goes stale.
-    document.querySelectorAll('[data-qcount]').forEach(n => { n.textContent = String(total); });
+    document.querySelectorAll('[data-qcount]').forEach(n => { n.textContent = JambContent.manifest ? total.toLocaleString('en-NG') : 'Past'; });
     populateYears();
     refreshSavedSubjectLabels();
   }
@@ -615,6 +624,9 @@
       return;
     }
     if (!state.users[name]) state.users[name] = { history: [] };
+    const guestGoal = loadPref(goalKey(''));
+    if (guestGoal && !loadPref(goalKey(name))) savePref(goalKey(name), guestGoal);
+    if (guestGoal) savePref(goalKey(''), null);
     state.currentUser = name;
     saveUsers(state.users);
     saveCurrentUser(name);
@@ -666,6 +678,13 @@
       const subjects = sessionType === 'combo'
         ? ['english', el.comboSubject1.value, el.comboSubject2.value, el.comboSubject3.value]
         : [subject];
+      if (sessionType === 'combo' && new Set(subjects).size < 4) {
+        const fields = [el.comboSubject1, el.comboSubject2, el.comboSubject3];
+        const duplicate = fields.find((field, index) => subjects.indexOf(field.value) !== index + 1);
+        duplicate.focus();
+        showGentlePopup('Choose three different subjects alongside English.', duplicate);
+        return;
+      }
       if (!await prepareContent(subjects, `Preparing ${sessionType === 'combo' ? 'your subjects' : fmt(subject)}…`)) return;
 
       state.sessionType = el.sessionTypeSelect.value;
@@ -1200,6 +1219,8 @@
       durationMinutes: state.chosenDurationMinutes,
       total, correct, wrong, skipped, percent,
       completedByTimeout: fromTimeout,
+      completedAt: Date.now(),
+      subjects: [...(state.subjects || [])],
       date: new Date().toLocaleString()
     };
 
@@ -1374,15 +1395,23 @@
     });
     document.getElementById('jambDashBanner')?.addEventListener('click', () => openDashModal());
     document.getElementById('jambDashClose')?.addEventListener('click', closeDashModal);
-    document.getElementById('jambGamesBanner')?.addEventListener('click', openGamesHub);
+    // A student can open a collection before the manifest download completes.
+    const openResource = open => async () => {
+      if (!JambContent.manifest) {
+        if (!await JambContent.run('Loading subjects…', () => JambContent.ready())) return;
+        populateSubjects();
+      }
+      open();
+    };
+    document.getElementById('jambGamesBanner')?.addEventListener('click', openResource(openGamesHub));
     document.getElementById('jambGamesClose')?.addEventListener('click', closeGamesHub);
-    document.getElementById('jambRepeatBanner')?.addEventListener('click', openRepeatHub);
+    document.getElementById('jambRepeatBanner')?.addEventListener('click', openResource(openRepeatHub));
     document.getElementById('jambRepeatClose')?.addEventListener('click', closeRepeatHub);
-    document.getElementById('jambTrickyBanner')?.addEventListener('click', openTrickyHub);
+    document.getElementById('jambTrickyBanner')?.addEventListener('click', openResource(openTrickyHub));
     document.getElementById('jambTrickyClose')?.addEventListener('click', closeTrickyHub);
-    document.getElementById('jambKeyPointsBanner')?.addEventListener('click', openKeyPoints);
-    document.getElementById('jambTrapsBanner')?.addEventListener('click', openTraps);
-    document.getElementById('jambBookletBanner')?.addEventListener('click', openBooklet);
+    document.getElementById('jambKeyPointsBanner')?.addEventListener('click', openResource(openKeyPoints));
+    document.getElementById('jambTrapsBanner')?.addEventListener('click', openResource(openTraps));
+    document.getElementById('jambBookletBanner')?.addEventListener('click', openResource(openBooklet));
     document.getElementById('jambBookletClose')?.addEventListener('click', closeBooklet);
     document.getElementById('jambTrapsClose')?.addEventListener('click', closeTraps);
     document.getElementById('jambKeyPointsClose')?.addEventListener('click', closeKeyPoints);
@@ -4023,6 +4052,45 @@ function accountingFinancialQuestionHtml(value) {
     el.statSessions.textContent = String(sessions);
     el.statAverage.textContent = avg !== null ? `${avg}%` : '—';
     el.statBest.textContent = best !== null ? `${best}%` : '—';
+    renderDailyGoal();
+    refreshSubjectCards();
+  }
+
+  function refreshSubjectCards() {
+    // Keep only subject keys in the dashboard, never a student's results.
+    const recent = getCurrentHistory().flatMap(item => item.subjects || []);
+    document.getElementById('subjectCards').dataset.recent = [...new Set(recent)].slice(0, 4).join(',');
+    document.dispatchEvent(new Event('subjects-ready'));
+  }
+
+  const goalKey = name => 'my-exams:utme:goal:' + (name ? 'student:' + name : 'guest');
+  function renderDailyGoal() {
+    const answered = StudyPlan.answered(getCurrentHistory(), Date.now());
+    const target = loadPref(goalKey(state.currentUser)) || 20;
+    const bar = document.getElementById('dailyProgress');
+    bar.max = target;
+    bar.value = answered;
+    document.getElementById('goalCount').textContent =
+      `${answered} / ${target} questions` + (answered >= target ? ' ✓' : '');
+  }
+
+  function initDailyGoal() {
+    const dialog = document.getElementById('goalDialog');
+    const input = document.getElementById('goalInput');
+    document.getElementById('editGoal').addEventListener('click', () => {
+      input.value = document.getElementById('dailyProgress').max;
+      dialog.showModal();
+      input.focus();
+      input.select();
+    });
+    document.getElementById('goalForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const target = input.valueAsNumber;
+      savePref(goalKey(state.currentUser), target);
+      dialog.close();
+      renderDailyGoal();
+    });
+    document.addEventListener('study-day', renderDailyGoal);
   }
 
   function renderHistory() {
@@ -4131,7 +4199,7 @@ function accountingFinancialQuestionHtml(value) {
     document.getElementById('jambPaywall')?.classList.add('hidden');
     refreshChallengeBtn();
     const until = exp.toLocaleDateString('en-NG', { day: 'numeric', month: 'short', year: 'numeric' });
-    alert(`✅ Access granted until ${until}! Welcome to My JAMB App.` + (reference
+    alert(`✅ Access granted until ${until}! Welcome to My Exams App.` + (reference
       ? `\n\nYour payment reference: ${reference}\nKeep it (it's also in your Paystack receipt email). With it you can restore your pass on another phone.`
       : ''));
   }
@@ -4167,7 +4235,7 @@ function accountingFinancialQuestionHtml(value) {
     const eaEl = document.getElementById('jambEaLine');
     const btn = document.getElementById('jambPayBtn');
     const periodEl = document.getElementById('jambPassPeriod');
-    if (periodEl) periodEl.textContent = `Full access till the exams (ends ${passUntilLabel()})`;
+    if (periodEl) periodEl.textContent = `Full access through ${passUntilLabel()}`;
     if (left > 0) {
       if (amountEl) amountEl.innerHTML = '₦2,000 <s class="jpw-was">₦2,499</s>';
       if (eaEl) { eaEl.textContent = `🔥 Early access: first 100 students pay ₦2,000 — ${left} spot${left === 1 ? '' : 's'} left`; eaEl.classList.remove('hidden'); }
@@ -5375,8 +5443,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const url  = window.location.origin + window.location.pathname + '?challenge=' + _currentChallengeCode;
     const challenges = loadPref(QC_STORE, {});
     const subj = challenges[_currentChallengeCode]?.subject || '';
-    const text = `🏆 JAMB Challenge! Beat my score in ${fmt(subj)}.\n\nCode: ${_currentChallengeCode}\nLink: ${url}`;
-    if (navigator.share) navigator.share({ title:'JAMB Challenge', text, url }).catch(()=>{});
+    const text = `🏆 UTME Challenge! Beat my score in ${fmt(subj)}.\n\nCode: ${_currentChallengeCode}\nLink: ${url}`;
+    if (navigator.share) navigator.share({ title:'UTME Challenge', text, url }).catch(()=>{});
     else navigator.clipboard?.writeText(text).then(()=>alert('Link copied!')).catch(()=>prompt('Copy:',url));
   }
 

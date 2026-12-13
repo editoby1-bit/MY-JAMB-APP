@@ -126,9 +126,12 @@
     } finally {
       clearTimeout(timer);
       corner.classList.remove('is-visible');
+      // A successful background download never moved focus. Only give it
+      // back after the blocking retry prompt, if the student is still there.
+      const restoreFocus = node.contains(document.activeElement);
       node.hidden = true;
       active = false;
-      if (previousFocus?.isConnected) previousFocus.focus();
+      if (restoreFocus && previousFocus?.isConnected) previousFocus.focus();
     }
   }
   async function refreshSaved() {

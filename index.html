@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My JAMB App — UTME Past Questions + AI Explanations</title>
-  <meta name="description" content="Real JAMB past questions across 12 subjects, with reviewed answers, explanations and offline study notes. Full combo simulation."/>
+  <title>My Exams App · UTME 2027 Practice &amp; Mock Exams</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <meta name="description" content="Prepare for UTME 2027 with JAMB past questions, step-by-step explanations, timed mock exams and offline study notes across 12 subjects."/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
@@ -42,7 +43,7 @@
 @media(max-width:520px){#jambKeyPointsBody .kp-literature-reveal{width:100%;padding:14px 12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){#jambKeyPointsBody .kp-literature-reveal{transition:none}}
 </style>
-  <link rel="stylesheet" href="desk.css?v=3"/>
+  <link rel="stylesheet" href="desk.css?v=6"/>
 </head>
 <body>
   <div id="app">
@@ -50,15 +51,16 @@
 
     <header class="desk-header">
       <button id="drawerToggle" class="desk-plain" aria-label="Open navigation" aria-controls="studyRail" aria-expanded="false"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
-      <div class="desk-brand"><svg aria-hidden="true" viewBox="0 0 50 44" width="46" height="41">
-  <path d="M14 17a11 11 0 0 1 22 0" fill="#f5b536"/>
-  <path d="M25 1v2M16 3l1 2m16 0 1-2M9 9l2 1m28 0 2-1" stroke="#ed9c1c" stroke-width="2.4" stroke-linecap="round"/>
-  <path fill="#f6faf6" d="M5 12q13 0 20 8 7-8 20-8v24H5z"/>
-  <path fill="#047557" d="M6 14q11 0 18 8v17Q17 32 6 31z M44 14q-11 0-18 8v17q7-7 18-8z"/>
-  <path fill="#123f36" d="M1 20h3v13q11 1 20 9Q8 36 1 37zm48 0h-3v13q-11 1-20 9 16-6 23-5z"/>
-</svg>My JAMB</div>
-      <div class="desk-date"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2 M7 3v4m10-4v4M3 10h18 M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1"/></svg><span id="localDate"></span></div>
+      <div class="desk-brand"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 48 48">
+  <path fill="#f5bd47" d="M24 0c1.5 7 3 8.5 10 10-7 1.5-8.5 3-10 10-1.5-7-3-8.5-10-10 7-1.5 8.5-3 10-10Z"/>
+  <path fill="currentColor" d="M6 10c7 2 13 7 16.5 13v17C19 34 13 30 6 28zm36 0c-7 2-13 7-16.5 13v17C29 34 35 30 42 28z"/>
+  <path fill="#f5bd47" d="M1 21l2.5 1v8C11 32 18 36 22 44c-6-5-13-8-21-8zm46 0-2.5 1v8C37 32 30 36 26 44c6-5 13-8 21-8z"/>
+</svg>My Exams App</div>
+      <button id="examDetails" aria-haspopup="dialog">
+        <span class="ng-flag" aria-hidden="true"></span><strong>UTME 2027</strong><span>Nigeria</span><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
       <div class="desk-tools">
+        <div class="desk-date"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2 M7 3v4m10-4v4M3 10h18 M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1"/></svg><span id="localDate"></span></div>
         <div id="jambUpgradeBar" class="hidden">
           <button id="jambUpgradeBarBtn" class="desk-upgrade"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l5 4 4-7 4 7 5-4-2 10H5z M6 20h12"/></svg>Upgrade</button>
         </div>
@@ -77,18 +79,18 @@
       <section id="homeScreen" class="screen active" aria-labelledby="greeting">
         <div id="deskScrim" hidden></div>
         <aside id="studyRail" aria-label="Study navigation">
-          <div class="rail-top"><div class="desk-brand"><svg aria-hidden="true" viewBox="0 0 50 44" width="46" height="41">
-  <path d="M14 17a11 11 0 0 1 22 0" fill="#f5b536"/>
-  <path d="M25 1v2M16 3l1 2m16 0 1-2M9 9l2 1m28 0 2-1" stroke="#ed9c1c" stroke-width="2.4" stroke-linecap="round"/>
-  <path fill="#f6faf6" d="M5 12q13 0 20 8 7-8 20-8v24H5z"/>
-  <path fill="#047557" d="M6 14q11 0 18 8v17Q17 32 6 31z M44 14q-11 0-18 8v17q7-7 18-8z"/>
-  <path fill="#123f36" d="M1 20h3v13q11 1 20 9Q8 36 1 37zm48 0h-3v13q-11 1-20 9 16-6 23-5z"/>
-</svg>My JAMB</div><button class="desk-plain" id="drawerClose" aria-label="Close navigation"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div>
+          <div class="rail-top"><div class="desk-brand"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 48 48">
+  <path fill="#f5bd47" d="M24 0c1.5 7 3 8.5 10 10-7 1.5-8.5 3-10 10-1.5-7-3-8.5-10-10 7-1.5 8.5-3 10-10Z"/>
+  <path fill="currentColor" d="M6 10c7 2 13 7 16.5 13v17C19 34 13 30 6 28zm36 0c-7 2-13 7-16.5 13v17C29 34 35 30 42 28z"/>
+  <path fill="#f5bd47" d="M1 21l2.5 1v8C11 32 18 36 22 44c-6-5-13-8-21-8zm46 0-2.5 1v8C37 32 30 36 26 44c6-5 13-8 21-8z"/>
+</svg>My Exams App</div><button class="desk-plain" id="drawerClose" aria-label="Close navigation"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div>
           <nav>
             <h2>Study</h2>
             <button class="rail-link" data-section="homeScreen" aria-current="page"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Dashboard</button>
             <button class="rail-link" data-section="sessionSetup"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6 M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5z M15 5l4 4"/></svg>Past questions</button>
             <button class="rail-link" id="jambKeyPointsBanner"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-3 0-7 0-10 2zm0 0v15"/></svg>Key Points</button>
+            <button class="rail-link" data-section="collections"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg>Study collections</button>
+            <button class="rail-link" data-section="progressPanel"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M8 16v-5m5 5V5m5 11V8"/></svg>My progress</button>
             <button class="rail-link" data-section="sessionHistory"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v5h5 M3.6 9A9 9 0 1 1 4 16 M12 7v5l3 2"/></svg>Session history</button>
             <h2>Explore</h2>
             <button class="rail-link" id="jambGamesBanner"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h8c3 0 4 2 5 7l1 4c.5 3-3 4-5 1l-2-2H9l-2 2c-2 3-5.5 2-5-1l1-4c1-5 2-7 5-7Z M6 11h4M8 9v4 M15 12h.1 M18 10h.1"/></svg>Games</button>
@@ -101,29 +103,48 @@
               <a id="chemistryPreviewLink" href="./chemistry-key-points-batches-1-3.html">Chemistry Key Points<small>Batches 1–14 · Opens at Lesson 53</small></a>
               <a href="./key-points-review-v2.html?v=mathematics-six-deep-20261107">New Key Points<small>Compare lesson versions</small></a>
             </details>
-            <a class="rail-link" id="jambCrosssell" href="https://editoby1-bit.github.io/MY-EXAMS-APP/" target="_blank" rel="noopener" title="My Exams App for WAEC, NECO, GCE and NABTEB"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v16 M8 4v16 M13 5l5-1 3 15-5 1z"/></svg>My Exams App</a>
           </nav>
           <div class="desk-pass hidden" id="jambUpgradeCard">
-            <strong><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l5 4 4-7 4 7 5-4-2 10H5z M6 20h12"/></svg>Full access</strong>
+            <strong><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l5 4 4-7 4 7 5-4-2 10H5z M6 20h12"/></svg>UTME Pass</strong>
             <p>Unlimited practice and AI explanations.</p>
             <span id="jambUpgradeText"></span>
-            <button id="jambUpgradeCardBtn">View plans</button>
+            <button id="jambUpgradeCardBtn">View pass</button>
           </div>
         </aside>
         <div class="desk-content">
+          <dialog class="desk-dialog" id="examDialog" aria-labelledby="examTitle">
+            <button class="close-dialog" aria-label="Close exam details"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button>
+            <h2 id="examTitle"><span class="ng-flag" aria-hidden="true"></span> UTME 2027</h2>
+            <p>Nigeria · JAMB examination dates</p>
+            <dl class="exam-dates">
+              <div><dt>Registration</dt><dd>7 Dec 2026 – 17 Jan 2027</dd></div>
+              <div><dt>Mock exam</dt><dd>20 February 2027</dd></div>
+              <div><dt>UTME</dt><dd><time id="examStart" datetime="2027-03-15">15</time>–<time id="examEnd" datetime="2027-03-25">25 March 2027</time></dd></div>
+            </dl>
+            <p>Check your JAMB slip for your own date, time and centre.</p>
+            <a href="https://jamb.gov.ng/news" target="_blank" rel="noopener">See JAMB announcements <svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+            <small>My Exams App is an independent study platform with no affiliation to JAMB.</small>
+            <a id="jambCrosssell" href="https://editoby1-bit.github.io/MY-EXAMS-APP/" target="_blank" rel="noopener">Preview WAEC, NECO and other exams <svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+          </dialog>
           <div class="desk-welcome">
             <img class="campus" alt="" src="./campus.webp" fetchpriority="high" width="1620" height="540">
             <div class="welcome-copy">
+              <button id="examCountdown" aria-haspopup="dialog"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2 M7 3v4m10-4v4M3 10h18 M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1"/></svg><span id="daysLeft">UTME · March 2027</span><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
               <h1 id="greeting">Ready to practise?</h1>
-              <p id="welcomeLine">Choose a subject or sit a full JAMB mock exam.</p>
-              <dl class="desk-stats">
-                <div><dt>Sessions</dt><dd id="statSessions">0</dd></div>
-                <div><dt>Average</dt><dd id="statAverage">—</dd></div>
-                <div><dt>Best score</dt><dd id="statBest">—</dd></div>
-                <div><dt>Questions</dt><dd id="statQuestions">0</dd></div>
-              </dl>
+              <p id="welcomeLine"><span id="statQuestions">Explore</span> past questions across <span id="subjectCount">12</span> subjects.</p>
+              <div class="welcome-actions">
+                <button id="quickPractice"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg>Quick practice</button>
+                <button id="fullMock"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-16 0 8 8 0 0 1 16 0 M10 2h4 M12 6V2 M18 8l2-2 M12 14l3-4"/></svg>Take a mock exam</button>
+              </div>
             </div>
           </div>
+          <section id="bySubject" aria-labelledby="subjectTitle">
+            <div class="line-heading">
+              <h2 id="subjectTitle">Practise by subject</h2>
+              <button id="moreSubjects" aria-expanded="false" aria-controls="subjectCards"><span>All subjects</span><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+            </div>
+            <div id="subjectCards"></div>
+          </section>
           <div class="desk-grid">
             <section class="desk-panel setup-card" id="sessionSetup" aria-labelledby="setupTitle" tabindex="-1">
               <h2 id="setupTitle"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6 M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5z M15 5l4 4"/></svg>Start a session</h2>
@@ -131,7 +152,7 @@
               <input type="hidden" id="modeSelect" value="practice"/>
               <div id="sessionTypeBtns" role="group" aria-label="Session type">
                 <button data-group="session" data-value="single" class="config-btn active" aria-pressed="true"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-3 0-7 0-10 2zm0 0v15"/></svg><span>Single subject</span></button>
-                <button data-group="session" data-value="combo" class="config-btn" aria-pressed="false"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg><span>Full JAMB combo</span></button>
+                <button data-group="session" data-value="combo" class="config-btn" aria-pressed="false"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg><span>Four subjects</span></button>
               </div>
               <h3>Study mode</h3>
               <div id="modeBtns" role="group" aria-label="Study mode">
@@ -166,14 +187,14 @@
 
               <div id="comboConfig" class="hidden">
                 <div class="combo-hint">
-                  <strong>English is compulsory.</strong> Choose 3 additional subjects. Standard JAMB format: 60 English + 40 per subject.
+                  <strong>English is compulsory.</strong> Choose 3 additional subjects. The standard mock has 60 English questions and 40 per additional subject.
                 </div>
                 <div class="desk-fields">
                   <label class="field-label">Subject 2 <select id="comboSubject1" class="select-input"></select></label>
                   <label class="field-label">Subject 3 <select id="comboSubject2" class="select-input"></select></label>
                   <label class="field-label">Subject 4 <select id="comboSubject3" class="select-input"></select></label>
                   <label class="field-label">
-                    Questions per Subject
+                    Questions per subject
                     <select id="comboQCountSelect" class="select-input">
                       <option value="standard">Standard (60 Eng + 40×3)</option>
                       <option value="10">Quick — 10 per subject</option>
@@ -198,7 +219,7 @@
                     <option value="90">90 Minutes</option>
                     <option value="120">120 Minutes</option>
                     <option value="150">150 Minutes</option>
-                    <option value="180">180 Minutes (Full JAMB)</option>
+                    <option value="180">180 Minutes</option>
                   </select>
                 </label>
               </div>
@@ -214,6 +235,32 @@
               <button id="startBtn"><span aria-hidden="true"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></span><span id="startLabel">Start practice</span></button>
             </section>
             <div class="desk-side">
+              <section id="progressPanel" class="desk-panel" aria-labelledby="progressTitle" tabindex="-1">
+                <div class="line-heading">
+                  <h2 id="progressTitle"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M8 16v-5m5 5V5m5 11V8"/></svg>My progress</h2>
+                  <button id="editGoal" aria-haspopup="dialog"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4M13 21h8"/></svg>Edit goal</button>
+                </div>
+                <div class="goal-line">
+                  <span>Today’s goal</span>
+                  <strong id="goalCount" aria-live="polite"></strong>
+                </div>
+                <progress aria-label="Questions answered today" id="dailyProgress" max="20" value="0"></progress>
+                <dl class="desk-stats">
+                <div><dt>Sessions</dt><dd id="statSessions">0</dd></div>
+                <div><dt>Average</dt><dd id="statAverage">—</dd></div>
+                <div><dt>Best score</dt><dd id="statBest">—</dd></div>
+              </dl>
+                <dialog class="desk-dialog" id="goalDialog" aria-labelledby="goalTitle">
+                  <button class="close-dialog" aria-label="Close daily goal"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button>
+                  <h2 id="goalTitle">Your daily goal</h2>
+                  <p id="goalHelp">Each answer in a submitted session counts towards your goal. It resets at midnight in Nigeria.</p>
+                  <form id="goalForm">
+                    <label for="goalInput">Questions per day</label>
+                    <input id="goalInput" type="number" min="1" max="500" required inputmode="numeric" aria-describedby="goalHelp">
+                    <button type="submit">Save goal</button>
+                  </form>
+                </dialog>
+              </section>
               <section class="desk-panel" id="collections" aria-labelledby="collectionsTitle" tabindex="-1">
                 <h2 id="collectionsTitle"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg>Study collections</h2>
                 <button id="jambRepeatBanner" class="collection">
@@ -237,12 +284,12 @@
                   <svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
                 </button>
               </section>
-              <section id="sessionHistory" class="desk-panel history-card" aria-labelledby="recentTitle" tabindex="-1">
+            </div>
+            <section id="sessionHistory" tabindex="-1" class="desk-panel history-card" aria-labelledby="recentTitle">
                 <h2 id="recentTitle"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v5h5 M3.6 9A9 9 0 1 1 4 16 M12 7v5l3 2"/></svg>Session history</h2>
                 <span class="desk-sr" id="historyTitle">No student selected</span>
                 <div id="historyList" class="history-list empty-state"></div>
-              </section>
-            </div>
+            </section>
           </div>
         </div>
         <nav class="phone-tabs" aria-label="Quick links">
@@ -380,7 +427,7 @@
 
         <footer class="attribution">
           Questions sourced from JAMB past examinations and publicly available UTME materials.
-          <span class="attr-logo">◈ My JAMB App</span>
+          <span class="attr-logo">◈ My Exams App</span>
         </footer>
       </section>
 
@@ -389,26 +436,26 @@
     <!-- PAYWALL -->
     <div id="jambPaywall" class="jpw-overlay hidden">
       <div class="jpw-card">
-        <button class="jpw-close" id="jambPaywallClose">✕</button>
+        <button class="jpw-close" id="jambPaywallClose" aria-label="Close pass details">✕</button>
         <div class="jpw-badge" id="jambPaywallBadge">FREE TRIAL COMPLETE</div>
-        <h2 class="jpw-title">Unlock My JAMB App</h2>
-        <p class="jpw-sub">The only JAMB app where AI explains every answer. Challenge friends. Full combo simulation. One payment, access till the exams.</p>
+        <h2 class="jpw-title">Get the UTME Pass</h2>
+        <p class="jpw-sub">One payment for unlimited UTME practice, timed mock exams and AI explanations.</p>
 
         <div class="jpw-hero-price">
           <span class="jpw-amount">₦2,499</span>
           <span class="jpw-period" id="jambPassPeriod">Full access till the exams</span>
         </div>
         <p class="jpw-ea hidden" id="jambEaLine"></p>
-        <p class="jpw-positioning">Most JAMB apps give you questions and nothing else. We give you questions, AI that explains every answer, and answers checked against the official papers, with errors in the usual answer keys flagged.</p>
+        <p class="jpw-positioning">Use Teach Me to work through answers, spot exam traps and learn from mistakes.</p>
 
         <ul class="jpw-perks">
-          <li>✓ <span data-qcount>760+</span> questions across 12 subjects</li>
-          <li>✓ Full JAMB combo simulation (60 Eng + 40×3)</li>
-          <li>✓ <strong>Unlimited AI explanations</strong> — unique to us</li>
-          <li>✓ Show Working — 20 snaps of your maths working marked, till the exams</li>
-          <li>✓ Challenge friends — community quiz</li>
+          <li>✓ <span data-qcount>Past</span> questions across 12 subjects</li>
+          <li>✓ Timed mock exams across four subjects</li>
+          <li>✓ <strong>Unlimited AI explanations</strong></li>
+          <li>✓ Feedback on 20 photos of your working</li>
+          <li>✓ Challenges and community quizzes</li>
           <li>✓ Share your results with friends</li>
-          <li>✓ Practice and Exam modes — works offline once opened</li>
+          <li>✓ Offline practice and exams for saved subjects</li>
         </ul>
 
         <button class="jpw-pay-btn" id="jambPayBtn">Get Access — ₦2,499 →</button>
@@ -421,8 +468,8 @@
 
         <div class="jpw-suite-nudge">
           <span class="jpw-suite-text">Writing WAEC, NECO, GCE or NABTEB too?</span>
-          <a href="https://editoby1-bit.github.io/MY-EXAMS-APP/" class="jpw-suite-link" target="_blank">My Exams App is coming →</a>
-          <span class="jpw-suite-note">One Student Pass will cover both apps, JAMB included</span>
+          <a href="https://editoby1-bit.github.io/MY-EXAMS-APP/" class="jpw-suite-link" target="_blank" rel="noopener">Preview other exams ↗</a>
+          <span class="jpw-suite-note">This pass covers UTME preparation.</span>
         </div>
       </div>
     </div>
@@ -451,7 +498,7 @@
         <button class="jqc-close" aria-label="Close" id="jambQcClose">✕</button>
         <div id="jambQcHome">
           <div class="jqc-icon">🏆</div>
-          <h2 class="jqc-title">JAMB Challenge</h2>
+          <h2 class="jqc-title">UTME Challenge</h2>
           <p class="jqc-sub">Same questions. You vs your friends. Who scores higher?</p>
           <div class="jqc-actions">
             <button class="jqc-btn jqc-primary" id="jambQcCreate">Create Challenge →</button>
@@ -587,7 +634,7 @@
       <div class="jqc-card">
         <button class="jqc-close" aria-label="Close" id="jambTrickyClose">✕</button>
         <div class="jqc-icon"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h5a3 3 0 1 1 6 0h5v6a3 3 0 1 1 0 6v4h-6a3 3 0 1 0-6 0H4v-5a3 3 0 1 0 0-6z"/></svg></div>
-        <h2 class="jqc-title">JAMB's Tricky Questions</h2>
+        <h2 class="jqc-title">Tricky questions</h2>
         <p class="jqc-sub">Explore questions with several correct options or no fully correct option.</p>
         <div id="jambTrickyBody" style="text-align:left;"></div>
       </div>
@@ -716,7 +763,7 @@
     <div id="jambSharedModal" class="jss-overlay hidden">
       <div class="jss-card">
         <div class="jss-header">
-          <span class="jss-logo">◈ My<em>JAMB</em>App</span>
+          <span class="jss-logo">◈ My <em>Exams</em> App</span>
           <button class="jss-close" id="jambSsClose">✕</button>
         </div>
         <div id="jambSsContent" class="jss-content">
@@ -728,7 +775,7 @@
         <div class="jss-footer">
           <p class="jss-cta">Think you can beat it?</p>
           <button class="jss-try" id="jambSsTry">Start Same Subject →</button>
-          <p class="jss-note">My JAMB App — the only JAMB app where AI explains every answer.</p>
+          <p class="jss-note">Practise for UTME with My Exams App.</p>
         </div>
       </div>
     </div>
@@ -736,13 +783,15 @@
   </div><!-- #app -->
 
   <script src="questions.js"></script>
-  <script src="content-loader.js?v=biology-live-1"></script>
+  <script src="content-loader.js?v=desk-6"></script>
   <script src="key-points-economics-graphs.js?v=inline-v6"></script>
   <script src="math-shared-renderer.js?v=math-unified-e963ed6"></script>
   <script src="crs-understanding-quizzes.js?v=crs-live-180-20261112"></script>
   <script src="key-points-lesson-renderer.js?v=science-live-1"></script>
-  <script src="app.js?v=desk-3"></script>
-  <script src="desk.js?v=3"></script>
+  <script src="study-plan.js?v=2"></script>
+  <script src="subject-art.js?v=2"></script>
+  <script src="app.js?v=desk-6"></script>
+  <script src="desk.js?v=6"></script>
   <script>
     // A broken or stale main script must not silently leave all controls dead.
     window.addEventListener('load', () => {

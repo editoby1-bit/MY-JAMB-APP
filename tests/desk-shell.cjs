@@ -56,9 +56,10 @@ async function exercise(base) {
   listeners.install({ waitUntil(p) { response = p; } });
   await response;
   offline = true;
-  const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:css|js|webp)(?:\?[^"]+)?)"/g)]
+  const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:css|js|webp|svg)(?:\?[^"]+)?)"/g)]
     .map(m => m[1]).filter(asset => !asset.startsWith('https:'));
   assert(assets.includes('./campus.webp'));
+  assert(assets.includes('./mark.svg'));
   for (const asset of ['', 'index.html', 'content-manifest.json', ...assets]) {
     response = null;
     listeners.fetch({

@@ -1,11 +1,17 @@
-# Study dashboard preview · 13 December 2026
+# My Exams App · UTME design preview · 13 December 2026
 
-Branch `design-study-desk-preview` starts from `aa4a02c`. Review this branch with the owner before merging. The public GitHub Pages site stays on main.
+Branch `design-study-desk-preview` started from `aa4a02c`. This revision builds on the first design at `d3f98ff` and brings in Biology Batch 21 from `d2f9152`, including the matching manifest and review script version. Keep the public GitHub Pages app on main pending owner review.
 
-- A new dashboard, mobile navigation, profile menu and campus illustration use the existing student, lesson and question handlers. Practice and single subject are selected initially. Students still choose the subject.
-- All four study collections, games, community, class, challenges, both lesson reviews, paid access, session history and My Exams remain available. Challenge a friend appears after saving a student name. Switching student and clearing history are in the profile menu.
-- The Submit Test click handler now passes false to the timeout flag. The countdown still passes true. This fixes the timeout label on manual submissions. Questions, scoring, access rules and the general disclaimer are unchanged.
-- The private review copy uses its own browser storage. Its HTML blocks requests to the production API and payments, and the Chemistry page has its Jekyll includes expanded. Those packaging choices apply only to the review host. For GitHub Pages use the branch files directly. Do not copy the hosted build over the repository.
-- Chromium checks included desktop, 820, 390 and 320 CSS pixel views, student switching, Physics practice, answer feedback, results, review, a timed four-subject session, exam restoration on reload, study panels and the two lesson preview links. No live transaction or account change was tested.
-- All 671 manifest entries were checked by SHA-256. Run `node tests/desk-shell.cjs` for the offline shell simulation. The Biology, Chemistry and CRS preview release checks and inline topic verdict test passed. The full automated browser suites and a disconnected-device run remain for release testing.
-- Next, collect the owner's design edits, reconcile with the latest main and repeat the full release checks before public rollout. No question manifest rebuild is needed for presentation changes.
+## What to review
+
+- The open book and star, illustrated campus and twelve subject drawings belong to My Exams App. The Nigeria selector and countdown carry the UTME 2027 details. See [JAMB announcements](https://jamb.gov.ng/news) for the 15–25 March window. The countdown targets the first day, with a reminder to check the individual slip. Update the dates and labels together for the next cycle.
+- Quick practice sets ten mixed questions. A subject shortcut also preselects that subject. The mock preset selects English plus three editable subjects, 180 questions and 120 minutes. Both routes wait for Start. Full setup, Key Points, both lesson reviews, four collections, games, class, community and challenges remain accessible. The other exam workspace is linked from exam details.
+- The daily goal defaults to 20 answered questions. It uses Nigerian calendar days and saved sessions on this device. New results store a timestamp and subject keys alongside the existing fields. Legacy results stay in history and score summaries. The daily count skips ambiguous older date strings. Recent subjects move forward after English.
+- Storage keys for existing profiles, billing identifiers, prices, question scoring and the general disclaimer remain intact. The previous preview fixed manual submission being labelled a timeout. A subject download now leaves focus in the active panel.
+- The private review build uses separate browser storage, blocks production API calls and disables checkout, code redemption and restoration. It expands the Chemistry page's Jekyll includes. Only deploy the repository files to GitHub Pages.
+
+## Verification and next steps
+
+- Chromium checks covered 320, 360, 390, 620 and 820 CSS pixels and desktop, switching students, exam dates, daily goals, Physics practice and feedback, duplicate subjects, a four-subject timed mock and refresh at question 101. The timer, answer and position survived. Checked Key Points, all four collections, games, school and pass dialogs including keyboard dismissal.
+- Checked all 671 files against manifest lengths and SHA-256 in the branch and packaged preview. The six Node checks passed for the offline shell, study plan, inline practice verdicts and Biology, Chemistry and CRS previews. No full automated browser suite, disconnected-device run, payment, remote AI or multiplayer transaction was tested.
+- Collect design feedback, check main for further updates and rerun release checks before any public rollout. No public release was authorised for this design.
