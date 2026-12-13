@@ -1,5 +1,28 @@
-// Partial reviewed Physics 2004 paper.
+// JAMB Physics. Original printed numbering retained.
 QUESTION_BANK.physics.push(...[
+  {
+    "id": "physics-2004-q1",
+    "teachKey": "physics-2004-q1",
+    "year": 2004,
+    "paperQuestion": 1,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "Using the diagram above, find the refractive index of medium M relative to air.",
+    "options": [
+      "2/√3",
+      "1/√3",
+      "2√3",
+      "√3"
+    ],
+    "answer": 3,
+    "explanation": "Both angles are marked from the surface. From the normal they are 60° in air and 30° in M. Snell’s law gives sin 60°/sin 30° = √3.",
+    "diagram": "<img src=\"past-questions/img/physics-2004-q1.svg\" alt=\"Ray in air makes 30° with the surface. In M it makes 60° with the surface.\" loading=\"lazy\">"
+  },
   {
     "id": "physics-2004-q2",
     "teachKey": "physics-2004-q2",
@@ -104,6 +127,28 @@ QUESTION_BANK.physics.push(...[
     "answer": 1,
     "explanation": "Parallel rays maintain their separation. In the ideal geometric-optics convention, they meet at infinity.",
     "editedQuestion": true
+  },
+  {
+    "id": "physics-2004-q7",
+    "teachKey": "physics-2004-q7",
+    "year": 2004,
+    "paperQuestion": 7,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "If u and v are the positive object and real image distances, which expression gives the magnitude of the linear magnification produced by a convex lens of focal length f?",
+    "options": [
+      "u/v − f",
+      "u/f − f",
+      "v/f − 1",
+      "v/f + 1"
+    ],
+    "answer": 2,
+    "explanation": "Multiply 1/f = 1/u + 1/v by v. This gives v/f = v/u + 1. Since magnification in magnitude is v/u, it equals v/f − 1."
   },
   {
     "id": "physics-2004-q8",
@@ -211,6 +256,32 @@ QUESTION_BANK.physics.push(...[
     "editedQuestion": true
   },
   {
+    "id": "physics-2004-q13",
+    "teachKey": "physics-2004-q13",
+    "year": 2004,
+    "paperQuestion": 13,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "As the pressure of a fluid increases, its viscosity",
+    "options": [
+      "Decreases",
+      "Remains constant",
+      "Increases then decreases",
+      "Increases"
+    ],
+    "answer": 0,
+    "explanation": "There is no single pressure rule for all fluids. At fixed temperature many liquids become more viscous as pressure increases, whereas a dilute gas has nearly pressure-independent viscosity. The fluid and conditions are unspecified.",
+    "reference": "https://personal.utdallas.edu/~son051000/chem3321/GasesNotesVallance.pdf#page=24",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "D",
+    "answerNote": "There is no single pressure rule for all fluids. At fixed temperature many liquids become more viscous as pressure increases, whereas a dilute gas has nearly pressure-independent viscosity. The fluid and conditions are unspecified."
+  },
+  {
     "id": "physics-2004-q14",
     "teachKey": "physics-2004-q14",
     "year": 2004,
@@ -229,7 +300,11 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 0,
     "explanation": "All four involve interaction pairs. For walking, the foot pushes backward on the ground and the ground pushes forward on the foot.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "printedKey": "D",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "All four involve interaction pairs. For walking, the foot pushes backward on the ground and the ground pushes forward on the foot."
   },
   {
     "id": "physics-2004-q15",
@@ -304,7 +379,7 @@ QUESTION_BANK.physics.push(...[
     "sourcePages": [
       95
     ],
-    "question": "The forces shown act at O. What is their net horizontal force?",
+    "question": "The forces in the diagram above act at O. What is their net horizontal force?",
     "options": [
       "7√3 N",
       "17 N",
@@ -334,7 +409,11 @@ QUESTION_BANK.physics.push(...[
     ],
     "answer": 2,
     "explanation": "Mean lifetime is the reciprocal of the decay constant, 10⁷ s.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "printedKey": "D",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "Mean lifetime is 1/λ = 1/10⁻⁷ = 10⁷ s."
   },
   {
     "id": "physics-2004-q20",
@@ -356,6 +435,28 @@ QUESTION_BANK.physics.push(...[
     "answer": 0,
     "explanation": "Current sensitivity is deflection divided by current: 30°/3 A = 10°/A.",
     "editedQuestion": true
+  },
+  {
+    "id": "physics-2004-q21",
+    "teachKey": "physics-2004-q21",
+    "year": 2004,
+    "paperQuestion": 21,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      6
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "Estimate the mass defect corresponding to the binding energy of ⁴₂He. Use hydrogen atom mass 1.00783 u, neutron mass 1.00867 u and helium atom mass approximately 4.000 u for this estimate.",
+    "options": [
+      "2.017 u",
+      "0.033 u",
+      "4.033 u",
+      "0.330 u"
+    ],
+    "answer": 1,
+    "explanation": "Two hydrogen atoms and two neutrons have mass 2(1.00783 + 1.00867) = 4.033 u. With the stated approximation the difference is 4.033 − 4.000 = 0.033 u. The binding energy is this mass difference multiplied by c²."
   },
   {
     "id": "physics-2004-q22",
@@ -589,6 +690,28 @@ QUESTION_BANK.physics.push(...[
     "editedQuestion": true
   },
   {
+    "id": "physics-2004-q33",
+    "teachKey": "physics-2004-q33",
+    "year": 2004,
+    "paperQuestion": 33,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "A man exerts a pressure of 2.8 × 10³ N m⁻² on the ground. The area of his feet in contact with the ground is 4 × 10⁻² m². Find his weight.",
+    "options": [
+      "70 N",
+      "102 N",
+      "112 N",
+      "140 N"
+    ],
+    "answer": 2,
+    "explanation": "Pressure = force/area, so the downward force is 2.8 × 10³ × 4 × 10⁻² = 112 N. For a man standing still this force equals his weight."
+  },
+  {
     "id": "physics-2004-q34",
     "teachKey": "physics-2004-q34",
     "year": 2004,
@@ -652,6 +775,54 @@ QUESTION_BANK.physics.push(...[
     "editedQuestion": true
   },
   {
+    "id": "physics-2004-q37",
+    "teachKey": "physics-2004-q37",
+    "year": 2004,
+    "paperQuestion": 37,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "Which value is closest to the phase difference between waves P and Q in the diagram above?",
+    "options": [
+      "π/2",
+      "2π",
+      "π/4",
+      "π"
+    ],
+    "answer": 2,
+    "explanation": "Compare the horizontal separation of corresponding crests with one complete cycle. The separation is one eighth of a cycle. Multiply 2π by 1/8 to obtain π/4 radians.",
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "Compare the horizontal separation of corresponding crests with one complete cycle. The separation is one eighth of a cycle. Multiply 2π by 1/8 to obtain π/4 radians.",
+    "diagram": "<img src=\"past-questions/img/physics-2004-q37.svg\" alt=\"Two sinusoidal waves P and Q of equal period with displaced crests.\" loading=\"lazy\">"
+  },
+  {
+    "id": "physics-2004-q38",
+    "teachKey": "physics-2004-q38",
+    "year": 2004,
+    "paperQuestion": 38,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "Metal rods each 20 m long are laid end to end at 25 °C to form a bridge. What gap between consecutive rods allows for expansion to 75 °C? Linear expansivity = 2.0 × 10⁻⁵ K⁻¹.",
+    "options": [
+      "0.22 m",
+      "0.25 m",
+      "0.02 m",
+      "0.20 m"
+    ],
+    "answer": 2,
+    "explanation": "Each rod lengthens by αLΔT = 2.0 × 10⁻⁵ × 20 × 50 = 0.020 m. One gap per rod must accommodate that increase."
+  },
+  {
     "id": "physics-2004-q39",
     "teachKey": "physics-2004-q39",
     "year": 2004,
@@ -673,6 +844,28 @@ QUESTION_BANK.physics.push(...[
     "editedQuestion": true
   },
   {
+    "id": "physics-2004-q40",
+    "teachKey": "physics-2004-q40",
+    "year": 2004,
+    "paperQuestion": 40,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "I. Wavelength. II. Medium of propagation. III. Wave velocity. IV. Frequency. V. Energy. Which option gives the complete set of quantities that characterize a wave in the equation v = fλ?",
+    "options": [
+      "I, II and V",
+      "II, IV and V",
+      "I and IV",
+      "I, III and IV"
+    ],
+    "answer": 3,
+    "explanation": "Wave speed v equals frequency f multiplied by wavelength λ. These are III, IV and I respectively. The medium can affect speed, but it is not one of the three quantities in v = fλ."
+  },
+  {
     "id": "physics-2004-q41",
     "teachKey": "physics-2004-q41",
     "year": 2004,
@@ -692,6 +885,54 @@ QUESTION_BANK.physics.push(...[
     "answer": 1,
     "explanation": "An electrophorus can repeatedly acquire charge by induction and transfer it to another object.",
     "editedQuestion": true
+  },
+  {
+    "id": "physics-2004-q42",
+    "teachKey": "physics-2004-q42",
+    "year": 2004,
+    "paperQuestion": 42,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "A steady current of 2 A flows in a coil connected to a 12 V supply for 0.4 s. A back emf of 3 V is induced during this period. What stored magnetic energy can be determined from these data?",
+    "options": [
+      "7.2 J",
+      "12.0 J",
+      "2.4 J",
+      "9.6 J"
+    ],
+    "answer": 0,
+    "explanation": "The energy stored is ½LI². The inductance is missing, and a steady current in a fixed coil gives no self-induced emf because dI/dt = 0. The supply delivers 12 × 2 × 0.4 = 9.6 J, but that does not specify the magnetic energy stored.",
+    "keyVerdict": "noanswer",
+    "keyAnswer": "A",
+    "answerNote": "The energy stored is ½LI². The inductance is missing, and a steady current in a fixed coil gives no self-induced emf because dI/dt = 0. The supply delivers 12 × 2 × 0.4 = 9.6 J, but that does not specify the magnetic energy stored."
+  },
+  {
+    "id": "physics-2004-q43",
+    "teachKey": "physics-2004-q43",
+    "year": 2004,
+    "paperQuestion": 43,
+    "source": "JAMB UTME Physics 2004",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      7
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "If a current of 16 mA flows through a conductor, how many electrons pass a cross-section in one second? Electronic charge = 1.6 × 10⁻¹⁹ C.",
+    "options": [
+      "1.00 × 10²⁰",
+      "1.00 × 10¹⁷",
+      "2.54 × 10⁻¹⁷",
+      "2.56 × 10⁻¹⁸"
+    ],
+    "answer": 1,
+    "explanation": "Convert 16 mA to 0.016 A. In one second the charge is 0.016 C. Divide by 1.6 × 10⁻¹⁹ C per electron to obtain 1.00 × 10¹⁷ electrons.",
+    "reference": "https://larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=102"
   },
   {
     "id": "physics-2004-q44",
@@ -724,7 +965,7 @@ QUESTION_BANK.physics.push(...[
     "sourcePages": [
       97
     ],
-    "question": "What is the ratio of power dissipated in the 6 Ω and 3 Ω resistors respectively?",
+    "question": "In the diagram above, what is the ratio of power dissipated in the 6 Ω and 3 Ω resistors respectively?",
     "options": [
       "2:3",
       "1:2",

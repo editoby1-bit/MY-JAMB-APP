@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 140" role="img" aria-label="Main scale in centimetres with a sliding ten-division vernier.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M8 60H322M48 60V109H214V60" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M20 60v-30" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="20" y="24">1.4</text>
+<path d="M36 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M52 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="52" y="24">1.6</text>
+<path d="M68 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M84 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M100 60v-30" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M116 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="116" y="24">2.0</text>
+<path d="M132 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M148 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M164 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M180 60v-30" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M196 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="196" y="24">2.5</text>
+<path d="M212 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M228 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M244 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M260 60v-30" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M276 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="276" y="24">3.0</text>
+<path d="M292 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M308 60v-17" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M58.4 60v30" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M72.8 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M87.2 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M101.6 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M116.0 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M130.4 60v30" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M144.8 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M159.2 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M173.6 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M188.0 60v20" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M202.4 60v30" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="59" y="104">0</text>
+<text x="130" y="104">5</text>
+<text x="202" y="104">10</text>
+<text x="308" y="26">cm</text>
+<text x="130" y="128">Vernier</text></g></svg>

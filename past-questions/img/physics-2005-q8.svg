@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 175" role="img" aria-label="A block pulled by 100 N at 60° above the horizontal.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M42 155V87H122V155ZM122 121H284M169 121A47 47 0 0 0 145.5 80" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M122 121L181 19m-0.8 8.0L181 19l-6.5 4.6" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="213" y="22">100 N</text>
+<text x="184" y="98">60°</text>
+<path d="M138 149L284 149m-7.3 3.3L284 149l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="211" y="167">8 m</text></g></svg>

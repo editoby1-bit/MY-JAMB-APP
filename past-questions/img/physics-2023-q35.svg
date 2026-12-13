@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 190" width="330" height="190">
+  <title>Parallel 6 Ω and 3 Ω resistors across 12 V</title>
+  <rect width="330" height="190" fill="white"/>
+  <g stroke="#183751" stroke-width="2" fill="none">
+    <path d="M28 68H84V35H139M191 35H246V101H191M139 101H84V68M246 68H302V149H171M159 149H28V68M159 132V166M171 140V158"/>
+    <rect x="139" y="24" width="52" height="22"/>
+    <rect x="139" y="90" width="52" height="22"/>
+  </g>
+  <g fill="#006b76"><circle cx="84" cy="68" r="3"/><circle cx="246" cy="68" r="3"/></g>
+  <g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#183751">
+    <text x="165" y="40">6 Ω</text><text x="165" y="106">3 Ω</text><text x="165" y="182">12 V</text>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-// Reviewed partial paper, printed Q1–50. Held numbers are omitted.
+// JAMB Physics. Original printed numbering retained.
 QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
   {
     "id": "physics-2001-q1",
@@ -63,6 +63,30 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "Ignoring air resistance, kinetic energy gained equals gravitational potential energy lost. The stone has fallen 5 m out of the original 10 m, so its kinetic energy is half its initial potential energy."
   },
   {
+    "id": "physics-2001-q4",
+    "teachKey": "physics-2001-q4",
+    "year": 2001,
+    "paperQuestion": 4,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      1
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "The block-and-tackle diagram above uses an effort of 80 N to lift a load of 240 N. What is the efficiency of the machine?",
+    "options": [
+      "60%",
+      "50%",
+      "40%",
+      "33%"
+    ],
+    "answer": 1,
+    "explanation": "The load is supported by six rope segments, so the velocity ratio is 6. Mechanical advantage = 240/80 = 3. Efficiency = 3/6 × 100% = 50%.",
+    "reference": "https://myschool.ng/classroom/physics/11818",
+    "diagram": "<img src=\"past-questions/img/physics-2001-q4.svg\" alt=\"Three fixed pulleys above three moving pulleys with an 80 N effort and 240 N load.\" loading=\"lazy\">"
+  },
+  {
     "id": "physics-2001-q5",
     "teachKey": "physics-2001-q5",
     "year": 2001,
@@ -101,6 +125,31 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     ],
     "answer": 1,
     "explanation": "At 0°, the two forces act in the same direction and their magnitudes add. Separating their directions reduces the resultant; at 180°, the magnitudes subtract."
+  },
+  {
+    "id": "physics-2001-q7",
+    "teachKey": "physics-2001-q7",
+    "year": 2001,
+    "paperQuestion": 7,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      1
+    ],
+    "printedKey": "C",
+    "editedQuestion": true,
+    "question": "I. The Earth is slightly flattened at the poles. II. Location changes in latitude and longitude. III. The Earth rotates about its axis. IV. The density of the Earth varies. Which can contribute to variations in measured weight across the real Earth’s surface?",
+    "options": [
+      "I, II, III and IV",
+      "II, III and IV only",
+      "I, II and III only",
+      "I and II only"
+    ],
+    "answer": 0,
+    "explanation": "Weight depends on local effective gravity. Shape changes the distance from the centre, rotation reduces apparent weight most near the equator, and uneven mass distribution creates local differences. Latitude and longitude identify locations where these effects differ.",
+    "keyVerdict": "corrected",
+    "keyAnswer": "C",
+    "answerNote": "Weight depends on local effective gravity. Shape changes the distance from the centre, rotation reduces apparent weight most near the equator, and uneven mass distribution creates local differences. Latitude and longitude identify locations where these effects differ."
   },
   {
     "id": "physics-2001-q8",
@@ -186,6 +235,28 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "Rotating a plane mirror by 10° also rotates its normal by 10°. With the incident direction fixed, the reflected direction changes by twice the mirror rotation, or 20°."
   },
   {
+    "id": "physics-2001-q12",
+    "teachKey": "physics-2001-q12",
+    "year": 2001,
+    "paperQuestion": 12,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      1
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "Find the frequencies of the first three harmonics of a piano string 1.5 m long if the wave speed is 120 m s⁻¹.",
+    "options": [
+      "40 Hz, 80 Hz, 120 Hz",
+      "80 Hz, 160 Hz, 240 Hz",
+      "180 Hz, 360 Hz, 540 Hz",
+      "360 Hz, 180 Hz, 90 Hz"
+    ],
+    "answer": 0,
+    "explanation": "For a string fixed at both ends the longest wavelength is twice the length, or 3 m. The fundamental is 120/3 = 40 Hz. Multiply by 2 and 3 for the next two harmonics."
+  },
+  {
     "id": "physics-2001-q13",
     "teachKey": "physics-2001-q13",
     "year": 2001,
@@ -235,7 +306,7 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "sourcePages": [
       83
     ],
-    "question": "If a ray travelling in air is incident on a transparent medium as shown in the diagram, the refractive index of the medium is given by",
+    "question": "If a ray travelling in air is incident on a transparent medium as shown in the diagram above, the refractive index of the medium is given by",
     "options": [
       "cos α / sin β",
       "sin α / sin β",
@@ -346,7 +417,11 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     ],
     "answer": 2,
     "explanation": "Helium is the gas among these choices. A gas thermometer uses a measurable gas property such as pressure at fixed volume to infer absolute temperature.",
-    "editedQuestion": true
+    "editedQuestion": true,
+    "printedKey": "B",
+    "keyVerdict": "corrected",
+    "keyAnswer": "B",
+    "answerNote": "Helium is the gas among these choices. A gas thermometer uses a measurable gas property such as pressure at fixed volume to infer absolute temperature."
   },
   {
     "id": "physics-2001-q21",
@@ -524,7 +599,7 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "sourcePages": [
       84
     ],
-    "question": "In a Daniel cell, the depolarize, positive and negative electrodes are respectively",
+    "question": "In a Daniell cell, the depolarizer, positive electrode and negative electrode are respectively",
     "options": [
       "Copper sulphate, copper and zinc",
       "Manganese dioxide, carbon and zinc",
@@ -533,6 +608,32 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     ],
     "answer": 0,
     "explanation": "In a Daniell cell, copper ions from copper sulphate are reduced at the positive copper electrode. Zinc is oxidised at the negative electrode. Copper sulphate is the depolarizer in the terminology of the question."
+  },
+  {
+    "id": "physics-2001-q30",
+    "teachKey": "physics-2001-q30",
+    "year": 2001,
+    "paperQuestion": 30,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "The diagram above shows a closed cube of side 0.5 m in a uniform electric field E. What is the net electric flux through the box?",
+    "options": [
+      "0.5 E",
+      "2.0 E",
+      "0.2 E",
+      "0.0 E"
+    ],
+    "answer": 3,
+    "explanation": "For each pair of opposite faces, the same amount of flux enters as leaves. The inward flux is negative and the outward flux is positive, so their sum is zero.",
+    "keyVerdict": "corrected",
+    "keyAnswer": "A",
+    "answerNote": "For each pair of opposite faces, the same amount of flux enters as leaves. The inward flux is negative and the outward flux is positive, so their sum is zero.",
+    "diagram": "<img src=\"past-questions/img/physics-2001-q30.svg\" alt=\"Uniform horizontal field E crossing a closed cube of side 0.5 m.\" loading=\"lazy\">"
   },
   {
     "id": "physics-2001-q31",
@@ -665,7 +766,7 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "sourcePages": [
       85
     ],
-    "question": "Which of the following graphs correctly represents the variation of mass of a given material deposited with time for constant current in Faraday’s law of electrolysis?",
+    "question": "Which graph above correctly represents the variation of mass of a given material deposited with time for constant current in Faraday’s law of electrolysis?",
     "options": [
       "Graph A",
       "Graph B",
@@ -696,6 +797,50 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "answer": 1,
     "explanation": "The 4 Ω resistance and 3 Ω inductive reactance are in series. The impedance magnitude is √(4² + 3²) = 5 Ω, so the r.m.s. current is 240/5 = 48 A.",
     "diagram": "<img src=\"past-questions/img/physics-2001-q38.svg\" alt=\"A 240 V r.m.s. supply feeds a single loop with a 4 Ω resistor and an inductor of reactance 3 Ω.\" loading=\"lazy\">"
+  },
+  {
+    "id": "physics-2001-q39",
+    "teachKey": "physics-2001-q39",
+    "year": 2001,
+    "paperQuestion": 39,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "Which radiation is emitted when an excited ³⁹₁₉K nucleus decays to a lower energy state of ³⁹₁₉K?",
+    "options": [
+      "Gamma",
+      "Beta",
+      "Electron",
+      "Alpha"
+    ],
+    "answer": 0,
+    "explanation": "Both the mass number and the atomic number stay the same. A gamma photon carries away excess energy without changing the number of protons or neutrons."
+  },
+  {
+    "id": "physics-2001-q40",
+    "teachKey": "physics-2001-q40",
+    "year": 2001,
+    "paperQuestion": 40,
+    "source": "JAMB UTME Physics 2001",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "The current through a resistor in an a.c. circuit is i = 2 sin ωt amperes. Determine the equivalent direct current for heating.",
+    "options": [
+      "1/√2 A",
+      "2√2 A",
+      "2 A",
+      "√2 A"
+    ],
+    "answer": 3,
+    "explanation": "The peak current is 2 A. The direct current producing the same average heating is the rms current, 2/√2 = √2 A."
   },
   {
     "id": "physics-2001-q41",

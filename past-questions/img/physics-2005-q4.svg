@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 200" role="img" aria-label="3 kg on a rough table connected over a smooth pulley to a hanging 6 kg mass.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M12 78H241M206 78V190M55 78V40H117V78M117 59H242M261 78V142M232 142H290V182H232Z" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="242" cy="78" r="19" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M140 59L190 59m-7.3 3.3L190 59l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M261 139L261 101m3.3 7.3L261 101l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M308 110L308 153m-3.3 -7.3L308 153l3.3 -7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="85" y="64">3 kg</text>
+<text x="260" y="168">6 kg</text>
+<text x="164" y="49">T</text>
+<text x="278" y="121">T</text>
+<text x="310" y="100">a</text>
+<text x="91" y="99">Rough surface</text>
+<text x="243" y="40">Smooth pulley</text></g></svg>

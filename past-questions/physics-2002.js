@@ -1,5 +1,28 @@
-// Reviewed partial paper, printed Q1–50. Held numbers are omitted.
+// JAMB Physics. Original printed numbering retained.
 QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
+  {
+    "id": "physics-2002-q1",
+    "teachKey": "physics-2002-q1",
+    "year": 2002,
+    "paperQuestion": 1,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      2
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "Which graph above shows velocity against time for a spherical steel ball released from rest in a tall cylinder of viscous fluid? Take downward velocity as positive.",
+    "options": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D"
+    ],
+    "answer": 3,
+    "explanation": "The ball starts at zero speed. As it speeds up, drag increases and acceleration falls. The curve flattens when drag and upthrust balance the weight.",
+    "diagram": "<img src=\"past-questions/img/physics-2002-q1.svg\" alt=\"Velocity v versus time t. A rises linearly, B stays constant, C falls linearly, D rises and levels off.\" loading=\"lazy\">"
+  },
   {
     "id": "physics-2002-q2",
     "teachKey": "physics-2002-q2",
@@ -79,6 +102,52 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     ],
     "answer": 0,
     "explanation": "The net force is the rate of change of momentum. If it is zero, the momentum remains constant."
+  },
+  {
+    "id": "physics-2002-q6",
+    "teachKey": "physics-2002-q6",
+    "year": 2002,
+    "paperQuestion": 6,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      2,
+      3
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "What happens when a body falling through a fluid attains terminal velocity?",
+    "options": [
+      "Buoyancy exceeds the weight of fluid displaced",
+      "Buoyancy equals the viscous retarding force",
+      "Acceleration is maximum",
+      "Weight equals the total retarding force"
+    ],
+    "answer": 3,
+    "explanation": "At terminal velocity the speed is constant, so the resultant force is zero. The weight is balanced by the sum of upthrust and viscous drag."
+  },
+  {
+    "id": "physics-2002-q7",
+    "teachKey": "physics-2002-q7",
+    "year": 2002,
+    "paperQuestion": 7,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "The graph above shows the force–extension curve of a wire. How much additional elastic energy is stored in stretching it from E to F?",
+    "options": [
+      "1.5 × 10⁻² J",
+      "7.5 × 10⁻³ J",
+      "7.5 × 10⁻¹ J",
+      "2.5 × 10⁻³ J"
+    ],
+    "answer": 1,
+    "explanation": "Read the forces at E and F as 0.10 N and 0.20 N. The area under this straight section is a trapezium. Its area is ½(0.10 + 0.20) × (0.10 − 0.05) = 0.0075 J.",
+    "diagram": "<img src=\"past-questions/img/physics-2002-q7.svg\" alt=\"Force in newtons against extension in metres. E and F are at 0.05 and 0.10 metres.\" loading=\"lazy\">"
   },
   {
     "id": "physics-2002-q8",
@@ -349,6 +418,28 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "Viewed vertically, 9 cm of glass has apparent thickness 9/1.5 = 6 cm. The image is shifted upwards by 9 − 6 = 3 cm."
   },
   {
+    "id": "physics-2002-q21",
+    "teachKey": "physics-2002-q21",
+    "year": 2002,
+    "paperQuestion": 21,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "Blowing air over a liquid aids evaporation by",
+    "options": [
+      "Decreasing the partial pressure of its vapour just above the surface",
+      "Decreasing its density",
+      "Increasing its surface area",
+      "Increasing its temperature"
+    ],
+    "answer": 0,
+    "explanation": "Moving air carries vapour away. Fewer molecules return to the surface, so the net evaporation rate increases. The liquid’s saturation vapour pressure at fixed temperature stays the same."
+  },
+  {
     "id": "physics-2002-q22",
     "teachKey": "physics-2002-q22",
     "year": 2002,
@@ -366,7 +457,11 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
       "2.49 × 10⁵ N m⁻²"
     ],
     "answer": 2,
-    "explanation": "Convert 27°C to about 300 K. The ideal gas law gives p = nRT/V = 3 × 8.3 × 300 / 10⁻³ = 7.47 × 10⁶ Pa."
+    "explanation": "Convert 27°C to about 300 K. The ideal gas law gives p = nRT/V = 3 × 8.3 × 300 / 10⁻³ = 7.47 × 10⁶ Pa.",
+    "printedKey": "B",
+    "keyVerdict": "corrected",
+    "keyAnswer": "B",
+    "answerNote": "Convert 27°C to about 300 K. The ideal gas law gives p = nRT/V = 3 × 8.3 × 300 / 10⁻³ = 7.47 × 10⁶ Pa."
   },
   {
     "id": "physics-2002-q23",
@@ -429,6 +524,51 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "Repeated reflections arrive closely spaced in time and keep the sound audible after the source stops. That persistence is reverberation."
   },
   {
+    "id": "physics-2002-q26",
+    "teachKey": "physics-2002-q26",
+    "year": 2002,
+    "paperQuestion": 26,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "Compressions travelling along a stretched spring cannot be polarized because they are",
+    "options": [
+      "Longitudinal waves",
+      "Mechanical waves",
+      "Stationary waves",
+      "Transverse waves"
+    ],
+    "answer": 0,
+    "explanation": "Each coil moves along the direction of travel. Polarization selects a transverse direction of vibration, so it cannot occur for these longitudinal waves."
+  },
+  {
+    "id": "physics-2002-q27",
+    "teachKey": "physics-2002-q27",
+    "year": 2002,
+    "paperQuestion": 27,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "B",
+    "editedQuestion": true,
+    "question": "I. Temperature. II. Density of air molecules. III. Pressure. IV. Pitch. Which can change sound speed in air? Consider density differences due to gas composition, and pressure changes at fixed temperature and composition.",
+    "options": [
+      "I, II and IV only",
+      "I and II only",
+      "I, II, III and IV",
+      "II and IV only"
+    ],
+    "answer": 1,
+    "explanation": "Speed depends on temperature and the mass of the molecules. At the same temperature and pressure a denser gas of heavier molecules generally carries sound more slowly. For the same gas at fixed temperature, pressure and mass density rise together, leaving their ratio unchanged. Pitch changes frequency.",
+    "reference": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+  },
+  {
     "id": "physics-2002-q28",
     "teachKey": "physics-2002-q28",
     "year": 2002,
@@ -446,7 +586,13 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
       "Is a poor conductor"
     ],
     "answer": 0,
-    "explanation": "Water wets glass and can cling to the wall of a thermometer capillary. This makes the liquid column and its meniscus harder to read consistently."
+    "explanation": "Water wets glass and can cling to the capillary, making the meniscus difficult to read. It also conducts heat poorly compared with mercury, so heat spreads through it more slowly. Both properties are disadvantages.",
+    "printedKey": "D",
+    "keyVerdict": "multiple",
+    "alsoAccept": [
+      3
+    ],
+    "answerNote": "Water wets glass and can cling to the capillary, making the meniscus difficult to read. It also conducts heat poorly compared with mercury, so heat spreads through it more slowly. Both properties are disadvantages."
   },
   {
     "id": "physics-2002-q29",
@@ -530,6 +676,31 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "The iris changes the size of the pupil, regulating how much light enters and reaches the retina."
   },
   {
+    "id": "physics-2002-q33",
+    "teachKey": "physics-2002-q33",
+    "year": 2002,
+    "paperQuestion": 33,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "A cell of emf E has a 3 Ω resistance connected across it. If the terminal voltage falls to 0.6E, what is its internal resistance?",
+    "options": [
+      "2 Ω",
+      "4 Ω",
+      "1 Ω",
+      "3 Ω"
+    ],
+    "answer": 0,
+    "explanation": "The external resistor gets 0.6E and the internal resistance gets 0.4E. Both carry the same current, so r/3 = 0.4/0.6. Hence r = 2 Ω.",
+    "keyVerdict": "corrected",
+    "keyAnswer": "D",
+    "answerNote": "The external resistor gets 0.6E and the internal resistance gets 0.4E. Both carry the same current, so r/3 = 0.4/0.6. Hence r = 2 Ω."
+  },
+  {
     "id": "physics-2002-q34",
     "teachKey": "physics-2002-q34",
     "year": 2002,
@@ -547,7 +718,33 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
       "2 A"
     ],
     "answer": 0,
-    "explanation": "The usual resistive-load calculation gives an operating current of P/V = 1,000/250 = 4 A. The smallest offered fuse rating above that current is 5 A."
+    "explanation": "The usual resistive-load calculation gives an operating current of P/V = 1,000/250 = 4 A. The smallest offered fuse rating above that current is 5 A.",
+    "printedKey": "B",
+    "keyVerdict": "corrected",
+    "keyAnswer": "B",
+    "answerNote": "The usual resistive-load calculation gives an operating current of P/V = 1,000/250 = 4 A. The smallest offered fuse rating above that current is 5 A."
+  },
+  {
+    "id": "physics-2002-q35",
+    "teachKey": "physics-2002-q35",
+    "year": 2002,
+    "paperQuestion": 35,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      3
+    ],
+    "printedKey": "D",
+    "editedQuestion": true,
+    "question": "Which electromagnetic radiation is most closely associated with the heating effect of thermal radiation from warm surroundings?",
+    "options": [
+      "Gamma rays",
+      "X-rays",
+      "Ultraviolet rays",
+      "Infrared rays"
+    ],
+    "answer": 3,
+    "explanation": "Warm objects at ordinary temperatures radiate mainly in the infrared. Absorbing this radiation transfers energy to nearby surfaces. Other wavelengths can also transfer energy when absorbed."
   },
   {
     "id": "physics-2002-q36",
@@ -772,6 +969,28 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "explanation": "A trivalent impurity has one fewer valence electron than silicon. It acts as an acceptor, introducing holes as the majority charge carriers."
   },
   {
+    "id": "physics-2002-q47",
+    "teachKey": "physics-2002-q47",
+    "year": 2002,
+    "paperQuestion": 47,
+    "source": "JAMB UTME Physics 2002",
+    "sourceFile": "PHYSICS QUESTIONS FROM 2001 TO 2005.pdf",
+    "sourcePages": [
+      4
+    ],
+    "printedKey": "A",
+    "editedQuestion": true,
+    "question": "From the generating station to each substation, power is transmitted at very high voltage to reduce which loss in the conductors?",
+    "options": [
+      "Heating in the coils",
+      "Magnetic flux leakage",
+      "Hysteresis loss",
+      "Eddy current loss"
+    ],
+    "answer": 0,
+    "explanation": "For the same transmitted power, increasing voltage reduces current. Resistive heating is I²R in the transmission wires and series windings. Halving current cuts this loss to a quarter."
+  },
+  {
     "id": "physics-2002-q48",
     "teachKey": "physics-2002-q48",
     "year": 2002,
@@ -781,7 +1000,7 @@ QUESTION_BANK.physics = QUESTION_BANK.physics.concat([
     "sourcePages": [
       89
     ],
-    "question": "Which of the following graphs shows the correct vector diagram for the circuit above?",
+    "question": "Which graph correctly represents the voltages and current in the circuit diagram above?",
     "options": [
       "Graph A",
       "Graph B",

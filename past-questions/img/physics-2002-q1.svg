@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 258" role="img" aria-label="Velocity v versus time t. A rises linearly, B stays constant, C falls linearly, D rises and levels off.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<g transform="translate(40 91)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">A</text>
+<text x="11" y="-71">v</text>
+<text x="100" y="18">t</text>
+<path d="M0 0L88 -57" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(204 91)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">B</text>
+<text x="11" y="-71">v</text>
+<text x="100" y="18">t</text>
+<path d="M0 -36H88" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(40 221)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">C</text>
+<text x="11" y="-71">v</text>
+<text x="100" y="18">t</text>
+<path d="M0 -57L88 0" fill="none" stroke="#00766c" stroke-width="3"/>
+</g>
+<g transform="translate(204 221)">
+<path d="M0 28L0 -73m3.3 7.3L0 -73l-3.3 7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M-6 0L105 0m-7.3 3.3L105 0l-7.3 -3.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="-20" y="-36">D</text>
+<text x="11" y="-71">v</text>
+<text x="100" y="18">t</text>
+<path d="M0 0Q10 -57 88 -57" fill="none" stroke="#00766c" stroke-width="3"/>
+</g></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210" role="img" aria-label="Strings P, Q and R in descending order supporting 2 N, 4 N and 5 N weights.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M102 10H228" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M165 10v30h-31v30h62v-30h-31" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="165" y="60">2 N</text>
+<text x="182" y="31">P</text>
+<path d="M165 70v30h-31v30h62v-30h-31" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="165" y="120">4 N</text>
+<text x="182" y="91">Q</text>
+<path d="M165 130v30h-31v30h62v-30h-31" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="165" y="180">5 N</text>
+<text x="182" y="151">R</text></g></svg>

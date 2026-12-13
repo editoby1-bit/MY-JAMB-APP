@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 230" role="img" aria-label="Three fixed pulleys above three moving pulleys with an 80 N effort and 240 N load.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M35 12H280M43 12V138a18 18 0 0 0 36 0V53a18 18 0 0 1 36 0V138a18 18 0 0 0 36 0V53a18 18 0 0 1 36 0V138a18 18 0 0 0 36 0V53a18 18 0 0 1 36 0V138M56 166H210M134 166V194" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="61" cy="138" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="97" cy="53" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M61 138V166M97 53V12" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="133" cy="138" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="169" cy="53" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M133 138V166M169 53V12" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="205" cy="138" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<circle cx="241" cy="53" r="15" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M205 138V166M241 53V12" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M259 138L259 178m-3.3 -7.3L259 178l3.3 -7.3" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="286" y="157">80 N</text>
+<text x="134" y="213">240 N</text></g></svg>

@@ -412,7 +412,13 @@
     state.paperYear = Number(saved.paperYear) || (state.sessionType === 'single'
       ? (Number(String(saved.subject || '').match(/JAMB (20\d{2})/)?.[1]) || null) : null);
     state.paperLength = Number(saved.paperLength) || 0;
-    state.paperStart = Number(saved.paperStart) || 1;
+    // Migrate saved sessions that previously began at printed Q2, even offline.
+    if (state.paperYear && Number(saved.paperStart) === 2) {
+      for (const q of state.currentQuestions) {
+        if (Number.isInteger(q.paperNumber) && q.paperNumber >= 2) q.paperNumber--;
+      }
+    }
+    state.paperStart = 1;
     state.subjectRanges = saved.ranges || {};
     state.chosenDurationMinutes = saved.duration;
     state.student = saved.student;
@@ -777,13 +783,9 @@
     const picked = year
       ? fillFromUnits(toUnits(pool), count)
       : groupAwarePick(pool, count);
-    // Preserve printed paper numbers, not the position in a shortened test.
-    // Some 2010–14 banks contain 49 (or 99 English) academic questions
-    // because printed Q1 was paper-type identification. Earlier source
-    // papers with 50 real questions (e.g. Economics 2002) begin at Q1.
-    const paperStart = year && Number.isInteger(pool[0]?.paperQuestion) ? pool[0].paperQuestion
-      : year && year <= 2014 && (pool.length === 49 || pool.length === 99) ? 2 : 1;
-    const positions = year ? new Map(pool.map((q, i) => [q, Number.isInteger(q.paperQuestion) ? q.paperQuestion : paperStart + i])) : null;
+    // Number the academic paper before sampling. Keep printed IDs for provenance.
+    const paperStart = 1;
+    const positions = year ? new Map(pool.map((q, i) => [q, academicNumber(pool, i)])) : null;
     const questions = picked.map(q => ({
       ...q, sourceSubject: subject,
       ...(positions ? { paperNumber: positions.get(q) ??
@@ -921,28 +923,28 @@
   }
 
   // ─── PILLS ────────────────────────────────────────
-  // Original paper numbers are stored with each selected question. This does
-  // not change scoring, order, question identities, or repeated-year mapping.
+  // Remove the opening booklet slot, while preserving unrelated source gaps.
+  function academicNumber(bank, index) {
+    const printed = bank[index]?.paperQuestion;
+    return Number.isInteger(printed) ? printed - (bank[0]?.paperQuestion === 2 ? 1 : 0) : index + 1;
+  }
+
   function originalPaperNumber(idx) {
     const q = state.currentQuestions[idx];
     if (state.sessionType !== 'single' || !state.paperYear ||
         Number(q?.year) !== Number(state.paperYear)) return null;
     if (Number.isInteger(q.paperNumber) && q.paperNumber > 0) return q.paperNumber;
-    // Backward-compatible recovery for tests saved before this correction.
-    const subject = state.subjects?.[0];
-    const bank = (QUESTION_BANK[subject] || []).filter(item => Number(item.year) === Number(state.paperYear));
-    const pos = bank.findIndex(item => item.question === q?.question &&
-      (item.options?.join('|') || '') === (q?.options?.join('|') || ''));
-    if (pos < 0) return null;
-    const first = state.paperStart || (bank.length === 49 || bank.length === 99 ? 2 : 1);
-    return Number.isInteger(bank[pos]?.paperQuestion) ? bank[pos].paperQuestion : first + pos;
+    const bank = (QUESTION_BANK[state.subjects?.[0]] || []).filter(item =>
+      !item.administrative && Number(item.year) === Number(state.paperYear));
+    const pos = bank.findIndex(item => q.id ? item.id === q.id :
+      item.question === q.question && item.options?.join('|') === q.options?.join('|'));
+    return pos < 0 ? null : academicNumber(bank, pos);
   }
 
   function buildQuestionPills() {
     el.questionPills.innerHTML = '';
     // If combo, show label; else show "Questions"
-    el.pillsLabel.textContent = state.sessionType === 'combo' ? 'All Questions' :
-      state.paperYear && state.paperStart === 2 ? 'Questions · Original Q1 skipped (paper type)' : 'Questions';
+    el.pillsLabel.textContent = state.sessionType === 'combo' ? 'All Questions' : 'Questions';
 
     state.currentQuestions.forEach((_, idx) => {
       const btn = document.createElement('button');
@@ -1008,7 +1010,7 @@
     const printedNo = originalPaperNumber(state.currentIndex);
     const selectionSize = state.currentQuestions.length;
     const isFullSelection = state.paperYear && state.paperLength === selectionSize;
-    const expectedLast = state.paperLength + state.paperStart - 1;
+    const expectedLast = state.paperLength;
     const lastPrinted = isFullSelection ? originalPaperNumber(selectionSize - 1) : null;
     const hasNumberingGaps = isFullSelection && lastPrinted != null && lastPrinted !== expectedLast;
     el.questionNumberBadge.textContent = printedNo != null

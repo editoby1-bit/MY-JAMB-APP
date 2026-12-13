@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 152" role="img" aria-label="2, 3 and 6 microfarad capacitors in one series loop with a 12 V supply.">
+<rect width="100%" height="100%" fill="#f8fbff"/>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#163451">
+<path d="M159 117H22V50H72M84 50H159M171 50H246M258 50H308V117H171M159 96V138M171 106V128" fill="none" stroke="#163451" stroke-width="2"/>
+<path d="M72 31V69M84 31V69" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="78" y="23">2 μF</text>
+<path d="M159 31V69M171 31V69" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="165" y="23">3 μF</text>
+<path d="M246 31V69M258 31V69" fill="none" stroke="#163451" stroke-width="2"/>
+<text x="252" y="23">6 μF</text>
+<text x="202" y="141">12 V</text>
+<text x="53" y="83">+Q</text>
+<text x="104" y="83">−Q</text></g></svg>
