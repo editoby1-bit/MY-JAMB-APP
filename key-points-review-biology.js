@@ -8475,39 +8475,56 @@ A population consists of individuals of the same species living in a stated area
 
 Population density = number of individuals ÷ area occupied. A large site can contain more individuals but have a lower density because its individuals are spread over a larger area. State the unit with the answer, such as plants per square metre or people per square kilometre. Convert areas to the same unit before comparing results.
 
+Suppose a school garden contains maize, waterleaf and grasses. Count only waterleaf plants if the question asks for the waterleaf population. Count every plant in all groups if it asks what share of the plants are waterleaf.
+
+For a rectangular plot, area = length × width. For a square, multiply the side by itself. A 10 m square has an area of 100 m². Dividing by 10 would give a count per metre of length. A density per square metre requires the full area.
+
+Compare two square gardens with the same number of plants.
+
 Example (i)
 There are 48 snails on a 12 m² plot. What is the population density?
 Solution
 Density = 48 ÷ 12 = 4 snails per m².
 
 Example (ii)
-Site A has 100 plants in 20 m². Site B has 240 plants in 80 m². Which site has the higher density?
+Use the two gardens above. Which has greater density? How many plants would Garden B need to match Garden A at its present size?
 Solution
-Site A has 100 ÷ 20 = 5 plants per m². Site B has 240 ÷ 80 = 3 plants per m². Site A has the higher density, although Site B has the larger population.
+Area = side × side. A covers 5 × 5 = 25 m². B covers 10 × 10 = 100 m². Density = count ÷ area. A has 100 ÷ 25 = 4 plants per m² and B has 100 ÷ 100 = 1 plant per m². Required number = density × area = 4 × 100 = 400 plants in B, an extra 300.
 
 2. ESTIMATING DENSITY WITH QUADRATS
 A quadrat is a frame marking a known area. Quadrat sampling is useful for plants or organisms that stay in place while being counted. Select positions at random to reduce the effect of choosing only patches that look interesting. Count individuals of the target species in each quadrat. Use a consistent rule at the edges, for example counting plants rooted on the north and west edges and excluding those rooted on the other two.
 
 When all quadrats are equal in area, add the counts and divide by the total area sampled. To estimate the size of a population over a larger site, multiply the estimated density by the area of the site. The estimate is more useful when the sample represents the wider site. Individual quadrat counts can vary because organisms often grow in patches.
 
+A quadrat is useful for plants because they stay where they are while you count. Use random positions across the field so that bare patches also have a chance of being sampled. For plants on a boundary, decide in advance to include those rooted on the top and left edges and exclude those on the opposite edges. Apply the same rule throughout.
+
+Density answers “How many per unit area?” Percentage frequency answers “In what percentage of frames did the species occur?” A frame containing ten waterleaf plants contributes ten individuals to the count but only one occupied frame to frequency.
+
+Percentage frequency = occupied quadrats ÷ all quadrats × 100%.
+Relative abundance = individuals of the chosen species ÷ individuals of all species counted × 100%.
+
 Use the quadrat counts and the sampled area to calculate density.
 
 If five quadrats of 1 m² contain 3, 0, 6, 1 and 5 plants, include the empty quadrat. It sampled ground where no plants grew. Total count is 15 over 5 m², so the estimated density is 3 plants per m². Dropping the empty frame would overestimate density. If patches alternate with bare ground, use enough placements across the whole site, or sample each habitat separately and record how much area each represents.
 
 Example (iii)
-Four 0.5 m² quadrats contain 2, 5, 0 and 3 plants. What is the estimated density?
+A field record reports 48 waterleaf plants in 20 placements of a 2 m² quadrat. Find the density. Can you determine the percentage frequency?
 Solution
-Total count = 2 + 5 + 0 + 3 = 10. Total area = 4 × 0.5 = 2 m². Estimated density = 10 ÷ 2 = 5 plants per m².
+Sampled area = placements × area per frame = 20 × 2 = 40 m². Density = 48 ÷ 40 = 1.2 plants per m². At most 20 frames can be occupied. The 48 is a count of plants. To find percentage frequency we still need the number of frames that contained at least one plant.
+
+Read the four frames as a waterleaf survey. Each frame covers 2 m².
 
 Example (iv)
-A student samples only the visibly green patches of a field and estimates 12 grasses per m². Why could multiplying that density by the whole field area overestimate population size?
+Use the waterleaf survey. Find density and percentage frequency. If the same frames contain 30 plants of other species altogether, what percentage of all plants are waterleaf?
 Solution
-Green patches were more likely to contain grass than the bare patches left out of the sample. The density from selected patches may be above the average for the whole field.
+Total waterleaf = 6 + 0 + 3 + 1 = 10. Area = 4 × 2 = 8 m². Density = 10 ÷ 8 = 1.25 plants per m². Three frames contain waterleaf, so frequency = 3 ÷ 4 × 100% = 75%. Relative abundance = 10 ÷ (10 + 30) × 100% = 25%. A species can be widespread yet make up a small share of the plants.
 
 3. WHY HUMAN POPULATIONS CAN CHANGE QUICKLY
 Births and immigration, which means people moving into an area, add to its population. Deaths and emigration, which means people moving out, reduce it. A population grows when additions exceed losses. Improved sanitation, nutrition and health services can reduce deaths. A town can grow quickly if people move there for education, work or other opportunities, even if births and deaths are nearly balanced.
 
 Density changes when the population changes or when the area used to calculate density changes. For example, population can rise while the density remains steady if a town expands over a larger area at the same rate. Check the area and time covered by any figures being compared.
+
+Natural increase is births minus deaths. Net migration is arrivals minus departures. Improved sanitation and access to clean water can reduce deaths while births remain high. A town can also grow quickly when jobs attract new residents, even if births and deaths balance.
 
 Example (v)
 A town records 400 births, 300 deaths, 200 arrivals and 100 departures. What is the population change?
@@ -8523,6 +8540,8 @@ Both densities are 2,000 people per km². Population and area both increased by 
 Overcrowding occurs when too many individuals share the space and resources available to them. A high density may be supported where there is enough food, water, shelter and space. Even at a lower density, resources can become insufficient where conditions are poor. Average density can also hide overcrowding in a small part of an area.
 
 Crowding can increase competition for food and space. In humans, it can put pressure on housing, schools, water supplies and sanitation. Close contact can favour the spread of some infections. The consequences depend on how the population is distributed and what resources or services are available.
+
+Imagine two hostels with 60 students each. One has six rooms and the other has twelve rooms of the same size. The first averages ten students per room and the second five. More people sharing each room can increase close contact. To assess overcrowding, also check ventilation, water supply and the number of working toilets.
 
 Example (vii)
 Why can overcrowding reduce growth in a pot of seedlings?
@@ -8555,13 +8574,21 @@ Quadrat — A frame marking a known area for sampling organisms.
 Immigration — Movement into a population or area.
 Emigration — Movement out of a population or area.
 Overcrowding — A situation in which the available space or resources are inadequate for the number of individuals.
+Sample — Part of a population or habitat examined to learn about the whole.
+Random sampling — Choosing sampling positions by chance.
+Sampling bias — A consistent tendency to favour some parts of a site over others.
+Occupied quadrat — Frame containing at least one member of the species under study.
+Percentage frequency — Percentage of sampling units containing a species.
+Relative abundance — Share of all individuals counted that belong to one species.
+Natural increase — Births minus deaths in a given period.
+Net migration — Arrivals minus departures during a given period.
 
 QUICK UNDERSTANDING CHECK
 1. Do all fish species in a pond form one population? Answer: No. A population consists of one species.
 2. What is the density of 60 plants over 15 m²? Answer: 4 plants per m².
 3. What frame can be used to sample a known area of vegetation? Answer: A quadrat.
 4. Does emigration add to or subtract from population size? Answer: It subtracts from population size.
-5. What is the term for too many individuals sharing insufficient space or resources? Answer: Overcrowding.
+5. A plant occurs in six of eight quadrats. What is its percentage frequency? Answer: 6 ÷ 8 × 100% = 75%.
 
 PRACTICE CONNECTION
 Write the count and the area before dividing. Then ask whether the value describes a sample, an estimate for the habitat or a directly counted population.`
@@ -8574,15 +8601,21 @@ A population changes when individuals are added or removed. Births and immigrati
 
 Net change = births + immigration − deaths − emigration, measured over the same period. Add the change to the initial size to find the final size. The ability to reproduce can also affect how quickly a population responds to favourable conditions. A species that produces many young may grow quickly if enough of them survive.
 
+Population dynamics is the study of how and why populations change over time. A change of 20 individuals has different meanings in a group of 40 and a group of 400. Percentage change = net change ÷ starting number × 100%. Use the starting number because it is the population against which you measure the change.
+
+An age pyramid groups people by age, often with males on the left and females on the right. The youngest group is at the base. A wide base means there are many children relative to older people. As these children grow up, many can become parents. Migration and survival also affect the shape.
+
+Read the age groups in this simplified population pyramid.
+
 Example (i)
 A population starts at 160. There are 45 births, 20 deaths and no movement in or out. What is the new size?
 Solution
 Net change = 45 − 20 = 25. New size = 160 + 25 = 185 individuals.
 
 Example (ii)
-A pond has 80 adult frogs at the start and end of a season. Could several of the original adults have died?
+Use the age pyramid. How many people are under 20? What percentage of the population is this? Can the diagram give the exact number of births next year?
 Solution
-Yes. New adults can join the counted group through maturation or immigration and replace those lost. Equal totals do not mean the same individuals were present throughout.
+Under 20 = 30 + 30 = 60. Total = 60 + 40 + 20 + 10 = 130. Percentage = 60 ÷ 130 × 100% ≈ 46.2%. The broad base shows many young people. Predicting births would require more information, including future birth rates.
 
 2. READ A GROWTH GRAPH AND IDENTIFY CARRYING CAPACITY
 A population may grow rapidly when resources are plentiful. A J-shaped curve can show a period of exponential growth, where the increase per equal interval gets progressively larger because the population grows by about the same proportion each interval. A simple S-shaped or logistic growth model slows as resources become limiting. Carrying capacity is approximately the population size that the environment can support over time under its current conditions.
@@ -8593,25 +8626,35 @@ Compare rapid growth with growth that slows near carrying capacity.
 
 A population can grow quickly when space, food and other resources are abundant. As numbers rise, competition and other limits can reduce the net gain. At carrying capacity, births and arrivals broadly balance deaths and departures over time. The graph may fluctuate around that level, especially if rainfall or food supply changes. Read the slope to tell you how fast population size is changing. Read the plateau level to estimate how many individuals the conditions can usually support.
 
+Read time on the horizontal axis and population size on the vertical axis. A high point tells you there are many individuals. A steep upward slope tells you the number is increasing rapidly. The highest part can be flat, with very little net increase.
+
+In a lag phase the number changes slowly at first. During exponential growth the population multiplies by the same factor in equal time intervals. A doubling pattern of 10, 20, 40, 80 adds 10, then 20, then 40. With increasing resistance from limited resources, growth slows and may reach a stationary phase. A later downward slope indicates decline. Identify each phase from the shape because diagrams can use different labels.
+
+Follow species II from day 0 to day 20 before comparing the two populations.
+
 Example (iii)
-A population curve becomes nearly horizontal. What can you tell directly from the graph?
+Read species II on day 20. During which ten-day interval is its increase greatest? Why is day 40 a poor choice for the fastest growth?
 Solution
-The population size changes little over that period. Gains and losses are roughly balanced.
+Start at 20 on the time axis, move up to the dashed line and across to 200 individuals. The successive increases are 100 − 50 = 50, 200 − 100 = 100, 350 − 200 = 150 and 350 − 350 = 0. Days 20 to 30 have the steepest rise. The last interval has a large population but zero net growth.
 
 Example (iv)
-A reserve’s population settles near 500 when food is plentiful. After years of drought it fluctuates near 320. What might have happened to carrying capacity?
+For how long does species II show doubling at each ten-day interval? Does its final flat section prove a permanent carrying capacity of 350?
 Solution
-It may have fallen if the drought reduced the food or water supply. The number the reserve can support depends on those conditions.
+It doubles from 50 to 100 and then 200 during the first 20 days. Another doubling would give 400 on day 30, but only 350 occur. The final two readings are equal. A longer record would help establish whether 350 is sustainable under those conditions.
 
 3. BIOTIC FACTORS THAT CHANGE POPULATION SIZE
 Biotic factors come from living organisms. Food supply, pests, disease, predation and competition can influence survival and reproduction. More prey can allow more predators to survive or breed. A pest feeding on seedlings can reduce the number reaching maturity. Some infections spread more readily when hosts are crowded. Crowding can also intensify competition for food and shelter.
 
 A density-dependent factor has a greater or smaller effect as population density changes. Competition for a fixed food supply often gets stronger as density rises. Predation can change with prey density, but a predator may switch foods or shelter may protect prey. Read the situation before predicting how strongly a factor will act.
 
+A density-independent event can affect a similar proportion of individuals at different densities. For example, a sudden flood may sweep away a similar fraction of seedlings on crowded and sparsely planted plots. The distinction concerns how the effect changes with density. A crowded plot can lose more individual seedlings simply because it started with more.
+
+An increase in prey can supply more food for predators. Predator numbers may rise later because reproduction and growth take time. A delayed peak suggests a possible feeding link. Evidence of what the animals eat is needed to confirm it.
+
 Example (v)
-Why can a disease spread more readily through a dense group of susceptible animals?
+A flood removes 10 of 50 seedlings on one plot and 40 of 200 on another of equal area. Do the heavier losses on the crowded plot show density dependence?
 Solution
-More frequent close contact can give an infection more opportunities to pass between individuals.
+Percentage lost = loss ÷ starting number × 100%. Both 10 ÷ 50 and 40 ÷ 200 give 20%. The observations fit a density-independent effect. Compare proportions across repeated plots before drawing a firm conclusion.
 
 Example (vi)
 Birds increase after an increase in caterpillars, then caterpillars decline. Give a plausible link and one reason the counts alone do not prove it.
@@ -8654,13 +8697,21 @@ Limiting factor — A condition or resource that restricts growth, survival or r
 Biotic factor — An influence from living organisms.
 Abiotic factor — A non-living condition affecting organisms.
 Density-dependent factor — A factor whose effect changes with the density of the population.
+Population dynamics — Study of changes in population size and composition over time.
+Age pyramid — Diagram showing numbers or proportions in different age groups.
+Lag phase — Initial period of slow population increase.
+Stationary phase — Period of little or no net change in population size.
+Decline phase — Period when population size falls.
+Doubling time — Time taken for a population to become twice as large.
+Growth rate — Change in population size per unit time.
+Density-independent factor — Factor whose effect per individual does not systematically vary with density.
 
 QUICK UNDERSTANDING CHECK
 1. A population has 12 births and 7 deaths with no migration. How much does it grow? Answer: By 5 individuals.
 2. Is predation biotic or abiotic? Answer: Biotic.
 3. What is the approximate population size a habitat can support over time called? Answer: Carrying capacity.
 4. Is a change in soil pH biotic or abiotic? Answer: Abiotic.
-5. Why can drought affect herbivores even if they can still find drinking water? Answer: Drought can reduce their plant food.
+5. Which shows faster growth on the same axes, a steep rise or a high flat line? Answer: The steep rise. A flat line means no net growth.
 
 PRACTICE CONNECTION
 Separate the number of individuals from the space or resources available to them. For a cause chain, show what changes first and how it affects the next step.`
@@ -8673,20 +8724,30 @@ Competition occurs when organisms depend on the same resource and the supply is 
 
 Competition can happen without fighting. Seedlings compete for light if taller leaves shade nearby shorter ones. Two birds can compete if each removes some of the same limited food, even if they feed at different moments. To explain competition, name the shared resource and show why it is scarce.
 
+Imagine ten goats feeding on a patch that produces enough grass for twenty. A few more goats may make little difference at first. During drought the same patch may supply enough food for only six. Each mouthful then leaves less for the others. This indirect use of a shared supply is exploitative competition. When one animal actively prevents another from reaching food, the competition is interference.
+
+Green plants use light directly to manufacture sugars. Animals obtain organic food from other organisms. Two goats grazing together are therefore more likely to compete directly for grass than for the sunlight that grew it.
+
+Compare the daily grass supply with the needs of the herd.
+
 Example (i)
 Two seedlings both need light. When would this lead to strong competition?
 Solution
 Strong competition can occur when they are close and light is limited, for example when the larger seedling shades the smaller one.
 
 Example (ii)
-After rain, reports say the same patch contains the same number of seedlings but competition for water has weakened. Explain.
+Use the grass supply records. How many goats can the dry-season supply fully feed? By what percentage does it fall short of the herd’s needs?
 Solution
-Rain increased the water supply without changing the number of plants using it. Water became less limiting, though the seedlings may still compete for other resources.
+Daily demand = goats × requirement per goat = 10 × 2 = 20 kg. The dry supply feeds 12 ÷ 2 = 6 goats fully. Shortfall = 20 − 12 = 8 kg. Percentage shortfall = 8 ÷ 20 × 100% = 40%. This assumes equal requirements and no alternative food.
 
 2. WITHIN A SPECIES AND BETWEEN SPECIES
 Intraspecific competition occurs between individuals of the same species. Two maize plants growing close together can compete for light and minerals. Some animals of the same species compete for mates or breeding territories. When the number of individuals rises in a fixed space, many have similar needs, so pressure on a shared resource can increase.
 
 Interspecific competition occurs between different species. Weeds and maize can compete for soil water, light and nutrients. Two species may compete strongly for one resource even if their other needs differ. The result can reduce growth, reproduction or survival in one or both competitors.
+
+In a food web, follow arrows from food to feeder. If grass feeds both a rabbit and a grasshopper, they are potential competitors for grass. If a lizard eats the grasshopper, the lizard and grasshopper form a predator–prey pair. Check whether the two organisms draw on the same limited food or one feeds on the other.
+
+Read the feeding links in this grassland.
 
 Example (iii)
 Three maize seedlings share the same small pot. What type of competition occurs when the water supply is insufficient?
@@ -8694,9 +8755,9 @@ Solution
 Intraspecific competition, because the seedlings are members of the same species.
 
 Example (iv)
-A farmer removes weeds and spaces maize plants farther apart. Which type of competition can each action reduce?
+In the food web, identify a pair of potential competitors and a predator–prey pair. Predict one possible indirect effect of fewer lizards on rabbits.
 Solution
-Weed removal can reduce interspecific competition between weeds and maize. Spacing maize can reduce intraspecific competition among the maize plants.
+Rabbits and grasshoppers both eat grass. Lizards prey on grasshoppers. Fewer lizards may allow more grasshoppers to survive. If grass becomes scarce, less may remain for rabbits. Other predators or abundant rain could change that outcome.
 
 3. HOW NICHE DIFFERENTIATION REDUCES OVERLAP
 A habitat is the place where an organism lives. Its ecological niche includes the conditions it can tolerate, the resources it uses, and how and when it uses them. Two animals can occupy the same tree but feed at different heights. Their habitat overlaps, while part of their resource use differs.
@@ -8707,15 +8768,19 @@ Compare how two birds can use different parts of one tree.
 
 Two bird groups can take food from the same tree without relying on the same part of it. One may search leaves for insects while the other probes the bark. Their habitat overlaps, but that division of feeding areas reduces direct competition. Among members of one species, young and adults may also feed on different sizes of prey. When reasoning from a picture, identify the resource and the way each group uses it. Simply finding them in the same place does not establish that they compete strongly.
 
+A caterpillar chewing leaf tissue and an aphid sucking sap occupy the same plant but use it differently. Feeding on different tissues can reduce overlap. Heavy damage to the leaves can still reduce the sugars supplied to the aphid. Sharing a habitat alone tells you little about the strength of competition.
+
+Paramecium aurelia and Paramecium caudatum belong to the same genus but are different species. Competition between them is interspecific. If two species depend on exactly the same scarce resource under unchanging conditions, one may eventually eliminate the other locally. This outcome is called competitive exclusion. A decline at one site does not imply extinction everywhere.
+
 Example (v)
 Two insect-eating birds share a tree. One searches the trunk and the other searches leaf tips. Why may competition be reduced?
 Solution
 They take prey from different parts of the tree, so each uses less of the same immediate food supply.
 
 Example (vi)
-Two species use open ground at different times but both eat the same limited seeds that remain until eaten. Does the time difference guarantee no competition?
+Two species of bird eat the same seeds. One feeds at dawn and one at dusk. Does feeding at different times remove competition if no fresh seeds arrive during the day?
 Solution
-No. One species can reduce the number of seeds left for the other. Timing reduces overlap only when it changes how much they depend on the same limited supply.
+They are less likely to confront each other. The morning birds still remove seeds from a shared supply, leaving fewer for evening birds. Timing reduces interference while competition through depletion can continue.
 
 4. COMPETITION CHANGES WITH CONDITIONS AND FROM STAGE TO STAGE
 When two species depend heavily on the same scarce resource, the species that uses it more successfully under local conditions may become more common. The other can decline locally or persist where it uses a different resource. An adaptation such as a deeper root can help when moisture remains below the surface. A shallow-rooted species can still perform well where brief rains often wet only the topsoil.
@@ -8735,9 +8800,9 @@ Each species may compete better under different conditions. The relative advanta
 CHALLENGE EXAMPLES
 
 Example (ix)
-A field has weak seedling growth only where two species grow closely together. How could you distinguish a water shortage from a shortage of light?
+Species P and Q each persist alone. When they occur together, P remains numerous while Q disappears locally. At another site Q feeds on a second food and both persist. Explain the two outcomes and name one alternative cause worth checking.
 Solution
-Grow groups under the same spacing and soil conditions. In one comparison vary water while keeping light similar. In another vary light while keeping water similar. Improving growth under only one treatment gives evidence about which resource was limiting.
+The first pattern is consistent with competitive exclusion if both relied on one limiting food and P obtained it more effectively. Using a second food reduces overlap at the other site. Check whether a predator selectively removed Q at the first site before attributing its disappearance to competition.
 
 Example (x)
 In one pond, young fish feed on insects near the surface and adults of the same species eat larger prey near the bottom. When the pond shrinks, both groups start feeding on the remaining surface insects. Explain the change in competition.
@@ -8753,13 +8818,21 @@ Ecological niche — The conditions an organism can use or tolerate and its way 
 Niche differentiation — Differences in how organisms use resources or conditions.
 Resource partitioning — Use of different parts, times or types of a shared resource, reducing overlap.
 Shade tolerance — The ability to survive and grow with relatively little light.
+Heterotroph — Organism that obtains organic food from other organisms or their products.
+Exploitative competition — Indirect competition through use of a shared limited supply.
+Interference competition — Directly blocking another organism from obtaining a resource.
+Habitat — Place where an organism lives.
+Niche overlap — Extent to which organisms use the same resources under similar conditions.
+Competitive exclusion — Local loss of one competitor when another consistently outcompetes it.
+Coexistence — Continued presence of different species in the same area.
+Genus — Classification group containing closely related species.
 
 QUICK UNDERSTANDING CHECK
 1. Two maize plants compete for water. Which type of competition is this? Answer: Intraspecific competition.
 2. A weed and a maize plant compete for light. Which type is this? Answer: Interspecific competition.
 3. What is the term for how an organism uses resources and conditions in its habitat? Answer: Its ecological niche.
 4. Why can birds feeding at different heights in a tree compete less? Answer: They use different feeding areas and may take different prey.
-5. What usually happens to ground-level light when a tree canopy becomes denser? Answer: It decreases.
+5. Two animals never meet but use the same scarce food. Can they compete? Answer: Yes. Each can reduce the food left for the other.
 
 PRACTICE CONNECTION
 Name the competitors, the scarce resource and the type of competition. Then explain how a feature or change in resource use could alter the overlap.`
@@ -8772,20 +8845,30 @@ Ecological succession is a change in the types of organisms making up a communit
 
 A pioneer species establishes early on a newly exposed or disturbed site. Pioneer plants and other organisms can alter the conditions for later arrivals. For example, their dead material adds organic matter, and their cover changes the amount of light and moisture near the ground. Seeds from nearby areas, climate and later disturbances affect which species can arrive and survive.
 
+After a dry season the same grasses may turn green when rain returns. This seasonal change can happen without a change in the dominant species. In succession, the community itself changes over time. A grass-dominated plot may become a shrub-dominated plot even when observations are made in the same month each year.
+
+A stage along the sequence is a seral stage. The whole sequence is a sere. To recognise a change in dominance, compare which species supplies the greatest cover at successive dates.
+
 Example (i)
 Grasses are common first, but shrubs dominate the same field years later. Is this a change in community composition or only an increase in the size of individual grasses?
 Solution
 It is a change in community composition because different types of plants are becoming common at different times.
 
 Example (ii)
-Two abandoned plots have similar soil, but one lies beside seed-producing trees and the other is far from woodland. Could shrubs and trees appear at different rates?
+A grassland turns brown each December and green each April. In a second field, five April surveys show shrubs steadily replacing grasses. Which observation gives stronger evidence of succession?
 Solution
-Yes. Seeds may arrive more readily at the plot next to woodland. If seeds are scarce at the isolated plot, later stages may develop more slowly there.
+The second field. Comparing the same month reduces seasonal differences and reveals a change in the dominant plants. The first field may simply contain the same grasses responding to seasonal rain.
 
 2. PRIMARY SUCCESSION STARTS WHERE DEVELOPED SOIL IS ABSENT
 Primary succession begins on a surface with little or no developed soil, such as newly exposed rock or a fresh lava surface. Lichens and some microbes can establish on suitable rock surfaces. Lichens are close partnerships between a fungus and a photosynthetic partner. Weathering breaks material into smaller pieces. Dead material from early organisms can mix with mineral particles, contributing to a thin layer of soil.
 
 When enough soil and moisture are present, mosses, small herbs and other plants may establish, depending on the site. Roots and leaf litter can help build and retain soil. Larger plants may become common much later if climate and other conditions permit. The order is an example, not a compulsory route for every surface.
+
+A lichen is a close association between a fungus and a photosynthetic partner such as an alga. The fungus helps retain water and the partner makes food. Some lichens can attach to rock without roots or deep soil. Small rock fragments, trapped dust and dead remains gradually collect in cracks.
+
+Mosses can hold water among their shoots and trap more particles. As the layer thickens it can support rooted herbs. Their roots widen cracks and their dead parts add more organic matter. Heavy runoff on a steep slope can wash this material away and delay the next stage.
+
+Follow the change in the surface available to roots.
 
 Example (iii)
 Why can lichen establishment on newly exposed rock be part of primary succession?
@@ -8793,14 +8876,18 @@ Solution
 The rock starts with little or no developed soil. Lichens can establish on suitable surfaces and add organic material as they grow and die.
 
 Example (iv)
-After a long period a rocky ledge still has only a thin soil layer, while a sheltered hollow supports herbs. Give a reason why the sites may progress at different rates.
+A rocky slope supports lichens but few rooted plants. The same rock type on level ground supports mosses and herbs. Explain how slope can change the rate of succession.
 Solution
-The hollow may trap more water, mineral particles and dead material. On an exposed ledge, wind and water may remove material before enough soil develops for many herbs.
+Rain can carry fine particles and organic remains downhill. The steep surface then retains little soil or moisture for roots. Level patches retain more debris and water, making establishment easier. Lichens can remain on the slope even where little soil accumulates.
 
 3. SECONDARY SUCCESSION STARTS WHERE SOIL REMAINS
 Secondary succession occurs after a disturbance removes or changes an established community but leaves developed soil. A field abandoned after farming and a burned woodland where soil remains are common examples. Seeds, roots, soil organisms and nutrients may survive. Other species arrive from nearby areas. Because soil is already present, early plant establishment may be quicker than on bare rock.
 
 On some abandoned farmland, annual herbs and grasses cover the ground first. Perennial grasses or shrubs can become more common later. Young trees may establish among them. Where fire, grazing or cutting continues, the vegetation may remain open. A severe disturbance that strips away the soil can leave a different starting condition from a fire that only removes surface vegetation.
+
+A soil seed bank consists of viable seeds already in the ground. Even when the surface looks bare, light and rain can trigger germination. Surviving underground stems may produce shoots before any new seeds arrive. These two routes explain why a cleared farm often recovers faster than bare rock.
+
+Compare plant cover on one abandoned farm at five surveys.
 
 Compare primary and secondary succession by checking the starting surface.
 
@@ -8810,9 +8897,9 @@ Solution
 Secondary succession, because developed soil remains and some organisms or their parts may survive.
 
 Example (vi)
-After one landslide a site has exposed rock. Another landslide removes plants but leaves much of the soil. Which site is more likely to support herbs sooner?
+Read the farm graph. At which survey do shrubs first exceed grasses? Estimate when their cover becomes equal. Can the exact date be known?
 Solution
-The site with remaining soil is more likely to do so. Soil can retain water and nutrients, and may contain seeds or surviving plant parts.
+At year 4 grasses cover 50% and shrubs 30%. At year 6 grasses cover 30% and shrubs 50%. Year 6 is the first survey showing more shrub cover. The lines cross halfway, around year 5 if change was steady. There was no survey in year 5, so the date is an estimate.
 
 4. COMPETITION AND RELATIVE STABILITY IN LATER STAGES
 Early species can help later ones by trapping soil or providing shelter. They can also compete with later arrivals for light, water and space. As shrubs and trees become taller, they change the light conditions below them. Some early species decline in shade, while others persist in gaps. The species common at one stage can therefore help create conditions that favour a different group later.
@@ -8821,15 +8908,19 @@ A climax community is the relatively stable later stage described in simpler suc
 
 Disturbance can set different patches back to different stages. A fallen tree opens a bright gap in a mature forest; grasses or seedlings that need direct light may return there while shade-tolerant plants persist nearby. Relative stability means the broad community can persist even though individuals die, gaps open and colonisation continues. In an exam scenario, distinguish a local patch beginning again from the entire landscape changing at the same time.
 
+A tree falling opens a small gap. More light reaches the soil, fast-growing seedlings develop and the gap gradually closes. Across the whole forest the common species can remain much the same while individual patches change. This is dynamic stability.
+
+In a dry region, limited rainfall or repeated fire may favour persistent grassland. There is no guarantee that every site will become rainforest. Use the local climate, soil and disturbance history to judge which community can persist.
+
 Example (vii)
 Why might low-growing, sun-loving herbs become less common after shrubs establish?
 Solution
 Shrubs intercept light and compete for resources. The new shade can favour species that tolerate lower light.
 
 Example (viii)
-A mature woodland has a relatively steady mix of species, but old trees die and young ones replace them. Can the community still be relatively stable?
+In a mature woodland, 12 old trees die and 12 young trees of a different species replace them each year. Does a steady tree count prove a climax community?
 Solution
-Yes. Individual turnover can occur while the broad mix of species stays similar over time.
+No. Equal losses and additions can keep the total constant while the proportions of species change. Record the identities and abundance of the main species over many years. Relative stability of composition is stronger evidence than a stable total alone.
 
 CHALLENGE EXAMPLES
 
@@ -8852,13 +8943,21 @@ Weathering — Breakdown of rock into smaller particles or altered minerals.
 Organic matter — Material originating from living organisms or their remains.
 Disturbance — An event or activity that changes a community or its habitat.
 Climax community — A relatively stable later community in a simple succession model.
+Dominant species — Species contributing a large share of cover, numbers or biomass in a community.
+Seral stage — One community in a sequence of succession.
+Sere — Sequence of communities during succession.
+Lichen — Association between a fungus and a photosynthetic partner.
+Colonisation — Establishment of organisms in a place.
+Seed bank — Viable seeds retained in the soil.
+Viable seed — Living seed capable of germinating under suitable conditions.
+Dynamic stability — Relative stability of the whole community despite continuing local changes.
 
 QUICK UNDERSTANDING CHECK
 1. What type of succession commonly starts on newly exposed bare rock? Answer: Primary succession.
 2. What term describes a species that establishes early on a new or disturbed site? Answer: Pioneer species.
 3. What type of succession can follow a fire if developed soil survives? Answer: Secondary succession.
 4. How can tall shrubs make it harder for sun-loving herbs to grow? Answer: By shading them and reducing the light available.
-5. What is the relatively stable later stage called in a simple succession model? Answer: A climax community.
+5. A cleared site looks bare but retains soil and viable seeds. What type of succession is expected? Answer: Secondary succession because developed soil remains.
 
 PRACTICE CONNECTION
 Check whether developed soil is present before naming the type. Then explain how each stage changes resources or conditions for the next organisms.`
@@ -12591,6 +12690,21 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#557d58"><circle cx="39" cy="48" r="5"/><circle cx="78" cy="85" r="5"/><circle cx="150" cy="45" r="5"/><circle cx="194" cy="48" r="5"/><circle cx="173" cy="65" r="5"/><circle cx="149" cy="94" r="5"/><circle cx="198" cy="91" r="5"/><circle cx="374" cy="53" r="5"/><circle cx="419" cy="60" r="5"/><circle cx="393" cy="91" r="5"/></g>
         <g text-anchor="middle" font-size="14"><text x="61" y="140">2 plants</text><text x="174" y="140">5 plants</text><text x="287" y="140">0 plants</text><text x="400" y="140">3 plants</text><text x="230" y="168">Each quadrat represents 0.5 m²</text><text x="230" y="193" font-weight="700">10 plants ÷ 2 m² = 5 plants per m²</text></g>`,
         'Include empty quadrats. They add to the sampled area even though they add zero to the plant count.'),
+      figure('Compare two square gardens with the same number of plants.',
+        'Garden A is 5 metres square and B is 10 metres square. Each has 100 plants.',
+        168, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Garden A</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Garden B</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">5 m × 5 m</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">10 m × 10 m</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">100 plants</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">100 plants</text>`,
+        'Doubling both dimensions makes the area four times as large.'),
+      figure('Read the four frames as a waterleaf survey. Each frame covers 2 m².',
+        'Counts of waterleaf in four equal quadrats are six, zero, three and one.',
+        155, `
+        <rect x="12" y="12" width="98" height="98" fill="#edf6e9" stroke="#487859" stroke-width="2"/><circle cx="32" cy="38" r="8" fill="#247655"/><circle cx="60" cy="38" r="8" fill="#247655"/><circle cx="88" cy="38" r="8" fill="#247655"/><circle cx="32" cy="78" r="8" fill="#247655"/><circle cx="60" cy="78" r="8" fill="#247655"/><circle cx="88" cy="78" r="8" fill="#247655"/><text x="61" y="137" text-anchor="middle" font-size="16">Frame 1</text><rect x="124" y="12" width="98" height="98" fill="#edf6e9" stroke="#487859" stroke-width="2"/><text x="173" y="137" text-anchor="middle" font-size="16">Frame 2</text><rect x="236" y="12" width="98" height="98" fill="#edf6e9" stroke="#487859" stroke-width="2"/><circle cx="256" cy="38" r="8" fill="#247655"/><circle cx="284" cy="38" r="8" fill="#247655"/><circle cx="312" cy="38" r="8" fill="#247655"/><text x="285" y="137" text-anchor="middle" font-size="16">Frame 3</text><rect x="348" y="12" width="98" height="98" fill="#edf6e9" stroke="#487859" stroke-width="2"/><circle cx="368" cy="38" r="8" fill="#247655"/><text x="397" y="137" text-anchor="middle" font-size="16">Frame 4</text>`,
+        'Each dot represents one waterleaf plant. Other species are omitted. Count the empty frame in the area sampled.')
     ],
     'biology-population-growth-and-limiting-factors': [
       figure('Compare rapid growth with growth that slows near carrying capacity.',
@@ -12600,8 +12714,18 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M64 71h359" stroke="#8a9d8a" stroke-width="1.5" stroke-dasharray="5 4"/>
         <path d="M65 188C184 188 224 183 275 160C337 130 369 78 385 26" stroke="#aa6d39" stroke-width="3" fill="none"/>
         <path d="M65 188C113 189 153 182 181 151C219 110 233 87 274 76C310 67 350 71 419 71" stroke="#397389" stroke-width="3" fill="none"/>
-        <g font-size="14"><text transform="translate(23 167) rotate(-90)">Population size</text><text x="232" y="221">Time</text><text x="82" y="61">Carrying capacity</text><text x="238" y="40" fill="#814b1d">Exponential growth</text><text x="191" y="114" fill="#28556b">Logistic growth</text></g>`,
+        <g font-size="14"><text transform="translate(23 167) rotate(-90)">Population size</text><text x="232" y="221">Time</text><text x="82" y="61">Carrying capacity</text><text x="238" y="40" fill="#814b1d">Exponential growth</text><text x="72" y="104" fill="#28556b">Logistic growth</text></g>`,
         'These are model curves. If food, water or available space changes, the carrying capacity can also change.'),
+      figure('Read the age groups in this simplified population pyramid.',
+        'Males and females each number 30, 20, 10 and 5 in ascending age bands.',
+        253, `
+        <g text-anchor="middle" font-size="16"><text x="108" y="24">Male</text><text x="230" y="24">Age (years)</text><text x="352" y="24">Female</text><rect x="161" y="40" width="25" height="34" fill="#97c6ea"/><rect x="274" y="40" width="25" height="34" fill="#94d3b0"/><text x="230" y="63">60–79</text><text x="144" y="63">5</text><text x="316" y="63">5</text><rect x="136" y="85" width="50" height="34" fill="#97c6ea"/><rect x="274" y="85" width="50" height="34" fill="#94d3b0"/><text x="230" y="108">40–59</text><text x="119" y="108">10</text><text x="341" y="108">10</text><rect x="86" y="130" width="100" height="34" fill="#97c6ea"/><rect x="274" y="130" width="100" height="34" fill="#94d3b0"/><text x="230" y="153">20–39</text><text x="69" y="153">20</text><text x="391" y="153">20</text><rect x="36" y="175" width="150" height="34" fill="#97c6ea"/><rect x="274" y="175" width="150" height="34" fill="#94d3b0"/><text x="230" y="198">0–19</text><text x="19" y="198">30</text><text x="441" y="198">30</text><text x="230" y="242">Number of people on each side</text></g>`,
+        'Each horizontal pair represents one age group. This model community has no residents aged 80 or above.'),
+      figure('Follow species II from day 0 to day 20 before comparing the two populations.',
+        'Species I has 300, 300, 250, 150 and 100 individuals. Species II has 50, 100, 200, 350 and 350.',
+        283, `
+        <g font-size="14" text-anchor="middle"><path d="M77 228H425" stroke="#cad6df"/><text x="54" y="233">0</text><path d="M77 188H425" stroke="#cad6df"/><text x="54" y="193">100</text><path d="M77 148H425" stroke="#cad6df"/><text x="54" y="153">200</text><path d="M77 108H425" stroke="#cad6df"/><text x="54" y="113">300</text><path d="M77 68H425" stroke="#cad6df"/><text x="54" y="73">400</text><text x="77" y="249">0</text><text x="164" y="249">10</text><text x="251" y="249">20</text><text x="338" y="249">30</text><text x="425" y="249">40</text><path d="M77 66V228H427" stroke="#456078" stroke-width="2" fill="none"/><text x="250" y="273">Time (days)</text><text transform="translate(17 148) rotate(-90)">Individuals</text><text x="130" y="30" fill="#176d54">Species I · solid</text><polyline points="77,108.0 164,108.0 251,128.0 338,168.0 425,188.0" fill="none" stroke="#176d54" stroke-width="3" stroke-dasharray="0"/><circle cx="77" cy="108.0" r="4" fill="#176d54"/><circle cx="164" cy="108.0" r="4" fill="#176d54"/><circle cx="251" cy="128.0" r="4" fill="#176d54"/><circle cx="338" cy="168.0" r="4" fill="#176d54"/><circle cx="425" cy="188.0" r="4" fill="#176d54"/><text x="330" y="30" fill="#995113">Species II · dashed</text><polyline points="77,208.0 164,188.0 251,148.0 338,88.0 425,88.0" fill="none" stroke="#995113" stroke-width="3" stroke-dasharray="7"/><rect x="73" y="204.0" width="8" height="8" fill="#995113"/><rect x="160" y="184.0" width="8" height="8" fill="#995113"/><rect x="247" y="144.0" width="8" height="8" fill="#995113"/><rect x="334" y="84.0" width="8" height="8" fill="#995113"/><rect x="421" y="84.0" width="8" height="8" fill="#995113"/></g>`,
+        'The two populations were counted at the same site. A crossing of the lines shows equal estimated numbers at that time.')
     ],
     'biology-population-competition-and-niches': [
       figure('Compare how two birds can use different parts of one tree.',
@@ -12613,6 +12737,25 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M204 154l-44 19H29 M336 74l25-42h78" fill="none" stroke="#527088" stroke-width="1.5"/>
         <g font-size="14"><text x="19" y="192">Bird A searches bark</text><text x="304" y="21">Bird B searches leaves</text></g>`,
         'Using different feeding areas reduces overlap in the insects each bird is likely to find.'),
+      figure('Compare the daily grass supply with the needs of the herd.',
+        'Ten goats require two kilograms each per day. Daily supply falls from 40 to 12 kilograms.',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Wet season</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Dry season</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">10 goats</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">10 goats</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">2 kg each per day</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">2 kg each per day</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">40 kg available daily</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">12 kg available daily</text>`,
+        'The herd stays the same size. Only the amount of grass available each day changes.'),
+      figure('Read the feeding links in this grassland.',
+        'Grass feeds rabbits and grasshoppers. Grasshoppers feed lizards.',
+        195, `
+        <g fill="#dff0d2"><rect x="8" y="72" width="94" height="46" rx="8"/><rect x="173" y="15" width="142" height="46" rx="8"/><rect x="173" y="128" width="142" height="46" rx="8"/><rect x="367" y="128" width="85" height="46" rx="8"/></g>
+        <path d="M102 95L170 38l-10 2m10-2-3 10M102 95L170 151l-10-2m10 2-3-10M315 151h49l-8-6m8 6-8 6" stroke="#395b79" fill="none" stroke-width="2.5"/>
+        <g text-anchor="middle" font-size="16"><text x="55" y="101">Grass</text><text x="244" y="44">Rabbit</text><text x="244" y="157">Grasshopper</text><text x="409" y="157">Lizard</text></g>`,
+        'Arrows point from food to consumer. Find the two arrows that begin at the same food source.')
     ],
     'biology-ecological-succession': [
       figure('Compare primary and secondary succession by checking the starting surface.',
@@ -12624,6 +12767,25 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M120 77v21m-4-6 4 6 4-6 M120 135v21m-4-6 4 6 4-6 M120 193v21m-4-6 4 6 4-6 M342 77v21m-4-6 4 6 4-6 M342 135v21m-4-6 4 6 4-6 M342 193v21m-4-6 4 6 4-6" fill="none" stroke="#527088" stroke-width="1.8"/>
         <g text-anchor="middle" font-size="14"><text x="120" y="64">Bare rock with little soil</text><text x="120" y="122">Pioneers can establish</text><text x="120" y="180">Thin soil and small plants</text><text x="120" y="238">More kinds of plants</text><text x="342" y="64">Disturbance leaves soil</text><text x="342" y="122">Herbs and grasses</text><text x="342" y="180">Shrubs may establish</text><text x="342" y="238">Trees may develop</text><text x="230" y="279">Examples of possible routes under suitable conditions</text></g>`,
         'Check the top row first. The key difference is how much developed soil is present at the start.'),
+      figure('Follow the change in the surface available to roots.',
+        'A bare surface gains particles and organic matter before supporting mosses and rooted herbs.',
+        274, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Surface condition</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Possible colonisers</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Bare rock</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Crust-forming lichens</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Moist, dusty cracks</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Mosses</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Thin developing soil</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Small rooted herbs</text>
+        <rect x="7" y="220" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="249" text-anchor="middle" font-size="15">Deeper soil</text>
+        <rect x="235" y="220" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="249" text-anchor="middle" font-size="15">Shrubs where suitable</text>`,
+        'One possible sequence on rock. Water supply and loss of soil can alter the order and timing.'),
+      figure('Compare plant cover on one abandoned farm at five surveys.',
+        'Grass cover falls from 80 to 10 percent. Shrub cover rises from zero to 70 percent.',
+        283, `
+        <g font-size="14" text-anchor="middle"><path d="M77 228H425" stroke="#cad6df"/><text x="54" y="233">0</text><path d="M77 188H425" stroke="#cad6df"/><text x="54" y="193">20</text><path d="M77 148H425" stroke="#cad6df"/><text x="54" y="153">40</text><path d="M77 108H425" stroke="#cad6df"/><text x="54" y="113">60</text><path d="M77 68H425" stroke="#cad6df"/><text x="54" y="73">80</text><text x="77" y="249">0</text><text x="164" y="249">2</text><text x="251" y="249">4</text><text x="338" y="249">6</text><text x="425" y="249">8</text><path d="M77 66V228H427" stroke="#456078" stroke-width="2" fill="none"/><text x="250" y="273">Years after cultivation stopped</text><text transform="translate(17 148) rotate(-90)">Ground cover (%)</text><text x="130" y="30" fill="#176d54">Grasses · solid</text><polyline points="77,68.0 164,88.0 251,128.0 338,168.0 425,208.0" fill="none" stroke="#176d54" stroke-width="3" stroke-dasharray="0"/><circle cx="77" cy="68.0" r="4" fill="#176d54"/><circle cx="164" cy="88.0" r="4" fill="#176d54"/><circle cx="251" cy="128.0" r="4" fill="#176d54"/><circle cx="338" cy="168.0" r="4" fill="#176d54"/><circle cx="425" cy="208.0" r="4" fill="#176d54"/><text x="330" y="30" fill="#995113">Shrubs · dashed</text><polyline points="77,228.0 164,208.0 251,168.0 338,128.0 425,88.0" fill="none" stroke="#995113" stroke-width="3" stroke-dasharray="7"/><rect x="73" y="224.0" width="8" height="8" fill="#995113"/><rect x="160" y="204.0" width="8" height="8" fill="#995113"/><rect x="247" y="164.0" width="8" height="8" fill="#995113"/><rect x="334" y="124.0" width="8" height="8" fill="#995113"/><rect x="421" y="84.0" width="8" height="8" fill="#995113"/></g>`,
+        'Each point is a survey in the same month. Other plants and bare ground are omitted.')
     ],
     'biology-terrestrial-habitats': [
       figure('Compare temperature at the surface and in a burrow over the same day.',
