@@ -133,12 +133,12 @@ QUESTION_BANK.physics.push(...[
       "12.17 mm"
     ],
     "answer": 3,
-    "explanation": "The zero is past 12.1 mm. Add seven divisions of 0.01 mm to get 12.17 mm.",
+    "explanation": "The vernier zero lies between 12.1 and 12.2 mm, so start at 12.10 mm. Ten vernier divisions span nine main divisions. One vernier division is 0.09 mm, giving a least count of 0.10 − 0.09 = 0.01 mm. The seventh vernier mark lines up with the 12.8 mm mark. Add 7 × 0.01 mm to 12.10 mm to get 12.17 mm.",
     "reviewPending": true,
     "keyVerdict": "pending",
     "keyAnswer": "D",
     "answerNote": "The seventh division is reconstructed from the printed key. Verify against a clear original vernier scale.",
-    "diagram": "<img src=\"past-questions/img/physics-2016-q6.svg\" alt=\"Main scale M in mm with vernier V\" loading=\"lazy\">"
+    "diagram": "<img src=\"past-questions/img/physics-2016-q6.svg\" alt=\"Main scale in 0.1 mm steps. The vernier zero lies between 12.1 and 12.2 mm. Its seventh mark aligns with 12.8 mm.\" loading=\"lazy\">"
   },
   {
     "id": "physics-2016-q7",

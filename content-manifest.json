@@ -2540,8 +2540,8 @@
       "bytes": 38471
     },
     "teach/physics.js": {
-      "sha256": "f5b57b55e70c7cfee9e19d6ea7b82f809fee2c231f461f576659070c072611f0",
-      "bytes": 144048
+      "sha256": "966449e66ec6aad1ebdb1ea49daf5d8047c6ed7991b869c3dbd831acd1cb09eb",
+      "bytes": 144277
     },
     "past-questions/img/physics-2001-q1.svg": {
       "sha256": "fc8149384dde7e994edd40c988d30d296713f836bc10d5575108129cb829f887",
@@ -3412,8 +3412,8 @@
       "bytes": 37511
     },
     "past-questions/physics-2016.js": {
-      "sha256": "aeb6b5f194fc549521bab5d1c45e6915b7cbda83bbd65bec235d40a03bdd9451",
-      "bytes": 33407
+      "sha256": "1847e716d519cdb93e89b7577bc77456b600b8f01017e2280cba5976ec949502",
+      "bytes": 33716
     },
     "past-questions/physics-2017.js": {
       "sha256": "d45331130ec766a5209a91d38c8e0ad75026b9706d59d199c9b8900f493a88ba",
@@ -3724,8 +3724,8 @@
       "bytes": 1543
     },
     "past-questions/img/physics-2016-q6.svg": {
-      "sha256": "90a42017d1c9c26a9b8dd096e401e1371d65b080e49730af66a217b752dc086d",
-      "bytes": 2842
+      "sha256": "fe5d7cff3b9216d74d71939533df7e4e8388da64ad6bc5e0d4a66f3e37e74ff5",
+      "bytes": 1304
     },
     "past-questions/img/physics-2017-q19.svg": {
       "sha256": "0c79a5ec2f85dfa1101e59ba2b58da2d13d14b4234b2ec18e4590cdaa36cff3b",
@@ -3764,5 +3764,5 @@
       "bytes": 675
     }
   },
-  "version": "402ee54ace257cd7"
+  "version": "46becce72c07005f"
 }

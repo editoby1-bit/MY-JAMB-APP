@@ -775,7 +775,7 @@ Object.assign(window.TEACH_ME.physics, {
   "physics-2016-q3": "Vertical speed starts at zero. From h = gt²/2, t = √(100/10) = 3.16 s.",
   "physics-2016-q4": "The field there is horizontal, so its angle with the horizontal is zero.",
   "physics-2016-q5": "Parallel resistance is 200 × 300/(200 + 300) = 120 Ω. Series resistances add.",
-  "physics-2016-q6": "The zero is past 12.1 mm. Add seven divisions of 0.01 mm to get 12.17 mm.",
+  "physics-2016-q6": "The vernier zero lies between 12.1 and 12.2 mm, so start at 12.10 mm. Ten vernier divisions span nine main divisions. One vernier division is 0.09 mm, giving a least count of 0.10 − 0.09 = 0.01 mm. The seventh vernier mark lines up with the 12.8 mm mark. Add 7 × 0.01 mm to 12.10 mm to get 12.17 mm.",
   "physics-2016-q7": "Inertia resists a change of velocity. A body at rest stays there unless a net force acts.",
   "physics-2016-q8": "Half-life = ln 2/λ = 0.693/10⁻⁸ = 6.93 × 10⁷ s.",
   "physics-2016-q9": "Radio waves have the lowest frequencies listed. Since λ = c/f, their wavelengths are longest.",
