@@ -6933,15 +6933,19 @@ Homeostasis is the regulation of conditions inside an organism so they stay with
 
 In a feedback system, a receptor detects a change. A control centre receives that information and coordinates a response. An effector, such as a muscle, gland or kidney tissue, carries it out. In negative feedback, the response opposes the original change. As conditions return towards the usual range, the stimulus for the response becomes weaker.
 
+The internal environment includes the tissue fluid bathing body cells. Oxygen and nutrients move from blood through this fluid to the cells. If the fluid becomes too concentrated, cells lose water by osmosis and shrink. If it becomes too dilute, water enters them. Large temperature changes also affect the reactions controlled by enzymes.
+
+Think of a runner whose temperature rises, falls towards its usual value and then fluctuates slightly. The response takes time, so a small temporary change is compatible with successful regulation. To recognise negative feedback, ask whether the response reverses the initial disturbance. A fall in temperature followed by an increase in heat production is one example.
+
 Example (i)
 After a person starts exercising, body temperature rises slightly and sweating increases. Can homeostasis still be working?
 Solution
 Yes. A regulated condition can vary within a range. Sweating responds to the rise and helps prevent a larger increase as sweat evaporates.
 
 Example (ii)
-In a model body, a temperature receptor works and the brain sends the correct signal, but the sweat glands cannot respond. Which step of the loop fails?
+A temperature receptor detects warming and the hypothalamus sends signals. Sweat glands fail to respond, but skin arterioles widen. Which part of the control system failed? Can any cooling still occur?
 Solution
-The effector step fails. The change is detected and the instruction is sent, but the glands cannot increase sweating.
+The sweat glands are effectors. Detection and coordination have occurred. Increased skin blood flow can still promote heat loss to cooler air, although evaporative cooling from sweat is reduced.
 
 2. KEEPING CORE BODY TEMPERATURE IN RANGE
 The hypothalamus is a part of the brain that helps coordinate temperature control. It responds to information about temperature from inside the body and from the skin. When the body is too warm, sweat secretion increases. Sweat removes heat when it evaporates from the skin. In very humid air, evaporation is slower. Vasodilation is the widening of blood vessels. Widening of small vessels near the skin increases blood flow there and can help release heat when the surroundings are cooler than the skin.
@@ -6949,6 +6953,10 @@ The hypothalamus is a part of the brain that helps coordinate temperature contro
 When the body is too cold, vasoconstriction narrows small vessels supplying the skin and reduces heat loss at the surface. Shivering is rapid, involuntary muscle activity that releases heat. Raised hairs can trap an insulating layer of air in furry mammals. This effect is small in humans. Seeking shade or putting on a coat also changes how much heat the body gains or loses.
 
 Compare the body’s responses when core temperature rises and when it falls.
+
+Blood carries heat from active muscles to the surface. When arterioles supplying the skin widen, more warm blood reaches superficial capillaries. Heat can then pass to cooler surroundings. In cold conditions the arterioles narrow. Less heat reaches the surface even though the blood inside the body stays warm.
+
+Evaporation requires energy. When liquid sweat changes to vapour it takes heat from the skin. Sweat dripping to the ground gives little evaporative cooling. Moving air removes the humid layer next to the skin, allowing more water to evaporate. Shivering works differently. Repeated muscle contractions increase the use of energy and produce heat even when the person stays in one place.
 
 Example (iii)
 How does shivering help in cold surroundings?
@@ -6967,22 +6975,32 @@ ADH makes the collecting ducts in the kidneys more permeable to water, so more w
 
 Trace the kidney response after water loss.
 
+Water passes out of the blood during filtration at the glomerulus. Reabsorption is movement from the kidney tubule back to blood. The amount filtered and the amount finally lost therefore differ. ADH increases the number of water channels in collecting duct cells. Water can then move by osmosis into the concentrated tissue fluid around the ducts and return to the blood.
+
+Compare two kidneys receiving equally concentrated blood after water loss.
+
+Without enough ADH, the ducts remain relatively impermeable to water. A large volume of dilute urine can be lost even while the body is short of water. The urine is dilute because much water stayed in the tubule. The blood becomes more concentrated because that water left the body.
+
 Example (v)
 What usually happens to urine volume and concentration when ADH release increases?
 Solution
 Urine volume decreases and concentration increases because more water is returned to the blood.
 
 Example (vi)
-After a large drink, a learner predicts that the kidneys reabsorb more water because there is more water in the body. What does feedback predict instead?
+In two kidney models, 100 mL of fluid enters the final ducts in the same interval. A returns 94 mL of water to blood and B returns 70 mL. Assuming no other volume changes, which shows the stronger ADH effect? Compare the output if both excrete the same mass of dissolved substances.
 Solution
-The extra water can make the blood less concentrated, so less ADH is released. Less water is reabsorbed from the collecting ducts and more dilute urine is produced.
+Output = volume entering − volume reabsorbed.
+A gives 100 − 94 = 6 mL. B gives 100 − 70 = 30 mL.
+A reabsorbs more water, consistent with stronger ADH action. The same mass of solute occupies one fifth of the volume, so A produces urine five times as concentrated.
 
 4. SALT BALANCE AND THE ROLE OF ALDOSTERONE
 Sodium is an important dissolved ion in body fluids. Salt is taken in with food and lost through urine and sweat. The kidneys can change how much sodium they return to the blood. Aldosterone is a hormone from the adrenal cortex. It increases sodium reabsorption in parts of the kidney tubules. Its release can increase when blood volume or pressure falls, and it also responds to changes in blood potassium. Water can follow retained sodium where the tissue allows it to pass.
 
 ADH chiefly adjusts water reabsorption. Aldosterone chiefly adjusts sodium reabsorption and helps control potassium balance. A person can lose both salt and water during heavy sweating. Thinking about which substance is being conserved helps explain the roles of the two hormones.
 
-Water and salt balance are linked, so first say which change the body is responding to. When water is short, concentrated blood can prompt more ADH, and the kidney conserves water. When the body needs to conserve sodium, aldosterone promotes sodium reabsorption in parts of the kidney. Water can follow retained sodium under suitable conditions. A question about sodium loss often points to aldosterone. A question about how easily water crosses the collecting duct usually points to ADH.
+Concentration depends on both the amount of dissolved salt and the volume of water. Imagine 6 g of salt in 2 litres of water. The concentration is 3 g per litre. Losing 1 litre of pure water leaves 6 g per litre even though no salt has entered. This simplified model explains how blood can become more concentrated during water loss. Sweat itself contains salts too.
+
+Consider a marine bony fish adapted to salty water. In seawater it tends to lose water and gains salts. Many marine fish drink water and remove excess salts through their gills. Fresh water is hypotonic to the body fluids, meaning it contains fewer dissolved particles. Water now tends to enter across the gills and salts tend to leave. A species unable to adjust may suffer harmful swelling and salt imbalance. Freshwater fish normally cope by passing large amounts of dilute urine and taking up ions at the gills.
 
 Example (vii)
 Which hormone directly promotes sodium reabsorption in kidney tubules?
@@ -6990,9 +7008,9 @@ Solution
 Aldosterone, produced by the adrenal cortex.
 
 Example (viii)
-A kidney model reabsorbs more water from its collecting ducts while the amount of sodium returned stays the same. Which hormone action does that model best show?
+A marine fish adapted only to seawater is moved into fresh water. A pupil predicts that water will leave the fish because the surrounding water contains less salt. Check the direction and explain the danger.
 Solution
-It best shows ADH increasing water reabsorption. The observation does not show increased sodium reabsorption, the direct effect usually associated with aldosterone.
+The more dilute fluid is outside. Water tends to move into the fish across permeable surfaces while ions tend to escape. If the fish cannot eliminate enough water and conserve salts, its body fluids become too dilute and cells may swell.
 
 CHALLENGE EXAMPLES
 
@@ -7015,13 +7033,21 @@ Vasoconstriction — Narrowing of blood vessels.
 Osmoregulation — Regulation of water and dissolved substances in body fluids.
 ADH — A hormone that increases water reabsorption from kidney collecting ducts.
 Aldosterone — An adrenal hormone that promotes sodium reabsorption in the kidneys.
+Tissue fluid — Liquid surrounding body cells through which materials are exchanged with blood.
+Receptor — A structure that detects a change.
+Effector — A tissue or organ carrying out a response.
+Hypothalamus — Brain region involved in regulating temperature and body water.
+Evaporation — Change of liquid into vapour that takes in heat.
+Shivering — Rapid involuntary muscle contractions that generate heat.
+Reabsorption — Return of useful substances and water from kidney tubules to blood.
+Hypotonic solution — A solution with a lower effective solute concentration than the fluid being compared.
 
 QUICK UNDERSTANDING CHECK
 1. What kind of feedback opposes the original change? Answer: Negative feedback.
 2. Which brain region helps coordinate body temperature control? Answer: The hypothalamus.
 3. Which change reduces blood flow near the skin when cold? Answer: Vasoconstriction.
 4. What hormone helps the kidney collecting ducts reabsorb more water? Answer: ADH.
-5. Which hormone promotes sodium reabsorption in the kidneys? Answer: Aldosterone.
+5. Why can a lack of ADH cause dehydration despite dilute urine? Answer: Too little water returns to the blood and a large volume leaves in urine.
 
 PRACTICE CONNECTION
 Identify the condition that changed, then trace the control signal and the effector’s action. Check that the final effect opposes the starting change.`
@@ -7034,20 +7060,36 @@ Ecology is the study of how organisms interact with one another and with their s
 
 An abiotic factor is a non-living condition such as light, temperature or soil moisture. A biotic factor comes from living organisms, such as food supply, predators or competition. A species can survive or reproduce over a range of values for a factor. Conditions close to the most favourable value often support better growth. Different species have different ranges, so conditions that favour one may limit another.
 
+Start with one pond. One tilapia is an individual. All tilapia of the same species there at the same time form a population. All populations of fish, algae, insects and other organisms together form a community. Include their interactions with water, light, oxygen and mud and you have an ecosystem. The biosphere includes all parts of Earth where life occurs.
+
+An aquatic habitat is in water. A terrestrial habitat is on land. The hydrosphere includes Earth’s water, the atmosphere is the surrounding air and the lithosphere is the rigid outer part of Earth. A frog can use both pond and land habitats. Its niche describes how it lives, including its food, activity and relationships with other organisms.
+
+Read the response of a population to temperature.
+
+The optimum is the condition giving the best result for the particular feature measured. The tolerance range extends across conditions where the organism can survive. Near the limits, organisms may survive under physiological stress but breed poorly. A graph of offspring alone cannot tell you whether the parents died.
+
 Example (i)
 A plant is found at only two of five sites, with 30 individuals at one of them. Which information describes its distribution and which describes its abundance?
 Solution
 The two sites show its distribution. The count of 30 is a measure of abundance at one site.
 
 Example (ii)
-A plant grows best at an intermediate soil moisture and stops growing in both very dry and waterlogged soil. What does that show about its requirements?
+Use the temperature graph. Which tested temperature gave the best breeding result? Do the two zero readings prove that the adults could not survive?
 Solution
-It has a range of suitable soil moisture levels and a more favourable part of that range. Increasing moisture helps only up to a point.
+The peak is at 25 °C with 16 offspring. Counts fall on either side. At 15 °C and 35 °C there are no offspring, but the vertical axis records offspring. Adult survival would need a separate count.
 
 2. WEATHER, ALTITUDE AND LAND CONDITIONS
 Temperature influences enzyme activity and rates of growth. Rainfall affects how much water is available. Relative humidity describes how much water vapour the air contains compared with the maximum it could hold at the same temperature. High humidity can slow water loss. Wind can speed evaporation, move pollen or seeds, and bring drying air from a particular direction.
 
 Altitude is height above sea level. Higher land is often cooler, but wind and exposure can also change, so a plant’s distribution can reflect several linked factors. Edaphic means relating to the soil. Soil texture, water content, drainage, mineral supply and pH affect roots. A pH below 7 is acidic, and a pH above 7 is alkaline. Soil pH can affect which nutrients plants can take up.
+
+After heavy rain, a sandy site can drain rapidly while a clay-rich depression stays waterlogged. Roots in the depression may lack oxygen for respiration. On the sandy site, roots may run short of water later. The same rainfall can therefore favour different plants in the two soils.
+
+A hygrometer measures relative humidity as a percentage. In a wet-and-dry bulb hygrometer, evaporation cools the wet bulb. In dry air more water evaporates, giving a larger difference between the readings at the same dry-bulb temperature. Use a humidity table to convert the readings to a percentage.
+
+Distinguish the rotating cups from the direction pointer.
+
+An anemometer measures wind speed, often in metres per second. A wind vane points towards the direction from which wind comes. A barometer measures atmospheric pressure. Position a rain gauge upright in an open area clear of roofs and trees. Record rainfall depth in millimetres over a stated interval. Measure air temperature with a shaded, ventilated thermometer to reduce heating by direct sunlight.
 
 Example (iii)
 Why might a plant with poor tolerance of dry conditions grow better in a sheltered hollow than on a windy ridge?
@@ -7055,9 +7097,11 @@ Solution
 The hollow may lose water more slowly and stay moister. Wind on the ridge can increase water loss from plants and soil.
 
 Example (iv)
-Two sites receive similar rainfall. One has coarse sandy soil and the other has finer soil that retains more water. Why might the site with sandy soil support fewer moisture-loving plants?
+Two weather stations have the same dry-bulb reading of 30 °C. The wet bulbs read 28 °C at P and 22 °C at Q. Which site has higher relative humidity? Where might an exposed leaf lose water faster if other factors are equal?
 Solution
-Rainfall measures water arriving at a site. Coarse soil can drain rapidly, leaving less water available to roots despite similar rain.
+Wet-bulb depression = dry reading − wet reading.
+P gives 30 − 28 = 2 °C. Q gives 30 − 22 = 8 °C.
+Less evaporative cooling at P indicates higher humidity. Drier air at Q favours faster water loss. The differences are temperatures, not percentages.
 
 3. WATER CONDITIONS AND FIELD INSTRUMENTS
 Salinity is the amount of dissolved salts in water. It helps distinguish freshwater, brackish water and seawater. Brackish water has a salt content between that of typical fresh water and seawater. Changes in salinity can affect water movement across the bodies of aquatic organisms. Turbidity is cloudiness caused by suspended particles. In turbid water, less light can penetrate, which can limit photosynthesis below the surface.
@@ -7066,7 +7110,9 @@ A Secchi disc measures water transparency. Lower the disc until it disappears, t
 
 Read the Secchi disc at the two visibility depths.
 
-Choose a measuring instrument to match the variable. A Secchi disc records the depth at which a disc disappears from view and gives a measure of water clarity. A shallow reading can occur when sediment or microbes reduce clarity. It does not directly measure salinity or oxygen. When comparing two ponds, take repeated readings at comparable sites and note lighting and disturbance. In a field question, match the instrument to the result and then give a biological reason why that result may affect where organisms live.
+In a turbid pond suspended particles scatter and absorb light. Less light reaches deeper phytoplankton, the microscopic organisms that photosynthesise in the water. Reduced photosynthesis can limit their growth even where mineral nutrients are plentiful. A shallow Secchi depth indicates poor transparency. To distinguish suspended mud from a dense algal population, inspect the water as well.
+
+Compare ponds at similar times and under similar lighting. Repeat readings at several positions. Use a pH meter for acidity and a dissolved oxygen meter for oxygen. The Secchi disc cannot supply either reading. Near a factory, compare water upstream and downstream and repeat the comparison before attributing a change to a discharge.
 
 Example (v)
 The disc disappears at 80 cm and reappears at 60 cm. What is the Secchi depth?
@@ -7074,14 +7120,18 @@ Solution
 Secchi depth = (80 cm + 60 cm) ÷ 2 = 70 cm.
 
 Example (vi)
-A rainfall study compares two sites. Which instruments would show whether lower relative humidity and higher wind speed accompany the same amount of rainfall?
+A station records 6 m/s, south-west, 74% and 1,010 hPa. Identify the instruments. In which direction would light seeds tend to drift?
 Solution
-Use a rain gauge for rainfall, a hygrometer for relative humidity and an anemometer for wind speed. Record the values at comparable intervals.
+The anemometer gives speed, the wind vane gives direction, the hygrometer gives relative humidity and the barometer gives pressure. A south-west wind arrives from the south-west, so seeds tend to move towards the north-east.
 
 4. BIOTIC FACTORS AND EVIDENCE IN THE FIELD
 A suitable physical environment may still lack a species if its food is scarce or predators and competitors are common. Human actions can change both living and non-living conditions. Removing trees changes the distribution of organisms that depend on them and also changes shade, wind exposure and soil moisture.
 
 A transect is a line along which observations are made, often across a changing habitat. A quadrat is a frame enclosing a known area used to sample plants and other organisms that stay in place. Place quadrats at set intervals along a transect to see how abundance changes from a wet bank to drier ground. Compare several samples and record more than one factor. A pattern in field data suggests where to look for causes and can be followed up with a controlled test.
+
+A line across a riverbank lets you relate changes in plant numbers to distance from water. Place equal quadrats at regular distances along several lines. For a general estimate across a whole field, random positions reduce the temptation to select especially green patches. Use the same frame size and counting rule.
+
+When trees are cleared, light at ground level may increase and the soil may lose moisture faster. A shade-loving fern could decline while grasses spread. Human activity is the initial biotic influence. Light and soil moisture are abiotic conditions through which it can act.
 
 Example (vii)
 Which method shows how a plant’s abundance changes from a path into shaded woodland?
@@ -7101,9 +7151,11 @@ Solution
 The clearer pond is more likely to transmit enough light to that depth. A direct reading of underwater light and information about the plants, water chemistry and bottom material would improve the prediction.
 
 Example (x)
-In four equal quadrats near water, a species has counts of 8, 4, 0 and 0. At four drier sites, counts are 3, 3, 3 and 3. Compare the patterns.
+Four equal quadrats along a bank contain 12, 0, 0 and 0 plants of species P and 3, 3, 3 and 3 of Q. Compare total abundance and frequency of occurrence.
 Solution
-Both groups contain 12 individuals, an average of 3 per quadrat. Near water the species is clustered in two of four samples. In drier ground it occurs in all four samples at equal counts.
+Both samples contain 12 individuals. Frequency = occupied quadrats ÷ all quadrats × 100%.
+P occupies 1 ÷ 4 × 100% = 25%. Q occupies 4 ÷ 4 × 100% = 100%.
+Q is more widely distributed in this sample despite equal totals. More transects would show whether this pattern holds across the bank.
 
 DEFINITION OF TERMS
 Ecology — The study of interactions among organisms and their surroundings.
@@ -7117,13 +7169,23 @@ Salinity — The concentration of dissolved salts in water.
 Secchi depth — A measure of water transparency based on how deep a standard disc can be seen.
 Transect — A line along which field observations or samples are taken.
 Quadrat — A frame enclosing a known area for sampling organisms.
+Population — Members of one species living in an area at the same time.
+Community — All populations of different species living together in an area.
+Ecosystem — A community interacting with its physical environment.
+Biosphere — All regions of Earth supporting life.
+Niche — The way an organism uses resources and interacts with its surroundings.
+Optimum — The condition giving the best result for a specified activity.
+Hygrometer — Instrument for measuring relative humidity.
+Anemometer — Instrument for measuring wind speed.
+Wind vane — Instrument showing the direction from which wind blows.
+Barometer — Instrument for measuring atmospheric pressure.
 
 QUICK UNDERSTANDING CHECK
 1. Is soil pH a biotic or an abiotic factor? Answer: An abiotic factor.
 2. Which instrument measures rainfall? Answer: A rain gauge.
 3. What term means the concentration of dissolved salts in water? Answer: Salinity.
 4. When water is cloudier, does its Secchi depth generally increase or decrease? Answer: It decreases.
-5. What tool encloses a fixed area for sampling plants? Answer: A quadrat.
+5. A graph shows no offspring at one temperature. Does this prove all adults died? Answer: No. Breeding and survival are different measurements.
 
 PRACTICE CONNECTION
 Choose instruments by the quantity measured. When explaining a distribution pattern, match each proposed cause to evidence from the site.`
@@ -7136,10 +7198,18 @@ An ecological interaction occurs when organisms affect one another. Biologists o
 
 In mutualism, both partners benefit. A leguminous plant supplies sugars to bacteria living in root nodules. The bacteria convert nitrogen gas into compounds from which the plant can obtain usable nitrogen. Bees visiting some flowers obtain food while transferring pollen, an interaction that can benefit both. Cooperation is working together for a benefit. It can occur within one species, as when social insects share tasks. A brief cooperative encounter does not need to be a close living association.
 
+In a cowpea root nodule, nitrogen-fixing bacteria such as Rhizobium obtain food and a protected place to live. The plant gains usable nitrogen for making amino acids. A mycorrhiza is a different partnership. Fine fungal threads extend beyond the root and improve access to water and minerals such as phosphate. The fungus receives organic food made by the plant.
+
+Trace what each partner supplies in a lichen.
+
+In a typical lichen, a fungus surrounds photosynthetic cells such as green algae. The fungus holds water and provides shelter. The algal cells make carbohydrates, some of which pass to the fungus. In green Hydra, algae living in animal cells also supply products of photosynthesis. The algae gain shelter, carbon dioxide and mineral nutrients.
+
+Some termites shelter protozoa that help break down cellulose in wood. The termite obtains products of digestion and the protozoa receive food and a suitable habitat. Microbes in the rumen of cattle also help digest plant fibre. Both examples involve an exchange of benefits. When both symbiosis and mutualism occur in a question, ask whether the question seeks the broad association or the precise effect on both partners.
+
 Example (i)
-A fungus supplies a plant with mineral nutrients and receives sugars from the plant. What interaction does this describe?
+A cowpea plant has nodules on some roots and fungal threads around others. Both partners receive sugars. Which partner helps supply usable nitrogen and which extends the area for absorbing phosphate?
 Solution
-Mutualism. Both partners get a benefit.
+Nitrogen-fixing bacteria in the nodules convert atmospheric nitrogen into usable compounds. The mycorrhizal fungus reaches beyond the root surface and absorbs minerals. Both relationships are mutualistic, but their contributions differ.
 
 Example (ii)
 Two members of the same ant colony work together to carry food. Why does cooperation fit better than symbiosis in the broad sense used here?
@@ -7153,7 +7223,11 @@ In parasitism, a parasite benefits by obtaining resources from a living host, wh
 
 Compare the effects on each partner before naming the interaction.
 
-Identify two effects before choosing the name. Let the first organism receive a benefit. If the second also benefits, the interaction fits mutualism. If measurements show no clear effect on the second, a cautious classification is commensalism. If the second loses resources or suffers damage, parasitism may fit. Amensalism describes one being harmed while no effect is apparent on the other. An association such as living on a tree cannot be classified from location alone. Ask which organism gains or loses and how you could tell.
+Compare two plants on an orange tree. An epiphytic orchid uses a branch to reach light. Mistletoe has special absorbing structures called haustoria that penetrate host tissues and tap water and mineral salts. Green mistletoe can photosynthesise, yet the withdrawal of resources still harms the host. It is a partial parasite.
+
+A tick feeding on the outside of a mammal is an ectoparasite. A tapeworm inside the intestine is an endoparasite. Location distinguishes them. Both depend on a living host. In contrast, a remora receiving transport and scraps from a shark is an example of commensalism when the shark experiences no appreciable effect.
+
+A cattle egret may take insects stirred up by grazing cattle. If only the bird benefits, the association is commensalism. If the bird removes harmful ticks and the cattle benefit, that particular interaction is mutualism. Use the behaviour described in the question.
 
 Example (iii)
 An orchid uses a tree branch for support, and the tree shows no measurable effect. Name the interaction.
@@ -7161,14 +7235,18 @@ Solution
 Commensalism. The orchid benefits from support, and the tree is largely unaffected.
 
 Example (iv)
-A second plant also grows on a tree, but it taps into the tree’s tissues, removes water and reduces the tree’s growth. Why is the second relationship different?
+A green plant on a tree makes sugars in its own leaves. Its haustoria enter the tree and withdraw water. A second plant merely rests on a branch. Classify each relationship.
 Solution
-The second plant benefits while the tree is harmed, so it is parasitism. Sharing a tree as a location gives insufficient evidence by itself.
+The first is partial parasitism, as in mistletoe. Making sugars does not remove its dependence on the host for water. The second is commensalism if the support benefits it and the tree is unaffected.
 
 3. COMPETITION AND PREDATION
 Competition occurs when organisms use the same limiting resource. Plants may compete for light, water, minerals or growing space. Competition can occur within one species or between species. When weeds crowd crop seedlings, both can compete for water and light. Removing some weeds can leave more resources available to the crop.
 
 Predation occurs when an animal catches and consumes another organism. A frog feeding on a grasshopper is a predator and the grasshopper is its prey. Predators can affect both prey abundance and where prey spend time. For example, prey may move into shelter more often where predators are common.
+
+Intraspecific competition occurs within a species, as when two maize plants draw from the same limited water supply. Interspecific competition occurs between species, as when maize and weeds compete for light. Both can grow less than they would alone, even if one competitor eventually dominates.
+
+Predation and parasitism both give a gain to one partner and a loss to the other. Follow the feeding relationship over time. A frog catches and eats successive insects. A tick remains attached and takes meals from a living host. The signs alone cannot distinguish these two interactions.
 
 Example (v)
 Two grasses grow close together and both need the same limited supply of light. What interaction is likely?
@@ -7176,14 +7254,18 @@ Solution
 Competition. Both plants use a resource that is in short supply.
 
 Example (vi)
-In a pond with more fish that eat insect larvae, most surviving larvae occur among dense plants. How could predation affect distribution as well as abundance?
+A hawk eats rats. A tick takes blood from a rat. Several rats use the same limited store of grain. Classify all three interactions and explain why two share the same signs.
 Solution
-The fish can reduce total larval numbers and make open water riskier. Larvae may survive better or spend more time in dense plants that provide shelter.
+The hawk kills prey, so this is predation. The tick feeds from a living host, so this is parasitism. Both have a beneficiary and a harmed organism. The rats compete within their own species for scarce grain, reducing what each can obtain.
 
 4. SAPROPHYTIC NUTRITION AND DECOMPOSITION
 Saprophytic or saprotrophic nutrition is feeding on dead organic material. Many fungi and bacteria release enzymes onto dead matter and absorb soluble products after digestion outside their bodies. A mushroom growing on a rotting log may obtain nutrients this way. A parasite, by comparison, obtains resources from a living host.
 
 A detritivore such as a millipede or earthworm ingests bits of dead material. This can break the material into smaller pieces. Decomposer fungi and bacteria continue its chemical breakdown. This activity helps return mineral nutrients to the soil or water. It can depend on conditions such as moisture, temperature and oxygen availability.
+
+A fungus feeding on a dead branch releases enzymes outside its body. Large molecules are broken into smaller soluble substances that the fungal threads absorb. This is extracellular digestion. As decomposers use the material, some organic nutrients are converted into inorganic forms such as ammonium. This release is called mineralisation. Roots can take up mineral ions from soil again.
+
+A fungus on a living plant could be a parasite, a mutualist or a decomposer feeding on a dead patch. Identify the material actually supplying its food before assigning a relationship.
 
 Example (vii)
 Which organism uses saprotrophic nutrition in the usual school-level example, a fungus absorbing products from a rotting log or a tapeworm feeding in a living animal?
@@ -7198,9 +7280,12 @@ The earthworm takes small pieces into its gut. The fungus releases enzymes onto 
 CHALLENGE EXAMPLES
 
 Example (ix)
-Organism A improves when organism B is present. B grows less than when kept alone. In a second pair, C improves when D is present and D shows no measurable change. Classify both pairs.
+A seedling produces 12 g of dry mass alone and 18 g with a fungus. The fungus produces 4 g alone and 6 g with the seedling. Compare the percentage changes. What would you conclude if the fungal value instead fell to 2 g?
 Solution
-A benefits while B is harmed, a pattern that fits parasitism if A obtains resources from the living B. C benefits while D is largely unaffected, which fits commensalism. The behaviour observed helps distinguish parasitism from other ways one organism might harm another.
+Percentage change = (mass together − mass alone) ÷ mass alone × 100%.
+Seedling = (18 − 12) ÷ 12 × 100% = 50% gain.
+Fungus = (6 − 4) ÷ 4 × 100% = 50% gain.
+Both gain, supporting mutualism under these conditions. A fall from 4 g to 2 g would show a 50% loss for the fungus. That would rule out mutual benefit. More evidence would be needed to identify how it was harmed.
 
 Example (x)
 Seedlings gain more dry mass after nearby weeds are removed. The weeded plots also receive more light. How could you test whether the extra light contributed to the gain?
@@ -7217,13 +7302,23 @@ Competition — Use of the same limiting resource by organisms.
 Predation — A feeding interaction in which a predator catches and consumes prey.
 Saprotrophic nutrition — Obtaining nutrients by digesting dead organic material outside the body and absorbing the products.
 Detritivore — An animal that feeds by taking in pieces of dead organic material.
+Mycorrhiza — Association between a fungus and plant roots.
+Root nodule — Swelling on a root that can house nitrogen-fixing bacteria.
+Lichen — Close association of a fungus with a photosynthetic partner.
+Epiphyte — A plant using another plant as support without taking its nutrients directly.
+Haustorium — Absorbing structure through which a parasite obtains resources from its host.
+Ectoparasite — Parasite feeding on the outside of a host.
+Endoparasite — Parasite living inside a host.
+Intraspecific competition — Competition among members of one species.
+Interspecific competition — Competition between different species.
+Mineralisation — Conversion of nutrients in organic matter into inorganic forms.
 
 QUICK UNDERSTANDING CHECK
 1. What interaction benefits both partners? Answer: Mutualism.
 2. What is a living organism used by a parasite called? Answer: A host.
 3. Two plants need the same scarce soil water. What interaction is likely? Answer: Competition.
 4. What interaction harms one partner while leaving the other largely unaffected? Answer: Amensalism.
-5. What type of nutrition involves absorbing products of digestion from dead organic matter? Answer: Saprotrophic nutrition.
+5. Why can green mistletoe be a parasite? Answer: It withdraws water and minerals from a living host even though it makes sugars.
 
 PRACTICE CONNECTION
 Identify what each organism gains or loses. For an interaction involving food, check whether the source is a living host, living prey or dead material.`
@@ -7235,6 +7330,10 @@ Identify what each organism gains or loses. For an interaction involving food, c
 A producer, such as a green plant or an alga, makes organic food from simple substances. In most familiar habitats, producers use sunlight for photosynthesis. A consumer obtains food by eating organisms or their products. A food chain shows one route by which food and energy pass through organisms. The arrow points from the organism that is eaten to the organism that eats it.
 
 A trophic level is a feeding position. Producers occupy the first level. Primary consumers eat producers and occupy the second level. Secondary consumers feed on primary consumers, and tertiary consumers feed on secondary consumers. An omnivore eats both plant and animal food and may occupy different levels in different chains.
+
+Write the producer as level 1 before numbering consumers. In maize → grasshopper → lizard → hawk, the grasshopper is consumer number 1 but occupies level 2. The hawk is consumer number 3 and occupies level 4. The difference of one comes from counting the producer.
+
+A grazing chain begins with a living producer. A detritus chain begins with dead organic matter, for example fallen leaves → earthworm → bird. The leaves contain chemical energy captured by the plant before they fell. The Sun supplies most ecosystems with energy but is outside the numbered feeding levels.
 
 Example (i)
 In grass → grasshopper → frog → snake, what does the arrow from grasshopper to frog show?
@@ -7253,42 +7352,65 @@ When a food source declines, a consumer has less of that food available. A preda
 
 Trace more than one feeding route through the grassland food web.
 
+Trace the two ways energy reaches the snake. Grass → mouse → snake has two transfers. Grass → grasshopper → frog → snake has three. A single species can occupy more than one trophic level even in the same habitat.
+
+For a population question, follow an arrow forwards to see which consumer loses a food source. Then look backwards to see which food organism may face less feeding pressure. A change in rainfall, disease or another prey species can alter the outcome, so distinguish a likely immediate effect from a guaranteed long-term result.
+
 Example (iii)
 In the grassland web, name two food sources that can support the snake.
 Solution
 Frogs and mice.
 
 Example (iv)
-Grasshoppers decline but mouse numbers stay steady. Explain one possible effect on frogs and why the effect on snakes is less certain.
+A snake eats a mouse on one day and a frog on another. Using only the web shown, classify the snake on each route. Why might fewer grasshoppers affect one route first?
 Solution
-Frogs may have less prey and decline if they lack alternatives. Snakes may have fewer frogs to eat but can still use mice, so their response depends on how well the remaining food supports them.
+The mouse feeds on grass. The snake eating it is a secondary consumer at level 3. The frog eats grasshoppers, so the snake eating the frog is a tertiary consumer at level 4. Fewer grasshoppers directly reduce food for frogs. The mouse route can still supply energy.
 
 3. WHY LESS ENERGY REACHES HIGHER LEVELS
 Organisms use some of the energy in food for movement, growth and other life processes. Energy released in respiration eventually passes to the surroundings as heat. Consumers may also fail to eat or digest all of the available material. Only the energy stored in new tissue and other organic material can be passed on when that material is consumed.
 
 Transfer efficiency = energy gained by the next trophic level ÷ energy available at the previous level × 100. The efficiency varies between ecosystems and feeding levels. If a question supplies a value, calculate with that value. Shorter food chains lose energy at fewer feeding transfers before it reaches the final consumer.
 
-Imagine producers store 10,000 kJ in new tissue and herbivores store 1,000 kJ after feeding. Transfer efficiency is the energy stored at the receiving level divided by the energy at the previous level, multiplied by 100. Here it is 10%. Much of the rest is used in respiration, left uneaten or passed out as waste. Decomposers can use some energy in dead matter and waste. Nutrients can return to living organisms later. Energy enters from a source and leaves the system as heat.
+Follow the energy stored in new plant material through three transfers.
+
+At each step use the amount that reached the preceding level. A transfer of 10% is an example, not a fixed rule. If the first transfer passes 10% and the second passes 20%, the final share is 0.10 × 0.20 = 0.02, or 2% of the original amount.
+
+Separate energy consumed from energy stored in new tissue. A caterpillar may eat a leaf yet pass some material out in its droppings. Some absorbed food is used in respiration. Only the portion built into new caterpillar tissue contributes to its production. Dead tissue and waste can supply decomposers. Heat dissipated to the surroundings cannot be passed on as food.
 
 Example (v)
-Producers store 5,000 kJ of energy and primary consumers gain 600 kJ. What is the transfer efficiency?
+Use the diagram to calculate each transfer efficiency. Is the same percentage passed on at every step?
 Solution
-Transfer efficiency = 600 ÷ 5,000 × 100 = 12%.
+Transfer efficiency = energy stored at the next level ÷ energy stored at the previous level × 100%.
+Grass to grasshopper = 2,000 ÷ 20,000 × 100% = 10%.
+Grasshopper to frog = 400 ÷ 2,000 × 100% = 20%.
+Frog to snake = 40 ÷ 400 × 100% = 10%.
+The middle step transfers a larger percentage even though the amount passed on is smaller than in the first step.
 
 Example (vi)
-Plants store 20,000 kJ. Herbivores gain 10% of that energy and predators gain 15% of the herbivores’ energy. How much energy do the predators gain?
+A caterpillar eats food containing 800 kJ. It passes 200 kJ in droppings and uses 480 kJ in respiration. Assume the rest becomes new tissue. What percentage of the food eaten is stored?
 Solution
-Herbivores gain 20,000 × 0.10 = 2,000 kJ. Predators gain 2,000 × 0.15 = 300 kJ.
+Energy stored = energy eaten − energy in droppings − energy used in respiration.
+Stored = 800 − 200 − 480 = 120 kJ.
+Percentage stored = 120 ÷ 800 × 100% = 15%.
+Using 600 kJ as the denominator would answer a different question about the share of absorbed energy stored.
 
 4. ECOLOGICAL PYRAMIDS AND DECOMPOSERS
 A pyramid of numbers shows how many organisms are at each level. It can be wider at a consumer level, for example when one large tree supports many insects. A pyramid of biomass shows the mass of living material at each level at a particular time. In some aquatic systems, fast-growing algae replace themselves rapidly, so their biomass at a particular moment can be smaller than that of their consumers.
 
 A pyramid of energy compares energy flow at each level over the same area and time. The amount available decreases at each transfer, so the energy pyramid stays upright. Decomposers act on dead material from every trophic level. Nutrients released during breakdown can return to producers. Energy flows through the web and eventually dissipates as heat, so continued energy input is needed.
 
+Read the units before judging a pyramid. Individuals per square metre describe abundance. Grams of dry material per square metre describe standing biomass. Kilojoules per square metre per year describe energy flow. A single microscopic alga may have very little mass, while a large population of algae can support many consumers.
+
+Compare the counts and dry masses for one tree and its caterpillars.
+
+A biomass measurement is like a count taken on one date. In a pond, phytoplankton may grow and be eaten so quickly that the small mass present at noon has already replaced much of the material consumed that morning. Production measures what was made over time. Rapid replacement explains how a small standing crop can feed a larger mass of grazers.
+
 Example (vii)
-One tree supports hundreds of caterpillars. Which pyramid can show a wider consumer level simply from that information?
+One tree has a dry mass of 80 kg. It supports 400 caterpillars averaging 2 g dry mass each. Which pyramid has a wider consumer level? Show the conversion.
 Solution
-A pyramid of numbers, because it counts individual organisms.
+Total consumer biomass = number × mean dry mass.
+400 × 2 g = 800 g = 0.8 kg.
+The caterpillars outnumber the tree 400 to 1, so the consumer bar is wider for numbers. Their combined mass is only 0.8 kg compared with 80 kg for the tree. The producer bar is wider for biomass.
 
 Example (viii)
 An aquatic survey finds a greater biomass of grazers than algae on one date. Why does this not show that the grazers receive more food energy than the algae produce over time?
@@ -7298,9 +7420,13 @@ The biomass is a snapshot. The algae may grow and replace themselves rapidly as 
 CHALLENGE EXAMPLES
 
 Example (ix)
-A grassland has 30,000 kJ at the producer level. Transfer to primary consumers is 8%, and transfer from primary to secondary consumers is 12%. Calculate the energy available to secondary consumers.
+A hawk gains 60 kJ in new tissue. In this chain the transfers from plants to insects, insects to lizards and lizards to hawks are 10%, 20% and 15% respectively. How much energy did the plants store?
 Solution
-Primary consumers gain 30,000 × 0.08 = 2,400 kJ. Secondary consumers gain 2,400 × 0.12 = 288 kJ. The second percentage applies to 2,400 kJ.
+Previous energy = energy received ÷ transfer fraction. Work backwards from the hawk.
+Lizards = 60 ÷ 0.15 = 400 kJ.
+Insects = 400 ÷ 0.20 = 2,000 kJ.
+Plants = 2,000 ÷ 0.10 = 20,000 kJ.
+Check forwards. 20,000 × 0.10 × 0.20 × 0.15 = 60 kJ.
 
 Example (x)
 A storm washes leaf litter into a pond. Explain two ways that material may affect feeding relationships, starting with decomposers.
@@ -7316,13 +7442,22 @@ Food web — Several connected food chains in a habitat.
 Transfer efficiency — The percentage of energy passed from one trophic level to the next.
 Biomass — The mass of living material in a given group or area.
 Decomposer — An organism that breaks down dead organic material and helps return nutrients to the surroundings.
+Primary consumer — An organism feeding directly on producers.
+Secondary consumer — An organism feeding on primary consumers.
+Tertiary consumer — An organism feeding on secondary consumers.
+Omnivore — An animal that eats both plant and animal food.
+Detritus — Dead organic fragments and wastes that can supply food.
+Standing biomass — The mass of living material present at a given time.
+Production — New organic material formed during a stated interval.
+Pyramid of numbers — A diagram comparing organism counts at successive feeding levels.
+Pyramid of energy — A diagram comparing energy flow through successive levels over equal areas and times.
 
 QUICK UNDERSTANDING CHECK
 1. Which organisms usually occupy the first trophic level? Answer: Producers.
 2. Do food-chain arrows point towards the eater or the food eaten? Answer: Towards the eater.
 3. What term describes several connected food chains? Answer: A food web.
 4. If 1,000 kJ is available and the next level gains 100 kJ, what is the transfer efficiency? Answer: 10%.
-5. Which pyramid compares energy flow per unit area over a stated period? Answer: A pyramid of energy.
+5. A hawk is the third consumer in a grazing chain. Which trophic level does it occupy? Answer: Level four because the producer occupies level one.
 
 PRACTICE CONNECTION
 Follow the arrows before naming the trophic level. For a multi-step energy question, calculate each transfer using the energy available at that step.`
@@ -12395,7 +12530,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         218, `
         <g fill="#fae8de" stroke="#bd947c"><rect x="17" y="13" width="207" height="36" rx="7"/><rect x="17" y="95" width="207" height="74" rx="7"/></g>
         <g fill="#e4f0f7" stroke="#8babc1"><rect x="236" y="13" width="207" height="36" rx="7"/><rect x="236" y="95" width="207" height="74" rx="7"/></g>
-        <path d="M120 49v42m-5-7 5 7 5-7 M340 49v42m-5-7 5 7 5-7 M120 169v19m-4-6 4 6 4-6 M340 169v19m-4-6 4 6 4-6" fill="none" stroke="#597082" stroke-width="2"/>
+        <path d="M120 49v9M120 79v12m-5-7 5 7 5-7 M340 49v9M340 79v12m-5-7 5 7 5-7 M120 169v19m-4-6 4 6 4-6 M340 169v19m-4-6 4 6 4-6" fill="none" stroke="#597082" stroke-width="2"/>
         <g font-size="15" text-anchor="middle"><text x="120" y="36">Core temperature rises</text><text x="340" y="36">Core temperature falls</text><text x="120" y="74">Hypothalamus</text><text x="340" y="74">Hypothalamus</text><text x="120" y="126">Sweating increases</text><text x="120" y="151">Skin blood flow increases</text><text x="340" y="126">Shivering starts</text><text x="340" y="151">Skin blood flow decreases</text><text x="120" y="209">More heat can leave</text><text x="340" y="209">Produce and conserve heat</text></g>`,
         'In each case the response opposes the starting change. Sweat cools the body when it evaporates.'),
       figure('Trace the kidney response after water loss.',
@@ -12404,7 +12539,20 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#edf5fb" stroke="#8babc1"><rect x="30" y="10" width="400" height="36" rx="8"/><rect x="30" y="67" width="400" height="36" rx="8"/><rect x="30" y="124" width="400" height="36" rx="8"/><rect x="30" y="181" width="400" height="36" rx="8"/></g>
         <path d="M230 46v19m-5-6 5 6 5-6 M230 103v19m-5-6 5 6 5-6 M230 160v19m-5-6 5 6 5-6" fill="none" stroke="#597082" stroke-width="2"/>
         <g text-anchor="middle" font-size="15"><text x="230" y="33">Blood becomes more concentrated</text><text x="230" y="90">Posterior pituitary releases more ADH</text><text x="230" y="147">Collecting ducts return more water to blood</text><text x="230" y="204">Less water is lost in urine</text></g>`,
-        'The water conserved helps bring the concentration of body fluids back towards its usual range.')
+        'The water conserved helps bring the concentration of body fluids back towards its usual range.'),
+      figure('Compare two kidneys receiving equally concentrated blood after water loss.',
+        'After the same water loss, ADH increases reabsorption and reduces urine volume. Little ADH allows more water to escape.',
+        277, `
+        <rect x="12" y="12" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="42" text-anchor="middle" font-size="15">Adequate ADH</text>
+        <rect x="242" y="12" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="42" text-anchor="middle" font-size="15">Very little ADH</text>
+        <rect x="12" y="80" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="110" text-anchor="middle" font-size="15">More water channels</text>
+        <path d="M115 60v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="80" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="110" text-anchor="middle" font-size="15">Fewer water channels</text>
+        <path d="M345 60v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="148" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="178" text-anchor="middle" font-size="15">More water returns</text>
+        <path d="M115 128v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="148" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="178" text-anchor="middle" font-size="15">Less water returns</text>
+        <path d="M345 128v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="216" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="246" text-anchor="middle" font-size="15">Less urine, concentrated</text>
+        <path d="M115 196v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="216" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="246" text-anchor="middle" font-size="15">More urine, dilute</text>
+        <path d="M345 196v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/>`,
+        'Read each pathway downwards. Compare the water returning to blood with the water remaining in the ducts.')
     ],
     'biology-ecological-factors-and-distribution': [
       figure('Read the Secchi disc at the two visibility depths.',
@@ -12418,7 +12566,23 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M285 132h44m-22-7v14" stroke="#597082" stroke-width="2"/>
         <path d="M108 152h24m199-20h25" stroke="#597082" stroke-width="1.5"/>
         <g font-size="15"><text x="134" y="157">80 cm</text><text x="360" y="137">60 cm</text><text x="21" y="193">Disappears</text><text x="246" y="193">Reappears</text><text x="111" y="222">Mean depth = (80 + 60) ÷ 2 = 70 cm</text></g>`,
-        'Measure each depth from the water surface. Secchi depth indicates transparency, which can be affected by particles and other conditions.')
+        'Measure each depth from the water surface. Secchi depth indicates transparency, which can be affected by particles and other conditions.'),
+      figure('Read the response of a population to temperature.',
+        'Offspring counts at 15, 20, 25, 30 and 35 degrees Celsius are zero, eight, sixteen, eight and zero.',
+        260, `
+        <text x="16" y="22">Offspring in 10 days</text>
+        <path d="M54 36V200H435M54 120H420M54 40H420" fill="none" stroke="#829cae"/>
+        <path d="M68 200L156 120L244 40L332 120L420 200" fill="none" stroke="#247758" stroke-width="3"/>
+        <g fill="#247758"><circle cx="68" cy="200" r="5"/><circle cx="156" cy="120" r="5"/><circle cx="244" cy="40" r="5"/><circle cx="332" cy="120" r="5"/><circle cx="420" cy="200" r="5"/></g>
+        <g font-size="15" text-anchor="middle"><text x="33" y="45">16</text><text x="33" y="125">8</text><text x="33" y="205">0</text><text x="68" y="222">15</text><text x="156" y="222">20</text><text x="244" y="222">25</text><text x="332" y="222">30</text><text x="420" y="222">35</text><text x="244" y="249">Temperature (°C)</text></g>`,
+        'Illustrative results for equal starting groups. Each dot represents a temperature tested. The lines help show the trend.'),
+      figure('Distinguish the rotating cups from the direction pointer.',
+        'Cup anemometer on a spindle and a wind vane pointing west with its broad tail to the east.',
+        202, `
+        <path d="M112 74V151M68 151H156M112 74L49 102M112 74L167 101M112 74V35M343 88V151M305 151H381M267 88H419" fill="none" stroke="#426379" stroke-width="5"/>
+        <g fill="#458d81"><path d="M28 88Q6 124 59 117ZM150 111Q199 132 181 84ZM133 34Q112 0 91 34Z"/><path d="M259 88L297 69V107ZM386 88L426 63V113Z"/></g>
+        <g text-anchor="middle" font-size="16"><text x="112" y="184">Anemometer</text><text x="343" y="184">Wind vane</text><text x="268" y="57">W</text><text x="418" y="51">E</text><text x="343" y="28">N</text><text x="366" y="139">S</text></g>`,
+        'The cups rotate faster as wind speed increases. The narrow arrowhead on the right-hand instrument points west, showing a wind from the west.')
     ],
     'biology-ecological-interactions-and-symbiosis': [
       figure('Compare the effects on each partner before naming the interaction.',
@@ -12429,7 +12593,25 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-size="15"><text x="26" y="37" font-weight="700">Interaction</text><text x="191" y="37" font-weight="700">First partner</text><text x="322" y="37" font-weight="700">Other partner</text><text x="26" y="75">Mutualism</text><text x="26" y="113">Commensalism</text><text x="26" y="151">Parasitism</text><text x="26" y="189">Amensalism</text>
         <text x="191" y="75">Benefits</text><text x="191" y="113">Benefits</text><text x="191" y="151">Benefits</text><text x="191" y="189">Harmed</text>
         <text x="322" y="75">Benefits</text><text x="322" y="113">Little effect</text><text x="322" y="151">Harmed</text><text x="322" y="189">Little effect</text></g>`,
-        'For parasitism, also check that the organism gaining resources is using a living host.')
+        'For parasitism, also check that the organism gaining resources is using a living host.'),
+      figure('Trace what each partner supplies in a lichen.',
+        'Water and shelter from fungus to alga, carbohydrates from alga to fungus.',
+        173, `
+        <rect x="8" y="44" width="100" height="84" rx="10" fill="#f5dfbb"/><rect x="352" y="44" width="100" height="84" rx="10" fill="#d7ebc6"/>
+        <path d="M108 65H350l-10-7m10 7-10 7M352 107H110l10-7m-10 7 10 7" fill="none" stroke="#326b75" stroke-width="3"/>
+        <g text-anchor="middle" font-size="16"><text x="58" y="92">Fungus</text><text x="402" y="92">Alga</text><text x="230" y="46">Water and shelter</text><text x="230" y="138">Carbohydrates</text></g>`,
+        'Each arrow points to the partner receiving the benefit. Both partners gain.'),
+      figure('The signs alone cannot distinguish these two interactions.',
+        'Compare an animal that consumes prey with one feeding on a living host.',
+        209, `
+        <rect x="12" y="12" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="42" text-anchor="middle" font-size="15">Frog gains, insect loses</text>
+        <rect x="242" y="12" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="42" text-anchor="middle" font-size="15">Tick gains, cow loses</text>
+        <rect x="12" y="80" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="110" text-anchor="middle" font-size="15">Prey caught and eaten</text>
+        <path d="M115 60v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="80" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="110" text-anchor="middle" font-size="15">Blood taken from host</text>
+        <path d="M345 60v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="148" width="206" height="48" rx="9" fill="#def0e3"/><text x="115" y="178" text-anchor="middle" font-size="15">Predation</text>
+        <path d="M115 128v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="148" width="206" height="48" rx="9" fill="#e0edf9"/><text x="345" y="178" text-anchor="middle" font-size="15">Parasitism</text>
+        <path d="M345 128v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/>`,
+        'The outcome for each partner is similar. The feeding method distinguishes the relationships.')
     ],
     'biology-food-chains-food-webs-and-energy': [
       figure('Trace more than one feeding route through the grassland food web.',
@@ -12439,7 +12621,19 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#edf5fb" stroke="#8babc1"><rect x="106" y="151" width="124" height="34" rx="7"/><rect x="314" y="151" width="87" height="34" rx="7"/><rect x="36" y="77" width="132" height="34" rx="7"/><rect x="203" y="77" width="78" height="34" rx="7"/><rect x="306" y="9" width="85" height="34" rx="7"/></g>
         <path d="M214 215l-43-28m4 8-4-8 9 1 M245 215l90-28m-9 0 9 0-5 7 M153 150l-40-37m3 9-3-9 9 3 M190 150l45-37m-9 3 9-3-3 8 M255 76l66-31m-9 0 9 0-5 7 M358 150V45m-5 7 5-7 5 7" stroke="#597082" stroke-width="2" fill="none"/>
         <g text-anchor="middle" font-size="14"><text x="230" y="238">Grass</text><text x="168" y="174">Grasshopper</text><text x="357" y="174">Mouse</text><text x="102" y="99">Insect-eating bird</text><text x="242" y="99">Frog</text><text x="348" y="31">Snake</text></g>`,
-        'The frog and mouse can both feed the snake. Follow each arrow upwards from food to the organism that eats it.')
+        'The frog and mouse can both feed the snake. Follow each arrow upwards from food to the organism that eats it.'),
+      figure('Follow the energy stored in new plant material through three transfers.',
+        'Grass stores 20,000 kJ, grasshoppers 2,000 kJ, frogs 400 kJ and snakes 40 kJ.',
+        251, `
+        <g text-anchor="middle" font-size="16"><rect x="70" y="10" width="320" height="39" rx="8" fill="#d6edc8"/><text x="230" y="35">Grass · 20,000 kJ</text><rect x="70" y="74" width="320" height="39" rx="8" fill="#cbe8ed"/><text x="230" y="99">Grasshoppers · 2,000 kJ</text><rect x="70" y="138" width="320" height="39" rx="8" fill="#dde5fb"/><text x="230" y="163">Frogs · 400 kJ</text><rect x="70" y="202" width="320" height="39" rx="8" fill="#e9def8"/><text x="230" y="227">Snakes · 40 kJ</text></g><path d="M230 49v23l-6-7m6 7 6-7M230 113v23l-6-7m6 7 6-7M230 177v23l-6-7m6 7 6-7" fill="none" stroke="#45617b" stroke-width="2"/>`,
+        'Read down the chain. The figures refer to the same area and period. Use the values to calculate efficiency.'),
+      figure('Compare the counts and dry masses for one tree and its caterpillars.',
+        'One tree supports 400 caterpillars. The tree has 80 kilograms of dry mass and the caterpillars together have 0.8 kilograms.',
+        211, `
+        <g text-anchor="middle" font-size="16"><text x="114" y="25">Numbers</text><text x="346" y="25">Dry biomass</text>
+        <path d="M12 63H216V94H12ZM327 63H365V94H327Z" fill="#7ebad1"/><path d="M105 134H123V165H105ZM244 134H448V165H244Z" fill="#8aba70"/>
+        <text x="114" y="55">400 caterpillars</text><text x="346" y="55">0.8 kg</text><text x="114" y="188">1 tree</text><text x="346" y="188">80 kg</text></g>`,
+        'Schematic widths show which level is larger within each diagram. Use the printed values for calculations.')
     ],
     'biology-eye-and-vision': [
       figure('Trace light from the cornea to the retina, then follow the signal out through the optic nerve.',
