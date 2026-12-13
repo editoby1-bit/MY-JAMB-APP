@@ -3786,20 +3786,30 @@ Gas exchange is the movement of gases between an organism and its surroundings. 
 
 A good exchange surface is usually thin, moist and broad enough for the organism’s needs. A thin barrier shortens the diffusion distance. Moisture lets gases dissolve at the surface. A large area allows more exchange at once. Moving air or water can replace the oxygen used at the surface, and in many animals blood takes oxygen away from the other side. Both movements help maintain the difference that drives diffusion.
 
+Imagine an Amoeba in pond water. It has only one cell, so its cell membrane is also its exchange surface. Oxygen dissolved in the pond water diffuses in. As the cell uses oxygen, the oxygen level inside stays lower than the level outside. Carbon dioxide produced inside builds up and diffuses out. Each gas moves down its own gradient, so the two gases can cross the same surface in opposite directions.
+
+Now picture a fish. Most of its cells are far from the surrounding water. Water moving over the gills renews the oxygen supply, diffusion takes oxygen across the gill surface, and blood carries it to distant cells. Each step solves a different part of the transport problem.
+
 Example (i)
 Why does a thin respiratory surface usually help oxygen enter faster?
 Solution
 Oxygen has a shorter distance to diffuse across the barrier.
 
 Example (ii)
-Two surfaces have the same area. One is dry, while the other is moist but has very little water or air moving past it. Explain one difficulty at each surface.
+Two thin surfaces have equal areas. Surface P dries out. Surface Q stays wet but the water around it becomes still. Would stirring the water around Q solve both problems?
 Solution
-At the dry surface, oxygen has less moisture in which to dissolve before crossing. At the second surface, oxygen near the surface may be used faster than it is replaced. The resulting smaller concentration difference can slow diffusion.
+Fresh water moving past Q can replace the oxygen already used and restore a steeper gradient, provided the incoming water contains more oxygen. P still lacks a moist film in which oxygen can dissolve. The two surfaces have different limitations even though their areas are equal.
 
 2. EXCHANGE THROUGH SKIN AND GILLS
 An earthworm exchanges gases through its moist skin. Blood vessels near the surface carry oxygen away and bring carbon dioxide back to the skin. In a thin flatworm, many cells are close enough to the body surface for diffusion over a short distance to supply them directly.
 
+An earthworm’s moist skin supplies a much larger body than an Amoeba’s membrane does. Tiny blood vessels, called capillaries, lie just below the skin. Oxygen has only a short distance to diffuse before blood takes it further. A frog can also exchange gases through moist skin. An adult frog uses lungs as well, while a young tadpole usually has gills.
+
 Fish use gills. A gill has many filaments, and these bear thin plates called lamellae. They provide a large area where water and blood pass close together. In many fish, water and blood travel in opposite directions across a lamella. This is countercurrent flow. At each point, the water can remain richer in oxygen than the blood beside it, so oxygen keeps diffusing into the blood along the exchange surface.
+
+In a typical bony fish, water enters the mouth, passes over the gill filaments and leaves beneath a protective flap called the operculum. Water stays outside the blood vessels. At each point, compare the water with the blood immediately beside it. Comparing the two outlets can give the wrong impression because they are at opposite ends of the gill.
+
+Oxygen pressure, also called the partial pressure of oxygen, tells us which way oxygen tends to diffuse. At a gas exchange surface, oxygen moves overall from higher to lower oxygen pressure.
 
 Follow water and blood in opposite directions across a gill surface.
 
@@ -3809,14 +3819,21 @@ Solution
 It comes from oxygen dissolved in the water flowing over the gill surfaces.
 
 Example (iv)
-Water and blood enter a model gill from the same end and flow in the same direction. Why can oxygen transfer become weak before they reach the far end?
+At one end of a model gill, water has an oxygen pressure of 12 units and the blood beside it has 10. At the other end, the readings are 5 in water and 3 in blood. Can oxygen still enter the blood at both ends? Why might the transfer slow if both streams flowed in the same direction?
 Solution
-Oxygen moves to the blood and the difference between the two streams falls. When their oxygen levels become similar, net movement is small. Opposite flow helps keep a difference along more of the surface.
+At each end, subtract the oxygen pressure in the blood from the pressure in the water beside it.
+At the first end, 12 − 10 = 2 units. At the other end, 5 − 3 = 2 units. Oxygen therefore moves into blood at both ends. Comparing 5 in outgoing water with 10 in outgoing blood pairs readings from different places. With both streams moving the same way, their oxygen pressures tend to become equal and the driving difference falls.
 
 3. GAS EXCHANGE THROUGH AIR TUBES AND LUNGS
 A grasshopper has openings called spiracles along the body. Air enters through them and moves along air tubes called tracheae. These branch into fine tracheoles that bring oxygen close to cells. Carbon dioxide travels the other way. Body movements can help move air through the tubes, especially during activity.
 
+Follow the branches from a spiracle to a muscle cell.
+
+The opening can close to reduce water loss. While it stays closed, less fresh oxygen enters and carbon dioxide can build up. The insect’s circulating fluid, called haemolymph, carries nutrients, but in a grasshopper the air tubes deliver oxygen close to the working muscles.
+
 A mammal also has a tube called the trachea, or windpipe. It leads towards two lungs. Air reaches tiny sacs, called alveoli, where oxygen enters blood. Blood then carries it to tissues. To distinguish the grasshopper system from the mammalian system, trace what carries oxygen on the final part of the route to a muscle cell.
+
+Different animals can use different structures even within one group. In many land snails, air enters a space under the shell called the mantle cavity. Its moist lining has many blood vessels and acts as a lung. Many aquatic snails use gills. When comparing animals, use the exchange surface and the route taken by oxygen. Calling one system “more primitive” gives no clear basis for ranking them.
 
 Example (v)
 What is the name for the external opening into an insect’s air tubes?
@@ -3824,28 +3841,34 @@ Solution
 A spiracle. It gives outside air access to the branching tracheal system.
 
 Example (vi)
-Both an insect and a mammal have an air tube called a trachea. Compare the oxygen routes after those tubes.
+A diagram shows air tubes branching repeatedly until their tips lie beside muscle fibres. A second diagram shows air sacs surrounded by blood capillaries. Which diagram fits a grasshopper, and what carries oxygen over the last long distance in a mammal?
 Solution
-In the insect, fine branches carry air near the cells and oxygen diffuses over a short distance to them. In the mammal, air reaches the alveoli and oxygen enters the blood, which carries it onwards.
+The first fits a grasshopper. Air moves through tracheae into fine tracheoles and oxygen diffuses the short distance to the muscle. The second fits a mammal. Oxygen crosses from the air sacs into blood, binds mainly to haemoglobin in red cells and travels to capillaries near the muscle. Both systems finish with diffusion into cells.
 
 4. STOMATA AND LENTICELS IN PLANTS
-A stoma is a pore in the leaf surface. Two guard cells control its width. When guard cells take up water they become firm, or turgid, and their shape can open the pore. When they lose water they become less firm and the pore narrows. Open pores connect outside air to the spaces among leaf cells.
+A stoma is a pore in the leaf surface. Its plural is stomata. Two guard cells control its width. Like an insect’s spiracle, the pore connects outside air to spaces inside the organism. In the leaf these spaces run between cells of the soft tissue called mesophyll. Gases diffuse between these spaces and the moist surfaces of the cells.
+
+How does the pore open? In many plants, light promotes the uptake of potassium ions by guard cells. The extra dissolved particles lower the water potential inside the cells. Water enters by osmosis and the cells become firm, or turgid. In bean-shaped guard cells, the inner wall facing the pore stretches less than the outer wall. As each cell swells it curves away from its partner, widening the gap.
+
+During water shortage, guard cells can lose ions. Water then leaves by osmosis, the cells lose firmness and the pore narrows. This saves water but also reduces the entry of carbon dioxide needed for photosynthesis.
 
 Compare the open and narrowed pores at the leaf surface.
 
 Living plant cells respire in daylight and darkness. In daytime, a green leaf photosynthesising rapidly usually takes in more carbon dioxide than respiration supplies and releases more oxygen than it uses. In darkness, photosynthesis stops. A respiring leaf then takes in oxygen and gives out carbon dioxide overall. A lenticel is a small porous area in the protective outer layer of a woody stem that permits gas exchange with tissues inside.
 
-A stoma is a pore flanked by two guard cells. In the bean-shaped guard cells shown here, the inner walls next to the pore stretch less than the outer walls. As the cells take up water and become firm, they curve away from one another. This widens the pore between them. When the cells lose water and become less firm, the pore narrows. This affects gas movement and water loss. Roots and stems also respire. For a woody stem, look for lenticels in the outer tissue that provide a route between living tissue and the air.
+Roots also respire. Oxygen from air spaces in loose soil dissolves in water around the roots and diffuses into living cells. After prolonged flooding, water fills many of these spaces. Oxygen moves much more slowly through water than through air, so the root can run short of oxygen. With less energy available from aerobic respiration, active uptake of mineral ions may fall even in very wet soil.
 
 Example (vii)
-What makes a stoma open as guard cells take up water?
+How can an increase in dissolved potassium ions inside guard cells open a stoma?
 Solution
-The cells become turgid. Their shape changes so the opening between them widens.
+Extra solute lowers water potential inside the guard cells. Water enters by osmosis. The cells become turgid and their unevenly thickened walls make them curve apart. The opening between them widens.
 
 Example (viii)
-A leaf releases oxygen overall at midday and releases carbon dioxide overall after dark. Explain why the leaf can still be respiring at midday.
+In one hour of bright light a leaf produces 12 units of oxygen by photosynthesis and uses 5 in respiration. In dimmer light it produces only 5 and still uses 5. What would a gas sensor record in each case?
 Solution
-Respiration continues. In bright light, photosynthesis can release oxygen faster than respiration uses it. After dark, photosynthesis stops, so the overall exchange reflects respiration.
+Net oxygen release = oxygen produced − oxygen used.
+In bright light, 12 − 5 = 7 units leave the leaf.
+In dim light, 5 − 5 = 0 units leave overall. Both processes are still active. This balance is called the compensation point. In darkness photosynthesis stops, so the leaf takes up oxygen overall.
 
 CHALLENGE EXAMPLES
 
@@ -3862,10 +3885,17 @@ Look for lenticels, porous patches in the stem’s outer protective layer. Leave
 DEFINITION OF TERMS
 Gas exchange — Movement of gases between an organism and its surroundings.
 Respiratory surface — A boundary across which gases diffuse.
+Concentration gradient — A difference in the concentration of a substance across a distance.
+Partial pressure of oxygen — The pressure due to oxygen that determines the direction of its diffusion across an exchange surface.
+Operculum — A protective flap over the gills of a bony fish.
 Lamella — A thin plate on a fish gill filament where exchange occurs.
 Countercurrent flow — Movement of two streams in opposite directions alongside one another.
 Spiracle and tracheole — A spiracle is an external opening. A tracheole is a fine branch that carries air near insect cells.
 Alveolus — A tiny lung sac across whose surface gases pass between air and blood.
+Stoma — A pore in the leaf surface through which gases and water vapour pass.
+Mesophyll — The tissue between the upper and lower surfaces of a leaf.
+Turgid — Firm because water inside a plant cell presses its contents against the cell wall.
+Compensation point — The light level at which photosynthesis and respiration balance, giving no net exchange of oxygen or carbon dioxide.
 Guard cells — The two cells that control the opening of a stoma.
 Lenticel — A porous patch that lets gases pass through the protective outer layer of a woody stem.
 
@@ -3883,9 +3913,11 @@ Name the surface, trace the route of oxygen and explain what maintains the gradi
     id: 'biology-mammalian-breathing',
     title: 'Mammalian Breathing and Gas Exchange in the Lungs',
     body: `1. FROM THE NOSE TO THE AIR SACS
-Ventilation is movement of air into and out of the lungs. In a mammal such as a human, air enters through the nose or mouth and passes into the trachea. Rings of cartilage help hold the trachea open. Mucus traps particles and tiny moving hairs called cilia carry the mucus towards the throat.
+Ventilation is movement of air into and out of the lungs. Take a breath through your nose. Hairs help filter out dust. The moist lining warms and moistens the incoming air. Air passes through the pharynx (throat), then the larynx (voice box) and into the trachea (windpipe). Rings of cartilage help hold the trachea open. Mucus traps particles and tiny moving hairs called cilia carry the mucus towards the throat.
 
 The trachea divides into two bronchi, each leading to a lung. They branch into smaller tubes called bronchioles. At the ends of the branches are many alveoli. An alveolus is a tiny air sac next to blood capillaries. Air travels through the tubes, and gases diffuse across the walls of the alveoli and nearby capillaries.
+
+A bronchus is one of the two large branches. Bronchi is the plural. A bronchiole is a smaller branch within a lung. Think of a tree. The trachea corresponds to the trunk, the bronchi to the two main branches and the bronchioles to the twigs. The alveoli are the tiny sacs at the ends of the finest branches. Oxygen crosses into blood at these sacs.
 
 Example (i)
 Which two tubes branch from the trachea and lead to the lungs?
@@ -3893,12 +3925,16 @@ Solution
 The bronchi. Each bronchus leads to one lung and branches inside it.
 
 Example (ii)
-Air can enter a bronchus but a small bronchiole serving one group of alveoli is blocked. What happens to those sacs?
+A diagram labels the trachea P, a bronchiole Q, an alveolus R and a bronchus S. Put the letters in the order followed by inhaled air. If Q is blocked, will every air sac lose its air supply?
 Solution
-Their fresh-air supply is reduced even while other regions can still receive air. With less renewal of air, the local differences that drive gas exchange can decrease.
+The order is P → S → Q → R. Follow the main tube into one lung, then a smaller branch and finally a sac. A blockage at Q reduces ventilation of the sacs beyond that branch. Other branches can still deliver air to their own sacs.
 
 2. HOW INHALATION BRINGS AIR IN
-Inhalation is breathing in. The diaphragm is a sheet of muscle beneath the lungs. During quiet inhalation it contracts and flattens, moving downward. The external intercostal muscles between the ribs help move the ribs upward and outward. The chest cavity enlarges and the lungs expand with it. The pressure inside the lungs briefly falls below outside air pressure, so air moves in.
+Inhalation is breathing in. The diaphragm is a dome-shaped sheet of muscle separating the thorax, or chest cavity, from the abdominal cavity below. During quiet inhalation it contracts and flattens, moving downward. The external intercostal muscles between the ribs help move the ribs upward and outward. The chest cavity enlarges and the lungs expand with it. The pressure inside the lungs briefly falls below outside air pressure, so air moves in.
+
+How does movement of the chest pull on the lungs? Each lung has a thin covering, and another layer lines the chest wall. Together these layers form the pleura. A film of fluid in the narrow sealed space between them, the pleural cavity, lets the layers slide with little friction. Pressure in that space normally stays below atmospheric pressure during quiet breathing, helping the lungs stay expanded against the chest wall.
+
+Think of two wet glass slides. They slide across each other easily but are harder to pull directly apart. In a similar way, the pleural layers can slide as the chest changes shape while the lungs follow the chest wall.
 
 Use the two panels to trace changes in ribs, diaphragm and airflow.
 
@@ -3919,7 +3955,11 @@ Exhalation is breathing out. In quiet breathing, the diaphragm and external inte
 
 Forceful exhalation uses additional muscles. Some internal intercostal muscles depress the ribs, and abdominal muscles can push the diaphragm upwards. This makes the chest cavity smaller more quickly. Compare quiet exhalation with a strong blow to see why active muscle work can be added.
 
-Read breathing as a sequence: muscles change the volume of the chest, the lungs follow that movement, and the pressure difference moves air. During quiet exhalation, the diaphragm relaxes and curves up. The lungs recoil towards a smaller volume. Air pressure inside briefly exceeds atmospheric pressure and air flows out. Think of a spring returning after it has been stretched. The external intercostal muscles were active in quiet inhalation. Forced exhalation differs because other muscles can actively reduce chest volume further.
+A bell-jar model shows why a change in volume affects breathing. A rigid jar represents the chest wall. A Y-shaped tube represents the trachea and the two bronchi. Two balloons represent the lungs. A rubber sheet across the base represents the diaphragm. Air can enter the balloons through the tube, while the space around them is sealed.
+
+Compare the same model with the sheet pulled down and pushed up.
+
+Pulling the sheet down increases the space around the balloons. The pressure around them falls, so the balloons expand and air enters through the tube. Pushing the sheet up reduces the space, compresses the balloons and drives air out. The model has limits. The jar cannot move like ribs, the sheet needs a hand to move it, and the large air space around the balloons differs from the thin fluid-filled gap between the pleural layers.
 
 Example (v)
 Which pressure difference drives air out during exhalation?
@@ -3927,9 +3967,9 @@ Solution
 Pressure inside the lungs briefly becomes greater than atmospheric pressure.
 
 Example (vi)
-A model holds the ribs fixed and lets its flexible base move upward. Which phase can this illustrate, and which movement does the model leave out?
+The Y-shaped tube is open. The rubber sheet is pulled down, but a crack in the wall of the jar lets outside air enter freely. Why do the balloons expand much less? Which part of the model represents the diaphragm?
 Solution
-It illustrates exhalation because the space decreases and air is pushed out. It leaves out the downward and inward movement of the ribs that also occurs in normal breathing.
+The rubber sheet represents the diaphragm. Pulling it down increases the space inside the jar. Air entering through the crack keeps the pressure around the balloons close to outside pressure, so there is little pressure difference to expand them. In an intact model air enters through the Y-shaped tube into the balloons.
 
 4. WHY ALVEOLI EXCHANGE GASES EFFECTIVELY
 Many alveoli together provide a large surface. Each has a moist lining and a very thin wall next to a thin capillary wall. Oxygen diffuses from alveolar air to the blood and can bind to haemoglobin. Carbon dioxide diffuses from blood into the alveolus and leaves on exhalation. Breathing renews the air, and blood flow renews the blood at the surface.
@@ -3938,15 +3978,22 @@ Follow oxygen and carbon dioxide across the wall of an alveolus.
 
 Ventilation moves air. Gas exchange moves gases across a surface by diffusion. Circulation carries those gases around the body. All three contribute to the oxygen supply to a distant muscle.
 
+Compare the air going in and out. Ordinary air contains about 21% oxygen and 0.04% carbon dioxide. A typical mixed breath out at rest contains roughly 16% oxygen and 4% carbon dioxide. The exact figures vary. Some oxygen remains because a breath gives up only part of its oxygen. Exhaled air is usually warmer and contains more water vapour because air passes over warm, moist surfaces.
+
+Hypoxia means that a tissue has too little oxygen for its needs. Even with open airways, a reduced blood supply can leave a muscle short of oxygen. A gas has to reach the alveoli, cross into blood and travel to the tissue before the cells can use it.
+
 Example (vii)
 Which way does carbon dioxide diffuse across an alveolar surface?
 Solution
 From blood into the alveolar air. Exhalation then carries it out of the body.
 
 Example (viii)
-Two lungs receive an equal flow of fresh air. One has a thicker barrier between air and blood. Why can it still add less oxygen to the blood?
+A pupil compares 100 mL of inhaled air with 100 mL of exhaled air using the figures above. How much oxygen is in each sample? If the alveolar wall thickens, why might less oxygen reach the blood even with normal breathing movements?
 Solution
-The thicker barrier lengthens the diffusion path. Similar ventilation does not guarantee a similar rate of movement across the surface.
+Volume of oxygen = sample volume × percentage of oxygen ÷ 100.
+Inhaled sample gives 100 × 21 ÷ 100 = 21 mL.
+Exhaled sample gives 100 × 16 ÷ 100 = 16 mL.
+The exhaled sample still contains oxygen. A thicker wall increases diffusion distance, so oxygen can cross more slowly even when air is moving normally.
 
 CHALLENGE EXAMPLES
 
@@ -3962,6 +4009,13 @@ Rib movement can still enlarge the chest and draw in air. With less downward dia
 
 DEFINITION OF TERMS
 Ventilation — Movement of air into and out of the lungs.
+Trachea — The windpipe that carries air from the larynx to the bronchi.
+Cilia — Tiny moving projections that sweep mucus towards the throat.
+Thorax — The chest region containing the heart and lungs.
+Pleura — Two thin layers covering the lung and lining the chest wall.
+Pleural cavity — The narrow space between the pleural layers containing a film of fluid.
+Atmospheric pressure — The pressure exerted by the air around us.
+Hypoxia — An inadequate supply of oxygen to body tissues.
 Bronchus and bronchiole — A bronchus is a major branch of the trachea. Bronchioles are smaller branches inside the lungs.
 Alveolus — A small lung air sac across whose walls gases diffuse.
 Diaphragm — A sheet of muscle below the lungs that helps change chest volume.
@@ -3984,7 +4038,11 @@ For a breathing question, use the order muscle movement → chest volume → pre
     id: 'biology-aerobic-respiration',
     title: 'Aerobic Respiration: Glucose, Oxygen and ATP',
     body: `1. WHAT CELLS GET FROM RESPIRATION
-Aerobic respiration transfers energy from food using oxygen. All living plant and animal cells need usable energy. A growing root cell uses it to take up mineral ions, and a muscle cell uses it to contract. ATP is a molecule that transfers usable energy to these processes. A cell continually makes and uses ATP.
+Cellular respiration, also called tissue respiration, is a series of chemical reactions in living cells that release energy from food. Aerobic respiration uses oxygen to break down glucose completely to carbon dioxide and water. Breathing brings oxygen into the lungs. Respiration uses it inside cells, including cells in parts of the body far from the lungs. All living plant and animal cells need usable energy. A growing root cell uses it to take up mineral ions, and a muscle cell uses it to contract. ATP stands for adenosine triphosphate. It transfers usable energy to these processes. The word triphosphate tells you that the molecule has three phosphate groups.
+
+When ATP reacts with water, it forms ADP (adenosine diphosphate) and a free phosphate. This reaction releases energy that a cell can use. Energy from respiration enables the cell to attach phosphate to ADP again, rebuilding ATP. A contracting muscle repeats this cycle many times.
+
+Breaking down a larger molecule into simpler substances is called catabolism. The breakdown of glucose is one example. Building larger molecules, such as proteins from amino acids, is called anabolism. These building reactions need energy.
 
 The overall word equation is glucose + oxygen → carbon dioxide + water, with energy transferred to ATP and released as heat. The balanced equation is C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. The equation summarises many smaller reactions. When cells use the energy transferred to ATP, they can carry out work such as movement, growth and active transport.
 
@@ -3994,14 +4052,28 @@ Solution
 ATP transfers energy to the proteins involved in contraction.
 
 Example (ii)
-A dry seed and a germinating seed have access to air. Which would you expect to respire faster, and why?
+A germinating bean seed respires rapidly in darkness. Where does its glucose come from, and how can it build new tissue while breaking down food?
 Solution
-The germinating seed generally respires faster because growing tissues need more ATP. It breaks down stored food to meet that demand. The dry dormant seed has much lower activity.
+Enzymes break stored food in the seed leaves into smaller molecules. Stored starch, for instance, can supply glucose. Breaking down glucose releases energy that helps rebuild ATP. Cells use ATP to join amino acids into proteins and to support cell division. Breakdown of stored food and growth of the young root can therefore occur together, even before green leaves make food.
 
 2. GLYCOLYSIS AND THE KREBS CYCLE
-Glycolysis is the first stage of glucose breakdown. It occurs in the cytoplasm and splits one glucose molecule into two molecules of pyruvate. It makes a small net gain of two ATP per glucose and loads an electron carrier called NADH. Glycolysis itself does not directly use oxygen.
+Glycolysis means splitting sugar. It takes place in the cytoplasm, the material inside the cell outside the nucleus. One glucose molecule has six carbon atoms. It splits into two molecules of pyruvate, each with three carbon atoms. All six carbons are still present, so this stage releases no carbon dioxide. Glycolysis can take place without oxygen.
 
-When aerobic respiration follows, pyruvate enters a mitochondrion. It is converted into a form that can enter the Krebs cycle. The Krebs cycle occurs in the matrix, the fluid region inside the inner mitochondrial membrane. Carbon dioxide is released during the conversion of pyruvate and during the cycle. The cycle also makes a small amount of ATP or its equivalent and loads more electron carriers.
+The cell uses two ATP molecules at the start and produces four ATP molecules later in glycolysis. Net gain means the amount left after subtracting what was used.
+Net ATP gain = ATP made − ATP used.
+For one glucose molecule, 4 − 2 = 2 ATP.
+
+Some of the energy is carried away by electrons, tiny negatively charged particles. An electron carrier is a molecule that can accept electrons and pass them on. A carrier called NAD⁺ accepts electrons and a hydrogen ion to become NADH. It can later pass the electrons on and become NAD⁺ again.
+
+In a plant or animal cell, the next stages take place in a mitochondrion. Mitochondria is the plural. The inner membrane folds inwards to form ridges called cristae. The fluid enclosed by this membrane is the matrix.
+
+Locate the matrix and folds in a mitochondrion.
+
+In the link reaction, each three-carbon pyruvate loses one carbon as carbon dioxide. The remaining two-carbon group joins a carrier called coenzyme A to form acetyl-CoA. Since there are two pyruvates per glucose, this step gives two carbon dioxide molecules and two acetyl-CoA molecules.
+
+The Krebs cycle, also called the citric acid cycle, takes place in the matrix. A two-carbon group joins a four-carbon compound to make a six-carbon compound. A series of reactions releases two carbon dioxide molecules and restores the four-carbon compound, ready to receive another two-carbon group. This return to the starting compound explains the word cycle.
+
+Each turn supplies one ATP or its equivalent and fills electron carriers, including NADH and FADH₂. The two acetyl-CoA molecules from one glucose give two turns. Most of the energy collected in these carriers will help make ATP in the next stage.
 
 Trace the stages and the places where they occur.
 
@@ -4011,16 +4083,21 @@ Solution
 It takes place in the cytoplasm. It splits glucose into two pyruvate molecules and gives a net gain of two ATP. Electron carriers are also loaded.
 
 Example (iv)
-A cell carries out glycolysis, but pyruvate cannot enter its mitochondria. Which later stage would receive less fuel?
+One glucose molecule is completely broken down. How many carbon dioxide molecules come from glycolysis, the link reaction and the Krebs cycle? Check the total against the balanced equation.
 Solution
-The Krebs cycle would receive less fuel from glucose because less pyruvate can be converted for entry into the cycle. Cytoplasmic glycolysis can still start the breakdown of glucose.
+Glycolysis gives two three-carbon pyruvates, so no carbon leaves as carbon dioxide.
+The link reaction gives 2 pyruvates × 1 CO₂ each = 2 CO₂.
+The Krebs cycle gives 2 turns × 2 CO₂ per turn = 4 CO₂.
+Total CO₂ = 0 + 2 + 4 = 6 molecules. This matches the six carbon atoms in glucose and the 6 CO₂ in the equation. The two turns also supply two ATP equivalents directly.
 
 3. WHY OXYGEN ALLOWS MORE ATP TO BE MADE
 An electron transport chain is a series of proteins in the inner mitochondrial membrane that passes electrons from one to the next. Electron carriers supply the electrons. Their movement helps create a difference in the concentration of hydrogen ions across the membrane. A protein called ATP synthase uses the flow of those ions back across the membrane to make ATP.
 
 Oxygen accepts electrons at the end of the chain and combines with hydrogen ions to form water. This keeps the chain operating and allows continued reuse of electron carriers. Most ATP in aerobic respiration is made at this stage. When muscles use energy rapidly, oxygen delivery supports that large supply of ATP. If delivery cannot keep up, the cells rely more on glycolysis for rapid ATP production.
 
-Most ATP in aerobic respiration comes from energy carried by electrons. Carriers loaded during glycolysis and later reactions deliver electrons to a chain in the inner mitochondrial membrane. Energy released along that chain helps build a difference in hydrogen ion concentration across the membrane. As the ions pass back through ATP synthase, this protein helps produce ATP. Oxygen accepts electrons at the end of the chain and helps form water. Think of oxygen as keeping the electron route open. Oxygen does not enter at the first step of glycolysis.
+Think of water held behind a dam. When it flows through a turbine it can turn the blades. In the mitochondrion the chain uses energy from electrons to move hydrogen ions from the matrix to the space between the membranes. The ions then flow back into the matrix through ATP synthase. This flow provides energy for joining ADP and phosphate. The folds give room for many copies of the chain and ATP synthase.
+
+Keep track of two different products. Carbon dioxide forms when carbon is removed during the link reaction and the Krebs cycle. Water forms at the end of the chain when oxygen gains electrons and combines with hydrogen ions. Gaining electrons is called reduction. A question about the reduction of oxygen is asking about water formation.
 
 Example (v)
 Which substance receives electrons at the end of the aerobic chain?
@@ -4028,16 +4105,16 @@ Solution
 Oxygen receives electrons and helps form water.
 
 Example (vi)
-A cell has plenty of glucose but very little oxygen. Why can it still face an ATP shortage?
+A cell still has glucose, but oxygen is no longer reaching its mitochondria. Trace the effect from the last step of the chain back to ATP production. Can glycolysis still supply any ATP?
 Solution
-A shortage of oxygen limits the electron transport chain and the large ATP output it supports. Glycolysis can still produce a small amount, but that may be below the cell’s demand.
+Without oxygen to accept electrons, electron transfer along the chain stops. The chain stops pumping hydrogen ions. As the existing difference in ion concentration falls, less energy is available to ATP synthase. The main aerobic supply of ATP is lost. Glycolysis can still give two ATP per glucose if the cell regenerates NAD⁺. That small supply may fall short of demand.
 
 4. WHAT EXPERIMENTS CAN SHOW ABOUT RESPIRATION
 Use a comparison group when testing what respiring seeds take in or give out. In a school respirometer, germinating seeds use oxygen. A carbon dioxide absorber removes the carbon dioxide they release. The absorber is kept separate from the seeds. As oxygen is used and carbon dioxide is absorbed, gas volume can fall and move a marker towards the seeds. A vessel with non-living beads taking up the same volume as the seeds helps check changes due to temperature or pressure.
 
 Compare the purpose of the test and control in the seed investigations.
 
-To test for carbon dioxide, a separate setup can collect gas from respiring seeds and pass it through clear limewater. Limewater becomes cloudy in the presence of carbon dioxide. To check for heat production, compare insulated containers with germinating seeds and a similar quantity of non-germinating material, starting at the same temperature. A greater rise with the germinating seeds supports the conclusion that respiration gives out heat.
+To test for carbon dioxide, a separate setup can collect gas from respiring seeds and pass it through clear limewater. Limewater is a clear solution of calcium hydroxide. Carbon dioxide, also called carbon (IV) oxide, reacts with it to form tiny white particles of calcium carbonate. These make the liquid look milky. Ordinary air already contains a little carbon dioxide, so compare the result with a similar arrangement without respiring seeds. To check for heat production, compare insulated containers with germinating seeds and a similar quantity of non-germinating material, starting at the same temperature. A greater rise with the germinating seeds supports the conclusion that respiration gives out heat.
 
 Example (vii)
 In the respirometer, why remove the carbon dioxide produced by the seeds?
@@ -4045,9 +4122,14 @@ Solution
 The absorber prevents released carbon dioxide from replacing oxygen in the measured gas space. A fall in gas volume can then indicate oxygen uptake, provided the control rules out physical changes.
 
 Example (viii)
-The marker moves the same distance in setups with seeds and with non-living beads. Why is the movement alone insufficient to measure the seeds’ oxygen uptake?
+In the seed investigation shown earlier, the marker moves 14 mm towards the seeds in 5 minutes. The control marker moves 4 mm in the same direction. Each millimetre represents 2 mm³ of gas. Estimate the rate of oxygen uptake.
 Solution
-Both setups may have experienced a change such as cooling or falling gas pressure inside the apparatus. The control suggests a shared physical cause. A greater movement in the seed setup, under the same conditions, is the evidence to look for.
+Corrected distance = movement in test − movement in control.
+Corrected distance = 14 − 4 = 10 mm.
+Volume of oxygen taken up = corrected distance × volume per millimetre.
+Volume = 10 mm × 2 mm³ per mm = 20 mm³.
+Rate = volume ÷ time = 20 mm³ ÷ 5 min = 4 mm³ per minute.
+Subtracting the control allows for a change affecting both tubes. Equal movements would give no measurable uptake above that shared change.
 
 CHALLENGE EXAMPLES
 
@@ -4063,7 +4145,14 @@ Some other pathways release carbon dioxide too. Yeast fermentation is one exampl
 
 DEFINITION OF TERMS
 Aerobic respiration — Breakdown of food that uses oxygen and transfers energy to ATP.
-ATP — A molecule that transfers usable energy to cell processes.
+ATP — Adenosine triphosphate, a molecule that transfers usable energy to cell processes.
+ADP — Adenosine diphosphate, a molecule to which a phosphate can be added to make ATP.
+Catabolism and anabolism — Catabolism breaks molecules down. Anabolism builds larger molecules.
+Cristae — Folds of the inner mitochondrial membrane.
+Matrix — The fluid region enclosed by the inner mitochondrial membrane.
+Link reaction — The conversion of pyruvate to acetyl-CoA, releasing carbon dioxide.
+Electron carrier — A molecule that accepts electrons and passes them to another molecule.
+Reduction — Gain of electrons by a substance.
 Glycolysis — Breakdown of glucose to pyruvate in the cytoplasm.
 Pyruvate — A three-carbon product of glycolysis.
 Krebs cycle — A series of reactions in the mitochondrial matrix that releases carbon dioxide and loads electron carriers.
@@ -4088,7 +4177,11 @@ For a pathway question, locate the reaction and follow the carbon, oxygen and en
     body: `1. HOW GLYCOLYSIS CAN CONTINUE
 In school Biology, anaerobic respiration often means getting energy from glucose without using oxygen, as in yeast and some working muscle cells. The examples in this lesson are forms of fermentation. Glycolysis first breaks glucose down to pyruvate and makes a small amount of ATP. It also converts an electron carrier called NAD⁺ to NADH. Glycolysis needs a continuing supply of NAD⁺.
 
+Imagine a cell with enough glucose but very few available carriers. Each time NAD⁺ accepts electrons it changes into NADH. If all the carriers remain in this loaded form, the step that requires NAD⁺ has to stop. A fresh supply of glucose alone cannot solve that problem.
+
 Fermentation transfers electrons from NADH to another molecule. This regenerates NAD⁺, which can be used again in glycolysis. Glycolysis provides the net gain of two ATP per glucose. Fermentation allows that step to keep running when the cell cannot rely on oxygen-linked reactions to recycle the carrier fast enough.
+
+The two ATP are a net gain. Of the four ATP made in glycolysis, two replace those used to start the process. Converting pyruvate into lactate or into ethanol and carbon dioxide recycles the carrier without adding more ATP. Much of the original chemical energy remains in the products because glucose has only been partly broken down.
 
 Compare the pathways that begin with glycolysis.
 
@@ -4098,16 +4191,22 @@ Solution
 Glycolysis needs NAD⁺ to accept electrons as glucose is broken down. Regeneration lets glycolysis continue supplying ATP.
 
 Example (ii)
-Aerobic and fermenting cells both carry out glycolysis. Which can usually make more ATP per glucose, and why?
+A muscle cell breaks down six glucose molecules by glycolysis and converts all the pyruvate into lactate. How many ATP does it gain overall? Why would adding more glucose be of little use if all its NAD⁺ had become NADH?
 Solution
-The aerobic cell can use the later stages of respiration, including the oxygen-dependent electron transport chain, to make much more ATP. The fermenting cell gets its net two ATP from glycolysis.
+Net ATP per glucose = ATP made − ATP used = 4 − 2 = 2.
+Total net ATP = number of glucose molecules × net gain per glucose.
+Total = 6 × 2 = 12 ATP. Lactate formation adds no further ATP. It restores NAD⁺, allowing the next glucose molecules to be broken down. A shortage of available NAD⁺ would interrupt glycolysis even with plenty of glucose.
 
 2. FERMENTATION IN WORKING MUSCLE
 During intense exercise, a muscle may need ATP faster than aerobic metabolism supplies it. Muscle cells can convert pyruvate to lactate and regenerate NAD⁺. This lets glycolysis continue making ATP rapidly. The school summary is glucose → lactate, with a small ATP gain.
 
-During recovery, lactate can be used as a fuel by some tissues. Some can also be converted into glucose in the liver. Breathing can remain faster after exercise while the body restores conditions towards rest. The term oxygen debt describes some of the extra oxygen used during recovery. Muscle fatigue involves several changes during intense activity.
+Oxygen debt is a school term for the extra oxygen used during recovery above the normal resting amount. A falling breathing rate can be a clue to recovery. To find the amount of extra oxygen used, we need oxygen uptake over time. Counting breaths alone misses how much air moves with each breath and how much oxygen the body takes from it.
 
-When working muscle demands ATP faster than aerobic reactions can supply it, glycolysis can continue by converting some pyruvate to lactate. This helps restore the electron carrier needed for glycolysis. The small ATP yield comes from glycolysis. The conversion to lactate keeps that supply going for a time. Some lactate later travels in blood and can be used by tissues as fuel or converted in the liver. When a question describes a sprint, trace the sharp rise in ATP demand before discussing lactate.
+A sprinter uses both aerobic respiration and rapid glycolysis. During a short dash, ATP demand rises sharply. Converting pyruvate to lactate helps keep glycolysis going. Older school questions often call this product lactic acid. Under the conditions inside muscle cells, it occurs mainly as lactate. The reaction changes one three-carbon pyruvate into one three-carbon lactate. No carbon is lost as carbon dioxide in this step.
+
+Why does the runner keep breathing hard after crossing the finish line? Muscles still use extra oxygen while they rebuild their immediate energy reserves and restore their oxygen stores. The heart and breathing muscles are also working harder than at rest. Some lactate can be used as fuel by the heart and other muscles. The liver can use some to make glucose.
+
+Read the recovery curve from the moment the sprint ends.
 
 Example (iii)
 What product forms from pyruvate in human muscle during this pathway?
@@ -4115,14 +4214,23 @@ Solution
 Lactate. Its formation helps recycle NAD⁺ so glycolysis can continue.
 
 Example (iv)
-A sprinter’s muscles still receive some oxygen. Explain why lactate formation can rise during the sprint.
+A runner uses 0.3 litres of oxygen per minute at rest. The graph shows uptake just after the finish. At minute 2, how far above rest is the rate? Does lactate production during the sprint prove that no oxygen reached the muscles?
 Solution
-The demand for ATP can exceed the rate at which aerobic processes supply it even while oxygen is arriving. Faster glycolysis and lactate formation help meet the immediate demand.
+At minute 2 the graph gives 0.9 litres per minute.
+Extra rate = observed rate − resting rate.
+Extra rate = 0.9 − 0.3 = 0.6 litres per minute.
+This is the extra rate at one time. The shaded area above the resting line represents the extra volume used during recovery. Lactate can form while oxygen is still arriving because the muscles can demand ATP faster than aerobic respiration supplies it.
 
 3. YEAST FERMENTATION AND THE GAS IT RELEASES
 Baker’s yeast is a fungus. In alcoholic fermentation, yeast breaks down sugar to produce ethanol and carbon dioxide, with a small ATP gain from glycolysis. The simplified word equation is glucose → ethanol + carbon dioxide, with energy transferred to ATP. No oxygen is used in the fermentation pathway.
 
-A classroom demonstration compares baker’s yeast in sugar solution with the same sugar solution without yeast. Keep the conditions and starting amounts comparable. Gas bubbles in the yeast mixture show gas release. A separate gas sample turning clear limewater cloudy helps identify carbon dioxide. Use the controls to distinguish gas made by yeast from bubbles due to handling or warming. Bubbles alone can show gas release. Evidence about the presence or absence of oxygen helps decide which process produced the gas.
+Follow the carbon atoms. The two molecules of pyruvate together contain six carbons. Each loses one carbon as carbon dioxide, leaving a two-carbon compound that is converted to ethanol. The two ethanol molecules contain four carbons in total, and the two carbon dioxide molecules account for the other two.
+
+The balanced equation for alcoholic fermentation is C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. In a question, “alcohol” here means ethanol, and “carbon (IV) oxide” means carbon dioxide.
+
+A diagram of a classroom investigation shows gas bubbles in the sample containing yeast and no comparable bubbling in the control. This observation links gas production to the presence of yeast. Cloudy limewater is evidence that the gas contains carbon dioxide. The evidence for fermentation is stronger if the results also show ethanol formation and that oxygen was absent.
+
+Read the labels on a diagram carefully. In older questions, alkaline pyrogallol represents an oxygen absorber. In a seed respirometer, the carbon dioxide absorber has a different job. The name of the gas removed helps you decide what the observations can show.
 
 Read the observations in the yeast and control mixtures.
 
@@ -4132,12 +4240,14 @@ Solution
 Ethanol and carbon dioxide. Glycolysis also transfers some energy to ATP.
 
 Example (vi)
-A learner sees a balloon inflate above a yeast mixture and says the experiment proves which gas filled it. What extra observation would support the claim that it was carbon dioxide?
+An exam diagram labels an oxygen absorber. The results show that gas is released after oxygen has been removed, limewater turns milky and ethanol is present. What does each clue tell you?
 Solution
-Test a collected sample of the gas with clear limewater. If the limewater turns cloudy, that supports the presence of carbon dioxide. Inflation alone shows only that gas entered the balloon.
+The absorber explains how the question establishes the absence of oxygen. Milky limewater identifies carbon dioxide. Ethanol together with carbon dioxide points to alcoholic fermentation. If the only clue had been carbon dioxide, aerobic respiration would also have been possible.
 
 4. WHY FERMENTATION MATTERS IN FOOD PRODUCTION
 In bread dough, yeast releases carbon dioxide. The dough traps bubbles and expands. The bubbles make spaces in the bread when it is baked. Alcoholic fermentation is also used to produce ethanol for drinks and some fuels. The useful product depends on what is being made.
+
+Imagine cutting a slice from a loaf. The small holes are spaces left by bubbles. In wheat dough a stretchy network of proteins called gluten holds much of the gas. As the loaf bakes the gas expands, the structure sets and much of the ethanol evaporates. A mixture may produce gas yet rise very little if the gas escapes.
 
 Muscle and yeast both use glycolysis for ATP when relying on fermentation. The pathways used to recycle NAD⁺ yield different products. Human muscle forms lactate. Yeast alcoholic fermentation produces ethanol and carbon dioxide. This explains why the same starting sugar can lead to different observations.
 
@@ -4147,16 +4257,16 @@ Solution
 Carbon dioxide. Bubbles are trapped in the dough and expand it.
 
 Example (viii)
-Two low-oxygen samples both break down glucose. One yields lactate. The other releases gas and forms ethanol. Which fits muscle and which fits yeast?
+Two pieces of dough produce equal amounts of carbon dioxide. One rises well, while the other lets most bubbles escape. A student concludes that the smaller piece produced less ATP. Is that conclusion justified?
 Solution
-The lactate sample fits muscle fermentation. Ethanol together with carbon dioxide fits alcoholic fermentation in yeast. Both obtain a small ATP gain through glycolysis.
+The question gives equal gas production. The difference in size can be explained by gas retention. The first piece traps more bubbles in its structure. Dough height alone cannot tell us the ATP yield. For each glucose molecule fermented, the net gain from glycolysis is still two ATP.
 
 CHALLENGE EXAMPLES
 
 Example (ix)
-One yeast mixture gives off gas and a comparison with no yeast gives none. What can you conclude, and what still needs evidence?
+Sample P produced ethanol and released eight molecules of carbon dioxide by alcoholic fermentation. Sample Q converted the same number of glucose molecules entirely to lactate. How many glucose molecules did each use, and what was the net ATP gain in each?
 Solution
-Yeast is associated with the gas production under the conditions tested. A gas test helps identify carbon dioxide. To attribute the result specifically to fermentation, also consider oxygen availability and evidence of ethanol formation.
+Alcoholic fermentation releases two CO₂ per glucose. Glucose molecules used by P = 8 ÷ 2 = 4. Q also used four. Each gains 4 × 2 = 8 ATP from glycolysis. Q produces eight lactate molecules and releases no CO₂ in forming them. The gas output differs even though the ATP gains are equal.
 
 Example (x)
 A muscle cell’s oxygen supply recovers after intense exercise. Explain how this affects ATP supply and the fate of lactate.
@@ -4167,6 +4277,12 @@ DEFINITION OF TERMS
 Anaerobic — Occurring without the use of oxygen.
 Fermentation — A process that regenerates NAD⁺ so glycolysis can continue without using oxygen.
 NAD⁺ and NADH — NAD⁺ accepts electrons. NADH carries those electrons and can be converted back to NAD⁺.
+Glycolysis — The splitting of glucose into two pyruvate molecules in the cytoplasm.
+Pyruvate — A three-carbon product that can be converted to lactate in muscle cells.
+Net ATP gain — The number of ATP molecules produced after subtracting those used.
+Regeneration — Restoring a substance to a form that can be used again.
+Oxygen uptake rate — The volume of oxygen used per unit time.
+Gluten — A network of proteins in wheat dough that helps trap gas.
 Lactate — A product formed from pyruvate during fermentation in muscle cells.
 Alcoholic fermentation — A pathway that produces ethanol and carbon dioxide, as in yeast.
 Ethanol — The alcohol produced in alcoholic fermentation.
@@ -4189,14 +4305,20 @@ For a comparison, name the cell, the ATP-producing step and the end products. Us
     body: `1. WHAT COUNTS AS EXCRETION?
 Excretion is the removal of waste products made by the body’s activities. These products are called metabolic wastes. Carbon dioxide made during respiration is an example. Urea made when the body processes surplus amino acids is another. If wastes build up, they can disturb conditions inside cells and interfere with normal reactions.
 
+Metabolism means all the chemical reactions in living cells. Imagine a muscle cell releasing energy from glucose. Carbon dioxide forms in the cell, enters the blood and travels to the lungs. If too much carbon dioxide stays in the blood, it makes the blood more acidic. This can affect the enzymes that control cell reactions. Removing the gas helps keep internal conditions suitable for life.
+
+An excretory product is the material removed. An excretory organ is the structure that removes it. For example, carbon dioxide is the product and the lungs are the organs. The blood transports the gas between the muscle and the lungs.
+
 Egestion is the removal of undigested material from the digestive tract. An example is plant fibre leaving in faeces. Secretion is the release of a substance for a job, such as a digestive enzyme released into the intestine. To classify a substance leaving an organ, ask where it came from and whether the body is getting rid of it or sending it somewhere to do a job.
 
 Compare what is removed or released in each process.
 
+Follow a meal of beans. Digestive glands release enzymes that break down proteins. This is secretion. Some fibre passes through the gut undigested. Its removal is egestion. The body absorbs amino acids from the digested protein. If the liver breaks down surplus amino acids, their nitrogen can end up in urea. Removing that urea in urine is excretion.
+
 Example (i)
-Carbon dioxide made by muscle cells leaves in exhaled air. Which process does this illustrate?
+A pupil says that anything passing out of the body is an excretory product. Use undigested fibre and carbon dioxide from a working muscle to test this idea.
 Solution
-Excretion. The carbon dioxide was produced inside the cells during respiration and is being removed.
+Fibre entered with the meal and remained in the gut. Its removal is egestion. The muscle made carbon dioxide during respiration, so its removal through the lungs is excretion. The origin of the material decides which process has occurred.
 
 Example (ii)
 An insect releases uric acid and undigested food through the same opening. Classify the two losses using their sources.
@@ -4208,27 +4330,39 @@ Nitrogenous wastes contain nitrogen. They form when animals break down certain m
 
 Mammals convert much of their ammonia into urea in the liver. Urea is less toxic and travels in the blood to the kidneys. Birds and many insects remove much of their nitrogen as uric acid. Uric acid has low solubility and can leave in a paste or solid mixture, saving water. Making urea or uric acid uses energy. Compare the cost of making a waste with the water needed to remove it.
 
+Where does the nitrogen in human urine come from? Amino acids are the building blocks of proteins. The body uses them to make its own proteins, but it has no special store for surplus amino acids. In the liver, enzymes remove the nitrogen-containing amino group. This step is called deamination. The remaining part of the molecule can be used in respiration.
+
+Deamination can produce ammonia. Liver cells convert this harmful substance into less toxic urea. Urea dissolves in blood plasma and travels out of the liver in a hepatic vein. Blood carries it through the circulation to a renal artery and into a kidney. The liver makes the urea. The kidneys remove much of it from the blood. Urine is the liquid that carries the urea out.
+
+An earthworm can release both ammonia and urea. The proportions vary with the species and conditions such as moisture. The word nephridium names the structure handling the fluid. Ammonia and urea name substances that can leave the animal.
+
 Example (iii)
 Which nitrogenous waste do many bony fish release across the gills?
 Solution
 Ammonia. It passes out into the surrounding water, which dilutes it.
 
 Example (iv)
-Why can uric acid suit an animal that has to lose as little water as possible?
+A fish releases much of its nitrogen as ammonia. A grasshopper converts much of its waste nitrogen to uric acid. Why is the extra energy used by the grasshopper worthwhile on dry land?
 Solution
-Uric acid has low solubility and can be removed in a paste with relatively little water. Producing it costs energy, but disposing of it saves water.
+Ammonia is very soluble and toxic. The water flowing over the gills of a fish can carry it away and dilute it. A grasshopper has a limited water supply. Uric acid separates from solution easily, so the insect can recover much of the water before the waste leaves. The energy spent making uric acid helps it conserve water.
 
 3. VACUOLES AND TUBES IN SMALL ORGANISMS
-Freshwater Amoeba or Paramecium gains water by osmosis. A contractile vacuole is a compartment that collects excess water and periodically empties it outside the cell. Its main role is water balance. Some dissolved metabolic wastes, such as ammonia, can diffuse across the cell surface.
+A freshwater Amoeba or Paramecium contains more dissolved substances than the water around it. Its cell membrane lets water through more easily than many of those substances. Water therefore enters by osmosis. If it entered continuously without a way out, the cell would swell and could burst.
 
-A planarian, a type of flatworm, has flame cells connected to tiny tubules. The beating cilia look like a flickering flame under a microscope. They help draw in fluid and move it along the tubule to an external pore. In an earthworm, many segments have nephridia. A nephridium is a tube that collects body fluid, returns some useful substances and sends the remaining fluid out through a pore.
+A contractile vacuole is a small compartment inside the cell that collects excess water. It fills, empties through the cell surface and fills again. This mainly regulates the amount of water inside the cell. A dissolved waste such as ammonia can diffuse directly across the cell membrane.
 
-Compare what each structure collects. A freshwater protist continually gains water by osmosis. A contractile vacuole collects excess water and expels it, protecting the cell against swelling. In a flatworm, beating cilia in flame cells draw fluid through small tubes and help remove excess water. In an earthworm, nephridia receive body fluid and modify it as it travels through tubes. Do not identify an organ just because it looks like a tube. Look for its location, the animal that has it, and what happens to the fluid.
+Follow one contractile vacuole as it fills and empties.
+
+A planarian is a flatworm. Its system of fine tubes begins with flame cells. Each has a tuft of tiny beating projections called cilia. Their movement resembles a flickering flame. As the cilia beat they draw fluid into the tubules and move it towards pores in the body surface. This helps remove excess water. Much of the ammonia can diffuse across the body surface.
+
+In an earthworm, excretory tubes called nephridia occur in many segments. The singular is nephridium. In a typical nephridium, a funnel with beating cilia collects fluid from the body cavity. As the fluid passes along the coiled tube, useful salts and water can return to nearby blood vessels. The remaining fluid leaves through a pore. The coiling fits a long tube into a small space and provides a large surface for recovery.
+
+When reading a diagram, start at the inlet. A compartment filling and emptying inside one cell suggests a contractile vacuole. A tuft of cilia at the closed end of a fine tube suggests a flame cell. An open funnel leading into a coiled tube repeated across segments suggests an earthworm’s nephridium.
 
 Example (v)
-Why might a freshwater Amoeba empty its contractile vacuole often?
+A freshwater Amoeba moves into slightly more concentrated pond water that is still more dilute than its cell contents. If its vacuole ejects the same volume each time, will it empty more or less often?
 Solution
-Water keeps entering by osmosis. The vacuole collects and ejects excess water, helping prevent the cell from swelling excessively.
+Water still enters by osmosis, but the difference in water potential is smaller. Water enters more slowly. The vacuole takes longer to fill and empties less often. The cell still needs to remove excess water.
 
 Example (vi)
 A worm has excretory tubules repeated along many body segments. In another worm, tiny tubules begin at flame cells. Which organisms studied here fit the two descriptions?
@@ -4242,15 +4376,21 @@ In the hindgut, especially the rectum, much water and some salts are taken back 
 
 Trace waste from a grasshopper’s haemolymph towards its gut.
 
+Look at the two ends of a tubule. Its blind end is closed, so fluid from around the organs cannot simply pour in. Substances cross the tubule wall. Cells use energy to move ions into the tube, and water follows by osmosis. The open end delivers the fluid into the gut. In the hindgut, salts and water move back towards the haemolymph. This return of material to the body is called reabsorption.
+
 Example (vii)
 Where do Malpighian tubules discharge their contents?
 Solution
 Into the gut. Water and salts can then be recovered in the hindgut.
 
 Example (viii)
-An insect’s tubules put waste into the gut normally, but its hindgut recovers less water. What change would you expect?
+Two model insects each send 100 units of water into the hindgut with their wastes. P recovers 95 units and Q recovers 80. Which loses more water and how many times as much?
 Solution
-More water would leave with the waste. The tubules can still transfer waste into the gut, but water conservation depends partly on what the hindgut takes back.
+Water lost = water entering the hindgut − water reabsorbed.
+P loses 100 − 95 = 5 units.
+Q loses 100 − 80 = 20 units.
+Relative loss = loss from Q ÷ loss from P = 20 ÷ 5 = 4.
+Q loses four times as much water. Both insects can transfer waste to the gut, but P conserves more water during reabsorption.
 
 CHALLENGE EXAMPLES
 
@@ -4270,6 +4410,14 @@ Egestion — Removal of undigested material from the gut.
 Secretion — Release of a substance from cells for a specific role.
 Nitrogenous waste — A waste product that contains nitrogen.
 Urea — A nitrogenous waste made in the liver of mammals.
+Metabolism — All the chemical reactions taking place in living cells.
+Deamination — Removal of the amino group from an amino acid.
+Ammonia — A highly soluble nitrogenous waste that can harm cells at low concentrations.
+Uric acid — A poorly soluble nitrogenous waste that many insects and birds eliminate with little water.
+Urine — Liquid formed by the kidneys containing water, urea and other dissolved substances.
+Cilia — Tiny projections that beat to move fluid or particles.
+Haemolymph — The circulating fluid that bathes an insect’s organs.
+Reabsorption — Taking substances back into the body from fluid in a tube.
 Contractile vacuole — A compartment that gathers and expels excess water from a cell.
 Flame cell — A ciliated cell that helps move fluid into a flatworm’s excretory tubule.
 Nephridium — An excretory tubule in animals such as earthworms.
@@ -4295,18 +4443,26 @@ The cortex is the outer region of the kidney. The medulla is the inner region. U
 
 Trace the blood route and the urine route at a kidney.
 
+Renal means relating to the kidney. Follow a red blood cell. It enters by the renal artery, passes through smaller vessels inside the kidney and leaves by the renal vein. Kidney cells use oxygen for respiration, so blood in the renal vein usually contains less oxygen than blood in the renal artery. It also normally contains less urea because the kidney has removed some.
+
+Now follow a drop of urine. The two kidneys normally have one ureter each. Both ureters deliver urine to one muscular bladder. There is a single outlet from that bladder, the urethra. Remember the two destinations. A ureter ends at the bladder. The urethra begins there.
+
 Example (i)
 Which tube connects the kidney’s renal pelvis to the bladder?
 Solution
 The ureter. The urethra is the later outlet from the bladder to the outside.
 
 Example (ii)
-A drawing has two narrow tubes close to a kidney. One leads to the bladder and the other returns blood toward the heart. How should you label them?
+Two vessels, P and Q, and a tube R meet a kidney. Blood in P contains more oxygen and urea than blood in Q. R leads to the bladder. Identify all three and explain the different changes in P and Q.
 Solution
-The tube to the bladder is a ureter. The vessel carrying blood away from the kidney is the renal vein. Trace each end before assigning the label.
+P is the renal artery supplying the kidney. Q is the renal vein draining it. Some oxygen has been used in respiration and some urea has been transferred into the fluid that forms urine. R is the ureter because it carries urine from the kidney to the bladder.
 
 2. FILTRATION IN THE GLOMERULUS
 A nephron is a tiny working unit of a kidney. Each nephron begins with a glomerulus, a knot of capillaries, surrounded by Bowman’s capsule. These structures lie in the cortex. Blood pressure forces water and small dissolved substances across a filter into the capsule. This step is called glomerular filtration or ultrafiltration.
+
+An arteriole is a small branch of an artery. Blood enters the glomerulus through the afferent arteriole and leaves through the efferent arteriole. Resistance to blood flowing out helps maintain high pressure in the knot of capillaries. This pressure pushes fluid across the thin filtering barrier. Blood that leaves the knot travels through a second network of capillaries around the tubule.
+
+Picture a sieve held over a bowl. The glomerular filtering barrier acts like a very fine sieve and the hollow space in Bowman’s capsule receives what passes through. If a question asks where ultrafiltration occurs, give the complete relationship. Fluid passes from the glomerular capillaries into Bowman’s capsule in the cortex.
 
 Filtrate is the fluid that enters the capsule. It normally contains water, glucose, amino acids, dissolved salts and urea. Blood cells and most large proteins stay in the blood because they cannot readily pass through the filter. At this first stage many useful small molecules enter along with wastes.
 
@@ -4318,16 +4474,24 @@ Solution
 Blood pressure in the glomerular capillaries drives fluid through the filter.
 
 Example (iv)
-Urea and glucose both appear in the initial filtrate. Explain why both cross the filter even though the body can use glucose.
+A liquid contains water, glucose, salts and urea, but no red blood cells and very little protein. It was collected before the first coiled tubule. Is it whole blood, filtrate or final urine? Give two clues.
 Solution
-Both molecules are small enough to pass across the filter. The filter at this stage separates mainly by physical properties such as size. Useful glucose is recovered downstream.
+It is filtrate in Bowman’s capsule. Red cells and most large proteins stayed in the glomerular blood. Small glucose and urea molecules passed through together. The sample was collected before the tubule recovered the glucose, so it represents the first stage in urine formation.
 
 3. SELECTIVE REABSORPTION AND SECRETION
-The filtrate flows along a tubule. Selective reabsorption returns useful substances from the tubule to the blood. Much of this happens in the first coiled part, the proximal tubule. It usually reabsorbs nearly all filtered glucose and amino acids, along with much water and salt. Water follows differences in water potential. Some dissolved substances use carrier proteins and energy-linked transport.
+Filtration allows many useful molecules to enter the tubule along with wastes. Selective reabsorption returns substances the body needs from the tubule to blood in nearby capillaries. Selective means that different substances are recovered in different amounts.
 
-The loop of Henle extends into the medulla. Its descending side allows water to leave, and its ascending side moves salts out while allowing little water to follow. Together these movements help establish a difference in concentration in the medulla. Tubular secretion moves selected substances from the blood into the tubule, for example some excess hydrogen ions. These steps adjust the contents after the initial filtration.
+The first coiled section is the proximal convoluted tubule. Proximal means nearer the capsule and convoluted means coiled. Tiny folds called microvilli on the lining cells increase the area available for reabsorption. The cells contain many mitochondria, which supply ATP for active transport. Energy used to move sodium ions helps the cells take up glucose. Normally nearly all filtered glucose and amino acids return to the blood here, along with much of the salt and water.
 
-The nephron is a filter followed by a recovery system. Imagine glucose and urea arriving together in the filtrate. In a healthy kidney, the early tubule normally recovers nearly all the filtered glucose. Some urea remains in the tubule and is lost in urine. Reabsorption moves useful material from the tubule fluid toward blood. Secretion moves selected substances in the opposite direction. Use those arrows when reading a nephron diagram. Filtration comes first and depends on what can cross from the glomerular blood into the cup.
+Next, fluid travels down one limb of the loop of Henle towards the inner kidney, turns and travels back up the other limb. The two sides behave differently.
+
+The descending limb lets water pass out by osmosis into the more concentrated surrounding tissue. The fluid left in the tube becomes more concentrated. The ascending limb allows very little water through. Salts leave it, partly by active transport, so the fluid becomes more dilute as it rises. These differences help keep the deeper medulla rich in dissolved substances.
+
+The second coiled section is the distal convoluted tubule. Distal means farther from the capsule along the route. Here the kidney makes further adjustments to salt levels. Tubular secretion adds selected materials from blood to tubule fluid. For example, secreting excess hydrogen ions helps control the acidity of blood.
+
+Compare the directions of movement between the tubule and the blood.
+
+Two arrows can both point away from blood but represent different processes. Check their destinations. Movement through the pressure filter into Bowman’s capsule is filtration. Movement from blood across tubule cells into the fluid further along is secretion. An arrow pointing from tubule fluid back to blood shows reabsorption.
 
 Example (v)
 Why is glucose normally found in filtrate but little or none is found in final urine?
@@ -4335,14 +4499,20 @@ Solution
 Glucose passes into the filtrate because it is small. The tubule normally takes nearly all of it back into the blood by selective reabsorption.
 
 Example (vi)
-One arrow in a diagram points from a tubule to a blood vessel. Another points from blood to the later part of the tubule. Which processes can the arrows represent?
+In a model nephron, 50 units of substance X enter the capsule. Of these, 35 units are reabsorbed. A further 8 units are secreted into the tubule. How many units leave in urine?
 Solution
-The first can represent reabsorption. The second can represent tubular secretion. Their directions are opposite because one recovers substances for the body and the other adds selected substances to the forming urine.
+Amount excreted = amount filtered − amount reabsorbed + amount secreted.
+Amount excreted = 50 − 35 + 8 = 23 units.
+Subtract 35 because those units returned to blood. Add 8 because secretion moved them into the tubule. A substance can enter the forming urine at more than one point.
 
 4. WHAT REMAINS IN THE FINAL URINE
 After adjustment in the tubule and collecting duct, the remaining fluid becomes urine. It normally contains water, urea and varying amounts of dissolved salts. The collecting duct’s permeability to water can change. As more water leaves the duct and returns to blood, the urine volume falls and the urine becomes more concentrated.
 
-The route is collecting ducts → renal pelvis → ureter → bladder → urethra. Keep the fate of the filtrate separate from the fate of the blood. Blood remaining in and around the nephron leaves by vessels that drain into the renal vein.
+The loop and collecting duct work together. The loop helps maintain the concentration gradient in the medulla. As the collecting duct passes through this region, water can move out by osmosis if its wall is permeable. Nearby blood vessels carry the water away. When the urine contains more dissolved particles per unit volume than blood plasma, school questions often describe it as hypertonic urine.
+
+Trace a urea molecule that is filtered and remains in the tubule fluid. It passes from glomerular blood into Bowman’s capsule, then through the proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct.
+
+The route out is collecting ducts → renal pelvis → ureter → bladder → urethra. Keep the fate of the filtrate separate from the fate of the blood. Blood remaining in and around the nephron leaves by vessels that drain into the renal vein.
 
 Example (vii)
 Which structure receives urine from the collecting system before it enters the ureter?
@@ -4350,9 +4520,13 @@ Solution
 The renal pelvis. It collects urine inside the kidney and funnels it into the ureter.
 
 Example (viii)
-Two samples at different stages contain urea. One also contains appreciable glucose. Which is more likely to be normal initial filtrate?
+Suppose the two kidneys produce 180 litres of filtrate in a day and 1.8 litres leave as urine. Estimate the volume and percentage of filtered water recovered. Treat both liquids as water for this calculation.
 Solution
-The sample with both glucose and urea is more likely to be initial filtrate. Glucose enters during filtration and is usually recovered before urine leaves.
+Volume recovered = volume filtered − urine volume.
+Volume recovered = 180 − 1.8 = 178.2 litres.
+Percentage recovered = (volume recovered ÷ volume filtered) × 100.
+Percentage recovered = (178.2 ÷ 180) × 100 = 99%.
+Most filtered water has returned to the blood. The same water can circulate through the kidneys many times in one day.
 
 CHALLENGE EXAMPLES
 
@@ -4375,6 +4549,13 @@ Bowman’s capsule — The cup around a glomerulus that receives filtrate.
 Ultrafiltration — Pressure-driven movement of water and small dissolved substances across the kidney filter.
 Selective reabsorption — Return of useful substances from the tubule to the blood.
 Tubular secretion — Transfer of selected substances from blood into the tubule after filtration.
+Filtrate — Fluid that has passed from glomerular blood into Bowman’s capsule.
+Afferent and efferent arterioles — The afferent vessel takes blood into the glomerulus and the efferent vessel carries it out.
+Proximal convoluted tubule — The first coiled tubule where much of the filtered material is recovered.
+Loop of Henle — A U-shaped part of the nephron that helps establish the concentration gradient in the medulla.
+Distal convoluted tubule — The second coiled tubule where further adjustments to the fluid occur.
+Microvilli — Small projections on a cell surface that increase the area for absorption.
+Ureter and urethra — A ureter leads from a kidney to the bladder. The urethra takes urine from the bladder to the outside.
 Collecting duct — A tube that receives fluid from nephrons and helps determine the final water content.
 
 QUICK UNDERSTANDING CHECK
@@ -4395,24 +4576,34 @@ Osmoregulation is the control of water and dissolved substances such as salts in
 
 The body gains water in food and drink and makes a small amount during respiration. Water leaves in urine, sweat, exhaled air and faeces. A change in any one route can affect what the kidneys need to conserve. For example, heavy sweating removes both water and some salts. The kidneys can reduce water loss in urine while sweating continues.
 
+Picture two cups holding the same amount of salt. One cup contains twice as much water. The salt has more water to spread through in that cup, so the solution is more dilute. In the body, losing proportionately more water than salt can make the plasma more concentrated even though some salt has also been lost. Plasma is the liquid part of blood.
+
+Water from a drink crosses the wall of the digestive tract into the blood. Most is absorbed in the small intestine and the large intestine takes up much of what remains. The kidneys work on water already in the blood. They filter it into nephrons and return most of it to the blood by reabsorption. These are two different routes by which water reaches the circulation.
+
 Example (i)
 What is the term for controlling water and dissolved salts in body fluids?
 Solution
 Osmoregulation. It keeps the fluid around cells within a range suitable for their activities.
 
 Example (ii)
-A person loses water in sweat much faster than it is replaced. Explain what can happen to the concentration of the blood plasma.
+In a water balance question, a pupil gains 2,500 mL in a day from food, drink and respiration. Losses are 900 mL in sweat, 400 mL in exhaled air and 200 mL in faeces. What volume of urine would keep the total amount of body water unchanged?
 Solution
-Plasma can become more concentrated if water loss is large relative to the loss of dissolved substances. This gives the body a reason to conserve water in other ways, including reducing water loss in urine.
+For balance, total water gained = total water lost.
+Losses apart from urine = 900 + 400 + 200 = 1,500 mL.
+Urine volume = total gain − other losses.
+Urine volume = 2,500 − 1,500 = 1,000 mL.
+If the pupil sweats an extra 300 mL and everything else stays the same, urine loss would have to fall to 700 mL to maintain balance.
 
 2. HOW ADH CHANGES THE AMOUNT OF WATER LOST IN URINE
-ADH stands for antidiuretic hormone. A hormone is a chemical messenger carried in the blood. ADH is made in the hypothalamus, a region of the brain, and released from the back part of the pituitary gland. When the blood becomes too concentrated, more ADH is released. It makes the kidney’s collecting ducts more permeable to water, so more water returns to the blood.
+ADH stands for antidiuretic hormone. A hormone is a chemical messenger carried in the blood. ADH is made in the hypothalamus, a region of the brain, and released from the back part of the pituitary gland, called the posterior pituitary. Specialised cells called osmoreceptors in the hypothalamus detect changes in the concentration of the fluid around them. When the blood becomes too concentrated, more ADH is released. It makes the kidney’s collecting ducts more permeable to water, so more water returns to the blood.
 
 Follow the two responses to changing blood concentration.
 
 With more ADH, a smaller volume of more concentrated urine usually leaves. When the blood becomes more dilute after drinking water, less ADH is released. Less water is taken back through the collecting ducts, and a greater volume of more dilute urine can be formed. These are examples of negative feedback. Each response tends to reverse the original change.
 
-Follow a person who loses water in sweat. The blood becomes more concentrated. Sensors signal the brain and more ADH reaches the kidneys. The collecting ducts then allow more water to move from tubule fluid back towards blood. The person passes a smaller volume of more concentrated urine. After plenty of water is absorbed, the reverse response can occur. ADH acts on the path water can take. It does not cause the glomerulus to filter the blood into urine with a fixed concentration.
+How does ADH help water return to the blood? The word antidiuretic means reducing urine output. ADH causes more water channels to appear in the membranes of cells lining the collecting duct. These channels, called aquaporins, allow water to cross more easily. Water moves by osmosis into the concentrated tissue of the medulla and then enters nearby capillaries.
+
+As the water returns, blood plasma becomes less concentrated. The original stimulus to release ADH weakens. This final step closes the feedback loop. Compare what happens in the two fluids. During water conservation, the blood moves back towards its normal concentration while the urine left in the duct becomes more concentrated.
 
 Example (iii)
 After a large drink, how will ADH and urine concentration usually change?
@@ -4420,14 +4611,18 @@ Solution
 ADH release usually falls. The collecting ducts then take back less water, so the urine tends to become more dilute.
 
 Example (iv)
-A person releases more ADH but the collecting ducts cannot respond to it in a simplified model. What happens to the expected correction?
+Model kidneys P and Q receive the same amount of filtrate. Both receive more ADH. Only P can add water channels to its collecting ducts. Which produces the smaller volume of urine? Would the difference prove that P filtered less blood?
 Solution
-The usual increase in water reabsorption would be limited. The signal is present, but the ducts would continue to lose more water in urine than expected under that signal.
+P produces the smaller volume. More channels allow more water to leave its collecting ducts by osmosis. Q receives the signal but cannot make the same adjustment. Both started with the same volume of filtrate. The difference arose during reabsorption, after filtration.
 
 3. WHAT THE LUNGS EXCRETE
 Respiring cells produce carbon dioxide. Blood carries it from tissues towards the lungs, much of it in the form of bicarbonate. At the lungs some bicarbonate is converted back to carbon dioxide. Carbon dioxide diffuses from blood into alveoli and is removed in exhaled air. Exhaled air also carries water vapour from the moist respiratory surfaces.
 
 Gas exchange is movement of gases across the lung surface. Ventilation is movement of air into and out of the lungs. Each helps remove carbon dioxide, but at a different step. During activity, additional carbon dioxide made by muscles reaches the lungs and can be removed by increased ventilation.
+
+A capillary is a tiny blood vessel with a thin wall. At a working muscle, carbon dioxide moves into capillary blood. At the lung, it moves out of the blood into an alveolus, a tiny air sac. Exhalation carries the gas outside. If carbon dioxide accumulates in the blood, more carbonic acid can form and the pH can fall. This is one reason its removal matters.
+
+Breathe out towards a cool mirror and a mist may appear. Water vapour in the breath cools and changes to tiny liquid droplets. This is condensation. The mist is evidence of water vapour in the breath. Carbon dioxide is also present, but it is invisible.
 
 Example (v)
 Which metabolic waste is the main substance excreted by the lungs?
@@ -4435,12 +4630,16 @@ Solution
 Carbon dioxide. It is made during cellular respiration and leaves the lungs in exhaled air.
 
 Example (vi)
-In a model, the lungs receive normal blood flow but air in the alveoli is renewed slowly. Explain how this can reduce carbon dioxide removal.
+A cool mirror mists up in exhaled air. In a separate observation, exhaled air makes clear limewater cloudy faster than an equal volume of ordinary air passed through at the same rate. What does each observation tell you?
 Solution
-Carbon dioxide can build up in the alveoli, weakening the difference that drives diffusion from blood to air. Slow ventilation also moves less carbon dioxide out of the lungs per unit time.
+Water vapour condenses on the cool mirror. The cloudiness in limewater comes from calcium carbonate formed when carbon dioxide reacts with calcium hydroxide. The comparison supports a higher carbon dioxide content in exhaled air. Water and carbon dioxide leave in the same breath, but the observations identify them separately.
 
 4. WHAT THE SKIN EXCRETES
-Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+The epidermis is the outer layer of skin. The dermis lies beneath it and contains blood vessels, nerves and glands. A typical sweat gland has a coiled part deep in the skin where sweat forms from substances supplied by the blood. Sweat contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+
+Use the outlet to identify each skin gland.
+
+A hair follicle is the pocket of skin in which a hair grows. In the diagram the sebaceous gland opens into this pocket. Sebum coats the hair as it passes out. The sweat duct goes to its own opening at the surface. A question about lubrication points to the sebaceous gland. A question about salt loss or cooling points to the sweat gland.
 
 Compare the routes for carbon dioxide, sweat and urine.
 
@@ -4452,9 +4651,9 @@ Solution
 Sweat ducts lead to pores at the surface.
 
 Example (viii)
-The body loses the same amount of sweat on two days. On the more humid day, less sweat evaporates. What difference would you expect in cooling?
+After a football match, sweat evaporates quickly on a dry afternoon. On a humid afternoon, just as much sweat forms but more drips away. Which day gives greater cooling? Can the player still lose water on the humid day?
 Solution
-Cooling would usually be weaker on the more humid day because evaporation carries heat away. The amount of water lost can be the same even when less of it evaporates from the skin.
+Evaporation requires heat. More sweat evaporates on the dry day, so more heat is taken from the skin. Humid air already contains much water vapour and evaporation is slower. Sweat that drips off still removes water from the body. Poor cooling can therefore occur alongside considerable water loss.
 
 CHALLENGE EXAMPLES
 
@@ -4464,9 +4663,12 @@ Solution
 Sweat leaves through skin pores. Carbon dioxide leaves the lungs in exhaled air. If the blood becomes more concentrated, more ADH favours water reabsorption and a smaller volume of more concentrated urine.
 
 Example (x)
-Two urine samples contain the same amount of urea, but sample A has half the volume of B. Compare their concentrations.
+Samples A and B each contain 6 g of urea. A has a volume of 300 mL and B has a volume of 600 mL. Compare their urea concentrations in grams per litre. Does one sample contain more waste?
 Solution
-A has twice the urea concentration. The same amount is dissolved in half as much liquid. A higher concentration can result from conserving water.
+Convert to litres first. A is 0.3 L and B is 0.6 L.
+Concentration = mass of urea ÷ volume of urine.
+A gives 6 ÷ 0.3 = 20 g/L. B gives 6 ÷ 0.6 = 10 g/L.
+A is twice as concentrated, yet both contain 6 g of urea. The difference is the volume of liquid carrying the waste.
 
 DEFINITION OF TERMS
 Osmoregulation — Control of water and dissolved substances in body fluids.
@@ -4476,6 +4678,12 @@ Permeability — How easily a substance can pass through a barrier.
 Negative feedback — A response that tends to reverse the change that triggered it.
 Alveolus — An air sac in the lungs where gases move between air and blood.
 Sweat gland — A gland that produces sweat and sends it to the skin surface through a duct.
+Osmoreceptor — A sensory cell that detects changes in the concentration of body fluids.
+Aquaporin — A membrane protein that forms a channel for water.
+Epidermis and dermis — The epidermis is the outer skin layer and the dermis is the layer underneath it.
+Sebaceous gland — A gland that releases oily sebum to lubricate hair and skin.
+Hair follicle — A pocket in the skin from which a hair grows.
+Condensation — A change from vapour to liquid on cooling.
 Evaporation — The change from a liquid to a vapour at its surface.
 
 QUICK UNDERSTANDING CHECK
@@ -4494,9 +4702,17 @@ Ask whether a change affects the amount of a waste, the volume of water carrying
     body: `1. HOW GASES LEAVE A PLANT
 Plants make substances through metabolism, the chemical reactions that keep cells working. Some leave as gases. Respiration releases carbon dioxide. In light, photosynthesis releases oxygen. Gases can diffuse through stomata in leaves or through lenticels, small porous areas in many woody stems. Inside the plant, air spaces provide routes to the openings.
 
+Think of one green leaf in sunlight. Its chloroplasts use carbon dioxide to make sugars during photosynthesis. At the same time its mitochondria release carbon dioxide during aerobic respiration. Carbon dioxide can therefore be a by-product of one process and a raw material for another. This helps explain how a plant can reuse some of its products without first sending them to a special excretory organ.
+
 In bright light, a green leaf can release oxygen faster than it uses oxygen in respiration. Some carbon dioxide made by respiration can be used in photosynthesis. In darkness, photosynthesis stops, so the leaf usually releases carbon dioxide overall. Water can also leave as vapour through stomata. This water loss is called transpiration. A gas can be given off, used within the plant or both, depending on the conditions.
 
 Trace the openings through which gases can leave a leaf and a woody stem.
+
+Water can leave a leaf in two forms. During transpiration, water evaporates from moist surfaces inside the leaf. The vapour diffuses out mainly through stomata. During guttation, liquid water containing dissolved minerals comes out through special openings called hydathodes near the leaf tips or edges.
+
+When the soil is wet, root pressure can push water up the xylem. On a humid night little water escapes by transpiration. In some plants this pressure forces droplets out through hydathodes. Dew has a different source. It forms when water vapour in the surrounding air condenses on a cool surface, including objects such as stones.
+
+Compare the two ways water can leave a leaf.
 
 Example (i)
 What openings in a leaf allow oxygen and carbon dioxide to move between the leaf and the air?
@@ -4504,14 +4720,18 @@ Solution
 Stomata. They connect the air outside with air spaces among the cells inside.
 
 Example (ii)
-A plant releases very little carbon dioxide into a chamber in bright light. Why might respiration still be active?
+A grass leaf has droplets at its tips early in the morning. A stone nearby also has water on it. Later the leaf loses water without visible drops. Explain the possible sources and say what the stone tells you.
 Solution
-Photosynthesis can consume carbon dioxide as respiration produces it. The result from outside shows the net exchange, which is the difference between production and use.
+Liquid pushed out at the leaf tips by root pressure would be guttation. Water on a cool stone can come from condensation, so dew could also be present on the leaf. The position of the drops is a clue, but the stone shows why droplets alone cannot prove guttation. Later, invisible water vapour can leave mainly through the stomata by transpiration.
 
 2. STORING OR REMOVING SUBSTANCES IN SOLID TISSUES
 A plant can store certain substances in vacuoles, old tissues or other parts of the plant. For example, some plants form crystals of calcium oxalate in specialised cells. Storage can keep a substance away from other parts of the cell. In some plants the crystals also help discourage animals from eating the tissue.
 
 Some stored substances leave the plant when old leaves fall or pieces of bark are shed. Until a leaf falls, the material it holds is still within the plant. A fallen leaf also contains many substances that had useful roles while it was attached.
+
+A vacuole is a compartment separated from the rest of the cell by a membrane. Storing material in it keeps the material apart from many reactions in the cytoplasm. Converting dissolved material into poorly soluble crystals can also reduce the amount left in solution. The material is still present when a crystal forms.
+
+Before some old leaves fall, the plant moves useful nutrients out of them. A layer of cells near the base of the leaf stalk then separates and the leaf drops. This natural shedding is called abscission. Materials that remain in the detached leaf leave the plant with it.
 
 Example (iii)
 How can loss of an old leaf remove some materials from a plant?
@@ -4519,16 +4739,18 @@ Solution
 Substances stored in the leaf leave the rest of the plant when the leaf breaks away.
 
 Example (iv)
-Two plants move a compound away from their actively growing tissues. One stores it in old attached leaves. The other later sheds those leaves. Compare the outcomes.
+A tree moves some nitrogen compounds from an ageing leaf into its stem. Calcium oxalate crystals stay in the leaf. What has the tree recovered? When do the crystals leave the tree?
 Solution
-In both, storage moves the compound away from growing tissues. Only when the leaves detach does the stored material physically leave the plant.
+Moving nitrogen compounds back into the stem allows them to be used again. Crystals in the attached leaf are still stored within the tree. They leave when abscission separates the leaf. Following each substance gives a different answer for recovery, storage and removal.
 
 3. RESINS, GUMS AND MUCILAGE
 An exudate is a substance that comes out onto a surface. Pine resin is sticky and can flow from damaged tissue. It can help seal an injury and deter some organisms. Processed pine resin can supply rosin for products such as varnishes and adhesives. Here the material’s stickiness is useful to the plant and to people.
 
 Plant gums are often rich in carbohydrates. Gum arabic, obtained from certain acacia trees, can help keep ingredients mixed in foods and drinks. Mucilage is a slippery, water-holding material made by some plants. Mucilage from okra thickens soup. Some plants use mucilage to hold water near seeds or other tissues. These substances may serve the plant while they are stored or after they are released.
 
-On seeing a plant substance ooze, ask where it came from and how it behaves with water. Resin often forms a sticky seal that can help protect a wound. Many gums mix with water, and mucilage absorbs water and becomes slippery or thick. In a dry seed, mucilage can swell after wetting. An exam might group these under useful plant products, but the biological jobs can differ. A substance can protect or store material in the plant even when a textbook lists it with excretory products.
+Compare three familiar uses. A varnish needs a material that helps form a protective coating. Sticky resin from pine can supply it. In a drink containing tiny oil droplets, gum arabic helps stop the droplets joining into one large layer. A material that helps keep such a mixture stable is called an emulsifier. In okra soup, mucilage holds water and increases viscosity, the resistance of a liquid to flowing.
+
+These properties also matter to plants. A sticky seal can protect tissue exposed by an injury. Around some seeds, a layer of mucilage swells when wet and holds water close to the seed. For each example, connect the source, the property and the use.
 
 Example (v)
 Which material from pine can be processed for use in varnishes and adhesives?
@@ -4536,16 +4758,18 @@ Solution
 Pine resin. One product obtained from it is rosin.
 
 Example (vi)
-Gum arabic helps keep ingredients mixed, while okra mucilage thickens soup. Which property of mucilage explains its effect?
+A food maker wants tiny oil droplets to stay dispersed in a drink. A cook wants a soup to flow more slowly from a spoon. Which plant product suits each task? Explain why the two aims differ.
 Solution
-It holds water and forms a more viscous mixture. This makes the liquid thicker.
+Gum arabic helps keep droplets dispersed in the drink. Okra mucilage holds water and increases the viscosity of the soup. The drink needs a stable mixture and the soup needs a thicker consistency. A mixture can stay evenly dispersed while still flowing easily.
 
 4. TANNINS, ALKALOIDS AND ECONOMIC USES
-Tannins are plant compounds that can bind to proteins. Some help defend plants against animals that eat them. People use tannin-rich materials to convert animal hides into leather. This use depends on the way tannins interact with proteins in the hide.
+Tannins are plant compounds that can bind to proteins. Some help defend plants against animals that eat them. People use tannin-rich materials to convert animal hides into leather. A hide is animal skin. It contains strong fibres made largely of a protein called collagen. Tannins bind to the collagen and help stabilise these fibres, making the treated hide more resistant to decay. This treatment is called tanning.
 
-Alkaloids are a group of plant compounds that contain nitrogen. Quinine from cinchona bark is an example with a historical use in medicines. School syllabuses often group tannins, resins, gums, mucilage and alkaloids under plant excretory products. Many are more precisely described as plant products or secretions because they can serve functions such as defence, sealing or water retention.
+Alkaloids are a group of plant compounds that contain nitrogen. Quinine from cinchona bark, caffeine in coffee beans and morphine from the opium poppy are examples. Some alkaloids discourage animals from feeding on the plant. Certain alkaloids also have medical uses, including morphine for pain relief. School syllabuses often group tannins, resins, gums, mucilage and alkaloids under plant excretory products. Many are more precisely described as plant products or secretions because they can serve functions such as defence, sealing or water retention.
 
 Match four plant materials with their uses.
+
+Gases have economic value too. Carbon dioxide is used in fizzy drinks and can support photosynthesis in greenhouses. Oxygen supports the respiration of fish in aerated ponds. In a pond, green plants may add oxygen in bright light, while plants, fish and other organisms continue to use oxygen for respiration at night.
 
 Example (vii)
 Why are tannins useful in tanning hides?
@@ -4553,9 +4777,9 @@ Solution
 Tannins bind to proteins in the hide. This helps turn the hide into a tougher, more stable material.
 
 Example (viii)
-An unfamiliar plant compound contains nitrogen and helps deter herbivores. Can you identify it as an alkaloid from that information alone?
+A question pairs cinchona with morphine, opium poppy with quinine, and tannins with leather. Which pairing is correct? Match the other two plants to their products and name the group to which both products belong.
 Solution
-Being nitrogen-containing makes an alkaloid plausible. The function and the presence of nitrogen give clues, while the chemical structure would be needed to identify its group with confidence.
+Tannins are used in making leather because they bind to collagen in hides. Cinchona supplies quinine and the opium poppy produces morphine. Quinine and morphine are both alkaloids. Knowing the group helps classify the compounds, while the plant names distinguish their sources.
 
 CHALLENGE EXAMPLES
 
@@ -4565,14 +4789,22 @@ Solution
 Gum arabic helps keep ingredients mixed in foods and drinks. Tannins bind to proteins, which helps in tanning hides for leather.
 
 Example (x)
-A diagram shows oxygen leaving a leaf and resin sealing a cut in a stem. Explain how their routes and possible roles differ.
+A fish pond contains many green plants. Its dissolved oxygen level rises on a sunny afternoon but falls overnight. A student says the plants have stopped respiring in daylight. Evaluate the claim and explain why the reading just before sunrise can be low.
 Solution
-Oxygen made in photosynthesis can diffuse out through leaf stomata. Resin can flow from injured stem tissue and help seal the cut. Both can leave their original location, but one passes as a gas through an exchange opening and the other is a sticky plant product.
+Plant respiration continues in daylight. In strong light, photosynthesis can release oxygen faster than the pond organisms use it, so the level rises. In darkness, photosynthesis stops while the plants, fish and other organisms keep consuming oxygen. After several hours of use without this supply, the level can be low just before sunrise.
 
 DEFINITION OF TERMS
 Metabolism — The chemical reactions taking place in a living organism.
 Stoma and lenticel — A stoma is a leaf pore. A lenticel is a porous patch in the outer layer of many woody stems.
 Net exchange — The overall movement after opposite movements or processes are taken into account.
+Transpiration — Loss of water as vapour from the above-ground parts of a plant.
+Guttation — Release of liquid water through hydathodes under root pressure.
+Hydathode — A special opening near a leaf tip or edge through which liquid water can escape.
+Abscission — Natural separation of a plant part such as a leaf from the rest of the plant.
+Gum arabic — A plant gum from certain acacia trees that can help stabilise mixtures.
+Viscosity — The resistance of a liquid to flowing.
+Collagen — A fibrous protein present in animal skin.
+Tanning — Treatment of animal hides to make leather.
 Exudate — A substance that comes out onto the surface of a tissue.
 Resin — A sticky plant product that can help seal damaged tissue.
 Mucilage — A slippery plant material that holds water and can thicken liquids.
@@ -11988,7 +12220,28 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M138 68q38-21 45 13t30 51 M219 54q-34 5-24 37t20 41 M291 56q23 20-19 36t-45 40" fill="none" stroke="#75966b" stroke-width="5" stroke-linecap="round"/>
         <path d="M321 145v-35m-5 7 5-7 5 7 M379 180h42m-7-5 7 5-7 5" stroke="#416c86" stroke-width="2" fill="none"/>
         <g font-size="15"><text x="24" y="93">Malpighian tubules</text><text x="27" y="160">Gut</text><text x="291" y="101">Water recovered</text><text x="257" y="200">Uric acid and faeces out</text></g>`,
-        'The green tubules empty into the gut. The arrow up shows water returning to the body. The arrow out shows the waste route.')
+        'The green tubules empty into the gut. The arrow up shows water returning to the body. The arrow out shows the waste route.'),
+      figure('Follow one contractile vacuole as it fills and empties.',
+        'Three stages of a freshwater cell. Water enters by osmosis, the contractile vacuole fills, then it empties to the outside and shrinks.',
+        252, `
+        <rect x="6" y="5" width="448" height="239" rx="11" fill="#ebf6fb"/>
+        <g text-anchor="middle" font-weight="700">
+          <text x="79" y="33">1. Filling</text><text x="230" y="33">2. Full</text><text x="381" y="33">3. Emptying</text>
+        </g>
+        <g stroke="#5d8669" fill="#daedd0" stroke-width="2.5">
+          <ellipse cx="79" cy="132" rx="63" ry="69"/><ellipse cx="230" cy="132" rx="63" ry="69"/><ellipse cx="381" cy="132" rx="63" ry="69"/>
+        </g>
+        <g stroke="#795983" fill="#c1a1cf" stroke-width="2">
+          <ellipse cx="63" cy="158" rx="17" ry="13"/><ellipse cx="214" cy="158" rx="17" ry="13"/><ellipse cx="365" cy="158" rx="17" ry="13"/>
+        </g>
+        <g fill="#88cde8" stroke="#27698d" stroke-width="2.4">
+          <circle cx="96" cy="109" r="15"/><circle cx="247" cy="105" r="32"/><ellipse cx="398" cy="83" rx="17" ry="13"/>
+        </g>
+        <g stroke="#146491" stroke-width="3" fill="none" stroke-linejoin="round">
+          <path d="M16 70L49 102l-10-2m10 2-2-10M14 118h33l-8-6m8 6-8 6M398 80V44l-6 9m6-9 6 9"/>
+        </g>
+        <g text-anchor="middle"><text x="79" y="229">Water in</text><text x="230" y="229">Vacuole full</text><text x="381" y="229">Water out</text></g>`,
+        'The blue compartment collects water. The purple oval is the nucleus. Water enters across the surface of the cell and the contractile vacuole expels the excess.')
     ],
     'biology-kidney-and-nephron': [
       figure('Trace the blood route and the urine route at a kidney.',
@@ -12005,17 +12258,44 @@ Compare each feature across the organisms in the question. Use branch points to 
         <text x="232" y="141">Renal pelvis</text><text x="194" y="218">Ureter · urine out</text>`,
         'Blood and urine use separate routes. Only the ureter carries urine away from the kidney.'),
       figure('Follow what enters Bowman’s capsule and where it goes next.',
-        'The glomerulus filters small substances and water into Bowman’s capsule. Filtrate travels through a coiled tubule, the loop of Henle and a later coiled tubule to the collecting duct.',
-        269, `
-        <path d="M35 51Q18 100 54 119Q70 128 93 110L108 102" fill="#ebdfc4" stroke="#b49a73" stroke-width="3"/>
-        <path d="M29 68h24q43-31 39 7q-3 32-26 10q-9-18 11-22q31 2 11 27q-20 16-44-2" fill="none" stroke="#9f5860" stroke-width="3"/>
-        <path d="M92 112q30-35 49 4t46-1q28-26 40 5v81q0 22 22 22t22-22v-72q6-34 35-11t46-12h29" fill="none" stroke="#668f9e" stroke-width="4" stroke-linecap="round"/>
-        <path d="M385 88v140m-6-9 6 9 6-9 M144 109l9 12 5-10 M227 160v20m-5-7 5 7 5-7 M352 109h27m-7-5 7 5-7 5" fill="none" stroke="#3c657b" stroke-width="2.4"/>
-        <path d="M61 45V30h40 M59 118v33H20" fill="none" stroke="#647680" stroke-width="1.5"/>
-        <g font-size="15"><text x="107" y="34">Glomerulus</text><text x="20" y="170">Bowman’s capsule</text>
-        <text x="115" y="86">Proximal tubule</text><text x="179" y="250">Loop of Henle</text>
-        <text x="291" y="89">Later tubule</text><text x="313" y="251">Collecting duct</text></g>`,
-        'The red knot represents blood capillaries. The blue route shows filtrate after it has crossed into the capsule.')
+        'Filtrate passes from Bowman’s capsule through the proximal convoluted tubule into the descending and ascending limbs of the loop of Henle. The distal convoluted tubule leads to the collecting duct in the cortex.',
+        318, `
+        <rect x="6" y="5" width="448" height="157" rx="10" fill="#fcf1dc"/>
+        <rect x="6" y="162" width="448" height="148" rx="10" fill="#f3e4db"/>
+        <path d="M8 162H451" stroke="#af8b79" stroke-dasharray="5 4" stroke-width="2"/>
+        <g font-size="16"><text x="18" y="151" font-weight="700">Cortex</text><text x="18" y="186" font-weight="700">Medulla</text></g>
+        <path d="M89 61C119 71 116 115 75 119C32 119 25 77 45 60" fill="#d6eff9" stroke="#4380a0" stroke-width="4"/>
+        <path d="M22 48Q38 47 60 71C100 56 97 102 63 94S83 54 90 87S40 100 53 75Q62 54 35 37" fill="none" stroke="#ad4c50" stroke-width="4.5"/>
+        <g fill="none" stroke="#367b9a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M103 100H124C159 100 117 65 159 65S146 127 184 116S227 64 242 92V243Q242 268 267 268T292 243V101C297 66 326 70 322 104S365 123 357 90S391 78 386 98H419"/>
+          <path d="M419 63V282"/>
+        </g>
+        <path d="M111 94l8 6-8 6M235 197l7 9 7-9M285 210l7-9 7 9M396 92l8 6-8 6M411 274l8 10 8-10" stroke="#184969" stroke-width="3.5" fill="none"/>
+        <path d="M75 70V32M88 115L109 131V191L130 198M181 52L169 69M341 52L326 82M363 212H417M211 297L252 263" stroke="#52616b" stroke-width="1.6" fill="none"/>
+        <g font-size="16" text-anchor="middle">
+          <text x="65" y="25">Glomerulus</text>
+          <text x="182" y="25">Proximal</text><text x="182" y="45">coiled tubule</text>
+          <text x="343" y="25">Distal</text><text x="343" y="45">coiled tubule</text>
+          <text x="150" y="213">Bowman’s</text><text x="150" y="232">capsule</text>
+          <text x="356" y="193">Collecting</text><text x="343" y="218">duct</text>
+          <text x="147" y="301">Loop of Henle</text>
+        </g>`,
+        'The red knot is the glomerulus and the blue cup is Bowman’s capsule. Follow the blue route from the cup down into the medulla, back up to the cortex and then down the collecting duct. Coiled tubules are also called convoluted tubules.'),
+      figure('Compare the directions of movement between the tubule and the blood.',
+        'From left to right, reabsorption returns glucose from tubule fluid to the blood. In the opposite direction, tubular secretion transfers hydrogen ions into the tubule.',
+        240, `
+        <rect x="9" y="13" width="121" height="215" rx="18" fill="#e2f3fc" stroke="#548aa8" stroke-width="2"/>
+        <rect x="330" y="13" width="121" height="215" rx="18" fill="#fbe5de" stroke="#ae655b" stroke-width="2"/>
+        <g text-anchor="middle">
+          <g font-weight="700"><text x="70" y="40">Tubule</text><text x="70" y="61">fluid</text><text x="390" y="40">Blood in</text><text x="390" y="61">capillary</text>
+            <text x="230" y="81" fill="#24684a">Reabsorption</text><text x="230" y="170" fill="#8b4533">Secretion</text></g>
+          <text x="230" y="126">Glucose</text><text x="230" y="215">Hydrogen ions</text>
+        </g>
+        <g stroke-width="4" stroke-linejoin="round" fill="none">
+          <path d="M69 97H390l-11-7m11 7-11 7" stroke="#24684a"/>
+          <path d="M390 186H69l11-7m-11 7 11 7" stroke="#a24e37"/>
+        </g>`,
+        'Read each arrow from its tail. These movements occur after filtration and can take place in different sections of the tubule.')
     ],
     'biology-osmoregulation-skin-and-lungs': [
       figure('Follow the two responses to changing blood concentration.',
@@ -12033,7 +12313,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#e8f1e7" stroke="#a1b8a2"><rect x="14" y="12" width="432" height="48" rx="8"/><rect x="14" y="72" width="432" height="48" rx="8"/><rect x="14" y="132" width="432" height="48" rx="8"/></g>
         <g font-weight="700"><text x="27" y="41">Lungs</text><text x="27" y="101">Skin</text><text x="27" y="161">Kidneys</text></g>
         <g font-size="15"><text x="133" y="41">Exhaled air · CO₂ and water vapour</text><text x="133" y="101">Sweat · water, salts and some urea</text><text x="133" y="161">Urine · water, salts and most urea</text></g>`,
-        'Trace each route back to its organ. The kidneys are the main route for urea removal.')
+        'Trace each route back to its organ. The kidneys are the main route for urea removal.'),
+      figure('Use the outlet to identify each skin gland.',
+        'A coiled sweat gland has a duct that ends in a pore on the skin surface. A lobed sebaceous gland empties into a hair follicle.',
+        325, `
+        <rect x="9" y="86" width="442" height="40" rx="3" fill="#d99771"/>
+        <rect x="9" y="126" width="442" height="188" rx="3" fill="#fce3ce"/>
+        <g stroke="#9a6049" stroke-width="2"><path d="M9 86H451M9 126H451"/></g>
+        <path d="M358 86L331 252Q330 282 351 283Q369 283 370 257L385 86" fill="#ecb49a" stroke="#a86250" stroke-width="3"/>
+        <path d="M350 260Q357 146 383 41" stroke="#59362b" fill="none" stroke-width="8" stroke-linecap="round"/>
+        <ellipse cx="350" cy="256" rx="10" ry="16" fill="#59362b"/>
+        <path d="M297 157L353 164" fill="none" stroke="#9f752f" stroke-width="8"/>
+        <g fill="#eec060" stroke="#976627" stroke-width="2">
+          <circle cx="299" cy="148" r="14"/><circle cx="315" cy="160" r="14"/><circle cx="297" cy="173" r="14"/><circle cx="285" cy="160" r="13"/>
+        </g>
+        <path d="M99 84V135q-19 13 0 26t0 29v31c-44 4-52 53-14 54s52-46 19-43-42 59-3 58 52-42 24-52-43 5-31 21 36 6 25-27l-20-11" fill="none" stroke="#24759c" stroke-width="7" stroke-linecap="round"/>
+        <path d="M99 48Q77 78 99 78Q121 78 99 48Z" fill="#84cde3" stroke="#24759c" stroke-width="2"/>
+        <g fill="none" stroke="#543f3c" stroke-width="1.8">
+          <path d="M90 38L76 59L98 85M352 36L381 52M142 195H112L100 180M161 269H135M269 158H284M315 225H339"/>
+        </g>
+        <g font-size="16" font-weight="600">
+          <text x="25" y="30">Sweat pore</text><text x="306" y="32">Hair</text>
+          <text x="166" y="112">Epidermis</text><text x="16" y="154">Dermis</text>
+          <text x="145" y="200">Sweat duct</text><text x="165" y="275">Sweat gland</text>
+          <text x="127" y="162">Sebaceous gland</text><text x="215" y="231">Hair follicle</text>
+        </g>`,
+        'The coiled blue gland produces watery sweat. The yellow gland supplies sebum to the hair follicle. Follow the ducts to distinguish their outlets.')
     ],
     'biology-plant-excretion-and-products': [
       figure('Trace the openings through which gases can leave a leaf and a woody stem.',
@@ -12058,20 +12363,39 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-weight="700"><text x="27" y="43">Tannins</text><text x="27" y="87">Pine resin</text><text x="27" y="131">Gum arabic</text><text x="27" y="175">Okra mucilage</text></g>
         <g font-size="15"><text x="177" y="43">Bind proteins in hides</text><text x="177" y="87">Supplies rosin for varnishes</text>
         <text x="177" y="131">Helps food ingredients stay mixed</text><text x="177" y="175">Holds water and thickens soup</text></g>`,
-        'These uses depend on properties such as protein binding, stickiness and water retention.')
+        'These uses depend on properties such as protein binding, stickiness and water retention.'),
+      figure('Compare the two ways water can leave a leaf.',
+        'In transpiration, water vapour diffuses out through a stoma. In guttation, liquid from a leaf vein reaches a hydathode at the edge of a leaf and forms a droplet.',
+        268, `
+        <rect x="7" y="8" width="218" height="249" fill="#edf6e7" rx="12"/><rect x="235" y="8" width="218" height="249" fill="#e6f3fb" rx="12"/>
+        <g text-anchor="middle" font-weight="700"><text x="116" y="37">Transpiration</text><text x="344" y="37">Guttation</text></g>
+        <g text-anchor="middle"><text x="116" y="66">Water vapour</text><text x="344" y="66">Liquid droplet</text></g>
+        <path d="M20 135H96Q89 154 104 158H129Q144 154 137 135H212V187H20Z" stroke="#699656" stroke-width="2" fill="#bddca9"/>
+        <g fill="#78ae65" stroke="#508141"><ellipse cx="91" cy="137" rx="17" ry="10"/><ellipse cx="141" cy="137" rx="17" ry="10"/></g>
+        <g stroke="#267799" stroke-width="2.7" fill="none" stroke-linecap="round"><path d="M116 174V85l-6 8m6-8 6 8M107 114L83 90l1 9m-1-9 9 1M125 114L149 90l-1 9m1-9-9 1"/></g>
+        <path d="M248 188Q256 129 375 126Q347 202 248 188Z" fill="#b9d8a7" stroke="#648e54" stroke-width="2"/>
+        <path d="M250 185Q319 173 374 126" stroke="#3286a5" stroke-width="5" fill="none"/>
+        <path d="M321 158l15-10-17 1" stroke="#26688a" stroke-width="3" fill="none"/>
+        <path d="M376 128Q344 109 375 80Q402 107 376 128Z" fill="#8bd2ed" stroke="#257aa4" stroke-width="2"/>
+        <circle cx="375" cy="127" r="4" fill="#244c3f"/>
+        <path d="M121 136L154 187V210 M376 129L399 153V206" stroke="#485e50" stroke-width="1.7" fill="none"/>
+        <g text-anchor="middle"><text x="116" y="230">Stoma</text><text x="344" y="230">Hydathode</text></g>`,
+        'The left panel shows a pore in a section of leaf. The right panel shows a vein leading towards an opening at a leaf margin. Dew can also settle on a leaf from the surrounding air.')
     ],
     'biology-respiratory-surfaces': [
       figure('Follow water and blood in opposite directions across a gill surface.',
         'Across a gill lamella, water flows from left to right and blood travels from right to left. Oxygen can diffuse from water to blood at each point because the water next to the blood has more oxygen.',
-        206, `
+        238, `
         <rect x="22" y="32" width="416" height="54" rx="8" fill="#e0f2f7" stroke="#9cbfce"/>
         <rect x="22" y="116" width="416" height="54" rx="8" fill="#f5e1e0" stroke="#c9a3a0"/>
         <path d="M42 69h373m-8-6 8 6-8 6 M415 140H42m8-6-8 6 8 6" fill="none" stroke="#385f78" stroke-width="2.3"/>
         <path d="M50 100h360" stroke="#977b6d" stroke-width="1.8" stroke-dasharray="5 3"/>
         <path d="M92 86v31m-5-7 5 7 5-7 M230 86v31m-5-7 5 7 5-7 M368 86v31m-5-7 5 7 5-7" fill="none" stroke="#528369" stroke-width="2.2"/>
-        <g font-size="15"><text x="36" y="52">Water enters</text><text x="319" y="52">Water leaves</text>
-        <text x="36" y="161">Blood leaves</text><text x="319" y="161">Blood enters</text></g>
-        <text x="81" y="194">Green arrows show oxygen diffusion.</text>`,
+        <g font-size="15"><text x="36" y="52">Water enters</text><text x="313" y="52">Water leaves</text>
+        <text x="36" y="161">Blood leaves</text><text x="313" y="161">Blood enters</text></g>
+        <g font-size="16" font-weight="700"><text x="158" y="52">12</text><text x="286" y="52">5</text><text x="158" y="161">10</text><text x="286" y="161">3</text></g>
+        <g text-anchor="middle"><text x="230" y="196">Oxygen pressure in model units</text>
+        <text x="230" y="221">Green arrows show oxygen diffusion.</text></g>`,
         'Incoming water meets blood that has already gained oxygen. Water leaving the surface still has more oxygen than the incoming blood beside it.'),
       figure('Compare the open and narrowed pores at the leaf surface.',
         'In the open stoma the turgid guard cells curve apart and leave a wide gap. When the guard cells lose water the gap narrows, reducing the connection to the air spaces in the leaf.',
@@ -12082,7 +12406,29 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M337 61Q302 71 304 94Q307 116 337 121Q332 90 337 61Z M345 61Q380 71 378 94Q375 116 345 121Q350 90 345 61Z"/></g>
         <path d="M119 53v76m-5-7 5 7 5-7" fill="none" stroke="#3c7794" stroke-width="2"/>
         <g text-anchor="middle" font-size="15"><text x="120" y="151">Turgid guard cells</text><text x="341" y="151">Guard cells lose water</text></g>`,
-        'This is a surface view of the pore. The pore opens to air spaces below it inside the leaf.')
+        'This is a surface view of the pore. The pore opens to air spaces below it inside the leaf.'),
+      figure('Follow the branches from a spiracle to a muscle cell.',
+        'Air enters a spiracle in the insect body wall and passes down a trachea. Fine tracheoles branch towards muscle cells, where oxygen enters by diffusion.',
+        253, `
+        <rect x="88" y="8" width="357" height="236" rx="10" fill="#f9f5ec"/>
+        <path d="M97 10V104M97 150V241" stroke="#997453" stroke-width="13"/>
+        <path d="M86 127H206Q232 127 254 77M206 127Q232 127 254 178" fill="none" stroke="#4b879c" stroke-width="31" stroke-linejoin="round"/>
+        <path d="M82 127H206Q232 127 254 77M206 127Q232 127 254 178" fill="none" stroke="#c7ecf3" stroke-width="25" stroke-linejoin="round"/>
+        <g fill="none" stroke="#42788e" stroke-width="5" stroke-linecap="round">
+          <path d="M250 78Q255 52 300 53H327M252 76Q280 78 322 88M253 178Q281 169 324 164M251 177Q262 201 324 199"/>
+        </g>
+        <g fill="#efbbaa" stroke="#a85e54" stroke-width="2">
+          <rect x="378" y="35" width="49" height="66" rx="22"/><rect x="378" y="149" width="49" height="66" rx="22"/>
+        </g>
+        <g stroke="#a85e54" stroke-width="2" fill="none"><path d="M332 53h56l-7-5m7 5-7 5M331 88h57l-7-5m7 5-7 5M331 164h57l-7-5m7 5-7 5M331 199h57l-7-5m7 5-7 5"/></g>
+        <path d="M19 127H195l-9-6m9 6-9 6" fill="none" stroke="#175779" stroke-width="3"/>
+        <text x="19" y="111">Air</text><text x="125" y="93">Trachea</text>
+        <text x="14" y="185">Spiracle</text><path d="M64 166L91 141" stroke="#364d5b" stroke-width="2"/>
+        <text x="121" y="31">Body wall</text><path d="M115 24H97" stroke="#364d5b" stroke-width="2"/>
+        <text x="250" y="31">Tracheoles</text><path d="M297 36V52" stroke="#364d5b" stroke-width="2"/>
+        <text x="337" y="76" fill="#8e372d">O₂</text><text x="337" y="188" fill="#8e372d">O₂</text>
+        <text x="322" y="236">Muscle cells</text>`,
+        'The blue arrow follows air through a tube. The shorter red arrows show oxygen diffusing from the ends of tracheoles into muscle cells.')
     ],
     'biology-mammalian-breathing': [
       figure('Use the two panels to trace changes in ribs, diaphragm and airflow.',
@@ -12110,7 +12456,29 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M188 117v57m-5-7 5 7 5-7 M270 174v-57m-5 7 5-7 5 7" fill="none" stroke="#376e8b" stroke-width="2.5"/>
         <text x="175" y="82">Alveolar air</text><text x="164" y="108">O₂</text><text x="279" y="109">CO₂</text>
         <text x="166" y="210">Blood capillary</text>`,
-        'Oxygen enters the blood. Carbon dioxide moves into the air sac and can leave the lungs during exhalation.')
+        'Oxygen enters the blood. Carbon dioxide moves into the air sac and can leave the lungs during exhalation.'),
+      figure('Compare the same model with the sheet pulled down and pushed up.',
+        'Two bell jars have balloons attached to a Y-shaped airway. Pulling the sheet down inflates the balloons. Moving it up forces air out. The glass walls stay fixed.',
+        339, `
+        <g text-anchor="middle" font-weight="700"><text x="115" y="24">Air enters</text><text x="345" y="24">Air leaves</text></g>
+        <g stroke="#678293" stroke-width="3" fill="#edf6fa">
+          <path d="M21 237V126Q21 84 90 84V67H140V84Q209 84 209 126V237Q115 297 21 237Z"/>
+          <path d="M251 237V126Q251 84 320 84V67H370V84Q439 84 439 126V237Q345 174 251 237Z"/>
+        </g>
+        <g fill="#ab947e"><rect x="87" y="64" width="56" height="19" rx="3"/><rect x="317" y="64" width="56" height="19" rx="3"/></g>
+        <g fill="none" stroke-linejoin="round">
+          <path d="M115 34V104L72 141V154M115 104L158 141V154M345 34V104L302 141V154M345 104L388 141V154" stroke="#547789" stroke-width="19"/>
+          <path d="M115 33V104L72 141V154M115 104L158 141V154M345 33V104L302 141V154M345 104L388 141V154" stroke="white" stroke-width="13"/>
+          <path d="M115 36V94l-5-8m5 8 5-8M345 94V36l-5 8m5-8 5 8" stroke="#226589" stroke-width="3"/>
+        </g>
+        <g fill="#efb8ad" stroke="#aa514c" stroke-width="2">
+          <path d="M63 145V151C21 168 32 227 72 227S123 168 81 151V145Z M149 145V151C107 168 118 227 158 227S209 168 167 151V145Z"/>
+          <path d="M293 145V151C267 165 281 193 302 193S337 165 311 151V145Z M379 145V151C353 165 367 193 388 193S423 165 397 151V145Z"/>
+        </g>
+        <path d="M21 237Q115 297 209 237M251 237Q345 174 439 237" fill="none" stroke="#764579" stroke-width="6"/>
+        <path d="M115 274V301l-6-8m6 8 6-8M345 252V214l-6 8m6-8 6 8" stroke="#764579" stroke-width="3" fill="none"/>
+        <g text-anchor="middle"><text x="115" y="325">Sheet pulled down</text><text x="345" y="325">Sheet pushed up</text></g>`,
+        'The pink balloons represent the lungs. The purple sheet represents the diaphragm. The tube is open at the top. The seal around it prevents air leaking into the jar.')
     ],
     'biology-aerobic-respiration': [
       figure('Trace the stages and the places where they occur.',
@@ -12122,18 +12490,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M230 82v15m-5-6 5 6 5-6 M230 173v15m-5-6 5 6 5-6" fill="none" stroke="#476777" stroke-width="1.8"/>`,
         'Pyruvate is converted before entering the Krebs cycle. Loaded electron carriers from earlier stages feed the final stage.'),
       figure('Compare the purpose of the test and control in the seed investigations.',
-        'A respirometer containing germinating seeds and another containing non-living beads have matched conditions. Carbon dioxide is absorbed in both. A greater movement of the indicator towards the seeds supports oxygen uptake.',
+        'In five minutes the marker moves 14 mm towards the germinating seeds and 4 mm towards the beads in the comparison tube. Both vessels have separate carbon dioxide absorbers.',
         241, `
         <g font-weight="700"><text x="20" y="24">Seed setup</text><text x="20" y="142">Non-living comparison</text></g>
         <g fill="#f5efdd" stroke="#aa9c79" stroke-width="1.6"><rect x="22" y="35" width="156" height="77" rx="12"/><rect x="22" y="151" width="156" height="77" rx="12"/></g>
         <g fill="#a8c28f" stroke="#688456"><ellipse cx="62" cy="82" rx="13" ry="7"/><ellipse cx="93" cy="82" rx="13" ry="7"/><ellipse cx="124" cy="82" rx="13" ry="7"/></g>
         <g fill="#bdc9d0" stroke="#8298a2"><circle cx="62" cy="198" r="8"/><circle cx="93" cy="198" r="8"/><circle cx="124" cy="198" r="8"/></g>
         <path d="M179 60h255m-255 8h255 M179 176h255m-255 8h255" stroke="#839eae" stroke-width="1.8"/>
-        <path d="M297 59v10 M374 175v10" stroke="#b54956" stroke-width="5"/>
-        <path d="M374 57v14" stroke="#667a88" stroke-width="2" stroke-dasharray="3 2"/>
-        <path d="M371 47H306m7-6-7 6 7 6" stroke="#416d80" fill="none" stroke-width="2"/>
-        <g font-size="15"><text x="225" y="91">Marker moves towards seeds</text><text x="222" y="207">Compare marker movement</text></g>`,
-        'The dashed mark shows the seed setup’s starting position. Both setups have a separate carbon dioxide absorber and are kept under the same conditions.')
+        <path d="M248 59v10 M338 175v10" stroke="#b54956" stroke-width="5"/>
+        <path d="M374 57v14 M374 173v14" stroke="#667a88" stroke-width="2" stroke-dasharray="3 2"/>
+        <path d="M371 47H248m7-6-7 6 7 6 M371 164H338m7-6-7 6 7 6" stroke="#416d80" fill="none" stroke-width="2"/>
+        <g font-size="16" text-anchor="middle"><text x="312" y="95">14 mm in 5 min</text><text x="312" y="211">4 mm in 5 min</text></g>
+        <path d="M38 62H162M38 178H162" stroke="#867252" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <g fill="#d9c6ec" stroke="#8861a5"><rect x="43" y="41" width="114" height="17" rx="6"/><rect x="43" y="157" width="114" height="17" rx="6"/></g>`,
+        'The vertical dashed marks show the starting positions. Red marks show the final positions. The purple strips represent carbon dioxide absorbers kept apart from the seeds and beads.'),
+      figure('Locate the matrix and folds in a mitochondrion.',
+        'A mitochondrion with a smooth outer membrane, a folded inner membrane and a matrix inside. The Krebs cycle takes place in the matrix. The electron transport chain is on the folds of the inner membrane.',
+        278, `
+        <rect x="20" y="56" width="420" height="161" rx="80" fill="#fae4ca" stroke="#a65e31" stroke-width="4"/>
+        <path d="M100 72H130V119Q137 138 144 119V72H205V102Q212 121 219 102V72H286V123Q293 142 300 123V72H360A64 64 0 0 1 360 201H337V151Q330 132 323 151V201H265V175Q258 155 251 175V201H183V156Q176 137 169 156V201H100A64 64 0 0 1 100 72Z" stroke="#236c75" stroke-width="4" fill="#dff2ef" stroke-linejoin="round"/>
+        <g stroke="#274553" stroke-width="1.8" fill="none">
+          <path d="M117 33L90 56M339 33L337 72M162 238L176 213L176 147"/>
+        </g>
+        <g fill="#274553"><circle cx="90" cy="56" r="3"/><circle cx="337" cy="72" r="3"/><circle cx="176" cy="147" r="3"/></g>
+        <g text-anchor="middle"><text x="111" y="26">Outer membrane</text><text x="340" y="26">Inner membrane</text>
+          <text x="228" y="145" font-weight="700">Matrix</text><text x="205" y="259">One fold (crista)</text></g>`,
+        'The green line is the inner membrane. Its folds provide extra surface for electron transport and ATP production. Glycolysis happens outside this organelle in the cytoplasm.')
     ],
     'biology-anaerobic-respiration-and-fermentation': [
       figure('Compare the pathways that begin with glycolysis.',
@@ -12153,7 +12535,24 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M77 102h86v37q0 22-43 22t-43-22Z M297 102h86v37q0 22-43 22t-43-22Z" fill="#badbea" stroke="#88adc2"/>
         <g fill="#fbfdff" stroke="#6b9ab2"><circle cx="117" cy="117" r="6"/><circle cx="130" cy="130" r="5"/><circle cx="107" cy="141" r="4"/><circle cx="127" cy="92" r="5"/><circle cx="115" cy="76" r="4"/></g>
         <g text-anchor="middle" font-size="15"><text x="120" y="194">Gas bubbles visible</text><text x="340" y="194">No comparable bubbling</text></g>`,
-        'Look for a difference between the mixtures. Then use a gas test to check the identity of the gas.')
+        'Look for a difference between the mixtures. Then use a gas test to check the identity of the gas.'),
+      figure('Read the recovery curve from the moment the sprint ends.',
+        'An illustrative graph of oxygen uptake against minutes since a sprint ended. Uptake falls from 1.8 litres per minute to 0.9 at minute 2 and 0.3 at minute 6. The resting level is 0.3 litres per minute.',
+        335, `
+        <text x="16" y="24" font-weight="700">Oxygen uptake (litres per minute)</text>
+        <path d="M60 48H432M60 84H432M60 120H432M60 156H432M60 192H432M60 228H432" stroke="#c8d8df" fill="none"/>
+        <path d="M60 48C93 88 126 128 184 156S304 228 432 228H60Z" fill="#c9e5f4"/>
+        <path d="M60 48C93 88 126 128 184 156S304 228 432 228" stroke="#1e6393" stroke-width="3.5" fill="none"/>
+        <path d="M60 228H432" stroke="#a64d21" stroke-dasharray="7 4" stroke-width="2.5"/>
+        <path d="M60 156H184V264" stroke="#254563" stroke-dasharray="5 4" stroke-width="1.7" fill="none"/>
+        <path d="M60 38V264H440M122 264v6M184 264v6M246 264v6M308 264v6M370 264v6M432 264v6" stroke="#324e61" stroke-width="2.4" fill="none"/>
+        <circle cx="184" cy="156" r="5" fill="#194668"/>
+        <g text-anchor="end"><text x="47" y="54">1.8</text><text x="47" y="90">1.5</text><text x="47" y="126">1.2</text><text x="47" y="162">0.9</text><text x="47" y="198">0.6</text><text x="47" y="234">0.3</text><text x="47" y="270">0</text></g>
+        <g text-anchor="middle"><text x="60" y="291">0</text><text x="122" y="291">1</text><text x="184" y="291">2</text><text x="246" y="291">3</text><text x="308" y="291">4</text><text x="370" y="291">5</text><text x="432" y="291">6</text>
+          <text x="240" y="322" font-weight="700">Time after sprint (minutes)</text></g>
+        <text x="199" y="142" fill="#194668">At 2 min, 0.9 L/min</text>
+        <text x="308" y="209" fill="#93411f">Resting rate</text>`,
+        'These figures illustrate one recovery pattern. The dashed orange line is the resting rate. The shaded area above it represents the extra oxygen used during recovery.')
     ],
     'biology-need-for-transport-and-membranes': [
       figure('Compare the surface available for each unit of volume.',

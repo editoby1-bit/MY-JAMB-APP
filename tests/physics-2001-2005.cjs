@@ -1,4 +1,4 @@
-// Extended through 2015. Keep this entry point for existing audit commands.
+// Extended through 2020. Keep this entry point for existing audit commands.
 // Run with the app served locally, following CONTENT-LOADING.md.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -12,14 +12,14 @@ const manifest = JSON.parse(read('content-manifest.json')).subjects.physics;
 const ctx = vm.createContext({ window: {}, QUESTION_BANK: { physics: [] } });
 for (const file of manifest.scripts) vm.runInContext(read(file), ctx);
 const topics = ctx.window.TEACH_TOPICS.physics;
-const bank = ctx.QUESTION_BANK.physics.filter(q => q.year >= 2001 && q.year <= 2015);
+const bank = ctx.QUESTION_BANK.physics.filter(q => q.year >= 2001 && q.year <= 2020);
 const app = read('app.js');
 const score = vm.runInContext('(' + app.match(/function isCorrect\(q, a\) \{[\s\S]*?\n  \}/)[0] + ')', ctx);
 const groups = new Map();
-assert.equal(bank.length, 745);
+assert.equal(bank.length, 955);
 for (const [index, q] of bank.entries()) {
-  const year = index < 450 ? 2001 + Math.floor(index / 50) : index < 695 ? 2010 + Math.floor((index - 450) / 49) : 2015;
-  const n = index < 450 ? index % 50 + 1 : index < 695 ? (index - 450) % 49 + 2 : index - 694;
+  const year = index < 450 ? 2001 + Math.floor(index / 50) : index < 695 ? 2010 + Math.floor((index - 450) / 49) : index < 795 ? 2015 + Math.floor((index - 695) / 50) : 2017 + Math.floor((index - 795) / 40);
+  const n = index < 450 ? index % 50 + 1 : index < 695 ? (index - 450) % 49 + 2 : index < 795 ? (index - 695) % 50 + 1 : (index - 795) % 40 + 1;
   assert.equal(q.id, 'physics-' + year + '-q' + n);
   assert.equal(q.year, year);
   assert.equal(q.paperQuestion, n);
@@ -46,12 +46,12 @@ for (const [index, q] of bank.entries()) {
 for (const [group, years] of groups) assert(years.size > 1, group);
 assert(score(bank[77], 3) && !score(bank[77], 1));
 assert(score(bank[233], 2) && score(bank[240], 3));
-console.log('PASS 745 dated records, Teach Me, lesson links, scoring and', groups.size, 'repeat groups');
+console.log('PASS 955 dated records, Teach Me, lesson links, scoring and', groups.size, 'repeat groups');
 
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium', args: ['--no-sandbox'] });
   try {
-    for (const year of [0, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]) {
+    for (const year of [0, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]) {
       const context = await browser.newContext({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
       await context.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
       // Same isolated student fixture as biology-live.cjs.
@@ -119,15 +119,15 @@ console.log('PASS 745 dated records, Teach Me, lesson links, scoring and', group
         }
         assert(await page.evaluate(() => JambContent.isSaved('physics')));
         console.log('PASS', year, 'selector, saved package and', figures.length, 'figures');
-        if (year === 2005 || year === 2010 || year === 2015) {
-          await find('#optionsList .option-btn').nth(year === 2010 ? 3 : 2).click();
+        if (year === 2005 || year === 2010 || year === 2015 || year === 2020) {
+          await find('#optionsList .option-btn').nth(year === 2010 || year === 2020 ? 3 : 2).click();
           await context.setOffline(true);
           await page.reload();
           await find('#diagramBox img').evaluate(e => e.decode());
           assert.equal(await find('.option-btn.selected').count(), 1);
           await find('#aiExplainBtn').click();
           await find('#aiResponse .topic-lesson summary').evaluate(e => e.click());
-          assert.match(await find('#aiResponse').innerText(), year === 2005 ? /arrow identifies the emitter/ : year === 2010 ? /Base current rises/ : /cancel at X/);
+          assert.match(await find('#aiResponse').innerText(), year === 2005 ? /arrow identifies the emitter/ : year === 2010 ? /Base current rises/ : year === 2020 ? /three quarter wavelengths/ : /cancel at X/);
           await find('#aiResponse .topic-lesson[open] .topic-body').waitFor();
           console.log('PASS offline diagram, answer, Teach Me and lesson');
         }
