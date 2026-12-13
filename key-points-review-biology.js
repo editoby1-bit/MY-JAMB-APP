@@ -4305,14 +4305,20 @@ For a comparison, name the cell, the ATP-producing step and the end products. Us
     body: `1. WHAT COUNTS AS EXCRETION?
 Excretion is the removal of waste products made by the body’s activities. These products are called metabolic wastes. Carbon dioxide made during respiration is an example. Urea made when the body processes surplus amino acids is another. If wastes build up, they can disturb conditions inside cells and interfere with normal reactions.
 
+Metabolism means all the chemical reactions in living cells. Imagine a muscle cell releasing energy from glucose. Carbon dioxide forms in the cell, enters the blood and travels to the lungs. If too much carbon dioxide stays in the blood, it makes the blood more acidic. This can affect the enzymes that control cell reactions. Removing the gas helps keep internal conditions suitable for life.
+
+An excretory product is the material removed. An excretory organ is the structure that removes it. For example, carbon dioxide is the product and the lungs are the organs. The blood transports the gas between the muscle and the lungs.
+
 Egestion is the removal of undigested material from the digestive tract. An example is plant fibre leaving in faeces. Secretion is the release of a substance for a job, such as a digestive enzyme released into the intestine. To classify a substance leaving an organ, ask where it came from and whether the body is getting rid of it or sending it somewhere to do a job.
 
 Compare what is removed or released in each process.
 
+Follow a meal of beans. Digestive glands release enzymes that break down proteins. This is secretion. Some fibre passes through the gut undigested. Its removal is egestion. The body absorbs amino acids from the digested protein. If the liver breaks down surplus amino acids, their nitrogen can end up in urea. Removing that urea in urine is excretion.
+
 Example (i)
-Carbon dioxide made by muscle cells leaves in exhaled air. Which process does this illustrate?
+A pupil says that anything passing out of the body is an excretory product. Use undigested fibre and carbon dioxide from a working muscle to test this idea.
 Solution
-Excretion. The carbon dioxide was produced inside the cells during respiration and is being removed.
+Fibre entered with the meal and remained in the gut. Its removal is egestion. The muscle made carbon dioxide during respiration, so its removal through the lungs is excretion. The origin of the material decides which process has occurred.
 
 Example (ii)
 An insect releases uric acid and undigested food through the same opening. Classify the two losses using their sources.
@@ -4324,27 +4330,39 @@ Nitrogenous wastes contain nitrogen. They form when animals break down certain m
 
 Mammals convert much of their ammonia into urea in the liver. Urea is less toxic and travels in the blood to the kidneys. Birds and many insects remove much of their nitrogen as uric acid. Uric acid has low solubility and can leave in a paste or solid mixture, saving water. Making urea or uric acid uses energy. Compare the cost of making a waste with the water needed to remove it.
 
+Where does the nitrogen in human urine come from? Amino acids are the building blocks of proteins. The body uses them to make its own proteins, but it has no special store for surplus amino acids. In the liver, enzymes remove the nitrogen-containing amino group. This step is called deamination. The remaining part of the molecule can be used in respiration.
+
+Deamination can produce ammonia. Liver cells convert this harmful substance into less toxic urea. Urea dissolves in blood plasma and travels out of the liver in a hepatic vein. Blood carries it through the circulation to a renal artery and into a kidney. The liver makes the urea. The kidneys remove much of it from the blood. Urine is the liquid that carries the urea out.
+
+An earthworm can release both ammonia and urea. The proportions vary with the species and conditions such as moisture. The word nephridium names the structure handling the fluid. Ammonia and urea name substances that can leave the animal.
+
 Example (iii)
 Which nitrogenous waste do many bony fish release across the gills?
 Solution
 Ammonia. It passes out into the surrounding water, which dilutes it.
 
 Example (iv)
-Why can uric acid suit an animal that has to lose as little water as possible?
+A fish releases much of its nitrogen as ammonia. A grasshopper converts much of its waste nitrogen to uric acid. Why is the extra energy used by the grasshopper worthwhile on dry land?
 Solution
-Uric acid has low solubility and can be removed in a paste with relatively little water. Producing it costs energy, but disposing of it saves water.
+Ammonia is very soluble and toxic. The water flowing over the gills of a fish can carry it away and dilute it. A grasshopper has a limited water supply. Uric acid separates from solution easily, so the insect can recover much of the water before the waste leaves. The energy spent making uric acid helps it conserve water.
 
 3. VACUOLES AND TUBES IN SMALL ORGANISMS
-Freshwater Amoeba or Paramecium gains water by osmosis. A contractile vacuole is a compartment that collects excess water and periodically empties it outside the cell. Its main role is water balance. Some dissolved metabolic wastes, such as ammonia, can diffuse across the cell surface.
+A freshwater Amoeba or Paramecium contains more dissolved substances than the water around it. Its cell membrane lets water through more easily than many of those substances. Water therefore enters by osmosis. If it entered continuously without a way out, the cell would swell and could burst.
 
-A planarian, a type of flatworm, has flame cells connected to tiny tubules. The beating cilia look like a flickering flame under a microscope. They help draw in fluid and move it along the tubule to an external pore. In an earthworm, many segments have nephridia. A nephridium is a tube that collects body fluid, returns some useful substances and sends the remaining fluid out through a pore.
+A contractile vacuole is a small compartment inside the cell that collects excess water. It fills, empties through the cell surface and fills again. This mainly regulates the amount of water inside the cell. A dissolved waste such as ammonia can diffuse directly across the cell membrane.
 
-Compare what each structure collects. A freshwater protist continually gains water by osmosis. A contractile vacuole collects excess water and expels it, protecting the cell against swelling. In a flatworm, beating cilia in flame cells draw fluid through small tubes and help remove excess water. In an earthworm, nephridia receive body fluid and modify it as it travels through tubes. Do not identify an organ just because it looks like a tube. Look for its location, the animal that has it, and what happens to the fluid.
+Follow one contractile vacuole as it fills and empties.
+
+A planarian is a flatworm. Its system of fine tubes begins with flame cells. Each has a tuft of tiny beating projections called cilia. Their movement resembles a flickering flame. As the cilia beat they draw fluid into the tubules and move it towards pores in the body surface. This helps remove excess water. Much of the ammonia can diffuse across the body surface.
+
+In an earthworm, excretory tubes called nephridia occur in many segments. The singular is nephridium. In a typical nephridium, a funnel with beating cilia collects fluid from the body cavity. As the fluid passes along the coiled tube, useful salts and water can return to nearby blood vessels. The remaining fluid leaves through a pore. The coiling fits a long tube into a small space and provides a large surface for recovery.
+
+When reading a diagram, start at the inlet. A compartment filling and emptying inside one cell suggests a contractile vacuole. A tuft of cilia at the closed end of a fine tube suggests a flame cell. An open funnel leading into a coiled tube repeated across segments suggests an earthworm’s nephridium.
 
 Example (v)
-Why might a freshwater Amoeba empty its contractile vacuole often?
+A freshwater Amoeba moves into slightly more concentrated pond water that is still more dilute than its cell contents. If its vacuole ejects the same volume each time, will it empty more or less often?
 Solution
-Water keeps entering by osmosis. The vacuole collects and ejects excess water, helping prevent the cell from swelling excessively.
+Water still enters by osmosis, but the difference in water potential is smaller. Water enters more slowly. The vacuole takes longer to fill and empties less often. The cell still needs to remove excess water.
 
 Example (vi)
 A worm has excretory tubules repeated along many body segments. In another worm, tiny tubules begin at flame cells. Which organisms studied here fit the two descriptions?
@@ -4358,15 +4376,21 @@ In the hindgut, especially the rectum, much water and some salts are taken back 
 
 Trace waste from a grasshopper’s haemolymph towards its gut.
 
+Look at the two ends of a tubule. Its blind end is closed, so fluid from around the organs cannot simply pour in. Substances cross the tubule wall. Cells use energy to move ions into the tube, and water follows by osmosis. The open end delivers the fluid into the gut. In the hindgut, salts and water move back towards the haemolymph. This return of material to the body is called reabsorption.
+
 Example (vii)
 Where do Malpighian tubules discharge their contents?
 Solution
 Into the gut. Water and salts can then be recovered in the hindgut.
 
 Example (viii)
-An insect’s tubules put waste into the gut normally, but its hindgut recovers less water. What change would you expect?
+Two model insects each send 100 units of water into the hindgut with their wastes. P recovers 95 units and Q recovers 80. Which loses more water and how many times as much?
 Solution
-More water would leave with the waste. The tubules can still transfer waste into the gut, but water conservation depends partly on what the hindgut takes back.
+Water lost = water entering the hindgut − water reabsorbed.
+P loses 100 − 95 = 5 units.
+Q loses 100 − 80 = 20 units.
+Relative loss = loss from Q ÷ loss from P = 20 ÷ 5 = 4.
+Q loses four times as much water. Both insects can transfer waste to the gut, but P conserves more water during reabsorption.
 
 CHALLENGE EXAMPLES
 
@@ -4386,6 +4410,14 @@ Egestion — Removal of undigested material from the gut.
 Secretion — Release of a substance from cells for a specific role.
 Nitrogenous waste — A waste product that contains nitrogen.
 Urea — A nitrogenous waste made in the liver of mammals.
+Metabolism — All the chemical reactions taking place in living cells.
+Deamination — Removal of the amino group from an amino acid.
+Ammonia — A highly soluble nitrogenous waste that can harm cells at low concentrations.
+Uric acid — A poorly soluble nitrogenous waste that many insects and birds eliminate with little water.
+Urine — Liquid formed by the kidneys containing water, urea and other dissolved substances.
+Cilia — Tiny projections that beat to move fluid or particles.
+Haemolymph — The circulating fluid that bathes an insect’s organs.
+Reabsorption — Taking substances back into the body from fluid in a tube.
 Contractile vacuole — A compartment that gathers and expels excess water from a cell.
 Flame cell — A ciliated cell that helps move fluid into a flatworm’s excretory tubule.
 Nephridium — An excretory tubule in animals such as earthworms.
@@ -4411,18 +4443,26 @@ The cortex is the outer region of the kidney. The medulla is the inner region. U
 
 Trace the blood route and the urine route at a kidney.
 
+Renal means relating to the kidney. Follow a red blood cell. It enters by the renal artery, passes through smaller vessels inside the kidney and leaves by the renal vein. Kidney cells use oxygen for respiration, so blood in the renal vein usually contains less oxygen than blood in the renal artery. It also normally contains less urea because the kidney has removed some.
+
+Now follow a drop of urine. The two kidneys normally have one ureter each. Both ureters deliver urine to one muscular bladder. There is a single outlet from that bladder, the urethra. Remember the two destinations. A ureter ends at the bladder. The urethra begins there.
+
 Example (i)
 Which tube connects the kidney’s renal pelvis to the bladder?
 Solution
 The ureter. The urethra is the later outlet from the bladder to the outside.
 
 Example (ii)
-A drawing has two narrow tubes close to a kidney. One leads to the bladder and the other returns blood toward the heart. How should you label them?
+Two vessels, P and Q, and a tube R meet a kidney. Blood in P contains more oxygen and urea than blood in Q. R leads to the bladder. Identify all three and explain the different changes in P and Q.
 Solution
-The tube to the bladder is a ureter. The vessel carrying blood away from the kidney is the renal vein. Trace each end before assigning the label.
+P is the renal artery supplying the kidney. Q is the renal vein draining it. Some oxygen has been used in respiration and some urea has been transferred into the fluid that forms urine. R is the ureter because it carries urine from the kidney to the bladder.
 
 2. FILTRATION IN THE GLOMERULUS
 A nephron is a tiny working unit of a kidney. Each nephron begins with a glomerulus, a knot of capillaries, surrounded by Bowman’s capsule. These structures lie in the cortex. Blood pressure forces water and small dissolved substances across a filter into the capsule. This step is called glomerular filtration or ultrafiltration.
+
+An arteriole is a small branch of an artery. Blood enters the glomerulus through the afferent arteriole and leaves through the efferent arteriole. Resistance to blood flowing out helps maintain high pressure in the knot of capillaries. This pressure pushes fluid across the thin filtering barrier. Blood that leaves the knot travels through a second network of capillaries around the tubule.
+
+Picture a sieve held over a bowl. The glomerular filtering barrier acts like a very fine sieve and the hollow space in Bowman’s capsule receives what passes through. If a question asks where ultrafiltration occurs, give the complete relationship. Fluid passes from the glomerular capillaries into Bowman’s capsule in the cortex.
 
 Filtrate is the fluid that enters the capsule. It normally contains water, glucose, amino acids, dissolved salts and urea. Blood cells and most large proteins stay in the blood because they cannot readily pass through the filter. At this first stage many useful small molecules enter along with wastes.
 
@@ -4434,16 +4474,24 @@ Solution
 Blood pressure in the glomerular capillaries drives fluid through the filter.
 
 Example (iv)
-Urea and glucose both appear in the initial filtrate. Explain why both cross the filter even though the body can use glucose.
+A liquid contains water, glucose, salts and urea, but no red blood cells and very little protein. It was collected before the first coiled tubule. Is it whole blood, filtrate or final urine? Give two clues.
 Solution
-Both molecules are small enough to pass across the filter. The filter at this stage separates mainly by physical properties such as size. Useful glucose is recovered downstream.
+It is filtrate in Bowman’s capsule. Red cells and most large proteins stayed in the glomerular blood. Small glucose and urea molecules passed through together. The sample was collected before the tubule recovered the glucose, so it represents the first stage in urine formation.
 
 3. SELECTIVE REABSORPTION AND SECRETION
-The filtrate flows along a tubule. Selective reabsorption returns useful substances from the tubule to the blood. Much of this happens in the first coiled part, the proximal tubule. It usually reabsorbs nearly all filtered glucose and amino acids, along with much water and salt. Water follows differences in water potential. Some dissolved substances use carrier proteins and energy-linked transport.
+Filtration allows many useful molecules to enter the tubule along with wastes. Selective reabsorption returns substances the body needs from the tubule to blood in nearby capillaries. Selective means that different substances are recovered in different amounts.
 
-The loop of Henle extends into the medulla. Its descending side allows water to leave, and its ascending side moves salts out while allowing little water to follow. Together these movements help establish a difference in concentration in the medulla. Tubular secretion moves selected substances from the blood into the tubule, for example some excess hydrogen ions. These steps adjust the contents after the initial filtration.
+The first coiled section is the proximal convoluted tubule. Proximal means nearer the capsule and convoluted means coiled. Tiny folds called microvilli on the lining cells increase the area available for reabsorption. The cells contain many mitochondria, which supply ATP for active transport. Energy used to move sodium ions helps the cells take up glucose. Normally nearly all filtered glucose and amino acids return to the blood here, along with much of the salt and water.
 
-The nephron is a filter followed by a recovery system. Imagine glucose and urea arriving together in the filtrate. In a healthy kidney, the early tubule normally recovers nearly all the filtered glucose. Some urea remains in the tubule and is lost in urine. Reabsorption moves useful material from the tubule fluid toward blood. Secretion moves selected substances in the opposite direction. Use those arrows when reading a nephron diagram. Filtration comes first and depends on what can cross from the glomerular blood into the cup.
+Next, fluid travels down one limb of the loop of Henle towards the inner kidney, turns and travels back up the other limb. The two sides behave differently.
+
+The descending limb lets water pass out by osmosis into the more concentrated surrounding tissue. The fluid left in the tube becomes more concentrated. The ascending limb allows very little water through. Salts leave it, partly by active transport, so the fluid becomes more dilute as it rises. These differences help keep the deeper medulla rich in dissolved substances.
+
+The second coiled section is the distal convoluted tubule. Distal means farther from the capsule along the route. Here the kidney makes further adjustments to salt levels. Tubular secretion adds selected materials from blood to tubule fluid. For example, secreting excess hydrogen ions helps control the acidity of blood.
+
+Compare the directions of movement between the tubule and the blood.
+
+Two arrows can both point away from blood but represent different processes. Check their destinations. Movement through the pressure filter into Bowman’s capsule is filtration. Movement from blood across tubule cells into the fluid further along is secretion. An arrow pointing from tubule fluid back to blood shows reabsorption.
 
 Example (v)
 Why is glucose normally found in filtrate but little or none is found in final urine?
@@ -4451,14 +4499,20 @@ Solution
 Glucose passes into the filtrate because it is small. The tubule normally takes nearly all of it back into the blood by selective reabsorption.
 
 Example (vi)
-One arrow in a diagram points from a tubule to a blood vessel. Another points from blood to the later part of the tubule. Which processes can the arrows represent?
+In a model nephron, 50 units of substance X enter the capsule. Of these, 35 units are reabsorbed. A further 8 units are secreted into the tubule. How many units leave in urine?
 Solution
-The first can represent reabsorption. The second can represent tubular secretion. Their directions are opposite because one recovers substances for the body and the other adds selected substances to the forming urine.
+Amount excreted = amount filtered − amount reabsorbed + amount secreted.
+Amount excreted = 50 − 35 + 8 = 23 units.
+Subtract 35 because those units returned to blood. Add 8 because secretion moved them into the tubule. A substance can enter the forming urine at more than one point.
 
 4. WHAT REMAINS IN THE FINAL URINE
 After adjustment in the tubule and collecting duct, the remaining fluid becomes urine. It normally contains water, urea and varying amounts of dissolved salts. The collecting duct’s permeability to water can change. As more water leaves the duct and returns to blood, the urine volume falls and the urine becomes more concentrated.
 
-The route is collecting ducts → renal pelvis → ureter → bladder → urethra. Keep the fate of the filtrate separate from the fate of the blood. Blood remaining in and around the nephron leaves by vessels that drain into the renal vein.
+The loop and collecting duct work together. The loop helps maintain the concentration gradient in the medulla. As the collecting duct passes through this region, water can move out by osmosis if its wall is permeable. Nearby blood vessels carry the water away. When the urine contains more dissolved particles per unit volume than blood plasma, school questions often describe it as hypertonic urine.
+
+Trace a urea molecule that is filtered and remains in the tubule fluid. It passes from glomerular blood into Bowman’s capsule, then through the proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct.
+
+The route out is collecting ducts → renal pelvis → ureter → bladder → urethra. Keep the fate of the filtrate separate from the fate of the blood. Blood remaining in and around the nephron leaves by vessels that drain into the renal vein.
 
 Example (vii)
 Which structure receives urine from the collecting system before it enters the ureter?
@@ -4466,9 +4520,13 @@ Solution
 The renal pelvis. It collects urine inside the kidney and funnels it into the ureter.
 
 Example (viii)
-Two samples at different stages contain urea. One also contains appreciable glucose. Which is more likely to be normal initial filtrate?
+Suppose the two kidneys produce 180 litres of filtrate in a day and 1.8 litres leave as urine. Estimate the volume and percentage of filtered water recovered. Treat both liquids as water for this calculation.
 Solution
-The sample with both glucose and urea is more likely to be initial filtrate. Glucose enters during filtration and is usually recovered before urine leaves.
+Volume recovered = volume filtered − urine volume.
+Volume recovered = 180 − 1.8 = 178.2 litres.
+Percentage recovered = (volume recovered ÷ volume filtered) × 100.
+Percentage recovered = (178.2 ÷ 180) × 100 = 99%.
+Most filtered water has returned to the blood. The same water can circulate through the kidneys many times in one day.
 
 CHALLENGE EXAMPLES
 
@@ -4491,6 +4549,13 @@ Bowman’s capsule — The cup around a glomerulus that receives filtrate.
 Ultrafiltration — Pressure-driven movement of water and small dissolved substances across the kidney filter.
 Selective reabsorption — Return of useful substances from the tubule to the blood.
 Tubular secretion — Transfer of selected substances from blood into the tubule after filtration.
+Filtrate — Fluid that has passed from glomerular blood into Bowman’s capsule.
+Afferent and efferent arterioles — The afferent vessel takes blood into the glomerulus and the efferent vessel carries it out.
+Proximal convoluted tubule — The first coiled tubule where much of the filtered material is recovered.
+Loop of Henle — A U-shaped part of the nephron that helps establish the concentration gradient in the medulla.
+Distal convoluted tubule — The second coiled tubule where further adjustments to the fluid occur.
+Microvilli — Small projections on a cell surface that increase the area for absorption.
+Ureter and urethra — A ureter leads from a kidney to the bladder. The urethra takes urine from the bladder to the outside.
 Collecting duct — A tube that receives fluid from nephrons and helps determine the final water content.
 
 QUICK UNDERSTANDING CHECK
@@ -4511,24 +4576,34 @@ Osmoregulation is the control of water and dissolved substances such as salts in
 
 The body gains water in food and drink and makes a small amount during respiration. Water leaves in urine, sweat, exhaled air and faeces. A change in any one route can affect what the kidneys need to conserve. For example, heavy sweating removes both water and some salts. The kidneys can reduce water loss in urine while sweating continues.
 
+Picture two cups holding the same amount of salt. One cup contains twice as much water. The salt has more water to spread through in that cup, so the solution is more dilute. In the body, losing proportionately more water than salt can make the plasma more concentrated even though some salt has also been lost. Plasma is the liquid part of blood.
+
+Water from a drink crosses the wall of the digestive tract into the blood. Most is absorbed in the small intestine and the large intestine takes up much of what remains. The kidneys work on water already in the blood. They filter it into nephrons and return most of it to the blood by reabsorption. These are two different routes by which water reaches the circulation.
+
 Example (i)
 What is the term for controlling water and dissolved salts in body fluids?
 Solution
 Osmoregulation. It keeps the fluid around cells within a range suitable for their activities.
 
 Example (ii)
-A person loses water in sweat much faster than it is replaced. Explain what can happen to the concentration of the blood plasma.
+In a water balance question, a pupil gains 2,500 mL in a day from food, drink and respiration. Losses are 900 mL in sweat, 400 mL in exhaled air and 200 mL in faeces. What volume of urine would keep the total amount of body water unchanged?
 Solution
-Plasma can become more concentrated if water loss is large relative to the loss of dissolved substances. This gives the body a reason to conserve water in other ways, including reducing water loss in urine.
+For balance, total water gained = total water lost.
+Losses apart from urine = 900 + 400 + 200 = 1,500 mL.
+Urine volume = total gain − other losses.
+Urine volume = 2,500 − 1,500 = 1,000 mL.
+If the pupil sweats an extra 300 mL and everything else stays the same, urine loss would have to fall to 700 mL to maintain balance.
 
 2. HOW ADH CHANGES THE AMOUNT OF WATER LOST IN URINE
-ADH stands for antidiuretic hormone. A hormone is a chemical messenger carried in the blood. ADH is made in the hypothalamus, a region of the brain, and released from the back part of the pituitary gland. When the blood becomes too concentrated, more ADH is released. It makes the kidney’s collecting ducts more permeable to water, so more water returns to the blood.
+ADH stands for antidiuretic hormone. A hormone is a chemical messenger carried in the blood. ADH is made in the hypothalamus, a region of the brain, and released from the back part of the pituitary gland, called the posterior pituitary. Specialised cells called osmoreceptors in the hypothalamus detect changes in the concentration of the fluid around them. When the blood becomes too concentrated, more ADH is released. It makes the kidney’s collecting ducts more permeable to water, so more water returns to the blood.
 
 Follow the two responses to changing blood concentration.
 
 With more ADH, a smaller volume of more concentrated urine usually leaves. When the blood becomes more dilute after drinking water, less ADH is released. Less water is taken back through the collecting ducts, and a greater volume of more dilute urine can be formed. These are examples of negative feedback. Each response tends to reverse the original change.
 
-Follow a person who loses water in sweat. The blood becomes more concentrated. Sensors signal the brain and more ADH reaches the kidneys. The collecting ducts then allow more water to move from tubule fluid back towards blood. The person passes a smaller volume of more concentrated urine. After plenty of water is absorbed, the reverse response can occur. ADH acts on the path water can take. It does not cause the glomerulus to filter the blood into urine with a fixed concentration.
+How does ADH help water return to the blood? The word antidiuretic means reducing urine output. ADH causes more water channels to appear in the membranes of cells lining the collecting duct. These channels, called aquaporins, allow water to cross more easily. Water moves by osmosis into the concentrated tissue of the medulla and then enters nearby capillaries.
+
+As the water returns, blood plasma becomes less concentrated. The original stimulus to release ADH weakens. This final step closes the feedback loop. Compare what happens in the two fluids. During water conservation, the blood moves back towards its normal concentration while the urine left in the duct becomes more concentrated.
 
 Example (iii)
 After a large drink, how will ADH and urine concentration usually change?
@@ -4536,14 +4611,18 @@ Solution
 ADH release usually falls. The collecting ducts then take back less water, so the urine tends to become more dilute.
 
 Example (iv)
-A person releases more ADH but the collecting ducts cannot respond to it in a simplified model. What happens to the expected correction?
+Model kidneys P and Q receive the same amount of filtrate. Both receive more ADH. Only P can add water channels to its collecting ducts. Which produces the smaller volume of urine? Would the difference prove that P filtered less blood?
 Solution
-The usual increase in water reabsorption would be limited. The signal is present, but the ducts would continue to lose more water in urine than expected under that signal.
+P produces the smaller volume. More channels allow more water to leave its collecting ducts by osmosis. Q receives the signal but cannot make the same adjustment. Both started with the same volume of filtrate. The difference arose during reabsorption, after filtration.
 
 3. WHAT THE LUNGS EXCRETE
 Respiring cells produce carbon dioxide. Blood carries it from tissues towards the lungs, much of it in the form of bicarbonate. At the lungs some bicarbonate is converted back to carbon dioxide. Carbon dioxide diffuses from blood into alveoli and is removed in exhaled air. Exhaled air also carries water vapour from the moist respiratory surfaces.
 
 Gas exchange is movement of gases across the lung surface. Ventilation is movement of air into and out of the lungs. Each helps remove carbon dioxide, but at a different step. During activity, additional carbon dioxide made by muscles reaches the lungs and can be removed by increased ventilation.
+
+A capillary is a tiny blood vessel with a thin wall. At a working muscle, carbon dioxide moves into capillary blood. At the lung, it moves out of the blood into an alveolus, a tiny air sac. Exhalation carries the gas outside. If carbon dioxide accumulates in the blood, more carbonic acid can form and the pH can fall. This is one reason its removal matters.
+
+Breathe out towards a cool mirror and a mist may appear. Water vapour in the breath cools and changes to tiny liquid droplets. This is condensation. The mist is evidence of water vapour in the breath. Carbon dioxide is also present, but it is invisible.
 
 Example (v)
 Which metabolic waste is the main substance excreted by the lungs?
@@ -4551,12 +4630,16 @@ Solution
 Carbon dioxide. It is made during cellular respiration and leaves the lungs in exhaled air.
 
 Example (vi)
-In a model, the lungs receive normal blood flow but air in the alveoli is renewed slowly. Explain how this can reduce carbon dioxide removal.
+A cool mirror mists up in exhaled air. In a separate observation, exhaled air makes clear limewater cloudy faster than an equal volume of ordinary air passed through at the same rate. What does each observation tell you?
 Solution
-Carbon dioxide can build up in the alveoli, weakening the difference that drives diffusion from blood to air. Slow ventilation also moves less carbon dioxide out of the lungs per unit time.
+Water vapour condenses on the cool mirror. The cloudiness in limewater comes from calcium carbonate formed when carbon dioxide reacts with calcium hydroxide. The comparison supports a higher carbon dioxide content in exhaled air. Water and carbon dioxide leave in the same breath, but the observations identify them separately.
 
 4. WHAT THE SKIN EXCRETES
-Sweat glands in the skin form sweat. It contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+The epidermis is the outer layer of skin. The dermis lies beneath it and contains blood vessels, nerves and glands. A typical sweat gland has a coiled part deep in the skin where sweat forms from substances supplied by the blood. Sweat contains water, dissolved salts and small amounts of substances such as urea. A duct carries sweat to a pore at the surface. Sebaceous glands are separate from sweat glands. They supply an oily substance called sebum that lubricates the hair and skin. The skin therefore provides a route for some waste and dissolved salts, while the kidneys remove most urea in urine.
+
+Use the outlet to identify each skin gland.
+
+A hair follicle is the pocket of skin in which a hair grows. In the diagram the sebaceous gland opens into this pocket. Sebum coats the hair as it passes out. The sweat duct goes to its own opening at the surface. A question about lubrication points to the sebaceous gland. A question about salt loss or cooling points to the sweat gland.
 
 Compare the routes for carbon dioxide, sweat and urine.
 
@@ -4568,9 +4651,9 @@ Solution
 Sweat ducts lead to pores at the surface.
 
 Example (viii)
-The body loses the same amount of sweat on two days. On the more humid day, less sweat evaporates. What difference would you expect in cooling?
+After a football match, sweat evaporates quickly on a dry afternoon. On a humid afternoon, just as much sweat forms but more drips away. Which day gives greater cooling? Can the player still lose water on the humid day?
 Solution
-Cooling would usually be weaker on the more humid day because evaporation carries heat away. The amount of water lost can be the same even when less of it evaporates from the skin.
+Evaporation requires heat. More sweat evaporates on the dry day, so more heat is taken from the skin. Humid air already contains much water vapour and evaporation is slower. Sweat that drips off still removes water from the body. Poor cooling can therefore occur alongside considerable water loss.
 
 CHALLENGE EXAMPLES
 
@@ -4580,9 +4663,12 @@ Solution
 Sweat leaves through skin pores. Carbon dioxide leaves the lungs in exhaled air. If the blood becomes more concentrated, more ADH favours water reabsorption and a smaller volume of more concentrated urine.
 
 Example (x)
-Two urine samples contain the same amount of urea, but sample A has half the volume of B. Compare their concentrations.
+Samples A and B each contain 6 g of urea. A has a volume of 300 mL and B has a volume of 600 mL. Compare their urea concentrations in grams per litre. Does one sample contain more waste?
 Solution
-A has twice the urea concentration. The same amount is dissolved in half as much liquid. A higher concentration can result from conserving water.
+Convert to litres first. A is 0.3 L and B is 0.6 L.
+Concentration = mass of urea ÷ volume of urine.
+A gives 6 ÷ 0.3 = 20 g/L. B gives 6 ÷ 0.6 = 10 g/L.
+A is twice as concentrated, yet both contain 6 g of urea. The difference is the volume of liquid carrying the waste.
 
 DEFINITION OF TERMS
 Osmoregulation — Control of water and dissolved substances in body fluids.
@@ -4592,6 +4678,12 @@ Permeability — How easily a substance can pass through a barrier.
 Negative feedback — A response that tends to reverse the change that triggered it.
 Alveolus — An air sac in the lungs where gases move between air and blood.
 Sweat gland — A gland that produces sweat and sends it to the skin surface through a duct.
+Osmoreceptor — A sensory cell that detects changes in the concentration of body fluids.
+Aquaporin — A membrane protein that forms a channel for water.
+Epidermis and dermis — The epidermis is the outer skin layer and the dermis is the layer underneath it.
+Sebaceous gland — A gland that releases oily sebum to lubricate hair and skin.
+Hair follicle — A pocket in the skin from which a hair grows.
+Condensation — A change from vapour to liquid on cooling.
 Evaporation — The change from a liquid to a vapour at its surface.
 
 QUICK UNDERSTANDING CHECK
@@ -4610,9 +4702,17 @@ Ask whether a change affects the amount of a waste, the volume of water carrying
     body: `1. HOW GASES LEAVE A PLANT
 Plants make substances through metabolism, the chemical reactions that keep cells working. Some leave as gases. Respiration releases carbon dioxide. In light, photosynthesis releases oxygen. Gases can diffuse through stomata in leaves or through lenticels, small porous areas in many woody stems. Inside the plant, air spaces provide routes to the openings.
 
+Think of one green leaf in sunlight. Its chloroplasts use carbon dioxide to make sugars during photosynthesis. At the same time its mitochondria release carbon dioxide during aerobic respiration. Carbon dioxide can therefore be a by-product of one process and a raw material for another. This helps explain how a plant can reuse some of its products without first sending them to a special excretory organ.
+
 In bright light, a green leaf can release oxygen faster than it uses oxygen in respiration. Some carbon dioxide made by respiration can be used in photosynthesis. In darkness, photosynthesis stops, so the leaf usually releases carbon dioxide overall. Water can also leave as vapour through stomata. This water loss is called transpiration. A gas can be given off, used within the plant or both, depending on the conditions.
 
 Trace the openings through which gases can leave a leaf and a woody stem.
+
+Water can leave a leaf in two forms. During transpiration, water evaporates from moist surfaces inside the leaf. The vapour diffuses out mainly through stomata. During guttation, liquid water containing dissolved minerals comes out through special openings called hydathodes near the leaf tips or edges.
+
+When the soil is wet, root pressure can push water up the xylem. On a humid night little water escapes by transpiration. In some plants this pressure forces droplets out through hydathodes. Dew has a different source. It forms when water vapour in the surrounding air condenses on a cool surface, including objects such as stones.
+
+Compare the two ways water can leave a leaf.
 
 Example (i)
 What openings in a leaf allow oxygen and carbon dioxide to move between the leaf and the air?
@@ -4620,14 +4720,18 @@ Solution
 Stomata. They connect the air outside with air spaces among the cells inside.
 
 Example (ii)
-A plant releases very little carbon dioxide into a chamber in bright light. Why might respiration still be active?
+A grass leaf has droplets at its tips early in the morning. A stone nearby also has water on it. Later the leaf loses water without visible drops. Explain the possible sources and say what the stone tells you.
 Solution
-Photosynthesis can consume carbon dioxide as respiration produces it. The result from outside shows the net exchange, which is the difference between production and use.
+Liquid pushed out at the leaf tips by root pressure would be guttation. Water on a cool stone can come from condensation, so dew could also be present on the leaf. The position of the drops is a clue, but the stone shows why droplets alone cannot prove guttation. Later, invisible water vapour can leave mainly through the stomata by transpiration.
 
 2. STORING OR REMOVING SUBSTANCES IN SOLID TISSUES
 A plant can store certain substances in vacuoles, old tissues or other parts of the plant. For example, some plants form crystals of calcium oxalate in specialised cells. Storage can keep a substance away from other parts of the cell. In some plants the crystals also help discourage animals from eating the tissue.
 
 Some stored substances leave the plant when old leaves fall or pieces of bark are shed. Until a leaf falls, the material it holds is still within the plant. A fallen leaf also contains many substances that had useful roles while it was attached.
+
+A vacuole is a compartment separated from the rest of the cell by a membrane. Storing material in it keeps the material apart from many reactions in the cytoplasm. Converting dissolved material into poorly soluble crystals can also reduce the amount left in solution. The material is still present when a crystal forms.
+
+Before some old leaves fall, the plant moves useful nutrients out of them. A layer of cells near the base of the leaf stalk then separates and the leaf drops. This natural shedding is called abscission. Materials that remain in the detached leaf leave the plant with it.
 
 Example (iii)
 How can loss of an old leaf remove some materials from a plant?
@@ -4635,16 +4739,18 @@ Solution
 Substances stored in the leaf leave the rest of the plant when the leaf breaks away.
 
 Example (iv)
-Two plants move a compound away from their actively growing tissues. One stores it in old attached leaves. The other later sheds those leaves. Compare the outcomes.
+A tree moves some nitrogen compounds from an ageing leaf into its stem. Calcium oxalate crystals stay in the leaf. What has the tree recovered? When do the crystals leave the tree?
 Solution
-In both, storage moves the compound away from growing tissues. Only when the leaves detach does the stored material physically leave the plant.
+Moving nitrogen compounds back into the stem allows them to be used again. Crystals in the attached leaf are still stored within the tree. They leave when abscission separates the leaf. Following each substance gives a different answer for recovery, storage and removal.
 
 3. RESINS, GUMS AND MUCILAGE
 An exudate is a substance that comes out onto a surface. Pine resin is sticky and can flow from damaged tissue. It can help seal an injury and deter some organisms. Processed pine resin can supply rosin for products such as varnishes and adhesives. Here the material’s stickiness is useful to the plant and to people.
 
 Plant gums are often rich in carbohydrates. Gum arabic, obtained from certain acacia trees, can help keep ingredients mixed in foods and drinks. Mucilage is a slippery, water-holding material made by some plants. Mucilage from okra thickens soup. Some plants use mucilage to hold water near seeds or other tissues. These substances may serve the plant while they are stored or after they are released.
 
-On seeing a plant substance ooze, ask where it came from and how it behaves with water. Resin often forms a sticky seal that can help protect a wound. Many gums mix with water, and mucilage absorbs water and becomes slippery or thick. In a dry seed, mucilage can swell after wetting. An exam might group these under useful plant products, but the biological jobs can differ. A substance can protect or store material in the plant even when a textbook lists it with excretory products.
+Compare three familiar uses. A varnish needs a material that helps form a protective coating. Sticky resin from pine can supply it. In a drink containing tiny oil droplets, gum arabic helps stop the droplets joining into one large layer. A material that helps keep such a mixture stable is called an emulsifier. In okra soup, mucilage holds water and increases viscosity, the resistance of a liquid to flowing.
+
+These properties also matter to plants. A sticky seal can protect tissue exposed by an injury. Around some seeds, a layer of mucilage swells when wet and holds water close to the seed. For each example, connect the source, the property and the use.
 
 Example (v)
 Which material from pine can be processed for use in varnishes and adhesives?
@@ -4652,16 +4758,18 @@ Solution
 Pine resin. One product obtained from it is rosin.
 
 Example (vi)
-Gum arabic helps keep ingredients mixed, while okra mucilage thickens soup. Which property of mucilage explains its effect?
+A food maker wants tiny oil droplets to stay dispersed in a drink. A cook wants a soup to flow more slowly from a spoon. Which plant product suits each task? Explain why the two aims differ.
 Solution
-It holds water and forms a more viscous mixture. This makes the liquid thicker.
+Gum arabic helps keep droplets dispersed in the drink. Okra mucilage holds water and increases the viscosity of the soup. The drink needs a stable mixture and the soup needs a thicker consistency. A mixture can stay evenly dispersed while still flowing easily.
 
 4. TANNINS, ALKALOIDS AND ECONOMIC USES
-Tannins are plant compounds that can bind to proteins. Some help defend plants against animals that eat them. People use tannin-rich materials to convert animal hides into leather. This use depends on the way tannins interact with proteins in the hide.
+Tannins are plant compounds that can bind to proteins. Some help defend plants against animals that eat them. People use tannin-rich materials to convert animal hides into leather. A hide is animal skin. It contains strong fibres made largely of a protein called collagen. Tannins bind to the collagen and help stabilise these fibres, making the treated hide more resistant to decay. This treatment is called tanning.
 
-Alkaloids are a group of plant compounds that contain nitrogen. Quinine from cinchona bark is an example with a historical use in medicines. School syllabuses often group tannins, resins, gums, mucilage and alkaloids under plant excretory products. Many are more precisely described as plant products or secretions because they can serve functions such as defence, sealing or water retention.
+Alkaloids are a group of plant compounds that contain nitrogen. Quinine from cinchona bark, caffeine in coffee beans and morphine from the opium poppy are examples. Some alkaloids discourage animals from feeding on the plant. Certain alkaloids also have medical uses, including morphine for pain relief. School syllabuses often group tannins, resins, gums, mucilage and alkaloids under plant excretory products. Many are more precisely described as plant products or secretions because they can serve functions such as defence, sealing or water retention.
 
 Match four plant materials with their uses.
+
+Gases have economic value too. Carbon dioxide is used in fizzy drinks and can support photosynthesis in greenhouses. Oxygen supports the respiration of fish in aerated ponds. In a pond, green plants may add oxygen in bright light, while plants, fish and other organisms continue to use oxygen for respiration at night.
 
 Example (vii)
 Why are tannins useful in tanning hides?
@@ -4669,9 +4777,9 @@ Solution
 Tannins bind to proteins in the hide. This helps turn the hide into a tougher, more stable material.
 
 Example (viii)
-An unfamiliar plant compound contains nitrogen and helps deter herbivores. Can you identify it as an alkaloid from that information alone?
+A question pairs cinchona with morphine, opium poppy with quinine, and tannins with leather. Which pairing is correct? Match the other two plants to their products and name the group to which both products belong.
 Solution
-Being nitrogen-containing makes an alkaloid plausible. The function and the presence of nitrogen give clues, while the chemical structure would be needed to identify its group with confidence.
+Tannins are used in making leather because they bind to collagen in hides. Cinchona supplies quinine and the opium poppy produces morphine. Quinine and morphine are both alkaloids. Knowing the group helps classify the compounds, while the plant names distinguish their sources.
 
 CHALLENGE EXAMPLES
 
@@ -4681,14 +4789,22 @@ Solution
 Gum arabic helps keep ingredients mixed in foods and drinks. Tannins bind to proteins, which helps in tanning hides for leather.
 
 Example (x)
-A diagram shows oxygen leaving a leaf and resin sealing a cut in a stem. Explain how their routes and possible roles differ.
+A fish pond contains many green plants. Its dissolved oxygen level rises on a sunny afternoon but falls overnight. A student says the plants have stopped respiring in daylight. Evaluate the claim and explain why the reading just before sunrise can be low.
 Solution
-Oxygen made in photosynthesis can diffuse out through leaf stomata. Resin can flow from injured stem tissue and help seal the cut. Both can leave their original location, but one passes as a gas through an exchange opening and the other is a sticky plant product.
+Plant respiration continues in daylight. In strong light, photosynthesis can release oxygen faster than the pond organisms use it, so the level rises. In darkness, photosynthesis stops while the plants, fish and other organisms keep consuming oxygen. After several hours of use without this supply, the level can be low just before sunrise.
 
 DEFINITION OF TERMS
 Metabolism — The chemical reactions taking place in a living organism.
 Stoma and lenticel — A stoma is a leaf pore. A lenticel is a porous patch in the outer layer of many woody stems.
 Net exchange — The overall movement after opposite movements or processes are taken into account.
+Transpiration — Loss of water as vapour from the above-ground parts of a plant.
+Guttation — Release of liquid water through hydathodes under root pressure.
+Hydathode — A special opening near a leaf tip or edge through which liquid water can escape.
+Abscission — Natural separation of a plant part such as a leaf from the rest of the plant.
+Gum arabic — A plant gum from certain acacia trees that can help stabilise mixtures.
+Viscosity — The resistance of a liquid to flowing.
+Collagen — A fibrous protein present in animal skin.
+Tanning — Treatment of animal hides to make leather.
 Exudate — A substance that comes out onto the surface of a tissue.
 Resin — A sticky plant product that can help seal damaged tissue.
 Mucilage — A slippery plant material that holds water and can thicken liquids.
@@ -12104,7 +12220,28 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M138 68q38-21 45 13t30 51 M219 54q-34 5-24 37t20 41 M291 56q23 20-19 36t-45 40" fill="none" stroke="#75966b" stroke-width="5" stroke-linecap="round"/>
         <path d="M321 145v-35m-5 7 5-7 5 7 M379 180h42m-7-5 7 5-7 5" stroke="#416c86" stroke-width="2" fill="none"/>
         <g font-size="15"><text x="24" y="93">Malpighian tubules</text><text x="27" y="160">Gut</text><text x="291" y="101">Water recovered</text><text x="257" y="200">Uric acid and faeces out</text></g>`,
-        'The green tubules empty into the gut. The arrow up shows water returning to the body. The arrow out shows the waste route.')
+        'The green tubules empty into the gut. The arrow up shows water returning to the body. The arrow out shows the waste route.'),
+      figure('Follow one contractile vacuole as it fills and empties.',
+        'Three stages of a freshwater cell. Water enters by osmosis, the contractile vacuole fills, then it empties to the outside and shrinks.',
+        252, `
+        <rect x="6" y="5" width="448" height="239" rx="11" fill="#ebf6fb"/>
+        <g text-anchor="middle" font-weight="700">
+          <text x="79" y="33">1. Filling</text><text x="230" y="33">2. Full</text><text x="381" y="33">3. Emptying</text>
+        </g>
+        <g stroke="#5d8669" fill="#daedd0" stroke-width="2.5">
+          <ellipse cx="79" cy="132" rx="63" ry="69"/><ellipse cx="230" cy="132" rx="63" ry="69"/><ellipse cx="381" cy="132" rx="63" ry="69"/>
+        </g>
+        <g stroke="#795983" fill="#c1a1cf" stroke-width="2">
+          <ellipse cx="63" cy="158" rx="17" ry="13"/><ellipse cx="214" cy="158" rx="17" ry="13"/><ellipse cx="365" cy="158" rx="17" ry="13"/>
+        </g>
+        <g fill="#88cde8" stroke="#27698d" stroke-width="2.4">
+          <circle cx="96" cy="109" r="15"/><circle cx="247" cy="105" r="32"/><ellipse cx="398" cy="83" rx="17" ry="13"/>
+        </g>
+        <g stroke="#146491" stroke-width="3" fill="none" stroke-linejoin="round">
+          <path d="M16 70L49 102l-10-2m10 2-2-10M14 118h33l-8-6m8 6-8 6M398 80V44l-6 9m6-9 6 9"/>
+        </g>
+        <g text-anchor="middle"><text x="79" y="229">Water in</text><text x="230" y="229">Vacuole full</text><text x="381" y="229">Water out</text></g>`,
+        'The blue compartment collects water. The purple oval is the nucleus. Water enters across the surface of the cell and the contractile vacuole expels the excess.')
     ],
     'biology-kidney-and-nephron': [
       figure('Trace the blood route and the urine route at a kidney.',
@@ -12121,17 +12258,44 @@ Compare each feature across the organisms in the question. Use branch points to 
         <text x="232" y="141">Renal pelvis</text><text x="194" y="218">Ureter · urine out</text>`,
         'Blood and urine use separate routes. Only the ureter carries urine away from the kidney.'),
       figure('Follow what enters Bowman’s capsule and where it goes next.',
-        'The glomerulus filters small substances and water into Bowman’s capsule. Filtrate travels through a coiled tubule, the loop of Henle and a later coiled tubule to the collecting duct.',
-        269, `
-        <path d="M35 51Q18 100 54 119Q70 128 93 110L108 102" fill="#ebdfc4" stroke="#b49a73" stroke-width="3"/>
-        <path d="M29 68h24q43-31 39 7q-3 32-26 10q-9-18 11-22q31 2 11 27q-20 16-44-2" fill="none" stroke="#9f5860" stroke-width="3"/>
-        <path d="M92 112q30-35 49 4t46-1q28-26 40 5v81q0 22 22 22t22-22v-72q6-34 35-11t46-12h29" fill="none" stroke="#668f9e" stroke-width="4" stroke-linecap="round"/>
-        <path d="M385 88v140m-6-9 6 9 6-9 M144 109l9 12 5-10 M227 160v20m-5-7 5 7 5-7 M352 109h27m-7-5 7 5-7 5" fill="none" stroke="#3c657b" stroke-width="2.4"/>
-        <path d="M61 45V30h40 M59 118v33H20" fill="none" stroke="#647680" stroke-width="1.5"/>
-        <g font-size="15"><text x="107" y="34">Glomerulus</text><text x="20" y="170">Bowman’s capsule</text>
-        <text x="115" y="86">Proximal tubule</text><text x="179" y="250">Loop of Henle</text>
-        <text x="291" y="89">Later tubule</text><text x="313" y="251">Collecting duct</text></g>`,
-        'The red knot represents blood capillaries. The blue route shows filtrate after it has crossed into the capsule.')
+        'Filtrate passes from Bowman’s capsule through the proximal convoluted tubule into the descending and ascending limbs of the loop of Henle. The distal convoluted tubule leads to the collecting duct in the cortex.',
+        318, `
+        <rect x="6" y="5" width="448" height="157" rx="10" fill="#fcf1dc"/>
+        <rect x="6" y="162" width="448" height="148" rx="10" fill="#f3e4db"/>
+        <path d="M8 162H451" stroke="#af8b79" stroke-dasharray="5 4" stroke-width="2"/>
+        <g font-size="16"><text x="18" y="151" font-weight="700">Cortex</text><text x="18" y="186" font-weight="700">Medulla</text></g>
+        <path d="M89 61C119 71 116 115 75 119C32 119 25 77 45 60" fill="#d6eff9" stroke="#4380a0" stroke-width="4"/>
+        <path d="M22 48Q38 47 60 71C100 56 97 102 63 94S83 54 90 87S40 100 53 75Q62 54 35 37" fill="none" stroke="#ad4c50" stroke-width="4.5"/>
+        <g fill="none" stroke="#367b9a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M103 100H124C159 100 117 65 159 65S146 127 184 116S227 64 242 92V243Q242 268 267 268T292 243V101C297 66 326 70 322 104S365 123 357 90S391 78 386 98H419"/>
+          <path d="M419 63V282"/>
+        </g>
+        <path d="M111 94l8 6-8 6M235 197l7 9 7-9M285 210l7-9 7 9M396 92l8 6-8 6M411 274l8 10 8-10" stroke="#184969" stroke-width="3.5" fill="none"/>
+        <path d="M75 70V32M88 115L109 131V191L130 198M181 52L169 69M341 52L326 82M363 212H417M211 297L252 263" stroke="#52616b" stroke-width="1.6" fill="none"/>
+        <g font-size="16" text-anchor="middle">
+          <text x="65" y="25">Glomerulus</text>
+          <text x="182" y="25">Proximal</text><text x="182" y="45">coiled tubule</text>
+          <text x="343" y="25">Distal</text><text x="343" y="45">coiled tubule</text>
+          <text x="150" y="213">Bowman’s</text><text x="150" y="232">capsule</text>
+          <text x="356" y="193">Collecting</text><text x="343" y="218">duct</text>
+          <text x="147" y="301">Loop of Henle</text>
+        </g>`,
+        'The red knot is the glomerulus and the blue cup is Bowman’s capsule. Follow the blue route from the cup down into the medulla, back up to the cortex and then down the collecting duct. Coiled tubules are also called convoluted tubules.'),
+      figure('Compare the directions of movement between the tubule and the blood.',
+        'From left to right, reabsorption returns glucose from tubule fluid to the blood. In the opposite direction, tubular secretion transfers hydrogen ions into the tubule.',
+        240, `
+        <rect x="9" y="13" width="121" height="215" rx="18" fill="#e2f3fc" stroke="#548aa8" stroke-width="2"/>
+        <rect x="330" y="13" width="121" height="215" rx="18" fill="#fbe5de" stroke="#ae655b" stroke-width="2"/>
+        <g text-anchor="middle">
+          <g font-weight="700"><text x="70" y="40">Tubule</text><text x="70" y="61">fluid</text><text x="390" y="40">Blood in</text><text x="390" y="61">capillary</text>
+            <text x="230" y="81" fill="#24684a">Reabsorption</text><text x="230" y="170" fill="#8b4533">Secretion</text></g>
+          <text x="230" y="126">Glucose</text><text x="230" y="215">Hydrogen ions</text>
+        </g>
+        <g stroke-width="4" stroke-linejoin="round" fill="none">
+          <path d="M69 97H390l-11-7m11 7-11 7" stroke="#24684a"/>
+          <path d="M390 186H69l11-7m-11 7 11 7" stroke="#a24e37"/>
+        </g>`,
+        'Read each arrow from its tail. These movements occur after filtration and can take place in different sections of the tubule.')
     ],
     'biology-osmoregulation-skin-and-lungs': [
       figure('Follow the two responses to changing blood concentration.',
@@ -12149,7 +12313,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#e8f1e7" stroke="#a1b8a2"><rect x="14" y="12" width="432" height="48" rx="8"/><rect x="14" y="72" width="432" height="48" rx="8"/><rect x="14" y="132" width="432" height="48" rx="8"/></g>
         <g font-weight="700"><text x="27" y="41">Lungs</text><text x="27" y="101">Skin</text><text x="27" y="161">Kidneys</text></g>
         <g font-size="15"><text x="133" y="41">Exhaled air · CO₂ and water vapour</text><text x="133" y="101">Sweat · water, salts and some urea</text><text x="133" y="161">Urine · water, salts and most urea</text></g>`,
-        'Trace each route back to its organ. The kidneys are the main route for urea removal.')
+        'Trace each route back to its organ. The kidneys are the main route for urea removal.'),
+      figure('Use the outlet to identify each skin gland.',
+        'A coiled sweat gland has a duct that ends in a pore on the skin surface. A lobed sebaceous gland empties into a hair follicle.',
+        325, `
+        <rect x="9" y="86" width="442" height="40" rx="3" fill="#d99771"/>
+        <rect x="9" y="126" width="442" height="188" rx="3" fill="#fce3ce"/>
+        <g stroke="#9a6049" stroke-width="2"><path d="M9 86H451M9 126H451"/></g>
+        <path d="M358 86L331 252Q330 282 351 283Q369 283 370 257L385 86" fill="#ecb49a" stroke="#a86250" stroke-width="3"/>
+        <path d="M350 260Q357 146 383 41" stroke="#59362b" fill="none" stroke-width="8" stroke-linecap="round"/>
+        <ellipse cx="350" cy="256" rx="10" ry="16" fill="#59362b"/>
+        <path d="M297 157L353 164" fill="none" stroke="#9f752f" stroke-width="8"/>
+        <g fill="#eec060" stroke="#976627" stroke-width="2">
+          <circle cx="299" cy="148" r="14"/><circle cx="315" cy="160" r="14"/><circle cx="297" cy="173" r="14"/><circle cx="285" cy="160" r="13"/>
+        </g>
+        <path d="M99 84V135q-19 13 0 26t0 29v31c-44 4-52 53-14 54s52-46 19-43-42 59-3 58 52-42 24-52-43 5-31 21 36 6 25-27l-20-11" fill="none" stroke="#24759c" stroke-width="7" stroke-linecap="round"/>
+        <path d="M99 48Q77 78 99 78Q121 78 99 48Z" fill="#84cde3" stroke="#24759c" stroke-width="2"/>
+        <g fill="none" stroke="#543f3c" stroke-width="1.8">
+          <path d="M90 38L76 59L98 85M352 36L381 52M142 195H112L100 180M161 269H135M269 158H284M315 225H339"/>
+        </g>
+        <g font-size="16" font-weight="600">
+          <text x="25" y="30">Sweat pore</text><text x="306" y="32">Hair</text>
+          <text x="166" y="112">Epidermis</text><text x="16" y="154">Dermis</text>
+          <text x="145" y="200">Sweat duct</text><text x="165" y="275">Sweat gland</text>
+          <text x="127" y="162">Sebaceous gland</text><text x="215" y="231">Hair follicle</text>
+        </g>`,
+        'The coiled blue gland produces watery sweat. The yellow gland supplies sebum to the hair follicle. Follow the ducts to distinguish their outlets.')
     ],
     'biology-plant-excretion-and-products': [
       figure('Trace the openings through which gases can leave a leaf and a woody stem.',
@@ -12174,7 +12363,24 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-weight="700"><text x="27" y="43">Tannins</text><text x="27" y="87">Pine resin</text><text x="27" y="131">Gum arabic</text><text x="27" y="175">Okra mucilage</text></g>
         <g font-size="15"><text x="177" y="43">Bind proteins in hides</text><text x="177" y="87">Supplies rosin for varnishes</text>
         <text x="177" y="131">Helps food ingredients stay mixed</text><text x="177" y="175">Holds water and thickens soup</text></g>`,
-        'These uses depend on properties such as protein binding, stickiness and water retention.')
+        'These uses depend on properties such as protein binding, stickiness and water retention.'),
+      figure('Compare the two ways water can leave a leaf.',
+        'In transpiration, water vapour diffuses out through a stoma. In guttation, liquid from a leaf vein reaches a hydathode at the edge of a leaf and forms a droplet.',
+        268, `
+        <rect x="7" y="8" width="218" height="249" fill="#edf6e7" rx="12"/><rect x="235" y="8" width="218" height="249" fill="#e6f3fb" rx="12"/>
+        <g text-anchor="middle" font-weight="700"><text x="116" y="37">Transpiration</text><text x="344" y="37">Guttation</text></g>
+        <g text-anchor="middle"><text x="116" y="66">Water vapour</text><text x="344" y="66">Liquid droplet</text></g>
+        <path d="M20 135H96Q89 154 104 158H129Q144 154 137 135H212V187H20Z" stroke="#699656" stroke-width="2" fill="#bddca9"/>
+        <g fill="#78ae65" stroke="#508141"><ellipse cx="91" cy="137" rx="17" ry="10"/><ellipse cx="141" cy="137" rx="17" ry="10"/></g>
+        <g stroke="#267799" stroke-width="2.7" fill="none" stroke-linecap="round"><path d="M116 174V85l-6 8m6-8 6 8M107 114L83 90l1 9m-1-9 9 1M125 114L149 90l-1 9m1-9-9 1"/></g>
+        <path d="M248 188Q256 129 375 126Q347 202 248 188Z" fill="#b9d8a7" stroke="#648e54" stroke-width="2"/>
+        <path d="M250 185Q319 173 374 126" stroke="#3286a5" stroke-width="5" fill="none"/>
+        <path d="M321 158l15-10-17 1" stroke="#26688a" stroke-width="3" fill="none"/>
+        <path d="M376 128Q344 109 375 80Q402 107 376 128Z" fill="#8bd2ed" stroke="#257aa4" stroke-width="2"/>
+        <circle cx="375" cy="127" r="4" fill="#244c3f"/>
+        <path d="M121 136L154 187V210 M376 129L399 153V206" stroke="#485e50" stroke-width="1.7" fill="none"/>
+        <g text-anchor="middle"><text x="116" y="230">Stoma</text><text x="344" y="230">Hydathode</text></g>`,
+        'The left panel shows a pore in a section of leaf. The right panel shows a vein leading towards an opening at a leaf margin. Dew can also settle on a leaf from the surrounding air.')
     ],
     'biology-respiratory-surfaces': [
       figure('Follow water and blood in opposite directions across a gill surface.',
