@@ -8113,6 +8113,8 @@ Malaria is caused by Plasmodium parasites. It usually spreads through bites from
 
 Anopheles mosquitoes need water for their immature stages. Rainfall and local water conditions can affect how many mosquitoes are present. Insecticide-treated bed nets help prevent bites while people sleep. Reducing unnecessary standing water can help where it is a local breeding source. Community malaria control can also include vaccination of eligible children and early testing and treatment through health services.
 
+In the malaria cycle, the malaria parasite is the disease-causing organism. A female Anopheles mosquito can transmit it when it bites. The mosquito and the parasite have different roles, so controlling one stage can interrupt the route. Sleeping under an insecticide-treated net reduces contact with biting mosquitoes. Reducing suitable breeding sites can help reduce mosquito populations. A sick person also needs appropriate diagnosis and treatment. In a question, connect the measure to the stage it addresses.
+
 Example (iii)
 Which organism directly causes malaria?
 Solution
@@ -8196,6 +8198,8 @@ The faecal–oral route occurs when an infectious agent passed in faeces reaches
 An infection’s incubation period is the time between infection and the appearance of symptoms. People who carry an agent may sometimes pass it on before they notice illness or without becoming visibly ill. Knowing the route helps choose prevention even when a person’s appearance gives little information about infection.
 
 Trace the route from unsafe sewage to exposure through drinking water.
+
+Trace the route in small steps. An infected person’s faeces can contaminate water or food if sanitation and hygiene are poor. Another person may then swallow an infectious agent in the contaminated material. Handwashing and safe disposal interrupt contamination. Treating or using safe water reduces exposure at the drinking stage. The term faecal–oral describes the route between hosts, while a bacterium or virus names the agent travelling along it.
 
 Example (i)
 Why is clear-looking water alone weak evidence that it is safe to drink?
@@ -8326,6 +8330,8 @@ A sexually transmitted infection, or STI, is an infection that can pass through 
 
 Correct and consistent condom use reduces the risk of many STIs. Testing and appropriate treatment through health services help prevent complications and further spread. Some infections can cause harm even when symptoms disappear. Gonorrhoea and syphilis have different bacterial causes and should be evaluated and treated by qualified health professionals.
 
+An infection is asymptomatic when a person has the infection without noticeable symptoms. That person may still be able to pass it on. Symptoms can help someone recognise that medical advice is needed, but their absence cannot establish that an infection is absent. Gonorrhoea and syphilis are bacterial infections. Testing and appropriate medical treatment help identify and address them.
+
 Example (v)
 Does the absence of visible symptoms rule out gonorrhoea or syphilis?
 Solution
@@ -8411,6 +8417,8 @@ Vaccination usually gives active immunity because the person’s own immune syst
 
 Follow the sequence from vaccination to a faster later immune response.
 
+A vaccine presents the immune system with a harmless form, part or instruction related to an infectious agent. The immune system responds and can form memory cells. If the person later encounters the agent, that memory can help the body respond more quickly. A vaccine is used before exposure or disease to build protection. Treatment addresses a person who is already ill. The specific vaccine and disease determine how much protection is produced.
+
 Example (iii)
 Why is immunity from vaccination called active?
 Solution
@@ -8492,6 +8500,8 @@ Identify whether the question asks about reducing exposure, preparing immunity, 
 Pollution is the harmful introduction or build-up of substances or forms of energy in the environment. A pollutant can be smoke in the air, unwanted oil in a river or excessive noise near homes. In this lesson, air, water and soil pollution are named by the part of the environment affected. A pollutant can move from one part to another. Rain, for example, can carry material from polluted ground into a stream.
 
 A source is where pollution starts. A pathway is how it travels. A receptor is the person, organism or habitat it reaches. This sequence helps you choose a control. Treating a waste discharge before it enters water controls the pollutant at its source. Preventing use of contaminated water limits exposure, while a clean-up may still be needed.
+
+Follow a pollutant from its source to its effect. A factory may release a gas into the air. People nearby can inhale it, and plants may be exposed through their leaves. A farm may wash excess nutrients into a stream. The source, route through the environment and affected organisms are separate parts of the explanation. A control such as reducing a discharge acts at the source, while a measure limiting contact acts later along the route.
 
 Example (i)
 Rain washes oil from a workshop yard into a stream. Name the source and pathway.
@@ -8592,6 +8602,8 @@ Sanitation includes safe management of human waste to protect health. Human wast
 
 Clean-looking surroundings can still contain hazards such as an underground sewage leak. Personal hygiene and public systems protect at different points. Handwashing reduces transfer from hands. Safe sewers, toilets and water supplies reduce contamination in the first place.
 
+Sanitation deals with safely managing human waste and the surroundings in which people live. If faeces enter an open water source, a disease-causing agent can reach someone who drinks that water. Toilets and safe sewage disposal reduce the chance of waste entering the source. Handwashing helps prevent transfer from hands to food. Clean drinking water is another part of prevention. Each measure interrupts a different step in the route.
+
 Example (i)
 How does handwashing before food preparation interrupt infection?
 Solution
@@ -8691,6 +8703,8 @@ A natural resource is something from the environment that people or other organi
 
 Non-renewable resources, such as crude oil and many mineral deposits, take so long to form that they cannot be replaced on a human time scale. Conservation includes avoiding unnecessary waste and using substitutes or recycling materials where possible. Recycling a metal can reduce the need for new mining. Burning a fuel consumes it, so its conservation depends more on using less or choosing another energy source.
 
+A resource is renewable when it can be replenished through natural processes on a relevant timescale, provided use does not exceed replacement indefinitely. A fish population can reproduce, but heavy fishing can still reduce it faster than it recovers. A mineral deposit forms over much longer periods than people use it and is treated as non-renewable. Conserving fish can involve protecting breeding populations, while recycling a metal reduces the need to extract more ore.
+
 Example (i)
 Why can a forest be renewable and still become scarce?
 Solution
@@ -8789,6 +8803,8 @@ Match the conservation method to what is threatened. Check whether the resource 
 A protected area is a defined place set aside and managed to conserve nature. A national park commonly protects ecosystems, species and natural features. It can support research, learning and regulated visits. A game reserve is an area managed to conserve wildlife and its habitat. The activities allowed in a particular park or reserve depend on its rules. A game reserve can protect plants and water sources as well as animals.
 
 A protected area can conserve the places animals use to eat, shelter and breed. A boundary alone does not provide those conditions. Staff and communities may need to monitor animals, limit harmful activities and work on threats outside the reserve such as fires or pollution entering from upstream.
+
+A protected area conserves organisms together with the places they need to feed, reproduce and shelter. Protecting a wetland, for example, can help fish, birds and plants that use different parts of the same habitat. Rules can limit activities that damage the area, and management can monitor both species and habitat condition. A reserve’s value includes the relationships among organisms as well as individual animals a visitor can see.
 
 Example (i)
 Why does protecting a nesting site help a bird population?
@@ -8906,6 +8922,8 @@ Discontinuous variation has distinct categories. In the usual ABO classification
 
 A recorded height may look like a separate category because the ruler rounds measurements to whole centimetres. Real heights can still fall between those marks, so height is continuous. In an ordinary ABO classification, an individual is placed into one group under the model. There is no blood group halfway between A and B. Make the distinction using the trait itself, then explain how the measurement or grouping affects what appears on the page.
 
+Imagine measuring the heights of twenty students. A student can be 150.2 cm or 150.7 cm tall, even if a ruler records both as 151 cm. Height can take many intermediate values and is continuous. In the usual ABO model, the blood-group categories are A, B, AB and O. A person is assigned to one category in that model, so the classification is discontinuous. Counting separate whole-number measurements does not turn an underlying continuous feature into a discontinuous one.
+
 Example (iii)
 Is height continuous or discontinuous variation?
 Solution
@@ -8922,6 +8940,8 @@ Frequency means how many observations fall in a category or interval. To compare
 A histogram shows the frequencies of measured values grouped into intervals. In an equal-width histogram the bars touch and their heights show the frequencies. The horizontal axis shows the values or intervals and the vertical axis shows the frequency. For a named category such as ABO blood group, a bar chart normally leaves spaces between bars because the categories are separate.
 
 Read the most frequent height interval and the number of measurements in the histogram.
+
+Suppose five heights are 149, 150, 152, 155 and 157 cm. For the interval 150 to less than 155 cm, count 150 and 152, giving a frequency of 2. The height 155 starts the next interval, 155 to less than 160 cm. Decide which boundaries are included before you count, so that each measurement enters exactly one group. On a histogram, position gives the height interval and the height of an equal-width bar gives its frequency.
 
 Example (v)
 A height histogram has bar heights of 2, 5, 8, 4 and 1. How many measurements were recorded?
@@ -9007,6 +9027,8 @@ Phenylthiocarbamide, usually shortened to PTC, is a substance that tastes bitter
 
 A class table may group results as taster and non-taster. These are categories based on a particular observation. Two tasters may still report different strengths of bitterness. For exam questions, classify the recorded response as requested and avoid assuming that a two-category table identifies one exact genotype for everybody.
 
+To interpret a tasting test, first ask what is being measured. One person may report a bitter taste and another may report little or none. This is a difference in sensitivity to the chemical. An observation is the response reported in that test. Explaining why the responses differ requires further evidence about genes, other biological factors and the test conditions. Use the same concentration and method when comparing responses.
+
 Example (iii)
 What sense is compared in an observation of PTC tasting?
 Solution
@@ -9023,6 +9045,8 @@ ABO blood groups depend on marker molecules called A and B antigens on red blood
 In a simplified model of red-cell transfusion, compare donor red-cell antigens with recipient plasma antibodies. If an antibody binds to an antigen it recognises, it can cause agglutination, or clumping, and a harmful reaction. On ABO alone, group O red cells have neither A nor B marker, and a group AB recipient usually has neither anti-A nor anti-B. Actual transfusion involves checks by a blood service, including the RhD group, other relevant factors and compatibility testing. Rules for donated plasma differ from rules for donated red cells.
 
 Compare antigens on red cells with antibodies usually present in plasma.
+
+Picture a donor red cell entering a recipient’s blood. The cell can carry A markers, B markers, both or neither. In the usual ABO model, the recipient’s plasma may contain antibodies that bind to an unfamiliar marker. Binding can cause cells to clump. For a group A recipient, the usual plasma antibody is anti-B, so donor cells carrying B are incompatible in this model. Real transfusions also require RhD assessment and clinical compatibility testing.
 
 Example (v)
 In the ABO model, what A or B antigens are found on group AB red cells?
@@ -9107,6 +9131,8 @@ A chromosome is a long DNA molecule packaged with proteins. In plants and animal
 
 Follow the relationship from a cell nucleus to a chromosome, DNA and a gene.
 
+Follow the relationship from large to small. A human cell nucleus contains chromosomes. Each chromosome consists of DNA packaged with proteins. Along that DNA are many stretches, including genes. A gene’s position is its locus. At the corresponding locus on the two chromosomes of a pair, the DNA sequence can be the same or can differ. Those alternative versions are alleles. A gene is therefore a part of the DNA on a chromosome.
+
 Example (iii)
 Does one chromosome usually carry one gene or many genes?
 Solution
@@ -9123,6 +9149,8 @@ DNA usually has two strands twisted into a double helix, like a twisted ladder. 
 The order of bases carries information. When DNA is copied before cell division, each strand can act as a guide to build a complementary strand. In a simple diagram, the complementary sequence written directly opposite A C T G is T G A C. The strands run in opposite directions. A question that uses arrows or numbered ends may ask you to read one strand in reverse order.
 
 Read the base pairs and the sugar–phosphate backbones.
+
+Imagine unzipping a short section of the DNA ladder. A base on one strand matches a particular base on the other. Opposite A is T, and opposite C is G. For a strand written A–C–G–T, the bases directly opposite are T–G–C–A. The sugar and phosphate form the outside of each strand. The base sequence carries information, while the pairing rule helps explain how a complementary strand can be built.
 
 Example (v)
 Which DNA base pairs with cytosine?
@@ -9212,6 +9240,8 @@ Follow the chromosomes through the two meiotic divisions.
 
 Keep a separate count of chromosomes and chromatids. Imagine one cell contains just one pair of homologous chromosomes. After DNA is copied, there are two chromosomes, each made of two joined chromatids. In the first division, the homologues go to different cells, so each cell has one duplicated chromosome. In the second division, sister chromatids separate. Each resulting cell gets one unduplicated chromosome. This is why doubling the DNA before division does not give the parent an extra set of homologous chromosomes.
 
+Begin with a cell containing one homologous pair, one chromosome from each parent. After DNA is copied, each chromosome consists of two joined sister chromatids. In meiosis I, the homologues go to opposite cells. In meiosis II, the sister chromatids separate. The result is four cells with one chromosome from the original pair. Copying DNA makes chromatids, so it doubles the DNA content before division while the cell still has the same number of chromosomes.
+
 Example (iii)
 What normally separates during meiosis I, homologous chromosomes or sister chromatids?
 Solution
@@ -9226,6 +9256,8 @@ Each cell usually has four chromosomes. Each chromosome still has its sister chr
 Segregation is the separation of the two alleles of a gene into different gametes. If a parent is Aa, a typical gamete carries A or a at that locus. A parent that is AA passes A in every typical gamete for that gene. This explains which allele a gamete can contribute without requiring a prediction about exactly which gamete will take part in fertilisation.
 
 Different chromosome pairs can line up in different ways in meiosis I. This is called independent assortment. It can give different combinations of alleles for genes on different chromosome pairs. During early meiosis, corresponding pieces can also be exchanged between non-sister chromatids of homologous chromosomes. This is crossing over. It can produce new combinations of existing alleles. Genes close together on the same chromosome tend to be inherited together more often than genes that assort independently.
+
+A parent with Aa has A at the gene position on one homologue and a on the other. When the homologues separate, an ordinary gamete receives A or a. That is segregation. Independent assortment describes how different chromosome pairs can line up relative to one another. Crossing over is an exchange between corresponding parts of homologous chromosomes. It can produce a new combination of alleles on a chromosome. Each term answers a different question about how variation reaches gametes.
 
 Example (v)
 What allele types can a typical Aa parent make at this gene?
@@ -9294,6 +9326,8 @@ A monohybrid cross follows the inheritance of one characteristic. In this lesson
 
 The genotype is the allele combination, such as Tt. The phenotype is the characteristic observed, such as tall growth. TT and tt are homozygous because the two alleles match. Tt is heterozygous because its alleles differ. A recessive allele can pass to offspring even when its effect is hidden in a heterozygote. Dominant and recessive describe how a pair of alleles affects a phenotype. They tell you nothing about how common those alleles are.
 
+Think of the gene as a place in the instructions for plant height. In the simplified pea example, each plant has two copies at that place, one from each parent. T and t are alternative versions at that same place. A capital and a small letter are used to show how the versions behave together in this model. They are still versions of the same gene. If a Tt plant makes a gamete, it does not pass both letters together. Each ordinary gamete receives one of them.
+
 Example (i)
 A pea plant has one T allele and one t allele. State its genotype and phenotype.
 Solution
@@ -9308,6 +9342,8 @@ No. The numbers describe how common each phenotype is in that garden. To decide 
 During gamete formation, the two alleles of a gene separate. This is Mendel’s law of segregation. Each gamete receives one allele for that gene. A TT parent makes T gametes only. A tt parent makes t gametes only. A Tt parent makes both T and t gametes, with each allele expected in about half the gametes. Fertilisation joins one gamete from each parent, restoring a pair of alleles in the offspring.
 
 Mendel used pea plants with clear differences for certain characteristics. A true-breeding tall line gives tall offspring when self-fertilised under the same growing conditions in this model. Its genotype is TT. The parental generation is P, its offspring are F₁, and the offspring of an F₁ self-cross or a cross between F₁ individuals are F₂.
+
+Work through the generations slowly. Start with pure-breeding parents TT and tt. Write T below the first parent and t below the second because these are their gametes. Join one letter from each parent to obtain Tt for every F₁ offspring. If two F₁ plants are crossed, each can supply either T or t. The F₂ results depend on which two gametes meet. The word generation tells us where an individual belongs in this sequence, while the letters give its genotype.
 
 Example (iii)
 Cross TT with tt. What does each parent contribute, and what are the F₁ plants?
@@ -9397,6 +9433,8 @@ Every gamete carries one allele for shape and one allele for colour. A plant wit
 
 Follow each shape allele to the two possible colour alleles.
 
+Separate the genotype into two pairs before making a gamete. From Rr, choose either R or r. From Yy, choose either Y or y. Match R with both choices of colour, giving RY and Ry. Then match r with both choices, giving rY and ry. Each result contains two letters because it carries one allele for each of two different genes. Writing Rr as a gamete would give two shape alleles and leave out the colour allele.
+
 Example (i)
 What gametes can RRYy produce?
 Solution
@@ -9443,6 +9481,8 @@ Rr × RR gives Rr with probability 1/2. Yy × Yy gives YY with probability 1/4. 
 In a dihybrid test cross, an individual showing both dominant traits is crossed with a plant recessive for both genes, rryy. The tester always supplies ry. This makes the test offspring reveal which gametes the unknown parent supplied. An RY gamete gives round yellow, Ry gives round green, rY gives wrinkled yellow and ry gives wrinkled green. A double heterozygote gives four roughly equal classes in the independent-assortment model.
 
 Genes close together on the same chromosome often travel together. This is called genetic linkage. If some classes are much more frequent than others in a well-controlled test cross, check which alleles were together in the parents. Unequal survival or sampling can also affect observed counts, so the numbers are evidence to interpret.
+
+Consider a tester that always contributes ry. If a seed is round and green, the tester supplied r and y, so the other parent must have supplied R and y. Its gamete was Ry. If a seed is wrinkled and yellow, the other gamete was rY. This is why a recessive tester helps reveal gametes from the unknown parent. For independent genes, the four gamete types of RrYy are expected equally often. If the genes are linked, their arrangement on the chromosomes matters.
 
 Example (vii)
 What offspring classes would RRYy × rryy produce?
@@ -9494,6 +9534,8 @@ Probability is a number from zero to one that describes the chance of an outcome
 
 An expected proportion describes what the model predicts across many repetitions. A small group may differ from the expected ratio. For example, a cross with a 1/4 chance of a short seedling can produce four tall seedlings in a row. Each fertilisation is treated as a fresh event in the simple model.
 
+Take the four equally likely cells for Tt × Tt: TT, Tt, Tt and tt. The two Tt cells represent different routes to the same genotype, so both count. There is one tt cell out of four, giving a probability of 1/4. Out of 80 offspring, the expected number is the total multiplied by that probability: 80 × 1/4 = 20. Expected means the long-run prediction. The next four seeds are not required to contain exactly one tt.
+
 Example (i)
 How many short plants are expected among 80 offspring from Tt × Tt?
 Solution
@@ -9525,6 +9567,8 @@ Mutually exclusive outcomes cannot both happen in the same trial. Add their prob
 Read the two paths that give exactly one short plant.
 
 For two offspring, exactly one short plant can occur in two orders. Short then tall has probability (1/4) × (3/4) = 3/16. Tall then short has probability (3/4) × (1/4) = 3/16. These outcomes cannot occur together, so the answer is 6/16. At least one short includes one more outcome, short then short. Its answer is therefore 7/16, which you can check by subtracting the probability of two tall plants from one.
+
+First decide what the phrase asks you to count. Exactly one short plant among two includes short–tall and tall–short. At least one also includes short–short. To use the complement for at least one, remove every outcome with no short plant. Since the chance of a tall plant is 3/4, the chance of two tall plants is (3/4) × (3/4) = 9/16. Subtract from 1 to get 7/16. The order of the question determines which paths enter the calculation.
 
 Example (v)
 In Tt × Tt what is the probability that a single offspring is either TT or tt?
@@ -9591,6 +9635,8 @@ Sex chromosomes help guide sexual development. In the usual human XX/XY inherita
 
 Follow the egg’s X and the two kinds of sperm.
 
+The two sex chromosomes separate when gametes form. In the usual classroom model, each egg carries X because the egg-producing parent has XX. An XY sperm-producing parent makes X-bearing and Y-bearing sperm. Fertilisation restores a pair. Joining X from the egg with X from sperm gives XX. Joining X from the egg with Y from sperm gives XY. A Punnett square records these possibilities for one fertilisation. It does not predict the order in which children will be born.
+
 Example (i)
 Which two combinations can form when an X-bearing egg is fertilised in the usual XX/XY model?
 Solution
@@ -9605,6 +9651,8 @@ About 1/2. The earlier outcomes do not change which sperm fertilises the next eg
 An X-linked gene is located on an X chromosome. For an X-linked gene with no corresponding allele on the Y, an XY individual usually has just one copy. One recessive allele on that X is therefore enough for the recessive phenotype in the simplified model. An XX individual with one dominant and one recessive allele is usually described as a carrier in such exam crosses. Two recessive copies give the recessive phenotype. Red–green colour vision deficiency and some common forms of haemophilia are familiar examples of X-linked inheritance.
 
 Write Xᴺ for an X carrying the typical allele and Xⁿ for an X carrying the recessive allele in the examples. Write Y by itself because it has no corresponding allele at the gene position being tracked. XᴺXⁿ is the heterozygous carrier genotype. XⁿY shows the recessive phenotype in the model.
+
+Keep the small allele symbol attached to its X chromosome throughout the cross. For XᴺXⁿ, the two possible eggs are Xᴺ and Xⁿ. For XᴺY, the possible sperm are Xᴺ and Y. An XⁿY child received Xⁿ in the egg and Y in the sperm. An XᴺXⁿ child received one X from each parent. This tracing is clearer than writing N and n alone, because it shows which chromosome carries the gene.
 
 Example (iii)
 Which parental chromosome carries the allele in an XⁿY offspring?
@@ -9705,6 +9753,8 @@ Follow the cross from the chosen parents to repeated tests of their offspring.
 
 Breeding goals can require traits that do not first appear together. Say an early line and a resistant line contribute different useful alleles. If resistance requires two recessive copies, the F₁ may carry the resistance allele while appearing susceptible. In future crosses, some descendants can receive two copies. Track the alleles through each generation before looking at the field measurements. A breeder must then confirm that the plants picked for one useful feature also meet the other goal.
 
+Work from the breeding goal backwards. If a farmer needs early maturity and disease resistance, measure each trait in the parents and later in their offspring. Cross the chosen parents, then raise and record the resulting plants. Some useful alleles can be carried without the desired trait showing in the first generation. Selfing or crossing offspring can produce new combinations. Select plants that show both traits and test their descendants again, because a single successful plant does not establish that its offspring will perform consistently.
+
 Example (iii)
 Variety A matures early but is susceptible to leaf disease. Variety B matures late but resists it. What should the breeder look for among the descendants of A × B?
 Solution
@@ -9734,6 +9784,8 @@ The F₁ plants pass either T or t into their gametes. Combining two t gametes p
 A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Allocate both varieties by chance within each set of similar plots, then repeat across several sets. If variety A grows only on the wetter side and B only on the drier side, a yield difference could come from water availability or from the variety. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
 
 Yield is only one breeding aim. A farmer may prefer dependable yield in dry years, lower grain losses after harvest or faster maturity. A breeding decision needs measurements that match the farmer’s goal.
+
+A trial compares varieties fairly when the important conditions are as alike as the investigation can make them. Give plots comparable areas, soil preparation and care. Grow each variety in several plots rather than relying on one. A low yield in one plot could result from waterlogging or uneven soil rather than the variety alone. Repeat the comparison at different sites or in different seasons if the goal is to know whether the result holds in those conditions. Record the harvest per hectare so that plots of different sizes can be compared.
 
 Example (vii)
 A variety yields 4, 5 and 6 tonnes per hectare in three comparable plots. What is the mean yield?
@@ -9802,6 +9854,8 @@ Compare how related and less related parents may share alleles.
 
 Inbreeding changes the chance of receiving matching copies from a common ancestor. It does not need to create a new allele. If two relatives both turn out to be Bb, their cross gives the same 1/4 probability of bb as a cross between any two Bb individuals. The role of relatedness comes earlier. It raises the chance that an untested pair from the same family both carry the same recessive allele. Keep those two questions separate when reading a breeding problem.
 
+Suppose a common ancestor carried an allele b. Two descendants can each inherit b without showing a recessive condition if each also has B. When those related descendants mate, an offspring may receive b from both. In the Bb × Bb model, the four equally likely outcomes are BB, Bb, Bb and bb, so one quarter are expected to be bb. Relatedness increases the chance of sharing an ancestor’s allele. Once both parental genotypes are known, the Punnett square gives the same prediction for any Bb × Bb pair.
+
 Example (iii)
 What happens to homozygosity over generations of close inbreeding?
 Solution
@@ -9816,6 +9870,8 @@ Both are Bb and can pass b. In Bb × Bb, the chance of receiving b twice is (1/2
 Outbreeding means mating individuals less closely related than the usual members of the population being considered. This may include mating unrelated animals within a breed, often called outcrossing, or mating individuals from different breeds, called crossbreeding. Crossbreeding can combine useful traits from different breeds. It can also produce hybrid vigour for some traits, such as survival or fertility. Results depend on the parents, the trait and the environment.
 
 Outbreeding can make harmful recessive pairs less frequent if the parents are unlikely to share those alleles. It can also make offspring less uniform for some traits or break up a useful combination of alleles in later generations. A cross should be judged by the performance and health of the animals in the target environment.
+
+Imagine one cattle breed produces well in cool conditions while another is adapted to local heat. A breeder may cross them and measure both milk yield and health of the offspring in the intended environment. The cross may combine useful contributions and may show hybrid vigour for a trait. It still needs testing because the offspring do not automatically inherit every desirable feature. Keep parentage records as well as performance data so the breeder can tell which cross produced the result.
 
 Example (v)
 Choose the term for mating two unrelated goats from the same breed and then for mating a goat from breed A with one from breed B.
@@ -9886,6 +9942,8 @@ Write possible genotypes before predicting a cross. Group A can be IᴬIᴬ or I
 
 Suppose one parent is group A and the other group O. The group O parent supplies i. If the group A parent is IᴬIᴬ, all children in the school model receive Iᴬi and are group A. If that parent is Iᴬi, the other possible child genotype is ii, giving group O. The A phenotype alone cannot tell you which cross applies. List possible genotypes, then use any stated family information to choose between them.
 
+The population can have three common ABO alleles, while one person still receives only two in the usual model. Take a group A parent with Iᴬi and a group B parent with Iᴮi. Write the first parent’s possible gametes as Iᴬ and i, and the second parent’s as Iᴮ and i. Joining them gives IᴬIᴮ, Iᴬi, Iᴮi and ii. These represent AB, A, B and O. Both parents contribute i in the O outcome; neither parent needs to have group O themselves.
+
 Example (i)
 A parent with group AB and a parent with group O have a child. Which blood groups are possible in the usual model?
 Solution
@@ -9915,6 +9973,8 @@ Evidence that she has been sensitised and has made anti-D antibodies, such as fi
 Haemoglobin is the protein in red blood cells that carries oxygen. In the classroom A/S model, A represents the common haemoglobin A allele and S represents the haemoglobin S allele. AS is sickle-cell trait. Most people with the trait do not have the usual symptoms of sickle-cell disease, and they can pass S on. SS is a form of sickle-cell disease known as sickle-cell anaemia. Some other allele combinations can also cause sickle-cell disease. Under certain conditions, haemoglobin S can contribute to red blood cells becoming rigid and curved. This can affect blood flow.
 
 Follow the A and S alleles from two parents who have sickle-cell trait.
+
+A child receives one haemoglobin allele from each parent. In AS × AS, label each parent’s gametes A and S, then combine one from each side. AA occurs by one route, AS by two routes, and SS by one route. Therefore the model predicts 1/4 AA, 1/2 AS and 1/4 SS for each pregnancy. These are probabilities, so a family with four children need not have exactly one child in each quarter. Other haemoglobin variants exist, and actual results require appropriate testing.
 
 Example (v)
 What are the three genotypes and their expected proportions in AS × AS?
@@ -9981,6 +10041,8 @@ Biotechnology is the use of organisms, cells or biological molecules to make pro
 
 Insulin is a hormone that helps regulate blood glucose. In biotechnology, living production cells can make human insulin. The medicine is the purified product, which is checked for quality. Recombinant methods can also supply some forms of interferon, a protein involved in cell signalling, and some enzymes used in medicine or industry.
 
+A production cell is a small living factory. Scientists provide suitable genetic instructions to production cells, which can then make a useful protein as they grow. The protein is collected, purified and checked before use. In recombinant insulin production, the useful product is insulin. The cells are used during manufacture. A student can trace the sequence as genetic instructions → production cells make protein → purification and quality checks → medicine.
+
 Example (i)
 Why does a cell making a protein need the information in a gene?
 Solution
@@ -10027,6 +10089,8 @@ No. Liver cells are body cells. Inheritance usually passes through egg and sperm
 Biosafety means practices and safeguards aimed at protecting people and the environment from harm connected to biological research and its applications. Risk assessment considers what harm is possible, how likely exposure is, how serious the effect could be and whether suitable safeguards are available. For a food crop, relevant questions include changes in food composition and possible allergic reactions. For environmental use, questions can include effects on other organisms and whether a trait could move to related plants by pollination. Which questions matter depends on the particular use.
 
 Evidence can include comparisons with an appropriate crop or treatment, results from more than one setting and follow-up after introduction. Potential benefits, such as reduced crop loss, should be evaluated along with possible costs and risks. A useful answer names measurable outcomes and links them to the claim.
+
+A risk question has several parts. First state a possible effect, such as a trait spreading by pollen to a compatible relative. Next ask whether contact can occur in the proposed location and what the consequence would be. Then identify evidence that could address those questions, such as measuring cross-pollination under relevant conditions. A crop developed to resist one pest has a specific intended benefit. The assessment should examine its particular trait and use, because a single broad label does not supply the result.
 
 Example (vii)
 A crop is proposed for a region where it has closely related wild plants. What environmental question can researchers ask?
@@ -10095,6 +10159,8 @@ Lamarck proposed that using an organ repeatedly could strengthen or enlarge it, 
 
 Exercise can strengthen muscles during an individual’s life. The strength gained through a person’s training is an acquired characteristic. Lamarck’s proposal about routine inheritance of such acquired changes does not explain ordinary genetic inheritance. His historical contribution was to argue that species change over time and to propose a mechanism.
 
+In the familiar giraffe illustration, Lamarck’s proposal has two steps. First an individual stretches to reach food and its neck becomes longer during its life. Second that acquired length is passed to offspring. The second step is essential to the proposed explanation of change across generations. A comparison must therefore look for inherited changes in descendants, not just a change measured in the parent during its lifetime.
+
 Example (iii)
 In the familiar Lamarckian explanation, what would happen to a structure repeatedly used for feeding?
 Solution
@@ -10109,6 +10175,8 @@ Compare muscle strength before and after training to see changes during life. Co
 Darwin explained adaptation by natural selection. Individuals in a population already differ. Some differences are inherited. If a heritable difference helps its bearers leave more surviving offspring in a particular environment, the difference can become more common. Alfred Russel Wallace independently developed a similar explanation.
 
 In the classroom giraffe illustration, neck length already varies, and some of the variation is inherited. If individuals with longer necks obtain more food and leave more offspring in the stated environment, longer-neck variants may increase over generations. This illustration is a model of the reasoning. It does not settle all the scientific questions about how giraffes evolved.
+
+Start with a population in which neck length varies and some of the variation is inherited. In the example, suppose food is easier for longer-necked animals to reach and those animals leave more surviving offspring. Their offspring can inherit the traits contributing to longer necks. Over generations the population may contain a greater proportion of those variants. The explanation follows differences among individuals and their reproductive success, then asks how the population changes.
 
 Example (v)
 Under Darwin’s explanation, when do inherited differences in neck length enter the story?
@@ -10177,6 +10245,8 @@ Natural selection can occur when individuals vary, some variation is inherited, 
 
 An allele is one version of a gene. An allele frequency is the fraction of copies of the gene that are that allele. Selection acts through differences in the traits individuals show. It can change the frequencies of the alleles passed to future generations.
 
+Use three questions in order. Do members of the population differ in a trait? Can some of that difference be inherited? Do individuals with different inherited forms leave different numbers of surviving offspring in the conditions described? If all three are supported, the frequency of the inherited forms can change through selection. For example, inherited camouflage can affect how often insects are seen by birds, which can influence survival to reproduction.
+
 Example (i)
 A flock produces far more chicks than the local food supply can support. How can this affect natural selection?
 Solution
@@ -10208,6 +10278,8 @@ The dark form starts at 24/120 × 100 = 20%. Later it is 64/160 × 100 = 40%. Th
 Evolutionary fitness describes an individual’s relative contribution of offspring to later generations. Bigger or faster organisms are only favoured when those traits help them leave more descendants in the stated setting. A trait that is useful under one condition can be costly in another. For example, a thick coat can reduce heat loss in the cold and make cooling harder in warm weather.
 
 Look for reproductive data if an exam asks which form is selected. If only survival data are given, explain how survival might lead to differences in reproduction and what evidence would confirm the link.
+
+A trait may help an animal survive but matter to evolution only through its contribution to later generations. Suppose five individuals with one inherited form leave ten surviving offspring in total, while five with another form leave five. The first group contributes twice as many offspring in this example. The comparison refers to that environment and measurement period. A change in food, predators or climate can change which inherited features help reproduction.
 
 Example (v)
 Two birds of equal age survive the same length of time. Bird A leaves three offspring that reproduce, while bird B leaves one. Which shows greater fitness by this measure?
@@ -10276,6 +10348,8 @@ Use the three undisturbed rock layers to compare relative ages.
 
 Some organisms rarely fossilise. Soft bodies may decay, and a site can lose layers to erosion or be changed by folding. Fossil evidence is therefore incomplete. Still, repeated patterns from different sites can show when groups appeared, changed or became extinct.
 
+Imagine three undisturbed layers of sediment laid down one above another. A shell found in the bottom layer was buried before the top layer formed, so it is older than a fossil in that top layer. The order gives relative age. It does not give an exact number of years. If rock layers have been folded, overturned or disturbed, investigate the history of the site before applying the simple lower-is-older rule.
+
 Example (i)
 In an undisturbed sequence, a fossil lies below another fossil. Which is usually older?
 Solution
@@ -10307,6 +10381,8 @@ Their forelimb skeletons are homologous as inherited vertebrate limbs. Their spe
 Comparative embryology studies how embryos of different organisms develop. Early vertebrate embryos share features such as a developing notochord and pharyngeal arches. A notochord is a flexible supporting rod early in development. Pharyngeal arches are repeated structures near the developing throat. They contribute to different structures as embryos grow, from gill supports in many fishes to parts of the jaw, ear and throat in humans. Shared developmental patterns support common ancestry.
 
 Comparative physiology studies how bodies work. For example, humans, birds and many other animals use haemoglobin to carry oxygen, and their related haemoglobin proteins can be compared. A general function alone can be widespread or evolve in more than one way. Similar details of structure, development and chemistry give stronger evidence in combination.
+
+Early vertebrate embryos share some developmental structures, including pharyngeal arches. These are structures in the developing head and throat region. As development proceeds, their tissues contribute to different adult parts in different groups. In many fishes they contribute to structures supporting the gills. In humans they contribute to parts of the jaw, ear and throat. Comparing both the shared early structure and its later development helps explain why embryology is useful evidence.
 
 Example (v)
 What does the presence of pharyngeal arches in different vertebrate embryos suggest?
@@ -10373,6 +10449,8 @@ A mutation is a lasting change in DNA. A mutation can introduce a new allele. Fo
 
 Recombination produces new combinations of existing genetic material, for example when corresponding chromosomes exchange segments during meiosis. Fertilisation also brings together combinations from two gametes. Mutation can create a new allele, while recombination can put existing alleles into new combinations. Mutation does not produce a needed change merely because a population faces a challenge.
 
+Suppose a gene originally has two versions, A and a. A mutation can change DNA and introduce another version, which we might call a new allele. Recombination can instead rearrange existing versions into new combinations as chromosomes exchange corresponding segments during meiosis. A new pairing of A with an allele of a second gene does not by itself show that A was newly created. Both processes can contribute to variation available in a population.
+
 Example (i)
 A new inherited DNA change gives some flowers white petals where earlier flowers were purple. What created that new version of the gene?
 Solution
@@ -10421,6 +10499,8 @@ No. The agreement among several comparisons gives stronger support to A and C in
 Speciation is the formation of new species. For many sexually reproducing organisms, a useful test is whether populations have become reproductively isolated. Reproductive isolation means that interbreeding or production of fertile offspring is prevented or strongly limited. A river or other barrier can reduce gene flow while populations undergo different mutations, selection and drift. A barrier alone does not prove that new species have formed.
 
 If populations meet again, they may still interbreed. Alternatively, different mating times, signals or other inherited changes may prevent gene exchange. The resulting pattern is a branching history. It describes shared ancestry and divergence without arranging living species from lowest to highest.
+
+A river may divide a population and reduce mating between the groups. Different inherited changes, selection pressures and chance events can then alter their allele frequencies over many generations. If the groups meet again and can still mate and produce fertile offspring, geographic separation alone has not established reproductive isolation. If inherited differences prevent successful interbreeding, that is evidence for reproductive isolation. The river explains reduced contact, while the mating evidence helps answer the species question.
 
 Example (vii)
 Two populations have been separated by a mountain but mate readily and produce fertile offspring when brought together. Does separation alone establish speciation?
@@ -10487,6 +10567,8 @@ Alcohol slows activity in parts of the nervous system. It can impair judgement, 
 
 Relate each effect to a situation. Slower reaction time can increase road risk. Problems with attention can make schoolwork harder. A substance can cause immediate harm even before dependence develops.
 
+Match the substance with the body function affected in the question. Alcohol can impair judgement and coordination, making a response to a road hazard slower. Tobacco smoke can damage the lungs, while nicotine can produce dependence. Misused opioids can slow breathing. These outcomes affect different body functions, so identify the evidence in the situation before choosing an answer.
+
 Example (iii)
 Why can alcohol increase the risk of a road accident?
 Solution
@@ -10519,6 +10601,8 @@ Repeated inability to control use and continued use despite harm indicate a prob
 Prevention includes accurate health education, practising how to refuse pressure, safe storage of medicines, and access to trustworthy adults and health services. Family and school support can help someone discuss a problem early. A health worker can assess the situation and guide care. Policies such as restrictions on sales to minors can help reduce availability to young people.
 
 Support works best when a person can ask for help without being shamed. If someone collapses or has trouble breathing after taking an unknown substance, treat it as an emergency and get emergency medical help immediately.
+
+Prevention can occur at different points. Accurate information and practice refusing pressure can help a student avoid taking an unknown tablet. Safe storage reduces access to another person’s medicines. A trusted adult or health worker can help someone who is struggling with use. If a person has collapsed or is having difficulty breathing after taking an unknown substance, get emergency medical help immediately.
 
 Example (vii)
 A student is offered tablets at school and is unsure what they contain. What two prevention actions fit this situation?
@@ -10586,6 +10670,8 @@ Fermentation is a way in which cells obtain energy from sugars without depending
 A substrate is the material that a biological process acts on. For yeast in dough the substrate includes available sugars. For yoghurt bacteria a key substrate is lactose. A starter culture in food production is a known preparation of useful microorganisms that starts the intended change.
 Compare the organism, the main useful product and the food effect.
 
+A substrate is the material used in a process. In bread dough, yeast acts on available sugars and releases carbon dioxide. Bubbles of this gas expand through the dough, helping it rise. In yoghurt production, selected bacteria act on some lactose in milk and produce lactic acid. The increased acidity changes milk proteins, helping the mixture thicken. For each example name the organism, its starting material, the product and the practical effect.
+
 Example (iii)
 Which product of yeast fermentation helps make bread porous?
 Solution
@@ -10615,6 +10701,8 @@ The test helps identify the cause of the current problem. Breeding changes the i
 Lactase breaks lactose into simpler sugars and can help produce low-lactose milk. Pectin is a substance found in plant cell walls. Pectinase breaks it down and can help release or clarify fruit juice. In pharmaceuticals, cells may be used to make protein medicines such as recombinant human insulin. The protein product must meet standards for identity, purity and activity. Interferons are signalling proteins, and some are made as pharmaceutical products.
 
 In exam cases, identify whether the desired output is a food, a processed ingredient, a medicine, more plants or information from a test. Then explain how the organism or molecule contributes to that output.
+
+An enzyme speeds up a particular reaction. Lactase acts on lactose, the sugar in milk, so it can be used to make milk lower in lactose. Pectinase acts on pectin found in plant material and can help with fruit juice processing. Recombinant insulin is a protein medicine produced using cells with suitable instructions. In each case identify the biological material that does the work and the product people want.
 
 Example (vii)
 Which enzyme is better suited to breaking down pectin in fruit juice, lactase or pectinase?
@@ -10666,6 +10754,8 @@ Height is the vertical distance from the standing surface to the top of the head
 
 If comparing classmates, use a similar age group. Use voluntary participation and replace names with anonymous labels, or use a fictional dataset. Record the unit and precision beside each measurement. Height and mass can still vary for several reasons within a same-age group.
 
+When measuring height, place the scale upright on a level surface. The learner stands without shoes, upright, with the head level, and the headpiece touches the crown. Record the result in centimetres. To measure body mass, put the scale on a firm level surface, check that it reads zero and record in kilograms. Repeating a reading using the same method can help reveal a recording error. Compare measurements taken using consistent units and conditions.
+
 Example (i)
 A tall learner was measured in thick shoes and another without shoes. What should be changed?
 Solution
@@ -10712,6 +10802,8 @@ The total is 2 + 5 + 7 + 2 = 16. The two highest-mass intervals are the last two
 The modal class is the interval with the highest frequency. A modal class gives a range, rather than an exact most frequent reading. A histogram can help compare the shape of two groups. To compare them fairly, use the same intervals and measurement methods. If the groups have different sample sizes, compare proportions or percentages in matching intervals.
 
 A group pattern cannot diagnose health or explain why the values differ. Use the data to describe the recorded distribution. If two histograms were plotted separately from the same learners, individual paired records are still needed to tell whether taller learners in that group tended to have higher masses.
+
+If two classes have different sizes, compare the proportion in the chosen interval. Nine out of sixteen is 9/16 = 56.25%. Fifteen out of forty is 15/40 = 37.5%. The second class has more students in the interval, but the first has a larger share of its class there. The total size of each group is the denominator. Write it before comparing the percentages.
 
 Example (vii)
 A class has eight measurements in 145 to less than 150 cm and five in 150 to less than 155 cm. Which class has the higher frequency?
@@ -10779,6 +10871,8 @@ Many early land plants faced drying and needed support and transport. Bryophytes
 Seed plants evolved pollen and seeds. Pollen allows male reproductive material to reach the female structures without sperm needing a film of external water to reach the female structures. A seed protects an embryo and can contain a food supply. Gymnosperms such as cycads have seeds unenclosed by an ovary. Angiosperms have flowers and form seeds inside an ovary, which develops into a fruit.
 Compare vascular tissue, pollen and seeds across four plant groups.
 
+Compare the functions as well as the names. Mosses lack the true xylem and phloem present in ferns and seed plants. Xylem moves water and also helps support a plant. Ferns reproduce using spores and their sperm require a film of water to reach eggs. Seed plants have pollen and seeds. Pollen carries the male reproductive stage, while the seed contains and protects the embryo. These features help explain different challenges faced on land.
+
 Example (iii)
 Which feature makes a fern more effective than a moss at internal long-distance transport?
 Solution
@@ -10795,6 +10889,8 @@ Many fishes have fins and use gills. Tetrapods descend from vertebrate ancestors
 Birds evolved within a dinosaur lineage and have feathers. Mammals belong to another amniote branch and have hair and milk-producing glands. These features describe separate histories and adaptations.
 
 Compare transport, body support and reproduction as separate features. In many vertebrates, fins work well for gaining thrust in water. Limbs with digits can support or move a body in shallow water or on land. A later change such as the amnion helps solve a different problem by keeping the embryo surrounded by fluid. These features did not all need to appear together. When comparing an amphibian, a reptile and a mammal, specify which feature each branch inherited and whether it changed form.
+
+When comparing vertebrates, identify one feature at a time. Fins help many fish move in water. Tetrapod limbs with digits belong to a lineage whose members include amphibians and amniotes. The amnion surrounds a developing amniote embryo in fluid. Mammals and birds are both amniotes, and their limbs have been modified in different ways. A whale’s flipper has the inherited forelimb plan of a mammal, even though it is used for swimming.
 
 Example (v)
 Which innovation helped amniote embryos develop away from open water?
