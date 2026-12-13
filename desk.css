@@ -56,6 +56,9 @@ body {background:var(--paper)}
   white-space:nowrap;gap:.52rem;color:var(--pine);
   font:400 1.54rem/1 var(--font-serif);letter-spacing:-.044em;
 }
+.desk-brand > svg {flex:none}
+.desk-brand em {color:#14735c}
+#studyRail .desk-brand em {color:#ffd06a}
 .desk-tools {position:relative;gap:1.3rem}
 #jambUpgradeBar .desk-upgrade {
   color:#684711; font-weight:700; background:#fff2cf; border:1px solid #f7df9f;
@@ -184,10 +187,19 @@ summary.rail-link svg:last-child {margin-left:auto}
 #examCountdown .desk-icon {width:1rem;height:1rem;stroke-width:2}
 #examCountdown .desk-icon:last-child {width:.8rem}
 #greeting {
-  font:400 clamp(2.3rem,3.4vw,3.42rem)/1.12 var(--font-serif);
+  font:400 clamp(2.3rem,3.4vw,3.42rem)/1.04 var(--font-serif);
   letter-spacing:-.038em;color:#093e37;overflow-wrap:anywhere;margin-top:.68rem;
 }
-#welcomeLine {font-size:1.01rem;font-weight:500;color:#425246;margin:.42rem 0 1.35rem;line-height:1.42}
+#brandLine em {
+  display:block;position:relative;width:max-content;isolation:isolate;
+  color:#0a604f;letter-spacing:-.028em;
+}
+#brandLine em::before {
+  content:"";position:absolute;inset:auto -.03em .035em -.025em;height:.22em;
+  border-radius:55% 28% 50% 27%;z-index:-1;background:#f8c24f;transform:rotate(-1.8deg);
+}
+#welcomeStudent {display:inline-block;max-width:88%;text-wrap:balance;line-height:1.12}
+#welcomeLine {font-size:1.01rem;font-weight:500;color:#425246;margin:.78rem 0 1.2rem;line-height:1.42}
 .welcome-actions {display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
 #app .welcome-actions button, #goalForm button {
   display:flex;gap:.52rem;align-items:center;justify-content:center;min-height:2.95rem;
@@ -518,6 +530,8 @@ body:has(.desk-dialog[open]) {overflow:hidden}
   .desk-welcome {min-height:0; border-radius:1rem;align-items:flex-start;background:#ffedcd}
   .campus {width:100%;height:auto;top:auto;bottom:0;object-fit:cover;mask-image:linear-gradient(0deg,black 78%,transparent 100%)}
   .welcome-copy {width:100%;padding:1.18rem 1.05rem 33%}
+  #welcomeStudent {max-width:100%}
+  #brandLine {display:block;margin-bottom:.65rem}
   #greeting {font-size:clamp(1.9rem,7.6vw,2.4rem);margin-top:.5rem}
   #welcomeLine {max-width:100%;font-size:.885rem;line-height:1.42;margin:.25rem 0 1rem}
   #examCountdown {font-size:.79rem;padding:.3rem .5rem;gap:.3rem}
@@ -616,6 +630,22 @@ body:has(.jqc-overlay:not(.hidden),.jpw-overlay:not(.hidden)) {overflow:hidden}
 #nextBtn {margin-left:auto}
 .quiz-main .nav-row {justify-content:space-between}
 .quiz-main .explanation-box {font-size:1rem;border-color:var(--accent);color:var(--pine);background:var(--mint)}
+#resultScreen .result-card {padding:2.1rem 1.85rem}
+#resultScreen .result-score {font-variant-numeric:tabular-nums}
+#resultScreen .result-summary {font-size:1rem;overflow-wrap:anywhere}
+#reviewStep {
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.4rem;
+  text-align:left;border-radius:.87rem;padding:1rem 1.1rem;background:var(--mint);color:var(--pine);
+}
+#reviewStep strong {font-size:1.06rem}
+#reviewStep p {font-size:.92rem;line-height:1.45;color:#395952;margin-top:.24rem}
+#reviewFocus {
+  flex:none;min-height:2.76rem;border:1px solid #b5d3c8;border-radius:.65rem;
+  padding:.58rem .85rem;background:white;color:var(--pine);
+  font:700 .9rem var(--font-sans);cursor:pointer;
+}
+#reviewFocus:hover {border-color:var(--accent);color:var(--accent)}
+#app .result-card .nav-row {margin-top:0}
 .result-card .nav-row {display:grid;grid-template-columns:repeat(3,1fr);background:none;gap:.6rem;padding:1.25rem 0 0}
 #resultScreen .nav-row button {font-size:.9rem;padding:.85rem .5rem;min-height:2.9rem;border-radius:.65rem;margin:0}
 #resultScreen #reviewBtn {color:var(--pine);background:#fff;border:1px solid #b4c8be}
@@ -671,7 +701,9 @@ body:has(.jqc-overlay:not(.hidden),.jpw-overlay:not(.hidden)) {overflow:hidden}
   .result-card #restartBtn {grid-column:1/-1}
   .result-card #resultBreakdown {display:grid;grid-template-columns:1fr 1fr}
   .result-card .stat-box {padding:.6rem}
-  #app .result-card {padding:1.1rem}
+  #resultScreen .result-card {padding:1.1rem}
+  #reviewStep {display:block;margin-top:1rem;padding:1rem}
+  #reviewFocus {margin-top:.75rem;width:100%}
   .quiz-sidebar .sidebar-top {display:grid; grid-template-columns:1fr 1fr}
   .quiz-sidebar .progress-wrap {grid-column:1/-1}
   .quiz-sidebar .sidebar-top:has(#timerBlock:not([hidden])) .progress-wrap {grid-column:auto}

@@ -31,3 +31,30 @@ const drawings = subjects.map(art);
 assert.equal(new Set(drawings).size, subjects.length);
 assert(drawings.every(svg => !svg.includes('undefined') && svg.endsWith('</svg>')));
 console.log('PASS Nigerian exam dates, daily goal rollover, skipped answers and all subject illustrations');
+
+// Exercise the same score rules and review exit used by the student app.
+const app = read('app.js');
+function fromApp(name) {
+  const start = app.indexOf('  function ' + name + '(');
+  const end = app.indexOf('\n  }', start);
+  assert(start >= 0 && end > start, name);
+  return app.slice(start, end + 4);
+}
+const correct = vm.runInNewContext(fromApp('isCorrect') + '\nisCorrect');
+const sample = { answer: 1, explanation: 'A worked explanation.' };
+const list = [
+  sample, { ...sample, keyVerdict: 'noanswer' }, { ...sample, alsoAccept: [3] },
+  { ...sample, reviewPending: true }, { ...sample, explanation: '' }, sample
+];
+assert.equal(plan.reviewIndex(list, [null, 0, 3, 0, 0, 2], correct), 5);
+assert.equal(plan.reviewIndex(list, [null, 0, 3, 0, 0, 1], correct), 0);
+assert.equal(plan.reviewIndex(list, [1, 0, 3, 1, 1, 1], correct), -1);
+const screens = [];
+const done = vm.runInNewContext(fromApp('finishQuiz') + '\nfinishQuiz', {
+  state: { reviewMode: true, currentQuestions: list },
+  showScreen: name => screens.push(name),
+  clearActivePaper: () => assert.fail('Review must not record a second result')
+});
+done(false);
+assert.deepEqual(screens, ['result']);
+console.log('PASS targeted review, special verdicts, skipped answers and duplicate submission guard');

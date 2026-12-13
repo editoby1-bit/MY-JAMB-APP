@@ -458,7 +458,7 @@
       ['challenge reminders', checkScheduledChallengeReminders]
     ];
     for (const [name, fn] of steps) {
-      try { fn(); } catch (err) { console.error('My Exams App optional startup step failed:', name, err); }
+      try { fn(); } catch (err) { console.error('Better Scores optional startup step failed:', name, err); }
     }
     setInterval(() => {
       if (!state.currentUser) return;
@@ -561,7 +561,7 @@
     el.nextBtn.addEventListener('click', () => moveQuestion(1));
     el.submitBtn.addEventListener('click', () => finishQuiz(false));
     el.backHomeBtn.addEventListener('click', confirmExit);
-    el.reviewBtn.addEventListener('click', enterReviewMode);
+    el.reviewBtn.addEventListener('click', () => enterReviewMode());
     el.restartBtn.addEventListener('click', () => showScreen('home'));
     el.resetProgressBtn.addEventListener('click', resetProgress);
     el.switchUserBtn.addEventListener('click', switchUser);
@@ -1132,7 +1132,7 @@
     });
 
     // Apply visual lock after options are built
-    if (state.mode === 'showworking' && !state.swDone) {
+    if (!state.reviewMode && state.mode === 'showworking' && !state.swDone) {
       lockOptionsUntilWorking(false);
     } else {
       lockOptionsUntilWorking(true);
@@ -1141,7 +1141,7 @@
     // Explanation logic
     const shouldShowExpl = (
       (state.mode === 'practice' && selectedAnswer !== null) ||
-      (state.reviewMode && (state.mode === 'practice' ? selectedAnswer !== null : state.showReviewExplanation))
+      (state.reviewMode && state.showReviewExplanation)
     );
 
     const shouldShowToggle = state.reviewMode && state.mode === 'exam';
@@ -1157,8 +1157,10 @@
     el.prevBtn.hidden = state.currentIndex === 0;
     document.getElementById('timerBlock').hidden = state.mode !== 'exam' || state.reviewMode;
     if (state.mode === 'showworking') el.sidebarMode.textContent = 'Show working';
+    el.submitBtn.textContent = state.reviewMode ? 'Back to results' : 'Submit Test';
+    el.backHomeBtn.textContent = state.reviewMode ? 'Results' : 'Exit';
     el.nextBtn.textContent = state.currentIndex === state.currentQuestions.length - 1
-      ? 'Finish'
+      ? (state.reviewMode ? 'Done' : 'Finish')
       : 'Next';
 
     // Progress
@@ -1198,6 +1200,8 @@
 
   // ─── FINISH QUIZ ─────────────────────────────────
   function finishQuiz(fromTimeout = false) {
+    // The result is already recorded. Reviewing must never duplicate a session.
+    if (state.reviewMode) return showScreen('result');
     if (!state.currentQuestions.length) return;
     clearActivePaper();
     if (state.timerId) { clearInterval(state.timerId); state.timerId = null; }
@@ -1246,6 +1250,8 @@
       statCard('Skipped', skipped),
       statCard('Duration', result.mode === 'exam' ? `${result.durationMinutes} min` : '—')
     ].join('');
+
+    renderReviewStep();
 
     // Per-subject breakdown for combo
     if (state.sessionType === 'combo' && Object.keys(state.subjectRanges).length > 0) {
@@ -3822,10 +3828,27 @@ function accountingFinancialQuestionHtml(value) {
     document.getElementById('jambQuizModal')?.classList.remove('hidden');
   }
 
-  function enterReviewMode() {
+  function renderReviewStep() {
+    const index = StudyPlan.reviewIndex(state.currentQuestions, state.answers, isCorrect);
+    const panel = document.getElementById('reviewStep');
+    const shortcut = document.getElementById('reviewFocus');
+    panel.hidden = index < 0;
+    shortcut.onclick = null;
+    if (panel.hidden) return;
+    const question = state.currentQuestions[index];
+    const subject = fmt(question.sourceSubject || state.subjects?.[0] || state.subject);
+    document.getElementById('reviewLead').textContent = 'Revisit ' + subject;
+    document.getElementById('reviewTip').textContent = state.answers[index] === null
+      ? 'You skipped this one. Work through the explanation at your own pace.'
+      : 'Compare your answer with the explanation to see where you went wrong.';
+    shortcut.textContent = 'Question ' + (originalPaperNumber(index) ?? index + 1) + ' →';
+    shortcut.onclick = () => enterReviewMode(index, true);
+  }
+
+  function enterReviewMode(index = 0, explain = false) {
     state.reviewMode = true;
-    state.currentIndex = 0;
-    state.showReviewExplanation = state.mode === 'practice';
+    state.currentIndex = index;
+    state.showReviewExplanation = explain || state.mode === 'practice';
     showScreen('quiz');
     renderQuestion();
   }
@@ -3865,6 +3888,7 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   async function confirmExit() {
+    if (state.reviewMode) return showScreen('result');
     const leave = await showConfirmModal('Exit this session? Your progress will be lost.', 'Exit', 'Stay');
     if (leave) {
       clearActivePaper();
@@ -3961,6 +3985,7 @@ function accountingFinancialQuestionHtml(value) {
     const quizActive   = el.quizScreen?.classList.contains('active');
     const resultActive = el.resultScreen?.classList.contains('active');
     if (!quizActive && !resultActive) return;
+    if (quizActive && state.reviewMode) return showScreen('result');
 
     // Immediately restore the hash so the back button stays "armed"
     if (quizActive)   window.location.hash = 'quiz';
@@ -4025,10 +4050,12 @@ function accountingFinancialQuestionHtml(value) {
     const avatar = document.getElementById('profileIcon');
     avatar.querySelector('svg').style.display = loggedIn ? 'none' : '';
     avatar.querySelector('span').textContent = first.slice(0, 1).toLocaleUpperCase();
-    const greeting = document.getElementById('greeting');
+    const greeting = document.getElementById('welcomeStudent');
+    greeting.hidden = !loggedIn;
+    document.getElementById('brandLine').hidden = loggedIn;
     greeting.textContent = loggedIn
       ? (first && first.length <= 16 ? `Welcome back, ${first[0].toLocaleUpperCase() + first.slice(1)}!` : 'Welcome back!')
-      : 'Ready to practise?';
+      : '';
     if (state.currentUser) {
       el.currentStudentBox.textContent = `Signed in as ${state.currentUser}`;
       el.currentStudentBox.className = 'student-pill logged-in';
@@ -4199,7 +4226,7 @@ function accountingFinancialQuestionHtml(value) {
     document.getElementById('jambPaywall')?.classList.add('hidden');
     refreshChallengeBtn();
     const until = exp.toLocaleDateString('en-NG', { day: 'numeric', month: 'short', year: 'numeric' });
-    alert(`✅ Access granted until ${until}! Welcome to My Exams App.` + (reference
+    alert(`✅ Access granted until ${until}! Welcome to Better Scores.` + (reference
       ? `\n\nYour payment reference: ${reference}\nKeep it (it's also in your Paystack receipt email). With it you can restore your pass on another phone.`
       : ''));
   }
@@ -5443,8 +5470,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const url  = window.location.origin + window.location.pathname + '?challenge=' + _currentChallengeCode;
     const challenges = loadPref(QC_STORE, {});
     const subj = challenges[_currentChallengeCode]?.subject || '';
-    const text = `🏆 UTME Challenge! Beat my score in ${fmt(subj)}.\n\nCode: ${_currentChallengeCode}\nLink: ${url}`;
-    if (navigator.share) navigator.share({ title:'UTME Challenge', text, url }).catch(()=>{});
+    const text = `Better Scores · UTME challenge\nBeat my score in ${fmt(subj)}.\n\nCode: ${_currentChallengeCode}\nLink: ${url}`;
+    if (navigator.share) navigator.share({ title:'Better Scores · UTME challenge', text, url }).catch(()=>{});
     else navigator.clipboard?.writeText(text).then(()=>alert('Link copied!')).catch(()=>prompt('Copy:',url));
   }
 
@@ -5758,8 +5785,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     };
     const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
     const url  = window.location.origin + window.location.pathname + '?session=' + encoded;
-    const text = `🎯 ${r.student} scored ${r.percent}% in ${fmt(r.subject)} JAMB\n\nSee my full session:\n${url}\n\nThink you can beat it? 💪`;
-    if (navigator.share) navigator.share({ title:'JAMB Result', text, url }).catch(()=>{});
+    const text = `${r.student} scored ${r.percent}% in ${fmt(r.subject)} on Better Scores.\n\nSee the result and try it yourself.\n${url}`;
+    if (navigator.share) navigator.share({ title:'Better Scores · UTME result', text, url }).catch(()=>{});
     else navigator.clipboard?.writeText(text).then(()=>alert('Result link copied!')).catch(()=>prompt('Copy:',url));
   }
 

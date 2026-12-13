@@ -17,5 +17,17 @@ const StudyPlan = (() => {
       return sum + Math.max(0, result.total - result.skipped);
     }, 0);
   }
-  return { countdown, answered };
+  function reviewIndex(questions, answers, isCorrect) {
+    // Prioritise an attempted mistake over a skip. Only suggest a question
+    // where the student can read an explanation that has been reviewed.
+    let skipped = -1;
+    for (const [i, question] of questions.entries()) {
+      if (question.reviewPending || typeof question.explanation !== 'string' || !question.explanation.trim()) continue;
+      if (answers[i] == null) {
+        if (skipped < 0) skipped = i;
+      } else if (!isCorrect(question, answers[i])) return i;
+    }
+    return skipped;
+  }
+  return { countdown, answered, reviewIndex };
 })();

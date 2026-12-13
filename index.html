@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Exams App · UTME 2027 Practice &amp; Mock Exams</title>
+  <title>Better Scores · UTME 2027 Practice &amp; Mock Exams</title>
+  <meta name="application-name" content="Better Scores">
+  <meta name="theme-color" content="#093f3d">
+  <meta property="og:title" content="Better Scores · UTME 2027">
+  <meta property="og:description" content="Understand more. Score higher. Practise with past questions, worked answers and timed mock exams.">
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
   <meta name="description" content="Prepare for UTME 2027 with JAMB past questions, step-by-step explanations, timed mock exams and offline study notes across 12 subjects."/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +47,7 @@
 @media(max-width:520px){#jambKeyPointsBody .kp-literature-reveal{width:100%;padding:14px 12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){#jambKeyPointsBody .kp-literature-reveal{transition:none}}
 </style>
-  <link rel="stylesheet" href="desk.css?v=6"/>
+  <link rel="stylesheet" href="desk.css?v=better-scores-1"/>
 </head>
 <body>
   <div id="app">
@@ -52,10 +56,9 @@
     <header class="desk-header">
       <button id="drawerToggle" class="desk-plain" aria-label="Open navigation" aria-controls="studyRail" aria-expanded="false"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
       <div class="desk-brand"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 48 48">
-  <path fill="#f5bd47" d="M24 0c1.5 7 3 8.5 10 10-7 1.5-8.5 3-10 10-1.5-7-3-8.5-10-10 7-1.5 8.5-3 10-10Z"/>
-  <path fill="currentColor" d="M6 10c7 2 13 7 16.5 13v17C19 34 13 30 6 28zm36 0c-7 2-13 7-16.5 13v17C29 34 35 30 42 28z"/>
-  <path fill="#f5bd47" d="M1 21l2.5 1v8C11 32 18 36 22 44c-6-5-13-8-21-8zm46 0-2.5 1v8C37 32 30 36 26 44c6-5 13-8 21-8z"/>
-</svg>My Exams App</div>
+  <path fill="currentColor" fill-rule="evenodd" d="M9 4h17c8 0 12 4 11 10-.5 3-2 5-5 7 4 1 6 5 5 10-1 8-7 13-17 13H3zm8 8-1.3 8h7c3 0 5-2 5-4.7 0-2.2-1.5-3.3-4-3.3zm-2.5 15L13 36h8c4 0 6.5-1.8 6.5-5.3C27.5 28 26 27 23 27z"/>
+  <path fill="#f4ba39" d="m13 18 8 5C29 15 38 9 48 6 38 12 28 23 21 34Z"/>
+</svg><span>Better <em>Scores</em></span></div>
       <button id="examDetails" aria-haspopup="dialog">
         <span class="ng-flag" aria-hidden="true"></span><strong>UTME 2027</strong><span>Nigeria</span><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
       </button>
@@ -80,10 +83,9 @@
         <div id="deskScrim" hidden></div>
         <aside id="studyRail" aria-label="Study navigation">
           <div class="rail-top"><div class="desk-brand"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 48 48">
-  <path fill="#f5bd47" d="M24 0c1.5 7 3 8.5 10 10-7 1.5-8.5 3-10 10-1.5-7-3-8.5-10-10 7-1.5 8.5-3 10-10Z"/>
-  <path fill="currentColor" d="M6 10c7 2 13 7 16.5 13v17C19 34 13 30 6 28zm36 0c-7 2-13 7-16.5 13v17C29 34 35 30 42 28z"/>
-  <path fill="#f5bd47" d="M1 21l2.5 1v8C11 32 18 36 22 44c-6-5-13-8-21-8zm46 0-2.5 1v8C37 32 30 36 26 44c6-5 13-8 21-8z"/>
-</svg>My Exams App</div><button class="desk-plain" id="drawerClose" aria-label="Close navigation"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div>
+  <path fill="currentColor" fill-rule="evenodd" d="M9 4h17c8 0 12 4 11 10-.5 3-2 5-5 7 4 1 6 5 5 10-1 8-7 13-17 13H3zm8 8-1.3 8h7c3 0 5-2 5-4.7 0-2.2-1.5-3.3-4-3.3zm-2.5 15L13 36h8c4 0 6.5-1.8 6.5-5.3C27.5 28 26 27 23 27z"/>
+  <path fill="#f4ba39" d="m13 18 8 5C29 15 38 9 48 6 38 12 28 23 21 34Z"/>
+</svg><span>Better <em>Scores</em></span></div><button class="desk-plain" id="drawerClose" aria-label="Close navigation"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div>
           <nav>
             <h2>Study</h2>
             <button class="rail-link" data-section="homeScreen" aria-current="page"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Dashboard</button>
@@ -123,14 +125,14 @@
             </dl>
             <p>Check your JAMB slip for your own date, time and centre.</p>
             <a href="https://jamb.gov.ng/news" target="_blank" rel="noopener">See JAMB announcements <svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
-            <small>My Exams App is an independent study platform with no affiliation to JAMB.</small>
+            <small>Better Scores is an independent study platform with no affiliation to JAMB.</small>
             <a id="jambCrosssell" href="https://editoby1-bit.github.io/MY-EXAMS-APP/" target="_blank" rel="noopener">Preview WAEC, NECO and other exams <svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
           </dialog>
           <div class="desk-welcome">
             <img class="campus" alt="" src="./campus.webp" fetchpriority="high" width="1620" height="540">
             <div class="welcome-copy">
               <button id="examCountdown" aria-haspopup="dialog"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2 M7 3v4m10-4v4M3 10h18 M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1"/></svg><span id="daysLeft">UTME · March 2027</span><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
-              <h1 id="greeting">Ready to practise?</h1>
+              <h1 id="greeting"><span id="welcomeStudent" hidden></span><span id="brandLine">Understand more. <em>Score higher.</em></span></h1>
               <p id="welcomeLine"><span id="statQuestions">Explore</span> past questions across <span id="subjectCount">12</span> subjects.</p>
               <div class="welcome-actions">
                 <button id="quickPractice"><svg class="desk-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg>Quick practice</button>
@@ -408,10 +410,17 @@
       <section id="resultScreen" class="screen">
         <div class="result-wrapper">
           <div class="card result-card">
-            <span class="chip">Session Complete</span>
+            <span class="chip">Session complete</span>
             <div id="resultScore" class="result-score">0%</div>
             <p id="resultSummary" class="result-summary">Summary</p>
             <div id="resultBreakdown" class="result-breakdown"></div>
+            <div id="reviewStep" hidden>
+              <div>
+                <strong id="reviewLead"></strong>
+                <p id="reviewTip"></p>
+              </div>
+              <button id="reviewFocus" type="button"></button>
+            </div>
             <div class="nav-row center mt-md">
               <button id="reviewBtn" class="ghost-btn">Review answers</button>
               <button id="shareResultBtn" class="primary-btn">Share result</button>
@@ -427,7 +436,7 @@
 
         <footer class="attribution">
           Questions sourced from JAMB past examinations and publicly available UTME materials.
-          <span class="attr-logo">◈ My Exams App</span>
+          <span class="attr-logo">Better Scores</span>
         </footer>
       </section>
 
@@ -763,7 +772,7 @@
     <div id="jambSharedModal" class="jss-overlay hidden">
       <div class="jss-card">
         <div class="jss-header">
-          <span class="jss-logo">◈ My <em>Exams</em> App</span>
+          <span class="jss-logo">Better <em>Scores</em></span>
           <button class="jss-close" id="jambSsClose">✕</button>
         </div>
         <div id="jambSsContent" class="jss-content">
@@ -775,7 +784,7 @@
         <div class="jss-footer">
           <p class="jss-cta">Think you can beat it?</p>
           <button class="jss-try" id="jambSsTry">Start Same Subject →</button>
-          <p class="jss-note">Practise for UTME with My Exams App.</p>
+          <p class="jss-note">Practise for UTME with Better Scores.</p>
         </div>
       </div>
     </div>
@@ -788,9 +797,9 @@
   <script src="math-shared-renderer.js?v=math-unified-e963ed6"></script>
   <script src="crs-understanding-quizzes.js?v=crs-live-180-20261112"></script>
   <script src="key-points-lesson-renderer.js?v=science-live-1"></script>
-  <script src="study-plan.js?v=2"></script>
+  <script src="study-plan.js?v=3"></script>
   <script src="subject-art.js?v=2"></script>
-  <script src="app.js?v=desk-6"></script>
+  <script src="app.js?v=better-scores-1"></script>
   <script src="desk.js?v=6"></script>
   <script>
     // A broken or stale main script must not silently leave all controls dead.
