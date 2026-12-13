@@ -2462,8 +2462,8 @@
       "bytes": 239072
     },
     "teach/physics-topics.js": {
-      "sha256": "10de18a0aacb7fae0c572f2df599d659e5a6f34d5b1b5b9dd50737a0697590f1",
-      "bytes": 32538
+      "sha256": "26d989004cbe93f05513184d529d23c4583e69ef86cc7b3b287571e82126b63d",
+      "bytes": 32558
     },
     "key-points-review-chemistry.js": {
       "sha256": "42b1c9d35851cec5f8c312464ad04cca34b4a3340749865080f1a5a022ee5583",
@@ -3514,5 +3514,5 @@
       "bytes": 2347
     }
   },
-  "version": "72eb02779e988afa"
+  "version": "e75b7ababbc1e4c7"
 }
