@@ -6418,15 +6418,19 @@ The tough white sclera protects the eyeball. Beneath it, the choroid contains bl
 
 Trace light from the cornea to the retina, then follow the signal out through the optic nerve.
 
+Refraction means bending of light as it passes between materials in which it travels at different speeds. Trace the transparent parts in order. Light passes through the cornea, aqueous humour, pupil, lens and vitreous humour before reaching the retina. The pupil is a hole, so light passes through it without the pupil itself bending the rays.
+
+Rays from the top of an object meet the lower part of the retina. Rays from the bottom meet the upper part. The image is real because rays actually meet, inverted because top and bottom are reversed, and usually smaller than the object. Beyond the retina the optic nerve carries impulses. Light itself does not travel down that nerve.
+
 Example (i)
 What is the pupil, and what surrounds it?
 Solution
 The pupil is an opening through which light passes. The iris surrounds it and changes its size.
 
 Example (ii)
-If a model eye has a working cornea and lens but no light-sensitive layer, which part of vision fails?
+A screen in a model eye shows an upside-down arrow. The screen is then replaced by a working retina, but the optic nerve carries no impulses. Has focusing failed? Can the brain receive the pattern from this eye?
 Solution
-Light may still be focused, but nothing converts the image into nervous signals. In a real eye, the retina performs that job.
+The sharp inverted arrow shows that the light rays met at the screen. Focusing succeeded. Retinal cells can respond to light, but the brain needs impulses through the optic nerve to interpret the pattern. Image formation and transmission are separate steps.
 
 2. HOW THE EYE FOCUSES AT DIFFERENT DISTANCES
 Accommodation is the adjustment of the lens to focus objects at different distances. Light from a nearby object reaches the eye in more widely spreading rays. It needs stronger bending to bring the rays together on the retina. The ciliary muscle contracts, the suspensory ligaments that hold the lens slacken, and the elastic lens becomes thicker and more curved. It bends light more strongly.
@@ -6435,7 +6439,9 @@ For a distant object, the ciliary muscle relaxes. The ligaments are pulled tight
 
 Compare the shape of the lens and the tension in its ligaments for near and distant objects.
 
-For a near book, light rays reach the eye more spread out. The lens needs greater bending power to bring the rays together at the retina. The ciliary muscle contracts, the suspensory ligaments slacken, and the elastic lens becomes rounder. For a far object, the ligaments pull the lens flatter. Keep the steps in order. The pupil changes the amount of light entering. The lens changes its shape to focus an image at a different distance.
+Why does contraction make the ligaments slack? The ciliary muscle forms a ring around the lens. As the ring contracts, its diameter decreases. Its points of attachment move closer to the lens, reducing the outward pull. The elastic lens rounds up. When the ring relaxes, the greater pull flattens the lens again.
+
+Keep distance and brightness separate. Bringing a page closer changes how much the rays spread before reaching the eye. Turning up a lamp changes the amount of light arriving. One calls for accommodation and the other for an adjustment of pupil size.
 
 Example (iii)
 What happens to the lens when you look up from a book to a distant tree?
@@ -6443,14 +6449,18 @@ Solution
 The ciliary muscle relaxes and the ligaments tighten. The lens flattens, reducing how strongly it bends light.
 
 Example (iv)
-A model lens keeps the same thick shape used for a nearby object when it is aimed at a distant object. Where could the distant rays focus?
+A pupil looks from a distant sign to a nearby book while the room becomes brighter. Predict the changes in the ciliary muscle, ligaments, lens and iris.
 Solution
-They could come together in front of the retina because the lens bends them too strongly for the distant object.
+For the shorter distance, the ciliary muscle contracts. The ligaments slacken and the lens becomes rounder to increase refraction. For the brighter light, circular iris muscles contract and radial muscles relax. The pupil narrows. The two contractions affect different structures.
 
 3. THE PUPIL REFLEX, RODS AND CONES
 The pupil reflex regulates how much light enters. In bright light, circular muscles in the iris contract and radial muscles relax. The pupil becomes smaller. In dim light the radial muscles contract and the circular muscles relax, so the pupil widens. These changes control the size of the opening. Focusing depends on the curvature of the lens.
 
 Rods and cones are light-sensitive cells in the retina. Rods are sensitive in dim light and give little information about colour. Cones work best in brighter light and provide colour vision and fine detail. The fovea is a small region rich in cones where vision is sharpest. The blind spot is where the optic nerve leaves the eye. It has no rods or cones.
+
+A rod or cone is one specialised cell. The retina is a layer of tissue containing many such cells. The whole eye is an organ made of several tissues. If a question asks for the level of organisation, identify exactly which of these the arrow touches.
+
+The fovea lies in the yellow spot, or macula. When you read, you turn your eyes so the word you are examining falls there. In very dim light a faint object may be easier to notice slightly to one side because the surrounding retina has many rods. At the blind spot even bright light cannot stimulate a photoreceptor because none is present.
 
 Example (v)
 Which cells make it easier to see an outline in dim light?
@@ -6458,9 +6468,9 @@ Solution
 Rods, because they respond at low light levels.
 
 Example (vi)
-A small dot disappears when its image falls where the optic nerve leaves the eye. Why?
+A faint star is easier to see when a learner looks slightly to one side. A small printed letter in daylight is clearer when viewed directly. Explain both results.
 Solution
-It falls on the blind spot. With no rods or cones there, the image of the dot starts no visual signal.
+Looking slightly aside puts the faint image on a rod-rich area. Rods respond at low light levels. Direct viewing places the letter on the cone-rich fovea, where small details are distinguished most clearly in bright light.
 
 4. WHERE A BLURRED IMAGE FOCUSES AND HOW LENSES HELP
 In myopia, or short-sightedness, light from distant objects would focus in front of the retina when the eye is relaxed. Distant objects look blurred. A concave lens spreads incoming rays so the eye brings them to a focus farther back, on the retina. In hypermetropia, or long-sightedness, the relaxed eye tends to focus rays behind the retina. The problem often makes near work difficult. A convex lens begins bringing the rays together before they enter the eye, moving the focus forwards.
@@ -6469,15 +6479,19 @@ Compare the position of the focus before correction.
 
 Presbyopia is the loss of near-focusing ability as the lens becomes less flexible with age. A convex reading lens can provide extra bending for near objects. A cataract is clouding of the lens. It can scatter or block light, giving a different cause of blurred vision from a misplaced focus.
 
+A long eyeball or excessive bending can place the focus in front of the retina. A short eyeball or insufficient bending can place it behind. In a ray diagram, follow the actual rays until they meet, or extend them past the retinal line if they are still converging. Decide whether the corrective lens needs to spread the rays or bring them closer together.
+
+Astigmatism occurs when the cornea or lens curves differently in different directions. Imagine a surface more sharply curved from top to bottom than from side to side. Rays in those directions focus at different distances. A cylindrical correction supplies different bending power in different directions. A cataract instead reduces the transparency of the lens. Moving the focus cannot clear a cloudy lens.
+
 Example (vii)
 A diagram shows rays from a distant object meeting in front of the retina. Which lens is used to correct the defect?
 Solution
 A concave lens. It spreads the rays before they enter the eye and shifts the focus backwards.
 
 Example (viii)
-Two people struggle with near print. One has hypermetropia. The other has presbyopia. What difficulty do they share, and what is special about presbyopia?
+Three diagrams show a clear lens with rays meeting behind the retina, a cornea with different curvatures in two directions and an opaque patch inside a lens. Identify each problem and explain why a single convex lens cannot correct all three.
 Solution
-Both can need extra bending of light to focus near print. Presbyopia specifically involves a decline in the eye’s ability to change lens shape with age.
+The first shows hypermetropia. A convex lens adds convergence. The second shows astigmatism, which needs different corrections in different directions. The third shows a cataract. Extra bending cannot restore transparency.
 
 CHALLENGE EXAMPLES
 
@@ -6501,13 +6515,22 @@ Fovea — A retinal region rich in cones that gives sharp detailed vision.
 Blind spot — The part of the retina where the optic nerve exits and there are no light receptors.
 Myopia — Short-sightedness, with distant light focusing in front of the retina.
 Hypermetropia — Long-sightedness, in which the relaxed eye tends to focus light behind the retina.
+Refraction — Bending of light when it crosses a boundary at an angle and changes speed.
+Iris — Coloured muscular structure that controls pupil size.
+Choroid — Pigmented vascular layer that nourishes the outer retina and absorbs stray light.
+Optic nerve — Bundle of nerve fibres carrying visual signals to the brain.
+Rod — A retinal receptor cell sensitive to dim light.
+Cone — A retinal receptor cell involved in colour and fine detail.
+Astigmatism — Unequal focusing in different directions due to differences in curvature.
+Presbyopia — Age-related decline in the ability to focus on nearby objects.
+Cataract — Clouding of the normally clear lens.
 
 QUICK UNDERSTANDING CHECK
 1. Which clear front layer bends much of the incoming light? Answer: The cornea.
 2. Which nerve carries visual signals to the brain? Answer: The optic nerve.
 3. Does the lens get thicker or thinner to focus on a near object? Answer: Thicker.
 4. Which retinal cells give colour vision in good light? Answer: Cones.
-5. Which type of lens corrects myopia? Answer: A concave lens.
+5. What defect can arise when the cornea curves more sharply in one direction than another? Answer: Astigmatism. Rays in different planes focus at different distances.
 
 PRACTICE CONNECTION
 Track three separate jobs in an eye question. The iris regulates light entry, the cornea and lens focus rays, and the retina starts nervous signals.`
@@ -6522,20 +6545,32 @@ The cochlea is a coiled part of the inner ear filled with fluid. Vibrations ente
 
 Follow the hearing pathway from the pinna to the brain.
 
+The eardrum is also called the tympanum. The malleus or hammer attaches to it. The incus or anvil links the hammer to the stapes or stirrup. The small footplate of the stirrup presses against the oval window. The lever action of the bones and the smaller area of the oval window help transfer pressure from vibrating air to inner-ear fluid.
+
+Perilymph fills the upper and lower fluid channels of the cochlea. Endolymph fills the cochlear duct between them. Movement of the basilar membrane affects hair cells in the organ of Corti, the hearing receptor organ on that membrane. Bending the hair bundles changes the signals sent to the auditory nerve. The flexible round window moves to allow displacement of fluid when the oval window moves inward.
+
+A high frequency means more vibrations per second and a higher pitch. Different parts of the basilar membrane respond best to different frequencies. High frequencies stimulate the region near the base most strongly, low frequencies the region nearer the tip. Larger vibration amplitude at a given frequency usually produces a louder sound.
+
 Example (i)
 Which part first vibrates when sound reaches the end of the ear canal?
 Solution
 The eardrum. It transfers its vibrations to the ossicles.
 
 Example (ii)
-Vibrations reach the oval window but the cochlear hair cells do not respond. Why can hearing still fail?
+The malleus vibrates but the stapes remains still. Predict the effect at the oval window and explain why louder vibration of the eardrum alone may fail to restore normal hearing.
 Solution
-The hair cells transform the movement into information that can travel along the auditory nerve. Without their response, normal sound signals do not reach the brain.
+The stapes normally pushes on the oval window. A failure to transmit movement through the ossicles reduces fluid motion and stimulation of cochlear hair cells. A larger movement at the start of a broken chain may still produce very little movement at its end.
 
 2. PRESSURE, BALANCE AND HEARING DIFFICULTY
 The Eustachian tube connects the middle ear to the upper throat. It helps equalise air pressure on the two sides of the eardrum. During changes in altitude, swallowing can help open the tube and allow air to move. The tube’s role is to balance air pressure in the middle ear.
 
 The semicircular canals detect changes in the rotation of the head. Fluid moves relative to the canals and bends receptor hair cells. Other inner ear structures detect head tilt and straight-line acceleration. These signals help the brain coordinate balance together with information from the eyes and muscles.
+
+Locate the loops, the spiral and the pressure tube.
+
+Each semicircular duct lies in a canal and contains endolymph. When the head starts turning, the fluid initially lags behind. This bends a jelly-like structure over receptor hairs in the widened end called the ampulla. The three canals lie in different planes, allowing turns in different directions to be detected.
+
+The utricle and saccule contain tiny crystals resting on a gelatinous layer. A tilt or a change in straight-line speed shifts this layer and bends hairs. Think of turning on a chair, then rising in a lift. The turn mainly involves the canals. The lift starting upwards mainly stimulates the saccule.
 
 Conductive hearing loss occurs when sound is poorly transmitted through the outer or middle ear. A blockage in the canal or damaged ossicles can interfere with that route. Sensorineural hearing loss involves structures such as cochlear hair cells or the auditory nerve. An audiogram records the faintest sounds a person hears at different pitches. Comparing sounds delivered by air and through bone helps distinguish the two routes. Hearing aids can amplify sounds, and a cochlear implant can stimulate the auditory nerve electrically in selected cases.
 
@@ -6545,16 +6580,20 @@ Solution
 The Eustachian tube. It connects the middle ear to the upper throat.
 
 Example (iv)
-A person can hear normally but has difficulty detecting when the head turns. Which part is more directly linked to the missing information?
+A diagram labels a spiral P, three loops Q and a sloping tube R. Match each to hearing a whistle, starting to spin and equalising pressure during a change of altitude.
 Solution
-The semicircular canals. They detect changes in head rotation. The cochlea can still detect sound.
+P is the cochlea, where vibration stimulates hearing receptors. Q represents the semicircular canals, where fluid movement signals a turn. R is the Eustachian tube, which allows air to move between the throat and middle ear.
 
 3. THE SKIN AND TOUCH
 Skin contains several types of sensory receptor. Some respond to light touch, others to pressure or vibration. Temperature receptors detect warming and cooling. Receptors associated with pain can signal potentially damaging stimuli. Many of these signals travel along sensory nerves to the spinal cord and brain.
 
 Touch is usually more precise where many receptors serve a small area, such as at the fingertips. In a two-point discrimination test, the subject reports whether two gently applied blunt contacts feel like one or two points. Apply them at the same time and vary the separation. Compare the shortest distance usually reported as two points at each area.
 
-When you press a fingertip against a table, the tissue is slightly deformed and pressure-sensitive receptors respond. If the table is cold, temperature-sensitive receptors send separate signals. The brain receives those signals at the same time and interprets both clues. Skin receptors differ in where they are found and what change they respond to. For an identification question, decide whether the stimulus is pressure, temperature or possible tissue damage. The fact that it occurs on the skin does not identify the receptor by itself.
+Trace the sweat duct from the coiled gland to the skin surface.
+
+The epidermis is the outer protective layer. The dermis underneath contains sensory endings, blood vessels and glands. Blood brings water, salts and small quantities of urea to the region around sweat glands. Sweat passes up a duct to a pore. A branching blood vessel carries blood through the tissue and has no opening at the surface.
+
+Tactile means relating to touch. Meissner corpuscles near the surface respond to light moving touch. Deeper Pacinian corpuscles respond particularly well to vibration and changes in pressure. Free nerve endings can signal pain or temperature. In a rat, stiff whiskers called vibrissae bend against nearby objects. Sensory endings around their bases detect the movement, helping the rat navigate in darkness.
 
 Example (v)
 Which type of receptor helps detect a cold surface touching the skin?
@@ -6562,14 +6601,16 @@ Solution
 A temperature receptor that responds to cooling.
 
 Example (vi)
-Two contacts 4 mm apart feel separate on a fingertip but feel like one on the upper arm. What does this suggest?
+Two blunt contacts are just distinguished at 3 mm on a fingertip and 18 mm on the forearm. Which area resolves finer detail? Does this prove it has six times as many receptors?
 Solution
-The fingertip can distinguish points at a smaller distance. More densely distributed touch receptors and how their signals are processed help give it finer touch.
+The fingertip separates closer contacts. Ratio of threshold distances = 18 mm ÷ 3 mm = 6. The forearm needs six times the spacing. This measures discrimination distance. Receptor distribution and processing in the nervous system both affect it, so an exact receptor count cannot be inferred.
 
 4. HOW THE NOSE AND TONGUE DETECT CHEMICALS
 Smell begins when chemicals in the air enter the nose and reach the olfactory lining near the roof of the nasal cavity. The chemicals dissolve in mucus and stimulate smell receptors. Signals travel to the brain. Nasal congestion can reduce smell because less air carrying odour molecules reaches that lining.
 
 Taste begins when substances dissolve in saliva and stimulate receptor cells in taste buds. Many taste buds are in small raised structures on the tongue. The main basic tastes include sweet, sour, salty, bitter and umami, a savoury taste. Several regions of the tongue can detect each basic taste. Smell, taste, temperature and texture together contribute to flavour. Separate smell and taste tests can help tell which information is missing.
+
+Smell and taste both use chemoreceptors, cells sensitive to chemicals. The tongue also contains touch and temperature receptors. In a cool orange drink, acidity stimulates sour taste, volatile substances reaching the nose contribute the orange aroma and temperature receptors signal coolness. The bumps on the tongue are papillae. Many contain taste buds, each with several receptor cells.
 
 Example (vii)
 Why does saliva help you taste a dry food?
@@ -6602,13 +6643,23 @@ Eustachian tube — A passage that helps equalise pressure between the middle ea
 Semicircular canals — Inner ear structures that detect changes in the rotation of the head.
 Olfactory receptor — A sensory cell that detects odour molecules.
 Taste bud — A group of cells that includes receptors for dissolved taste substances.
+Tympanum — The eardrum that vibrates in response to sound.
+Stapes — The last ossicle, whose footplate moves the oval window.
+Perilymph — Fluid in the cochlear channels above and below the cochlear duct.
+Endolymph — Fluid inside the cochlear duct and semicircular ducts.
+Organ of Corti — Structure containing the hearing receptor cells in the cochlea.
+Ampulla — Widened end of a semicircular duct containing sensory structures.
+Tactile — Relating to touch.
+Vibrissae — Sensitive whiskers whose movement stimulates nerve endings around their roots.
+Chemoreceptor — Receptor sensitive to chemical substances.
+Papillae — Small projections on the tongue, many of which contain taste buds.
 
 QUICK UNDERSTANDING CHECK
 1. What collects sound at the outside of the ear? Answer: The pinna.
 2. What are the three small middle-ear bones called as a group? Answer: The ossicles.
 3. Which structure contains the sensory hair cells for hearing? Answer: The cochlea.
 4. Which inner ear structures detect changes in head rotation? Answer: The semicircular canals.
-5. In what liquid do substances commonly dissolve before stimulating taste receptors? Answer: Saliva.
+5. Which ossicle presses against the oval window? Answer: The stapes or stirrup. It transmits vibrations from the incus.
 
 PRACTICE CONNECTION
 Name the stimulus, where it is detected and the job of the structure involved. For hearing questions, trace vibration up to the cochlea and nervous signals from there.`
@@ -6621,30 +6672,40 @@ A hormone is a chemical messenger that helps coordinate activity in the body. An
 
 Nervous signals travel along neurones and usually produce rapid, directed responses. Circulating hormones often act for longer or regulate processes such as growth over time. Some hormones can act quickly. The systems work together, for example when signals from nerves lead the adrenal glands to release adrenaline.
 
+Both systems use chemicals. At a chemical synapse a neurotransmitter diffuses across a tiny gap to the next cell. An endocrine hormone travels in blood and may pass many cells before reaching one that responds. The route and the matching receptor explain why a message affects some tissues more than others.
+
+A duct is a tube carrying a secretion away from a gland. A blood vessel beside a ductless gland is still needed to carry hormones. In a diagram, trace the product to its destination. A digestive enzyme entering the intestine through a tube is an exocrine secretion even when the same organ also sends hormones into blood.
+
 Example (i)
 A gland sends its chemical messenger into the blood instead of through a tube to the mouth. What kind of gland does this describe?
 Solution
 An endocrine gland. Its chemical messenger is a hormone.
 
 Example (ii)
-Two tissues receive blood containing the same hormone but only one responds directly. What property could explain the result?
+One messenger crosses a synaptic cleft. A second enters blood and changes the activity of distant cells. What do the systems share, and how do their routes differ?
 Solution
-The responding tissue has cells with receptors for the hormone. The other tissue may lack those receptors.
+Both use chemical messengers that bind to receptors. The first travels a short distance from a nerve ending to the receiving cell. The second is an endocrine signal carried by blood. Cells lacking a suitable receptor can receive the blood without responding to that hormone.
 
 2. GLANDS AT THE BASE OF THE BRAIN AND IN THE NECK
 The pituitary lies at the base of the brain below the hypothalamus. Its front part releases growth hormone, which helps regulate growth, and thyroid-stimulating hormone, or TSH, which stimulates the thyroid. It also releases FSH and LH, which act on the gonads. Its back part releases hormones made in the hypothalamus. One is ADH, which helps the kidneys conserve water.
 
 The thyroid is in the front of the neck, below the voice box. It makes hormones including thyroxine, which helps regulate metabolic rate, the rate at which the body carries out chemical reactions. Iodine is needed to make thyroid hormones. The small parathyroid glands are usually behind the thyroid. They release parathyroid hormone, or PTH, which helps raise blood calcium when it falls.
 
+The pituitary is often called the master gland because several of its hormones regulate other glands. The hypothalamus helps direct the pituitary. For example, if thyroid hormone levels fall, reduced feedback allows more stimulation of the thyroid through TSH. As thyroid hormone levels rise again, they reduce the drive to release TSH. This response opposes the original change.
+
+Distinguish making milk from moving it into the ducts.
+
+Prolactin from the anterior pituitary stimulates cells in the mammary glands to make milk. Suckling sends nerve signals to the hypothalamus. The posterior pituitary releases oxytocin made by the hypothalamus. It makes cells around the milk-producing sacs contract and squeeze milk into the ducts. This release is called milk ejection or let-down. Oxytocin also stimulates uterine contractions during childbirth.
+
 Example (iii)
-Which gland makes thyroxine, and where is it?
+In a model, gland P below the hypothalamus releases a substance that stimulates gland Q in the neck. Q raises metabolic rate. Identify P, Q and both signals.
 Solution
-The thyroid, at the front of the neck below the voice box.
+P is the pituitary. Its anterior part releases TSH, which acts on Q, the thyroid. The thyroid releases thyroxine, which helps regulate metabolic activity in many tissues. The hormone that stimulates the thyroid and the hormone made by the thyroid have different sources.
 
 Example (iv)
-A person’s blood calcium falls. Why would parathyroid hormone be more directly relevant than thyroxine?
+In one model, little milk is formed. In another, milk fills the sacs but the cells around them fail to contract. Which hormone action is being tested in each case?
 Solution
-Parathyroid hormone helps raise blood calcium. Thyroxine mainly helps regulate metabolic rate.
+The first concerns prolactin and milk production. The second concerns oxytocin and milk ejection. The presence of milk in the second model tells us that production has already occurred.
 
 3. ADRENAL GLANDS, PANCREAS AND GONADS
 The adrenal glands sit above the kidneys. The adrenal medulla, their inner part, makes adrenaline. In a sudden emergency it can help raise heart rate and make more fuel available. The outer part, the adrenal cortex, makes aldosterone, which helps the kidneys retain sodium, and cortisol, which has roles in metabolism and the stress response.
@@ -6653,22 +6714,30 @@ The pancreas lies behind the stomach. Groups of endocrine cells called islets re
 
 Locate the endocrine glands and connect each to a hormone it supplies.
 
+Use location to narrow the possibilities. The adrenal glands are a pair of small caps on the kidneys. The pancreas is an elongated organ behind the stomach. Within it the islets of Langerhans release hormones directly into blood. The enzyme-producing cells drain into ducts. These two functions explain the description of the pancreas as a mixed or composite gland.
+
+At puberty, testosterone contributes to facial hair growth and deepening of the voice. Oestrogen promotes breast development and rebuilding of the uterine lining. Progesterone helps maintain that lining after ovulation. FSH and LH from the pituitary regulate activity in the ovaries and testes. A question may ask for the source of a hormone, the gland that controls that source or the tissue that responds. These can be three different places.
+
 Example (v)
 Which glands release adrenaline, and where are they?
 Solution
 The adrenal glands, above the kidneys.
 
 Example (vi)
-A pancreas releases insulin into the blood and digestive enzymes through a duct. How can one organ perform both roles?
+A diagram shows a pancreatic duct reaching the small intestine and a vein leaving the pancreas. Which route carries amylase and which carries insulin? Would blocking the duct necessarily stop insulin entering blood?
 Solution
-Different groups of cells perform the two roles. The islets act as endocrine tissue. The enzyme-secreting cells act as exocrine tissue.
+Amylase reaches the intestine through the duct. Insulin enters nearby capillaries and is carried away in blood. The duct is part of the exocrine route. Blocking that passage alone need not interrupt secretion by the islets.
 
 4. NEGATIVE FEEDBACK AND BLOOD GLUCOSE
 Homeostasis keeps internal conditions within workable ranges. Negative feedback is a response that acts against the original change. After a meal, rising blood glucose stimulates insulin release. Insulin helps tissues such as muscle take up glucose and promotes its storage as glycogen, especially in the liver and muscles. These actions help lower blood glucose.
 
 Between meals, falling blood glucose can stimulate glucagon release. Glucagon acts mainly on the liver, where it promotes glycogen breakdown and glucose release into the blood. The release helps bring glucose up again. As the level returns towards its usual range, the signal for the response decreases.
 
-After a carbohydrate meal, digestion and absorption can raise blood glucose. Cells in the pancreas detect the rise and release insulin. Insulin helps cells take up glucose and favours storage as glycogen in the liver and muscles. When glucose falls between meals, glucagon signals the liver to release glucose into the blood. Trace the initial change and the final effect. Blood glucose rising and then being brought down is a feedback loop because the response reduces the original change.
+Follow each change until the original stimulus becomes weaker.
+
+Beta cells in the islets make insulin. Alpha cells make glucagon. Glucagon is a signal, glucose is the sugar circulating in blood and glycogen is a storage carbohydrate. The liver can return glucose to the bloodstream. Muscle mainly uses its own glycogen to fuel contraction.
+
+Negative feedback can raise a level or lower it. The word negative describes opposition to the disturbance. If a falling glucose level triggers a response that raises it, the response is still negative feedback.
 
 Example (vii)
 Which hormone helps bring down rising blood glucose after a meal?
@@ -6683,9 +6752,9 @@ Falling glucose stimulates glucagon. The hormone helps the liver release glucose
 CHALLENGE EXAMPLES
 
 Example (ix)
-A sample taken after a meal shows more insulin. A sample after several hours without a meal shows more glucagon. Explain what happens to glycogen in the liver in each situation.
+A record shows glucose rising after a meal and returning towards its starting value. Later it dips between meals and rises again. Identify the cell type, hormone and liver response in each recovery.
 Solution
-Insulin promotes storing glucose as glycogen after the meal. Glucagon promotes the breakdown of liver glycogen and release of glucose between meals. Liver glycogen changes in opposite directions in the two situations.
+During the first recovery, beta cells release insulin. The liver stores more glucose as glycogen and blood glucose falls. During the second, alpha cells release glucagon. The liver breaks down glycogen and releases glucose. In each case the return towards the usual level weakens the stimulus for further secretion.
 
 Example (x)
 A diagram connects the pituitary to the thyroid and the thyroid to muscle cells. Name the messenger in each link and explain the difference in target.
@@ -6702,13 +6771,22 @@ Negative feedback — A response that reduces the change that triggered it.
 Insulin — A pancreatic hormone that helps lower blood glucose.
 Glucagon — A pancreatic hormone that helps raise blood glucose.
 Glycogen — A stored form of glucose found especially in the liver and muscles.
+Exocrine gland — A gland that releases a product through a duct.
+Pituitary — Gland below the hypothalamus that releases several hormones regulating other organs.
+TSH — Thyroid-stimulating hormone released by the anterior pituitary.
+Thyroxine — Thyroid hormone involved in controlling metabolic rate.
+Prolactin — Anterior pituitary hormone that promotes milk production.
+Oxytocin — Hormone released by the posterior pituitary that causes milk ejection and uterine contraction.
+Adrenal medulla — Inner part of an adrenal gland that releases adrenaline.
+Islets of Langerhans — Groups of endocrine cells in the pancreas.
+Gonads — Ovaries or testes, which produce sex cells and hormones.
 
 QUICK UNDERSTANDING CHECK
 1. What carries endocrine hormones around the body? Answer: The blood.
 2. Which gland at the base of the brain releases TSH? Answer: The pituitary.
 3. Which glands release parathyroid hormone? Answer: The parathyroid glands.
 4. Which pancreatic hormone raises blood glucose when it falls? Answer: Glucagon.
-5. Which hormone from the adrenal medulla helps prepare the body for sudden action? Answer: Adrenaline.
+5. Which hormone causes milk ejection after suckling? Answer: Oxytocin. Prolactin promotes milk production.
 
 PRACTICE CONNECTION
 For a gland question, name its location, hormone and target effect. For a feedback question, start with the change and check how the response opposes it.`
@@ -6721,20 +6799,32 @@ A plant hormone, also called a phytohormone, is a chemical signal made in small 
 
 Auxins are a group of signals that affect cell elongation and other processes. In a young shoot lit from one side, more auxin accumulates on the shaded side. Cells there elongate faster, so that side becomes longer and the shoot curves towards the light. A growth response that depends on the direction of a stimulus is a tropism. In a horizontal root, more auxin on the lower side can slow elongation there. The upper side grows faster and the root curves down.
 
+The side that elongates more forms the outside of a bend. Try picturing two strips joined side by side. If one grows longer while the two remain attached, the longer strip must curve around the shorter one. A shoot bends towards light because its shaded side becomes longer.
+
+Compare the two organs when more auxin reaches one side.
+
+Phototropism is directional growth in response to light. Gravitropism is directional growth in response to gravity. A horizontal shoot usually bends up because its lower cells elongate faster. A horizontal root usually bends down because root cells are more sensitive to auxin. A concentration that promotes elongation in a shoot can inhibit elongation in a root.
+
+Growth often continues throughout a plant’s life because meristems retain dividing cells. Apical meristems at shoot and root tips add length. The cambium in woody stems adds thickness. Hormones regulate these growing regions, so different parts of one plant can grow at different rates.
+
 Example (i)
 A shoot receives light from the left. On which side do cells usually elongate faster?
 Solution
 On the shaded right side. Faster elongation there makes the shoot bend towards the left.
 
 Example (ii)
-Extra auxin collects on the lower side of a horizontal root and shoot. Why can the two organs curve in opposite directions?
+A horizontal root and shoot each receive more auxin on the lower side. Why do they curve in opposite directions? Predict which side will show wider spacing between marks on each organ.
 Solution
-At that concentration more auxin slows root cell elongation on the lower side, so the root curves down. More auxin promotes elongation on the lower side of the shoot, so the shoot curves up.
+The lower side of the shoot elongates faster, so the marks there separate more and the shoot curves upwards. In the root the higher concentration slows elongation on the lower side. Marks separate more on the upper side and the root curves downwards.
 
 2. SIDE BUDS, ROOTS AND CYTOKININS
 Apical dominance is the tendency of a plant’s leading shoot to suppress growth of side buds. Auxin made near the shoot tip contributes to this effect through its interaction with other signals. Removing the tip can allow side buds to grow. This is one reason pruning can encourage branching. Auxins can also encourage new roots to form at the base of certain stem cuttings.
 
 Cytokinins are signals that promote cell division in suitable tissues. They can encourage side buds to grow and delay yellowing in some leaves. In plant tissue culture, small pieces of tissue grow under controlled conditions. The balance between auxins and cytokinins can influence whether roots or shoots form. The response varies among plants and materials.
+
+Distinguish adding cells from making existing cells longer. A tissue with twice as many cells of unchanged size shows division. A row with the same number of cells but greater length shows elongation. Both processes can occur together in a growing shoot.
+
+The main shoot tip is the terminal bud. A side bud in the angle between a leaf and the stem is an axillary bud. It may already be present before pruning. Removing the tip allows existing buds to develop into branches. A new root arising from a stem cutting is called an adventitious root because it arises outside the usual root system.
 
 Example (iii)
 Why can cutting off a leading shoot make a plant bushier?
@@ -6742,9 +6832,12 @@ Solution
 Removing the tip weakens apical dominance. Side buds are then more likely to grow into branches.
 
 Example (iv)
-Two pieces of the same plant produce different organs when their growth media have different proportions of auxin and cytokinin. Why is the proportion worth recording?
+Two shoots each have a row of 20 cells averaging 0.1 mm long. Later P has 40 cells of the same average length. Q has 20 cells averaging 0.2 mm. Which process explains each increase?
 Solution
-The hormones work together. Their balance can favour root formation under one condition and shoot formation under another.
+Row length = number of cells × mean cell length.
+Initially each row measures 20 × 0.1 = 2 mm.
+P measures 40 × 0.1 = 4 mm through division followed by growth to the original cell size.
+Q measures 20 × 0.2 = 4 mm through elongation. Equal final lengths alone cannot identify the process or hormone involved.
 
 3. GIBBERELLINS, ABSCISIC ACID AND THE SEED
 Gibberellins are hormones that can encourage stem elongation and germination. In a germinating cereal grain, a gibberellin signal from the embryo stimulates a layer of cells to release enzymes such as amylase. Amylase breaks stored starch into smaller sugars the young seedling can use. Gibberellins may also promote flowering in some plants, depending on the species and growing conditions.
@@ -6753,27 +6846,38 @@ Abscisic acid, often shortened to ABA, helps maintain dormancy in many seeds. It
 
 Trace the route from a gibberellin signal to the release of sugars in a cereal grain.
 
+The enzyme-producing layer around the starchy endosperm is called the aleurone layer. Gibberellin is the signal. Amylase is the enzyme that acts on starch. Sugars from digestion supply fuel for respiration. The young plant uses the released energy for growth. A hormone can initiate a sequence without being a food or an enzyme.
+
+Compare the pore between the two guard cells as water enters and leaves.
+
+Each stoma is bordered by two guard cells. When these cells accumulate dissolved substances, water enters by osmosis through their partially permeable membranes. The cells become firm, or turgid. Their thicker inner walls and arrangement of wall fibres help them curve apart, opening the pore. During water shortage ABA signals guard cells to lose ions. Water follows by osmosis, turgor falls and the pore narrows. ABA provides the signal, osmosis moves the water and the guard cells change the opening.
+
 Example (v)
 What does amylase do when a cereal grain uses its stored food during germination?
 Solution
 It breaks starch into smaller sugars that can supply fuel and materials for seedling growth.
 
 Example (vi)
-A plant closes some stomata during a dry spell. What is one benefit and one cost of this ABA-linked response?
+A question lists ABA, osmosis and guard cells. Which answer fits the drought signal, the movement of water and the structures that change the pore width? Why might closure slow food production?
 Solution
-The plant loses water more slowly. Less carbon dioxide may enter the leaf, reducing the rate of photosynthesis.
+ABA is the signal. Water leaves the guard cells by osmosis and their turgor falls. The guard cells close the pore. Less water vapour escapes, but less carbon dioxide enters for photosynthesis.
 
 4. ETHYLENE, FRUIT RIPENING AND LEAF FALL
 Ethylene is a gaseous plant hormone. It promotes ripening in fruits such as bananas and mangoes. Ripening can include changes in colour, softening or increases in sweetness and aroma. A ripe fruit can release ethylene into the air around it. Nearby unripe fruits that respond to ethylene may ripen sooner.
 
 Abscission is the shedding of a leaf, flower or fruit. In leaf abscission, a separation zone at the base of the leaf stalk allows the leaf to detach. As a leaf ages, less auxin reaching this zone can increase its sensitivity to ethylene, which can promote separation. The name abscisic acid is easy to associate with abscission, but the common exam link for leaf separation is the action of ethylene together with changes in auxin.
 
-Ethylene is a gaseous hormone that can act in nearby fruit. In fruits that respond strongly, changes in colour, texture and flavour accompany ripening. During leaf fall, cells in a specialised zone at the base of the leaf stalk separate. The changing balance of signals such as auxin and ethylene helps control when that zone responds. A ripe fruit and a dropping leaf are different processes. In an exam, spell out what tissue changes and what sign would show the hormone had acted.
+Ripening and ageing can overlap. Senescence is the gradual ageing of a tissue, such as a leaf losing chlorophyll and turning yellow. Abscission is the actual separation. A yellow leaf still attached to a twig has undergone changes associated with senescence but has yet to fall.
+
+When judging a ripening experiment, compare fruits of the same variety and initial ripeness at the same temperature. Use the same observation period and a consistent measure such as the number that turn yellow. A difference between a warm group with ripe fruit and a cool group without it could be due to temperature as well as ethylene.
 
 Example (vii)
-Why can a ripe banana speed the ripening of unripe bananas in the same bag?
+Of 12 green bananas near ripe bananas, 9 turn yellow. In another group of 12 kept away from ripe fruit, 3 turn yellow. Compare the percentages and give one condition needed for a fair comparison.
 Solution
-The ripe banana gives off ethylene. The bag can retain some of the gas, which encourages the other bananas to ripen.
+Percentage yellow = number yellow ÷ total × 100%.
+Near ripe fruit = 9 ÷ 12 × 100% = 75%.
+Away from ripe fruit = 3 ÷ 12 × 100% = 25%.
+The difference is 50 percentage points. Keep temperature and observation time alike. The result supports faster ripening near an ethylene source but does not measure the amount of gas released.
 
 Example (viii)
 A leaf stalk weakens only along a narrow band at its base before the leaf falls. What does that location suggest?
@@ -6801,13 +6905,22 @@ Gibberellin — A plant hormone that can stimulate stem elongation and help seed
 Abscisic acid — A plant hormone involved in seed dormancy and stomatal closure.
 Ethylene — A gaseous plant hormone involved in ripening and abscission.
 Abscission — Controlled shedding of a plant part such as a leaf, fruit or flower.
+Phototropism — Directional growth in response to light.
+Gravitropism — Directional growth in response to gravity.
+Axillary bud — A bud in the angle between a leaf and its stem.
+Adventitious root — A root arising from a stem, leaf or another unusual position.
+Aleurone layer — Outer layer of cereal endosperm that releases digestive enzymes during germination.
+Amylase — Enzyme that breaks starch into smaller sugars.
+Guard cells — Two cells regulating the width of a stomatal pore.
+Turgor — Pressure of the cell contents against the plant cell wall.
+Senescence — Ageing of a tissue or organ, often accompanied by loss of function.
 
 QUICK UNDERSTANDING CHECK
 1. Which group of hormones is commonly linked with shoot bending towards light? Answer: Auxins.
 2. Which hormones are especially associated with cell division? Answer: Cytokinins.
 3. Which hormone group can help a cereal grain start using stored starch during germination? Answer: Gibberellins.
 4. Which gaseous hormone promotes banana ripening? Answer: Ethylene.
-5. What is the controlled shedding of a leaf called? Answer: Abscission.
+5. Which process moves water out of guard cells during closure? Answer: Osmosis. ABA can trigger the changes that lead to water loss.
 
 PRACTICE CONNECTION
 Match the visible change to the tissue involved and then find the hormone action. For a tropism, compare growth rates on the two sides of the organ.`
@@ -12339,8 +12452,8 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M132 86l8 29m-8 59 8-29" stroke="#77548b" stroke-width="5" stroke-linecap="round"/>
         <path d="M175 103Q148 130 175 157Q202 130 175 103Z" fill="#c8e8ee" stroke="#4c8b9d" stroke-width="2"/>
         <path d="M18 119H175L332 130M18 141H175L332 130" stroke="#ae791d" stroke-width="2" fill="none"/>
-        <path d="M101 94L71 54H25 M132 91L146 48H166 M133 132L85 193H24 M173 157L166 210H141 M303 76L321 38H390 M374 170L397 209H435" stroke="#597082" stroke-width="1.5" fill="none"/>
-        <g font-size="15"><text x="25" y="47">Cornea</text><text x="169" y="51">Iris</text><text x="24" y="213">Pupil</text><text x="141" y="231">Lens</text><text x="338" y="31">Retina</text><text x="349" y="231">Optic nerve</text></g>`,
+        <path d="M101 94L71 54H25 M132 91L146 20H166 M133 132L85 193H24 M173 157L166 210H141 M303 76L321 38H390 M374 170L397 209H435" stroke="#597082" stroke-width="1.5" fill="none"/>
+        <g font-size="15"><text x="25" y="47">Cornea</text><text x="169" y="24">Iris</text><text x="24" y="213">Pupil</text><text x="141" y="231">Lens</text><text x="338" y="31">Retina</text><text x="349" y="231">Optic nerve</text></g>`,
         'The gold lines show light rays. The optic nerve carries signals from the retina after it detects the light.'),
       figure('Compare the shape of the lens and the tension in its ligaments for near and distant objects.',
         'Near focus has a rounder lens and slack ligaments. Far focus has a flatter lens and taut ligaments.',
@@ -12360,7 +12473,16 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M392 85l34 5m-34 5 34-5" fill="none" stroke="#ae791d" stroke-width="2" stroke-dasharray="3 3"/>
         <g fill="#ae791d"><circle cx="127" cy="90" r="4"/><circle cx="426" cy="90" r="4"/></g>
         <g font-size="14"><text x="147" y="147">Retina</text><text x="371" y="147">Retina</text><text x="16" y="176">Focus in front of retina</text><text x="242" y="176">Focus would be behind retina</text></g>`,
-        'A concave lens shifts a focus in front of the retina backwards. A convex lens shifts a focus behind it forwards.')
+        'A concave lens shifts a focus in front of the retina backwards. A convex lens shifts a focus behind it forwards.'),
+      figure('These changes control the size of the opening.',
+        'Front views of the iris with a narrow pupil in bright light and a wide pupil in dim light.',
+        200, `
+        <g fill="#9cd8c9" stroke="#296957" stroke-width="2"><circle cx="112" cy="92" r="55"/><circle cx="348" cy="92" r="55"/></g>
+        <g fill="#172c40"><circle cx="112" cy="92" r="15"/><circle cx="348" cy="92" r="36"/></g>
+        <circle cx="112" cy="92" r="23" fill="none" stroke="#975123" stroke-width="5"/>
+        <path d="M348 42v12M348 130v12M298 92h12M386 92h12M313 57l8 8M375 119l8 8M313 127l8-8M375 65l8-8" stroke="#975123" stroke-width="5"/>
+        <g font-size="16" text-anchor="middle"><text x="112" y="23">Bright light</text><text x="348" y="23">Dim light</text><text x="112" y="177">Circular muscles contract</text><text x="348" y="177">Radial muscles contract</text></g>`,
+        'The dark centre is the pupil. Brown marks show the muscle group contracting in each iris.')
     ],
     'biology-ear-skin-nose-and-tongue': [
       figure('Follow the hearing pathway from the pinna to the brain.',
@@ -12379,7 +12501,28 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-size="14"><text x="24" y="153">Pinna</text><text x="65" y="102">Canal</text><text x="170" y="88">Ossicles</text><text x="367" y="78">Cochlea</text><text x="310" y="165">Auditory nerve</text></g>
         <path d="M150 126l-24 71H70 M299 122l-16 98H220" fill="none" stroke="#597082" stroke-width="1.5"/>
         <g font-size="15"><text x="67" y="218">Eardrum</text><text x="222" y="241">Oval window</text></g>`,
-        'Vibrations cross the eardrum, ossicles and oval window. From the cochlea onwards, the message travels as nervous signals.')
+        'Vibrations cross the eardrum, ossicles and oval window. From the cochlea onwards, the message travels as nervous signals.'),
+      figure('Locate the loops, the spiral and the pressure tube.',
+        'Three loops above the vestibule and a coiled cochlea to its right. The Eustachian tube slopes down from the middle ear.',
+        258, `
+        <path d="M10 112H117V153H10" fill="#f4dfc5" stroke="#a97951" stroke-width="2"/>
+        <path d="M117 82H225V165L288 227L266 239L187 174H117Z" fill="#fae4e9" stroke="#be8291" stroke-width="2"/>
+        <path d="M114 109L123 155M118 133L141 104L165 115L188 126L211 115V137L188 126" fill="none" stroke="#72466d" stroke-width="5"/>
+        <path d="M265 120C192 20 301 15 266 119C355 16 226 9 260 118C232 61 199 89 230 102Q248 108 266 124L314 136C315 68 429 105 390 167C358 212 295 155 340 130Q372 117 369 147Q361 162 350 146" fill="none" stroke="#318198" stroke-width="8"/>
+        <ellipse cx="261" cy="127" rx="19" ry="18" fill="#aedce6" stroke="#318198"/><path d="M211 126H243" stroke="#318198" stroke-width="8"/>
+        <path d="M133 52L150 109M100 193L120 148M295 65L336 37M372 178L390 204M194 223L240 208" stroke="#446072" fill="none"/>
+        <g font-size="15"><text x="57" y="45">Ossicles</text><text x="16" y="210">Eardrum</text><text x="290" y="29">Q · Canals</text><text x="333" y="222">P · Cochlea</text><text x="44" y="236">R · Eustachian tube</text><text x="20" y="138">Ear canal</text></g>`,
+        'The pink middle ear opens towards the throat. The blue inner ear contains receptors for hearing and balance.'),
+      figure('Trace the sweat duct from the coiled gland to the skin surface.',
+        'A sweat pore opens through the epidermis to a duct and coiled sweat gland in the dermis beside a branching vessel and a pressure receptor.',
+        247, `
+        <path d="M8 42H290V83H8Z" fill="#ebc19b"/><path d="M8 83H290V233H8Z" fill="#f9e3cd"/>
+        <path d="M105 42V148C43 164 130 210 131 162S49 152 90 184S137 130 74 169" fill="none" stroke="#267893" stroke-width="6"/>
+        <path d="M16 213H279M52 213V126L29 108M52 126L72 107M190 213V129L167 106M190 129L202 106" fill="none" stroke="#af4959" stroke-width="4"/>
+        <g fill="#e9dcfa" stroke="#755395" stroke-width="2"><ellipse cx="234" cy="151" rx="30" ry="42"/><ellipse cx="234" cy="151" rx="20" ry="31"/><ellipse cx="234" cy="151" rx="10" ry="19"/></g>
+        <path d="M105 42V26M105 103H72M127 175L140 187M233 151H304M247 213H304" stroke="#40586a" fill="none"/>
+        <g font-size="15"><text x="66" y="21">Sweat pore</text><text x="20" y="104">Duct</text><text x="305" y="67">Epidermis</text><text x="305" y="103">Dermis</text><text x="307" y="146">Pressure</text><text x="307" y="165">receptor</text><text x="307" y="219">Blood vessel</text><text x="83" y="203">Sweat gland</text></g>`,
+        'Follow the blue duct to its surface opening. The red vessel branches below the epidermis. The layered receptor has no duct.')
     ],
     'biology-animal-hormones-and-endocrine-glands': [
       figure('Locate the endocrine glands and connect each to a hormone it supplies.',
@@ -12389,7 +12532,33 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M229 54h42m-43 44h43m-35 47h35m-35 84h35 M214 103h-59m59 63h-59" fill="none" stroke="#597082" stroke-width="1.5"/>
         <g fill="#ad697c"><circle cx="225" cy="54" r="5"/><path d="M215 89q5 0 10 7q5-7 10-7v12q-4 5-10 0q-6 5-10 0Z"/><circle cx="214" cy="103" r="3"/><circle cx="236" cy="103" r="3"/><path d="M205 148l6-12 6 12Zm28 0 6-12 6 12Z"/><path d="M209 162q16 4 35-3l-5 10q-18 6-30 0Z"/><circle cx="215" cy="224" r="5"/><circle cx="235" cy="224" r="5"/><path d="M221 230h8" stroke="#ad697c"/></g>
         <g font-size="15"><text x="279" y="59">Pituitary</text><text x="279" y="103">Thyroid</text><text x="279" y="150">Adrenals</text><text x="279" y="234">Gonads</text><text x="23" y="108">Parathyroids</text><text x="68" y="171">Pancreas</text></g>`,
-        'Locations are approximate. The gonads are ovaries or testes. Their exact positions differ, so the marker indicates the lower body region.')
+        'Locations are approximate. The gonads are ovaries or testes. Their exact positions differ, so the marker indicates the lower body region.'),
+      figure('Distinguish making milk from moving it into the ducts.',
+        'Prolactin promotes milk formation. Oxytocin causes contraction around milk sacs and ejection.',
+        301, `
+        <rect x="12" y="12" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="45" text-anchor="middle" font-size="15">Anterior pituitary</text>
+        <rect x="242" y="12" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="45" text-anchor="middle" font-size="15">Posterior pituitary</text>
+        <rect x="12" y="86" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="119" text-anchor="middle" font-size="15">Releases prolactin</text>
+        <path d="M115 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="86" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="119" text-anchor="middle" font-size="15">Releases oxytocin</text>
+        <path d="M345 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="160" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="193" text-anchor="middle" font-size="15">Milk cells make milk</text>
+        <path d="M115 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="160" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="193" text-anchor="middle" font-size="14">Cells around sacs contract</text>
+        <path d="M345 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="234" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="267" text-anchor="middle" font-size="15">Milk fills sacs</text>
+        <path d="M115 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="234" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="267" text-anchor="middle" font-size="15">Milk enters ducts</text>
+        <path d="M345 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/>`,
+        'Read each column downwards. Both hormones act in the breast, on different cells.'),
+      figure('Follow each change until the original stimulus becomes weaker.',
+        'Insulin opposes a glucose rise and glucagon opposes a glucose fall.',
+        301, `
+        <rect x="12" y="12" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="45" text-anchor="middle" font-size="15">Blood glucose rises</text>
+        <rect x="242" y="12" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="45" text-anchor="middle" font-size="15">Blood glucose falls</text>
+        <rect x="12" y="86" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="119" text-anchor="middle" font-size="15">Beta cells release insulin</text>
+        <path d="M115 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="86" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="119" text-anchor="middle" font-size="14">Alpha cells release glucagon</text>
+        <path d="M345 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="160" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="193" text-anchor="middle" font-size="15">Liver stores glycogen</text>
+        <path d="M115 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="160" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="193" text-anchor="middle" font-size="15">Glycogen breaks down</text>
+        <path d="M345 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="234" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="267" text-anchor="middle" font-size="15">Blood glucose falls</text>
+        <path d="M115 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="234" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="267" text-anchor="middle" font-size="15">Blood glucose rises</text>
+        <path d="M345 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/>`,
+        'Both responses bring the level back towards its usual range. Hormone release then decreases.')
     ],
     'biology-plant-hormones-and-responses': [
       figure('Trace the route from a gibberellin signal to the release of sugars in a cereal grain.',
@@ -12398,7 +12567,29 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#edf4e2" stroke="#9bab83"><rect x="22" y="10" width="416" height="40" rx="8"/><rect x="22" y="71" width="416" height="40" rx="8"/><rect x="22" y="132" width="416" height="40" rx="8"/><rect x="22" y="193" width="416" height="40" rx="8"/></g>
         <path d="M230 50v19m-5-6 5 6 5-6 M230 111v19m-5-6 5 6 5-6 M230 172v19m-5-6 5 6 5-6" fill="none" stroke="#597082" stroke-width="2"/>
         <g font-size="15" text-anchor="middle"><text x="230" y="35">Embryo produces a gibberellin signal</text><text x="230" y="96">Enzyme-producing cells release amylase</text><text x="230" y="157">Amylase breaks down stored starch</text><text x="230" y="218">Sugars become available to the seedling</text></g>`,
-        'Gibberellin signals the cells to make and release the enzyme. Amylase carries out the starch breakdown.')
+        'Gibberellin signals the cells to make and release the enzyme. Amylase carries out the starch breakdown.'),
+      figure('Compare the two organs when more auxin reaches one side.',
+        'Higher auxin on the lower side speeds shoot elongation but slows root elongation.',
+        301, `
+        <rect x="12" y="12" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="45" text-anchor="middle" font-size="15">Horizontal shoot</text>
+        <rect x="242" y="12" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="45" text-anchor="middle" font-size="15">Horizontal root</text>
+        <rect x="12" y="86" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="119" text-anchor="middle" font-size="15">More auxin below</text>
+        <path d="M115 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="86" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="119" text-anchor="middle" font-size="15">More auxin below</text>
+        <path d="M345 66v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="160" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="193" text-anchor="middle" font-size="15">Lower side grows faster</text>
+        <path d="M115 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="160" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="193" text-anchor="middle" font-size="15">Upper side grows faster</text>
+        <path d="M345 140v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="12" y="234" width="206" height="54" rx="9" fill="#def0e3"/><text x="115" y="267" text-anchor="middle" font-size="15">Tip bends upwards</text>
+        <path d="M115 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/><rect x="242" y="234" width="206" height="54" rx="9" fill="#e0edf9"/><text x="345" y="267" text-anchor="middle" font-size="15">Tip bends downwards</text>
+        <path d="M345 214v18l-5-6m5 6 5-6" fill="none" stroke="#48687b" stroke-width="2"/>`,
+        'The same uneven distribution produces different responses because the tissues differ in sensitivity.'),
+      figure('Compare the pore between the two guard cells as water enters and leaves.',
+        'Curved turgid guard cells enclose a wide opening. Less turgid cells come together and close the pore.',
+        229, `
+        <g text-anchor="middle" font-size="16"><text x="112" y="25">Open stoma</text><text x="348" y="25">Closed stoma</text>
+        <g stroke="#32744a" stroke-width="3" fill="#a8d9a0"><path d="M109 44C35 26 35 186 109 168Q121 157 98 140Q68 105 98 73Q121 57 109 44ZM115 44C189 26 189 186 115 168Q103 157 126 140Q156 105 126 73Q103 57 115 44Z"/>
+        <path d="M348 44C293 29 293 182 348 168ZM348 44C403 29 403 182 348 168Z" fill="#d8ebbe"/></g>
+        <path d="M112 104L184 77H225M350 104L287 135H230" stroke="#36536b" fill="none"/>
+        <text x="209" y="69">Pore</text><text x="258" y="155">No gap</text><text x="112" y="202">Water enters</text><text x="348" y="202">Water leaves</text><text x="112" y="222">High turgor</text><text x="348" y="222">Low turgor</text></g>`,
+        'Surface view of a leaf. The green shapes are guard cells. The pore is the space between them.')
     ],
     'biology-growth-and-measurement': [
       figure('Read the steepest and flattest parts of the growth curve.',
