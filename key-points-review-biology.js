@@ -3281,12 +3281,20 @@ Transport is the movement of materials from where they enter or are made to wher
 
 Imagine a cube one centimetre wide. Its six faces give 6 cm² of surface, and its volume is 1 cm³. A cube twice as wide has 24 cm² of surface and 8 cm³ of volume. Its surface per cubic centimetre falls from 6 cm² to 3 cm². At the same time, a substance travelling from the surface to the middle has farther to go. Large organisms solve this problem with exchange surfaces and internal transport systems.
 
+Think of an Amoeba surrounded by pond water. Oxygen crosses its membrane and has only a short distance to travel through the cytoplasm. Now think of a muscle deep in your thigh. Oxygen enters at the lungs, far from that muscle. Blood carries it most of the way. Diffusion covers the last short distance from a tiny blood vessel to a muscle cell.
+
+A plant faces a similar problem because different organs do different jobs. Roots absorb water from the soil, while green leaves make sugars in the light. A growing root needs sugar and a leaf needs water. Both the size of the plant and this division of labour make transport necessary.
+
 Compare the surface available for each unit of volume.
 
 Example (i)
 Which has the greater surface area-to-volume ratio, the 1 cm cube or the 2 cm cube?
 Solution
-The 1 cm cube. It has 6 cm² of surface per cm³ of volume. The 2 cm cube has 24 ÷ 8 = 3 cm² per cm³.
+For a cube, surface area = 6 × side × side. Volume = side × side × side.
+Surface area per unit volume = surface area ÷ volume.
+For the 1 cm cube, 6 cm² ÷ 1 cm³ = 6 cm² per cm³.
+For the 2 cm cube, 24 cm² ÷ 8 cm³ = 3 cm² per cm³.
+The smaller cube has twice as much surface for each cubic centimetre it must supply. If a question gives ratios such as 1:2 and 1:5, divide the first number by the second. One half is greater than one fifth, so 1:2 gives more surface per unit volume.
 
 Example (ii)
 An animal has a thin, broad body. How can this shape help it exchange substances without a specialised circulatory system?
@@ -3295,6 +3303,8 @@ A thin body keeps many cells close to the surface. Its broad shape can provide a
 
 2. DIFFUSION AND ITS ROLE AT EXCHANGE SURFACES
 Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration. A concentration gradient is the difference in concentration across a distance. Particles move randomly in both directions, but more move away from the more concentrated region until the difference decreases.
+
+Imagine that 12 oxygen molecules cross into the blood while 4 cross back in the same time. The net movement is 12 − 4 = 8 molecules into the blood. At equilibrium, equal numbers cross each way on average. The molecules keep moving even when the net movement is zero. Diffusion itself needs no energy from respiration.
 
 In a lung, oxygen can diffuse from air in the air sacs into the blood. Carbon dioxide can diffuse out of the blood. A thin barrier shortens the journey. Flowing blood helps sustain a gradient by carrying oxygen away and bringing more carbon dioxide to the exchange surface. Inside many cells, dissolved materials may also move through the water-based cytoplasm.
 
@@ -3309,9 +3319,13 @@ Solution
 A thicker barrier increases diffusion distance. Very slow blood flow can allow oxygen to build up in the blood near the surface, reducing the gradient. Distance and the size of the gradient both affect the rate.
 
 3. OSMOSIS, TURGIDITY AND PLASMOLYSIS
-Osmosis is the net movement of water through a partially permeable membrane from a region of higher water potential to one of lower water potential. A partially permeable membrane lets water through more readily than some dissolved substances. A higher water potential means water has a greater tendency to leave that region. In a simple comparison at the same pressure, a dilute solution has higher water potential than a more concentrated one. Pure water has the highest water potential in that comparison.
+Osmosis is the net movement of water through a partially permeable membrane from a region of higher water potential to one of lower water potential. A partially permeable membrane lets water through more readily than some dissolved substances. A higher water potential means water has a greater tendency to leave that region. At the same pressure, a dilute sugar solution has higher water potential than a more concentrated solution of the same sugar. Pure water has the highest water potential in that comparison.
 
 Cell sap is the watery solution inside a plant cell’s vacuole. If water enters, the vacuole swells and the cell contents press against the wall. The firm state is turgidity. In a very concentrated solution outside the cell, water leaves. If enough water is lost, the membrane and cell contents pull away from the wall. This is plasmolysis. The wall keeps its general outline.
+
+To describe a solution, compare it with the cell contents. Imagine sugar is the only dissolved substance on both sides. Water can cross the membrane but sugar cannot. Start with equal pressure on both sides. A hypotonic solution has a lower concentration of this sugar than the cell contents, so water enters the cell. A hypertonic solution has a higher concentration, so water leaves. In an isotonic solution, water enters and leaves at equal rates when the pressure is the same on both sides.
+
+A plant cell that has lost its firm internal pressure is flaccid. It can become flaccid before the membrane visibly pulls away from the wall. In a turgid cell the wall pushes back, balancing the tendency of more water to enter. A red blood cell has no cell wall. In very dilute surroundings it may swell and burst. In a concentrated solution it shrinks.
 
 Compare a turgid plant cell and a plasmolysed plant cell.
 
@@ -3321,16 +3335,18 @@ Solution
 Net entry of water by osmosis. The swelling contents press against the cell wall, making the cell firm.
 
 Example (vi)
-A plant cell in concentrated salt solution becomes soft. Its membrane has started to pull away from the wall. Name the change and explain the direction of water movement.
+Two strips from the same fresh yam each weigh 10 g. After soaking for the same time and blotting the surfaces, strip P weighs 12 g and Q weighs 9 g. Which was in the more concentrated solution? Can the masses alone prove plasmolysis?
 Solution
-The cell is plasmolysing. Water moves out through the partially permeable membrane towards the external solution of lower water potential. The cell contents shrink away from the wall.
+P gained 2 g as water entered its cells. Q lost 1 g as water moved out by osmosis into the more concentrated solution. Q should feel less firm. To confirm plasmolysis, look under a microscope for the membrane and cell contents pulling away from the cell wall. Loss of mass alone shows water loss.
 
 4. ACTIVE TRANSPORT AND LONG-DISTANCE DELIVERY
 Active transport uses energy to move substances across a membrane, often against a concentration gradient. Membrane proteins help move the particles. Root cells can take up mineral ions when the ion concentration is lower outside than inside. Water can then enter by osmosis if the water potential inside becomes lower.
 
 Membranes handle local movement. A transport system carries materials farther. In animals, blood or another body fluid carries materials such as dissolved food, wastes and hormones. In plants, xylem carries water and minerals, and phloem distributes sugars made in the leaves.
 
-Picture a root hair beside soil water. A mineral ion can be less concentrated outside than inside the root cell, so it tends to diffuse out if a path is open. The cell can still take it up using membrane proteins and energy ultimately supplied by respiration. Water can then enter by osmosis if the concentration of dissolved substances makes the water potential lower inside. In an exam, name the substance that moves before deciding whether to use active transport or osmosis.
+A transport medium is the material in which substances travel. Cytoplasm is the jelly-like material in a cell where dissolved substances can move. Cell sap holds dissolved substances in a plant vacuole. Blood and lymph are transport fluids in mammals. A channel is the route the medium follows. For example, plasma, the liquid part of blood, carries dissolved glucose through a blood vessel.
+
+Compare the two movements at a root hair.
 
 Example (vii)
 A root cell takes up nitrate even though nitrate is more concentrated inside the cell. Which process fits?
@@ -3338,9 +3354,9 @@ Solution
 Active transport fits uptake against the concentration gradient. It requires energy.
 
 Example (viii)
-Mineral ions build up in root cells and water enters afterwards. Explain the two movements separately.
+A root hair takes up nitrate ions from soil water. Nitrate is already more concentrated inside. When the cell has less energy from respiration, nitrate uptake slows. Must water entry stop immediately?
 Solution
-Active transport can bring ions in against their concentration gradient. This can lower the water potential inside the cells. Water can then enter through the membranes by osmosis.
+Moving nitrate in against its gradient requires active transport. As less energy becomes available, this uptake slows. Nitrate already inside can still lower the cell’s water potential. While the soil water has a higher water potential, water can still enter by osmosis. Water movement itself needs no energy from respiration.
 
 CHALLENGE EXAMPLES
 
@@ -3361,6 +3377,12 @@ Diffusion — Net movement of particles down a concentration gradient.
 Concentration gradient — A difference in concentration across a distance.
 Osmosis — Net movement of water through a partially permeable membrane from higher to lower water potential.
 Water potential — A measure of water’s tendency to move out of a region.
+Partially permeable membrane — A barrier that allows some substances to cross more readily than others.
+Hypotonic and hypertonic — Relative to a cell, a hypotonic solution tends to cause water entry and a hypertonic solution tends to cause water loss.
+Isotonic — Describes a solution that causes no net water gain or loss in a cell at equal pressure.
+Turgor pressure — The pressure of a plant cell’s contents against its wall.
+Flaccid — Lacking the internal pressure that keeps a plant cell firm.
+Transport medium — The material in which substances travel.
 Cell sap — The watery solution inside a plant cell’s vacuole.
 Turgidity — Firmness of a plant cell when its contents press against the wall.
 Plasmolysis — Pulling away of the membrane and cell contents from the wall after water loss.
@@ -3382,7 +3404,9 @@ Identify what moves, the direction it moves and whether the movement needs a mem
     body: `1. WATER AND MINERALS FROM SOIL TO LEAVES
 A vascular system is a network of tissues that carry materials through a plant. Roots, stems and leaves contain xylem and phloem. Root hairs give roots a large surface for taking up water and mineral ions. Water enters down a water-potential gradient by osmosis. Some mineral ions are taken up by active transport.
 
-Water and dissolved minerals reach the xylem in the root and move through xylem in the stem and leaf veins. Xylem vessels are long passages formed from cells with reinforced walls. An open passage allows water to flow, and the stiff walls help prevent collapse under tension. At the leaves, some water is used and much can be lost as vapour.
+A root hair is a long, narrow extension of a single surface cell. It reaches between soil particles into the thin film of water around them. Water moves across the cortex, the tissue between the root surface and the central conducting tissues, towards the xylem. It can pass through cell walls or through living cells. A waterproof band in the inner layer of the cortex blocks the wall route. Water and ions taking that route must cross a cell membrane before reaching the xylem, allowing the root to control which ions enter.
+
+Water and dissolved minerals reach the xylem in the root and move through xylem in the stem and leaf veins. The cells forming a xylem vessel lose their living contents at maturity. Their end walls break down or develop openings, leaving a hollow passage. A tough substance called lignin strengthens the side walls. An open passage allows water to flow, and the stiff walls help prevent collapse under tension. At the leaves, some water is used and much can be lost as vapour.
 
 Follow water from the soil to the surrounding air.
 
@@ -3397,11 +3421,13 @@ Solution
 Look for dye in the xylem positions within the stem and leaf bundles. The dye travels with water, so a continuous stained path from the base to the veins supports the identification.
 
 2. TRANSPIRATION PULL AND ROOT PRESSURE
-Transpiration is the loss of water vapour from parts of a plant above the ground, mainly through leaf stomata. Water evaporates from moist internal leaf surfaces. The loss draws more water out of the leaf xylem. This creates tension, a pulling effect, in the water column. Cohesion is attraction between water molecules. It helps transmit the pull down the xylem column so more water moves upward. Adhesion, attraction between water and the xylem wall, also helps hold the water against the walls.
+Transpiration is the loss of water vapour from parts of a plant above the ground, mainly through leaf stomata. Water evaporates from moist internal leaf surfaces and the vapour escapes through tiny pores called stomata. The loss draws more water out of the leaf xylem. This creates tension, a pulling effect, in the water column. Cohesion is attraction between water molecules. It helps transmit the pull down the xylem column so more water moves upward. Adhesion, attraction between water and the xylem wall, also helps hold the water against the walls.
 
 Root pressure is a push that can develop when mineral ions accumulate in root xylem and water follows by osmosis. It can help move water when transpiration is low. Small droplets at the edges of leaves in humid conditions can be due to guttation, the release of liquid water pushed out by root pressure. Transpiration pull is normally the main driver when leaves are losing water actively.
 
-Water evaporates from moist mesophyll walls into air spaces and then diffuses out through stomata. That loss draws water from nearby xylem. Water molecules attract one another, so tension can be transmitted down the continuous column to the root. Root pressure has a different starting point. Mineral uptake at the root promotes water entry, which can push from below. A cut stem that drips when transpiration is low points to root pressure. Strong delivery to a leafy shoot in dry moving air points mainly to transpiration pull.
+Two guard cells control the width of each pore, called a stoma. Inside the leaf, water evaporates from the damp walls of cells in the soft tissue called mesophyll. Water vapour then diffuses through the pore into drier air. If water escapes faster than roots replace it, the cells lose turgor and the leaf wilts.
+
+To distinguish guttation from dew, ask where the liquid came from. In guttation, water from inside the plant emerges through special openings at leaf tips or margins. Dew forms when water vapour in the surrounding air condenses on a cool surface. Dew can also appear on a nearby stone.
 
 Example (iii)
 Where does the pull that draws xylem water upward begin during active transpiration?
@@ -3414,9 +3440,16 @@ Solution
 Root pressure can push liquid water out through openings near leaf edges or tips. This is guttation. It differs from evaporation through stomata because the water leaves as liquid.
 
 3. USING A POTOMETER TO COMPARE CONDITIONS
-A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. With the same tube, compare bubble distance per unit time. A bubble that moves 12 mm in 3 minutes gives 4 mm per minute. If different tubes are used, distance alone cannot compare water volume because a wider tube contains more water along the same length. The instrument gives an estimate of transpiration because water lost at the leaves is usually replaced by uptake. Some absorbed water may be used or stored by the shoot.
+A potometer measures water uptake by a cut shoot. In a common design, an air bubble travels in a narrow graduated tube as the shoot draws in water. Read the same edge of the bubble at the start and finish. Subtract the starting reading from the final reading on an increasing scale to find the distance travelled.
+
+Bubble speed = distance travelled ÷ time taken.
+For a movement of 12 mm in 3 minutes, speed = 12 mm ÷ 3 min = 4 mm per minute.
+
+The shoot can keep some water in its cells or use it in photosynthesis. Uptake therefore gives an estimate of transpiration. To compare two runs using bubble speed, use the same tube. A wider tube holds more water in each millimetre of its length.
 
 Read bubble travel in the potometer tube.
+
+An air leak lets the shoot draw in air and makes the bubble reading unreliable. Seal the joints, allow the shoot to adjust to each condition and repeat the readings. In a different experiment, a leafy shoot stands in water in an open tube on a balance. A thin oil layer on the water prevents evaporation directly from the tube. Any fall in mass can then be linked more confidently to water leaving the shoot.
 
 Moving air can remove humid air around a leaf and usually increases water loss if the stomata are open. High humidity reduces the difference in water vapour concentration between the leaf and the air. Light often favours opening of stomata. Warmth can increase evaporation, although strong drying can make stomata close. Change one condition at a time and check that the apparatus is sealed.
 
@@ -3426,14 +3459,24 @@ Solution
 Water uptake by the shoot. It is used to estimate the rate of water loss by transpiration.
 
 Example (vi)
-A bubble moves 12 mm in 4 minutes in still air and 20 mm in 4 minutes with a fan. Compare the rates and give one control.
+In still air the bubble moves from 5 mm to 17 mm in 4 minutes. With a fan it moves from 5 mm to 25 mm in 4 minutes. The tube has an internal cross-sectional area of 2 mm². Compare the volumes taken up per minute.
 Solution
-The rates are 12 ÷ 4 = 3 mm per minute and 20 ÷ 4 = 5 mm per minute. The bubble moves faster with the fan. Keep the same shoot and tube width, and keep light and temperature as similar as possible.
+Distance travelled = final reading − starting reading.
+Still air gives 17 − 5 = 12 mm. The fan gives 25 − 5 = 20 mm.
+Volume taken up = cross-sectional area × distance travelled.
+Rate of uptake = volume taken up ÷ time.
+Still air gives (2 mm² × 12 mm) ÷ 4 min = 6 mm³ per minute.
+With the fan, (2 mm² × 20 mm) ÷ 4 min = 10 mm³ per minute.
+Uptake increased by 4 mm³ per minute. Moving air removes humid air near the leaves. Keep the shoot, light and temperature the same to isolate the effect of air movement.
 
 4. PHLOEM MOVES SUGAR FROM SOURCE TO SINK
 Translocation is movement of sugars and other dissolved organic substances in phloem. The main transported sugar in many plants is sucrose. A source supplies sugar to the phloem, for example a mature leaf making more sugar than it needs. A sink uses or stores sugar, for example a growing shoot, a developing fruit or a storage root.
 
+In flowering plants, living cells joined end to end form sieve tubes. Their end walls have many small holes, like a sieve, through which sap can flow. A mature sieve tube element lacks a nucleus. A neighbouring companion cell has a nucleus and helps keep it alive. Companion cells also help load sugars into the tubes.
+
 When sugar is loaded into phloem near a source, water can enter from nearby xylem by osmosis and raise the pressure. The solution flows towards a region of lower pressure, where sugar is removed. Different phloem strands can carry sap in different directions because sources and sinks can be above or below one another.
+
+Trace water and sugar separately in a cassava plant.
 
 Example (vii)
 Why is a developing fruit described as a sink?
@@ -3441,9 +3484,9 @@ Solution
 It receives sugar transported in the phloem. It can use the sugar for growth or store some of it.
 
 Example (viii)
-A plant starts growing again using sugar stored in an underground organ. How can that organ’s role change?
+A cassava plant is filling its storage roots while a new shoot grows above a mature leaf. Can sugar move both up and down from that leaf? What changes if a storage root later supplies a growing shoot?
 Solution
-It can change from a sink that received sugar for storage to a source supplying sugar to new growth. The role depends on whether it is supplying or receiving sugar at the time.
+The mature leaf supplies sucrose. Some travels upwards to the shoot and some downwards in other sieve tubes to the storage roots. Both destinations are sinks. If a root later breaks down stored starch and exports sugar, that root becomes a source. Follow the sugar supply to decide the direction.
 
 CHALLENGE EXAMPLES
 
@@ -3463,6 +3506,10 @@ Xylem — Tissue that carries water and dissolved minerals.
 Transpiration — Loss of water vapour from the above-ground surfaces of a plant.
 Cohesion and adhesion — Cohesion is attraction between water molecules. Adhesion is attraction between water and another surface.
 Root pressure — A push caused by water entering the root xylem after mineral ions accumulate there.
+Stoma — A pore whose opening is controlled by two guard cells.
+Lignin — A substance that strengthens the walls of xylem vessels.
+Sieve tube — A column of living phloem cells with perforated end walls for movement of sap.
+Companion cell — A living cell that supports a sieve tube element and helps move sugars into or out of it.
 Guttation — Release of liquid water from leaf margins or tips under root pressure.
 Potometer — An instrument that measures water uptake by a shoot.
 Phloem — Tissue that carries sugars and other dissolved organic substances.
@@ -3485,7 +3532,15 @@ Start with the material being carried. For water, follow the xylem route from ro
     body: `1. THE HEART AS TWO PUMPS WORKING TOGETHER
 The circulatory system in a mammal consists of the heart, blood and blood vessels. The heart is a muscular pump with four chambers. The two upper chambers, called atria, receive blood. The two lower chambers, called ventricles, pump blood out. A muscular wall called the septum separates the two sides and prevents the blood in them from mixing.
 
+A sac called the pericardium surrounds the heart. A thin film of fluid between its layers reduces friction as the heart beats. Some older questions use the word auricle for an atrium. If a diagram shows the heart from the front, the person’s right side appears on your left. Check which vessels enter each chamber before naming it.
+
 Valves open to let blood move forward and close when it begins to flow backwards. As the ventricles contract, valves between the atria and ventricles close, and blood is pushed out through the valves at the bases of the arteries. The left ventricle has the thickest muscular wall. It produces the pressure needed to drive blood through the body. The right ventricle pumps through the shorter circuit to the lungs.
+
+Follow one heartbeat, called a cardiac cycle. During relaxation, or diastole, the ventricles fill. Blood passes from the right atrium through the tricuspid valve and from the left atrium through the bicuspid valve, also called the mitral valve. Contraction of the atria tops up both ventricles.
+
+During ventricular systole, the ventricles contract. Rising pressure shuts the tricuspid and bicuspid valves. When ventricular pressure exceeds the pressure in the outgoing arteries, the pulmonary and aortic valves open. These two are called semilunar valves because their flaps are shaped like half-moons. As the ventricles relax, pressure in the arteries closes these valves and prevents blood returning to the ventricles.
+
+Match each valve to the chambers or vessel on either side of it.
 
 Example (i)
 Which chambers receive blood entering the heart?
@@ -3493,14 +3548,18 @@ Solution
 The atria. They pass blood to the ventricles, which pump it out.
 
 Example (ii)
-Predict what happens if a valve between an atrium and ventricle fails to close during ventricular contraction.
+A heart beats 75 times in one minute. How long does one cycle take? During ventricular contraction, some blood leaks from the left ventricle back into the left atrium. Which valve has failed to close?
 Solution
-Some blood can flow back into the atrium. That reduces the amount pushed forward with each contraction.
+Time per cycle = total time in seconds ÷ number of beats.
+At 75 beats per minute, one cycle takes 60 ÷ 75 = 0.8 seconds. A faster heartbeat gives a shorter cycle.
+The bicuspid valve separates those two chambers. A leak here lets some blood return to the left atrium, so less moves forward into the aorta with that beat.
 
 2. PULMONARY AND SYSTEMIC CIRCULATION
 Pulmonary circulation carries blood between the heart and lungs. Oxygen-poor blood from the body returns through large veins called the venae cavae to the right atrium. It passes into the right ventricle and is pumped through the pulmonary arteries to the lungs. There it gains oxygen and loses carbon dioxide.
 
 The pulmonary veins return oxygen-rich blood to the left atrium. The left ventricle then pumps it through the aorta to the rest of the body. Systemic circulation is the route between the heart and the rest of the body, apart from the pulmonary circuit. The heart is passed through twice in one complete trip through both circuits. This is double circulation.
+
+Why return to the heart after the lungs? Blood loses pressure as it passes through the tiny vessels of the lungs. The left ventricle gives it a fresh push to reach distant tissues. The two pumps can therefore supply the lungs at lower pressure and the rest of the body at higher pressure.
 
 Follow both circuits and identify where blood gains oxygen.
 
@@ -3510,14 +3569,17 @@ Solution
 The pulmonary veins. They empty into the left atrium.
 
 Example (iv)
-Start with blood in the right ventricle. Trace it until it leaves the heart for the body.
+A red blood cell leaves a leg muscle and later delivers oxygen to an arm muscle. Where does it pass through the heart on this journey, and where does it pick up oxygen?
 Solution
-It goes through the pulmonary arteries to the lungs, then through the pulmonary veins to the left atrium. It enters the left ventricle and leaves through the aorta.
+Veins from the leg lead to the inferior vena cava. The cell enters the right atrium, passes into the right ventricle and goes through a pulmonary artery to the lungs.
+It picks up oxygen in the lung capillaries. A pulmonary vein takes it to the left atrium. It passes into the left ventricle and leaves through the aorta and its branches to the arm. It has passed through both sides of the heart.
 
 3. ARTERIES, VEINS AND CAPILLARIES
 An artery carries blood away from the heart. The walls of large arteries are thick, muscular and elastic, which helps them withstand and smooth out pressure from heartbeats. A vein carries blood towards the heart. Many veins have relatively thin walls, a wide lumen and valves. A lumen is the space inside a tube. Valves in veins such as those in the limbs prevent backflow when pressure is low.
 
 Capillaries are tiny vessels linking the arterial and venous networks. Their walls have a single layer of lining cells. The thin wall gives a short distance for exchange of gases and dissolved substances between blood and tissues. Name a vessel by the direction of flow or its role in the network. Oxygen content can vary between circuits.
+
+Follow the branches in a muscle. An artery divides into smaller arteries and then arterioles. Each arteriole supplies a network of capillaries. Small vessels called venules collect the blood from the capillaries and join to form veins. When you walk, muscles squeeze nearby leg veins. Valves open towards the heart and close against backward flow, helping blood move upwards against gravity.
 
 Example (v)
 Why is the pulmonary artery still an artery even though it carries oxygen-poor blood?
@@ -3536,7 +3598,7 @@ Hepatic means related to the liver. The hepatic portal vein brings blood from th
 
 Compare the routes through the gut, liver and kidney.
 
-A glucose molecule absorbed into blood in the small intestine enters the hepatic portal vein and reaches the liver before joining the wider circulation. The liver can store some of that glucose as glycogen. Compare a urea molecule leaving the liver. It enters the wider circulation and reaches a kidney through a renal artery. In both cases identify the vessel by its start and destination. The word portal means this vein delivers blood from one capillary bed to another before it returns to the heart.
+The liver has two blood supplies. The hepatic artery brings oxygen-rich blood from the aorta. The hepatic portal vein brings blood from the gut, where its composition changes after a meal. The liver can remove glucose and store it as glycogen. Both routes drain through the hepatic veins. Urea made in the liver leaves by a hepatic vein and travels through the heart, lungs and heart again before it can reach a kidney by a renal artery.
 
 Example (vii)
 Which vessel takes blood carrying absorbed glucose from the small intestine to the liver?
@@ -3544,9 +3606,9 @@ Solution
 The hepatic portal vein. This route allows the liver to process or store some of the materials before blood leaves through the hepatic veins.
 
 Example (viii)
-Two samples are taken from vessels entering and leaving a healthy kidney. Which sample normally has less urea?
+Blood samples P and Q are taken at the same time from the artery and vein of one healthy kidney. P has more urea and more oxygen than Q. Identify each vessel and explain both differences.
 Solution
-The renal vein sample. As blood passes through the kidney, some urea is removed to form part of the urine.
+P is from the renal artery bringing blood to the kidney. Q is from the renal vein carrying blood away. The kidney removes some urea into urine. Living kidney cells also use oxygen in respiration. The fall in urea reflects excretion, while the fall in oxygen reflects the cells’ energy needs.
 
 CHALLENGE EXAMPLES
 
@@ -3564,8 +3626,14 @@ DEFINITION OF TERMS
 Atrium and ventricle — An atrium receives blood. A ventricle pumps blood out.
 Septum — The wall separating the right and left sides of the heart.
 Valve — A structure that keeps blood flowing in one direction.
+Pericardium — Sac around the heart with fluid between its layers to reduce friction.
+Cardiac cycle — The events of one complete heartbeat.
+Systole and diastole — Systole is contraction of a chamber and diastole is its relaxation.
+Tricuspid and bicuspid valves — Valves between the atria and ventricles on the right and left respectively.
+Semilunar valves — Valves at the exits of the ventricles that prevent blood flowing back from the arteries.
+Arteriole and venule — An arteriole brings blood to capillaries and a venule collects blood from them.
 Pulmonary circulation — Blood flow between the heart and lungs.
-Systemic circulation — Blood flow between the heart and the rest of the body through the systemic circuit.
+Systemic circulation — Blood flow from the left ventricle through body tissues and back to the right atrium.
 Double circulation — A system in which blood passes through the heart twice in one complete trip through both circuits.
 Artery and vein — An artery carries blood away from the heart. A vein carries it towards the heart.
 Capillary — A tiny vessel with a thin wall for exchange between blood and tissues.
@@ -3588,7 +3656,13 @@ For a vessel question, name the organ at each end, then identify the direction o
     body: `1. WHAT BLOOD CARRIES AND HOW IT CARRIES IT
 Blood is a transport tissue made up of a liquid called plasma and suspended cells or cell fragments. Plasma is mostly water. It carries dissolved nutrients such as glucose and amino acids, mineral ions, hormones and wastes such as urea. A hormone is a chemical messenger released by one part of the body that can affect cells elsewhere. For example, insulin made by the pancreas travels in blood. Urea made in the liver travels to the kidneys.
 
-Red blood cells contain haemoglobin, a protein that binds oxygen. The lungs are the source of oxygen for mammalian blood. Most of the oxygen travels bound to haemoglobin. Carbon dioxide comes from respiring cells. Much of it is carried as bicarbonate dissolved in plasma after conversion that occurs mainly in red blood cells. A smaller amount is dissolved as carbon dioxide or bound to proteins.
+In a typical 100 mL sample of human blood, about 55 mL is plasma. Most of the remaining volume consists of red blood cells. White blood cells and platelets together usually occupy less than 1 mL. If the blood is kept from clotting and spun, the denser red cells settle at the bottom. A thin layer of white cells and platelets lies between them and the plasma.
+
+Read the separated blood sample from top to bottom.
+
+Red blood cells, also called erythrocytes, contain haemoglobin, an iron-containing protein that binds oxygen. A mature mammalian red cell has no nucleus, leaving more room for haemoglobin. It is a biconcave disc, thinner in the middle on both faces. This gives a large surface for gas exchange and a short distance for oxygen to diffuse. In mammals, blood picks up oxygen in the lungs. Most of the oxygen travels bound to haemoglobin. Carbon dioxide comes from respiring cells. Much of it is carried as bicarbonate dissolved in plasma after conversion that occurs mainly in red blood cells. A smaller amount is dissolved as carbon dioxide or bound to proteins.
+
+In the lungs oxygen joins haemoglobin to form oxyhaemoglobin. In a working muscle, cells use oxygen rapidly. The oxygen level around the blood falls and oxyhaemoglobin releases oxygen. It diffuses into the muscle cells. The same haemoglobin can pick up more oxygen on its next visit to the lungs.
 
 Compare how blood carries three materials in different forms.
 
@@ -3598,14 +3672,20 @@ Solution
 Plasma. It is the liquid medium in which urea is dissolved.
 
 Example (ii)
-A sample contains a normal volume of plasma but fewer red blood cells than usual. Which transport job is most directly affected?
+Blood samples A and B have equal volumes and the same number of red cells. Each red cell in B contains less haemoglobin than one in A. Which sample could carry more oxygen when fully loaded? Would the difference alone prevent glucose transport?
 Solution
-Carrying oxygen. Red blood cells contain most of the haemoglobin. Less haemoglobin gives the blood less capacity to bind and carry oxygen.
+Sample A can carry more oxygen because it contains more haemoglobin in total. Counting the cells alone misses that difference. Glucose travels dissolved in plasma, so a fall in haemoglobin does not by itself stop glucose transport.
 
 2. WHITE BLOOD CELLS AND PLATELETS
-White blood cells help defend the body. Some engulf and digest invading particles or microorganisms. Some lymphocytes make antibodies when they develop into antibody-secreting cells. Antibodies are proteins that recognise particular targets.
+White blood cells, or leucocytes, have nuclei and help defend the body. A phagocyte surrounds a foreign particle, encloses it and digests it. This is phagocytosis. Some B lymphocytes develop into plasma cells that release antibodies. An antibody is a protein that binds to a particular target, called an antigen. A plasma cell is a white blood cell. Blood plasma is the liquid carrying cells and dissolved substances.
 
-Platelets are small cell fragments that help plug a damaged blood vessel. Clotting also forms a mesh of the protein fibrin that traps cells and helps seal a wound. A fitting answer links platelets and clotting to reduced blood loss, and white blood cells to defence.
+Defence also involves chemical signals. For example, a cell affected by a virus can release proteins called interferons that help nearby cells resist viral multiplication.
+
+Platelets are small cell fragments. When a vessel is damaged, they stick to the injured area and to one another, forming a temporary plug. How does this plug become a stronger clot?
+
+Clotting factors in the blood act in a sequence. Calcium ions help several steps, including the conversion of prothrombin into the enzyme thrombin. Thrombin changes soluble fibrinogen into insoluble strands of fibrin. These strands form a mesh that traps blood cells and reinforces the plug. Vitamin K helps the liver make several working clotting factors, including prothrombin.
+
+The liquid left after blood clots is serum. It lacks fibrinogen because clotting converts this protein into fibrin. Serum still contains other proteins, including antibodies.
 
 Example (iii)
 Which blood components help form an early plug at a cut?
@@ -3613,9 +3693,9 @@ Solution
 Platelets. They gather at the damaged surface and help stop blood loss.
 
 Example (iv)
-A tissue sample shows one type of cell surrounding a foreign particle, while a blood sample shows a protein mesh. Explain the two actions.
+A sample forms a platelet plug but very little thrombin is produced. What happens to fibrinogen, and why is the plug likely to be weak?
 Solution
-A white blood cell can engulf the particle as part of defence. The mesh is fibrin and belongs to clotting. The mesh helps seal damaged vessels.
+Platelets can stick together at the damaged surface. With little thrombin, much of the fibrinogen stays dissolved. Fewer fibrin strands form to trap cells and strengthen the plug. A white cell engulfing a particle nearby is carrying out defence, a separate function.
 
 3. TISSUE FLUID AND LYMPH
 Tissue fluid is the liquid around body cells. Blood pressure moves some water and small dissolved substances out of capillaries. Blood cells and most large plasma proteins remain in the vessels. The fluid between cells allows oxygen and nutrients to move to the cells and wastes to move away.
@@ -3624,7 +3704,9 @@ Some fluid exchanges with the blood. Excess tissue fluid enters small lymph vess
 
 Trace excess fluid from the tissues back to the blood.
 
-At the entrance to a capillary bed, pressure pushes some water and small dissolved substances out into the gaps beside cells. Blood cells and most large plasma proteins stay inside the capillary. The fluid outside supplies cells and collects wastes. Some of it returns directly to blood and the remainder can enter lymph vessels. When following oxygen, follow a path from a red cell through plasma and tissue fluid to the receiving cell. When following excess tissue fluid, follow its route through lymph back to the bloodstream.
+Follow one drop of fluid. Inside a blood capillary it forms part of the plasma. Between the muscle cells it is tissue fluid. Inside a lymph vessel it is lymph. Lymph normally contains water, dissolved salts, some proteins and white cells, particularly lymphocytes. It usually contains very few red cells. Muscles squeeze the lymph vessels during movement. One-way valves keep the lymph moving towards veins near the neck.
+
+Now follow a meal. Inside each villus, a small finger-like projection of the intestine, blood capillaries take up amino acids and glucose. A tiny lymph vessel called a lacteal takes up much of the digested fat after the intestinal cells repackage it into particles. This is why lymph draining the intestine can look milky after a fatty meal.
 
 Example (v)
 What name is given to tissue fluid after it enters a lymph vessel?
@@ -3637,9 +3719,11 @@ Solution
 Excess tissue fluid may build up because less is returned through lymph vessels. The build-up can cause swelling.
 
 4. OPEN AND CLOSED CIRCULATORY SYSTEMS
-An open circulatory system pumps fluid into spaces where it bathes organs directly. In a grasshopper, a tubular heart and vessels move this fluid, called haemolymph. It returns to the heart through openings. The grasshopper also has air tubes called tracheae, which carry oxygen close to most tissues.
+An open circulatory system pumps fluid into spaces where it bathes organs directly. In a grasshopper, a tubular heart and vessels move this fluid, called haemolymph. The body space containing haemolymph is called the haemocoel. When the heart relaxes, haemolymph re-enters through small openings called ostia. A cockroach has a similar system. The grasshopper also has air tubes called tracheae, which carry oxygen close to most tissues.
 
 In a closed circulatory system, the circulating blood remains within vessels. Substances cross thin vessel walls to reach tissues. Earthworms, fish and mammals have closed systems. A fish has single circulation: heart → gills → body → heart. A mammal has double circulation: heart → lungs → heart → body → heart. Open and closed describe the path of the fluid. Single and double describe how often the circuit passes through the heart.
+
+A typical fish heart has two main chambers, one atrium and one ventricle. Blood leaving the gills goes straight to the tissues. It has already lost some pressure in the gill capillaries. In a mammal the blood returns from the lungs to the left side of the heart for another push before reaching the tissues.
 
 Compare the path of the fluid in an insect and a fish.
 
@@ -3649,9 +3733,9 @@ Solution
 Haemolymph. It leaves the major vessels and moves through spaces around organs.
 
 Example (viii)
-A fish has a closed system. Why is its circulation still called single?
+In animal X, blood flows in vessels from the heart to the gas exchange organ, then straight to the muscles and back to the heart. In animal Y it stays in vessels but returns to the heart between the gas exchange organ and the muscles. Classify each system.
 Solution
-Blood stays in vessels, so it is closed. One full trip goes from heart to gills to body, then back to the heart. It passes the heart once per complete trip.
+Both are closed because the blood stays in vessels. X has single circulation, like a fish. It passes through the heart once per complete trip. Y has double circulation, like a mammal. The second visit to the heart raises the pressure again before blood reaches the muscles.
 
 CHALLENGE EXAMPLES
 
@@ -3667,9 +3751,17 @@ A has an open transport system: the heart moves haemolymph around organs and bac
 
 DEFINITION OF TERMS
 Plasma — The liquid part of blood that carries dissolved substances.
+Erythrocyte — A red blood cell that carries oxygen using haemoglobin.
+Leucocyte — A white blood cell involved in defence.
+Biconcave — Curved inwards on both faces.
 Haemoglobin — The oxygen-binding protein in red blood cells.
 Platelet — A cell fragment that helps plug damaged blood vessels.
+Thrombin — The enzyme that converts soluble fibrinogen into fibrin.
 Fibrin — A protein that forms a mesh during clotting.
+Serum — The liquid remaining after blood has clotted.
+Phagocytosis — Engulfing and digesting particles inside a cell.
+Lacteal — A lymph vessel in an intestinal villus that absorbs fat particles.
+Haemocoel — The body space in which haemolymph bathes organs.
 Tissue fluid — Liquid surrounding body cells.
 Lymph — Fluid inside lymph vessels, much of which comes from excess tissue fluid.
 Haemolymph — The circulating fluid that bathes organs in an open system.
@@ -8113,6 +8205,8 @@ Malaria is caused by Plasmodium parasites. It usually spreads through bites from
 
 Anopheles mosquitoes need water for their immature stages. Rainfall and local water conditions can affect how many mosquitoes are present. Insecticide-treated bed nets help prevent bites while people sleep. Reducing unnecessary standing water can help where it is a local breeding source. Community malaria control can also include vaccination of eligible children and early testing and treatment through health services.
 
+In the malaria cycle, the malaria parasite is the disease-causing organism. A female Anopheles mosquito can transmit it when it bites. The mosquito and the parasite have different roles, so controlling one stage can interrupt the route. Sleeping under an insecticide-treated net reduces contact with biting mosquitoes. Reducing suitable breeding sites can help reduce mosquito populations. A sick person also needs appropriate diagnosis and treatment. In a question, connect the measure to the stage it addresses.
+
 Example (iii)
 Which organism directly causes malaria?
 Solution
@@ -8196,6 +8290,8 @@ The faecal–oral route occurs when an infectious agent passed in faeces reaches
 An infection’s incubation period is the time between infection and the appearance of symptoms. People who carry an agent may sometimes pass it on before they notice illness or without becoming visibly ill. Knowing the route helps choose prevention even when a person’s appearance gives little information about infection.
 
 Trace the route from unsafe sewage to exposure through drinking water.
+
+Trace the route in small steps. An infected person’s faeces can contaminate water or food if sanitation and hygiene are poor. Another person may then swallow an infectious agent in the contaminated material. Handwashing and safe disposal interrupt contamination. Treating or using safe water reduces exposure at the drinking stage. The term faecal–oral describes the route between hosts, while a bacterium or virus names the agent travelling along it.
 
 Example (i)
 Why is clear-looking water alone weak evidence that it is safe to drink?
@@ -8326,6 +8422,8 @@ A sexually transmitted infection, or STI, is an infection that can pass through 
 
 Correct and consistent condom use reduces the risk of many STIs. Testing and appropriate treatment through health services help prevent complications and further spread. Some infections can cause harm even when symptoms disappear. Gonorrhoea and syphilis have different bacterial causes and should be evaluated and treated by qualified health professionals.
 
+An infection is asymptomatic when a person has the infection without noticeable symptoms. That person may still be able to pass it on. Symptoms can help someone recognise that medical advice is needed, but their absence cannot establish that an infection is absent. Gonorrhoea and syphilis are bacterial infections. Testing and appropriate medical treatment help identify and address them.
+
 Example (v)
 Does the absence of visible symptoms rule out gonorrhoea or syphilis?
 Solution
@@ -8411,6 +8509,8 @@ Vaccination usually gives active immunity because the person’s own immune syst
 
 Follow the sequence from vaccination to a faster later immune response.
 
+A vaccine presents the immune system with a harmless form, part or instruction related to an infectious agent. The immune system responds and can form memory cells. If the person later encounters the agent, that memory can help the body respond more quickly. A vaccine is used before exposure or disease to build protection. Treatment addresses a person who is already ill. The specific vaccine and disease determine how much protection is produced.
+
 Example (iii)
 Why is immunity from vaccination called active?
 Solution
@@ -8492,6 +8592,8 @@ Identify whether the question asks about reducing exposure, preparing immunity, 
 Pollution is the harmful introduction or build-up of substances or forms of energy in the environment. A pollutant can be smoke in the air, unwanted oil in a river or excessive noise near homes. In this lesson, air, water and soil pollution are named by the part of the environment affected. A pollutant can move from one part to another. Rain, for example, can carry material from polluted ground into a stream.
 
 A source is where pollution starts. A pathway is how it travels. A receptor is the person, organism or habitat it reaches. This sequence helps you choose a control. Treating a waste discharge before it enters water controls the pollutant at its source. Preventing use of contaminated water limits exposure, while a clean-up may still be needed.
+
+Follow a pollutant from its source to its effect. A factory may release a gas into the air. People nearby can inhale it, and plants may be exposed through their leaves. A farm may wash excess nutrients into a stream. The source, route through the environment and affected organisms are separate parts of the explanation. A control such as reducing a discharge acts at the source, while a measure limiting contact acts later along the route.
 
 Example (i)
 Rain washes oil from a workshop yard into a stream. Name the source and pathway.
@@ -8592,6 +8694,8 @@ Sanitation includes safe management of human waste to protect health. Human wast
 
 Clean-looking surroundings can still contain hazards such as an underground sewage leak. Personal hygiene and public systems protect at different points. Handwashing reduces transfer from hands. Safe sewers, toilets and water supplies reduce contamination in the first place.
 
+Sanitation deals with safely managing human waste and the surroundings in which people live. If faeces enter an open water source, a disease-causing agent can reach someone who drinks that water. Toilets and safe sewage disposal reduce the chance of waste entering the source. Handwashing helps prevent transfer from hands to food. Clean drinking water is another part of prevention. Each measure interrupts a different step in the route.
+
 Example (i)
 How does handwashing before food preparation interrupt infection?
 Solution
@@ -8691,6 +8795,8 @@ A natural resource is something from the environment that people or other organi
 
 Non-renewable resources, such as crude oil and many mineral deposits, take so long to form that they cannot be replaced on a human time scale. Conservation includes avoiding unnecessary waste and using substitutes or recycling materials where possible. Recycling a metal can reduce the need for new mining. Burning a fuel consumes it, so its conservation depends more on using less or choosing another energy source.
 
+A resource is renewable when it can be replenished through natural processes on a relevant timescale, provided use does not exceed replacement indefinitely. A fish population can reproduce, but heavy fishing can still reduce it faster than it recovers. A mineral deposit forms over much longer periods than people use it and is treated as non-renewable. Conserving fish can involve protecting breeding populations, while recycling a metal reduces the need to extract more ore.
+
 Example (i)
 Why can a forest be renewable and still become scarce?
 Solution
@@ -8789,6 +8895,8 @@ Match the conservation method to what is threatened. Check whether the resource 
 A protected area is a defined place set aside and managed to conserve nature. A national park commonly protects ecosystems, species and natural features. It can support research, learning and regulated visits. A game reserve is an area managed to conserve wildlife and its habitat. The activities allowed in a particular park or reserve depend on its rules. A game reserve can protect plants and water sources as well as animals.
 
 A protected area can conserve the places animals use to eat, shelter and breed. A boundary alone does not provide those conditions. Staff and communities may need to monitor animals, limit harmful activities and work on threats outside the reserve such as fires or pollution entering from upstream.
+
+A protected area conserves organisms together with the places they need to feed, reproduce and shelter. Protecting a wetland, for example, can help fish, birds and plants that use different parts of the same habitat. Rules can limit activities that damage the area, and management can monitor both species and habitat condition. A reserve’s value includes the relationships among organisms as well as individual animals a visitor can see.
 
 Example (i)
 Why does protecting a nesting site help a bird population?
@@ -8906,6 +9014,8 @@ Discontinuous variation has distinct categories. In the usual ABO classification
 
 A recorded height may look like a separate category because the ruler rounds measurements to whole centimetres. Real heights can still fall between those marks, so height is continuous. In an ordinary ABO classification, an individual is placed into one group under the model. There is no blood group halfway between A and B. Make the distinction using the trait itself, then explain how the measurement or grouping affects what appears on the page.
 
+Imagine measuring the heights of twenty students. A student can be 150.2 cm or 150.7 cm tall, even if a ruler records both as 151 cm. Height can take many intermediate values and is continuous. In the usual ABO model, the blood-group categories are A, B, AB and O. A person is assigned to one category in that model, so the classification is discontinuous. Counting separate whole-number measurements does not turn an underlying continuous feature into a discontinuous one.
+
 Example (iii)
 Is height continuous or discontinuous variation?
 Solution
@@ -8922,6 +9032,8 @@ Frequency means how many observations fall in a category or interval. To compare
 A histogram shows the frequencies of measured values grouped into intervals. In an equal-width histogram the bars touch and their heights show the frequencies. The horizontal axis shows the values or intervals and the vertical axis shows the frequency. For a named category such as ABO blood group, a bar chart normally leaves spaces between bars because the categories are separate.
 
 Read the most frequent height interval and the number of measurements in the histogram.
+
+Suppose five heights are 149, 150, 152, 155 and 157 cm. For the interval 150 to less than 155 cm, count 150 and 152, giving a frequency of 2. The height 155 starts the next interval, 155 to less than 160 cm. Decide which boundaries are included before you count, so that each measurement enters exactly one group. On a histogram, position gives the height interval and the height of an equal-width bar gives its frequency.
 
 Example (v)
 A height histogram has bar heights of 2, 5, 8, 4 and 1. How many measurements were recorded?
@@ -9007,6 +9119,8 @@ Phenylthiocarbamide, usually shortened to PTC, is a substance that tastes bitter
 
 A class table may group results as taster and non-taster. These are categories based on a particular observation. Two tasters may still report different strengths of bitterness. For exam questions, classify the recorded response as requested and avoid assuming that a two-category table identifies one exact genotype for everybody.
 
+To interpret a tasting test, first ask what is being measured. One person may report a bitter taste and another may report little or none. This is a difference in sensitivity to the chemical. An observation is the response reported in that test. Explaining why the responses differ requires further evidence about genes, other biological factors and the test conditions. Use the same concentration and method when comparing responses.
+
 Example (iii)
 What sense is compared in an observation of PTC tasting?
 Solution
@@ -9023,6 +9137,8 @@ ABO blood groups depend on marker molecules called A and B antigens on red blood
 In a simplified model of red-cell transfusion, compare donor red-cell antigens with recipient plasma antibodies. If an antibody binds to an antigen it recognises, it can cause agglutination, or clumping, and a harmful reaction. On ABO alone, group O red cells have neither A nor B marker, and a group AB recipient usually has neither anti-A nor anti-B. Actual transfusion involves checks by a blood service, including the RhD group, other relevant factors and compatibility testing. Rules for donated plasma differ from rules for donated red cells.
 
 Compare antigens on red cells with antibodies usually present in plasma.
+
+Picture a donor red cell entering a recipient’s blood. The cell can carry A markers, B markers, both or neither. In the usual ABO model, the recipient’s plasma may contain antibodies that bind to an unfamiliar marker. Binding can cause cells to clump. For a group A recipient, the usual plasma antibody is anti-B, so donor cells carrying B are incompatible in this model. Real transfusions also require RhD assessment and clinical compatibility testing.
 
 Example (v)
 In the ABO model, what A or B antigens are found on group AB red cells?
@@ -9107,6 +9223,8 @@ A chromosome is a long DNA molecule packaged with proteins. In plants and animal
 
 Follow the relationship from a cell nucleus to a chromosome, DNA and a gene.
 
+Follow the relationship from large to small. A human cell nucleus contains chromosomes. Each chromosome consists of DNA packaged with proteins. Along that DNA are many stretches, including genes. A gene’s position is its locus. At the corresponding locus on the two chromosomes of a pair, the DNA sequence can be the same or can differ. Those alternative versions are alleles. A gene is therefore a part of the DNA on a chromosome.
+
 Example (iii)
 Does one chromosome usually carry one gene or many genes?
 Solution
@@ -9123,6 +9241,8 @@ DNA usually has two strands twisted into a double helix, like a twisted ladder. 
 The order of bases carries information. When DNA is copied before cell division, each strand can act as a guide to build a complementary strand. In a simple diagram, the complementary sequence written directly opposite A C T G is T G A C. The strands run in opposite directions. A question that uses arrows or numbered ends may ask you to read one strand in reverse order.
 
 Read the base pairs and the sugar–phosphate backbones.
+
+Imagine unzipping a short section of the DNA ladder. A base on one strand matches a particular base on the other. Opposite A is T, and opposite C is G. For a strand written A–C–G–T, the bases directly opposite are T–G–C–A. The sugar and phosphate form the outside of each strand. The base sequence carries information, while the pairing rule helps explain how a complementary strand can be built.
 
 Example (v)
 Which DNA base pairs with cytosine?
@@ -9212,6 +9332,8 @@ Follow the chromosomes through the two meiotic divisions.
 
 Keep a separate count of chromosomes and chromatids. Imagine one cell contains just one pair of homologous chromosomes. After DNA is copied, there are two chromosomes, each made of two joined chromatids. In the first division, the homologues go to different cells, so each cell has one duplicated chromosome. In the second division, sister chromatids separate. Each resulting cell gets one unduplicated chromosome. This is why doubling the DNA before division does not give the parent an extra set of homologous chromosomes.
 
+Begin with a cell containing one homologous pair, one chromosome from each parent. After DNA is copied, each chromosome consists of two joined sister chromatids. In meiosis I, the homologues go to opposite cells. In meiosis II, the sister chromatids separate. The result is four cells with one chromosome from the original pair. Copying DNA makes chromatids, so it doubles the DNA content before division while the cell still has the same number of chromosomes.
+
 Example (iii)
 What normally separates during meiosis I, homologous chromosomes or sister chromatids?
 Solution
@@ -9226,6 +9348,8 @@ Each cell usually has four chromosomes. Each chromosome still has its sister chr
 Segregation is the separation of the two alleles of a gene into different gametes. If a parent is Aa, a typical gamete carries A or a at that locus. A parent that is AA passes A in every typical gamete for that gene. This explains which allele a gamete can contribute without requiring a prediction about exactly which gamete will take part in fertilisation.
 
 Different chromosome pairs can line up in different ways in meiosis I. This is called independent assortment. It can give different combinations of alleles for genes on different chromosome pairs. During early meiosis, corresponding pieces can also be exchanged between non-sister chromatids of homologous chromosomes. This is crossing over. It can produce new combinations of existing alleles. Genes close together on the same chromosome tend to be inherited together more often than genes that assort independently.
+
+A parent with Aa has A at the gene position on one homologue and a on the other. When the homologues separate, an ordinary gamete receives A or a. That is segregation. Independent assortment describes how different chromosome pairs can line up relative to one another. Crossing over is an exchange between corresponding parts of homologous chromosomes. It can produce a new combination of alleles on a chromosome. Each term answers a different question about how variation reaches gametes.
 
 Example (v)
 What allele types can a typical Aa parent make at this gene?
@@ -9294,6 +9418,8 @@ A monohybrid cross follows the inheritance of one characteristic. In this lesson
 
 The genotype is the allele combination, such as Tt. The phenotype is the characteristic observed, such as tall growth. TT and tt are homozygous because the two alleles match. Tt is heterozygous because its alleles differ. A recessive allele can pass to offspring even when its effect is hidden in a heterozygote. Dominant and recessive describe how a pair of alleles affects a phenotype. They tell you nothing about how common those alleles are.
 
+Think of the gene as a place in the instructions for plant height. In the simplified pea example, each plant has two copies at that place, one from each parent. T and t are alternative versions at that same place. A capital and a small letter are used to show how the versions behave together in this model. They are still versions of the same gene. If a Tt plant makes a gamete, it does not pass both letters together. Each ordinary gamete receives one of them.
+
 Example (i)
 A pea plant has one T allele and one t allele. State its genotype and phenotype.
 Solution
@@ -9308,6 +9434,8 @@ No. The numbers describe how common each phenotype is in that garden. To decide 
 During gamete formation, the two alleles of a gene separate. This is Mendel’s law of segregation. Each gamete receives one allele for that gene. A TT parent makes T gametes only. A tt parent makes t gametes only. A Tt parent makes both T and t gametes, with each allele expected in about half the gametes. Fertilisation joins one gamete from each parent, restoring a pair of alleles in the offspring.
 
 Mendel used pea plants with clear differences for certain characteristics. A true-breeding tall line gives tall offspring when self-fertilised under the same growing conditions in this model. Its genotype is TT. The parental generation is P, its offspring are F₁, and the offspring of an F₁ self-cross or a cross between F₁ individuals are F₂.
+
+Work through the generations slowly. Start with pure-breeding parents TT and tt. Write T below the first parent and t below the second because these are their gametes. Join one letter from each parent to obtain Tt for every F₁ offspring. If two F₁ plants are crossed, each can supply either T or t. The F₂ results depend on which two gametes meet. The word generation tells us where an individual belongs in this sequence, while the letters give its genotype.
 
 Example (iii)
 Cross TT with tt. What does each parent contribute, and what are the F₁ plants?
@@ -9397,6 +9525,8 @@ Every gamete carries one allele for shape and one allele for colour. A plant wit
 
 Follow each shape allele to the two possible colour alleles.
 
+Separate the genotype into two pairs before making a gamete. From Rr, choose either R or r. From Yy, choose either Y or y. Match R with both choices of colour, giving RY and Ry. Then match r with both choices, giving rY and ry. Each result contains two letters because it carries one allele for each of two different genes. Writing Rr as a gamete would give two shape alleles and leave out the colour allele.
+
 Example (i)
 What gametes can RRYy produce?
 Solution
@@ -9443,6 +9573,8 @@ Rr × RR gives Rr with probability 1/2. Yy × Yy gives YY with probability 1/4. 
 In a dihybrid test cross, an individual showing both dominant traits is crossed with a plant recessive for both genes, rryy. The tester always supplies ry. This makes the test offspring reveal which gametes the unknown parent supplied. An RY gamete gives round yellow, Ry gives round green, rY gives wrinkled yellow and ry gives wrinkled green. A double heterozygote gives four roughly equal classes in the independent-assortment model.
 
 Genes close together on the same chromosome often travel together. This is called genetic linkage. If some classes are much more frequent than others in a well-controlled test cross, check which alleles were together in the parents. Unequal survival or sampling can also affect observed counts, so the numbers are evidence to interpret.
+
+Consider a tester that always contributes ry. If a seed is round and green, the tester supplied r and y, so the other parent must have supplied R and y. Its gamete was Ry. If a seed is wrinkled and yellow, the other gamete was rY. This is why a recessive tester helps reveal gametes from the unknown parent. For independent genes, the four gamete types of RrYy are expected equally often. If the genes are linked, their arrangement on the chromosomes matters.
 
 Example (vii)
 What offspring classes would RRYy × rryy produce?
@@ -9494,6 +9626,8 @@ Probability is a number from zero to one that describes the chance of an outcome
 
 An expected proportion describes what the model predicts across many repetitions. A small group may differ from the expected ratio. For example, a cross with a 1/4 chance of a short seedling can produce four tall seedlings in a row. Each fertilisation is treated as a fresh event in the simple model.
 
+Take the four equally likely cells for Tt × Tt: TT, Tt, Tt and tt. The two Tt cells represent different routes to the same genotype, so both count. There is one tt cell out of four, giving a probability of 1/4. Out of 80 offspring, the expected number is the total multiplied by that probability: 80 × 1/4 = 20. Expected means the long-run prediction. The next four seeds are not required to contain exactly one tt.
+
 Example (i)
 How many short plants are expected among 80 offspring from Tt × Tt?
 Solution
@@ -9525,6 +9659,8 @@ Mutually exclusive outcomes cannot both happen in the same trial. Add their prob
 Read the two paths that give exactly one short plant.
 
 For two offspring, exactly one short plant can occur in two orders. Short then tall has probability (1/4) × (3/4) = 3/16. Tall then short has probability (3/4) × (1/4) = 3/16. These outcomes cannot occur together, so the answer is 6/16. At least one short includes one more outcome, short then short. Its answer is therefore 7/16, which you can check by subtracting the probability of two tall plants from one.
+
+First decide what the phrase asks you to count. Exactly one short plant among two includes short–tall and tall–short. At least one also includes short–short. To use the complement for at least one, remove every outcome with no short plant. Since the chance of a tall plant is 3/4, the chance of two tall plants is (3/4) × (3/4) = 9/16. Subtract from 1 to get 7/16. The order of the question determines which paths enter the calculation.
 
 Example (v)
 In Tt × Tt what is the probability that a single offspring is either TT or tt?
@@ -9591,6 +9727,8 @@ Sex chromosomes help guide sexual development. In the usual human XX/XY inherita
 
 Follow the egg’s X and the two kinds of sperm.
 
+The two sex chromosomes separate when gametes form. In the usual classroom model, each egg carries X because the egg-producing parent has XX. An XY sperm-producing parent makes X-bearing and Y-bearing sperm. Fertilisation restores a pair. Joining X from the egg with X from sperm gives XX. Joining X from the egg with Y from sperm gives XY. A Punnett square records these possibilities for one fertilisation. It does not predict the order in which children will be born.
+
 Example (i)
 Which two combinations can form when an X-bearing egg is fertilised in the usual XX/XY model?
 Solution
@@ -9605,6 +9743,8 @@ About 1/2. The earlier outcomes do not change which sperm fertilises the next eg
 An X-linked gene is located on an X chromosome. For an X-linked gene with no corresponding allele on the Y, an XY individual usually has just one copy. One recessive allele on that X is therefore enough for the recessive phenotype in the simplified model. An XX individual with one dominant and one recessive allele is usually described as a carrier in such exam crosses. Two recessive copies give the recessive phenotype. Red–green colour vision deficiency and some common forms of haemophilia are familiar examples of X-linked inheritance.
 
 Write Xᴺ for an X carrying the typical allele and Xⁿ for an X carrying the recessive allele in the examples. Write Y by itself because it has no corresponding allele at the gene position being tracked. XᴺXⁿ is the heterozygous carrier genotype. XⁿY shows the recessive phenotype in the model.
+
+Keep the small allele symbol attached to its X chromosome throughout the cross. For XᴺXⁿ, the two possible eggs are Xᴺ and Xⁿ. For XᴺY, the possible sperm are Xᴺ and Y. An XⁿY child received Xⁿ in the egg and Y in the sperm. An XᴺXⁿ child received one X from each parent. This tracing is clearer than writing N and n alone, because it shows which chromosome carries the gene.
 
 Example (iii)
 Which parental chromosome carries the allele in an XⁿY offspring?
@@ -9705,6 +9845,8 @@ Follow the cross from the chosen parents to repeated tests of their offspring.
 
 Breeding goals can require traits that do not first appear together. Say an early line and a resistant line contribute different useful alleles. If resistance requires two recessive copies, the F₁ may carry the resistance allele while appearing susceptible. In future crosses, some descendants can receive two copies. Track the alleles through each generation before looking at the field measurements. A breeder must then confirm that the plants picked for one useful feature also meet the other goal.
 
+Work from the breeding goal backwards. If a farmer needs early maturity and disease resistance, measure each trait in the parents and later in their offspring. Cross the chosen parents, then raise and record the resulting plants. Some useful alleles can be carried without the desired trait showing in the first generation. Selfing or crossing offspring can produce new combinations. Select plants that show both traits and test their descendants again, because a single successful plant does not establish that its offspring will perform consistently.
+
 Example (iii)
 Variety A matures early but is susceptible to leaf disease. Variety B matures late but resists it. What should the breeder look for among the descendants of A × B?
 Solution
@@ -9734,6 +9876,8 @@ The F₁ plants pass either T or t into their gametes. Combining two t gametes p
 A field trial tests varieties under actual growing conditions. A fair comparison uses similar management and comparable plots. Allocate both varieties by chance within each set of similar plots, then repeat across several sets. If variety A grows only on the wetter side and B only on the drier side, a yield difference could come from water availability or from the variety. Repeating trials across sites or seasons shows where a variety performs well and where it does poorly. The same variety can respond differently in dry and wet locations.
 
 Yield is only one breeding aim. A farmer may prefer dependable yield in dry years, lower grain losses after harvest or faster maturity. A breeding decision needs measurements that match the farmer’s goal.
+
+A trial compares varieties fairly when the important conditions are as alike as the investigation can make them. Give plots comparable areas, soil preparation and care. Grow each variety in several plots rather than relying on one. A low yield in one plot could result from waterlogging or uneven soil rather than the variety alone. Repeat the comparison at different sites or in different seasons if the goal is to know whether the result holds in those conditions. Record the harvest per hectare so that plots of different sizes can be compared.
 
 Example (vii)
 A variety yields 4, 5 and 6 tonnes per hectare in three comparable plots. What is the mean yield?
@@ -9802,6 +9946,8 @@ Compare how related and less related parents may share alleles.
 
 Inbreeding changes the chance of receiving matching copies from a common ancestor. It does not need to create a new allele. If two relatives both turn out to be Bb, their cross gives the same 1/4 probability of bb as a cross between any two Bb individuals. The role of relatedness comes earlier. It raises the chance that an untested pair from the same family both carry the same recessive allele. Keep those two questions separate when reading a breeding problem.
 
+Suppose a common ancestor carried an allele b. Two descendants can each inherit b without showing a recessive condition if each also has B. When those related descendants mate, an offspring may receive b from both. In the Bb × Bb model, the four equally likely outcomes are BB, Bb, Bb and bb, so one quarter are expected to be bb. Relatedness increases the chance of sharing an ancestor’s allele. Once both parental genotypes are known, the Punnett square gives the same prediction for any Bb × Bb pair.
+
 Example (iii)
 What happens to homozygosity over generations of close inbreeding?
 Solution
@@ -9816,6 +9962,8 @@ Both are Bb and can pass b. In Bb × Bb, the chance of receiving b twice is (1/2
 Outbreeding means mating individuals less closely related than the usual members of the population being considered. This may include mating unrelated animals within a breed, often called outcrossing, or mating individuals from different breeds, called crossbreeding. Crossbreeding can combine useful traits from different breeds. It can also produce hybrid vigour for some traits, such as survival or fertility. Results depend on the parents, the trait and the environment.
 
 Outbreeding can make harmful recessive pairs less frequent if the parents are unlikely to share those alleles. It can also make offspring less uniform for some traits or break up a useful combination of alleles in later generations. A cross should be judged by the performance and health of the animals in the target environment.
+
+Imagine one cattle breed produces well in cool conditions while another is adapted to local heat. A breeder may cross them and measure both milk yield and health of the offspring in the intended environment. The cross may combine useful contributions and may show hybrid vigour for a trait. It still needs testing because the offspring do not automatically inherit every desirable feature. Keep parentage records as well as performance data so the breeder can tell which cross produced the result.
 
 Example (v)
 Choose the term for mating two unrelated goats from the same breed and then for mating a goat from breed A with one from breed B.
@@ -9886,6 +10034,8 @@ Write possible genotypes before predicting a cross. Group A can be IᴬIᴬ or I
 
 Suppose one parent is group A and the other group O. The group O parent supplies i. If the group A parent is IᴬIᴬ, all children in the school model receive Iᴬi and are group A. If that parent is Iᴬi, the other possible child genotype is ii, giving group O. The A phenotype alone cannot tell you which cross applies. List possible genotypes, then use any stated family information to choose between them.
 
+The population can have three common ABO alleles, while one person still receives only two in the usual model. Take a group A parent with Iᴬi and a group B parent with Iᴮi. Write the first parent’s possible gametes as Iᴬ and i, and the second parent’s as Iᴮ and i. Joining them gives IᴬIᴮ, Iᴬi, Iᴮi and ii. These represent AB, A, B and O. Both parents contribute i in the O outcome; neither parent needs to have group O themselves.
+
 Example (i)
 A parent with group AB and a parent with group O have a child. Which blood groups are possible in the usual model?
 Solution
@@ -9915,6 +10065,8 @@ Evidence that she has been sensitised and has made anti-D antibodies, such as fi
 Haemoglobin is the protein in red blood cells that carries oxygen. In the classroom A/S model, A represents the common haemoglobin A allele and S represents the haemoglobin S allele. AS is sickle-cell trait. Most people with the trait do not have the usual symptoms of sickle-cell disease, and they can pass S on. SS is a form of sickle-cell disease known as sickle-cell anaemia. Some other allele combinations can also cause sickle-cell disease. Under certain conditions, haemoglobin S can contribute to red blood cells becoming rigid and curved. This can affect blood flow.
 
 Follow the A and S alleles from two parents who have sickle-cell trait.
+
+A child receives one haemoglobin allele from each parent. In AS × AS, label each parent’s gametes A and S, then combine one from each side. AA occurs by one route, AS by two routes, and SS by one route. Therefore the model predicts 1/4 AA, 1/2 AS and 1/4 SS for each pregnancy. These are probabilities, so a family with four children need not have exactly one child in each quarter. Other haemoglobin variants exist, and actual results require appropriate testing.
 
 Example (v)
 What are the three genotypes and their expected proportions in AS × AS?
@@ -9981,6 +10133,8 @@ Biotechnology is the use of organisms, cells or biological molecules to make pro
 
 Insulin is a hormone that helps regulate blood glucose. In biotechnology, living production cells can make human insulin. The medicine is the purified product, which is checked for quality. Recombinant methods can also supply some forms of interferon, a protein involved in cell signalling, and some enzymes used in medicine or industry.
 
+A production cell is a small living factory. Scientists provide suitable genetic instructions to production cells, which can then make a useful protein as they grow. The protein is collected, purified and checked before use. In recombinant insulin production, the useful product is insulin. The cells are used during manufacture. A student can trace the sequence as genetic instructions → production cells make protein → purification and quality checks → medicine.
+
 Example (i)
 Why does a cell making a protein need the information in a gene?
 Solution
@@ -10027,6 +10181,8 @@ No. Liver cells are body cells. Inheritance usually passes through egg and sperm
 Biosafety means practices and safeguards aimed at protecting people and the environment from harm connected to biological research and its applications. Risk assessment considers what harm is possible, how likely exposure is, how serious the effect could be and whether suitable safeguards are available. For a food crop, relevant questions include changes in food composition and possible allergic reactions. For environmental use, questions can include effects on other organisms and whether a trait could move to related plants by pollination. Which questions matter depends on the particular use.
 
 Evidence can include comparisons with an appropriate crop or treatment, results from more than one setting and follow-up after introduction. Potential benefits, such as reduced crop loss, should be evaluated along with possible costs and risks. A useful answer names measurable outcomes and links them to the claim.
+
+A risk question has several parts. First state a possible effect, such as a trait spreading by pollen to a compatible relative. Next ask whether contact can occur in the proposed location and what the consequence would be. Then identify evidence that could address those questions, such as measuring cross-pollination under relevant conditions. A crop developed to resist one pest has a specific intended benefit. The assessment should examine its particular trait and use, because a single broad label does not supply the result.
 
 Example (vii)
 A crop is proposed for a region where it has closely related wild plants. What environmental question can researchers ask?
@@ -10095,6 +10251,8 @@ Lamarck proposed that using an organ repeatedly could strengthen or enlarge it, 
 
 Exercise can strengthen muscles during an individual’s life. The strength gained through a person’s training is an acquired characteristic. Lamarck’s proposal about routine inheritance of such acquired changes does not explain ordinary genetic inheritance. His historical contribution was to argue that species change over time and to propose a mechanism.
 
+In the familiar giraffe illustration, Lamarck’s proposal has two steps. First an individual stretches to reach food and its neck becomes longer during its life. Second that acquired length is passed to offspring. The second step is essential to the proposed explanation of change across generations. A comparison must therefore look for inherited changes in descendants, not just a change measured in the parent during its lifetime.
+
 Example (iii)
 In the familiar Lamarckian explanation, what would happen to a structure repeatedly used for feeding?
 Solution
@@ -10109,6 +10267,8 @@ Compare muscle strength before and after training to see changes during life. Co
 Darwin explained adaptation by natural selection. Individuals in a population already differ. Some differences are inherited. If a heritable difference helps its bearers leave more surviving offspring in a particular environment, the difference can become more common. Alfred Russel Wallace independently developed a similar explanation.
 
 In the classroom giraffe illustration, neck length already varies, and some of the variation is inherited. If individuals with longer necks obtain more food and leave more offspring in the stated environment, longer-neck variants may increase over generations. This illustration is a model of the reasoning. It does not settle all the scientific questions about how giraffes evolved.
+
+Start with a population in which neck length varies and some of the variation is inherited. In the example, suppose food is easier for longer-necked animals to reach and those animals leave more surviving offspring. Their offspring can inherit the traits contributing to longer necks. Over generations the population may contain a greater proportion of those variants. The explanation follows differences among individuals and their reproductive success, then asks how the population changes.
 
 Example (v)
 Under Darwin’s explanation, when do inherited differences in neck length enter the story?
@@ -10177,6 +10337,8 @@ Natural selection can occur when individuals vary, some variation is inherited, 
 
 An allele is one version of a gene. An allele frequency is the fraction of copies of the gene that are that allele. Selection acts through differences in the traits individuals show. It can change the frequencies of the alleles passed to future generations.
 
+Use three questions in order. Do members of the population differ in a trait? Can some of that difference be inherited? Do individuals with different inherited forms leave different numbers of surviving offspring in the conditions described? If all three are supported, the frequency of the inherited forms can change through selection. For example, inherited camouflage can affect how often insects are seen by birds, which can influence survival to reproduction.
+
 Example (i)
 A flock produces far more chicks than the local food supply can support. How can this affect natural selection?
 Solution
@@ -10208,6 +10370,8 @@ The dark form starts at 24/120 × 100 = 20%. Later it is 64/160 × 100 = 40%. Th
 Evolutionary fitness describes an individual’s relative contribution of offspring to later generations. Bigger or faster organisms are only favoured when those traits help them leave more descendants in the stated setting. A trait that is useful under one condition can be costly in another. For example, a thick coat can reduce heat loss in the cold and make cooling harder in warm weather.
 
 Look for reproductive data if an exam asks which form is selected. If only survival data are given, explain how survival might lead to differences in reproduction and what evidence would confirm the link.
+
+A trait may help an animal survive but matter to evolution only through its contribution to later generations. Suppose five individuals with one inherited form leave ten surviving offspring in total, while five with another form leave five. The first group contributes twice as many offspring in this example. The comparison refers to that environment and measurement period. A change in food, predators or climate can change which inherited features help reproduction.
 
 Example (v)
 Two birds of equal age survive the same length of time. Bird A leaves three offspring that reproduce, while bird B leaves one. Which shows greater fitness by this measure?
@@ -10276,6 +10440,8 @@ Use the three undisturbed rock layers to compare relative ages.
 
 Some organisms rarely fossilise. Soft bodies may decay, and a site can lose layers to erosion or be changed by folding. Fossil evidence is therefore incomplete. Still, repeated patterns from different sites can show when groups appeared, changed or became extinct.
 
+Imagine three undisturbed layers of sediment laid down one above another. A shell found in the bottom layer was buried before the top layer formed, so it is older than a fossil in that top layer. The order gives relative age. It does not give an exact number of years. If rock layers have been folded, overturned or disturbed, investigate the history of the site before applying the simple lower-is-older rule.
+
 Example (i)
 In an undisturbed sequence, a fossil lies below another fossil. Which is usually older?
 Solution
@@ -10307,6 +10473,8 @@ Their forelimb skeletons are homologous as inherited vertebrate limbs. Their spe
 Comparative embryology studies how embryos of different organisms develop. Early vertebrate embryos share features such as a developing notochord and pharyngeal arches. A notochord is a flexible supporting rod early in development. Pharyngeal arches are repeated structures near the developing throat. They contribute to different structures as embryos grow, from gill supports in many fishes to parts of the jaw, ear and throat in humans. Shared developmental patterns support common ancestry.
 
 Comparative physiology studies how bodies work. For example, humans, birds and many other animals use haemoglobin to carry oxygen, and their related haemoglobin proteins can be compared. A general function alone can be widespread or evolve in more than one way. Similar details of structure, development and chemistry give stronger evidence in combination.
+
+Early vertebrate embryos share some developmental structures, including pharyngeal arches. These are structures in the developing head and throat region. As development proceeds, their tissues contribute to different adult parts in different groups. In many fishes they contribute to structures supporting the gills. In humans they contribute to parts of the jaw, ear and throat. Comparing both the shared early structure and its later development helps explain why embryology is useful evidence.
 
 Example (v)
 What does the presence of pharyngeal arches in different vertebrate embryos suggest?
@@ -10373,6 +10541,8 @@ A mutation is a lasting change in DNA. A mutation can introduce a new allele. Fo
 
 Recombination produces new combinations of existing genetic material, for example when corresponding chromosomes exchange segments during meiosis. Fertilisation also brings together combinations from two gametes. Mutation can create a new allele, while recombination can put existing alleles into new combinations. Mutation does not produce a needed change merely because a population faces a challenge.
 
+Suppose a gene originally has two versions, A and a. A mutation can change DNA and introduce another version, which we might call a new allele. Recombination can instead rearrange existing versions into new combinations as chromosomes exchange corresponding segments during meiosis. A new pairing of A with an allele of a second gene does not by itself show that A was newly created. Both processes can contribute to variation available in a population.
+
 Example (i)
 A new inherited DNA change gives some flowers white petals where earlier flowers were purple. What created that new version of the gene?
 Solution
@@ -10421,6 +10591,8 @@ No. The agreement among several comparisons gives stronger support to A and C in
 Speciation is the formation of new species. For many sexually reproducing organisms, a useful test is whether populations have become reproductively isolated. Reproductive isolation means that interbreeding or production of fertile offspring is prevented or strongly limited. A river or other barrier can reduce gene flow while populations undergo different mutations, selection and drift. A barrier alone does not prove that new species have formed.
 
 If populations meet again, they may still interbreed. Alternatively, different mating times, signals or other inherited changes may prevent gene exchange. The resulting pattern is a branching history. It describes shared ancestry and divergence without arranging living species from lowest to highest.
+
+A river may divide a population and reduce mating between the groups. Different inherited changes, selection pressures and chance events can then alter their allele frequencies over many generations. If the groups meet again and can still mate and produce fertile offspring, geographic separation alone has not established reproductive isolation. If inherited differences prevent successful interbreeding, that is evidence for reproductive isolation. The river explains reduced contact, while the mating evidence helps answer the species question.
 
 Example (vii)
 Two populations have been separated by a mountain but mate readily and produce fertile offspring when brought together. Does separation alone establish speciation?
@@ -10487,6 +10659,8 @@ Alcohol slows activity in parts of the nervous system. It can impair judgement, 
 
 Relate each effect to a situation. Slower reaction time can increase road risk. Problems with attention can make schoolwork harder. A substance can cause immediate harm even before dependence develops.
 
+Match the substance with the body function affected in the question. Alcohol can impair judgement and coordination, making a response to a road hazard slower. Tobacco smoke can damage the lungs, while nicotine can produce dependence. Misused opioids can slow breathing. These outcomes affect different body functions, so identify the evidence in the situation before choosing an answer.
+
 Example (iii)
 Why can alcohol increase the risk of a road accident?
 Solution
@@ -10519,6 +10693,8 @@ Repeated inability to control use and continued use despite harm indicate a prob
 Prevention includes accurate health education, practising how to refuse pressure, safe storage of medicines, and access to trustworthy adults and health services. Family and school support can help someone discuss a problem early. A health worker can assess the situation and guide care. Policies such as restrictions on sales to minors can help reduce availability to young people.
 
 Support works best when a person can ask for help without being shamed. If someone collapses or has trouble breathing after taking an unknown substance, treat it as an emergency and get emergency medical help immediately.
+
+Prevention can occur at different points. Accurate information and practice refusing pressure can help a student avoid taking an unknown tablet. Safe storage reduces access to another person’s medicines. A trusted adult or health worker can help someone who is struggling with use. If a person has collapsed or is having difficulty breathing after taking an unknown substance, get emergency medical help immediately.
 
 Example (vii)
 A student is offered tablets at school and is unsure what they contain. What two prevention actions fit this situation?
@@ -10586,6 +10762,8 @@ Fermentation is a way in which cells obtain energy from sugars without depending
 A substrate is the material that a biological process acts on. For yeast in dough the substrate includes available sugars. For yoghurt bacteria a key substrate is lactose. A starter culture in food production is a known preparation of useful microorganisms that starts the intended change.
 Compare the organism, the main useful product and the food effect.
 
+A substrate is the material used in a process. In bread dough, yeast acts on available sugars and releases carbon dioxide. Bubbles of this gas expand through the dough, helping it rise. In yoghurt production, selected bacteria act on some lactose in milk and produce lactic acid. The increased acidity changes milk proteins, helping the mixture thicken. For each example name the organism, its starting material, the product and the practical effect.
+
 Example (iii)
 Which product of yeast fermentation helps make bread porous?
 Solution
@@ -10615,6 +10793,8 @@ The test helps identify the cause of the current problem. Breeding changes the i
 Lactase breaks lactose into simpler sugars and can help produce low-lactose milk. Pectin is a substance found in plant cell walls. Pectinase breaks it down and can help release or clarify fruit juice. In pharmaceuticals, cells may be used to make protein medicines such as recombinant human insulin. The protein product must meet standards for identity, purity and activity. Interferons are signalling proteins, and some are made as pharmaceutical products.
 
 In exam cases, identify whether the desired output is a food, a processed ingredient, a medicine, more plants or information from a test. Then explain how the organism or molecule contributes to that output.
+
+An enzyme speeds up a particular reaction. Lactase acts on lactose, the sugar in milk, so it can be used to make milk lower in lactose. Pectinase acts on pectin found in plant material and can help with fruit juice processing. Recombinant insulin is a protein medicine produced using cells with suitable instructions. In each case identify the biological material that does the work and the product people want.
 
 Example (vii)
 Which enzyme is better suited to breaking down pectin in fruit juice, lactase or pectinase?
@@ -10666,6 +10846,8 @@ Height is the vertical distance from the standing surface to the top of the head
 
 If comparing classmates, use a similar age group. Use voluntary participation and replace names with anonymous labels, or use a fictional dataset. Record the unit and precision beside each measurement. Height and mass can still vary for several reasons within a same-age group.
 
+When measuring height, place the scale upright on a level surface. The learner stands without shoes, upright, with the head level, and the headpiece touches the crown. Record the result in centimetres. To measure body mass, put the scale on a firm level surface, check that it reads zero and record in kilograms. Repeating a reading using the same method can help reveal a recording error. Compare measurements taken using consistent units and conditions.
+
 Example (i)
 A tall learner was measured in thick shoes and another without shoes. What should be changed?
 Solution
@@ -10712,6 +10894,8 @@ The total is 2 + 5 + 7 + 2 = 16. The two highest-mass intervals are the last two
 The modal class is the interval with the highest frequency. A modal class gives a range, rather than an exact most frequent reading. A histogram can help compare the shape of two groups. To compare them fairly, use the same intervals and measurement methods. If the groups have different sample sizes, compare proportions or percentages in matching intervals.
 
 A group pattern cannot diagnose health or explain why the values differ. Use the data to describe the recorded distribution. If two histograms were plotted separately from the same learners, individual paired records are still needed to tell whether taller learners in that group tended to have higher masses.
+
+If two classes have different sizes, compare the proportion in the chosen interval. Nine out of sixteen is 9/16 = 56.25%. Fifteen out of forty is 15/40 = 37.5%. The second class has more students in the interval, but the first has a larger share of its class there. The total size of each group is the denominator. Write it before comparing the percentages.
 
 Example (vii)
 A class has eight measurements in 145 to less than 150 cm and five in 150 to less than 155 cm. Which class has the higher frequency?
@@ -10779,6 +10963,8 @@ Many early land plants faced drying and needed support and transport. Bryophytes
 Seed plants evolved pollen and seeds. Pollen allows male reproductive material to reach the female structures without sperm needing a film of external water to reach the female structures. A seed protects an embryo and can contain a food supply. Gymnosperms such as cycads have seeds unenclosed by an ovary. Angiosperms have flowers and form seeds inside an ovary, which develops into a fruit.
 Compare vascular tissue, pollen and seeds across four plant groups.
 
+Compare the functions as well as the names. Mosses lack the true xylem and phloem present in ferns and seed plants. Xylem moves water and also helps support a plant. Ferns reproduce using spores and their sperm require a film of water to reach eggs. Seed plants have pollen and seeds. Pollen carries the male reproductive stage, while the seed contains and protects the embryo. These features help explain different challenges faced on land.
+
 Example (iii)
 Which feature makes a fern more effective than a moss at internal long-distance transport?
 Solution
@@ -10795,6 +10981,8 @@ Many fishes have fins and use gills. Tetrapods descend from vertebrate ancestors
 Birds evolved within a dinosaur lineage and have feathers. Mammals belong to another amniote branch and have hair and milk-producing glands. These features describe separate histories and adaptations.
 
 Compare transport, body support and reproduction as separate features. In many vertebrates, fins work well for gaining thrust in water. Limbs with digits can support or move a body in shallow water or on land. A later change such as the amnion helps solve a different problem by keeping the embryo surrounded by fluid. These features did not all need to appear together. When comparing an amphibian, a reptile and a mammal, specify which feature each branch inherited and whether it changed form.
+
+When comparing vertebrates, identify one feature at a time. Fins help many fish move in water. Tetrapod limbs with digits belong to a lineage whose members include amphibians and amniotes. The amnion surrounds a developing amniote embryo in fluid. Mammals and birds are both amniotes, and their limbs have been modified in different ways. A whale’s flipper has the inherited forelimb plan of a mammal, even though it is used for swimming.
 
 Example (v)
 Which innovation helped amniote embryos develop away from open water?
@@ -11970,14 +12158,14 @@ Compare each feature across the organisms in the question. Use branch points to 
     'biology-need-for-transport-and-membranes': [
       figure('Compare the surface available for each unit of volume.',
         'A 1 cm cube has surface 6 square centimetres and volume 1 cubic centimetre. A 2 cm cube has surface 24 square centimetres and volume 8 cubic centimetres, or half the surface per unit volume.',
-        229, `
+        245, `
         <g stroke="#537b91" stroke-width="2" stroke-linejoin="round">
           <path d="M43 89h56v56H43Z" fill="#b1d5e7"/><path d="M43 89l18-14h56l-18 14Z" fill="#d8ecf5"/><path d="M99 89l18-14v56l-18 14Z" fill="#8abbd0"/>
           <path d="M264 62h112v112H264Z" fill="#b1d5e7"/><path d="M264 62l36-28h112l-36 28Z" fill="#d8ecf5"/><path d="M376 62l36-28v112l-36 28Z" fill="#8abbd0"/>
         </g>
         <text x="50" y="122">1 cm</text><text x="291" y="122">2 cm</text>
-        <text x="21" y="189">6 cm² ÷ 1 cm³</text><text x="246" y="189">24 cm² ÷ 8 cm³</text>
-        <text x="21" y="213">6 cm² per cm³</text><text x="246" y="213">3 cm² per cm³</text>`,
+        <text x="21" y="204">6 cm² ÷ 1 cm³</text><text x="246" y="204">24 cm² ÷ 8 cm³</text>
+        <text x="21" y="228">6 cm² per cm³</text><text x="246" y="228">3 cm² per cm³</text>`,
         'Doubling the side length gives four times the surface area and eight times the volume. The surface available per unit volume is halved.'),
       figure('Compare a turgid plant cell and a plasmolysed plant cell.',
         'The turgid cell has its membrane pressed against the wall as water enters. In the plasmolysed cell, water leaves and the membrane and cell contents pull away from the wall.',
@@ -11990,7 +12178,25 @@ Compare each feature across the organisms in the question. Use branch points to 
         <ellipse cx="344" cy="105" rx="30" ry="21" fill="#d3eaf2" stroke="#78a6b5"/>
         <path d="M8 103h53m-7-5 7 5-7 5 M386 104h64m-7-5 7 5-7 5" stroke="#376e8b" stroke-width="2" fill="none"/>
         <g text-anchor="middle"><text x="119" y="187">Water enters</text><text x="344" y="187">Water leaves</text></g>`,
-        'The thick outline is the cell wall, the thin green outline marks the membrane, and blue shows the vacuole. The wall keeps its general shape in both cases.')
+        'The thick outline is the cell wall, the thin green outline marks the membrane, and blue shows the vacuole. The wall keeps its general shape in both cases.'),
+      figure('Compare the two movements at a root hair.',
+        'Nitrate moves into the root hair against its concentration gradient through a membrane protein. Water enters by osmosis when the cell has lower water potential.',
+        286, `
+        <rect x="10" y="9" width="220" height="266" rx="10" fill="#e4f4fc"/>
+        <rect x="230" y="9" width="220" height="266" rx="10" fill="#e9f5df"/>
+        <g text-anchor="middle">
+          <text x="110" y="36" font-weight="700">Soil water</text><text x="349" y="36" font-weight="700">Root hair cell</text>
+          <text x="110" y="67">Less nitrate</text><text x="349" y="67">More nitrate</text>
+          <text x="110" y="144" fill="#75451b">Active transport</text><text x="349" y="144" fill="#75451b">Energy needed</text>
+          <text x="110" y="185">Higher water potential</text><text x="349" y="185">Lower water potential</text>
+          <text x="110" y="255" fill="#125884">Osmosis</text><text x="349" y="255" fill="#125884">Water enters</text>
+        </g>
+        <path d="M226 10V274M234 10V274" stroke="#558760" stroke-width="3"/>
+        <rect x="207" y="81" width="46" height="41" rx="13" fill="#f9d194" stroke="#995917" stroke-width="2"/>
+        <path d="M125 101H314l-10-7m10 7-10 7" fill="none" stroke="#9b541d" stroke-width="4"/>
+        <path d="M125 217H314l-10-7m10 7-10 7" fill="none" stroke="#2472a4" stroke-width="4"/>
+        <path d="M23 163H437" stroke="#8da69d" stroke-dasharray="5 4"/>`,
+        'The green lines mark the membrane and the orange shape is a transport protein. Nitrate and water both enter here, but only nitrate uptake against its gradient requires energy.')
     ],
     'biology-plant-transport': [
       figure('Follow water from the soil to the surrounding air.',
@@ -12004,16 +12210,43 @@ Compare each feature across the organisms in the question. Use branch points to 
         <text x="18" y="226">Water in soil</text><text x="218" y="151">Xylem in stem</text><text x="326" y="52">Water vapour</text><text x="19" y="100">Water moves up</text><text x="313" y="81">Leaf veins</text>`,
         'Water rises through continuous xylem passages. Much of it eventually leaves the leaf as vapour through stomata.'),
       figure('Read bubble travel in the potometer tube.',
-        'A cut shoot is sealed into a water-filled tube. A bubble in the graduated narrow tube moves towards the shoot as the shoot takes up water.',
-        215, `
-        <path d="M21 135H355Q380 135 380 111V67" stroke="#7394aa" stroke-width="15" fill="none"/>
-        <path d="M21 135H355Q380 135 380 111V67" stroke="#b5e0ef" stroke-width="10" fill="none"/>
-        <path d="M380 78V28m0 22q-19-24-48-17q13 24 48 17m1-8q16-25 44-18q-9 23-44 18" fill="#a8ce92" stroke="#5c8e56" stroke-width="3"/>
-        <rect x="366" y="63" width="28" height="16" rx="4" fill="#c1b099" stroke="#8d7a64"/>
-        <ellipse cx="100" cy="135" rx="9" ry="4" fill="#fbfdff" stroke="#386782" stroke-width="1.5"/>
-        <path d="M113 111H242m-8-6 8 6-8 6 M48 146v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10m20-10v7m20-7v10" fill="none" stroke="#3b586b" stroke-width="1.8"/>
-        <text x="91" y="94">Bubble moves towards shoot</text><text x="26" y="179">Graduated narrow tube</text><text x="262" y="199">Water-filled tube</text><text x="273" y="78">Airtight seal</text>`,
-        'Take the difference between two scale readings and divide by the elapsed time. At a fixed tube width, faster bubble movement indicates faster water uptake.')
+        'The bubble starts at 5 mm and moves towards the leafy shoot. Its final reading is 17 mm in still air or 25 mm with a fan.',
+        260, `
+        <path d="M15 144H372Q402 144 402 114V67" stroke="#7394aa" stroke-width="18" fill="none"/>
+        <path d="M15 144H372Q402 144 402 114V67" stroke="#b5e0ef" stroke-width="12" fill="none"/>
+        <path d="M402 78V28m0 22q-19-24-48-17q13 24 48 17m1-8q16-25 44-18q-9 23-44 18" fill="#a8ce92" stroke="#5c8e56" stroke-width="3"/>
+        <rect x="388" y="63" width="28" height="16" rx="4" fill="#c1b099" stroke="#8d7a64"/>
+        <text x="325" y="97">Seal</text><path d="M363 89L393 73" stroke="#546876"/>
+        <rect x="90" y="139" width="21" height="10" rx="5" fill="white" stroke="#386782" stroke-width="1.5"/>
+        <path d="M90 155V66H222v63l-5-7m5 7 5-7" stroke="#27658b" stroke-width="2" fill="none"/>
+        <path d="M90 66V27H310V129l-5-7m5 7 5-7" stroke="#995125" stroke-width="2" fill="none"/>
+        <g text-anchor="middle">
+          <text x="200" y="20" fill="#8b471d">With fan · 25 mm</text><text x="156" y="58" fill="#205478">Still · 17 mm</text>
+          <text x="56" y="112">Start</text><text x="56" y="131">5 mm</text>
+          <text x="35" y="200">0</text><text x="90" y="200">5</text><text x="145" y="200">10</text><text x="200" y="200">15</text><text x="255" y="200">20</text><text x="310" y="200">25</text><text x="365" y="200">30</text>
+          <text x="200" y="235" font-weight="700">Scale reading (mm)</text>
+        </g>
+        <path d="M35 160H365 ${Array.from({length: 31}, (_, i) => 'M' + (35 + 11 * i) + ' 160v' + (i % 5 ? 7 : 14)).join(' ')}" stroke="#38566d" stroke-width="1.7" fill="none"/>`,
+        'The seal around the stem must be airtight. Each run starts at 5 mm. Follow the left edge of the bubble towards the shoot. The arrows mark the final readings after four minutes in two separate runs.'),
+      figure('Trace water and sugar separately in a cassava plant.',
+        'Water rises in xylem from roots to a mature leaf. Sugar from that leaf travels in separate phloem tubes to a growing shoot above and a storage root below.',
+        301, `
+        <g text-anchor="middle" font-weight="700">
+          <text x="97" y="28" fill="#175985">Xylem</text><text x="359" y="28" fill="#8c481f">Phloem</text>
+          <rect x="143" y="45" width="174" height="44" rx="10" fill="#e4f4da" stroke="#7aa073"/>
+          <text x="230" y="73">Growing shoot</text>
+          <rect x="143" y="123" width="174" height="55" rx="10" fill="#c8e5b1" stroke="#679457"/>
+          <text x="230" y="146">Mature leaf</text><text x="230" y="167" font-weight="400">Sugar source</text>
+          <rect x="143" y="225" width="174" height="56" rx="10" fill="#f8ead2" stroke="#bc9861"/>
+          <text x="230" y="249">Storage root</text><text x="230" y="271" font-weight="400">Sugar sink</text>
+        </g>
+        <g fill="none" stroke-width="4" stroke-linejoin="round">
+          <path d="M142 251H30V150H141l-10-7m10 7-10 7M23 213l7-10 7 10" stroke="#2377a1"/>
+          <path d="M318 138H422V67H319l10-7m-10 7 10 7M318 164H422V252H319l10-7m-10 7 10 7" stroke="#a65620"/>
+        </g>
+        <g text-anchor="middle"><text x="87" y="188">Water +</text><text x="87" y="210">minerals</text>
+        <text x="364" y="107">Sucrose</text><text x="364" y="211">Sucrose</text></g>`,
+        'The storage root receives sugar even as water travels upwards from the root system. The shoot is also a sink. The arrows show selected routes within the plant.')
     ],
     'biology-mammalian-circulation': [
       figure('Follow both circuits and identify where blood gains oxygen.',
@@ -12035,7 +12268,26 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#eaf2f8" stroke="#96adbf"><rect x="12" y="14" width="436" height="77" rx="8"/><rect x="12" y="104" width="436" height="82" rx="8"/></g>
         <g font-weight="700"><text x="25" y="40">Through the liver</text><text x="25" y="130">Through a kidney</text></g>
         <g font-size="15"><text x="25" y="68">Gut → hepatic portal vein → liver → hepatic veins</text><text x="25" y="156">Aorta → renal artery → kidney → renal vein</text><text x="25" y="177">The renal and hepatic veins drain to the vena cava.</text></g>`,
-        'Blood from the gut reaches the liver through a portal vein. A kidney receives blood from the arterial side of the systemic circuit.')
+        'Blood from the gut reaches the liver through a portal vein. A kidney receives blood from the arterial side of the systemic circuit.'),
+      figure('Match each valve to the chambers or vessel on either side of it.',
+        'On the right, blood passes through the tricuspid valve then the pulmonary valve. On the left, it passes through the bicuspid valve then the aortic valve.',
+        341, `
+        <rect x="9" y="7" width="215" height="325" rx="12" fill="#e6f1fb"/>
+        <rect x="236" y="7" width="215" height="325" rx="12" fill="#fcebe8"/>
+        <g text-anchor="middle" font-weight="700">
+          <text x="116" y="35" fill="#215c8b">Right atrium</text><text x="344" y="35" fill="#943c35">Left atrium</text>
+          <text x="116" y="178" fill="#215c8b">Right ventricle</text><text x="344" y="178" fill="#943c35">Left ventricle</text>
+          <text x="116" y="316" fill="#215c8b">Pulmonary artery</text><text x="344" y="316" fill="#943c35">Aorta</text>
+        </g>
+        <g stroke="#9caeb8" fill="white" stroke-width="1.5">
+          <rect x="25" y="78" width="182" height="39" rx="8"/><rect x="252" y="78" width="183" height="39" rx="8"/>
+          <rect x="25" y="221" width="182" height="39" rx="8"/><rect x="252" y="221" width="183" height="39" rx="8"/>
+        </g>
+        <g text-anchor="middle"><text x="116" y="103">Tricuspid valve</text><text x="344" y="103">Bicuspid valve</text>
+          <text x="116" y="246">Pulmonary valve</text><text x="344" y="246">Aortic valve</text></g>
+        <path d="M116 45v26l-6-7m6 7 6-7 M116 124v27l-6-7m6 7 6-7 M116 188v26l-6-7m6 7 6-7 M116 267v24l-6-7m6 7 6-7" stroke="#215c8b" stroke-width="3" fill="none"/>
+        <path d="M344 45v26l-6-7m6 7 6-7 M344 124v27l-6-7m6 7 6-7 M344 188v26l-6-7m6 7 6-7 M344 267v24l-6-7m6 7 6-7" stroke="#943c35" stroke-width="3" fill="none"/>`,
+        'Read each route downwards. Blood passes through the first valve as the ventricle fills and through the second as the ventricle pumps. The arrows show flow order, not anatomical position.')
     ],
     'biology-blood-lymph-and-circulatory-types': [
       figure('Compare how blood carries three materials in different forms.',
@@ -12053,7 +12305,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         <text x="269" y="110">Tissue fluid</text>
         <rect x="18" y="151" width="424" height="43" rx="9" fill="#dbeedc" stroke="#88a993"/><text x="31" y="179">Lymph vessel</text>
         <path d="M249 60v29m-5-6 5 6 5-6 M251 116v31m-5-6 5 6 5-6 M190 173h212m-7-5 7 5-7 5" stroke="#39647b" fill="none" stroke-width="2"/>
-        <text x="231" y="217">Lymph returns to a large vein</text>`,
+        <text x="230" y="217" text-anchor="middle">Lymph returns to a large vein</text>`,
         'The pale ovals are body cells. Excess fluid around them can enter a lymph vessel and eventually return to the blood.'),
       figure('Compare the path of the fluid in an insect and a fish.',
         'In an insect haemolymph leaves vessels and bathes organs before returning to the heart. In a fish blood stays inside vessels as it moves from the heart to the gills, then body, then heart.',
@@ -12061,7 +12313,19 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g fill="#e6f0f6" stroke="#95adbf"><rect x="13" y="10" width="434" height="67" rx="8"/><rect x="13" y="90" width="434" height="67" rx="8"/></g>
         <g font-weight="700"><text x="25" y="35">Insect · open system</text><text x="25" y="115">Fish · closed, single circulation</text></g>
         <g font-size="15"><text x="25" y="60">Heart → spaces around organs → heart</text><text x="25" y="140">Heart → gill vessels → body vessels → heart</text></g>`,
-        'Open and closed describe where the fluid flows. In the fish circuit, blood passes through the heart once per trip.')
+        'Open and closed describe where the fluid flows. In the fish circuit, blood passes through the heart once per trip.'),
+      figure('Read the separated blood sample from top to bottom.',
+        'A tube of spun blood with clotting prevented shows plasma at the top, a thin middle layer of white cells and platelets, and packed red cells at the bottom.',
+        279, `
+        <path d="M43 15V226Q43 264 81 264H114Q152 264 152 226V15" fill="#f4f9fb" stroke="#698795" stroke-width="3"/>
+        <path d="M35 15H160" stroke="#698795" stroke-width="4"/>
+        <path d="M48 35H147V153H48Z" fill="#fae2a1"/>
+        <path d="M48 153H147V159H48Z" fill="#fff" stroke="#a68f80" stroke-width="1"/>
+        <path d="M48 159H147V225Q147 259 114 259H81Q48 259 48 225Z" fill="#a53543"/>
+        <path d="M111 85H197M111 156H197M111 215H197" stroke="#395469" stroke-width="2"/>
+        <g font-weight="700"><text x="206" y="78">Plasma</text><text x="206" y="146">White cells + platelets</text><text x="206" y="210">Red blood cells</text></g>
+        <text x="206" y="101">About 55%</text><text x="206" y="170">Less than 1%</text><text x="206" y="234">Most of the rest</text>`,
+        'The thin middle layer is enlarged for clarity. The percentages describe volume. The sample still contains fibrinogen because clotting was prevented.')
     ],
     'biology-food-classes-and-balanced-diet': [
       figure('Compare the main roles of carbohydrate, protein and lipids.',

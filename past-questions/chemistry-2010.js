@@ -1,31 +1,6 @@
 // Candidate paper: source and rulings require independent review before release.
 QUESTION_BANK.chemistry.push(...[
   {
-    "id": "chemistry-2010-q1",
-    "teachKey": "chemistry-2010-q1",
-    "year": 2010,
-    "paperQuestion": 1,
-    "source": "UTME Chemistry 2010",
-    "sourceFile": "CHEMISTRY QUESTIONS FROM 2006 TO 2010.pdf",
-    "sourcePages": [
-      7
-    ],
-    "printedKey": "*",
-    "question": "Which chemistry paper type is given to you?",
-    "options": [
-      "Type A",
-      "Type B",
-      "Type C",
-      "Type D"
-    ],
-    "answer": 0,
-    "explanation": "This is an administrative paper-type prompt, not a chemistry knowledge question. The correct paper type depends on the original booklet.",
-    "topic": "",
-    "administrative": true,
-    "keyVerdict": "noanswer",
-    "answerNote": "Administrative paper-type prompt; an attempted choice is given neutral credit."
-  },
-  {
     "id": "chemistry-2010-q2",
     "teachKey": "chemistry-2010-q2",
     "year": 2010,

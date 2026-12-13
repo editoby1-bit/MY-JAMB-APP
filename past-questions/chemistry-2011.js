@@ -1,30 +1,6 @@
 // Candidate paper: source and rulings require independent review before release.
 QUESTION_BANK.chemistry.push(...[
   {
-    "id": "chemistry-2011-q1",
-    "teachKey": "chemistry-2011-q1",
-    "year": 2011,
-    "paperQuestion": 1,
-    "source": "UTME Chemistry 2011",
-    "sourceFile": "CHEMISTRY QUESTIONS FROM 2011 TO 2015.pdf",
-    "sourcePages": [
-      1
-    ],
-    "question": "Which question paper type of Chemistry is given to you?",
-    "options": [
-      "Type A",
-      "Type B",
-      "Type C",
-      "Type D"
-    ],
-    "answer": 0,
-    "explanation": "The paper type is specific to the physical examination booklet.",
-    "topic": "",
-    "administrative": true,
-    "keyVerdict": "noanswer",
-    "answerNote": "The paper type depends on the original booklet; attempts receive neutral credit."
-  },
-  {
     "id": "chemistry-2011-q2",
     "teachKey": "chemistry-2011-q2",
     "year": 2011,

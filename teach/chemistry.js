@@ -634,7 +634,6 @@ Object.assign(window.TEACH_ME.chemistry, {
 });
 
 Object.assign(window.TEACH_ME.chemistry, {
-  "chemistry-2010-q1": "This is an administrative paper-type prompt, not a chemistry knowledge question. The correct paper type depends on the original booklet.",
   "chemistry-2010-q29": "A finer solid has greater exposed surface area and can react faster, reaching the same endpoint sooner.",
   "chemistry-2010-q32": "Copper and aqueous nitric acid prepare nitrogen(II) oxide, NO. The gas is only slightly soluble in water, so it can be collected over water. NO reacts with oxygen in air to form brown nitrogen dioxide.",
   "chemistry-2010-q34": "The platinized asbestos assembly supplies a platinum catalyst for oxidation of sulfur dioxide. Asbestos is the support; platinum is the catalytic component.",
@@ -645,7 +644,6 @@ Object.assign(window.TEACH_ME.chemistry, {"chemistry-2009-q42":"Positional isome
 
 // 2011 candidate Q1–20; full paper review remains.
 Object.assign(window.TEACH_ME.chemistry, {
-  "chemistry-2011-q1": "The paper type is specific to the physical examination booklet.",
   "chemistry-2011-q2": "NaOH has molar mass 40 g mol⁻¹. Moles = 2/40 = 0.05; volume = 0.100 dm³. Concentration = 0.05/0.100 = 0.50 mol dm⁻³.",
   "chemistry-2011-q3": "Particles generally move less freely as a gas becomes a solid. Random motion does not increase in that direction.",
   "chemistry-2011-q4": "Components move at different rates because they interact differently with the stationary and mobile phases.",

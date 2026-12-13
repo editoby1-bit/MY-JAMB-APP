@@ -1,31 +1,6 @@
 // JAMB Physics. Original printed numbering retained.
 QUESTION_BANK.physics.push(...[
   {
-    "id": "physics-2010-q1",
-    "teachKey": "physics-2010-q1",
-    "year": 2010,
-    "paperQuestion": 1,
-    "source": "JAMB UTME Physics 2010",
-    "sourceFile": "PHYSICS QUESTIONS FROM 2006 TO 2010.pdf",
-    "sourcePages": [
-      7
-    ],
-    "printedKey": "*",
-    "editedQuestion": true,
-    "question": "Which Physics Question Paper Type is given to you?",
-    "options": [
-      "Type A",
-      "Type B",
-      "Type C",
-      "Type D"
-    ],
-    "answer": 0,
-    "explanation": "The type depends on the booklet issued to the candidate. There is no universal answer.",
-    "administrative": true,
-    "keyVerdict": "noanswer",
-    "answerNote": "The type depends on the booklet issued to the candidate. There is no universal answer."
-  },
-  {
     "id": "physics-2010-q2",
     "teachKey": "physics-2010-q2",
     "year": 2010,
