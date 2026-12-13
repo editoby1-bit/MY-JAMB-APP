@@ -9984,6 +9984,8 @@ A source is where pollution starts. A pathway is how it travels. A receptor is t
 
 Follow a pollutant from its source to its effect. A factory may release a gas into the air. People nearby can inhale it, and plants may be exposed through their leaves. A farm may wash excess nutrients into a stream. The source, route through the environment and affected organisms are separate parts of the explanation. A control such as reducing a discharge acts at the source, while a measure limiting contact acts later along the route.
 
+Noise is a form of energy that can pollute the environment. A loud workshop beside a school can interrupt lessons even when the air is clear. A quieter machine reduces noise at its source. A solid barrier interrupts its path. Moving the classroom farther away reduces exposure.
+
 Example (i)
 Rain washes oil from a workshop yard into a stream. Name the source and pathway.
 Solution
@@ -9998,6 +10000,8 @@ The source of new waste has stopped. The mud already contaminated can still expo
 Vehicle exhaust, open burning, some industrial activities and smoke from cooking fuels can add pollutants to air. Particulate matter consists of tiny particles or droplets suspended in air. Fine particles can travel deep into the lungs and harm health. Carbon monoxide is a poisonous gas that can form when fuels burn without enough oxygen. It reduces the ability of blood to carry oxygen.
 
 Sulphur dioxide and nitrogen oxides from some combustion sources can help form acids that are deposited in rain or in dry particles. This can acidify water and soil and damage sensitive organisms. Carbon dioxide from burning fuels also contributes to long-term warming through the enhanced greenhouse effect. Each pollutant has a different effect, so select a control suited to the source. Cleaner fuels, cleaner cooking, maintaining engines and using appropriate industrial emission controls can reduce some releases.
+
+Carbon monoxide from incomplete combustion binds tightly to haemoglobin in red blood cells, forming carboxyhaemoglobin. Fewer sites remain available to carry oxygen. Sulphur dioxide and nitrogen oxides contribute to acid rain. Chlorofluorocarbons (CFCs) from some older cooling systems can reach the upper atmosphere. There, ultraviolet radiation releases chlorine from them, and the chlorine breaks down ozone. Less ozone allows more harmful ultraviolet radiation to reach Earth.
 
 Example (iii)
 Which pollutant reduces the ability of blood to carry oxygen, carbon monoxide or soot?
@@ -10018,15 +10022,19 @@ Trace the link from excess nutrients to oxygen loss in water.
 
 Follow dissolved oxygen through the sequence. Added nutrients can increase algal growth. When much of that material dies, decomposers use oxygen while breaking it down. Fish can then struggle even if the water does not look obviously polluted by the time oxygen falls. Measuring both nutrients and oxygen over time helps test the explanation. An isolated measurement can miss the delay between the original discharge, the bloom and later oxygen loss.
 
+A biodegradable material such as a vegetable peeling can be broken down by microorganisms. A large input of such waste can still harm a stream because decomposers need oxygen for aerobic respiration. Most conventional plastics persist for much longer. Reducing unnecessary packaging and recovering suitable plastics for recycling limit their accumulation.
+
 Example (v)
 Why might fish die after a large algal bloom breaks down?
 Solution
 Decomposers use dissolved oxygen while breaking down dead algae. The oxygen level can then become too low for fish.
 
+Read the oxygen measurements along the stream.
+
 Example (vi)
-Two streams both contain visibly cloudy water. One received muddy runoff and the other untreated sewage. Can cloudiness alone tell you they pose the same risk?
+The three sites were sampled at the same time. Where is oxygen lowest? Calculate the percentage fall from upstream and explain why the last reading does not prove that the water is clean.
 Solution
-No. Suspended soil can cloud water, while untreated sewage can also add pathogens, organic material and nutrients. Tests and information about the source are needed.
+The shortest bar is just below the discharge. Percentage fall = (initial value − lower value) ÷ initial value × 100. The fall is (8 − 3) ÷ 8 × 100 = 62.5%. Farther downstream, mixing with air can raise oxygen to 6 mg/L even while other pollutants remain. A chemical test would be needed to identify a particular pollutant.
 
 4. SOIL POLLUTION AND HOW TO CHECK A CONTROL
 Fuel leaks, poorly managed waste and some mining or industrial wastes can contaminate soil. Some contaminants can harm soil organisms or roots. Others can move with water into wells and streams. A persistent contaminant stays in the environment for a long time. Some persistent pollutants can build up within an organism and, in some cases, occur at greater concentrations higher in a food chain.
@@ -10053,9 +10061,11 @@ Safe waste collection and disposal can replace open burning, reducing smoke. Tre
 Example (x)
 In a model stream, pollutant concentration is 8 mg/L and flow is 10 L each second. After rain, concentration is 4 mg/L and flow is 20 L each second. Compare the amount carried per second.
 Solution
-Multiply concentration by flow. Before rain, 8 × 10 = 80 mg each second. After rain, 4 × 20 = 80 mg each second. The concentration fell, but the amount carried per second stayed the same.
+Mass carried per second = concentration × volume flowing per second. Before rain, 8 × 10 = 80 mg each second. After rain, 4 × 20 = 80 mg each second. The concentration fell, but the amount carried per second stayed the same.
 
 DEFINITION OF TERMS
+Biodegradable — Capable of being broken down by living organisms such as bacteria and fungi.
+Ozone layer — Region of the upper atmosphere rich in ozone that absorbs much of the Sun’s harmful ultraviolet radiation.
 Pollution — Harmful introduction or build-up of substances or energy in the environment.
 Pollutant — A substance or form of energy that can cause pollution.
 Pathway — The route a pollutant follows from its source.
@@ -10085,6 +10095,8 @@ Clean-looking surroundings can still contain hazards such as an underground sewa
 
 Sanitation deals with safely managing human waste and the surroundings in which people live. If faeces enter an open water source, a disease-causing agent can reach someone who drinks that water. Toilets and safe sewage disposal reduce the chance of waste entering the source. Handwashing helps prevent transfer from hands to food. Clean drinking water is another part of prevention. Each measure interrupts a different step in the route.
 
+Imagine a fly landing first on exposed faeces and then on uncovered fruit. It can carry infectious material on its body. A covered toilet blocks access to the source. A food cover blocks access to the fruit. Each breaks a different link in the same chain.
+
 Example (i)
 How does handwashing before food preparation interrupt infection?
 Solution
@@ -10104,20 +10116,26 @@ Follow sewage through separation and biological treatment.
 
 Sewage can carry suspended pieces and dissolved substances. A screen can catch larger objects, but many smaller particles and dissolved materials pass through. Settling removes some suspended solids. Biological treatment uses decomposers to help reduce organic material that remains. Further treatment depends on the required quality of the discharge or reuse. Classify each stage by what it removes or changes. Clear-looking water alone cannot establish that it is safe.
 
+A sewer is a pipe. Sewage is the waste flowing in it. Sewerage is the network that collects and conveys the sewage. A blocked sewer can therefore cause sewage to overflow even when a treatment plant is working properly.
+
 Example (iii)
 Which treatment stage separates many settleable solids before the main biological stage?
 Solution
 Primary treatment. It allows heavier suspended solids to settle.
 
+Compare the organic load at three treatment stages.
+
 Example (iv)
-If a screen removes plastic and other large objects, why can the screened water still be harmful?
+Stage two is biological treatment. Which stage removes more organic matter each day? Calculate the percentage of the load entering the biological stage that this stage removes.
 Solution
-Organic matter, fine particles and infectious agents may remain. More stages are needed to address them.
+Read the bars in order. Settling removes 100 − 70 = 30 kg per day. The biological stage removes 70 − 14 = 56 kg per day, so it removes more. Percentage removed = amount removed ÷ amount entering that stage × 100. This gives 56 ÷ 70 × 100 = 80%. Using 100 kg as the denominator would answer a different question about the original load.
 
 3. SOLID WASTE, DRAINS AND HOUSEHOLD PRACTICES
 Solid waste includes discarded items such as packaging, food scraps and broken containers. Reuse keeps an item in service. Recycling processes suitable materials into new products. Composting lets organic matter such as garden cuttings break down into material that can be used on soil. Materials need to be separated where possible so each goes to a suitable process. Some wastes require special collection rather than mixing with ordinary refuse.
 
 Waste dumped in drains can block stormwater flow and worsen flooding. Waste containers that retain rainwater can provide places for mosquitoes to develop. Routine collection, safe disposal, clearing blocked drains and preventing open dumping reduce these problems. Open burning can replace a solid-waste problem with an air-pollution problem.
+
+Sort waste by what can be recovered. Clean aluminium cans can be melted down and reshaped. Suitable food scraps can decompose into compost. A used disposable dressing contaminated with blood requires separate healthcare waste management. The material and its condition both matter.
 
 Example (v)
 What process is appropriate for turning suitable garden cuttings into an organic soil amendment?
@@ -10154,9 +10172,11 @@ Improve waste collection and drainage and protect the toilet system from floodin
 Example (x)
 A sewage works measures 200 units of organic load before treatment and 50 after. Find the percentage removed and explain why this does not prove the water is safe for drinking.
 Solution
-Removal = 200 − 50 = 150 units. Percentage removed = 150 ÷ 200 × 100 = 75%. Some organic material remains and the measurement does not establish safety from pathogens or other contaminants.
+Percentage removed = (initial load − final load) ÷ initial load × 100. Removal = 200 − 50 = 150 units. Percentage removed = 150 ÷ 200 × 100 = 75%. Some organic material remains and the measurement does not establish safety from pathogens or other contaminants.
 
 DEFINITION OF TERMS
+Sewer — Pipe that carries wastewater.
+Sewerage — System of pipes and associated works used to collect and convey wastewater.
 Sanitation — Safe management of human waste and related measures that protect health.
 Personal hygiene — Practices that help keep a person clean and prevent transfer of infection.
 Sewage — Wastewater containing human waste, often mixed with other wastewater.
@@ -10186,6 +10206,8 @@ Non-renewable resources, such as crude oil and many mineral deposits, take so lo
 
 A resource is renewable when it can be replenished through natural processes on a relevant timescale, provided use does not exceed replacement indefinitely. A fish population can reproduce, but heavy fishing can still reduce it faster than it recovers. A mineral deposit forms over much longer periods than people use it and is treated as non-renewable. Conserving fish can involve protecting breeding populations, while recycling a metal reduces the need to extract more ore.
 
+A solar panel and a nuclear power station can both supply electricity without burning coal. Sunlight is continually supplied, while the uranium used as nuclear fuel comes from a finite mineral deposit. An alternative to fossil fuel can therefore still be non-renewable.
+
 Example (i)
 Why can a forest be renewable and still become scarce?
 Solution
@@ -10205,6 +10227,8 @@ Compare conserving organisms in their habitat with conserving them outside it.
 
 Imagine a fish population harvested from the same lake each year. A catch that removes breeding adults faster than they are replaced can shrink the population even though fish are a renewable resource. Protecting breeding areas and allowing recovery make renewal more likely. For a mineral deposit, regeneration takes far longer than the period people mine it, so recycling or using less extends supplies. Link each proposed action to whether the resource is being replenished, reused or simply used more slowly.
 
+Suppose fishing stops during spawning, the period when fish release eggs and sperm. More adults may reproduce. If waste destroys the shallow nursery areas where young fish feed and hide, very few of the young may survive. A closed season and habitat protection work at different stages of the life cycle.
+
 Example (iii)
 Is protecting wild fish in their river an example of in situ or ex situ conservation?
 Solution
@@ -10220,15 +10244,19 @@ Desertification is land degradation in dry regions. Drought, overgrazing and los
 
 Restoration can include managing grazing, allowing vegetation to recover, protecting soil with ground cover and using windbreaks where appropriate. Native plants suited to local conditions can help stabilise soil and support wildlife. A conservation action should match the local cause. Planting trees without addressing continued heavy grazing, for example, may leave new seedlings exposed to damage.
 
+Repeated uncontrolled bush burning can remove leaf litter and expose the soil. Rain then strikes bare ground directly and carries fine particles away. Ash can supply some mineral salts briefly, yet repeated loss of litter reduces the material available to form humus. The effect depends on fire frequency and the type of vegetation.
+
 Example (v)
 How can restoring plant cover help slow desertification?
 Solution
 Roots hold soil and leaves shield it from wind and rain. Cover can also slow runoff and help retain water and organic matter.
 
+Compare plant cover before burning and after the rains.
+
 Example (vi)
-Two dry plots look bare at the end of one season. What evidence would help distinguish land degradation from a normal dry-season pattern?
+Both plots received similar rainfall. How much more cover did the burnt plot lose? Why keep the unburnt plot in the comparison?
 Solution
-Compare plant cover, soil loss and recovery after rain over several seasons. Also compare rainfall and land use. Continued decline under comparable conditions supports degradation.
+Loss of cover = initial cover − final cover. The burnt plot lost 80 − 45 = 35 percentage points. The unburnt plot lost 80 − 75 = 5 percentage points. The extra loss was 35 − 5 = 30 percentage points. The unburnt plot shows that some change occurred even without burning. Repeating the comparison on several similar plots would make the evidence stronger.
 
 4. WHO DOES CONSERVATION WORK?
 Nigeria’s Federal Ministry of Environment works on environmental policy and programmes. The National Park Service manages federally administered national parks. The Nigerian Conservation Foundation, or NCF, supports conservation through activities such as habitat protection, research and public education. Local communities can monitor resources and help design practices that people can sustain.
@@ -10258,6 +10286,8 @@ Solution
 A seed bank can preserve some material outside the habitat. Maintaining the wetland’s water conditions addresses the direct cause of decline and helps protect the species and other organisms in place.
 
 DEFINITION OF TERMS
+Leaf litter — Fallen leaves and other dead plant remains on the ground.
+Humus — Dark organic material in soil formed as dead matter decomposes.
 Natural resource — Something from the natural environment that people or other organisms can use.
 Renewable resource — A natural resource that can be replenished on a useful time scale.
 Non-renewable resource — A resource whose natural replacement is too slow to match use.
@@ -10287,6 +10317,8 @@ A protected area can conserve the places animals use to eat, shelter and breed. 
 
 A protected area conserves organisms together with the places they need to feed, reproduce and shelter. Protecting a wetland, for example, can help fish, birds and plants that use different parts of the same habitat. Rules can limit activities that damage the area, and management can monitor both species and habitat condition. A reserve’s value includes the relationships among organisms as well as individual animals a visitor can see.
 
+A park boundary marks where management rules apply. A catchment follows the shape of the land. Rain falling on a hillside beyond a park can drain into a stream inside it. To trace polluted water, follow the stream uphill towards its source, even when that takes you outside the park.
+
 Example (i)
 Why does protecting a nesting site help a bird population?
 Solution
@@ -10304,6 +10336,8 @@ Gashaka-Gumti National Park lies in Adamawa and Taraba states. Its varied elevat
 
 Match selected parks and a game reserve to their locations.
 
+Altitude means height above sea level. As altitude increases, temperature generally falls. A survey comparing forest on a lower slope with grassland higher up should also record soil moisture and human activity. Either can influence the plants found at each site.
+
 Example (iii)
 In which state is Okomu National Park?
 Solution
@@ -10318,6 +10352,8 @@ Its varied elevations include several habitat types. Comparing similar sites at 
 Yankari Game Reserve is in Bauchi State. Its savanna woodland and river habitats provide food, shade and water for animals, including elephants. It was once a national park and is now a game reserve. Older sources may use the former name. The important syllabus association is Yankari Game Reserve with Bauchi State.
 
 Poaching is the illegal taking of wildlife. Patrols and reporting can help reduce it. Keeping access to water and protecting tree cover can also support animals. A wildlife corridor is a strip or area of suitable habitat connecting larger habitat patches. It can help animals move between feeding, breeding and shelter areas.
+
+Picture two woodland patches separated by farmland. One has fruit trees and the other has a permanent pool. A wooded strip joining them can serve as a corridor. If a fence blocks the strip, both patches can remain the same size while access to water becomes harder.
 
 Example (v)
 Which state is associated with Yankari Game Reserve?
@@ -10341,10 +10377,12 @@ Why might a park allow visitors on one route while restricting entry near a sens
 Solution
 Zoning lets people visit while reducing disturbance in a place that wildlife needs for breeding.
 
+Compare the number of sightings with time spent searching.
+
 Example (viii)
-A survey sees fewer animals after a new visitor trail opens. What would help decide whether the population actually fell?
+A ranger reports that wildlife has increased because May had more sightings. Calculate the sighting rate for each month and assess the claim.
 Solution
-Repeat surveys at similar times using similar routes and effort. Compare with a similar area without the trail and check other evidence such as tracks or breeding records.
+Sighting rate = number of sightings ÷ hours spent searching. April gave 12 ÷ 4 = 3 sightings per hour. May gave 16 ÷ 8 = 2 sightings per hour. The search lasted twice as long in May. The total rose while the rate fell. Dense leaves could hide animals, and one animal could be seen twice. Repeat surveys at similar times and seasons before drawing a conclusion about population size.
 
 CHALLENGE EXAMPLES
 
@@ -10359,6 +10397,8 @@ Solution
 The animal can lose dry-season food or water even while the forest remains intact. Protecting or restoring the riverbank and the connection can help it meet needs in both seasons.
 
 DEFINITION OF TERMS
+Survey effort — Amount of work spent searching, measured here in hours.
+Sighting rate — Number of recorded sightings per unit of survey effort.
 Protected area — A defined place managed to conserve nature.
 National park — A protected area designated to conserve ecosystems, species and natural features.
 Game reserve — An area managed to protect wildlife and its habitat.
@@ -12752,6 +12792,13 @@ Compare each feature across the organisms in the question. Use branch points to 
         'This diagram shows chromosome separation for one pair. In the first division each cell receives one duplicated chromosome. The second division separates the two chromatids of that chromosome.'),
     ],
     'biology-air-water-and-soil-pollution': [
+      figure('Read the oxygen measurements along the stream.', 'Dissolved oxygen (mg/L). Upstream 8 Below discharge 3 Farther down 6.', 195, `
+        <text x="230" y="28" text-anchor="middle" font-weight="bold">Dissolved oxygen (mg/L)</text>
+        <g font-size="15"><text x="182" y="69" text-anchor="end">Upstream</text><rect x="194" y="51" width="185.0" height="24" fill="#47845a"/><text x="389" y="69">8</text>
+        <text x="182" y="114" text-anchor="end">Below discharge</text><rect x="194" y="96" width="69.4" height="24" fill="#28758c"/><text x="273" y="114">3</text>
+        <text x="182" y="159" text-anchor="end">Farther down</text><rect x="194" y="141" width="138.8" height="24" fill="#47845a"/><text x="343" y="159">6</text></g>
+        <path d="M194 42V175" stroke="#17364e"/>`,
+        'Practice data. Each bar starts at zero.'),
       figure('Trace the link from excess nutrients to oxygen loss in water.',
         'Excess nutrients can feed an algal bloom. Some algae later die, and decomposers use oxygen to break them down. If dissolved oxygen falls too low, fish can be harmed.',
         271, `
@@ -12762,6 +12809,13 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The oxygen decline can follow the bloom as algae die and decompose.'),
     ],
     'biology-sanitation-sewage-and-community-health': [
+      figure('Compare the organic load at three treatment stages.', 'Organic load (kg per day). Incoming 100 After settling 70 After stage two 14.', 195, `
+        <text x="230" y="28" text-anchor="middle" font-weight="bold">Organic load (kg per day)</text>
+        <g font-size="15"><text x="182" y="69" text-anchor="end">Incoming</text><rect x="194" y="51" width="185.0" height="24" fill="#47845a"/><text x="389" y="69">100</text>
+        <text x="182" y="114" text-anchor="end">After settling</text><rect x="194" y="96" width="129.5" height="24" fill="#28758c"/><text x="334" y="114">70</text>
+        <text x="182" y="159" text-anchor="end">After stage two</text><rect x="194" y="141" width="25.9" height="24" fill="#47845a"/><text x="230" y="159">14</text></g>
+        <path d="M194 42V175" stroke="#17364e"/>`,
+        'Practice data. Each bar starts at zero.'),
       figure('Follow sewage through separation and biological treatment.',
         'Screens catch large debris. Primary settling removes solids as sludge. Biological treatment breaks down much of the organic material remaining in the liquid. Further treatment may be required before release or reuse.',
         263, `
@@ -12772,6 +12826,13 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The diagram shows the liquid route and the sludge separated in primary treatment. Sludge needs separate handling.'),
     ],
     'biology-natural-resource-conservation': [
+      figure('Compare plant cover before burning and after the rains.', 'Ground covered by plants (%). Both plots initially 80 Unburnt plot later 75 Burnt plot later 45.', 195, `
+        <text x="230" y="28" text-anchor="middle" font-weight="bold">Ground covered by plants (%)</text>
+        <g font-size="15"><text x="182" y="69" text-anchor="end">Both plots initially</text><rect x="194" y="51" width="185.0" height="24" fill="#47845a"/><text x="389" y="69">80</text>
+        <text x="182" y="114" text-anchor="end">Unburnt plot later</text><rect x="194" y="96" width="173.4" height="24" fill="#28758c"/><text x="377" y="114">75</text>
+        <text x="182" y="159" text-anchor="end">Burnt plot later</text><rect x="194" y="141" width="104.1" height="24" fill="#47845a"/><text x="308" y="159">45</text></g>
+        <path d="M194 42V175" stroke="#17364e"/>`,
+        'Practice data. Each bar starts at zero.'),
       figure('Compare conserving organisms in their habitat with conserving them outside it.',
         'One panel shows an example of in situ conservation in a protected forest. The other shows an example of ex situ conservation in a seed bank.',
         225, `
@@ -12785,6 +12846,12 @@ Compare each feature across the organisms in the question. Use branch points to 
         'A seed bank can preserve material for future recovery. Habitat protection also preserves the conditions a wild population needs.'),
     ],
     'biology-nigerian-national-parks-and-game-reserves': [
+      figure('Compare the number of sightings with time spent searching.', 'Wildlife sightings on one route. April (4 hours) 12 May (8 hours) 16.', 150, `
+        <text x="230" y="28" text-anchor="middle" font-weight="bold">Wildlife sightings on one route</text>
+        <g font-size="15"><text x="182" y="69" text-anchor="end">April (4 hours)</text><rect x="194" y="51" width="138.8" height="24" fill="#47845a"/><text x="343" y="69">12</text>
+        <text x="182" y="114" text-anchor="end">May (8 hours)</text><rect x="194" y="96" width="185.0" height="24" fill="#28758c"/><text x="389" y="114">16</text></g>
+        <path d="M194 42V130" stroke="#17364e"/>`,
+        'Practice data. Each bar starts at zero.'),
       figure('Match selected parks and a game reserve to their locations.',
         'Cross River National Park is in Cross River State. Okomu is in Edo. Kainji Lake is in Niger and Kwara. Gashaka-Gumti is in Adamawa and Taraba. Yankari Game Reserve is in Bauchi.',
         270, `
