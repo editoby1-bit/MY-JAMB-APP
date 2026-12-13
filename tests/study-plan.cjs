@@ -58,3 +58,29 @@ const done = vm.runInNewContext(fromApp('finishQuiz') + '\nfinishQuiz', {
 done(false);
 assert.deepEqual(screens, ['result']);
 console.log('PASS targeted review, special verdicts, skipped answers and duplicate submission guard');
+
+// The same answered count drives the native progress bar, marker and text.
+const counts = {};
+const dailyProgress = {
+  get position() { return Math.min(this.value / this.max, 1); },
+  parentElement: { style: { setProperty(key, value) { counts[key] = value; } } }
+};
+const goalCount = {};
+const drawGoal = vm.runInNewContext(fromApp('renderDailyGoal') + '\nrenderDailyGoal', {
+  StudyPlan: plan, state: {}, goalKey: () => '', loadPref: () => counts.target,
+  getCurrentHistory: () => [{ completedAt: now, total: 10, skipped: counts.skipped }],
+  Date: { now: () => now },
+  document: { getElementById: id => ({ dailyProgress, goalCount })[id] }
+});
+for (const [target, skipped, position, caption] of [
+  [20, 10, '0%', '0 / 20 questions'],
+  [2, 9, '50%', '1 / 2 questions'],
+  [1, 9, '100%', '1 / 1 question ✓'],
+  [2, 6, '100%', '4 / 2 questions ✓']
+]) {
+  Object.assign(counts, { target, skipped });
+  drawGoal();
+  assert.equal(counts['--answered'], position);
+  assert.equal(goalCount.textContent, caption);
+}
+console.log('PASS daily goal marker, singular label and over-target totals');

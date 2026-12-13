@@ -11,6 +11,9 @@ assert.equal(ids.length, new Set(ids).size, 'Duplicate HTML id');
 for (const [, id] of html.matchAll(/(?:aria-controls|aria-labelledby|for|data-section)="([\w-]+)"/g)) {
   assert(ids.includes(id), 'Missing target ' + id);
 }
+for (const [, id] of html.matchAll(/<use href="#([\w-]+)"/g)) {
+  assert(ids.includes(id), 'Missing inline SVG symbol ' + id);
+}
 for (const group of ['session', 'mode']) {
   const defaults = html.split('\n').filter(line => line.includes('data-group="' + group + '"') && line.includes('aria-pressed="true"'));
   assert.equal(defaults.length, 1);

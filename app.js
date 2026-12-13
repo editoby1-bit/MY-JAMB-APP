@@ -4097,8 +4097,10 @@ function accountingFinancialQuestionHtml(value) {
     const bar = document.getElementById('dailyProgress');
     bar.max = target;
     bar.value = answered;
+    // The native progress element clamps extra answers to the end of the track.
+    bar.parentElement.style.setProperty('--answered', (bar.position * 100) + '%');
     document.getElementById('goalCount').textContent =
-      `${answered} / ${target} questions` + (answered >= target ? ' ✓' : '');
+      `${answered} / ${target} ${bar.max === 1 ? 'question' : 'questions'}` + (answered >= target ? ' ✓' : '');
   }
 
   function initDailyGoal() {
