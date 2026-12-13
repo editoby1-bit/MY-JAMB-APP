@@ -7973,20 +7973,30 @@ A terrestrial habitat is a place on land where an organism lives. A dry grassy f
 
 Sunlight, soil water, air movement and temperature affect which organisms can live in each place. Food and shelter matter too. An earthworm may occur in moist ground rich in dead plant material, while a grasshopper may feed among sunny grasses. Identify the exact part of the habitat before deciding which conditions the organism experiences.
 
+Think of the difference between a shaded garden, a dry sandy field and a pond. A mesophyte, such as a bean plant, grows best where water is moderately available. A xerophyte has features that help it survive long periods of water shortage. A hydrophyte, such as a water lily, is adapted to life in water. Classify a plant by how it normally lives. A bean plant that wilts during a drought is still a mesophyte.
+
+A waxy cuticle slows evaporation from the leaf surface. When stomata lie in pits, moist air collects near the pores and wind removes it less readily. The smaller difference in water vapour concentration between the leaf and its surroundings slows diffusion out of the leaf. Some plants also tolerate considerable water loss from their living cells and recover when water returns.
+
+Compare the position of the stomata on these two leaf surfaces.
+
 Example (i)
 The soil near a fallen branch is damp, but the exposed soil beside it is dry. What can the area beneath the branch be called?
 Solution
 A microhabitat. Its moisture and shade differ from nearby surroundings.
 
 Example (ii)
-A student records one temperature for an entire field. Why could it give a poor estimate of the conditions experienced by a worm under a log?
+A plant has a thick cuticle and sunken stomata. Another has thin broad leaves and wilts rapidly in dry soil. Which is more likely to be a xerophyte? Explain the two clues.
 Solution
-The worm occupies a sheltered microhabitat. Its soil temperature can differ from that of open ground or the air above it. Measure temperature where the worm actually lives.
+The first plant. Wax reduces water loss through the surface. The pits shelter moist air near the stomata, slowing the loss of water vapour through the pores. The second plant may be a mesophyte, but leaf width alone cannot establish its habitat.
 
 2. LIFE IN A DRY GRASSY FIELD
 A savanna field is often dominated by grasses, with scattered trees or shrubs in many places. Sun reaches much of the ground. During the dry season water becomes less available and above-ground grass tissue may dry out. Many perennial grasses, which live for more than two years, keep buds near the soil surface. Those buds can produce new shoots after the dry period or after some fires if the lower parts survive.
 
 Grasshoppers feed on grasses and other plants. Some match the colour of dry stems or leaves, which can make them harder for predators to see. Some small mammals hide under grass cover or in burrows during the hottest hours. These responses address different problems, including drying, overheating and predation.
+
+A grass leaf grows from a region near its base. This region of actively dividing cells is a meristem. A grazing animal may bite off the tip and leave the meristem intact. Buds on a rhizome, a horizontal underground stem, may also survive a surface fire. Stored food supports the first new growth until enough green tissue develops to make food.
+
+An annual grass may survive the same dry season in an entirely different way. The adult dies after producing seeds. Dormant seeds remain alive and germinate when conditions become suitable. With a perennial grass, the same individual may send up new shoots.
 
 Example (iii)
 How can low-growing buds help a perennial grass recover when its upper leaves have dried or been damaged?
@@ -8005,18 +8015,26 @@ Plant cover changes conditions for other organisms. Leaves shade the soil, falle
 
 Compare an abandoned plot with nearby land still being cultivated. Seeds already in the soil and new seeds arriving from nearby plants can establish quickly after disturbance stops. Ground cover can then change shade, water loss and food supply. What appears next depends on those changes and the species able to reach the plot. Expect some overlap between stages. An early annual can remain where gaps are open while shrubs take over shaded patches nearby.
 
+When a farm is abandoned, soil, buried seeds and living roots often remain. This allows secondary succession, a gradual change in the community after disturbance. Fast-growing herbs may cover the soil first. Shade from later shrubs can then reduce the number of light-demanding herbs. Repeated cutting can interrupt this sequence.
+
+Compare two plots that started with similar soil and plant cover.
+
 Example (v)
 Name two sources of plants that can appear after cultivation stops.
 Solution
 Seeds or surviving plant parts already in the soil, and seeds carried in from nearby areas, can establish plants.
 
 Example (vi)
-Two nearby fields were abandoned at the same time. One now contains more shrubs, while the other is still grazed frequently and remains grassy. Explain a possible link.
+Use the plot records above. By how many percentage points did shrub cover change in each plot? Can the difference be attributed entirely to cutting?
 Solution
-Grazing can repeatedly remove young shoots, limiting shrub establishment. The other field gives shrubs more opportunity to grow if seeds, soil and moisture are suitable.
+Change = final cover − initial cover. Uncut plot = 45% − 5% = 40 percentage points. Cut plot = 9% − 5% = 4 percentage points. Cutting may have removed young shrubs. With only one plot per treatment, differences in drainage or arriving seeds could also explain part of the result.
 
 4. BURROWS AND SMALL SHELTERED HABITATS
 A burrow is a hole or tunnel used for shelter, for example by some rodents, crabs and earthworms. An underground burrow may stay cooler than exposed ground during the day and warmer at night. Its air can also be more humid. Organisms may use the shelter to avoid predators or to reproduce. A shallow opening can still flood, and poor ventilation can limit oxygen in deeper sections.
+
+A giant pouched rat can use smell to locate food in darkness. Sensitive whiskers touch nearby surfaces and help it judge the width of a passage. In a question about locating a food source, look for the sense that detects its odour. In a question about squeezing through a narrow tunnel, consider touch.
+
+Soil slows heat transfer. At dawn the surface may already have lost much of its heat while deeper soil stays relatively warm. At midday the exposed surface heats up faster than the burrow. A burrow can therefore reduce both extremes.
 
 Compare temperature at the surface and in a burrow over the same day.
 
@@ -8028,9 +8046,9 @@ Solution
 37 − 28 = 9 °C. The midday measurement supports a cooling benefit.
 
 Example (viii)
-In one sample, surface temperatures range from 20 to 38 °C and burrow temperatures range from 24 to 30 °C. Compare the daily ranges.
+Use the graph above. Find the temperature range at each site across the three readings. At what time was the burrow warmer than the surface?
 Solution
-The surface range is 38 − 20 = 18 °C. The burrow range is 30 − 24 = 6 °C. The burrow changes by 12 °C less across the day.
+Range = highest reading − lowest reading. Surface = 37 − 22 = 15 °C. Burrow = 28 − 25 = 3 °C. The observed range was 12 °C smaller underground. At dawn the burrow was 25 − 22 = 3 °C warmer. Three readings may miss the actual daily extremes.
 
 CHALLENGE EXAMPLES
 
@@ -8053,13 +8071,23 @@ Camouflage — Features that make an organism difficult to distinguish from its 
 Plant cover — Vegetation that partly or completely covers the ground.
 Burrow — A hole or tunnel used by an animal for shelter or other activities.
 Decomposer — An organism that breaks down dead organic material.
+Mesophyte — Plant adapted to a moderate water supply.
+Xerophyte — Plant adapted to water shortage.
+Hydrophyte — Plant adapted to living in water.
+Cuticle — Protective waxy covering on a plant surface.
+Meristem — Region where cells divide to produce new growth.
+Rhizome — Horizontal underground stem bearing buds.
+Annual — Plant that completes its life cycle in one growing season.
+Dormancy — Period when growth is temporarily suspended.
+Secondary succession — Change in a community after disturbance where soil remains.
+Temperature range — Highest temperature minus lowest over the period observed.
 
 QUICK UNDERSTANDING CHECK
 1. Is a dry grass field terrestrial or aquatic? Answer: Terrestrial.
 2. What is a small sheltered part of a habitat with distinct conditions called? Answer: A microhabitat.
 3. Which structures can help perennial grasses regrow from the base? Answer: Living buds near the ground.
 4. Where can a rodent move to avoid midday heat on the surface? Answer: Into a burrow.
-5. What is the range if a site warms from 23 °C to 31 °C? Answer: 8 °C.
+5. A grass survives a fire through buds on a buried horizontal stem. What is the stem called? Answer: A rhizome.
 
 PRACTICE CONNECTION
 Name the part of the habitat first. Connect each feature to the local condition it helps the organism survive.`
@@ -8071,6 +8099,10 @@ Name the part of the habitat first. Connect each feature to the local condition 
 Arboreal means living in trees. An arboreal animal spends much of its time in trees for shelter, movement, feeding or breeding. Arboreal habitats include branches, leaves, bark and tree holes. The canopy is the layer formed by upper branches and leaves. In an oil palm, the crown is the cluster of long leaves called fronds at the top of the trunk.
 
 At the exposed crown, sunlight and wind can be stronger than near the ground. Shaded leaf bases can hold moist debris. Mature fruit bunches may supply food for some animals, while sheltered spaces can offer resting or nesting sites. A tree is one structure with several microhabitats.
+
+Look at the point where a frond joins the stem. This angle is the leaf axil. Fallen leaves and dust can collect there. After rain the pocket holds moisture, and decomposers break down the litter. Small animals feeding on the litter attract predators such as spiders. A single palm can supply shelter, food and hunting sites.
+
+An insect visiting a fallen fruit on the ground gives little evidence of a tree-dwelling habit. A squirrel that feeds, rests and builds its nest among branches gives much stronger evidence.
 
 Locate the crown and the sheltered leaf bases of an oil palm.
 
@@ -8091,20 +8123,30 @@ A useful feature depends on the surface involved. Claws can hook into rough bark
 
 A tree trunk, the underside of a branch and the oil palm crown offer different ways to move and hold on. A rough surface gives claws something to grip. Some arboreal animals can hold branches with grasping feet. A flexible body lets a climbing animal keep part of itself in contact while moving another part. When the question asks for an adaptation, describe the contact between the body and the surface. That link explains more than simply saying the animal is a good climber.
 
+In many monkeys the thumb can move towards the fingers. This opposing movement lets the hand close around a branch. Forward-facing eyes give overlapping views that help the animal judge the distance to the next branch. A tail can assist balance. Only some species have a prehensile tail that can actually grasp a support.
+
+Compare the problems faced on a branch and on a leaf.
+
 Example (iii)
 What feature can help a tree frog stay attached to a smooth leaf?
 Solution
 Adhesive toe pads help its feet grip the surface.
 
 Example (iv)
-An animal grips rough bark well with claws but slips on a smooth, wet leaf. What does that tell you about predicting where it can move?
+A monkey reaches across a gap and closes its hand around a slender branch. Which feature helps it judge the gap, and which helps it avoid falling after contact?
 Solution
-The function of its claws depends on the surface. Rough bark offers places to hook into, while a smooth leaf may offer little purchase.
+Overlapping views from forward-facing eyes help it judge depth. The thumb and fingers close around opposite sides of the branch, forming a grip. A long tail may help with balance, but length alone cannot show that it can grasp.
 
 3. FOOD, SHELTER AND EPIPHYTES
 A tree can offer fruit, seeds, insects and nectar. A bird feeding among leaves may take caterpillars, while a fruit-eating animal may move seeds between trees. A tree hole may shelter an animal from rain or predators. Even on the same branch, different organisms can use different resources.
 
 An epiphyte is a plant that grows on another plant for support. Some orchids and ferns establish themselves above ground and receive light and water in their elevated position. An epiphyte generally takes water and minerals from rain, air, dust or trapped organic material. A parasitic plant such as mistletoe taps into host tissues to draw resources. Where an orchid uses a tree for support without affecting it much, the relationship fits commensalism.
+
+Imagine lifting an epiphytic fern from a branch. Its roots cling to the bark and trap decaying material. Rain supplies water and dissolved minerals, and the green leaves make sugars. High above the ground, the fern may receive more light but dry out rapidly between showers.
+
+A liana is a woody climber rooted in soil. It uses the trunk as a ladder to reach light. Mistletoe has a different connection. Special structures called haustoria enter the host and draw water and mineral salts from its conducting tissues. Green mistletoe makes sugars by photosynthesis and remains a partial parasite.
+
+Trace the water supply to two green plants growing on a branch.
 
 Example (v)
 Why might an epiphytic fern grow on a high branch?
@@ -8112,14 +8154,16 @@ Solution
 The branch provides support and may give the fern better access to light above a shaded ground layer.
 
 Example (vi)
-An orchid grows on bark and receives rainwater. A second plant on the same branch taps into the host’s water supply. What evidence distinguishes the two?
+Three green plants use a tree. P roots in soil and climbs the trunk. Q anchors to bark and gets water from rain. R draws water from the tree through haustoria. Classify each and explain why green leaves cannot settle the question.
 Solution
-The orchid uses the branch mainly for support. The second plant obtains water from the host’s living tissues and is parasitic.
+P is a soil-rooted climber, a liana if woody. Q is an epiphyte. R is a partial parasite because it takes resources directly from the host. All three can photosynthesise. Follow the roots and the source of water to separate them.
 
 4. HOW TO COMPARE TREE MICROHABITATS
 A researcher can compare organisms seen on the exposed side of a tree with those seen on its sheltered side. Use similar viewing areas and observation times, and record light, wind or moisture at each site. On tree trunks, for example, counts in equal-size marked areas can show whether a moss is more common where bark stays damp.
 
 Visibility can affect a survey. Insects hidden deep in leaf bases may be harder to see than insects on open fronds. A count of visible organisms can differ even if the actual numbers are similar. Repeating the survey on several trees and at several times makes a pattern more convincing.
+
+A fair comparison needs a common unit. A student inspecting four fronds has more chances to find insects than a student inspecting just one. Divide the total by the number of equal-sized areas searched. Keep search time per area constant and repeat on several palms.
 
 Example (vii)
 A learner compares moss on two sides of a palm. Why should the marked areas be the same size?
@@ -8127,9 +8171,9 @@ Solution
 Equal areas make the counts comparable. A larger area might contain more moss simply because it includes more bark.
 
 Example (viii)
-A student sees 15 insects on open fronds and only 4 inside shaded leaf bases. Give one reason why this observation alone is weak evidence that insects prefer open fronds.
+A student finds 15 insects in five equal areas of exposed fronds and 8 in two equal areas of sheltered leaf bases. Search time per area is identical. Which has the higher count per area? What uncertainty remains?
 Solution
-Insects in shaded leaf bases may be hidden and less likely to be detected. The count could partly reflect visibility.
+Mean count = total detected ÷ areas searched. Exposed = 15 ÷ 5 = 3 per area. Sheltered = 8 ÷ 2 = 4 per area. The sheltered areas have the higher mean despite their smaller total. Hidden insects may be missed and only two sheltered areas were sampled. Repeat on more palms.
 
 CHALLENGE EXAMPLES
 
@@ -8152,13 +8196,22 @@ Epiphyte — A plant that grows on another plant mainly for support.
 Commensalism — An interaction in which one organism benefits and the other is largely unaffected.
 Parasite — An organism that obtains resources from a living host and harms it.
 Detection — Noticing an organism during an observation or survey.
+Leaf axil — Angle between a leaf and the stem carrying it.
+Leaf litter — Fallen leaves and other plant remains.
+Opposable thumb — Thumb that can move across to meet the fingers.
+Binocular vision — Use of both eyes together over part of the same field of view.
+Prehensile — Able to grasp and hold.
+Liana — Woody climber rooted in the ground.
+Haustorium — Structure through which a parasite draws resources from its host.
+Partial parasite — Plant that photosynthesises but obtains some resources directly from a host.
+Mean count — Total number recorded divided by the number of sampling units.
 
 QUICK UNDERSTANDING CHECK
 1. What term describes living mainly in trees? Answer: Arboreal.
 2. What are the large leaves at the top of an oil palm called? Answer: Fronds.
 3. Which feature can help a tree frog grip a leaf? Answer: Adhesive toe pads.
 4. What is a fern that grows on another plant mainly for support called? Answer: An epiphyte.
-5. Why use equal-size patches when comparing moss on two surfaces? Answer: To make the amount found comparable for the same area.
+5. A fern rests on bark and gets water from rain. Which relationship fits if the tree is unaffected? Answer: Commensalism. The fern gains support and the tree is unaffected.
 
 PRACTICE CONNECTION
 Identify the exact tree surface and the resource or condition involved. Explain how a feature helps an organism grip, feed, shelter or avoid drying there.`
@@ -8171,6 +8224,10 @@ A biome is a broad ecological region recognised mainly by its climate and charac
 
 In a broad lowland journey through Nigeria, humid southern forests usually give way farther inland to grasslands with varying amounts of tree cover. Much of the Guinea savanna lies across the centre of the country. Northern Guinea generally has a longer or stronger dry season than southern Guinea. Farther north lie the drier Sudan and Sahel vegetation zones. These zones blend at the edges and are affected by farming, fire, soil and drainage. Coastal swamps and highlands also interrupt the broad pattern.
 
+Start at a tidal creek in the Niger Delta. Salt-tolerant mangroves grow where seawater mixes with river water. Farther inland, a swamp flooded mainly with fresh water can support freshwater swamp forest. On well-drained land in the humid south, tropical rainforest may develop. All three sites can receive heavy rain. Salinity and drainage help explain their different plants.
+
+For a journey from the far north towards the coast, reverse the order of the broad belts. From the Sahel, travel through Sudan savanna, Guinea savanna and the rainforest belt towards the coastal swamps. A particular road may also pass farms, towns or patches of derived savanna.
+
 Read the broad lowland vegetation sequence from south to north.
 
 Example (i)
@@ -8179,14 +8236,20 @@ Solution
 A biome. A rainforest biome can include tree crowns, streams and shaded forest floors.
 
 Example (ii)
-One patch beside a river contains dense trees within a largely grassy region. Why is that patch alone insufficient to identify the region as rainforest?
+An examiner lists Sudan savanna, mangrove swamp, Guinea savanna and rainforest. Arrange them from north to south. Which listed belts lie on either side of Guinea savanna?
 Solution
-The river supplies water locally. The characteristic vegetation of the surrounding region and its seasonal climate give stronger clues about the wider biome.
+Start with the drier northern belt. Sudan savanna → Guinea savanna → rainforest → mangrove swamp. Among the choices, Sudan lies to the north of Guinea savanna and rainforest to its south. Local transition zones can occur between them.
 
 2. TROPICAL RAINFOREST IN SOUTHERN NIGERIA
 Nigeria’s lowland rainforest occurs in the humid south, inland from many coastal swamps. Warm conditions and abundant rainfall can support tall trees in several layers. Upper leaves intercept much of the sunlight. Shade-tolerant seedlings can survive below them. Climbers called lianas use trees for support as they grow upwards. Epiphytes can use branches as places to establish. Buttress roots are broad outgrowths at the base of some trunks that help support tall trees.
 
 The leaves of some rainforest plants have pointed ends called drip tips that can help water drain quickly. Warm and moist conditions can allow dead material to decompose quickly, with nutrients taken up again by plants. Heavy rain can also leach dissolved nutrients from the soil. A forest with abundant vegetation is no guarantee of deep, fertile topsoil everywhere.
+
+Why is the forest floor dim at midday? The crowns of the tallest trees rise above their neighbours. These trees form the emergent layer. Below them, overlapping crowns form the main canopy. Each layer intercepts light, leaving the understorey shrubs and seedlings with a smaller share. An epiphytic orchid on a canopy branch can receive more light than a seedling directly below it.
+
+A tall tree such as a silk-cotton tree may have wide, plank-like buttress roots. They spread out from the base and help support the trunk. A liana reaches the canopy by leaning on other plants while keeping its roots in the ground.
+
+Read the light measurements at four heights in a model forest.
 
 Example (iii)
 Why do many lianas climb rather than remain near the forest floor?
@@ -8194,9 +8257,9 @@ Solution
 Climbing provides access to stronger light higher in the forest while other plants provide support.
 
 Example (iv)
-A forest has a thick canopy. Young plants beneath it grow faster after one large tree falls. Which new condition can explain their growth?
+Use the light readings above. What percentage of the light above the crowns reaches the ground? If a gap raises the ground reading to 8 units, by what factor has it increased?
 Solution
-More light enters through the gap. Seedlings that were light-limited can photosynthesise more and may grow faster if other resources are adequate.
+Percentage transmitted = ground reading ÷ reading above crowns × 100% = 2 ÷ 100 × 100% = 2%. Increase factor = new reading ÷ old reading = 8 ÷ 2 = 4. A seedling now receives four times as much light. Its growth may still be limited by water or nutrients.
 
 3. SOUTHERN AND NORTHERN GUINEA SAVANNA
 Guinea savanna has a grass layer with trees and shrubs. Southern Guinea, nearer the wetter forest belt, generally receives more rain and often supports taller grasses and denser woodland than northern Guinea. Northern Guinea is generally more seasonal, with a more marked dry period and often more open vegetation. Conditions vary locally, so tree cover alone cannot always distinguish the two.
@@ -8205,20 +8268,26 @@ Some savanna trees, including shea in suitable sites, have roots or seasonal gro
 
 Two sites can have comparable annual rainfall yet very different vegetation if the rain falls over different lengths of the year. A longer dry season gives less time for seedlings to establish and can allow more frequent fire. Grasses often recover quickly from growing points near the ground. Trees may occur more densely beside streams and in sheltered places. For a Nigerian biome comparison, use season length, tree cover and grass layer together. A single isolated tree or photograph can mislead.
 
+In parts of the Middle Belt, tall grasses grow between scattered trees such as shea and African locust bean. Where the dry season is longer, grasses often dry out earlier. When fire removes the shoots, protected buds at or below ground level can produce new leaves. Thick bark may insulate the living tissue of a tree during a brief fire. Young seedlings with thin bark are more vulnerable.
+
 Example (v)
 Which part of Guinea savanna generally has wetter conditions, southern or northern Guinea?
 Solution
 Southern Guinea savanna generally has wetter conditions and a shorter or less severe dry season.
 
 Example (vi)
-Two sites at roughly the same latitude differ in tree cover. The more open site burns often and is heavily grazed. Why should you examine fire and land use before assigning the two sites to different biomes?
+Two sites each receive 1,200 mm of rain. At P it falls evenly over eight wet months and at Q over five. Assume no other rain. Which site has heavier average monthly rain during the wet season? Which has the longer dry season?
 Solution
-Fire and grazing can reduce tree establishment and change vegetation locally. The sites may share a broad climate even though use and disturbance have produced different tree cover.
+Mean per wet month = annual rainfall ÷ wet months. P receives 1,200 ÷ 8 = 150 mm. Q receives 1,200 ÷ 5 = 240 mm. Q also has 12 − 5 = 7 dry months compared with 4 at P. Heavier rain during the wet months can occur alongside a longer period of water shortage.
 
 4. FOREST EDGES, DERIVED SAVANNA AND READING EVIDENCE
 Derived savanna is grassland or open woodland that develops in some areas formerly covered by forest, often after clearing and repeated burning or cultivation. The regional climate may still be able to support forest. Fire can favour grasses that recover from their bases and reduce the survival of young trees. When disturbance changes, woody vegetation may recover if seeds, soil conditions and rainfall allow it.
 
 To identify a likely biome, combine regional position with seasonal rainfall, height and density of grasses and trees, and evidence of flooding or disturbance. For example, tall dense trees across a humid southern landscape support rainforest. An extensive grass layer with scattered trees across the central belt supports Guinea savanna. A recently cleared southern farm needs more evidence.
+
+A line transect is a marked line across a habitat. To investigate a forest edge, stretch the line from inside the forest into the open grassland. Place an equal-sized square frame, called a quadrat, at regular distances and record the plants inside. This arrangement shows where a change occurs. Repeat along several lines to check whether one unusual clearing affected the pattern.
+
+Follow a transect from closed forest into grassland.
 
 Example (vii)
 What term fits open grassland on former forest land maintained by repeated clearing and fire?
@@ -8226,9 +8295,9 @@ Solution
 Derived savanna.
 
 Example (viii)
-A pupil sees short grass on a mown school field in a humid southern town. Does that prove the town is in the Sudan savanna?
+Read the transect above. In which 10 m interval does grass cover rise most? Can this survey show whether the grassland was once forest?
 Solution
-No. Mowing controls the height of the grass. Use regional climate and vegetation beyond the managed field to identify the zone.
+Successive increases are 15 − 5 = 10, 60 − 15 = 45 and 80 − 60 = 20 percentage points. The largest change is between 10 and 20 m. The transect shows present cover. Evidence of previous forest and clearing, such as older photographs or land-use records, is needed to identify derived savanna.
 
 CHALLENGE EXAMPLES
 
@@ -8251,13 +8320,22 @@ Liana — A woody climbing plant.
 Buttress root — A broad projecting root or root flare that helps support some tall trees.
 Dry season — A period of the year with relatively little rainfall.
 Derived savanna — Open grassland or woodland that develops in some formerly forested areas after disturbance.
+Mangrove swamp — Tidal wetland with salt-tolerant trees or shrubs.
+Freshwater swamp — Wetland flooded mainly by fresh water.
+Emergent — Tree rising above the main canopy.
+Understorey — Vegetation growing beneath the main canopy.
+Stratification — Arrangement of vegetation in layers at different heights.
+Drip tip — Pointed leaf end that helps water drain away.
+Transect — Line or strip along which organisms or conditions are recorded.
+Quadrat — Frame marking a known area for sampling.
+Percentage cover — Proportion of ground covered when viewed from above, expressed out of 100.
 
 QUICK UNDERSTANDING CHECK
 1. What broad ecological region is identified by characteristic climate and vegetation? Answer: A biome.
 2. In which broad part of Nigeria is the lowland rainforest belt? Answer: The humid south.
 3. What are woody climbing plants called? Answer: Lianas.
 4. Which part of Guinea savanna is generally wetter? Answer: Southern Guinea.
-5. What type of savanna may follow repeated clearing of former forest? Answer: Derived savanna.
+5. Which environmental factor usually decreases sharply from the canopy to the forest floor? Answer: Light intensity, because leaves above intercept sunlight.
 
 PRACTICE CONNECTION
 Use climate, vegetation and region together. When a site has been cleared, grazed or burned, account for that history before identifying its original vegetation.`
@@ -8270,10 +8348,16 @@ The Sudan savanna is a broad vegetation zone across northern Nigeria, generally 
 
 Some trees shed leaves during dry months, reducing the leaf surfaces from which water is lost. Some woody plants, such as certain acacias, have small leaves and thorns. The small leaf area can reduce water loss, while thorns help deter animals from browsing. Grasses and herbs can grow quickly after rains. Some plants survive the dry period as seeds or as underground parts.
 
+In the wetter Guinea savanna, tall grasses and more frequent trees are common. Moving towards the Sudan savanna, the wet season generally shortens. Shorter grasses and widely spaced trees become more prominent. In the driest Sahel sites, bare soil separates tufts of grass and thorny shrubs.
+
+Millet and sorghum can produce grain during a relatively short rainy season. Onions may be grown during the dry season where irrigation supplies water. An irrigated onion field tells you about the farmer’s water supply. Check the surrounding natural vegetation before using crops to identify the regional climate.
+
+Compare three model stations along a lowland route towards the north.
+
 Example (i)
-Which zone normally lies farther north, Guinea savanna or Sudan savanna?
+Use the three station records. If all are lowland sites, which is most likely in the Sudan savanna? Which belt lies immediately to its north in this model?
 Solution
-Sudan savanna lies generally north of Guinea savanna.
+B has a shorter wet season than A but more continuous grass than C. That intermediate combination fits Sudan savanna. C, with only three wet months and widely separated grasses, fits the Sahel. A is the wetter Guinea savanna site.
 
 Example (ii)
 A tree loses most of its leaves shortly after the rains end. How might that change improve survival in the dry season?
@@ -8285,15 +8369,19 @@ The Sahel is the dry belt south of the Sahara. Nigeria’s far northern and nort
 
 A xerophyte is a plant adapted to dry conditions. A thick waxy cuticle slows water loss from exposed surfaces. Small leaves may reduce the area losing water. Some plants have deep roots that reach relatively stable supplies. Others have spreading shallow roots that absorb brief rains before the water evaporates or drains away. Short-lived plants can germinate, flower and set seed during a short rainy period.
 
+Three plants can survive drought in different ways. A succulent stores water in fleshy tissue. A deep-rooted woody plant can reach moisture below dry topsoil. An annual grass may germinate after rain, flower, set seed and die before a long drought. Its seeds survive the dry months.
+
+The Sahel is a transition between savanna and desert. After rain, grasses may temporarily cover much of a previously bare site. In a true desert, rainfall is usually even scarcer and vegetation more widely separated. On clear dry nights the ground loses heat rapidly. The difference between the highest and lowest temperatures in a day is the diurnal temperature range.
+
 Example (iii)
 Why can a thick waxy cuticle help a dryland plant survive?
 Solution
 It slows water loss from the plant’s exposed surfaces.
 
 Example (iv)
-In one habitat moisture is stored well below the surface, while another receives occasional short showers that wet only the topsoil. Which root pattern fits each condition?
+A dry plain records 39 °C by day and 16 °C at night. A humid site records 31 °C and 24 °C. Treat these as daily extremes. Compare the ranges. Can one day prove the first site is a desert?
 Solution
-Deep roots can reach the water stored lower down. Wide, shallow roots can collect water quickly after short showers near the surface.
+Diurnal range = daily maximum − daily minimum. Dry plain = 39 − 16 = 23 °C. Humid site = 31 − 24 = 7 °C. The difference is 16 °C. The wide range is consistent with dry conditions. Check long-term rainfall, length of the dry season and plant cover before classifying the biome.
 
 3. HIGHLANDS AND MONTANE VEGETATION
 Montane means associated with mountains or high ground. Nigeria’s highlands include the Jos Plateau in Plateau State, the Mambilla Plateau in Taraba State and the Obudu highlands in Cross River State. Increasing altitude generally brings cooler conditions. Slopes can differ in exposure to wind, cloud and rain. A single highland can contain both grassland and forest patches.
@@ -8304,20 +8392,30 @@ Compare how sheltered and exposed highland sites can support different vegetatio
 
 Altitude changes local conditions even inside the same broad latitude. Air tends to be cooler at higher elevations, while slope direction and exposure affect winds and cloud. A highland grassland can therefore look open like a dry lowland, despite having a different temperature and moisture pattern. To distinguish the two from field notes, check the elevation, compare wet and dry seasons, and use the presence of moist sheltered forest patches along with the grassland.
 
+Imagine two farms at the same latitude. As air rises up a slope into lower pressure, it expands and cools. The cooler conditions at higher elevations can suit crops such as Irish potatoes that perform poorly in excessive heat. The Jos Plateau can therefore support crops associated with cooler climates even though it lies within tropical Nigeria.
+
+Mountains interrupt the usual north-to-south vegetation pattern. On a map, first check whether a site is high above sea level. A cool grassland on the Mambilla Plateau in Taraba State needs a different explanation from sparse grass on a hot northern plain.
+
+Compare readings from a lowland farm and a plateau farm.
+
 Example (v)
 Why can a highland be cooler than a nearby lowland at similar latitude?
 Solution
 Air temperature generally falls with height above sea level, so the higher site can be cooler.
 
 Example (vi)
-Two sites on the same plateau have similar altitude, but one is a sheltered moist valley with trees and the other is an exposed grass-covered slope. Give two possible reasons.
+Use the two farm records above. Calculate the observed temperature fall per 100 m of ascent. Which farm may favour a crop that grows best between 18 and 22 °C?
 Solution
-The valley may have more moisture and less wind. The slope may be more exposed or have shallower soil. Grazing and fire could also change local tree cover.
+Height difference = 1,300 − 100 = 1,200 m. Temperature fall = 28 − 20 = 8 °C. Fall per 100 m = 8 ÷ 1,200 × 100 ≈ 0.67 °C. The plateau farm at 20 °C fits the stated range. This estimate describes these farms. Soil, rainfall and seasonal extremes also matter.
 
 4. DISTINGUISHING DRYLAND AND HIGHLAND GRASSLAND
 Both dry lowlands and highlands can have open vegetation. In a dry lowland, the scarcity and timing of rain strongly influence plant growth. In a highland, cooler temperatures, wind, thin soils and land use can shape the vegetation. Grass height or openness alone cannot identify the cause.
 
 Desertification is land degradation in dry regions. It can be encouraged by drought, loss of plant cover, erosion and some land-use practices. It differs from the general occurrence of a naturally dry biome. Monitoring vegetation over time, rainfall and soil loss helps distinguish a naturally sparse site from land becoming degraded.
+
+In dry parts of northern states such as Yobe and Borno, livestock may repeatedly graze the same ground around water points. If shoots are eaten faster than they regrow, patches of bare soil expand. Wind can remove fine particles, while rain can wash away exposed topsoil. With less soil and fewer seeds retained, the next rains may produce less grass.
+
+To investigate long-term degradation, compare plant cover at the same stage of the rainy season over several years. Include a nearby area protected from grazing and record rainfall. A single photograph taken in the dry season cannot show whether the land is recovering each year.
 
 Example (vii)
 A grassy site has cool mornings and lies high on the Mambilla Plateau. What clue points to montane conditions?
@@ -8325,9 +8423,9 @@ Solution
 The high elevation and cooler temperature point to montane conditions.
 
 Example (viii)
-A dry site loses grass after repeated drought and heavy grazing. Why might bare ground then increase even after the next rain?
+During a dry year, grass cover on grazed land falls from 70% to 35%. Nearby protected land falls from 70% to 55%. What does this suggest about the claim that drought explains the whole loss?
 Solution
-Loss of plant cover leaves soil open to wind and water erosion. Fewer plants or viable seeds may remain, and degraded soil can hold less water or support less growth.
+Grazed land loses 35 percentage points. Protected land loses 15 percentage points. A shared drought could contribute to both losses. The extra 20 percentage points on grazed land suggest another influence, possibly grazing. Compare several similar plots after the rains return to see whether the difference persists.
 
 CHALLENGE EXAMPLES
 
@@ -8350,13 +8448,21 @@ Cuticle — A waxy layer on exposed plant surfaces that can slow water loss.
 Montane — Associated with mountains or high-altitude habitats.
 Plateau — A relatively level area of high ground.
 Desertification — Degradation of land in dry regions.
+Drought — Period with much less water available than usual.
+Succulent — Plant with fleshy tissues that store water.
+Irrigation — Supplying water to crops by artificial means.
+Diurnal temperature range — Difference between the highest and lowest temperatures in one day.
+Altitude — Height above sea level.
+Latitude — Angular distance north or south of the equator.
+Overgrazing — Repeated removal of vegetation faster than it can recover.
+Erosion — Removal of soil by agents such as wind and flowing water.
 
 QUICK UNDERSTANDING CHECK
 1. Which zone is generally north of Guinea savanna? Answer: Sudan savanna.
 2. What dry belt lies south of the Sahara? Answer: The Sahel.
 3. What term describes a plant adapted to dry conditions? Answer: Xerophyte.
 4. Name one Nigerian highland associated with montane vegetation. Answer: Jos Plateau, Mambilla Plateau or the Obudu highlands.
-5. What term describes degradation of land in dry regions? Answer: Desertification.
+5. A high farm is cool but receives abundant rain. Does grass cover alone prove semi-desert conditions? Answer: No. High elevation can produce cool montane grassland.
 
 PRACTICE CONNECTION
 Use rainfall and altitude as separate clues. Explain whether water shortage, elevation or local disturbance best fits the features observed.`
@@ -12526,6 +12632,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M78 36v155h340" fill="none" stroke="#527088" stroke-width="2"/>
         <path d="M78 177h340m-340-35h340m-340-35h340m-340-35h340m-340-35h340" fill="none" stroke="#a7b9c5" stroke-dasharray="4 4"/>
         <path d="M105 163L248 58l142 49" fill="none" stroke="#a26832" stroke-width="3"/>
+        <g font-size="14" text-anchor="middle"><text x="105" y="181">22</text><text x="248" y="49">37</text><text x="390" y="98">30</text><text x="105" y="133">25</text><text x="248" y="141">28</text><text x="390" y="148">27</text></g>
         <path d="M105 142l143-21 142 7" fill="none" stroke="#397389" stroke-width="3"/>
         <g fill="#a26832"><circle cx="105" cy="163" r="4"/><circle cx="248" cy="58" r="4"/><circle cx="390" cy="107" r="4"/></g>
         <g fill="#397389"><circle cx="105" cy="142" r="4"/><circle cx="248" cy="121" r="4"/><circle cx="390" cy="128" r="4"/></g>
@@ -12533,6 +12640,27 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-size="14" text-anchor="middle"><text x="105" y="213">Dawn</text><text x="248" y="213">Midday</text><text x="390" y="213">Evening</text><text transform="translate(30 111) rotate(-90)">Temperature (°C)</text></g>
         <g font-size="14"><path d="M72 241h30" stroke="#a26832" stroke-width="3"/><text x="111" y="246">Surface</text><path d="M256 241h30" stroke="#397389" stroke-width="3"/><text x="295" y="246">Burrow</text></g>`,
         'These example readings show a smaller change inside the burrow. Use the same times to make a fair comparison.'),
+      figure('Compare the position of the stomata on these two leaf surfaces.',
+        'A surface pore is exposed to moving air. A sunken pore lies below the surface in a sheltered pit.',
+        212, `
+        <g font-size="16" text-anchor="middle"><text x="114" y="24">Surface stoma</text><text x="344" y="24">Sunken stoma</text><text x="230" y="52">Moving air</text>
+        <path d="M18 64h182l-9-6m9 6-9 6M253 64h182l-9-6m9 6-9 6" stroke="#4479a4" fill="none" stroke-width="3"/>
+        <path d="M12 91H216V164H12ZM241 91H297V140H391V91H446V164H241Z" fill="#cce6bc"/>
+        <path d="M12 91H85M143 91H216M241 91H297V140H316M372 140H391V91H446" fill="none" stroke="#468160" stroke-width="5"/>
+        <g fill="#3b8053"><ellipse cx="98" cy="91" rx="13" ry="9"/><ellipse cx="130" cy="91" rx="13" ry="9"/><ellipse cx="328" cy="140" rx="13" ry="9"/><ellipse cx="360" cy="140" rx="13" ry="9"/></g><text x="344" y="105" font-size="14">Moist air</text><text x="114" y="191">Exposed pore</text><text x="344" y="191">Sheltered pore</text></g>`,
+        'The gap between each pair of green guard cells is the pore. The pit reduces air movement near the second pore.'),
+      figure('Compare two plots that started with similar soil and plant cover.',
+        'Shrub cover rose from 5 to 45 percent without cutting and from 5 to 9 percent with cutting.',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Uncut plot</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Regularly cut plot</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Start · 5% shrubs</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Start · 5% shrubs</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Year 1 · 18% shrubs</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Year 1 · 7% shrubs</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Year 2 · 45% shrubs</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Year 2 · 9% shrubs</text>`,
+        'Each figure is the percentage of ground covered by shrubs in a model field survey.')
     ],
     'biology-arboreal-habitats': [
       figure('Locate the crown and the sheltered leaf bases of an oil palm.',
@@ -12546,8 +12674,32 @@ Compare each feature across the organisms in the question. Use branch points to 
         </g>
         <g fill="#986442" stroke="#715034"><ellipse cx="205" cy="124" rx="8" ry="13"/><ellipse cx="221" cy="126" rx="8" ry="13"/></g>
         <path d="M84 73L64 45H18 M330 100l22 52h89 M226 130l49 54h166 M202 192H78" fill="none" stroke="#527088" stroke-width="1.5"/>
-        <g font-size="15"><text x="18" y="38">Exposed frond tip</text><text x="320" y="168">Spreading frond</text><text x="276" y="200">Sheltered frond bases</text><text x="80" y="185">Trunk</text></g>`,
+        <g font-size="15"><text x="18" y="21">Exposed frond tip</text><text x="320" y="168">Spreading frond</text><text x="276" y="200">Sheltered frond bases</text><text x="80" y="185">Trunk</text></g>`,
         'Fronds form the crown. Their exposed tips and sheltered bases can offer very different conditions for small organisms.'),
+      figure('Compare the problems faced on a branch and on a leaf.',
+        'A monkey grasps a branch while a tree frog uses toe pads on a leaf.',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Monkey on branch</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Tree frog on leaf</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Rounded support</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Smooth surface</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Thumb faces fingers</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Broad toe pads</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Grip around branch</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Close surface contact</text>`,
+        'A useful adaptation depends on the surface. Explain how the body part makes contact.'),
+      figure('Trace the water supply to two green plants growing on a branch.',
+        'A fern receives rainwater. Mistletoe takes water through haustoria from the host.',
+        221, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Epiphytic fern</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Mistletoe</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Rain collects on bark</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Host roots absorb water</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Fern roots absorb it</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Host xylem carries it</text>
+        <rect x="7" y="167" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="196" text-anchor="middle" font-size="15">Host provides support</text>
+        <rect x="235" y="167" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="196" text-anchor="middle" font-size="15">Haustoria draw water</text>`,
+        'Both plants make sugars. Only the mistletoe in this comparison taps the water supply of the tree.')
     ],
     'biology-nigerian-rainforest-and-guinea-savanna': [
       figure('Read the broad lowland vegetation sequence from south to north.',
@@ -12558,6 +12710,19 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-size="14" text-anchor="middle"><text x="44" y="20">South</text><text x="44" y="276">North</text></g>
         <g font-size="16" text-anchor="middle"><text x="240" y="42">Tropical rainforest</text><text x="240" y="96">Southern Guinea savanna</text><text x="240" y="150">Northern Guinea savanna</text><text x="240" y="204">Sudan savanna</text><text x="240" y="258">Sahel vegetation</text><text x="240" y="294" font-size="13">Schematic sequence through the lowlands</text></g>`,
         'Rainfall generally becomes less reliable northwards. The bands are approximate and do not show borders, coastal swamps or highlands.'),
+      figure('Read the light measurements at four heights in a model forest.',
+        'Light above the crowns is 100 units, below the canopy 25, in the understorey 10 and on the ground 2.',
+        280, `
+        <rect x="10" y="8" width="440" height="252" rx="8" fill="#edf6fc"/><path d="M10 248H450" stroke="#86603a" stroke-width="5"/>
+        <path d="M60 248V72M123 248V117M185 248V110" stroke="#956835" stroke-width="12"/><ellipse cx="60" cy="63" rx="45" ry="29" fill="#33855c"/><g fill="#579945"><ellipse cx="60" cy="118" rx="48" ry="26"/><ellipse cx="125" cy="110" rx="47" ry="30"/><ellipse cx="185" cy="109" rx="38" ry="28"/></g>
+        <path d="M36 246V202M156 246V203" stroke="#855932" stroke-width="5"/><g fill="#9bc45d"><ellipse cx="37" cy="204" rx="26" ry="18"/><ellipse cx="157" cy="197" rx="28" ry="20"/></g>
+        <g font-size="15"><text x="236" y="29">Above crowns · 100</text><text x="236" y="68">Emergent tree</text><text x="236" y="114">Main canopy</text><text x="236" y="158">Below canopy · 25</text><text x="236" y="202">Understorey · 10</text><text x="236" y="240">Forest floor · 2</text></g><path d="M108 63H229M224 109H229" stroke="#536474" fill="none"/>`,
+        'All readings use the same light units at the same time. The numbers are illustrative and vary between forests.'),
+      figure('Follow a transect from closed forest into grassland.',
+        'At distances of 0, 10, 20 and 30 metres, grass cover is 5, 15, 60 and 80 percent.',
+        188, `
+        <g text-anchor="middle" font-size="16"><text x="230" y="23">Grass cover in equal quadrats</text><path d="M57 91H402" stroke="#395775" stroke-width="3"/><rect x="23" y="57" width="68" height="68" fill="#f5ebcb"/><rect x="23" y="121.6" width="68" height="3.4000000000000004" fill="#86bf74"/><rect x="23" y="57" width="68" height="68" fill="none" stroke="#395775"/><text x="57" y="48">5%</text><text x="57" y="148">0 m</text><rect x="138" y="57" width="68" height="68" fill="#f5ebcb"/><rect x="138" y="114.8" width="68" height="10.200000000000001" fill="#86bf74"/><rect x="138" y="57" width="68" height="68" fill="none" stroke="#395775"/><text x="172" y="48">15%</text><text x="172" y="148">10 m</text><rect x="253" y="57" width="68" height="68" fill="#f5ebcb"/><rect x="253" y="84.19999999999999" width="68" height="40.800000000000004" fill="#86bf74"/><rect x="253" y="57" width="68" height="68" fill="none" stroke="#395775"/><text x="287" y="48">60%</text><text x="287" y="148">20 m</text><rect x="368" y="57" width="68" height="68" fill="#f5ebcb"/><rect x="368" y="70.6" width="68" height="54.400000000000006" fill="#86bf74"/><rect x="368" y="57" width="68" height="68" fill="none" stroke="#395775"/><text x="402" y="48">80%</text><text x="402" y="148">30 m</text><text x="230" y="178">Distance from the forest starting point</text></g>`,
+        'Green shading represents the proportion covered by grass. Each step along the line is 10 m.')
     ],
     'biology-nigerian-drylands-and-highlands': [
       figure('Compare how sheltered and exposed highland sites can support different vegetation.',
@@ -12569,6 +12734,21 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M19 68h75m-8-5 8 5-8 5 M141 76L172 32H228 M262 142l62-48h117" fill="none" stroke="#527088" stroke-width="1.5"/>
         <g font-size="15"><text x="19" y="59">Wind</text><text x="175" y="25">Exposed grassy ridge</text><text x="313" y="82">Sheltered valley</text><text x="322" y="116">Forest patch</text></g>`,
         'Elevation can make the whole area cooler. Shelter, moisture, soils and disturbance help determine where grassland or forest develops.'),
+      figure('Compare three model stations along a lowland route towards the north.',
+        'A has seven wet months and tall grass, B five and shorter grass, C three and scattered grass tufts.',
+        242, `
+        <g font-size="15" text-anchor="middle"><text x="230" y="22">Wet months in a year</text><text x="28" y="57">A</text><rect x="52" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="82" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="112" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="142" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="172" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="202" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="232" y="38" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="262" y="38" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="292" y="38" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="322" y="38" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="352" y="38" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="382" y="38" width="26" height="23" rx="3" fill="#ead6a1"/><text x="230" y="83">7 wet months · tall grass</text><text x="28" y="121">B</text><rect x="52" y="102" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="82" y="102" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="112" y="102" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="142" y="102" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="172" y="102" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="202" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="232" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="262" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="292" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="322" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="352" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="382" y="102" width="26" height="23" rx="3" fill="#ead6a1"/><text x="230" y="147">5 wet months · shorter grass</text><text x="28" y="185">C</text><rect x="52" y="166" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="82" y="166" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="112" y="166" width="26" height="23" rx="3" fill="#58a5c4"/><rect x="142" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="172" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="202" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="232" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="262" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="292" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="322" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="352" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><rect x="382" y="166" width="26" height="23" rx="3" fill="#ead6a1"/><text x="230" y="211">3 wet months · scattered tufts</text><text x="230" y="235">Blue = wet month     Sand = dry month</text></g>`,
+        'Count the coloured blocks. They show duration only. These examples are not fixed boundaries for vegetation zones.'),
+      figure('Compare readings from a lowland farm and a plateau farm.',
+        'Farm A is 100 m above sea level at 28 degrees Celsius. Farm B is 1300 m above sea level at 20 degrees Celsius.',
+        168, `
+        <rect x="7" y="8" width="217" height="46" rx="6" fill="#a5d5b0"/><text x="115" y="37" text-anchor="middle" font-size="15">Farm A · lowland</text>
+        <rect x="235" y="8" width="217" height="46" rx="6" fill="#a6cde9"/><text x="343" y="37" text-anchor="middle" font-size="15">Farm B · plateau</text>
+        <rect x="7" y="61" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="90" text-anchor="middle" font-size="15">Altitude · 100 m</text>
+        <rect x="235" y="61" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="90" text-anchor="middle" font-size="15">Altitude · 1,300 m</text>
+        <rect x="7" y="114" width="217" height="46" rx="6" fill="#dceedd"/><text x="115" y="143" text-anchor="middle" font-size="15">Mean · 28 °C</text>
+        <rect x="235" y="114" width="217" height="46" rx="6" fill="#dceaf7"/><text x="343" y="143" text-anchor="middle" font-size="15">Mean · 20 °C</text>`,
+        'Both farms lie at a similar latitude. Temperatures are means for the same growing season.')
     ],
     'biology-carbon-cycle': [
       figure('Trace how carbon moves between the air, living things and dead material.',
