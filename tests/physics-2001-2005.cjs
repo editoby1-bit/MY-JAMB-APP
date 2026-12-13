@@ -1,3 +1,4 @@
+// Extended through 2010. Keep this entry point for existing audit commands.
 // Run with the app served locally, following CONTENT-LOADING.md.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -11,11 +12,11 @@ const manifest = JSON.parse(read('content-manifest.json')).subjects.physics;
 const ctx = vm.createContext({ window: {}, QUESTION_BANK: { physics: [] } });
 for (const file of manifest.scripts) vm.runInContext(read(file), ctx);
 const topics = ctx.window.TEACH_TOPICS.physics;
-const bank = ctx.QUESTION_BANK.physics.filter(q => q.year >= 2001 && q.year <= 2005);
+const bank = ctx.QUESTION_BANK.physics.filter(q => q.year >= 2001 && q.year <= 2010);
 const app = read('app.js');
 const score = vm.runInContext('(' + app.match(/function isCorrect\(q, a\) \{[\s\S]*?\n  \}/)[0] + ')', ctx);
 const groups = new Map();
-assert.equal(bank.length, 250);
+assert.equal(bank.length, 500);
 for (const [index, q] of bank.entries()) {
   const year = 2001 + Math.floor(index / 50), n = index % 50 + 1;
   assert.equal(q.id, 'physics-' + year + '-q' + n);
@@ -23,7 +24,10 @@ for (const [index, q] of bank.entries()) {
   assert.equal(q.paperQuestion, n);
   assert.equal(q.teachKey, q.id);
   const teach = ctx.window.TEACH_ME.physics[q.id];
-  assert(teach && topics.lessons[topics.of[q.id]]?.body, q.id);
+  assert(teach, q.id);
+  if (q.id === 'physics-2010-q1') {
+    assert(q.administrative && q.keyVerdict === 'noanswer' && !topics.of[q.id]);
+  } else assert(topics.lessons[topics.of[q.id]]?.body, q.id);
   assert.equal(q.options.length, 4);
   const accepted = [q.answer, ...(q.alsoAccept || [])];
   assert(accepted.every(i => Number.isInteger(i) && q.options[i]), q.id);
@@ -42,12 +46,12 @@ for (const [index, q] of bank.entries()) {
 for (const [group, years] of groups) assert(years.size > 1, group);
 assert(score(bank[77], 3) && !score(bank[77], 1));
 assert(score(bank[233], 2) && score(bank[240], 3));
-console.log('PASS 250 dated records, Teach Me, lesson links, scoring and', groups.size, 'repeat groups');
+console.log('PASS 500 dated records, Teach Me, lesson links, scoring and', groups.size, 'repeat groups');
 
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium', args: ['--no-sandbox'] });
   try {
-    for (const year of [0, 2001, 2002, 2003, 2004, 2005]) {
+    for (const year of [0, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010]) {
       const context = await browser.newContext({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
       await context.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
       // Same isolated student fixture as biology-live.cjs.
@@ -64,30 +68,46 @@ console.log('PASS 250 dated records, Teach Me, lesson links, scoring and', group
       for (const choice of ['single','practice']) await find('.config-btn[data-value="' + choice + '"]').click();
       await find('#subjectSelect').selectOption('physics');
       if (!year) {
+        await find('#jambTrickyBanner').click();
+        for (const kind of ['none', 'multi']) {
+          const count = bank.filter(q => !q.administrative && (kind === 'none' ? q.keyVerdict === 'noanswer' : q.alsoAccept?.length)).length;
+          assert.match(await find('.tricky-subject[data-subject="physics"][data-kind="' + kind + '"]').innerText(), new RegExp(count + ' questions'));
+        }
+        await find('#jambTrickyClose').evaluate(e => e.click());
+        await find('#jambTrapsBanner').click();
+        await find('#trapSubjectSelect').selectOption('physics');
+        await find('#jambTrapsBody .trap-text').filter({hasText: 'fluid column'}).first().waitFor({state:'attached'});
+        await find('#jambTrapsClose').evaluate(e => e.click());
+        await find('#jambBookletBanner').click();
+        await find('#bkSubjectSelect').selectOption('physics');
+        await find('#jambBookletBody .trap-q').filter({hasText:'The figure above shows forces'}).waitFor({state:'attached'});
+        await find('#jambBookletClose').evaluate(e => e.click());
+        console.log('PASS tricky counts, traps and corrected booklet choices');
         await find('#jambKeyPointsBanner').click();
         await find('#kpSubjectSelect').selectOption('physics');
         await page.waitForFunction(() => document.querySelector('#kpTopicSelect').options.length >= 44);
-        const lesson = topics.of['physics-2005-q50'];
+        const lesson = topics.of['physics-2010-q49'];
         await find('#kpTopicSelect').selectOption(String(Object.keys(topics.lessons).indexOf(lesson)));
         await find('details[open] .kp-practice-btn[data-topic="' + lesson + '"]').evaluate(e => e.click());
         await find('.kp-inline-question').waitFor();
         const items = bank.filter(q => topics.of[q.id] === lesson);
-        for (let i = 1; i < items.length && !(await find('.kp-inline-question').innerText()).includes('terminals P'); i++)
+        for (let i = 1; i < items.length && !(await find('.kp-inline-question').innerText()).includes('typical transistor current'); i++)
           await find('[data-kp-next]').evaluate(e => e.click());
-        assert.match(await find('.kp-inline-question').innerText(), /terminals P/);
-        await find('.kp-inline-answer[data-answer="2"]').evaluate(e => e.click());
+        assert.match(await find('.kp-inline-question').innerText(), /typical transistor current/);
+        await find('.kp-inline-answer[data-answer="3"]').evaluate(e => e.click());
         await find('.kp-inline-feedback').waitFor();
-        console.log('PASS Key Points → transistor lesson → 2005 Q50 and feedback');
+        console.log('PASS Key Points → transistor lesson → 2010 Q49 and feedback');
       } else {
         await find('#yearSelect').selectOption(String(year));
         await find('#questionCountSelect').selectOption('all');
         await find('#startBtn').click();
         const pills = find('#questionPills .pill');
         await pills.first().waitFor({state:'attached'});
-        assert.equal(await pills.count(), 50);
+        const visible = bank.filter(q => q.year === year && !q.administrative);
+        assert.equal(await pills.count(), visible.length);
         const figures = bank.filter(q => q.year === year && q.diagram);
         for (const q of figures) {
-          await pills.nth(q.paperQuestion - 1).evaluate(e => e.click());
+          await pills.nth(visible.indexOf(q)).evaluate(e => e.click());
           const img = find('#diagramBox img');
           await img.scrollIntoViewIfNeeded();
           await img.evaluate(e => e.decode());
@@ -97,15 +117,15 @@ console.log('PASS 250 dated records, Teach Me, lesson links, scoring and', group
         }
         assert(await page.evaluate(() => JambContent.isSaved('physics')));
         console.log('PASS', year, 'selector, saved package and', figures.length, 'figures');
-        if (year === 2005) {
-          await find('#optionsList .option-btn').nth(2).click();
+        if (year === 2005 || year === 2010) {
+          await find('#optionsList .option-btn').nth(year === 2005 ? 2 : 3).click();
           await context.setOffline(true);
           await page.reload();
           await find('#diagramBox img').evaluate(e => e.decode());
           assert.equal(await find('.option-btn.selected').count(), 1);
           await find('#aiExplainBtn').click();
           await find('#aiResponse .topic-lesson summary').evaluate(e => e.click());
-          assert.match(await find('#aiResponse').innerText(), /arrow identifies the emitter/);
+          assert.match(await find('#aiResponse').innerText(), year === 2005 ? /arrow identifies the emitter/ : /Base current rises/);
           await find('#aiResponse .topic-lesson[open] .topic-body').waitFor();
           console.log('PASS offline diagram, answer, Teach Me and lesson');
         }
