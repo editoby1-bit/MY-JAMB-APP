@@ -4827,9 +4827,17 @@ For gases, name the process that makes the substance and the opening used. For a
     body: `1. WHY PLANTS NEED SUPPORT
 A plant needs support to keep its leaves spread out for light, hold flowers and fruits, and resist wind and gravity. Roots anchor it in the soil. Stems carry much of the weight above ground, and leaf stalks and veins help hold each leaf blade in position. Even a small seedling with a soft stem needs support.
 
+Look at a bean seedling in the morning. A leaf blade is broad and thin. If the stalk cannot hold it out from the stem, the leaf may hang under another leaf and receive less light. If the roots cannot grip the soil, a gust of wind may tip the whole plant over. Holding a plant in place is called anchorage. Keeping its parts in useful positions also requires support within the stem and leaves.
+
 Turgor is the pressure of the contents of a plant cell against its cell wall. When water enters by osmosis, the cell contents swell and press against the wall. The wall resists expansion. Many firm cells together can keep a soft stem or leaf upright. When cells lose enough water, the pressure drops and the tissue may wilt.
 
 Compare two cells from a soft stem before and after water loss.
+
+Parenchyma is a tissue of living cells with relatively thin walls. It makes up much of the soft tissue in many stems and leaves. Each mature cell usually has a large vacuole containing cell sap. When the surrounding water has a higher water potential than the sap, water enters through the partially permeable membranes by osmosis.
+
+The vacuole expands. The cell contents push outwards and the cellulose wall pushes back. The cell is now turgid, meaning firm with water. Press gently against a full sachet of water and you can feel the resistance of its contents. In a soft stem, thousands of neighbouring turgid cells resist bending together.
+
+If a leaf loses water faster than its roots replace it, the vacuoles shrink. The cells become flaccid, meaning they have lost their firmness. The leaf can droop while the cell walls are still intact.
 
 Example (i)
 Why does a young bean seedling need support even before it produces flowers?
@@ -4837,14 +4845,20 @@ Solution
 Support positions its leaves in the light and keeps the shoot upright while its roots anchor it.
 
 Example (ii)
-Two similar seedlings wilt. One stands upright again shortly after watering. What changed inside its cells?
+A potted bean plant droops at midday. Its roots still hold it firmly in the soil. After watering, the leaves stand out again. Which part of its support system failed temporarily, and what restored it?
 Solution
-Water entered the cells by osmosis and restored turgor. The cell contents pressed more strongly against the walls, making the tissue firmer.
+The roots continued to provide anchorage. The soft tissues lost turgor when water loss exceeded uptake. After watering, water reached the leaf cells and entered by osmosis. The vacuoles expanded and pressure against the walls increased. The rapid recovery can be explained without growing new supporting tissue.
 
-2. FLEXIBLE SUPPORT IN GROWING PARTS
-Collenchyma is a tissue made of living cells with unevenly thickened walls. It gives flexible support, so a young stem can bend and keep growing. It is commonly found just beneath the surface of young dicot stems and in leaf stalks and along prominent leaf veins. The thickened regions are often at the cell corners.
+2. FLEXIBLE AND RIGID SUPPORT
+Collenchyma is a tissue made of living cells with unevenly thickened walls. It gives flexible support, so a young stem can bend and keep growing. It is commonly found just beneath the surface of young dicot stems, in leaf stalks and along prominent leaf veins. A dicot such as the bean has two seed leaves in its embryo. The thickened regions are often at the cell corners.
+
+In a growing leaf stalk the cells must lengthen as well as bear the weight of the blade. The extra cellulose and pectin in collenchyma walls give strength while the walls can still stretch as the cells grow. Picture a young stem bending in the wind and then returning towards its original position.
 
 Sclerenchyma is a tissue whose cells have thick walls reinforced with lignin, a substance that makes cell walls stiff. Many of these cells are dead at maturity. Long sclerenchyma cells called fibres strengthen structures such as vascular bundles and certain seed coverings. Shorter sclerenchyma cells called sclereids give some nutshells their hardness.
+
+Compare the shape and thickness of the three cell walls.
+
+A mature sclerenchyma fibre may have only a narrow space left inside its thick wall. The space is called the lumen. Even after the living contents disappear, the reinforced wall remains. This explains why the dry fibres of a coconut husk can still make strong rope. The strength of a fresh spinach stalk depends much more on the water in its living cells.
 
 Example (iii)
 Which tissue often strengthens a young leaf stalk while allowing it to bend?
@@ -4852,14 +4866,18 @@ Solution
 Collenchyma. Its living cells have unevenly thickened walls that provide flexible support.
 
 Example (iv)
-Sample P comes from beneath the surface of a growing stem and has living cells with thick corners. Sample Q has very thick lignified walls and comes from a hard nutshell. Identify both tissues and explain the clues.
+Three cells are seen in cross-section. P has a thin wall and a large vacuole. Q has thick corners and living contents. R has a very thick lignified wall and a narrow lumen. Which cell would lose most of its supporting effect after water loss? Which would suit a growing stalk?
 Solution
-P is collenchyma. Its wall pattern suits flexible support in growing parts. Q is sclerenchyma. Its lignified walls give the shell rigid support.
+P is parenchyma. Much of its support depends on turgor, so it loses most of that support when it becomes flaccid. Q is collenchyma. Its unevenly thickened walls strengthen a growing stalk while allowing it to bend and lengthen. R is sclerenchyma. Its thick wall can remain strong in dry material.
 
 3. HOW VASCULAR TISSUES STRENGTHEN PLANTS
 Xylem is the tissue that carries water and dissolved minerals from roots towards leaves. The lignified walls of its vessels and other cells help the plant resist bending and keep water-conducting tubes open. In a woody stem, much of the wood consists of xylem formed as the stem grows thicker.
 
 Phloem carries sugars from places where they are supplied to places that use or store them. Phloem fibres are long, strong cells that help reinforce the phloem region in many plants. The fibres provide support. Other phloem cells carry the sugars.
+
+A vascular bundle is a group of conducting tissues containing xylem and phloem. In a flowering plant the water passages in xylem are called vessels. Water travels through their hollow centres. When leaves lose water, the pull on water in the vessels could draw weak walls inwards. Lignin reinforces the walls, so the passages stay open.
+
+In phloem, living cells joined end to end form sieve tubes through which dissolved sugars move. Long fibres beside these tubes help the bundle resist pulling. Pull on a strip of plant fibre and it can be hard to break even when it bends easily. Resistance to being pulled apart is called tensile strength.
 
 Example (v)
 Why can xylem support a stem as well as transport water?
@@ -4867,14 +4885,18 @@ Solution
 Its lignified walls make the tissue stiff and help the tubes resist collapse.
 
 Example (vi)
-A stem sample contains sugar-carrying cells beside thick-walled fibres. Why does finding the fibres there fail to show that they carry sugar?
+A label points to a long, thick-walled cell just outside the sugar-conducting cells of a bundle. A second label points to a wide, hollow, lignified tube on the inner side. Which is more likely to carry water? Which helps the bundle resist pulling?
 Solution
-The fibres strengthen the tissue. Sugar is carried by the conducting cells of the phloem, so neighbouring cells can have different jobs.
+The wide, continuous passage on the inner side fits a xylem vessel. It carries water and its thick wall helps resist collapse. The long cell beside the sugar-conducting cells fits a phloem fibre. It resists pulling. The nearby sieve tubes carry the sugar. A thick wall alone would be insufficient to identify either cell.
 
 4. WHERE TO LOOK IN ROOTS, STEMS AND LEAVES
 In many roots, lignified xylem in the central vascular region helps resist pulling. In a young dicot stem, collenchyma often lies near the outer surface and vascular bundles lie farther in. In a woody stem, xylem adds rigid support. In leaves, xylem and supportive fibres in the veins stiffen the blade, while collenchyma may strengthen the stalk and midrib. These are common patterns. The exact position and amount of each tissue vary between plants and as organs mature.
 
-Test the job against the position. In a young stem the tissue just below the surface may need to bend while the stem continues to lengthen. Collenchyma with unevenly thickened walls suits that task. In a mature stem, fibres around the vascular bundles can limit stretching and xylem can resist both collapse and bending. In a leaf, veins spread support through the blade while also carrying materials. The same word support can therefore refer to water pressure in soft tissue, flexible walls in young regions, or rigid walls in stronger regions.
+A transverse section is a cut across an organ. Use the outside edge as your starting point. In a typical young bean root, the xylem forms a star in the centre, with phloem between the arms. In a young bean stem, the bundles form a ring. In each bundle, the xylem faces the centre and the phloem faces outwards. A maize stem has scattered bundles, so the ring is a clue to the type of stem as well as the organ.
+
+Compare support in a young bean root, stem and leaf.
+
+The broad flat part of a leaf is the blade. Its main vein is the midrib and its stalk is the petiole. In a typical horizontal bean leaf, xylem lies towards the upper surface of a vein and phloem towards the lower surface. A strong midrib carries the weight of the blade. Smaller veins branch from it, supporting areas farther from the centre.
 
 Example (vii)
 Which part of a leaf contains vascular bundles that help keep the blade spread out?
@@ -4882,9 +4904,9 @@ Solution
 The veins. Their xylem and supporting cells help stiffen the blade.
 
 Example (viii)
-A fresh leaf stalk is flexible and firm. It droops after drying but still has a tough strip along a main vein. Explain both observations.
+Sections A and B come from the young root and stem of the same bean plant. In A, four arms of xylem meet at the centre. In B, separate bundles form a ring and a band of living cells with thick corners lies near the surface. Identify A, B and the band. Explain why the band is useful there.
 Solution
-Water loss lowers cell turgor, so the stalk droops. Thick walls in the vein still provide structural support, so the strip stays tough.
+A is the root because its xylem forms a central star. B is the stem because its bundles form a ring. The band is collenchyma. When a stem bends, the tissues near its outer edge stretch or compress more than those near the centre. Flexible support near the surface helps the young stem withstand bending.
 
 CHALLENGE EXAMPLES
 
@@ -4902,6 +4924,14 @@ DEFINITION OF TERMS
 Anchorage — Holding a plant in place, usually by its roots.
 Turgor — Pressure of the contents of a plant cell against its wall.
 Wilting — Drooping that occurs when cells lose enough turgor.
+Parenchyma — Living plant tissue with relatively thin walls that helps support soft parts when turgid.
+Flaccid — Lacking the water pressure that normally makes a plant cell firm.
+Lumen — The space inside a cell wall or tube.
+Fibre and sclereid — A fibre is a long strengthening cell. A sclereid is usually shorter and can give a hard texture to a shell.
+Vascular bundle — A group of conducting tissues containing xylem and phloem.
+Tensile strength — Ability to resist being pulled apart.
+Transverse section — A cut across the long axis of an organ.
+Petiole and midrib — The petiole is the leaf stalk. The midrib is the main vein of the blade.
 Collenchyma — Living plant tissue with unevenly thickened walls that gives flexible support.
 Sclerenchyma — Plant tissue with thick, often lignified walls that gives strong support.
 Lignin — A substance that stiffens some plant cell walls.
@@ -4922,9 +4952,13 @@ When a question gives the location or wall structure of a supporting tissue, use
     id: 'biology-movement-and-tropisms',
     title: 'Plant Movements: Tropisms, Taxis and Nastic Responses',
     body: `1. HOW TO RECOGNISE A TROPISM
-A stimulus is a change that a living thing can detect, such as light arriving from one side. A tropism is a growth response in which the direction of growth depends on the direction of the stimulus. Growth towards the stimulus is positive. Growth away from it is negative. A shoot bending towards a window shows positive phototropism, which is growth towards light.
+A stimulus is a change that a living thing can detect, such as light arriving from one side. A tropism is a growth response in which the direction of growth depends on the direction of the stimulus. Growth towards the stimulus is positive. Growth away from it is negative. Phototropism is directional growth in response to light. A shoot bending towards a window shows positive phototropism.
 
 Gravitropism, also called geotropism, is directional growth in response to gravity. A main root usually grows downwards with gravity, while a young shoot usually grows upwards against it. Hydrotropism is directional growth in response to moisture. Some roots curve towards a region with more available water. Thigmotropism is growth in response to contact, as when a tendril coils around a support.
+
+A tendril is a slender part of a climbing plant that can wind around an object. Once a cucumber tendril touches a stake, unequal growth on its two sides can make it coil around the stake. The plant gains support and can spread its leaves higher up in the light.
+
+To name a response, separate the stimulus from the direction. Photo refers to light, geo to gravity in the name geotropism, hydro to water and thigmo to touch. Positive means towards the stimulus and negative means away. A root growing down and a shoot growing up can therefore respond to the same stimulus in opposite ways.
 
 Example (i)
 A cucumber tendril coils around a pole where it touches. Name the response and stimulus.
@@ -4932,23 +4966,33 @@ Solution
 Thigmotropism. Contact with the pole is the stimulus.
 
 Example (ii)
-A horizontal seedling in darkness grows a root down and a shoot up. Why is gravity the stronger explanation than light?
+A seedling lies horizontally in darkness with equal moisture on every side. Its main root bends down and its shoot bends up. Name both responses. Why did the experimenter control light and moisture?
 Solution
-Light was excluded, and the two growth directions are aligned with gravity. The root shows positive gravitropism and the shoot shows negative gravitropism.
+The root shows positive geotropism because it grows in the direction of gravity. The shoot shows negative geotropism. Darkness removes one-sided light as a cue. Equal moisture removes a gradient that might direct the root towards water. Gravity is the directional cue left in the comparison.
 
 2. WHERE BENDING OCCURS AND HOW AUXIN HELPS
 An elongation region is a zone where cells increase in length. In a root, this zone lies a short distance behind the tip, where new cells have already been produced. In a young shoot, much of the bending happens in growing tissue below the tip. A root cap senses gravity and the young shoot tip can detect the direction of light. The sensing region and the region that bends can be different.
+
+A meristem is a region of dividing cells. At the tip of a root, the root cap protects the delicate tissues behind it. Just behind the cap, cells divide in the apical meristem. Further back, young cells lengthen in the elongation region. Further back still, cells develop specialised functions and root hairs appear. In the shoot, the apical meristem produces new cells at the growing tip and cells below it elongate.
+
+Use the marks on a young root to find the region that grew most.
+
+The first interval, A, is farthest from the tip. Although C is nearest the tip, the greatest separation of marks occurs a little way behind it. A growing root gains length mainly where the young cells elongate.
 
 Auxin is a plant hormone that affects growth. In a young shoot lit from one side, auxin accumulates more on the shaded side below the tip. Cells there lengthen faster, so that side becomes longer and the shoot curves towards the light. In a horizontal root, more auxin accumulates on the lower side. At the higher concentration found there, auxin slows cell elongation. The upper side elongates faster and the root bends down.
 
 Compare which side elongates faster in a shoot and a root.
 
-A shoot can detect light near its tip while the visible bend appears in the region just behind the tip. Cells on the shaded side lengthen faster, rotating the growing shoot towards the light. In a root turned sideways, the root tip detects gravity. A higher auxin concentration on the lower side can slow elongation there, so the upper side lengthens faster and the root bends down. For each diagram, mark the side that lengthens faster before predicting which way the organ will curve.
+Imagine two runners going round a bend side by side. The runner on the outside covers a longer distance. In a growing organ, the side that lengthens more forms the outside of the curve. The tip bends towards the slower-growing side. This gives you a way to check an auxin diagram even if it has been turned sideways.
+
+Root cells are more sensitive to auxin than shoot cells. The concentration on the lower side of a horizontal seedling can stimulate elongation in its shoot while slowing elongation in its root. Use the organ and the amount of auxin together to predict the effect.
 
 Example (iii)
-In a shoot lit from the left, which side elongates faster and where does the shoot bend?
+A pupil puts marks 2 mm apart on a young root. Later, the gaps A, B and C measure 2 mm, 6 mm and 3 mm respectively. Which region lengthened most and by how much? Can the largest gap identify the site of fastest cell division?
 Solution
-The shaded right side elongates faster. The shoot bends left, towards the light.
+Increase in length = final distance − initial distance.
+A gained 2 − 2 = 0 mm. B gained 6 − 2 = 4 mm. C gained 3 − 2 = 1 mm.
+The largest increase is in B. This shows where the root lengthened most. To identify where cells divide most often, the pupil would need evidence of dividing cells, such as a microscope view of the meristem.
 
 Example (iv)
 A horizontal root and shoot both have more auxin on their lower sides. Why can they bend in opposite directions?
@@ -4956,14 +5000,18 @@ Solution
 Extra auxin slows elongation on the lower side of the root, so the upper side grows faster and the root bends down. It promotes elongation on the lower side of the shoot, so the shoot bends up.
 
 3. TACTIC MOVEMENT AND NASTIC MOVEMENT
-Taxis is movement of a whole motile cell or organism towards or away from a stimulus. For example, a swimming Chlamydomonas cell may move towards light suitable for photosynthesis. This is positive phototaxis. A moving cell changes its position. In a tropism, differential growth changes the direction of part of the organism.
+Taxis, also called taxism, is movement of a whole motile cell or organism towards or away from a stimulus. Motile means able to move from place to place. For example, a swimming Chlamydomonas cell may move towards light suitable for photosynthesis. This is positive phototaxis. A moving cell changes its position. In a tropism, differential growth changes the direction of part of the organism.
 
 A nastic movement is a response whose direction is set by the structure of the plant part. Touch a sensitive plant leaf, Mimosa, and the leaflets fold in a characteristic direction whether the touch comes from the left or the right. Rapid changes in turgor in the swollen joints at the leaflet bases help produce this movement.
 
+A nastic response can have a definite direction. What matters is that changing the direction of the stimulus does not reverse the response. A Mimosa leaflet closes in its usual way whichever side is touched. Some flowers open when light intensity changes, regardless of which side the light comes from. Touch and light can each trigger more than one kind of response.
+
+A useful test is to imagine moving the stimulus to the opposite side. A swimming cell may change its course and a growing shoot may gradually bend the other way. A sensitive leaflet still folds along the same joint.
+
 Example (v)
-A swimming alga moves towards a lamp. Name the response.
+A swimming alga moves towards a lamp. A cockroach runs away from the lamp. A motile bacterium swims from the cool side of a drop towards the warmer side. Give each response its full name.
 Solution
-Positive phototaxis. The whole cell moves towards the light.
+The whole organism changes position in all three cases, so each response is a taxis. The alga shows positive phototaxis and the cockroach shows negative phototaxis. The bacterium moves towards warmth, so it shows positive thermotaxis. The prefix thermo refers to temperature.
 
 Example (vi)
 A tendril curls around a wire, while a Mimosa leaflet folds when tapped from either side. How do you classify the responses?
@@ -4975,22 +5023,26 @@ Sleep movement, or nyctinasty, is the daily opening or folding seen in some leav
 
 To test phototropism, compare similar shoots given one-sided light with similar shoots lit evenly. Keep seedling age, moisture, temperature and test duration similar. When testing a tip’s role, compare an opaque cap with a clear cap of the same shape, together with an uncovered shoot. Look for bending and check that the shoots are still growing.
 
+An opaque cap blocks light. A transparent cap allows it through. Compare the three tips after light arrives from the left.
+
+A clinostat is an apparatus that slowly turns a specimen. In a school test of gravitropism, one seedling stays horizontal while another is slowly rotated about a horizontal axis in darkness. The stationary root has a persistent lower side and usually bends down. In the rotating seedling, different sides take turns facing down. A consistent downward bend is usually reduced. Gravity still acts throughout the experiment.
+
 Example (vii)
 Legume leaflets close at night and open again in the morning. What is this called?
 Solution
 Sleep movement or nyctinasty. Daily changes in turgor at the leaf joints can drive the movement.
 
 Example (viii)
-Why include a clear cap when testing whether a shoot tip detects light?
+All three shoots in the diagram grew taller. The uncovered and clear-capped shoots bent left. The opaque-capped shoot grew straight. What does the clear cap help rule out? What if the opaque-capped shoot had stopped growing?
 Solution
-The clear cap lets light reach the tip while controlling for the effects of wearing a cap. If the clear-capped shoot bends and the opaque-capped shoot continues to grow without bending towards the light, the result supports a role for light reaching the tip.
+The clear cap shows that wearing a cap alone need not prevent bending. Both shoots whose tips received light bent towards it. Continued growth under the opaque cap supports the conclusion that blocking light at the tip affected the direction of growth. If that shoot had stopped growing, lack of growth itself could explain its failure to bend.
 
 CHALLENGE EXAMPLES
 
 Example (ix)
 A seedling is placed on its side in a dark box with damp material near one side. Its root turns diagonally down towards the damp side. How could you separate the effects of gravity and moisture?
 Solution
-Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient. Repeat with the moist side on the opposite side of the roots. A matching reversal of the sideways bend strengthens the evidence that moisture, rather than the side of the apparatus, affects direction.
+Compare identical horizontal seedlings in darkness. Keep one group’s surroundings evenly moist and give the other group a moisture gradient across the root’s path. Downward growth in both groups supports a response to gravity. Extra sideways bending towards moisture in the second group supports a response to the moisture gradient. Repeat with the moist side on the opposite side of the roots. If the sideways bend reverses too, the evidence for growth towards moisture is stronger.
 
 Example (x)
 A student records three changes. A bean leaflet folds each evening and reopens, a young shoot develops a lasting bend toward a lamp, and a swimming alga moves to the lit end of a chamber. Group them by what causes the visible change.
@@ -5000,6 +5052,14 @@ The bean leaflet changes angle through turgor shifts in a sleep movement. The sh
 DEFINITION OF TERMS
 Stimulus — A change that a living organism can detect and respond to.
 Tropism — A growth response directed towards or away from a stimulus.
+Phototropism — Directional growth in response to light.
+Gravitropism or geotropism — Directional growth in response to gravity.
+Hydrotropism — Directional growth in response to moisture.
+Thigmotropism — Directional growth in response to contact.
+Apical meristem — Tissue at a root or shoot tip where cells divide to produce new cells.
+Phototaxis — Movement of a whole organism or cell towards or away from light.
+Thermotaxis — Directional movement of a whole organism or cell in response to temperature.
+Clinostat — A device that turns a specimen so that the same side need not remain facing down.
 Elongation region — A growing zone where cells increase in length.
 Auxin — A plant hormone that affects growth and cell elongation.
 Taxis — Movement of an entire motile cell or organism in relation to a stimulus.
@@ -5025,20 +5085,30 @@ A skeleton is a supporting framework that gives an animal shape and helps it res
 
 Movement means a change in position of a body part or organism. Locomotion means moving the whole animal from place to place. Lifting a forelimb while standing is movement. Walking to a new place is locomotion. Both rely on coordinated action between muscles and a support system.
 
+Consider three things you can do while sitting. Your backbone supports your upper body. Your cranium, the part of the skull enclosing the brain, protects delicate tissue. When you raise a cup, muscles pull on bones and turn your forearm about the elbow. Support, protection and movement are different functions of the same framework.
+
+Locomotion can help an animal reach food, escape danger or find a mate. An animal that remains attached to one place can still move parts of its body. For example, a sea anemone can bend its tentacles towards food while its base remains fixed.
+
+Body symmetry describes how parts are arranged around an axis or across a plane. Picture slicing a sea anemone lengthways through the centre of its mouth and base. Several such planes can divide its body into matching halves. This is radial symmetry. In a grasshopper, only one lengthwise plane gives matching left and right halves. This is bilateral symmetry. To identify a skeleton, look separately at what supports the animal.
+
 Example (i)
 Which structure protects the brain in mammals?
 Solution
 The skull, especially the cranium that surrounds the brain.
 
 Example (ii)
-An animal can pump air into its lungs while remaining in one spot. Explain how its skeleton can help without producing locomotion.
+A sea anemone stays attached to a rock while bending its tentacles. A grasshopper jumps from a leaf to the ground. Which shows locomotion? Can the type of skeleton be identified by the number of planes of symmetry alone?
 Solution
-Muscles move its ribs, changing the size of the chest cavity to help move air. The ribs move, while the whole animal remains in place.
+The grasshopper changes its location, so it shows locomotion. The tentacles move while the anemone stays in place. Planes of symmetry describe the arrangement of body parts. To classify the support system, check for a hard outer covering, an internal framework or a fluid-filled cavity against which muscles act.
 
 2. CHITIN AND THE EXOSKELETON
-An exoskeleton is a supporting framework on the outside of the body. Chitin is a strong carbohydrate found in the outer covering of arthropods such as grasshoppers and crabs. In crabs, minerals can further harden parts of the covering. The outer framework protects and supports the body. Muscles attach to its inner surfaces and move the limbs where flexible regions join the hard sections.
+An exoskeleton is a supporting framework on the outside of the body. The tough outer layer of an arthropod such as a grasshopper or crab is the cuticle. It contains chitin, a strong carbohydrate, together with proteins. In crabs, minerals can further harden parts of the covering. The outer framework protects and supports the body. Muscles attach to its inner surfaces and move the limbs where flexible regions join the hard sections.
 
 The hard outer covering cannot stretch enough for continuous increase in body size. During moulting, an arthropod sheds the old covering and expands before the new one hardens. During that period its softer covering provides less protection.
+
+Imagine measuring the width of a young grasshopper’s hard head covering over several days. Between moults, the width changes very little even though the animal feeds and builds living tissue. Just after a moult the new covering expands and then hardens. A graph of the width of this rigid part therefore looks like a flight of steps.
+
+Read the flat sections and rises in the growth graph.
 
 Example (iii)
 Where is chitin found in a grasshopper?
@@ -5046,31 +5116,44 @@ Solution
 In the cuticle that forms its outer skeleton.
 
 Example (iv)
-How can a crab have a hard outer covering and still bend a leg?
+On the graph, the head covering measures 2 mm on day 2 and 4 mm on day 8. How much wider has it become? How many increases are shown, and why is a flat section insufficient evidence that all growth has stopped?
 Solution
-Hard sections support the leg. Flexible regions at the joints allow the sections to move when muscles inside pull on them.
+Increase in width = final width − initial width = 4 − 2 = 2 mm.
+The graph shows two increases, near days 3 and 7. Each represents expansion associated with moulting. Between moults the hard covering limits changes in width, but living tissue inside can still gain mass. Flexible joints also allow movement between the hard sections throughout this period.
 
 3. CARTILAGE, BONE AND THE ENDOSKELETON
 An endoskeleton is a supporting framework inside the body. Cartilage is a firm, somewhat flexible supporting tissue. It holds the external ear and the tip of the nose in shape. It also keeps the trachea open in a mammal and covers many bone ends at movable joints, where its smooth surface helps reduce friction.
 
+The properties of cartilage vary with its location. Elastic cartilage contains fibres that allow it to bend and spring back. Feel the curved rim of your outer ear, called the pinna. Elastic cartilage helps it keep its shape. The epiglottis, a flap that helps cover the entrance to the airway during swallowing, also contains elastic cartilage.
+
+Hyaline cartilage gives firm, smooth support. It forms the C-shaped rings of the trachea and covers bone ends at many movable joints. Some small parts of the voice box contain elastic cartilage, while larger parts contain hyaline cartilage. Fibrocartilage has many strong collagen fibres. It helps the discs between vertebrae withstand compression.
+
 Bone is a hard living tissue reinforced with minerals. It bears weight and protects organs, as seen in the thigh bone and skull. The bone framework can grow with the animal. A shark has an internal skeleton made mainly of cartilage, which may be hardened in places by mineral deposits. The position of the framework makes it an endoskeleton.
+
+Bone contains a tough protein called collagen and hard mineral salts, especially calcium phosphate. The minerals help it withstand compression, while collagen helps it resist pulling. Compact bone forms a strong outer layer. Spongy bone has a network of supporting struts with spaces between them. Red bone marrow in some of these spaces produces blood cells.
+
+A vertebrate has a backbone made of units called vertebrae. In a mammal the backbone, skull and rib cage form the central or axial skeleton. The limbs and the bones attaching them to this central framework form the appendicular skeleton.
 
 Compare where the supporting framework lies in a grasshopper, shark and mammal.
 
 Example (v)
 What tissue lets a mammal’s outer ear bend and largely return to its shape?
 Solution
-Cartilage. It gives support while allowing some flexibility.
+Elastic cartilage. Its elastic fibres help the curved pinna return to its shape. Hyaline cartilage in the windpipe gives firmer support that keeps an air passage open.
 
 Example (vi)
-A shark and a goat both have internal supporting frameworks. Why do both have endoskeletons even though the main tissues differ?
+A shark has a mainly cartilaginous skeleton. A crab has a hard covering strengthened with minerals. A pupil calls the crab a vertebrate because its skeleton is harder. Which features settle the comparison?
 Solution
-Endoskeleton describes where the framework is located. The shark’s framework is mainly cartilage and the goat’s is largely bone, and both are inside the body.
+The shark has an internal framework with a vertebral column. It is a vertebrate even though most of its skeleton is cartilage. The crab has a jointed exoskeleton containing chitin and lacks a backbone. Hardness alone tells us neither where the skeleton lies nor whether a backbone is present.
 
 4. FLUID SUPPORT AND THE EARTHWORM
 A hydrostatic skeleton uses fluid under pressure in a body cavity to support the body. Squeezing an earthworm segment with circular muscles makes it thinner and longer. Using longitudinal muscles makes a segment shorter and thicker. Tiny bristles called setae grip the ground as waves of contraction travel along the body. The combination lets the front extend and the rear catch up.
 
-An earthworm segment keeps much of its volume while its shape changes. Squeeze a soft, sealed water bag from the sides and it lengthens. Circular muscles have a comparable effect on a segment. Contraction of longitudinal muscles shortens it and makes it wider. Small bristles grip the ground so shortening in one region can pull the rest forward. Fluid transmits force and muscles provide it. A rigid bone in a mammal provides a lever. The worm alternates changes in shape because it lacks that rigid lever.
+An earthworm belongs to a group of segmented worms traditionally called oligochaetes. The fluid in its body cavity, the coelom, is hard to compress. Imagine a sealed bag of water. Squeeze it in the middle and the water pushes out elsewhere. Similarly, if a segment becomes narrower while keeping nearly the same volume, it must become longer.
+
+Follow one segment through the two changes of shape.
+
+First, setae in segments farther back grip the ground. Circular muscles contract in front, making those segments longer and thinner so the front reaches forwards. Next, setae near the front grip. Longitudinal muscles shorten the extended segments and the rear moves forwards. The pattern passes along the body in waves. The muscles supply the force, the fluid transmits it and the setae provide grip.
 
 Example (vii)
 Which muscles make an earthworm segment long and thin when they contract?
@@ -5078,9 +5161,9 @@ Solution
 Circular muscles. They squeeze around the segment, making it narrower and longer.
 
 Example (viii)
-An earthworm’s muscles still contract on a very slippery surface, but it makes little progress. Explain.
+A worm alternates between the two shapes in the diagram on a smooth wet tile. It moves very little. Which part of the system is still working and what is missing? How would you distinguish this from a failure of circular muscles?
 Solution
-Fluid pressure still allows shape changes. The setae gain too little grip to anchor segments, so much of the movement fails to shift the whole worm forwards.
+The changes of shape show that muscles are acting against the fluid. On a slippery surface the setae may fail to hold one region still while another moves, so the worm slips back. If circular muscles failed to contract, the affected segments would have difficulty becoming long and thin even on a rough surface.
 
 CHALLENGE EXAMPLES
 
@@ -5103,6 +5186,15 @@ Moulting — Shedding an outer covering to allow a new one to replace it.
 Cartilage — A firm, flexible supporting tissue found in structures such as the outer ear and at bone ends.
 Endoskeleton — A supporting framework within the body.
 Hydrostatic skeleton — Body support provided by fluid under pressure.
+Cranium — The part of the skull that surrounds the brain.
+Radial symmetry — An arrangement in which several planes through the main axis can divide the body into matching halves.
+Bilateral symmetry — An arrangement in which one plane divides the body into matching right and left halves.
+Cuticle — The outer covering of an arthropod that contains chitin and proteins.
+Elastic cartilage — Flexible supporting tissue found in the outer ear and epiglottis.
+Hyaline cartilage — Firm, smooth cartilage found in the trachea and at many bone ends.
+Fibrocartilage — Tough cartilage that helps resist compression, as in discs between vertebrae.
+Coelom — A body cavity containing fluid that helps support an earthworm.
+Circular and longitudinal muscles — Muscles running around and along the body respectively.
 Setae — Small bristles that help an earthworm grip a surface.
 
 QUICK UNDERSTANDING CHECK
@@ -5121,9 +5213,15 @@ Use the position of the framework to distinguish an exoskeleton from an endoskel
     body: `1. THE AXIAL AND APPENDICULAR SKELETON
 The axial skeleton forms the central framework of a mammal. It includes the skull, vertebral column or backbone, ribs and sternum or breastbone. The skull protects the brain. The vertebral column supports the trunk and protects the spinal cord. The ribs and sternum form a cage that protects the heart and lungs. The ribs can move with muscle action during breathing.
 
-The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The two halves of the pelvic girdle meet at the front at the pubic symphysis, a joint joined by cartilage. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
+The appendicular skeleton consists of the limb bones and the girdles that attach them to the central framework. The shoulder girdle links the upper limb to the trunk. The two halves of the pelvic girdle meet at the front at the pubic symphysis, a joint in which fibrocartilage holds the two pubic bones together. The pelvic girdle links the lower limbs to the backbone, transmits body weight to the legs and helps protect organs in the pelvis. In the human upper limb, the humerus is the upper arm bone and the radius and ulna are forearm bones. In the lower limb, the femur is the thigh bone and the tibia and fibula are in the lower leg.
 
 Locate the central framework, girdles and major limb bones.
+
+The human shoulder or pectoral girdle includes the scapula (shoulder blade) and clavicle (collarbone) on each side. The shallow shoulder socket gives the arm a wide range of movement. The deeper socket in a hip bone is the acetabulum. It holds the rounded head of the femur securely while the legs support the body. The femur is the longest bone in the human body.
+
+Hold your palms facing forwards. The radius is on the thumb side and the ulna is on the little-finger side. In the lower leg, the larger tibia lies towards the other leg and carries most of the weight. The slender fibula lies on the outer side. The patella is the kneecap.
+
+A human has 12 pairs of ribs. The first seven pairs are true ribs because each has its own cartilage connection to the sternum. Pairs 8 to 10 join the sternum indirectly through cartilage above them. Pairs 11 and 12 are floating ribs because their front ends have no attachment to the sternum. In the broad classification, all five pairs without a direct attachment are false ribs, including the two floating pairs.
 
 Example (i)
 Which division contains the vertebral column and what does it protect?
@@ -5131,14 +5229,26 @@ Solution
 The axial skeleton. The vertebrae surround and protect the spinal cord.
 
 Example (ii)
-Trace the route by which much of the body’s weight passes from the lower spine to the thigh bones during standing. Why is a girdle involved?
+A pupil counts seven true ribs on the right side of a skeleton and concludes that the whole skeleton has seven true ribs. How many true ribs are present altogether? How many pairs lack a direct attachment to the sternum?
 Solution
-Weight passes from the base of the spine through the pelvis towards the hip joints and femurs. The pelvic girdle links the spine to the lower limbs and transfers the load.
+Each pair has a left rib and a right rib.
+Individual true ribs = 7 pairs × 2 ribs per pair = 14 ribs.
+Pairs without a direct attachment = 12 − 7 = 5 pairs. Three attach indirectly and two are floating. Check whether a question asks for individual ribs or pairs.
 
 2. JOINTS AND THE MOVEMENT THEY ALLOW
 A joint is a place where bones meet. Many skull bones meet at fibrous sutures, which allow very little movement. Between the bodies of most neighbouring vertebrae, cartilage discs permit small movements. Small movements at many levels let the whole back bend. Movable synovial joints have a fluid-filled space and include the elbow, shoulder and hip.
 
 A hinge joint, such as the main elbow joint, mainly bends and straightens in one plane. A ball-and-socket joint, such as the shoulder or hip, permits motion in several directions and rotation. A pivot joint between the first two neck vertebrae lets the head turn from side to side. Gliding joints between some wrist bones allow limited sliding.
+
+The knee between the femur and tibia is a modified hinge joint. It mainly bends and straightens, with some rotation when bent. In the neck the first vertebra, the atlas, supports the skull. The skull rocks on the atlas when you nod. The second vertebra, the axis, has a peg around which the atlas turns when you shake your head.
+
+How do you recognise a vertebra in a diagram? Start with the centrum, the solid weight-bearing body at the front. The neural arch and the body surround a large central opening called the vertebral foramen. These openings line up to form the canal for the spinal cord. The neural spine, or spinous process, projects backwards. A transverse process projects to each side. These projections provide attachment points for muscles and ligaments.
+
+Compare the openings and the size of the centrum in two vertebrae.
+
+The seven cervical vertebrae are in the neck. Look for a small opening in each transverse process. These transverse foramina are also called vertebrarterial canals in school diagrams. They provide passages for blood vessels at many neck levels. The twelve thoracic vertebrae in the chest have smooth surfaces called facets for attachment to ribs. The five lumbar vertebrae in the lower back have large centra to bear the weight above them. Below them, fused vertebrae form the sacrum at the back of the pelvis and the small coccyx at the base of the spine.
+
+There are two useful places to look between neighbouring lumbar vertebrae. A disc of cartilage between the bodies cushions the load and allows a little movement. Behind the bodies, small facet joints let the surfaces glide over one another. These are the sliding joints shown in some diagrams. Small movements at many levels add up when you bend your back.
 
 Example (iii)
 What type of joint allows the thigh to swing out to the side and rotate at the hip?
@@ -5146,14 +5256,16 @@ Solution
 A ball-and-socket joint. The rounded head of the femur moves in the socket of the pelvis.
 
 Example (iv)
-Why can the back bend noticeably even though each disc joint bends only a little?
+A diagram shows one large central opening and two smaller openings, one on either side. A second bone has a massive centrum, no side openings and no rib facets. Identify both regions. Which opening would a blood vessel use in the first diagram?
 Solution
-Many adjacent joints contribute a small amount of movement. Together they produce a larger change in the angle of the back.
+The paired side openings identify a cervical vertebra. Blood vessels can pass through the transverse foramina. The large central opening is for the spinal cord. The broad weight-bearing body and absence of rib facets support a lumbar identification for the second bone. A thoracic vertebra would have rib facets.
 
 3. WHAT KEEPS A MOVABLE JOINT SMOOTH AND STABLE?
 In a typical synovial joint, smooth articular cartilage covers the bone ends and helps distribute pressure. Synovial fluid lubricates the moving surfaces. The joint capsule encloses the joint, and ligaments connect bone to bone to limit excessive movement and keep the joint stable. A tendon attaches muscle to bone and transmits the pull of the muscle.
 
-Start with the two bone ends at a knee or elbow. Cartilage covers the surfaces and helps distribute load while reducing friction. Synovial fluid lubricates the space within the joint capsule. Ligaments join bone to bone and limit movement beyond the normal range. Tendons attach muscles to bones, transmitting the pull across a joint. When a diagram points to a strap, follow where each end attaches. A strap joining two bones is a ligament even if a nearby muscle appears in the same drawing.
+The inner lining of the capsule is the synovial membrane. It produces synovial fluid. As the joint moves, the film of fluid reduces rubbing between the smooth cartilage surfaces. The cartilage also spreads the force over a wider area when a person lands after a jump.
+
+Follow each band in a joint diagram to its ends. A ligament spans two bones and limits how far they can move apart. A tendon continues from a muscle and pulls on a bone. Even when the bands look alike, their attachments tell you which job each performs.
 
 Example (v)
 Which structure transmits the pull of the biceps to a forearm bone?
@@ -5161,14 +5273,18 @@ Solution
 A tendon. It links the muscle to the bone.
 
 Example (vi)
-In one model joint, the ends are rough but held firmly together. In another, the ends are smooth but slide too far apart. Which real structures perform the jobs the models lack?
+In a model knee, band P joins the femur to the tibia. Band Q runs from a muscle to a bone. The smooth coverings on the ends are intact but there is very little lubricating fluid. Predict the effect of loosening P and name the lining responsible for the fluid.
 Solution
-Articular cartilage and synovial fluid help moving surfaces glide smoothly. Ligaments and the capsule help keep the bones aligned and limit unwanted movement.
+P is a ligament. Loosening it allows excessive movement between the bones. Q is a tendon and transmits muscle pull. The synovial membrane produces synovial fluid. Less fluid means more rubbing, even if the cartilage is still smooth. Stability and lubrication depend on different structures.
 
 4. HOW MUSCLES MOVE BONES AND RIBS
 Skeletal muscles pull when they contract. An antagonistic pair consists of muscles whose pulls produce opposite movements at a joint. To bend the elbow in the simple school model, the biceps contracts and the triceps relaxes. To straighten it actively, the triceps contracts and the biceps relaxes. The joint acts as the pivot and the bones move like levers.
 
-During quiet inhalation, the external intercostal muscles move the ribs upwards and outwards and the diaphragm moves down as it contracts. Chest volume increases and air flows in. During quiet exhalation, these muscles relax, the ribs move downwards and inwards and the chest recoils. The rib cage therefore helps both to protect organs and to ventilate the lungs.
+Bending the elbow reduces the angle between the upper arm and forearm. This is flexion. The biceps at the front of the upper arm pulls on the radius through its tendon. Straightening the elbow increases the angle. This is extension. The triceps at the back of the upper arm pulls on the projecting end of the ulna, the point of the elbow. A muscle can pull a bone towards its attachment. Moving the bone back actively requires a pull from the other side.
+
+When you raise a book, the elbow is the fulcrum, or turning point. The biceps supplies the effort through its tendon near the elbow. The book in the hand is the load. The effort lies between the fulcrum and the load, which makes this a third-class lever. A small movement near the elbow can move the hand through a much greater distance.
+
+During quiet inhalation, the external intercostal muscles between the ribs contract and move the ribs upwards and outwards. The diaphragm, a sheet of muscle below the lungs, moves down as it contracts. Chest volume increases and air flows in. During quiet exhalation, these muscles relax, the ribs move downwards and inwards and the chest recoils. The rib cage therefore helps both to protect organs and to ventilate the lungs.
 
 Example (vii)
 Which upper arm muscle contracts to actively straighten the elbow?
@@ -5183,9 +5299,9 @@ The bony cage can still shield organs. Chest expansion normally uses rib motion 
 CHALLENGE EXAMPLES
 
 Example (ix)
-A student holds the upper arm still, bends the elbow to lift a book, then actively straightens the arm to push the book forward. Name the pivot and the main muscle for each movement.
+A pupil bends the elbow to lift a book with the palm facing up. The pupil then actively straightens the elbow against resistance. Name the bone pulled in each action. Why does the first action form a third-class lever?
 Solution
-The elbow is the pivot. The biceps helps bend the elbow during the lift. The triceps actively straightens the elbow during the push. Tendons transmit each muscular pull to the forearm.
+During flexion the biceps pulls on the radius. During active extension the triceps pulls on the ulna. In the lift, the elbow is the fulcrum and the book is the load. The biceps applies its effort to the forearm between these points, giving a third-class lever.
 
 Example (x)
 Identify the joint or structure for each observation. The skull plates stay together, the head turns to face sideways, and the shoulder lets the arm trace a wide circle.
@@ -5196,6 +5312,17 @@ DEFINITION OF TERMS
 Axial skeleton — The central framework of the skeleton, including the skull, backbone and rib cage.
 Appendicular skeleton — The limb bones and the girdles that attach them to the axial skeleton.
 Girdle — A group of bones linking a pair of limbs to the central skeleton.
+Centrum — The solid, weight-bearing body of a typical vertebra.
+Vertebral foramen — The main opening in a vertebra that forms part of the spinal canal.
+Transverse foramen — A small opening in a transverse process of a cervical vertebra.
+Neural spine — The backward projection of a vertebra, also called the spinous process.
+Transverse process — A sideways projection of a vertebra.
+Facet — A smooth surface where a bone meets another bone.
+Acetabulum — The socket of the hip bone that receives the head of the femur.
+True ribs — Ribs that each attach to the sternum through their own cartilage.
+Synovial membrane — The lining that produces fluid inside a synovial joint.
+Flexion and extension — Bending a joint to reduce the angle and straightening it to increase the angle.
+Fulcrum — The point about which a lever turns.
 Joint — A place where bones meet.
 Articular cartilage — Smooth cartilage covering many bone ends at movable joints.
 Synovial fluid — Lubricating fluid inside a movable synovial joint.
@@ -12151,7 +12278,40 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g stroke="#47794b" stroke-width="4" fill="#e8f3da"><rect x="25" y="41" width="165" height="89" rx="10"/><rect x="251" y="41" width="165" height="89" rx="10"/></g>
         <g stroke="#397389" stroke-width="2" fill="#cdeefd"><rect x="39" y="54" width="137" height="63" rx="15"/><rect x="296" y="64" width="79" height="43" rx="15"/></g>
         <g text-anchor="middle" font-size="15"><text x="107" y="90">Large vacuole</text><text x="335" y="90">Vacuole</text><text x="107" y="157">Higher wall pressure</text><text x="334" y="157">Lower wall pressure</text></g>`,
-        'The thick green outlines are cell walls. When the cells lose water, the pressure they exert on those walls falls.')
+        'The thick green outlines are cell walls. When the cells lose water, the pressure they exert on those walls falls.'),
+      figure('Compare the shape and thickness of the three cell walls.',
+        'P is thin-walled parenchyma with a large vacuole. Q is collenchyma with extra wall material at the corners. R is a sclerenchyma fibre with a thick wall and a small lumen.',
+        221, `
+        <g text-anchor="middle" font-weight="700"><text x="77" y="27">P</text><text x="230" y="27">Q</text><text x="383" y="27">R</text></g>
+        <rect x="21" y="42" width="112" height="112" rx="7" stroke="#52754d" stroke-width="2.5" fill="#deefce"/>
+        <rect x="31" y="52" width="92" height="92" rx="18" fill="#d1edfa" stroke="#71aac3"/>
+        <rect x="174" y="42" width="112" height="112" rx="6" fill="#83ad73" stroke="#52754d" stroke-width="2"/>
+        <path d="M230 47Q281 47 281 98Q281 149 230 149Q179 149 179 98Q179 47 230 47" fill="#dfefd1" stroke="#52754d" stroke-width="1.5"/>
+        <ellipse cx="230" cy="98" rx="40" ry="41" fill="#d1edfa" stroke="#71aac3"/>
+        <g fill="#76558a"><ellipse cx="32" cy="63" rx="5" ry="9"/><ellipse cx="262" cy="65" rx="3.5" ry="8" transform="rotate(-42 262 65)"/></g>
+        <path d="M327 71L383 40L439 71V126L383 157L327 126Z" fill="#d5a86e" stroke="#855731" stroke-width="2"/>
+        <path d="M343 80L383 57L423 80V117L383 140L343 117Z M355 87L383 71L411 87V110L383 126L355 110Z" fill="none" stroke="#b48149" stroke-width="1.7"/>
+        <circle cx="383" cy="98" r="12" fill="#fffaf0" stroke="#855731" stroke-width="2"/>
+        <g text-anchor="middle" font-size="16"><text x="77" y="182" font-weight="700">Parenchyma</text><text x="230" y="182" font-weight="700">Collenchyma</text><text x="383" y="182" font-weight="700">Sclerenchyma</text>
+        <text x="77" y="205">Thin wall</text><text x="230" y="205">Thick corners</text><text x="383" y="205">Small lumen</text></g>`,
+        'Compare the width of the wall at each corner with its width along the sides. Blue marks the vacuoles in P and Q. The pale centre of R is the lumen of a mature fibre.'),
+      figure('Compare support in a young bean root, stem and leaf.',
+        'Transverse sections of a bean root with a central xylem star, a stem with vascular bundles in a ring and a leaf with xylem above phloem in the main vein.',
+        279, `
+        <g text-anchor="middle" font-weight="700"><text x="78" y="26">Root</text><text x="230" y="26">Stem</text><text x="383" y="26">Leaf</text></g>
+        <g stroke="#799965" fill="#e8f3da" stroke-width="2"><circle cx="78" cy="110" r="66"/><circle cx="230" cy="110" r="66"/>
+          <path d="M311 91Q383 70 455 91V116L413 113C408 159 358 159 353 113L311 116Z"/></g>
+        <circle cx="230" cy="110" r="59" fill="none" stroke-width="6" stroke="#669763"/>
+        <path d="M78 62L90 98L126 110L90 122L78 158L66 122L30 110L66 98Z" fill="#21678b"/>
+        <g fill="#b35f23"><circle cx="57" cy="90" r="7"/><circle cx="57" cy="130" r="7"/><circle cx="99" cy="90" r="7"/><circle cx="99" cy="130" r="7"/></g>
+        ${Array.from({length:8}, (_,i)=>'<g transform="rotate('+i*45+' 230 110)"><circle cx="230" cy="64" r="6" fill="#b35f23"/><circle cx="230" cy="78" r="8" fill="#21678b"/></g>').join('')}
+        <ellipse cx="383" cy="98" rx="19" ry="10" fill="#21678b"/><ellipse cx="383" cy="120" rx="16" ry="8" fill="#b35f23"/>
+        <g text-anchor="middle" font-size="16"><text x="383" y="61">Upper side</text><text x="383" y="173">Lower side</text>
+          <text x="78" y="202">Central star</text><text x="230" y="202">Bundle ring</text><text x="383" y="202">Midrib</text></g>
+        <rect x="10" y="219" width="440" height="49" rx="9" fill="#f1f5f6"/>
+        <g font-size="16"><circle cx="31" cy="244" r="8" fill="#21678b"/><text x="46" y="250">Xylem</text><circle cx="147" cy="244" r="8" fill="#b35f23"/><text x="162" y="250">Phloem</text>
+          <circle cx="277" cy="244" r="8" fill="#669763"/><text x="292" y="250">Collenchyma</text></g>`,
+        'These sections show selected tissues. The dark green band in the stem lies near the outer surface. Read the leaf section from the upper surface down to the bulge of the midrib.')
     ],
     'biology-movement-and-tropisms': [
       figure('Compare which side elongates faster in a shoot and a root.',
@@ -12165,7 +12325,35 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M414 78v58m-6-8 6 8 6-8" stroke="#397389" stroke-width="2" fill="none"/>
         <text x="381" y="64" font-size="15">Gravity</text>
         <g font-size="15"><text x="18" y="174">Right side grows faster.</text><text x="18" y="196">The shoot bends left.</text><text x="243" y="174">Upper side grows faster.</text><text x="243" y="196">The root bends down.</text></g>`,
-        'In each case the faster-growing side becomes the outside of the curve. Use that clue to predict the direction of the bend.')
+        'In each case the faster-growing side becomes the outside of the curve. Use that clue to predict the direction of the bend.'),
+      figure('Use the marks on a young root to find the region that grew most.',
+        'From the older root towards the tip, three intervals A, B and C initially measure 2 mm each. Later the same gaps measure 2, 6 and 3 mm. The largest increase is in B.',
+        260, `
+        <g font-weight="700"><text x="17" y="25">Before</text><text x="17" y="137">Later</text></g>
+        <g fill="#f1e3bd" stroke="#a48753" stroke-width="2">
+          <path d="M18 50H238Q254 50 266 65Q254 80 238 80H18Z"/>
+          <path d="M18 162H398Q414 162 426 177Q414 192 398 192H18Z"/></g>
+        <g stroke="#38495d" stroke-width="3"><path d="M42 45V85M106 45V85M170 45V85M234 45V85 M42 157V197M106 157V197M298 157V197M394 157V197"/></g>
+        <g font-weight="700" text-anchor="middle"><text x="74" y="71">A</text><text x="138" y="71">B</text><text x="202" y="71">C</text>
+          <text x="74" y="183">A</text><text x="202" y="183">B</text><text x="346" y="183">C</text></g>
+        <g font-size="16" text-anchor="middle"><text x="74" y="104">2 mm</text><text x="138" y="104">2 mm</text><text x="202" y="104">2 mm</text>
+          <text x="74" y="218">2 mm</text><text x="202" y="218">6 mm</text><text x="346" y="218">3 mm</text></g>
+        <path d="M269 65H308 M427 177V141H408" fill="none" stroke="#466279" stroke-width="1.8"/>
+        <text x="315" y="71">Root tip</text><text x="330" y="146">Root tip</text>
+        <path d="M106 228v8h192v-8" fill="none" stroke="#31774e" stroke-width="3"/>`,
+        'The four dark marks divide the same stretch of root into three intervals. Follow the marks, starting at the older end on the left. The green bracket shows the final length of B.'),
+      figure('An opaque cap blocks light. A transparent cap allows it through. Compare the three tips after light arrives from the left.',
+        'Three shoots grow with light coming from the left. The uncovered shoot and the shoot with a clear cap bend left. The shoot with an opaque cap grows upright.',
+        272, `
+        <g stroke="#b77417" fill="none" stroke-width="2.6"><path d="M23 30H78l-8-5m8 5-8 5M173 30H228l-8-5m8 5-8 5M323 30H378l-8-5m8 5-8 5"/></g>
+        <g font-size="16" fill="#82521a"><text x="86" y="35">Light</text><text x="236" y="35">Light</text><text x="386" y="35">Light</text></g>
+        <path d="M84 180Q85 115 46 75M234 180Q235 115 196 75M384 180V65" stroke="#558551" fill="none" stroke-width="13" stroke-linecap="round"/>
+        <path d="M194 104L179 85Q168 70 184 60Q197 51 207 65L221 85Z" fill="#addef5" fill-opacity=".45" stroke="#306783" stroke-width="2"/>
+        <path d="M367 90V63Q367 46 384 46T401 63V90Z" fill="#434856" stroke="#21334b" stroke-width="2"/>
+        <path d="M39 169h90l-10 32H49Z M189 169h90l-10 32h-70Z M339 169h90l-10 32h-70Z" fill="#db9872" stroke="#966343" stroke-width="2"/>
+        <g text-anchor="middle" font-size="16"><text x="84" y="226" font-weight="700">No cap</text><text x="234" y="226" font-weight="700">Clear cap</text><text x="384" y="226" font-weight="700">Opaque cap</text>
+          <text x="84" y="250">Bends left</text><text x="234" y="250">Bends left</text><text x="384" y="250">Grows straight</text></g>`,
+        'All three shoots started upright. The clear cap allows the tip to receive light while controlling for the presence of a cap.')
     ],
     'biology-animal-support-and-skeletons': [
       figure('Compare where the supporting framework lies in a grasshopper, shark and mammal.',
@@ -12176,7 +12364,36 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g stroke="#397389" stroke-width="2"><ellipse cx="223" cy="100" rx="49" ry="35" fill="#e4f1f9"/><ellipse cx="223" cy="100" rx="22" ry="12" fill="#8cb8d7"/></g>
         <g stroke="#876043" stroke-width="2"><ellipse cx="376" cy="100" rx="49" ry="35" fill="#f9ecd7"/><path d="M354 96Q347 84 358 83Q365 82 367 92H384Q394 81 401 89Q406 95 399 101Q406 108 401 114Q393 121 384 109H367Q361 121 353 115Q346 109 354 103Z" fill="#fff8e9"/></g>
         <g text-anchor="middle" font-size="15"><text x="76" y="161">Chitin-containing</text><text x="76" y="183">outer framework</text><text x="223" y="161">Cartilage</text><text x="223" y="183">inside the body</text><text x="376" y="161">Bone</text><text x="376" y="183">inside the body</text></g>`,
-        'These simplified cross-sections compare the position and main material of each framework.')
+        'These simplified cross-sections compare the position and main material of each framework.'),
+      figure('Read the flat sections and rises in the growth graph.',
+        'Illustrative head width in millimetres against time in days. Width is 2 mm before day 3, 3 mm between days 3 and 7 and 4 mm after day 7.',
+        297, `
+        <text x="18" y="28" font-weight="700">Width of head covering (mm)</text>
+        <path d="M52 54H432M52 96H432M52 138H432M52 180H432" fill="none" stroke="#c6d6d9"/>
+        <path d="M52 43V222H440 M90 222v6M128 222v6M166 222v6M204 222v6M242 222v6M280 222v6M318 222v6M356 222v6M394 222v6M432 222v6" fill="none" stroke="#395362" stroke-width="2"/>
+        <path d="M166 222V96M318 222V54" stroke="#9b692c" stroke-width="2" stroke-dasharray="5 4"/>
+        <path d="M52 138H162L170 96H314L322 54H432" fill="none" stroke="#256d81" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="#256d81"><circle cx="128" cy="138" r="5"/><circle cx="356" cy="54" r="5"/></g>
+        <g text-anchor="end"><text x="39" y="60">4</text><text x="39" y="102">3</text><text x="39" y="144">2</text><text x="39" y="186">1</text><text x="39" y="228">0</text></g>
+        <g text-anchor="middle">${Array.from({length:11},(_,i)=>'<text x="'+(52+38*i)+'" y="249">'+i+'</text>').join('')}
+        <text x="242" y="282" font-weight="700">Time (days)</text></g>
+        <g fill="#88571c" font-size="16"><text x="73" y="91">Moult 1</text><text x="229" y="65">Moult 2</text></g>
+        <path d="M133 92L162 112M293 66L315 75" fill="none" stroke="#88571c" stroke-width="1.7"/>`,
+        'This example shows the width of a hard body part. The two dots mark the readings on days 2 and 8. The timing of moults varies between animals.'),
+      figure('Follow one segment through the two changes of shape.',
+        'An earthworm segment becomes long and thin when circular muscles contract. Longitudinal contraction produces a shorter, thicker shape. A blue central space represents the fluid-filled coelom.',
+        308, `
+        <g font-weight="700" text-anchor="middle"><text x="230" y="27">Circular muscles contract</text><text x="230" y="169">Longitudinal muscles contract</text></g>
+        <g fill="#db9d88" stroke="#985644" stroke-width="2">
+          <rect x="55" y="65" width="350" height="46" rx="20"/><rect x="128" y="192" width="204" height="61" rx="26"/>
+        </g>
+        <g fill="#d3edf9" stroke="#598fa5"><rect x="67" y="73" width="326" height="30" rx="14"/><rect x="141" y="202" width="178" height="41" rx="18"/></g>
+        <g fill="none" stroke="#9e4637" stroke-width="3"><path d="M140 36V60l-6-7m6 7 6-7 M320 36V60l-6-7m6 7 6-7M140 140V116l-6 7m6-7 6 7 M320 140V116l-6 7m6-7 6 7 M57 222H121l-8-6m8 6-8 6M403 222H339l8-6m-8 6 8 6"/></g>
+        <g fill="#194b60" text-anchor="middle" font-size="16"><text x="230" y="94">Longer and thinner</text><text x="230" y="229">Shorter and thicker</text></g>
+        <path d="M156 251l-13 21M188 253l-13 21M220 253l-13 21M252 253l-13 21M284 253l-13 21" fill="none" stroke="#704635" stroke-width="3"/>
+        <path d="M89 273h277" stroke="#947657" stroke-width="3"/>
+        <text x="230" y="298" text-anchor="middle">Setae grip the ground</text>`,
+        'Red arrows show the direction of the squeeze. The blue area represents fluid that resists compression. The bristles are shown gripping in the lower view.')
     ],
     'biology-mammalian-skeleton-and-joints': [
       figure('Locate the central framework, girdles and major limb bones.',
@@ -12193,15 +12410,47 @@ Compare each feature across the organisms in the question. Use branch points to 
         <g font-size="15"><text x="17" y="42">Skull</text><text x="17" y="98">Rib cage</text><text x="17" y="147">Spine</text><text x="17" y="171">Pelvis</text><text x="321" y="79">Shoulder girdle</text><text x="321" y="108">Humerus</text><text x="321" y="160">Radius and ulna</text><text x="321" y="216">Femur</text><text x="321" y="285">Tibia and fibula</text></g>`,
         'Blue marks the axial skeleton. Brown marks the girdles and limb bones of the appendicular skeleton.'),
       figure('The joint acts as the pivot and the bones move like levers.',
-        'With the elbow bent, the biceps pulls on the forearm. With the arm straightening, the triceps pulls in the opposite direction.',
-        224, `
-        <g font-weight="700"><text x="23" y="26">Bending the elbow</text><text x="244" y="26">Straightening it</text></g>
-        <g fill="none" stroke="#8e602e" stroke-width="8" stroke-linecap="round"><path d="M74 54L70 143L160 124 M289 54L286 143L311 200"/></g>
-        <g fill="#f1e3d2" stroke="#8e602e" stroke-width="2"><circle cx="70" cy="143" r="8"/><circle cx="286" cy="143" r="8"/></g>
-        <path d="M76 57Q108 85 91 136 M281 56Q260 101 286 156" fill="none" stroke="#a93c45" stroke-width="7" stroke-linecap="round"/>
-        <g stroke="#397389" stroke-width="2" fill="none"><path d="M154 112q0-20-12-29m1 8-1-8 8 1 M329 171q13 14 3 29m0-8v8l8-4"/></g>
-        <g font-size="15"><text x="23" y="191">Biceps pulls.</text><text x="244" y="222">Triceps pulls.</text><text x="18" y="149">Elbow</text></g>`,
-        'The red line shows the muscle supplying the pull in each simplified view. The elbow stays the same pivot.')
+        'The elbow is the pivot in both panels. The biceps shortens on the front of the upper arm during flexion. The triceps shortens at the back during active extension.',
+        326, `
+        <g text-anchor="middle" font-weight="700"><text x="115" y="25">Flexion</text><text x="345" y="25">Active extension</text></g>
+        <path d="M230 40V314" stroke="#b8cad3" stroke-dasharray="4 4"/>
+        <g fill="none" stroke="#9a7042" stroke-width="10" stroke-linecap="round"><path d="M82 49V170L201 139M319 49V170L352 267"/></g>
+        <g stroke="#8b6136" fill="#f8e9d1" stroke-width="2"><circle cx="82" cy="170" r="10"/><circle cx="319" cy="170" r="10"/></g>
+        <g fill="none" stroke="#657a89" stroke-width="4"><path d="M80 50Q38 97 73 173M88 48Q118 91 111 161 M314 49Q280 104 310 177 M326 49Q355 116 330 200"/></g>
+        <g fill="#c2544d" stroke="#993a39" stroke-width="2">
+          <path d="M100 70Q145 95 111 140Q84 106 100 70Z"/>
+          <path d="M303 72Q267 108 302 150Q323 113 303 72Z"/></g>
+        <g fill="#bad2df" stroke="#62849b" stroke-width="1.7">
+          <path d="M66 70Q43 103 64 146Q72 106 66 70Z"/>
+          <path d="M335 73Q355 124 337 174Q326 126 335 73Z"/></g>
+        <g font-size="16"><text x="139" y="93">Biceps</text><text x="244" y="65">Triceps</text><text x="22" y="210">Elbow</text><text x="251" y="205">Elbow</text></g>
+        <path d="M136 96L118 102M284 70L295 99M65 196L82 170M297 193L319 170" stroke="#44586b" stroke-width="1.8"/>
+        <path d="M207 127Q221 86 189 50l2 11m-2-11 11 1M415 178Q412 228 374 254l4-10m-4 10 11 1" fill="none" stroke="#29688c" stroke-width="3"/>
+        <g text-anchor="middle" font-size="16" font-weight="700"><text x="115" y="302">Biceps pulls</text><text x="345" y="302">Triceps pulls</text></g>`,
+        'The active muscle is red and the opposing muscle is pale blue. The arrows show the direction of forearm movement. The two forearm bones are represented by a single lever.'),
+      figure('Compare the openings and the size of the centrum in two vertebrae.',
+        'Two vertebrae viewed from above with the front at the top. A cervical vertebra has paired transverse foramina beside its vertebral foramen. A lumbar vertebra has a large centrum and no transverse foramina.',
+        353, `
+        <g text-anchor="middle" font-weight="700"><text x="115" y="25">Cervical</text><text x="345" y="25">Lumbar</text></g>
+        <g fill="#eed6ad" stroke="#8f6339" stroke-width="2.5" stroke-linejoin="round">
+          <path d="M68 99Q45 88 25 95L17 115L27 114L21 135L42 134L53 143Q65 163 98 177L99 201L111 198L115 190L121 198L133 201L132 176Q165 162 178 142L189 133L211 136L205 114L213 114L205 95Q185 86 162 99L148 82H82Z"/>
+          <path d="M66 86Q66 61 115 61Q164 61 164 86Q164 105 115 102Q66 105 66 86Z" fill="#edc38c"/>
+          <path d="M290 104L291 130L247 110L240 118L284 151L299 153Q305 170 330 184L329 219Q345 227 361 219L360 184Q385 170 391 153L406 151L450 118L443 110L399 130L400 104Z"/>
+          <path d="M275 86Q275 46 345 46Q415 46 415 86Q416 136 345 121Q274 136 275 86Z" fill="#edc38c"/>
+        </g>
+        <g fill="#e0f0fa" stroke="#46768f" stroke-width="2">
+          <path d="M73 116Q115 105 157 116Q144 151 115 159Q86 151 73 116Z"/>
+          <path d="M313 134Q345 127 377 134Q369 166 345 168Q321 166 313 134Z"/>
+        </g>
+        <g fill="#fff" stroke="#97572e" stroke-width="2.5"><ellipse cx="48" cy="115" rx="11" ry="9"/><ellipse cx="182" cy="115" rx="11" ry="9"/></g>
+        <g text-anchor="middle" font-weight="700"><text x="115" y="88">A</text><text x="345" y="90">A</text><text x="115" y="138">B</text><text x="345" y="155">B</text></g>
+        <g stroke="#3a566b" stroke-width="1.8" fill="none"><path d="M48 115L30 172V195M340 210L293 220M422 130L431 180"/></g>
+        <g text-anchor="middle" font-weight="700"><text x="30" y="214">C</text><text x="280" y="226">D</text><text x="431" y="199">E</text></g>
+        <rect x="8" y="239" width="444" height="107" rx="10" fill="#eef4f8"/>
+        <g font-size="16"><text x="22" y="265">A   Centrum</text><text x="226" y="265">B   Vertebral foramen</text>
+        <text x="22" y="298">C   Transverse foramen</text><text x="226" y="298">D   Neural spine</text>
+        <text x="22" y="330">E   Transverse process</text></g>`,
+        'Both bones are seen from above, with the front of the body at the top. Compare the blue opening B with the smaller paired openings on the cervical vertebra. Only one of that pair is labelled C.')
     ],
     'biology-excretion-and-excretory-structures': [
       figure('Compare what is removed or released in each process.',
