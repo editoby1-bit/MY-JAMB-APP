@@ -88,6 +88,15 @@
 #jambKeyPointsModal .kp-subject-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:700px){#jambKeyPointsModal .kp-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kp-library-intro h3{font-size:20px}.kp-library-total{padding-left:10px}.kp-library-total strong{font-size:22px}}
 </style>
+<style>
+.bs-today{font-size:13px;font-weight:600;color:#17483c;white-space:nowrap}
+#homeScreen .bs-countdown{display:inline-flex;align-items:center;width:fit-content;padding:8px 13px;border-radius:30px;background:#f5dfb5;color:#70491e;font-size:13px;font-weight:700;text-decoration:none;margin-bottom:12px}
+#homeScreen .bs-news{display:flex;align-items:center;gap:12px;padding:10px 14px;margin:0 0 14px;border:1px solid #dedfd3;border-radius:10px;background:#fffdf6;color:#17483c;font-size:13px;line-height:1.4}
+.bs-news-label{font-weight:700;color:#79501e;white-space:nowrap}.bs-news a{margin-left:auto;color:#145c49;font-weight:700;white-space:nowrap}.bs-news #bsNewsText{min-width:0}
+@media(max-width:600px){.bs-today{font-size:11px}.bs-news{flex-wrap:wrap}.bs-news #bsNewsText{flex:1;min-width:130px}.bs-news a{margin-left:0}}
+body:has(#quizScreen.active) .bs-today{display:none}
+</style>
+<script defer src="jamb-updates.js?v=20261214"></script>
 </head>
 <body>
   <div id="app">
@@ -99,6 +108,7 @@
       </div>
       <div class="country">UTME 2027 <span>Nigeria</span></div>
       <div class="topbar-actions">
+        <time id="bsToday" class="bs-today" aria-label="Current date in Nigeria"></time>
         
         <button type="button" id="navigationToggle" class="navigation-toggle" aria-controls="rail" aria-expanded="false">Menu</button>
         <details class="account-menu">
@@ -117,8 +127,10 @@
       <section id="homeScreen" class="screen active">
 
         <nav id="rail" aria-label="Main navigation"></nav>
+        <aside class="bs-news" aria-label="JAMB updates"><span class="bs-news-label">JAMB updates</span><span id="bsNewsText">2027 UTME registration is open.</span><a href="https://jamb.gov.ng/news" target="_blank" rel="noopener noreferrer">Official news ↗</a></aside>
         <section class="cover" aria-labelledby="coverTitle">
           <div class="cover-copy">
+          <a class="bs-countdown" id="bsCountdown" href="https://www.jamb.gov.ng/NewsDetail?id=12" target="_blank" rel="noopener noreferrer">UTME begins 15 March 2027</a>
           <h1 id="coverTitle">Understand more.<br>Get <em>Better Scores.</em></h1>
           <p id="bankSize">Explore the UTME question bank</p>
           <button id="quick">Quick practice</button> <button id="mock">Take a mock exam</button></div>
