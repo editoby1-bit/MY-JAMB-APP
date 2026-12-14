@@ -1520,7 +1520,7 @@ Solution
 Consider the dorsal and anal fins. They normally help stabilise the fish against rolling even while the tail continues providing forward thrust.
 
 3. HOW GILLS TAKE OXYGEN FROM WATER
-In a typical bony fish, water enters through the mouth, flows over the gills and leaves beneath the gill cover, called the operculum. Oxygen dissolved in the water moves into the blood, and carbon dioxide moves in the other direction. The gills have many thin surfaces and a good blood supply. A large surface gives more room for exchange. A thin surface gives the gases a short distance to travel.
+In a typical bony fish, water enters through the mouth, flows over the gills and leaves beneath the gill cover, called the operculum. Oxygen dissolved in the water moves into the blood, and carbon dioxide moves in the other direction. The gills have many thin surfaces and a good blood supply. Gill filaments bear numerous small lamellae, which increase the surface area. In many fish, blood flows through the lamellae in the opposite direction to water (countercurrent exchange), maintaining an oxygen gradient along the exchange surface. A large surface gives more room for exchange. A thin surface gives the gases a short distance to travel.
 
 Trace water through the mouth, over the gills and out beneath the cover.
 
@@ -1545,6 +1545,8 @@ Water moves from the mouth across the gills and out beneath the covers. Fresh wa
 
 4. USING SEVERAL CLUES TO COMPARE FISH
 A tilapia has a bony skeleton and an operculum on each side. Many bony fish have a gas-filled swim bladder that helps control buoyancy. Buoyancy is the upward push of water. A fish stays at a level when that push balances its weight. Sharks and rays have skeletons made mainly of cartilage. In a typical shark, several gill slits are visible on each side without one bony cover. Sharks lack a swim bladder. Depending on the species, a large oily liver and lift during swimming help with buoyancy.
+
+A typical fish has a two-chambered heart (one atrium and one ventricle) and single circulation: heart to gills to body tissues and back to heart. Most fish are ectotherms. Typical bony fish have overlapping bony scales covered by mucus, whereas sharks have tooth-like placoid scales. These are useful supporting clues, not universal rules.
 
 Many bony fish reproduce by laying eggs, with sperm meeting the eggs in water. Other patterns occur. Sharks and rays use internal fertilisation. Some lay eggs and others give birth to live young. These animals are also important to people and to water habitats. Fisheries and fish farming supply food and income, while predatory fish affect the numbers of other animals in food webs.
 
@@ -1600,7 +1602,7 @@ Check the skeleton and gill openings first when comparing bony and cartilaginous
     body: `1. AMPHIBIANS: THE LIFE OF A FROG OR TOAD
 An amphibian is a vertebrate with moist, permeable skin that can help it breathe. Permeable means substances can pass through it. Many amphibians start life in water as young that breathe with gills, then change into adults that can breathe air and move on land. Frogs and toads are familiar examples. After rain, a frog can be active on land while its young swim in a pond.
 
-A typical adult frog has four limbs and breathes using both its lungs and its skin. Mucus keeps the skin moist so gases can pass through it. Long, strong hind limbs help a frog jump, and webbing between the toes of many frogs helps them push against water.
+A typical adult frog has four limbs and breathes using both its lungs and its skin. Frogs are ectotherms. Their three-chambered heart has two atria and one ventricle; blood travels through pulmonary/skin and systemic circuits, with some potential mixing in the ventricle. Mucus keeps the skin moist so gases can pass through it. Long, strong hind limbs help a frog jump, and webbing between the toes of many frogs helps them push against water.
 
 A common school comparison is that many frogs have smoother, moister skin and longer jumping legs, while many toads have rougher skin and shorter legs. These are useful tendencies with exceptions. A toad is still an amphibian even if its skin looks rough. Compare features such as egg development and gas exchange as well as skin texture.
 
@@ -1654,7 +1656,7 @@ Solution
 Sunlight helps raise its body temperature when the surroundings are cool. Shade reduces heat gain when the ground and air become warmer.
 
 4. WHY REPTILE EMBRYOS ARE LESS TIED TO OPEN WATER
-Reptiles use internal fertilisation. In many reptiles, the female lays a shelled egg on land. Inside the egg, the amnion encloses the embryo in fluid. The shell reduces water loss while still allowing gases to pass through. The yolk supplies food, and other membranes help with gas exchange and waste storage. Some reptiles give birth to live young. Their embryos still develop with protective membranes.
+Reptiles use internal fertilisation. In many reptiles, the female lays a shelled egg on land. Inside the egg, the amnion encloses the embryo in fluid. The shell reduces water loss while still allowing gases to pass through. The yolk supplies food. The chorion helps gas exchange, the allantois stores nitrogenous wastes and also contributes to gas exchange, and the yolk sac transfers nutrients to the embryo. Most reptiles have a heart with two atria and a partially divided ventricle; crocodilians have four chambers. Some reptiles give birth to live young. Their embryos still develop with protective membranes.
 
 Compare the jelly-coated frog egg and the shelled reptile egg.
 
@@ -1727,7 +1729,7 @@ Ruffling can trap more still air among the feathers. The trapped air reduces hea
 2. HOW THE BODY OF A FLYING BIRD WORKS TOGETHER
 A flying bird needs light enough support, force for flapping and enough oxygen for active muscles. Many flying birds have some air-filled bones. Their skeleton also includes fused bones that provide rigidity. The breastbone of many flying birds has a ridge, the keel, for attachment of large flight muscles. The muscles give force to the wings, while the feathers provide the air-moving surface. A streamlined body helps reduce air resistance.
 
-Birds breathe with lungs. Air sacs help ventilate the lungs by shifting air through them. The lungs are where most gas exchange takes place. The heart has four chambers, which keep oxygen-rich and oxygen-poor blood apart as the blood circulates. Together these systems support the energy demands of flight.
+Birds breathe with lungs. Air sacs help ventilate the lungs by shifting air through them. In a typical bird, airflow through the main gas-exchanging passages is largely one-way during both inhalation and exhalation, supporting efficient oxygen uptake. Air sacs themselves are not the main gas-exchange surfaces. The lungs are where most gas exchange takes place. The heart has four chambers, which keep oxygen-rich and oxygen-poor blood apart as the blood circulates. Together these systems support the energy demands of flight.
 
 Locate the wing, tail and keel in the flight diagram.
 
@@ -1753,7 +1755,7 @@ Why are webbed toes useful to a swimming bird?
 Solution
 The webbing spreads out the foot. On a backward stroke, it pushes against more water, helping move the bird forward.
 
-A bird can crush seeds with its beak before swallowing. Inside the digestive tract, a muscular gizzard grinds food, sometimes with the help of swallowed grit. A crop, where present, stores food temporarily.
+A bird can crush seeds with its beak before swallowing. Inside the digestive tract, a muscular gizzard grinds food, sometimes with the help of swallowed grit. A crop, where present, stores food temporarily. The glandular stomach (proventriculus) secretes digestive juices before food reaches the muscular gizzard. Birds lack teeth in their beaks.
 
 Example (vi)
 A bird has a curved, sharp beak and grasping feet with long claws. What interpretation best fits both clues?
@@ -1775,7 +1777,7 @@ A bird eats fruit and passes intact seeds later in another location. How might t
 Solution
 It can disperse seeds away from the parent. If seeds reach a suitable place, they may grow there and face less competition from the parent.
 
-The germinal disc is a small patch on the surface of the yolk. In a fertilised egg, development begins there. The yolk supplies nutrients. The albumen, or egg white, supplies water and protein and cushions the contents. Two twisted cords called chalazae help keep the yolk centred.
+The germinal disc is a small patch on the surface of the yolk. In a fertilised egg, development begins there. The yolk supplies nutrients. The albumen, or egg white, supplies water and protein and cushions the contents. Two twisted cords called chalazae help keep the yolk centred. The air space at the broad end provides a reserve of air used near hatching; shell membranes help protect the contents. The amnion surrounds the embryo in fluid, while the allantois helps store wastes and exchange gases.
 
 Locate the small disc on the yolk and the cords on either side.
 
@@ -1838,7 +1840,7 @@ Solution
 A thick layer of blubber can provide insulation. It slows the transfer of heat from the animal’s body to the water.
 
 2. HOW MAMMALS BREATHE AND SUPPORT ACTIVE TISSUES
-The diaphragm is a sheet of muscle below the lungs. During inhalation, it contracts and flattens. The chest cavity gets larger, pressure inside falls, and air enters. When the diaphragm relaxes during quiet exhalation, the chest cavity becomes smaller again and air moves out. Muscles between the ribs also help move the chest. Gas exchange takes place in the lungs.
+The diaphragm is a sheet of muscle below the lungs. During inhalation, it contracts and flattens. The chest cavity gets larger, pressure inside falls, and air enters. When the diaphragm relaxes during quiet exhalation, the chest cavity becomes smaller again and air moves out. Muscles between the ribs also help move the chest. Gas exchange takes place in the lungs, mainly across the thin walls of numerous alveoli surrounded by capillaries. Their large surface area and moist lining support diffusion.
 
 Follow what changes as the diaphragm contracts and relaxes.
 
@@ -1855,7 +1857,7 @@ Solution
 Breathing increases the supply of oxygen to the lungs. Circulation carries oxygen to active muscles and returns carbon dioxide to the lungs for removal.
 
 3. TEETH AND LIMBS GIVE CLUES TO WAY OF LIFE
-Many mammals have different kinds of teeth. Incisors at the front cut or nip. Canines can grip, pierce or tear. Premolars and molars, further back, help crush or grind food. A goat cuts or nips plants at the front of the mouth and uses broad rear teeth to grind them. Cutting and grinding are separate steps. Prominent canines and sharp rear teeth in many carnivores help grip and slice food. Teeth offer evidence about diet, though different species vary.
+Many mammals have different kinds of teeth. Incisors at the front cut or nip. Canines can grip, pierce or tear. Premolars and molars, further back, help crush or grind food. A goat cuts or nips plants at the front of the mouth and uses broad rear teeth to grind them. Cutting and grinding are separate steps. Prominent canines and sharp rear teeth in many carnivores help grip and slice food. Teeth offer evidence about diet, though different species vary. Heterodont dentition means having different types of teeth; many mammals are also diphyodont, developing milk teeth followed by permanent teeth. A dental formula records the numbers of incisors, canines, premolars and molars on one side of the upper and lower jaws. For example, the typical adult human formula is 2.1.2.3 / 2.1.2.3; doubling the sum gives 32 teeth.
 
 Compare the jobs of three common tooth types.
 
@@ -1872,7 +1874,7 @@ Solution
 Compare the arrangement of bones inside. A shared pattern despite different shapes and functions supports a relationship through common ancestry.
 
 4. HOW MAMMALS DEVELOP AND WHY THEY MATTER
-Most mammals give birth to live young. In placental mammals such as goats and humans, the placenta allows materials to pass between the mother and the developing young. Oxygen and nutrients reach the young, while wastes move in the other direction. The umbilical cord connects the developing young to the placenta.
+Most mammals give birth to live young. In placental mammals such as goats and humans, the placenta allows materials to pass between the mother and the developing young. Oxygen and nutrients reach the young, while wastes move in the other direction. The umbilical cord connects the developing young to the placenta. Maternal and fetal blood normally remain in separate circulations, with substances exchanged across the placental barrier.
 
 Marsupials such as kangaroos give birth to young at an early stage of development. The young continue developing attached to a nipple, often in a pouch. Monotremes are egg-laying mammals. The platypus is a monotreme. After its young hatch, they feed on milk. The reproductive patterns differ, while milk production is shared.
 
@@ -1888,7 +1890,9 @@ Why is a platypus still a mammal even though it lays eggs?
 Solution
 It has mammalian features, including hair and milk-producing glands. Egg-laying is the reproductive pattern in this group of mammals.
 
-Viviparous animals give birth to live young. Oviparous animals lay eggs. Most mammals are viviparous, but some reptiles also bear live young. Mammary glands provide the stronger clue. Another common mammalian skin gland is the sebaceous gland, which releases oil onto the skin and hair.
+Viviparous animals give birth to live young. Oviparous animals lay eggs. Most mammals are viviparous, but some reptiles also bear live young. Mammary glands provide the stronger clue. Another common mammalian skin gland is the sebaceous gland, which releases oil onto the skin and hair. Sweat glands in many mammals help cool the body by evaporation, although their distribution and importance vary among species.
+
+Compare vertebrate circulation: typical fish have a two-chambered heart and single circulation; amphibians have three chambers and double circulation; most reptiles have a partially divided ventricle, while crocodilians, birds and mammals have four chambers. Birds and mammals are endotherms, whereas most fish, amphibians and non-avian reptiles are ectotherms. Use several features together when classifying an unfamiliar animal.
 
 Example (ix)
 Animal P gives birth to live young but has no mammary glands. Animal Q lays eggs and feeds its young with milk. Which observation carries more weight for classification?
