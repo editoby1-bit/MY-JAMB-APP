@@ -1,0 +1,229 @@
+@charset "utf-8";
+
+:root { --pine: #0b3c38; --pine-dark: #103834; --pine-action: #145848; --navy: var(--pine); --navy-mid: #20544d; --navy-light: #347663; --navy-ghost: #204d45; --amber: #edc276; --amber-dark: #7f541b; --amber-glow: #f0dfb44d; --amber-pale: #f7eed9; --cream: #f8f7f1; --cream-dark: #eeeee3; --white: #fffefa; --text-main: #173c35; --text-mid: #35544b; --text-muted: #52685f; --green: #278452; --green-bg: #e8f4ea; --red: #a9493c; --red-bg: #faece6; --blue-sel: #e6f0e8; --border: #d9e1d7; --radius: 8px; --radius-lg: 14px; --shadow-sm: 0 1px 4px #1038340c; --shadow-md: 0 8px 24px #10383414; --shadow-lg: 0 18px 44px #10383425; --font-serif: 'DM Serif Display', Georgia, serif; --font-sans: 'DM Sans', system-ui, sans-serif; }
+
+body { color: var(--text-main); background: var(--cream); }
+
+button, select, input { font-family: var(--font-sans); }
+
+:where(button, a, summary, select, input):focus-visible { outline: 2px solid rgb(165, 109, 36); outline-offset: 3px; }
+
+.topbar { background: var(--pine); box-shadow: none; }
+
+.topbar-brand img { width: 173px; }
+
+.topbar-actions { gap: 10px; }
+
+.country span { border-left: 1px solid rgb(212, 223, 215); padding-left: 12px; color: var(--text-muted); font-weight: 500; }
+
+.review-status { font-size: 13px; color: var(--text-muted); padding-inline: 5px; }
+
+body:has(.screen:not(#homeScreen).active) .review-status { color: rgb(215, 232, 223); }
+
+body:has(.screen:not(#homeScreen).active) .account-menu, body:has(.screen:not(#homeScreen).active) .navigation-toggle { display: none; }
+
+.account-menu { position: relative; }
+
+.account-menu summary, .navigation-toggle { cursor: pointer; border: 1px solid rgb(204, 217, 208); border-radius: 7px; background: none; padding: 8px 13px; color: var(--pine); font-size: 14px; font-weight: 700; list-style: none; }
+
+.account-menu summary::-webkit-details-marker { display: none; }
+
+.account-menu summary::after { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0px 1px 3px 10px; border-right: 1px solid; border-bottom: 1px solid; transform: rotate(45deg); }
+
+.account-actions { position: absolute; right: 0px; z-index: 12; top: calc(100% + 6px); min-width: 150px; padding: 7px; display: grid; gap: 4px; border: 1px solid var(--border); background: var(--white); border-radius: 9px; box-shadow: var(--shadow-md); }
+
+#app:has(#homeScreen.active) .account-actions .ghost-btn { display: block; width: 100%; text-align: left; color: var(--pine) !important; border: 0px !important; background: none !important; }
+
+#app:has(#homeScreen.active) .account-actions .danger-ghost { color: rgb(152, 64, 53) !important; }
+
+#app:has(#homeScreen.active) .account-actions .ghost-btn:hover { background: rgb(239, 243, 236) !important; }
+
+.navigation-toggle { display: none; }
+
+.card { border: 1px solid var(--border); box-shadow: none; }
+
+#homeScreen .home-grid { gap: 16px; }
+
+#homeScreen .config-group-label, #homeScreen .field-label { color: var(--text-mid); }
+
+#homeScreen .setup-card .config-btn { min-height: 52px; align-items: flex-start; justify-content: center; padding: 9px 11px; text-align: left; }
+
+#homeScreen #sessionTypeBtns { padding: 3px; border-radius: 8px; background: rgb(237, 241, 234); gap: 3px; }
+
+#homeScreen #sessionTypeBtns .config-btn { align-items: center; min-height: 38px; text-align: center; background: none; border-color: transparent; }
+
+#homeScreen #sessionTypeBtns .config-btn.active { background: rgb(255, 254, 250); border-color: rgb(210, 223, 211); }
+
+#homeScreen #sessionTypeBtns .cb-sub { display: none; }
+
+.cb-sub { color: var(--text-muted); }
+
+#homeScreen .divider { background: var(--border); }
+
+#homeScreen .jamb-dash-banner { display: flex; align-items: center; width: 100%; font: inherit; text-align: left; cursor: pointer; }
+
+#homeScreen .jamb-dash-banner:hover { filter: none; transform: none; background: rgb(240, 244, 237) !important; }
+
+#homeScreen .jdb-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 7px; background: rgb(232, 242, 233); color: rgb(35, 94, 76); }
+
+#homeScreen .jdb-icon svg { width: 18px; height: 18px; }
+
+#homeScreen .jamb-traps-banner .jdb-icon { background: rgb(247, 236, 216); color: rgb(139, 95, 39); }
+
+#homeScreen .jamb-booklet-banner .jdb-icon { background: rgb(233, 239, 243); color: rgb(59, 93, 112); }
+
+#homeScreen .jamb-tricky-banner .jdb-icon { background: rgb(238, 235, 244); color: rgb(96, 81, 120); }
+
+#homeScreen .jdb-arrow { display: none; }
+
+.explore-header { display: flex; gap: 10px; justify-content: space-between; align-items: start; margin-bottom: 6px; }
+
+#homeScreen .jamb-challenge-btn { position: relative; inset: auto; flex: 0 0 auto; background: var(--white); color: var(--pine-dark); border: 1px solid var(--border); box-shadow: none; border-radius: 7px; padding: 7px 10px; }
+
+#homeScreen .jamb-challenge-btn:hover { transform: none; background: rgb(234, 241, 231); }
+
+#homeScreen .jamb-upgrade-card, #homeScreen .jamb-crosssell-card { background: rgb(238, 242, 232); color: var(--pine-dark); border: 1px solid var(--border); border-radius: 10px; box-shadow: none; }
+
+#homeScreen :is(.juc-title, .juc-sub, .juc-suite, .jcs-title, .jcs-sub) { color: var(--text-mid); }
+
+#homeScreen :is(.juc-btn, .jcs-btn) { border-radius: 7px; }
+
+.primary-btn, .start-btn, .cover button, #homeScreen .setup-card :is(.start-btn, .primary-btn) { background: var(--pine-action); color: rgb(255, 253, 246); box-shadow: none; }
+
+.primary-btn:hover, .start-btn:hover { background: var(--pine); color: rgb(255, 253, 246); box-shadow: none; transform: none; }
+
+body:has(#quizScreen.active) main, body:has(#resultScreen.active) main { max-width: 1390px; padding: clamp(16px, 3vw, 38px) clamp(13px, 3vw, 42px) 44px; }
+
+.quiz-shell { grid-template-columns: minmax(220px, 250px) minmax(0px, 1fr); gap: 16px; }
+
+.quiz-sidebar { background: var(--pine); border: 1px solid var(--pine); border-radius: 12px; max-height: calc(100dvh - 96px); }
+
+.quiz-sidebar .meta-label, .quiz-sidebar .timer-label, .quiz-sidebar .progress-label { color: rgb(200, 221, 210); }
+
+.quiz-sidebar .submit-btn { background: rgb(237, 194, 118); color: var(--pine-dark); box-shadow: none; }
+
+.quiz-sidebar .submit-btn:hover { background: rgb(246, 214, 157); }
+
+.question-head { background: rgb(237, 242, 233); border-radius: 13px 13px 0px 0px; padding: 14px clamp(13px, 3vw, 28px); }
+
+.qhead-left { flex-wrap: wrap; gap: 6px; }
+
+.q-badge { background: var(--pine); }
+
+.q-subject-tag { background: rgb(246, 235, 208); color: rgb(99, 68, 16); border-color: rgb(231, 216, 175); }
+
+.question-body { padding: clamp(16px, 3vw, 32px); }
+
+.question-text { font-size: clamp(1.04rem, 1.65vw, 1.25rem); line-height: 1.55; }
+
+.option-btn { min-height: 49px; font-size: 1rem; border-color: rgb(210, 222, 211); }
+
+.option-btn strong { color: var(--pine); }
+
+.option-btn:hover:not(:disabled) { border-color: rgb(123, 159, 139); background: rgb(240, 245, 237); }
+
+.option-btn.correct:disabled, .option-btn.wrong:disabled { opacity: 1; }
+
+.result-card { border-top: 4px solid rgb(197, 153, 82); background: rgb(255, 254, 250); }
+
+.result-breakdown .stat-box { background: rgb(237, 243, 233); }
+
+.result-card #restartBtn { width: auto; margin: 0px; }
+
+.attr-logo { color: var(--pine-action); font-family: var(--font-serif); font-size: 18px; }
+
+:is(.jqc-overlay, .jpw-overlay, .jss-overlay, .sw-processing) { background: rgba(19, 46, 43, 0.76); backdrop-filter: blur(4px); }
+
+:is(.jqc-card, .jpw-card, .jss-card) { color: rgb(255, 253, 245); background: var(--pine); border-width: 3px 1px 1px; border-style: solid; border-color: rgb(204, 166, 99) rgb(120, 155, 135) rgb(120, 155, 135); border-image: none; border-radius: 13px; box-shadow: var(--shadow-lg); }
+
+.jqc-card { max-width: 530px; text-align: left; padding: 24px clamp(16px, 4vw, 32px); }
+
+:is(.jqc-title, .jpw-title) { font: 400 clamp(25px, 5vw, 34px)/1.13 var(--font-serif); color: rgb(255, 253, 244); padding-right: 36px; }
+
+.jqc-sub, .jpw-sub { color: rgb(209, 226, 217); font-size: 14px; }
+
+:is(.jqc-close, .jpw-close, .jss-close) { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 7px; border: 1px solid rgba(122, 163, 145, 0.5); color: rgb(255, 253, 244); background: rgba(255, 255, 255, 0.055); }
+
+.jqc-btn, .jpw-pay-btn { border-radius: 8px; }
+
+.jqc-secondary { color: rgb(243, 247, 239); }
+
+.jqc-ghost { color: rgb(211, 227, 217); }
+
+.jqc-form :is(input, select, textarea) { min-width: 0px; }
+
+.jqc-card :is(.jqc-code-input, .jqc-select, .game-subject-btn, .game-option-btn, .game-type-card, .tf-statement, .dash-tab) { background: rgba(255, 255, 255, 0.055); border-color: rgba(255, 255, 255, 0.21); }
+
+.jqc-card .dash-tab.active { color: rgb(255, 226, 170); border-color: rgb(203, 169, 104); background: rgba(231, 186, 100, 0.15); }
+
+.jqc-label { color: rgb(207, 223, 213); }
+
+.gtc-icon { font-size: 1.3rem; }
+
+.jss-logo { height: auto; object-fit: contain; }
+
+.ai-panel :is(.ai-panel-inner, .ai-panel-head) { background: var(--pine); }
+
+#jambKeyPointsModal .kp-card { background: var(--cream); border-radius: 13px; color: var(--text-main); }
+
+#jambKeyPointsModal .kp-panel-header { background: var(--white); border-color: var(--border); box-shadow: none; }
+
+#jambKeyPointsModal .kp-panel-heading .jqc-title { color: var(--pine-dark); font: 400 28px/1.2 var(--font-serif); padding-right: 0px; }
+
+#jambKeyPointsModal .kp-panel-close { color: var(--pine); background: rgb(237, 243, 235); border-color: var(--border); }
+
+#jambKeyPointsBody .kp-practice-wrap { border-color: var(--border); background: rgb(238, 244, 235); }
+
+#jambKeyPointsBody .kp-quick-check-btn, #jambKeyPointsBody .kp-practice-btn { background: var(--pine-action); box-shadow: none; animation: auto ease 0s 1 normal none running none; }
+
+#jambKeyPointsBody .kp-quick-check-btn { background: rgb(232, 212, 164); color: rgb(52, 48, 22); }
+
+#jambKeyPointsBody :is(.math-example-question, .kp-example-question) { color: rgb(82, 63, 34); background: rgb(246, 239, 221); }
+
+#jambKeyPointsBody :is(.math-example-solution, .kp-example-solution) { background: rgb(237, 245, 235); }
+
+.lesson-review { background: var(--cream); color: var(--text-main); font-family: var(--font-sans); }
+
+.lesson-review > header { background: var(--pine); border-bottom: 3px solid rgb(188, 148, 84); }
+
+.lesson-brand { display: inline-flex; align-items: center; }
+
+.lesson-brand img { display: block; width: 155px; height: auto; }
+
+.lesson-review h1 { font: 400 clamp(27px, 4vw, 42px)/1.1 var(--font-serif); }
+
+.lesson-review .panel { border-color: var(--border); box-shadow: none; background: var(--white); }
+
+.lesson-review #mathDiagramRelease { background: rgb(238, 244, 232) !important; border-color: var(--border) !important; color: var(--pine-dark) !important; }
+
+@media (max-width: 980px) {
+  .account-menu summary, .navigation-toggle { color: rgb(255, 249, 234); border-color: rgba(145, 182, 168, 0.45); }
+  .review-status { color: rgb(214, 230, 219); }
+  .quiz-shell { grid-template-columns: 210px minmax(0px, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .quiz-shell { display: flex; flex-direction: column; }
+  .quiz-shell .quiz-main { order: 0; width: 100%; }
+  .quiz-shell .quiz-sidebar { order: 1; position: static; max-height: none; width: 100%; }
+  .quiz-shell .sidebar-top { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .quiz-shell .progress-wrap { justify-content: center; }
+}
+
+@media (max-width: 660px) {
+  .topbar-brand img { width: clamp(110px, 32vw, 156px); }
+  .topbar-actions { gap: 5px; }
+  .topbar-actions .review-status { display: none; }
+  .navigation-toggle { display: block; }
+  #rail { display: none; padding: 6px; }
+  #rail.is-open { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); margin: 0px 0px 12px; border-radius: 0px 0px 8px 8px; gap: 2px; }
+  #rail button { width: 100%; text-align: left; white-space: normal; }
+  .cover { margin-top: 12px; }
+  .explore-header { flex-wrap: wrap; }
+  .question-head .exit-btn { padding-inline: 8px; white-space: nowrap; }
+  .jqc-card { max-height: 91dvh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

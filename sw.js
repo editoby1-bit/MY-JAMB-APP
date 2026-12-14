@@ -1,6 +1,6 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v11-science-numbering';
+const CACHE = 'jamb-app-v12-better-scores-20261214';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 
@@ -23,7 +23,7 @@ self.addEventListener('install', event => {
     await storage.put('./', new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } }));
     const local = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css)(?:[?#][^"]*)?)"/g)]
       .map(m => m[1]).filter(url => !/^(?:https?:)?\/\//.test(url));
-    await storage.addAll([...new Set([...local, './content-manifest.json'])]);
+    await storage.addAll([...new Set([...local, './content-manifest.json', './better-scores-wordmark.png', './better-scores-reading-room.webp', './subjects.png'])]);
     await self.skipWaiting();
   })());
 });

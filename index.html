@@ -3,25 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My JAMB App — UTME Past Questions + AI Explanations</title>
+  <title>Better Scores — UTME Past Questions + AI Explanations</title>
   <meta name="description" content="Real JAMB past questions across 12 subjects, with reviewed answers, explanations and offline study notes. Full combo simulation."/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=biology-live-1" />
-  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <link rel="stylesheet" href="styles.css?v=better-scores-20261214" />
 <style id="english-live-example-style">
-.kp-english-example{margin:16px 0;border:1px solid #b7cce2;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 2px 8px #16324a0a}
-.kp-english-question{padding:12px 14px;background:#eaf3ff;color:#173a60;line-height:1.75;overflow-wrap:anywhere}
-.kp-english-question strong{display:block;color:#174c89;font-size:.9rem;margin-bottom:6px}
+.kp-english-example{margin:16px 0;border:1px solid #c0d9d1;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 2px 8px #213f350a}
+.kp-english-question{padding:12px 14px;background:#effaf7;color:#275043;line-height:1.75;overflow-wrap:anywhere}
+.kp-english-question strong{display:block;color:#30705b;font-size:.9rem;margin-bottom:6px}
 .kp-english-answer{padding:12px 14px;background:#f2faf4;color:#183f2b;border-top:1px solid #c5e3cb;line-height:1.75;overflow-wrap:anywhere}
 .kp-english-answer strong{display:block;color:#17603a;font-size:.9rem;margin-bottom:6px}
 .kp-english-quiz-question{font-weight:650;line-height:1.7}
 .kp-english-quiz-answer{padding:12px;background:#f0faf4;border-radius:8px;line-height:1.7}
 .kp-english-quiz-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.kp-english-quiz-controls button{padding:9px 13px;border:1px solid #b9cde2;border-radius:9px;cursor:pointer}
+.kp-english-quiz-controls button{padding:9px 13px;border:1px solid #c2d9d1;border-radius:9px;cursor:pointer}
  .kp-english-choices{display:grid;gap:9px;margin:12px 0}
-.kp-english-choice{width:100%;text-align:left;padding:12px;border:1px solid #c7d5e6;border-radius:10px;background:#f7faff;color:#183653;font:inherit;cursor:pointer}
+.kp-english-choice{width:100%;text-align:left;padding:12px;border:1px solid #cedfda;border-radius:10px;background:#f9fdfc;color:#25463b;font:inherit;cursor:pointer}
 .kp-english-choice[aria-pressed="true"]{border-color:#21754d;background:#e8f7ed;font-weight:700}
 .kp-english-choice:disabled{cursor:default;opacity:1}
 
@@ -37,11 +36,15 @@
 }
 #jambKeyPointsBody .kp-literature-reveal:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(8,119,94,.24);filter:brightness(1.04)}
 #jambKeyPointsBody .kp-literature-reveal:active{transform:translateY(0)}
-#jambKeyPointsBody .kp-literature-reveal:focus-visible{outline:3px solid #f4bb49;outline-offset:3px}
+#jambKeyPointsBody .kp-literature-reveal:focus-visible{outline:3px solid #dfb15e;outline-offset:3px}
 #jambKeyPointsBody .kp-literature-reveal-hint{font-weight:500;opacity:.88;font-size:12px}
 @media(max-width:520px){#jambKeyPointsBody .kp-literature-reveal{width:100%;padding:14px 12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){#jambKeyPointsBody .kp-literature-reveal{transition:none}}
 </style>
+<link rel="stylesheet" href="dashboard.css?v=better-scores-20261214">
+<link rel="stylesheet" href="better-scores.css?v=better-scores-20261214">
+<script defer src="dashboard.js?v=better-scores-20261214"></script>
+  <script src="https://js.paystack.co/v1/inline.js"></script>
 </head>
 <body>
   <div id="app">
@@ -49,15 +52,19 @@
     <!-- TOP BAR -->
     <header class="topbar">
       <div class="topbar-brand">
-        <span class="brand-icon">◈</span>
-        <div>
-          <h1>My <span class="brand-accent">JAMB</span></h1>
-          <p class="brand-sub">UTME Practice Platform</p>
-        </div>
+        <img src="better-scores-wordmark.png" alt="Better Scores" width="670" height="175">
       </div>
+      <div class="country">UTME 2027 <span>Nigeria</span></div>
       <div class="topbar-actions">
-        <button id="switchUserBtn" class="ghost-btn">⇄ Switch Student</button>
-        <button id="resetProgressBtn" class="ghost-btn danger-ghost">↺ Reset History</button>
+        
+        <button type="button" id="navigationToggle" class="navigation-toggle" aria-controls="rail" aria-expanded="false">Menu</button>
+        <details class="account-menu">
+          <summary>Student</summary>
+          <div class="account-actions">
+            <button id="switchUserBtn" class="ghost-btn">Switch student</button>
+            <button id="resetProgressBtn" class="ghost-btn danger-ghost">Reset history</button>
+          </div>
+        </details>
       </div>
     </header>
 
@@ -66,163 +73,25 @@
       <!-- ─── HOME SCREEN ─── -->
       <section id="homeScreen" class="screen active">
 
-        <div class="hero-banner">
-          <div class="hero-text">
-            <span class="chip">UTME CBT Simulator</span>
-            <h2>Prepare smarter.<br>Score higher.</h2>
-            <p>Practice with authentic JAMB-style past questions across all major UTME subjects. Single-subject drills or full 4-subject exam simulations.</p>
+        <nav id="rail" aria-label="Main navigation"></nav>
+        <section class="cover" aria-labelledby="coverTitle">
+          <div class="cover-copy">
+          <h1 id="coverTitle">Understand more.<br>Get <em>Better Scores.</em></h1>
+          <p id="bankSize">Explore the UTME question bank</p>
+          <button id="quick">Quick practice</button> <button id="mock">Take a mock exam</button></div>
+          <div class="cover-photo">
+            <img src="better-scores-reading-room.webp" width="1280" height="674" alt="An illustrated student taking notes as sunlight falls across her open textbook">
           </div>
-          <div class="hero-stats-col">
-            <div class="hero-stats">
-              <div class="hs-item">
-                <strong id="statSessions">0</strong>
-                <span>Sessions</span>
-              </div>
-              <div class="hs-divider"></div>
-              <div class="hs-item">
-                <strong id="statAverage">—</strong>
-                <span>Average</span>
-              </div>
-              <div class="hs-divider"></div>
-              <div class="hs-item">
-                <strong id="statBest">—</strong>
-                <span>Best Score</span>
-              </div>
-              <div class="hs-divider"></div>
-              <div class="hs-item">
-                <strong id="statQuestions">0</strong>
-                <span>Q Bank</span>
-              </div>
-            </div>
-
-            <!-- School & Class — directly under the stats, same width, still inside the hero -->
-            <div class="jamb-dash-banner" id="jambDashBanner">
-              <span class="jdb-icon">🏫</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">School & Class</span>
-                <span class="jdb-sub">Student · Parent · Teacher Dashboards</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- Games — same treatment, stacked below -->
-            <div class="jamb-dash-banner jamb-games-banner" id="jambGamesBanner">
-              <span class="jdb-icon">🎮</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Games</span>
-                <span class="jdb-sub">Speed Round · True/False · Memory Match</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- Community — contribute questions/explanations, practice community picks -->
-            <div class="jamb-dash-banner jamb-community-banner" id="jambCommunityBanner">
-              <span class="jdb-icon">✍️</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Community</span>
-                <span class="jdb-sub">Contribute questions · Practice community picks</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- Most repeated questions — JAMB re-sets past questions -->
-            <div class="jamb-dash-banner jamb-repeat-banner" id="jambRepeatBanner">
-              <span class="jdb-icon">🔁</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Most Repeated Questions</span>
-                <span class="jdb-sub">The questions JAMB sets again and again</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- JAMB's Tricky Questions — several right answers, or none fully right -->
-            <div class="jamb-dash-banner jamb-tricky-banner" id="jambTrickyBanner">
-              <span class="jdb-icon">🧩</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">JAMB's Tricky Questions</span>
-                <span class="jdb-sub">More than one right answer · No fully correct option</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- Wrong answers in circulation — booklet answer keys that are wrong -->
-            <div class="jamb-dash-banner jamb-booklet-banner" id="jambBookletBanner">
-              <span class="jdb-icon">❌</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Wrong Answers in Circulation</span>
-                <span class="jdb-sub">Booklet and online answers that are wrong, and the right ones</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <!-- Exam Traps — the tempting wrong options, by topic -->
-            <div class="jamb-dash-banner jamb-traps-banner" id="jambTrapsBanner">
-              <span class="jdb-icon">⚠️</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Exam Traps</span>
-                <span class="jdb-sub">The wrong options that catch students, topic by topic</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-
-            <a class="jamb-dash-banner" id="chemistryPreviewLink" href="./chemistry-key-points-batches-1-3.html" style="text-decoration:none;color:inherit;background:#e7f5ed;border:1px solid #b8dfc9;border-radius:12px;">
-              <span class="jdb-icon" aria-hidden="true">🧪</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Chemistry Key Points Preview</span>
-                <span class="jdb-sub">Batches 1–14 · Opens at Lesson 53</span>
-              </div>
-              <span class="jdb-arrow" aria-hidden="true">→</span>
-            </a>
-
-            <!-- Editorial review of redesigned lessons (test site only) -->
-            <a class="jamb-dash-banner" href="./key-points-review-v2.html?v=mathematics-six-deep-20261107" style="text-decoration:none;color:inherit;background:#e7f5ed;border:1px solid #b8dfc9;border-radius:12px;">
-              <span class="jdb-icon">📝</span>
-              <span class="jdb-text-wrap">
-                <span class="jdb-text">New Key Points · Preview</span>
-                <span class="jdb-sub">Compare original and redesigned lessons</span>
-              </span>
-              <span class="jdb-arrow">→</span>
-            </a>
-
-            <!-- Key Points — every topic lesson behind the past questions -->
-            <div class="jamb-dash-banner jamb-keypoints-banner" id="jambKeyPointsBanner">
-              <span class="jdb-icon">📘</span>
-              <div class="jdb-text-wrap">
-                <span class="jdb-text">Key Points</span>
-                <span class="jdb-sub">Every topic in brief · learn before you practise</span>
-              </div>
-              <span class="jdb-arrow">→</span>
-            </div>
-          </div>
-        </div>
-
+        </section>
+        <div class="shelf"><h2>Practise by subject</h2><button id="expand" aria-expanded="false">All subjects ⌄</button></div>
+        <div id="books"></div>
         <div class="home-grid">
 
           <!-- LOGIN + SESSION CONFIG -->
           <div class="card setup-card">
 
-            <!-- Upgrade bar — visible to free users inside login card -->
-            <div class="jamb-upgrade-bar hidden" id="jambUpgradeBar">
-              <div class="jub-left">
-                <span class="jub-icon">⚡</span>
-                <span id="jambUpgradeText">Unlock everything till the exams — from ₦2,000.</span>
-              </div>
-              <button class="jub-btn" id="jambUpgradeBarBtn">Upgrade →</button>
-            </div>
-
             <div class="card-section">
-              <h3 class="section-label">Student Login</h3>
-              <div class="login-row">
-                <input id="studentName" type="text" placeholder="Enter your full name" maxlength="60" class="text-input" />
-                <button id="loginBtn" class="primary-btn">Login</button>
-              </div>
-              <div id="currentStudentBox" class="student-pill">No student logged in</div>
-            </div>
-
-            <div class="divider"></div>
-
-            <div class="card-section">
-              <h3 class="section-label">Configure Session</h3>
+              <h3 class="section-label">Start a session</h3>
 
               <!-- Hidden inputs for JS compatibility -->
               <input type="hidden" id="sessionTypeSelect" value=""/>
@@ -232,35 +101,30 @@
                 <div class="config-group-label">Session Type</div>
                 <div class="config-btns" id="sessionTypeBtns">
                   <button class="config-btn" data-group="session" data-value="single">
-                    <span class="cb-icon">📖</span>
-                    <span class="cb-label">Single Subject</span>
+                    <span class="cb-label">Single subject</span>
                     <span class="cb-sub">Drill one subject</span>
                   </button>
                   <button class="config-btn" data-group="session" data-value="combo">
-                    <span class="cb-icon">🎯</span>
-                    <span class="cb-label">Full JAMB Combo</span>
+                    <span class="cb-label">Four subjects</span>
                     <span class="cb-sub">4 subjects · real format</span>
                   </button>
                 </div>
               </div>
 
               <div class="config-btn-group">
-                <div class="config-group-label">Mode</div>
+                <div class="config-group-label">Study mode</div>
                 <div class="config-btns" id="modeBtns">
                   <button class="config-btn" data-group="mode" data-value="practice">
-                    <span class="cb-icon">📝</span>
                     <span class="cb-label">Practice</span>
                     <span class="cb-sub">Instant feedback</span>
                   </button>
                   <button class="config-btn" data-group="mode" data-value="exam">
-                    <span class="cb-icon">⏱</span>
                     <span class="cb-label">Exam</span>
                     <span class="cb-sub">Timed · no hints</span>
                   </button>
                   <button class="config-btn" data-group="mode" data-value="showworking">
-                    <span class="cb-icon">✍️</span>
-                    <span class="cb-label">Show Working</span>
-                    <span class="cb-sub">Snap before answering</span>
+                    <span class="cb-label">Show working</span>
+                    <span class="cb-sub">Upload your working</span>
                   </button>
                 </div>
               </div>
@@ -329,18 +193,173 @@
 
               <button id="startBtn" class="start-btn">Start Practice</button>
             </div>
+            <div class="divider"></div>
+            <div class="card-section student-account">
+              <label class="field-label" for="studentName">Student name</label>
+              <div class="login-row">
+                <input id="studentName" type="text" placeholder="Enter your full name" maxlength="60" class="text-input" />
+                <button id="loginBtn" class="primary-btn">Login</button>
+              </div>
+              <div id="currentStudentBox" class="student-pill">No student logged in</div>
+            </div>
+
+            <!-- Upgrade bar — visible to free users inside session card -->
+            <div class="jamb-upgrade-bar hidden" id="jambUpgradeBar">
+              <div class="jub-left">
+                
+                <span id="jambUpgradeText">Unlock everything till the exams — from ₦2,000.</span>
+              </div>
+              <button class="jub-btn" id="jambUpgradeBarBtn">Upgrade</button>
+            </div>
+
           </div>
+
+          <aside class="studyTools" aria-label="Progress and study collections">
+          <section class="card progress-panel" aria-labelledby="progressTitle">
+            <h3 id="progressTitle">My progress</h3>
+            <div class="hero-stats">
+              <div class="hs-item">
+                <strong id="statSessions">0</strong>
+                <span>Sessions</span>
+              </div>
+              <div class="hs-divider"></div>
+              <div class="hs-item">
+                <strong id="statAverage">—</strong>
+                <span>Average</span>
+              </div>
+              <div class="hs-divider"></div>
+              <div class="hs-item">
+                <strong id="statBest">—</strong>
+                <span>Best Score</span>
+              </div>
+              <div class="hs-divider"></div>
+              <div class="hs-item">
+                <strong id="statQuestions">0</strong>
+                <span>Q Bank</span>
+              </div>
+            </div>
+
+          </section>
+          <section class="card collection-panel" aria-labelledby="collectionTitle">
+            <h3 id="collectionTitle">Study collections</h3>
+            <!-- Most repeated questions — JAMB re-sets past questions -->
+            <button type="button" class="jamb-dash-banner jamb-repeat-banner" id="jambRepeatBanner">
+              <span class="jdb-icon">🔁</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Most Repeated Questions</span>
+                <span class="jdb-sub">The questions JAMB sets again and again</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <!-- JAMB's Tricky Questions — several right answers, or none fully right -->
+            <button type="button" class="jamb-dash-banner jamb-tricky-banner" id="jambTrickyBanner">
+              <span class="jdb-icon">🧩</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Tricky questions</span>
+                <span class="jdb-sub">More than one right answer · No fully correct option</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <!-- Wrong answers in circulation — booklet answer keys that are wrong -->
+            <button type="button" class="jamb-dash-banner jamb-booklet-banner" id="jambBookletBanner">
+              <span class="jdb-icon">❌</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Answer corrections</span>
+                <span class="jdb-sub">Booklet and online answers that are wrong, and the right ones</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <!-- Exam Traps — the tempting wrong options, by topic -->
+            <button type="button" class="jamb-dash-banner jamb-traps-banner" id="jambTrapsBanner">
+              <span class="jdb-icon">⚠️</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Exam Traps</span>
+                <span class="jdb-sub">The wrong options that catch students, topic by topic</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+          </section>
+        </aside>
 
           <!-- HISTORY -->
           <div class="card history-card">
             <div class="card-section">
               <div class="section-head">
-                <h3 class="section-label">Session History</h3>
+                <h3 class="section-label">Session history</h3>
                 <span id="historyTitle" class="muted-tag">No student selected</span>
               </div>
               <div id="historyList" class="history-list empty-state">Login with a student name to view history.</div>
             </div>
           </div>
+
+          <section class="card explore-panel" aria-labelledby="exploreTitle">
+            <div class="explore-header"><h3 id="exploreTitle">Explore and lesson previews</h3>
+            <button id="jambChallengeBtn" class="jamb-challenge-btn hidden">Challenge a friend<span id="jambChallengeBadge" class="jamb-challenge-badge hidden"></span></button></div>
+          <div class="study-links" aria-label="Explore and lesson resources">
+            <!-- School & Class — directly under the stats, same width, still inside the hero -->
+            <button type="button" class="jamb-dash-banner" id="jambDashBanner">
+              <span class="jdb-icon">🏫</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">School & Class</span>
+                <span class="jdb-sub">Student · Parent · Teacher Dashboards</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <!-- Games — same treatment, stacked below -->
+            <button type="button" class="jamb-dash-banner jamb-games-banner" id="jambGamesBanner">
+              <span class="jdb-icon">🎮</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Games</span>
+                <span class="jdb-sub">Speed Round · True/False · Memory Match</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <!-- Community — contribute questions/explanations, practice community picks -->
+            <button type="button" class="jamb-dash-banner jamb-community-banner" id="jambCommunityBanner">
+              <span class="jdb-icon">✍️</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Community</span>
+                <span class="jdb-sub">Contribute questions · Practice community picks</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+
+            <a class="jamb-dash-banner" id="chemistryPreviewLink" href="./chemistry-key-points-batches-1-3.html" style="text-decoration:none;color:inherit;background:#e7f5ed;border:1px solid #b8dfc9;border-radius:12px;">
+              <span class="jdb-icon" aria-hidden="true">🧪</span>
+              <div class="jdb-text-wrap">
+                <span class="jdb-text">Chemistry Key Points Preview</span>
+                <span class="jdb-sub">Batches 1–14 · Opens at Lesson 53</span>
+              </div>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </a>
+
+            <!-- Editorial review of redesigned lessons (test site only) -->
+            <a class="jamb-dash-banner" id="lessonPreviewLink" href="./key-points-review-v2.html?v=mathematics-six-deep-20261107" style="text-decoration:none;color:inherit;background:#e7f5ed;border:1px solid #b8dfc9;border-radius:12px;">
+              <span class="jdb-icon">📝</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">New Key Points · Preview</span>
+                <span class="jdb-sub">Compare original and redesigned lessons</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </a>
+
+            <!-- Key Points — every topic lesson behind the past questions -->
+            <button type="button" class="jamb-dash-banner jamb-keypoints-banner" id="jambKeyPointsBanner">
+              <span class="jdb-icon">📘</span>
+              <span class="jdb-text-wrap">
+                <span class="jdb-text">Key Points</span>
+                <span class="jdb-sub">Every topic in brief · learn before you practise</span>
+              </span>
+              <span class="jdb-arrow" aria-hidden="true"></span>
+            </button>
+          </div>
+          </section>
 
           <!-- Cross-sell — My Exams App -->
           <!-- Upgrade card — free users only -->
@@ -410,7 +429,7 @@
             </div>
             <div id="questionPills" class="question-pills"></div>
 
-            <button id="submitBtn" class="submit-btn">Submit Test</button>
+            <button id="submitBtn" class="submit-btn">Submit session</button>
           </aside>
 
           <!-- MAIN QUESTION AREA -->
@@ -421,7 +440,7 @@
                 <span class="q-subject-tag" id="questionSubjectMeta"></span>
                 <span class="q-subject-pos hidden" id="subjectPositionTag"></span>
               </div>
-              <button id="backHomeBtn" class="exit-btn">✕ Exit</button>
+              <button id="backHomeBtn" class="exit-btn">Exit session</button>
             </div>
 
             <div class="question-body">
@@ -464,8 +483,8 @@
             </div>
 
             <div class="nav-row">
-              <button id="prevBtn" class="nav-btn ghost-btn">← Previous</button>
-              <button id="nextBtn" class="nav-btn primary-btn">Next →</button>
+              <button id="prevBtn" class="nav-btn ghost-btn">Previous</button>
+              <button id="nextBtn" class="nav-btn primary-btn">Next</button>
             </div>
 
             <button id="aiExplainTeaserBtn" class="ai-explain-teaser-btn hidden">🧠 Explain This</button>
@@ -483,9 +502,9 @@
             <p id="resultSummary" class="result-summary">Summary</p>
             <div id="resultBreakdown" class="result-breakdown"></div>
             <div class="nav-row center mt-md">
-              <button id="reviewBtn" class="ghost-btn">Review Answers</button>
-              <button id="shareResultBtn" class="primary-btn">📊 Share Result</button>
-              <button id="restartBtn" class="start-btn">Back to Home</button>
+              <button id="reviewBtn" class="ghost-btn">Review answers</button>
+              <button id="shareResultBtn" class="primary-btn">Share result</button>
+              <button id="restartBtn" class="start-btn">Back to dashboard</button>
             </div>
           </div>
 
@@ -497,19 +516,11 @@
 
         <footer class="attribution">
           Questions sourced from JAMB past examinations and publicly available UTME materials.
-          <span class="attr-logo">◈ My JAMB App</span>
+          <span class="attr-logo">Better Scores</span>
         </footer>
       </section>
 
     </main>
-
-    <!-- CROSS-APP LINK -->
-    <a href="https://editoby1-bit.github.io/MY-EXAMS-APP/" class="cross-app-link" target="_blank" title="My Exams App — WAEC, NECO, GCE, NABTEB">
-      📚 My Exams App →
-    </a>
-
-    <!-- CHALLENGE BUTTON -->
-    <button id="jambChallengeBtn" class="jamb-challenge-btn hidden">🏆 Challenge a Friend<span id="jambChallengeBadge" class="jamb-challenge-badge hidden"></span></button>
 
     <!-- PAYWALL -->
     <div id="jambPaywall" class="jpw-overlay hidden">
@@ -575,7 +586,6 @@
       <div class="jqc-card">
         <button class="jqc-close" id="jambQcClose">✕</button>
         <div id="jambQcHome">
-          <div class="jqc-icon">🏆</div>
           <h2 class="jqc-title">JAMB Challenge</h2>
           <p class="jqc-sub">Same questions. You vs your friends. Who scores higher?</p>
           <div class="jqc-actions">
@@ -633,7 +643,6 @@
           <button class="jqc-btn jqc-ghost" id="jambQcBack">← Back</button>
         </div>
         <div id="jambQcWaitingRoom" class="hidden">
-          <div class="jqc-icon">⏱️</div>
           <h3 class="jqc-section">Waiting Room</h3>
           <div class="jqc-code-display" id="jambWaitingCodeDisplay">JAMB-000</div>
           <p class="jqc-sub" id="jambWaitingStatus">Waiting for everyone to be ready…</p>
@@ -645,7 +654,6 @@
           <button class="jqc-btn jqc-ghost" id="jambWaitingBack" style="margin-top:.4rem">← Back</button>
         </div>
         <div id="jambQcShare2" class="hidden">
-          <div class="jqc-icon">🎯</div>
           <h3 class="jqc-section">Challenge Created!</h3>
           <div class="jqc-code-display" id="jambCodeDisplay">MEA-000</div>
           <button class="jqc-btn jqc-primary" id="jambQcShareLink" style="width:100%;margin-bottom:.5rem">📤 Share Link</button>
@@ -653,7 +661,6 @@
           <button class="jqc-btn jqc-ghost" id="jambShare2Back">← Back</button>
         </div>
         <div id="jambQcLeaderboard" class="hidden">
-          <div class="jqc-icon">📊</div>
           <h3 class="jqc-section">Challenge Results</h3>
           <div id="jambLeaderboardList" class="jqc-leaderboard"></div>
           <button class="jqc-btn jqc-primary" id="jambQcNew" style="width:100%;margin-top:.75rem">New Challenge →</button>
@@ -666,7 +673,6 @@
     <div id="jambDashModal" class="jqc-overlay hidden">
       <div class="jqc-card">
         <button class="jqc-close" id="jambDashClose">✕</button>
-        <div class="jqc-icon">🏫</div>
         <h2 class="jqc-title">School & Class</h2>
         <div class="dash-tabs" id="dashTabBar">
           <button class="dash-tab" data-tab="student">Student</button>
@@ -681,7 +687,6 @@
     <div id="teacherDashModal" class="jqc-overlay hidden">
       <div class="jqc-card" style="max-width:480px;">
         <button class="jqc-close" id="teacherDashClose">✕</button>
-        <div class="jqc-icon">📊</div>
         <h2 class="jqc-title">Class Dashboard</h2>
         <div id="teacherDashBody" style="text-align:left; max-height:60vh; overflow-y:auto;"></div>
       </div>
@@ -691,7 +696,6 @@
     <div id="parentDashModal" class="jqc-overlay hidden">
       <div class="jqc-card" style="max-width:480px;">
         <button class="jqc-close" id="parentDashClose">✕</button>
-        <div class="jqc-icon">👨‍👩‍👧</div>
         <h2 class="jqc-title">Your Child's Progress</h2>
         <div id="parentDashBody" style="text-align:left; max-height:60vh; overflow-y:auto;"></div>
       </div>
@@ -701,7 +705,6 @@
     <div id="jambRepeatModal" class="jqc-overlay hidden">
       <div class="jqc-card">
         <button class="jqc-close" id="jambRepeatClose">✕</button>
-        <div class="jqc-icon">🔁</div>
         <h2 class="jqc-title">Most Repeated Questions</h2>
         <p class="jqc-sub">Questions and reviewed variants found in more than one imported paper, most-repeated first. Each is shown from its earliest available year. Wording and options may differ between years.</p>
         <div id="jambRepeatBody" style="text-align:left;"></div>
@@ -711,8 +714,7 @@
     <div id="jambTrickyModal" class="jqc-overlay hidden">
       <div class="jqc-card">
         <button class="jqc-close" id="jambTrickyClose">✕</button>
-        <div class="jqc-icon">🧩</div>
-        <h2 class="jqc-title">JAMB's Tricky Questions</h2>
+        <h2 class="jqc-title">Tricky questions</h2>
         <p class="jqc-sub">Real JAMB questions where more than one option is right, or where no option is fully right. Most apps just repeat the answer key; here you learn what is really going on.</p>
         <div id="jambTrickyBody" style="text-align:left;"></div>
       </div>
@@ -721,8 +723,7 @@
     <div id="jambBookletModal" class="jqc-overlay hidden">
       <div class="jqc-card kp-card">
         <button class="jqc-close" id="jambBookletClose">✕</button>
-        <div class="jqc-icon">❌</div>
-        <h2 class="jqc-title">Wrong Answers in Circulation</h2>
+        <h2 class="jqc-title">Answer corrections</h2>
         <p class="jqc-sub">Many past-question booklets and websites print wrong answers for some questions. If you have seen a different answer elsewhere, check here: we show the booklet answer, the correct one, and why. Don't lose marks to a bad answer key.</p>
         <select id="bkSubjectSelect" class="select-input kp-subject"></select>
         <div id="jambBookletBody" style="text-align:left;"></div>
@@ -732,7 +733,6 @@
     <div id="jambTrapsModal" class="jqc-overlay hidden">
       <div class="jqc-card kp-card">
         <button class="jqc-close" id="jambTrapsClose">✕</button>
-        <div class="jqc-icon">⚠️</div>
         <h2 class="jqc-title">Exam Traps</h2>
         <p class="jqc-sub">The wrong options that sit closest to the right answer, and why students fall for them. Read a topic, then practise its questions.</p>
         <select id="trapSubjectSelect" class="select-input kp-subject"></select>
@@ -743,7 +743,7 @@
     <div id="jambKeyPointsModal" class="jqc-overlay hidden">
       <div class="jqc-card kp-card">
         <div class="kp-panel-header">
-          <div class="kp-panel-heading"><span aria-hidden="true">📘</span><h2 class="jqc-title">Key Points</h2></div>
+          <div class="kp-panel-heading"><h2 class="jqc-title">Key Points</h2></div>
           <button class="kp-panel-close" id="jambKeyPointsClose" type="button" aria-label="Close Key Points">✕</button>
           <select id="kpSubjectSelect" class="select-input kp-subject" aria-label="Choose subject"></select>
           <select id="kpTopicSelect" class="select-input kp-topic-select" aria-label="Choose lesson topic" disabled><option value="">Choose a lesson topic…</option></select>
@@ -760,7 +760,6 @@
     <div id="jambGamesModal" class="jqc-overlay hidden">
       <div class="jqc-card">
         <button class="jqc-close" id="jambGamesClose">✕</button>
-        <div class="jqc-icon">🎮</div>
         <h2 class="jqc-title">Games</h2>
         <div id="jambGamesBody" style="text-align:left;"></div>
       </div>
@@ -798,7 +797,6 @@
     <div id="gameHistoryModal" class="jqc-overlay hidden">
       <div class="jqc-card" style="max-width:440px; text-align:left;">
         <button class="jqc-close" id="gameHistoryClose">✕</button>
-        <div class="jqc-icon">🕹</div>
         <h2 class="jqc-title">Recent Games</h2>
         <div id="gameHistoryBody"></div>
       </div>
@@ -841,7 +839,7 @@
     <div id="jambSharedModal" class="jss-overlay hidden">
       <div class="jss-card">
         <div class="jss-header">
-          <span class="jss-logo">◈ My<em>JAMB</em>App</span>
+          <img class="jss-logo" src="better-scores-wordmark.png" alt="Better Scores" width="156" height="41">
           <button class="jss-close" id="jambSsClose">✕</button>
         </div>
         <div id="jambSsContent" class="jss-content">
@@ -853,7 +851,7 @@
         <div class="jss-footer">
           <p class="jss-cta">Think you can beat it?</p>
           <button class="jss-try" id="jambSsTry">Start Same Subject →</button>
-          <p class="jss-note">My JAMB App — the only JAMB app where AI explains every answer.</p>
+          <p class="jss-note">Better Scores — the only JAMB app where AI explains every answer.</p>
         </div>
       </div>
     </div>
@@ -897,5 +895,6 @@
       }, 1200);
     });
   </script>
+
 </body>
 </html>
