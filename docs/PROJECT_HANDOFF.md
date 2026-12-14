@@ -124,3 +124,11 @@ The requested follow-up covered Batches 1–8 only. Earlier targeted edits left 
 | [8](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=8&v=foundations-20261214) | 29–32 | 59 | Food energy, interpreting sugar tests, dental formulae and enzyme names. Added a sugar digestion diagram. |
 
 The preview structure test passed for 108 lessons. A local shared-renderer check counted 352 worked examples and 69 figures across the first 32 lessons. Browser layout on a phone remains to be checked. This audit leaves the content of lessons 33–108 unchanged.
+
+### Biology lesson-by-lesson review · Batch 1 · 14 December 2026
+
+Review one batch at a time and wait for the user to check it before starting the next. The earlier broad audit is separate from this detailed review.
+
+[Batch 1, lessons 1–4](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=1&v=batch1-depth-20261214) covers germination and dormancy, plant and animal cells, levels of organisation, and the traditional Monera and Protista groups. Follow the coverage from each explanation to the labelled figure, worked problem, glossary and quick checks. Lesson 4 begins syllabus topic A2 even though it is in review Batch 1.
+
+Checked the 6, 23, 16 and 34 mapped practice records respectively, retaining existing scoring rulings. The four lessons have 44 worked examples, 20 quick checks and 10 figures. The other 104 lessons and their diagrams were unchanged. Compare rendered example counts with the authored examples in each lesson, as some lessons have more than ten.
