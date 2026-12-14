@@ -63,7 +63,9 @@ async function run() {
     for (const [index, expected] of preview.entries()) {
       const lesson = await selectLesson(index);
       assert.equal(await lesson.getAttribute('data-lesson'), expected.id);
-      assert.equal(await lesson.locator('.kp-worked-example').count(), 10, expected.id);
+      const writtenExamples = expected.body.match(/^Example \([ivxlcdm]+\)$/gm) || [];
+      assert(writtenExamples.length >= 10, expected.id);
+      assert.equal(await lesson.locator('.kp-worked-example').count(), writtenExamples.length, expected.id);
       assert.equal(await lesson.locator('figure').count(), context.window.BIOLOGY_PREVIEW_FIGURES[expected.id].length, expected.id);
       assert(await lesson.locator('dl dt').count() >= 6, expected.id);
     }
