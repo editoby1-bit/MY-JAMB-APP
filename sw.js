@@ -1,6 +1,6 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v11-science-numbering';
+const CACHE = 'jamb-app-v12-security';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 
@@ -49,7 +49,11 @@ self.addEventListener('fetch', event => {
       const hit = await storage.match(req);
       if (hit) return hit;
       const response = await fetch(req);
-      if (response.ok || response.type === 'opaque') await storage.put(req, response.clone());
+      if (response.ok || response.type === 'opaque') {
+        await storage.put(req, response.clone()).catch(() => {});
+        const keys = await storage.keys();
+        await Promise.all(keys.slice(0, Math.max(0, keys.length - 48)).map(key => storage.delete(key)));
+      }
       return response;
     })());
     return;
@@ -61,7 +65,7 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => {
       const storage = await caches.open(CACHE);
       try {
-        const fresh = await fetch(new Request(req, { cache: 'no-cache' }));
+        const fresh = await network(new Request(req, { cache: 'no-cache' }));
         if (!fresh.ok) throw new Error('Shell unavailable');
         await storage.put('./index.html', fresh.clone()).catch(() => {});
         await storage.put('./', fresh.clone()).catch(() => {});
@@ -133,8 +137,8 @@ self.addEventListener('fetch', event => {
     try {
       const response = await network(req);
       if (!response.ok) throw new Error('File unavailable');
-      if (!url.searchParams.has('content') && !/\/(?:past-questions|teach|booklet)\//.test(url.pathname)) {
-        await storage.put(req, response.clone());
+      if (!url.searchParams.has('content') && /\.(?:js|css|png|jpg|jpeg|webp|svg|ico|woff2?|json)$/i.test(url.pathname) && !/\/(?:past-questions|teach|booklet)\//.test(url.pathname) && !/no-store|private/i.test(response.headers.get('Cache-Control') || '')) {
+        await storage.put(req, response.clone()).catch(() => {});
       }
       return response;
     } catch (err) {
