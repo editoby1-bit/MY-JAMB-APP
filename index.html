@@ -79,6 +79,15 @@
 @media(max-width:600px){#jambKeyPointsModal .kp-card:has(.kp-subject-grid){width:calc(100% - 24px);max-height:90dvh;border-radius:16px}#jambKeyPointsModal #jambKeyPointsBody:has(.kp-subject-grid){padding:16px}#jambKeyPointsModal .kp-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#jambKeyPointsModal .kp-subject-tile{min-height:92px;padding:12px 24px 12px 12px}#jambKeyPointsModal .kp-subject-tile:after{right:8px}}
 @media(prefers-reduced-motion:reduce){#jambKeyPointsModal .kp-subject-tile{transition:none}}
 </style>
+<style>
+#jambKeyPointsModal .kp-library-intro{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#103f36;color:#fff9e9;padding:20px;border-radius:14px;position:relative;overflow:hidden}
+.kp-library-intro small{color:#e9c77f;font-size:10px;letter-spacing:.15em;font-weight:700}.kp-library-intro h3{font-family:'DM Serif Display',serif;font-size:24px;color:#fff9e9;margin:5px 0}.kp-library-intro p{color:#d7e8df;margin:0;font-size:13px}.kp-library-total{border-left:1px solid #ffffff40;padding-left:18px;text-align:center;flex-shrink:0}.kp-library-total strong{display:block;font-size:28px;color:#e9c77f}.kp-library-total span{font-size:12px;color:#d7e8df}
+#jambKeyPointsModal .kp-subject-tile{min-height:112px;gap:5px;padding:12px 32px 12px 14px;border-left-width:1px;border-radius:13px;box-shadow:none}
+#jambKeyPointsModal .kp-subject-tile .kp-tile-symbol{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#ffffffb0;color:#155747;font-size:23px;font-weight:700;line-height:1;margin-bottom:3px}
+#jambKeyPointsModal .kp-subject-tile .kp-tile-count{font-size:12px}
+#jambKeyPointsModal .kp-subject-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:700px){#jambKeyPointsModal .kp-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kp-library-intro h3{font-size:20px}.kp-library-total{padding-left:10px}.kp-library-total strong{font-size:22px}}
+</style>
 </head>
 <body>
   <div id="app">
@@ -899,7 +908,7 @@
   <script src="math-shared-renderer.js?v=math-unified-e963ed6"></script>
   <script src="crs-understanding-quizzes.js?v=crs-live-180-20261112"></script>
   <script src="key-points-lesson-renderer.js?v=science-live-1"></script>
-  <script src="app.js?v=key-points-subject-tiles-20261214"></script>
+  <script src="app.js?v=key-points-library-20261214"></script>
   <script>
     // A broken or stale main script must not silently leave all controls dead.
     window.addEventListener('load', () => {
