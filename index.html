@@ -45,6 +45,13 @@
 <link rel="stylesheet" href="better-scores.css?v=better-scores-20261214">
 <script defer src="dashboard.js?v=better-scores-20261214"></script>
   <script src="https://js.paystack.co/v1/inline.js"></script>
+<style>
+#jambKeyPointsModal [hidden]{display:none!important}
+.kp-subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin:16px 0}
+.kp-subject-tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;min-height:90px;padding:16px;border:1px solid #b8dfc9;border-radius:14px;background:#e7f5ed;color:#164c39;text-align:left;cursor:pointer;font:inherit}
+.kp-subject-tile strong{font-size:16px}.kp-subject-tile span{font-size:12px}.kp-subject-tile:hover{border-color:#08775e}.kp-subject-tile:focus-visible,.kp-subject-back:focus-visible{outline:3px solid #dfb15e;outline-offset:2px}
+.kp-subject-back{font:inherit;color:#08775e;background:transparent;border:1px solid #b8dfc9;border-radius:8px;padding:8px 12px;cursor:pointer}
+</style>
 </head>
 <body>
   <div id="app">
@@ -745,8 +752,9 @@
         <div class="kp-panel-header">
           <div class="kp-panel-heading"><h2 class="jqc-title">Key Points</h2></div>
           <button class="kp-panel-close" id="jambKeyPointsClose" type="button" aria-label="Close Key Points">✕</button>
-          <select id="kpSubjectSelect" class="select-input kp-subject" aria-label="Choose subject"></select>
-          <select id="kpTopicSelect" class="select-input kp-topic-select" aria-label="Choose lesson topic" disabled><option value="">Choose a lesson topic…</option></select>
+          <button type="button" id="kpSubjectBack" class="kp-subject-back" hidden>← All subjects</button>
+          <select hidden id="kpSubjectSelect" class="select-input kp-subject" aria-label="Choose subject"></select>
+          <select hidden id="kpTopicSelect" class="select-input kp-topic-select" aria-label="Choose lesson topic" disabled><option value="">Choose a lesson topic…</option></select>
         </div>
         <div id="jambKeyPointsBody" style="text-align:left;"></div>
         <div class="kp-selection-dock" id="kpSelectionDock" hidden>
@@ -864,7 +872,7 @@
   <script src="math-shared-renderer.js?v=math-unified-e963ed6"></script>
   <script src="crs-understanding-quizzes.js?v=crs-live-180-20261112"></script>
   <script src="key-points-lesson-renderer.js?v=science-live-1"></script>
-  <script src="app.js?v=science-numbering-2015"></script>
+  <script src="app.js?v=key-points-subject-tiles-20261214"></script>
   <script>
     // A broken or stale main script must not silently leave all controls dead.
     window.addEventListener('load', () => {
