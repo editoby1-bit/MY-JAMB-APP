@@ -4199,6 +4199,12 @@ function accountingFinancialQuestionHtml(value) {
     } catch { return null; }
   }
 
+  function paidPassForApi() {
+    const credentials = loadPref('jamb-paid-pass-credentials-v1');
+    if (typeof credentials?.email !== 'string' || typeof credentials?.snapToken !== 'string') return undefined;
+    return { app: 'jamb', email: credentials.email, snapToken: credentials.snapToken };
+  }
+
   async function refreshPaidPassStatus() {
     const credentials = loadPref('jamb-paid-pass-credentials-v1');
     if (!credentials?.email || !credentials?.snapToken) return;
@@ -4611,6 +4617,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         // the updated backend build the prompt itself and cache by content.
         body: JSON.stringify({
           prompt,
+          paidPass: paidPassForApi(),
           teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                    answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                    alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
@@ -4748,6 +4755,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             followUp: true, snapToken: token, ask: text, history: hist.slice(-2),
+            paidPass: paidPassForApi(),
             teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                      answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                      alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
