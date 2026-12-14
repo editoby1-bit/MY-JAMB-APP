@@ -6,7 +6,9 @@ window.BIOLOGY_REVIEW_LESSONS = [
     body: `1. HOW DO WE KNOW SOMETHING IS ALIVE?
 Leave a healthy bean on moist cotton. After a few days a root may emerge and the seedling begins to grow. A stone kept beside it does not produce a root or build new cells. Before germination, however, a viable dry seed may look just as inactive as the stone. Living things are organisms. They are made of cells and carry out life processes, although some processes can be very slow or hard to see.
 
-A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. A dormant seed stays inactive even when ordinary conditions for germination are suitable. It may need a further cue to break dormancy. A viable seed that is inactive only because it lacks water may germinate as soon as it is watered.
+A viable seed is one that can still germinate. Germination begins when the young plant inside the seed, called the embryo, resumes growth. The first root to emerge is called the radicle.
+
+A bean normally needs water, oxygen and a suitable temperature to germinate. A dry bean may simply be waiting for water. Dormancy is a different reason for delay. Even after all three conditions are supplied, a dormant seed may still need a special cue before it germinates.
 
 A useful memory aid is MRS GREN: movement, respiration, sensitivity, growth, reproduction, excretion and nutrition. Check several signs together. A moving object may be pushed by something else. A sterile individual can still be alive, even though reproduction is needed for the population to continue.
 
@@ -21,7 +23,7 @@ Solution
 The flame is a chemical reaction in fuel. It has no cells and its increase in size comes from more fuel burning. In an organism, respiration is controlled by cells and growth builds living material.
 
 2. MOVEMENT, SENSITIVITY AND GROWTH
-Movement is a change in position of a whole organism or part of it. A goat walks using muscles. A germinating seed’s root grows downwards, and a shoot may bend toward a light source. Sensitivity, also called irritability, is the ability to detect a change (a stimulus) and respond. Light can be the stimulus and bending the response. A response can involve movement, a change in growth or another adjustment. The same event can show two characteristics. A shoot bends, so it shows movement. It bends in response to light, so it also shows sensitivity.
+Movement is a change in position of a whole organism or part of it. When a goat walks from one place to another, its whole body changes location. This type of movement is called locomotion. A germinating seed’s root grows downwards, and a shoot may bend toward a light source. Sensitivity, also called irritability, is the ability to detect a change (a stimulus) and respond. Light can be the stimulus and bending the response. A response can involve movement, a change in growth or another adjustment. The same event can show two characteristics. A shoot bends, so it shows movement. It bends in response to light, so it also shows sensitivity.
 
 Growth is a permanent increase in size or dry mass through the formation of living material. A young leaf grows through cell division and cell enlargement. A dry seed may swell when it first absorbs water. That initial increase can occur in a dead seed too, because it is a physical effect. Later production of a root and shoot is stronger evidence of growth.
 
@@ -30,7 +32,7 @@ Dry mass is what would remain after removing the water. A soaked seed can weigh 
 Example (iii)
 A potted seedling on a windowsill bends toward the window. Name the stimulus and the response.
 Solution
-The stimulus is light from the window. The response is the shoot bending towards it through unequal growth.
+The stimulus is light from the window. The shoot bends towards the light. Cells on the shaded side of a young shoot usually elongate more than those on the illuminated side. The longer side forms the outside of the bend, turning the tip towards the window. The plant shows sensitivity and movement while remaining rooted.
 
 Example (iv)
 Two batches of beans gain mass after soaking. Only one batch later produces roots. Which observation is stronger evidence of growth, and how could you check it?
@@ -40,7 +42,7 @@ Producing roots is stronger evidence because it builds new living tissue. Soakin
 3. NUTRITION, RESPIRATION AND EXCRETION
 Nutrition supplies the materials an organism needs for energy and growth. A green plant makes sugars from carbon dioxide and water using light energy. An animal obtains organic food by feeding. Respiration releases usable energy from nutrients inside cells. Breathing moves air in and out of the lungs. It helps supply oxygen and remove carbon dioxide, while respiration happens throughout the body’s living cells. Plant cells respire in light and in darkness. Follow the sugar in a leaf. Photosynthesis makes it, storing energy in it. Respiration uses it to release energy the cell can use. After dark the leaf can draw on sugars it made earlier.
 
-Excretion removes wastes made by metabolism, the chemical reactions in living cells. Carbon dioxide from respiration leaves a human through the lungs, and the kidneys remove urea from the blood into urine. Egestion is the removal of undigested food remains. The origin of the material tells you which process is involved. Trace it back one step. A cell made the carbon dioxide during respiration. The fibre was already in the food and passed through the gut undigested.
+Metabolism means all the chemical reactions in living cells. Some reactions build larger molecules, as when cells join amino acids to make a protein. Others break molecules down, as in respiration. Excretion removes metabolic wastes and substances present in excess. Carbon dioxide from respiration leaves a human through the lungs, and the kidneys remove urea from the blood into urine. Egestion is the removal of undigested food remains. The origin of the material tells you which process is involved. Trace it back one step. A cell made the carbon dioxide during respiration. The fibre was already in the food and passed through the gut undigested.
 
 Example (v)
 Why does a green leaf still need to respire after sunset?
@@ -67,7 +69,7 @@ A student tests whether warmth affects germination. One group is warm and moist 
 Solution
 Temperature and water availability changed together. Use equal water, seed type and other conditions in both groups, and change temperature alone.
 
-Two seeds can absorb water and swell even if only one embryo is alive. A stronger test follows what happens after swelling. A growing root makes new cells and uses stored food. A brief increase in size can result from water entering existing material.
+Decide what you will count before comparing two groups. In the trial below, a seed counts as germinated when its radicle is visible by day five. The same seed can appear in both the swollen count and the rooted count.
 
 Compare swelling and root emergence in the two groups.
 
@@ -79,7 +81,7 @@ Percentage germination = seeds producing roots ÷ seeds tested × 100. P gives 1
 CHALLENGE EXAMPLES
 
 Example (x)
-A seed batch absorbs water, begins releasing more carbon dioxide and finally produces roots. Which observation can occur without life, and what do the later observations support?
+A seed absorbs water, releases more carbon dioxide and finally produces a root. Which change could also occur in a dead seed, and what do the later changes suggest?
 Solution
 The initial water uptake can be physical swelling. Increased carbon dioxide is consistent with increased respiration, especially if an appropriate comparison rules out background sources. New roots show organised growth in living cells.
 
@@ -89,6 +91,8 @@ Solution
 Use similar seedlings under equal watering and temperature. Light one group from the left and another from the right at the same intensity. Record the direction over several days. A group lit evenly provides a useful comparison. Opposite bends towards the respective lamps support the prediction.
 
 DEFINITION OF TERMS
+Radicle — The embryonic root, usually the first part to emerge during germination.
+Locomotion — Movement of a whole organism from one place to another.
 Germination percentage — Proportion of tested seeds that germinate within a stated period, expressed out of a hundred.
 Organism — An individual living thing, such as a bean plant, a goat or a single-celled alga.
 Life processes — Activities that keep organisms alive or allow their kind to continue. MRS GREN is a memory aid for movement, respiration, sensitivity, growth, reproduction, excretion and nutrition.
@@ -113,7 +117,7 @@ QUICK UNDERSTANDING CHECK
 2. Which process releases usable energy from nutrients in cells? Answer: Respiration.
 3. Is removing undigested fibre excretion or egestion? Answer: Egestion.
 4. Why is simple swelling weak evidence of growth? Answer: Absorbing water can increase size without building living material.
-5. Why might a dry seed look lifeless yet be alive? Answer: It may be dormant, with greatly reduced activity, and germinate when conditions improve.
+5. A dry bean sprouts as soon as it receives water, air and warmth. Does its earlier inactivity prove dormancy? Answer: No. Lack of water alone could have prevented growth. A dormant seed may remain inactive even when ordinary conditions are suitable.
 
 PRACTICE CONNECTION
 For a question about life processes, identify the process, give the observation that supports it and distinguish it from a similar-looking change.`
@@ -123,6 +127,8 @@ For a question about life processes, identify the process, give the observation 
     title: 'Plant and Animal Cells and Their Structures',
     body: `1. RECOGNISING A CELL UNDER THE MICROSCOPE
 An onion peel under the microscope looks like a sheet of compartments. A cheek-cell preparation shows much less regular outlines. A cell is the smallest structural and functional unit of life. Most typical plant and animal cells contain a membrane, cytoplasm and a nucleus. Plant cells also have a cell wall outside the membrane. In an onion bulb’s storage tissue, chloroplasts are usually absent. Begin identification with the strongest features you can see.
+
+The drawing below shows a green leaf cell. Unlike the onion bulb cells above, it contains chloroplasts. Both drawings show more detail than you can usually see with a school light microscope.
 
 Compare the labelled plant and animal cells.
 
@@ -141,7 +147,7 @@ Look for a cell wall outside the membrane. Some plant cells have rounded outline
 2. THE MEMBRANE, CYTOPLASM AND NUCLEUS
 The cell membrane is a thin selectively permeable boundary. It controls movement of substances between the cell and its surroundings. Selectively permeable means some substances can cross more readily than others. Think of the wall as the firm support and the membrane as the boundary that regulates entry and exit.
 
-The cytoplasm contains the cell’s internal fluid and structures outside the nucleus. It is where many reactions take place. The nucleus contains most of the DNA in a typical plant or animal cell. Information in DNA helps control cell activities and is passed on during cell division. A cell wall is a supportive outer layer, commonly made mainly of cellulose in plants.
+The cytoplasm includes the fluid and structures inside the cell membrane but outside the nucleus. Water forms much of this fluid. It dissolves many substances, allowing them to move and take part in metabolic reactions. The nucleus contains most of the DNA in a typical plant or animal cell. Information in DNA helps control cell activities and is passed on during cell division. A cell wall is a supportive outer layer, commonly made mainly of cellulose in plants.
 
 Example (iii)
 Which structure chiefly regulates the movement of dissolved substances into a typical plant cell?
@@ -153,7 +159,9 @@ A school microscope shows a wall and a darkly stained body near the edge of an o
 Solution
 The nucleus need not be central. The large vacuole typically pushes the cytoplasm and nucleus toward the edge. Stain can make the nucleus easier to distinguish.
 
-The cell membrane is also called the plasma membrane or plasmalemma. In a plant cell it normally lies pressed against the wall. When the cell loses enough water by osmosis, the living contents shrink and the membrane pulls away from the wall. This separation is called plasmolysis.
+Water can cross the cell membrane in both directions. Osmosis is the net movement of water through a selectively permeable membrane from higher to lower water potential. At equal pressure, water moves overall from a more dilute solution towards a more concentrated one when the dissolved substance cannot cross. Net movement means more water passes one way than the other.
+
+The cell membrane is also called the plasma membrane or plasmalemma. In a firm, well-watered plant cell it lies against the wall. A second membrane, the tonoplast, surrounds the cell sap inside the vacuole. Trace a path from outside the cell to the sap. You pass through the wall, the cell membrane, a thin layer of cytoplasm and then the tonoplast. When the cell loses enough water by osmosis, the living contents shrink and the membrane pulls away from the wall. This separation is called plasmolysis.
 
 Follow the membrane as water leaves the onion cell.
 
@@ -170,9 +178,9 @@ Ribosomes make proteins. The endoplasmic reticulum is an internal membrane netwo
 Follow a protein that will leave the cell. The ribosome builds it. The rough ER helps move it along. The Golgi sorts and packages it, and a vesicle, a small membrane-bound sac, can carry it to the cell membrane.
 
 Example (vi)
-A cell repeatedly contracts. Which organelle would you expect it to contain in large numbers, and why?
+A muscle cell contracts repeatedly. A sperm cell beats its tail to swim. Which organelle would you expect in large numbers in both cells? Where would you look for it in the sperm?
 Solution
-Mitochondria. Contraction needs energy, and many mitochondria help meet the cell’s demand for ATP.
+Both activities use ATP. Mitochondria supply much of that ATP by aerobic respiration. In a sperm cell, many mitochondria are packed into the middle piece just behind the head, close to the moving tail.
 
 Example (vii)
 A gland cell makes a protein for release outside the cell. Name the structures that build and package it and the boundary it must cross.
@@ -205,6 +213,9 @@ Solution
 The protein-building failure points to ribosomes. The Golgi may still sort and package material made earlier. The observation distinguishes synthesis from packaging.
 
 DEFINITION OF TERMS
+Tonoplast — Membrane surrounding the plant cell vacuole.
+Osmosis — Net movement of water through a selectively permeable membrane from higher to lower water potential.
+Water potential — A measure of the tendency of water to move from one region to another. Dissolving sugar lowers water potential at the same pressure.
 Plasmalemma — Another name for the cell membrane.
 Plasmolysis — Separation of the living contents from the plant cell wall after water loss.
 Cell — The smallest unit that makes up a living thing and carries out basic activities of life.
@@ -229,7 +240,7 @@ QUICK UNDERSTANDING CHECK
 2. What is the main role of ribosomes? Answer: Making proteins.
 3. Which organelle is a major site of aerobic respiration? Answer: The mitochondrion.
 4. Why may an onion bulb cell lack chloroplasts? Answer: The bulb’s storage tissue usually receives little light and does not carry out photosynthesis.
-5. What does loss of turgor do to soft plant tissues? Answer: It makes them less firm and can cause wilting.
+5. A label ends at the membrane around the cell sap. Is it the plasmalemma or the tonoplast? Answer: The tonoplast surrounds the vacuole. The plasmalemma surrounds the cell contents just inside the wall.
 
 PRACTICE CONNECTION
 For a cell diagram, follow each label line to its endpoint, identify the structure and connect it to a specific function.`
@@ -238,7 +249,7 @@ For a cell diagram, follow each label line to its endpoint, identify the structu
     id: 'biology-levels-of-organisation',
     title: 'Levels of Organisation in Living Things',
     body: `1. ONE CELL CAN BE A WHOLE ORGANISM
-A single Paramecium swims, feeds and removes excess water. Its cilia help it move and sweep food towards the oral groove. A contractile vacuole removes excess water. Euglena and Chlamydomonas can also carry out the activities needed for life as single cells. The words cell and organism describe different things. Cell identifies a structural unit. Organism identifies a whole individual. A unicellular organism is both at once. Uni- means one and multi- means many. In Paramecium, cilia are structures of one cell. In a human, tiny cilia in the airways belong to cells that form part of a tissue. The same type of structure can serve a whole one-celled organism or a cell within a larger body.
+A cell is a unit of structure. An organism is one complete living individual. Can the same thing be both? A single Paramecium swims, feeds and removes excess water. Its cilia help it move and sweep food towards the oral groove. A contractile vacuole removes excess water. Euglena and Chlamydomonas can also carry out the activities needed for life as single cells. An organism that carries out its life processes in one cell is unicellular. A multicellular organism, such as a human or a mango tree, has many cells. In Paramecium, cilia are structures of one cell. In a human, tiny cilia in the airways belong to cells that form part of a tissue. The same type of structure can serve a whole one-celled organism or a cell within a larger body.
 
 Example (i)
 Is a Paramecium only a cell or also an organism?
@@ -250,7 +261,9 @@ A cheek epithelial cell and a Chlamydomonas cell are both single cells when view
 Solution
 Chlamydomonas is a unicellular organism. The human epithelial cell is specialised for its role in a multicellular body and normally depends on the rest of that body.
 
-Amoeba lives as one independent cell. Volvox forms a hollow colony of coordinated cells, some specialised for reproduction. A virus has no cellular organisation and depends on a host cell to reproduce. The word microscopic tells us about size alone.
+Compare three things that may be too small to see clearly with the naked eye. Amoeba lives as a single independent cell. In Volvox, many cells form a hollow ball called a colony. Their flagella beat together to move the colony, while some cells specialise in reproduction. A virus has no cells and relies on a host cell to make copies of itself. Small size alone cannot tell you which of these is a single living cell.
+
+There are two different ways to put biological terms in order. Levels of organisation tell us how parts work together within one individual. Classification groups whole organisms by shared features. In the traditional school system, a kingdom is very broad. A species is much narrower. A goat and a grasshopper belong to the animal kingdom, but two goats of the same species generally share many more features.
 
 Compare the two ways of arranging biological terms.
 
@@ -277,17 +290,19 @@ Hydra is the whole organism. Tissue-level describes how its cells are organised 
 3. ORGANS AND ORGAN SYSTEMS
 An organ consists of different tissues that work together. The stomach uses muscle tissue to churn food and epithelial tissue that includes cells involved in secretion. An organ system consists of organs linked in carrying out a broader job. To tell these levels apart, look at the parts directly making up the structure. Several tissues make up the stomach. Several organs, including the stomach, make up the digestive system. The digestive system includes the mouth, stomach and intestines. The urinary system includes kidneys, ureters, bladder and urethra, working together to form, carry, store and pass urine. Reproductive organs work together to produce gametes and support reproduction.
 
-An onion bulb is a specialised storage structure formed by a short stem and fleshy modified leaves. The fleshy scales store reserves, while the short stem bears the scales and buds. A bulb illustrates organ-level specialisation in the syllabus. A thin peel from one of its scales is a layer of plant cells called epidermal tissue. Follow the scale of the example from a single epidermal cell to the whole peel, then to the fleshy scale that the peel covers.
+An onion bulb is a specialised storage structure formed by a short stem and fleshy modified leaves. The fleshy scales store reserves, while the short stem bears the scales and buds. When asked for the level of organisation of the onion bulb in a school question, choose organ. The whole bulb is a modified shoot that stores food and can give rise to new growth. A thin peel from one of its scales is a layer of plant cells called epidermal tissue. Follow the scale of the example from a single epidermal cell to the whole peel, then to the fleshy scale that the peel covers.
 
 Example (vi)
 Why is the stomach an organ even though much of its wall contains muscle?
 Solution
 It also contains epithelial and other tissues. The tissues act together to churn food, support the wall and provide secretions, so the entire stomach is an organ.
 
+Follow the labels from the bulb to a single cell of its peel.
+
 Example (vii)
-A student labels a bulb peel, a fleshy scale and the bulb as identical structures. Explain their relationship.
+A student examines a whole bulb, peels a transparent sheet from one fleshy scale and magnifies a single compartment in the sheet. Give the level of organisation at each step. Why is the sheet still a tissue when it is only one cell thick?
 Solution
-The peel is epidermal tissue on a modified leaf. The fleshy scale is the modified leaf that stores reserves. The bulb brings several scales together around a short stem, forming a specialised storage structure.
+The whole bulb is a storage organ. The sheet is epidermal tissue because many cells lie next to one another and form a protective covering. Its thickness tells you how many layers there are. It can be one layer thick and still contain hundreds of cells. Each compartment in that sheet is one epidermal cell.
 
 4. PUTTING THE LEVELS IN ORDER
 Read from smaller units to larger coordinated units.
@@ -318,6 +333,9 @@ Solution
 The organised lining is tissue. The entire muscular chamber is an organ. The connected organs that handle food form an organ system.
 
 DEFINITION OF TERMS
+Species — A group of closely related organisms whose members, in many sexually reproducing groups, can interbreed naturally and produce fertile offspring.
+Kingdom — A broad group of organisms in traditional classification, such as plants or animals.
+Acellular — Having no cellular structure, as in a virus.
 Colony — A group of associated individuals or cells that live together.
 Taxonomy — The science of naming and classifying organisms.
 Cell and organism — A cell is the basic unit of living things. An organism is one complete living individual. A Paramecium is both one cell and a whole organism.
@@ -338,7 +356,7 @@ QUICK UNDERSTANDING CHECK
 2. What makes a tissue different from a single cell? Answer: A tissue contains cells organised to perform a shared function.
 3. Why is a stomach an organ? Answer: Different tissues work together in it.
 4. What level of body organisation is usually used to describe Hydra? Answer: Tissue-level organisation.
-5. How can Euglena be both a cell and an organism? Answer: Its one cell carries out the activities required by the whole individual.
+5. A green ball contains hundreds of cells that move together. Why is it unlike a single Euglena? Answer: A colony such as Volvox contains many coordinated cells. One Euglena performs its life processes within a single cell.
 
 PRACTICE CONNECTION
 For each unfamiliar example, ask what it is made of and what it does. A similar job can be performed at different levels.`
@@ -347,7 +365,11 @@ For each unfamiliar example, ask what it is made of and what it does. A similar 
     id: 'biology-prokaryotes-and-protists',
     title: 'Monera and Protista: Bacteria, Amoeba, Euglena and Paramecium',
     body: `1. PROKARYOTIC CELLS AND THE TRADITIONAL MONERA GROUP
-Use a cell’s internal structure to classify it. A prokaryotic cell has no nucleus enclosed by a membrane. Its main DNA lies in a region called the nucleoid. Think of this as a region of the cytoplasm where the DNA is grouped. In a eukaryotic cell, most DNA is inside a nucleus with a membrane around it. Both cell types have DNA and both have a cell membrane around the whole cell. The difference here is whether there is a separate membrane around the main DNA. It has cytoplasm, a cell membrane and ribosomes. Most bacteria also have a wall, and some have an outer capsule or flagella. In the traditional five-kingdom scheme used in school questions, Monera includes bacteria and cyanobacteria. Cyanobacteria were historically called blue-green algae. They carry out photosynthesis but have no chloroplasts.
+A bacterium and an Amoeba can each live as one cell. To separate them, ask where their DNA is kept. In a bacterium, the main DNA lies in a region of the cytoplasm called the nucleoid. No nuclear membrane encloses it. A cell organised this way is prokaryotic. In Amoeba, a membrane encloses the main DNA to form a nucleus. This cell is eukaryotic.
+
+The traditional five-kingdom system groups prokaryotes under Monera. Protista includes mostly single-celled eukaryotes such as Amoeba, Euglena and Paramecium. All four examples, including the bacterium, have a cell membrane, cytoplasm, DNA and ribosomes. Look for a membrane around the DNA when deciding which group a cell belongs to.
+
+Most bacteria have a cell wall. Some also have an outer capsule or a flagellum for movement. Cyanobacteria, formerly called blue-green algae, use light to make food. They have photosynthetic pigments but lack chloroplasts and a membrane-bound nucleus.
 
 Rod-shaped bacteria are bacilli, spherical forms are cocci, and spiral forms are often described as spirilla in elementary classification. Bacteria can increase in number by binary fission, in which one cell copies its DNA and divides into two. Bacteria have ecological and economic roles. Some break down organic matter and others help in food fermentation. A shape alone cannot establish a species or its role.
 
@@ -361,7 +383,7 @@ A micrograph shows spherical cells dividing into pairs. Can you identify their s
 Solution
 The spherical forms are cocci. The image may support a description of shape and division, but it does not show what the cells do in a particular environment.
 
-Describe bacteria in two steps. Shape tells you whether a cell is spherical (a coccus), rod-shaped (a bacillus) or spiral. Arrangement tells you whether the cells occur singly, in pairs, in chains or in clusters. These patterns alone cannot identify a particular species.
+After identifying shape, look at arrangement. One round cell is a coccus. Several are cocci. If daughter cells remain attached after repeated divisions, the result may be pairs, chains or clusters.
 
 Use the outlines of individual cells to compare these chains.
 
@@ -375,7 +397,7 @@ Amoeba is a unicellular eukaryote. Its nucleus is enclosed by a membrane. Its ou
 
 Water tends to enter the cell from its freshwater surroundings by osmosis. The water moves through the selectively permeable membrane from the more dilute surroundings into the cell, which contains more dissolved substances.
 
-A contractile vacuole collects and expels that excess water. This regulation of water balance is part of osmoregulation. In a medium with the same effective solute concentration as the cytoplasm, there is no net entry of water by osmosis, so there is less work for the vacuole. Follow what enters each vacuole to remember the difference. A food particle goes into a food vacuole. Extra water goes into the contractile vacuole. Amoeba commonly reproduces asexually by binary fission.
+A contractile vacuole collects and expels that excess water. This regulation of water balance is part of osmoregulation. When the surrounding solution is isotonic to the cytoplasm, the effective concentrations of dissolved substances are equal. Then there is no net entry of water by osmosis, so there is less work for the vacuole. Follow what enters each vacuole to remember the difference. A food particle goes into a food vacuole. Extra water goes into the contractile vacuole. Amoeba commonly reproduces asexually by binary fission.
 
 Compare the labelled movement and feeding structures of the three protists.
 
@@ -400,14 +422,18 @@ Solution
 Chloroplasts carry out photosynthesis. The eyespot and associated light-sensitive region help the cell respond to light direction.
 
 Example (vii)
-A single green cell changes its swimming direction when light moves and divides lengthwise. Give one clue in support of Euglena and one observation that helps rule out cyanobacteria.
+A green cell swims towards light and divides lengthwise. Which observation supports identification as Euglena? What additional structure would rule out cyanobacteria?
 Solution
-Directed swimming together with a flagellum and eyespot supports Euglena. A visible membrane-bound nucleus or chloroplasts would rule out cyanobacteria, which lack both.
+Lengthwise division fits Euglena. Swimming towards light is consistent with its light-sensitive structures, but that behaviour alone is inconclusive. A membrane-bound nucleus or a chloroplast would rule out cyanobacteria because they lack both.
 
 4. PARAMECIUM AND COMPARING SINGLE-CELLED ORGANISMS
 Protists obtain food in different ways. Chlamydomonas uses flagella to swim and chloroplasts to make food. Plasmodium lives as a parasite and obtains nutrients from its host. Movement alone therefore tells us little about how a protist feeds.
 
-Paramecium’s surface bears many tiny cilia. Beating cilia move the cell and help sweep food into the oral groove, where food is directed inward and food vacuoles form. Contractile vacuoles expel excess water. The cell usually divides across its long axis during asexual reproduction. Picture a slipper-shaped Paramecium splitting crosswise into front and back parts. In Euglena, the division runs along the length. Both divisions start with one cell and end with two. In conjugation, two cells temporarily join and exchange genetic material. This exchange does not immediately increase the number of individuals.
+Paramecium’s surface bears many tiny cilia. Beating cilia move the cell and help sweep food into the oral groove, where food is directed inward and food vacuoles form. Contractile vacuoles expel excess water. The cell usually divides across its long axis during asexual reproduction. Picture a slipper-shaped Paramecium splitting crosswise into front and back parts. In Euglena, the division runs along the length. Both divisions start with one cell and end with two.
+
+Find the two nuclei and the star-shaped vacuoles in Paramecium.
+
+In a typical Paramecium the larger nucleus, called the macronucleus, directs everyday cell activities. The smaller micronucleus supplies genetic material for exchange during conjugation. Two cells join temporarily and exchange genetic material before separating. A contractile vacuole expels excess water. Undigested food leaves through a separate opening called the anal pore.
 
 For classification, compare the same feature across organisms. Amoeba changes shape and moves with pseudopodia. Euglena has a flagellum and a flexible, more regular form. Paramecium has cilia, an oral groove and a characteristic slipper-like outline. Each is eukaryotic. Compare that with prokaryotes, which have ribosomes but lack a membrane-bound nucleus.
 
@@ -417,9 +443,9 @@ Solution
 Paramecium is likely. Cilia move the cell and help direct food toward the oral groove. The groove guides the food inward.
 
 Example (ix)
-A pair of paramecia joins temporarily and later separates as two individuals. Why is this different from a pair produced by binary fission?
+Two paramecia join temporarily and later separate. Which nucleus takes part in the exchange? Compare the final number of cells with the number produced if both original cells had each divided once.
 Solution
-In conjugation, two existing individuals exchange genetic material and separate. In binary fission, one individual divides and produces two.
+The micronucleus supplies the genetic material exchanged during conjugation. The two partners separate as two cells. In binary fission each cell gives rise to two, so two cells dividing once each would produce 2 × 2 = 4 cells.
 
 CHALLENGE EXAMPLES
 
@@ -434,6 +460,10 @@ Solution
 The first could be Amoeba and the second Paramecium. Both use contractile vacuoles to collect and expel excess water. This shared function is independent of how each organism moves.
 
 DEFINITION OF TERMS
+Macronucleus — Larger nucleus that directs the ordinary activities of Paramecium.
+Micronucleus — Smaller nucleus involved in the exchange of genetic material during conjugation.
+Anal pore — Opening through which Paramecium releases undigested remains.
+Isotonic — Describes two solutions that produce no net movement of water across the membrane separating them.
 Streptococci — Spherical bacteria arranged in chains.
 Osmoregulation — Control of water and dissolved substances in an organism.
 Classification — Grouping organisms according to shared features, such as how their cells are built.
@@ -462,7 +492,7 @@ QUICK UNDERSTANDING CHECK
 5. Does conjugation immediately increase the number of paramecia? Answer: No. Two existing individuals exchange genetic material and separate.
 
 PRACTICE CONNECTION
-Build a comparison with five columns: nucleus, movement structures, feeding, water balance and reproduction. Give a feature and its function whenever you identify an organism.`
+When you see a label on a vacuole, check the contents. A food particle suggests digestion. Regular filling and emptying suggests water balance. For movement, look for a changing outline in Amoeba, a long flagellum in Euglena or a fringe of short cilia in Paramecium.`
   },
   {
     id: 'biology-fungi',
@@ -15760,34 +15790,38 @@ Compare each feature across the organisms in the question. Use branch points to 
         <path d="M47 100C31 77 42 54 66 53C89 47 113 65 109 91C106 113 68 122 47 100Z M260 100C244 77 255 54 279 53C302 47 326 65 322 91C319 113 281 122 260 100Z" fill="#f7e0b9" stroke="#9b683a" stroke-width="2.5"/>
         <path d="M313 99Q332 110 320 129Q313 139 324 151" fill="none" stroke="#477357" stroke-width="5" stroke-linecap="round"/>
         <path d="M84 59L109 33H173 M321 124L355 97H433" fill="none" stroke="#29495d" stroke-width="1.5"/>
-        <text x="112" y="26">Seed coat</text><text x="365" y="92">New root</text>
-        <text x="23" y="153">Swelling after soaking</text><text x="237" y="169">Root after germination</text>`,
+        <text x="112" y="26">Seed coat</text><text x="365" y="92">Radicle</text>
+        <text x="23" y="153">Swelling after soaking</text><text x="258" y="169">Root emerging</text>`,
         'A soaked bean can swell by taking up water. A new root shows living tissue developing.')
     ],
     'biology-plant-and-animal-cells': [
       figure('Follow the membrane as water leaves the onion cell.', 'The green wall keeps its shape. The blue membrane pulls away from it as the living contents shrink.', 215, `<g text-anchor="middle"><g fill="#e9f2da" stroke="#486a42" stroke-width="5"><rect x="24" y="42" width="174" height="116" rx="8"/><rect x="262" y="42" width="174" height="116" rx="8"/></g><g fill="#b7deed" stroke="#145e92" stroke-width="3"><rect x="30" y="48" width="162" height="104" rx="7"/><ellipse cx="349" cy="100" rx="58" ry="37"/></g><text x="111" y="26">Before water loss</text><text x="349" y="26">After water loss</text><path d="M213 100h33l-8 -7m8 7-8 7M110 158v21M349 137v42" fill="none" stroke="#254259" stroke-width="2"/><text x="110" y="199">Cell wall</text><text x="349" y="199">Cell membrane</text></g>`, 'The green wall keeps its shape. The blue membrane pulls away from it as the living contents shrink.'),
-      figure('Compare the labelled plant and animal cells.',
-        'Typical green plant cell with wall, membrane, chloroplast and large vacuole. Typical animal cell without a wall or chloroplast. Both show nucleus, cytoplasm and mitochondrion.',
-        295, `
-        <text x="10" y="22" font-weight="700">Green plant cell</text>
-        <text x="244" y="22" font-weight="700">Animal cell</text>
-        <rect x="13" y="60" width="130" height="156" rx="8" fill="#d7efcb" stroke="#397543" stroke-width="5"/>
-        <rect x="19" y="67" width="118" height="142" rx="6" fill="#f0f7dc" stroke="#4c6a37" stroke-width="2"/>
-        <rect x="56" y="95" width="65" height="87" rx="17" fill="#cdeefd" stroke="#407c98" stroke-width="2"/>
-        <circle cx="40" cy="121" r="12" fill="#d6b8e8" stroke="#73468d" stroke-width="2"/>
-        <ellipse cx="49" cy="83" rx="14" ry="6" fill="#79b978" stroke="#397543" stroke-width="2"/>
-        <ellipse cx="44" cy="186" rx="12" ry="6" fill="#fbc98f" stroke="#a5562d" stroke-width="2"/>
-        <path d="M251 119C248 79 285 59 314 71C341 60 363 88 369 118C385 139 366 171 352 183C335 205 298 216 274 192C252 185 243 149 251 119Z" fill="#ffedcf" stroke="#8b5c39" stroke-width="3"/>
-        <circle cx="307" cy="121" r="19" fill="#d6b8e8" stroke="#73468d" stroke-width="2"/>
-        <ellipse cx="329" cy="172" rx="13" ry="6" fill="#fbc98f" stroke="#a5562d" stroke-width="2"/>
-        <path d="M15 60V38H65 M131 67L152 53H211 M49 83L77 80H160 M121 132H158 M131 161L151 179H217 M29 117H5V241H12 M55 186L91 256H100 M365 106L391 80H450 M307 121L315 50H365 M347 143H451 M329 172L338 234H450" stroke="#29495d" stroke-width="1.7" fill="none"/>
-        <text x="69" y="43">Wall</text><text x="155" y="48">Membrane</text><text x="94" y="78" dy="-9">Chloroplast</text><text x="160" y="127">Vacuole</text><text x="155" y="174">Cytoplasm</text>
-        <text x="14" y="246">Nucleus</text><text x="100" y="266">Mitochondrion</text>
-        <text x="365" y="54">Nucleus</text><text x="371" y="76">Membrane</text><text x="370" y="138">Cytoplasm</text><text x="333" y="255">Mitochondrion</text>`,
-        'Both cells have a membrane, cytoplasm, a nucleus and mitochondria. The figure shows a green plant cell with chloroplasts and a large vacuole. Shapes and sizes are schematic.')
+      figure('Compare the labelled plant and animal cells.', 'Plant and animal cells with shared structures and distinct plant cell boundaries.', 606, `<text x="20" y="27" font-weight="bold">Green leaf cell</text><rect x="20" y="53" width="192" height="278" rx="14" fill="#c0de9e" stroke="#3d753e" stroke-width="7"/><rect x="28" y="61" width="176" height="262" rx="7" fill="#fff3d9" stroke="#285d84" stroke-width="3"/>
+<ellipse cx="127" cy="98" rx="28" ry="14" fill="#8ed296" stroke="#367a42" stroke-width="2"/><path d="M110 92h12m-12 5h12m-12 5h12m8 -10h12m-12 5h12m-12 5h12" stroke="#286636" stroke-width="3"/>
+<rect x="48" y="127" width="137" height="100" rx="23" fill="#c6edf6" stroke="#1e7e93" stroke-width="3"/><circle cx="130" cy="255" r="18" fill="#dbbaed" stroke="#774083" stroke-width="2"/><ellipse cx="107" cy="301" rx="19" ry="10" fill="#ffd092" stroke="#ae582c" stroke-width="2"/><path d="M94 301l5 -5 6 10 6 -10 6 7" stroke="#ae582c" stroke-width="2" fill="none"/>
+<path d="M201 53 L246 46H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="201" cy="53" r="2.6" fill="#25475f"/><text x="278" y="52">Cell wall</text>
+<path d="M204 86 L246 82H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="204" cy="86" r="2.6" fill="#25475f"/><text x="278" y="88">Cell membrane</text>
+<path d="M151 98 L246 118H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="151" cy="98" r="2.6" fill="#25475f"/><text x="278" y="124">Chloroplast</text>
+<path d="M134 159 L246 157H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="134" cy="159" r="2.6" fill="#25475f"/><text x="278" y="163">Cell sap</text>
+<path d="M185 197 L246 193H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="185" cy="197" r="2.6" fill="#25475f"/><text x="278" y="199">Tonoplast</text>
+<path d="M194 230 L246 231H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="194" cy="230" r="2.6" fill="#25475f"/><text x="278" y="237">Cytoplasm</text>
+<path d="M134 255 L246 268H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="134" cy="255" r="2.6" fill="#25475f"/><text x="278" y="274">Nucleus</text>
+<path d="M125 301 L246 306H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="125" cy="301" r="2.6" fill="#25475f"/><text x="278" y="312">Mitochondrion</text>
+<text x="20" y="374" font-weight="bold">Animal cell</text>
+<ellipse cx="116" cy="493" rx="98" ry="96" fill="#fff3d9" stroke="#285d84" stroke-width="3"/><circle cx="105" cy="487" r="18" fill="#dbbaed" stroke="#774083" stroke-width="2"/><ellipse cx="126" cy="540" rx="19" ry="10" fill="#ffd092" stroke="#ae582c" stroke-width="2"/><path d="M113 540l5 -5 6 10 6 -10 6 7" stroke="#ae582c" stroke-width="2" fill="none"/>
+<path d="M172 414 L246 409H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="172" cy="414" r="2.6" fill="#25475f"/><text x="278" y="415">Cell membrane</text>
+<path d="M165 454 L246 454H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="165" cy="454" r="2.6" fill="#25475f"/><text x="278" y="460">Cytoplasm</text>
+<path d="M108 488 L246 499H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="108" cy="488" r="2.6" fill="#25475f"/><text x="278" y="505">Nucleus</text>
+<path d="M138 541 L246 545H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="138" cy="541" r="2.6" fill="#25475f"/><text x="278" y="551">Mitochondrion</text>`, 'Blue outlines mark the cell membranes. In the leaf cell the tonoplast encloses the pale blue vacuole containing cell sap. The drawings are schematic.')
     ],
     'biology-levels-of-organisation': [
-      figure('Compare the two ways of arranging biological terms.', 'Read down each column. The left moves from parts to a whole individual. The right moves from broad to narrow traditional groups.', 215, `<g text-anchor="middle"><g fill="#e0f0fa"><rect x="8" y="4" width="212" height="204" rx="14"/><rect x="240" y="4" width="212" height="204" rx="14" fill="#dfefdc"/></g><text x="114" y="32" font-weight="bold">Organisation</text><text x="346" y="32" font-weight="bold">Classification</text><text x="114" y="63">Cell</text><text x="114" y="95">Tissue</text><text x="114" y="127">Organ</text><text x="114" y="159">Organ system</text><text x="114" y="191">Organism</text><text x="346" y="63">Kingdom</text><text x="346" y="95">Phylum → Class</text><text x="346" y="127">Order → Family</text><text x="346" y="159">Genus</text><text x="346" y="191">Species</text></g>`, 'Read down each column. The left moves from parts to a whole individual. The right moves from broad to narrow traditional groups.'),
+      figure('Follow the labels from the bulb to a single cell of its peel.', 'An onion bulb with short stem and a magnified sheet of epidermal cells.', 280, `<text x="76" y="27" text-anchor="middle" font-weight="bold">Bulb</text><text x="308" y="27" text-anchor="middle" font-weight="bold">Magnified peel</text>
+<path d="M67 41C69 96 10 84 10 157Q14 208 78 209Q142 208 145 157C145 87 89 91 88 41" fill="#ffeed5" stroke="#a66336" stroke-width="3"/>
+<path d="M72 48C75 111 0 140 66 198M83 48C78 111 157 140 90 198M78 93Q48 164 77 198Q103 164 78 93" fill="none" stroke="#bc8957" stroke-width="3"/>
+<path d="M57 200H98L94 212H60Z" fill="#856344"/><path d="M77 210V236M119 111L199 64M119 154L199 200" stroke="#395a72" stroke-width="1.8" stroke-dasharray="6 4"/>
+<g fill="#e1efd5" stroke="#507144" stroke-width="2"><rect x="199" y="57" width="79" height="38" rx="4" /><rect x="278" y="57" width="79" height="38" rx="4" /><rect x="357" y="57" width="79" height="38" rx="4" /><rect x="199" y="95" width="79" height="38" rx="4" /><rect x="278" y="95" width="79" height="38" rx="4" /><rect x="357" y="95" width="79" height="38" rx="4" /><rect x="199" y="133" width="79" height="38" rx="4" /><rect x="278" y="133" width="79" height="38" rx="4" fill="#f6c878"/><rect x="357" y="133" width="79" height="38" rx="4" /><rect x="199" y="171" width="79" height="38" rx="4" /><rect x="278" y="171" width="79" height="38" rx="4" /><rect x="357" y="171" width="79" height="38" rx="4" /></g>
+<path d="M317 151V236" stroke="#58412b" stroke-width="2"/><g text-anchor="middle"><text x="77" y="256">Short stem</text><text x="318" y="256">One epidermal cell</text></g>`, 'The shaded cell is one of many cells forming the epidermal tissue. The curved layers in the bulb are fleshy scales.'),
+      figure('Compare the two ways of arranging biological terms.', 'Body organisation runs from cell to organism. Traditional classification runs from kingdom to species.', 338, `<g text-anchor="middle"><rect x="5" y="4" width="211" height="328" fill="#e1f0fa" rx="12"/><rect x="237" y="4" width="218" height="328" fill="#e3f2e0" rx="12"/><text x="110" y="30" font-weight="bold">Organisation</text><text x="346" y="30" font-weight="bold">Classification</text><text x="110" y="66">Cell</text><path d="M110 72v30l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="110" y="127">Tissue</text><path d="M110 133v30l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="110" y="188">Organ</text><path d="M110 194v30l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="110" y="249">Organ system</text><path d="M110 255v30l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="110" y="310">Organism</text><text x="346" y="66">Kingdom</text><path d="M346 72v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="107">Phylum</text><path d="M346 113v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="148">Class</text><path d="M346 154v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="189">Order</text><path d="M346 195v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="230">Family</text><path d="M346 236v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="271">Genus</text><path d="M346 277v13l-5 -5m5 5 5 -5" fill="none" stroke="#305d76" stroke-width="2"/><text x="346" y="312">Species</text></g>`, 'Read each column downwards. The left shows parts forming a whole body. The right shows groups becoming more specific.'),
       figure('Read from smaller units to larger coordinated units.',
         'Cell, then tissue, then organ, then organ system, then organism. The example follows a stomach muscle cell to a human.',
         260, `
@@ -15805,6 +15839,13 @@ Compare each feature across the organisms in the question. Use branch points to 
         'A stomach muscle cell is one part of a tissue, which works with other tissues in the stomach.')
     ],
     'biology-prokaryotes-and-protists': [
+      figure('Find the two nuclei and the star-shaped vacuoles in Paramecium.', 'Paramecium with two different nuclei, food vacuole, oral groove, cilia and two contractile vacuoles.', 350, `<path d="M204 174l11 0M203.2728132167739 192.01261452636712l10.905893475111915 1.4357881144205673M201.1036952345708 209.71702822414787l10.62518408917975 2.847009496127728M197.52976026345937 226.8103136663824l10.162674857624154 4.2095177560159875M192.6121593216773 243l9.526279441628827 5.499999999999999M186.43503392475498 258.00907720320345l8.726886743203586 6.696375719095927M179.10407640085654 271.58073580374355l7.778174593052023 7.778174593052022M170.74472146574126 283.48276096019043l6.696375719095927 8.726886743203586M161.5 293.51150572225254l5.500000000000001 9.526279441628825M151.52809175103263 301.4953754865576l4.209517756015988 10.162674857624154M140.99961883371427 307.2977640278914l2.847009496127728 10.62518408917975M130.0947263387044 310.81939086958585l1.4357881144205689 10.905893475111915M119 312l6.735557395310443e-16 11M107.90527366129561 310.81939086958585l-1.4357881144205675 10.905893475111915M97.00038116628575 307.2977640278914l-2.847009496127727 10.62518408917975M86.4719082489674 301.4953754865576l-4.209517756015985 10.162674857624156M76.50000000000003 293.51150572225254l-5.499999999999997 9.526279441628827M67.25527853425874 283.48276096019043l-6.696375719095927 8.726886743203586M58.895923599143465 271.58073580374355l-7.778174593052022 7.778174593052023M51.564966075245025 258.00907720320345l-8.726886743203586 6.696375719095929M45.3878406783227 243l-9.526279441628827 5.499999999999999M40.470239736540634 226.8103136663824l-10.162674857624154 4.209517756015988M36.89630476542921 209.7170282241479l-10.62518408917975 2.8470094961277312M34.72718678322612 192.01261452636717l-10.905893475111915 1.435788114420572M34 174.00000000000003l-11 1.3471114790620886e-15M34.72718678322612 155.98738547363286l-10.905893475111915 -1.4357881144205695M36.89630476542919 138.28297177585213l-10.62518408917975 -2.8470094961277286M40.47023973654062 121.18968633361763l-10.162674857624156 -4.209517756015987M45.3878406783227 105.00000000000004l-9.526279441628827 -5.499999999999997M51.56496607524501 89.99092279679655l-8.726886743203586 -6.696375719095927M58.89592359914343 76.41926419625649l-7.778174593052027 -7.778174593052018M67.25527853425874 64.51723903980958l-6.696375719095929 -8.726886743203584M76.49999999999997 54.488494277747506l-5.500000000000005 -9.526279441628823M86.4719082489674 46.50462451344241l-4.209517756015985 -10.162674857624156M97.00038116628575 40.70223597210858l-2.847009496127727 -10.62518408917975M107.90527366129561 37.180609130414155l-1.435788114420568 -10.905893475111915M118.99999999999999 36l-2.0206672185931327e-15 -11M130.09472633870436 37.180609130414155l1.435788114420564 -10.905893475111915M140.99961883371424 40.702235972108554l2.8470094961277232 -10.625184089179752M151.52809175103258 46.504624513442394l4.20951775601598 -10.162674857624157M161.5 54.48849427774748l5.500000000000001 -9.526279441628825M170.74472146574118 64.51723903980947l6.6963757190959186 -8.726886743203593M179.1040764008565 76.41926419625642l7.778174593052021 -7.778174593052024M186.43503392475498 89.99092279679653l8.726886743203584 -6.696375719095929M192.61215932167727 104.99999999999994l9.526279441628823 -5.500000000000005M197.52976026345937 121.18968633361764l10.162674857624156 -4.209517756015985M201.1036952345708 138.28297177585202l10.625184089179749 -2.8470094961277375M203.2728132167739 155.98738547363286l10.905893475111915 -1.4357881144205686" stroke="#447471" stroke-width="2"/><ellipse cx="119" cy="174" rx="85" ry="138" stroke="#417575" stroke-width="3" fill="#e3f5ea"/><path d="M118 53l5 16 16 -7 -12 14 12 14 -16 -7 -5 16 -5 -16 -16 7 12 -14 -12 -14 16 7Z" fill="#8dd6ef" stroke="#30708e" stroke-width="2"/><path d="M118 246l5 16 16 -7 -12 14 12 14 -16 -7 -5 16 -5 -16 -16 7 12 -14 -12 -14 16 7Z" fill="#8dd6ef" stroke="#30708e" stroke-width="2"/><ellipse cx="90" cy="140" rx="33" ry="21" fill="#c4a0df" stroke="#84479a" stroke-width="2"/><circle cx="105" cy="188" r="9" fill="#8f529d"/><circle cx="73" cy="222" r="16" fill="#fdd497" stroke="#b68436" stroke-width="2"/><path d="M199 124Q155 153 159 211" stroke="#598e84" stroke-width="8" fill="none"/><path d="M165 47 L246 32H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="165" cy="47" r="2.6" fill="#25475f"/><text x="278" y="38">Cilia</text>
+<path d="M119 76 L246 77H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="119" cy="76" r="2.6" fill="#25475f"/><text x="278" y="83">Contractile vacuole</text>
+<path d="M100 137 L246 119H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="100" cy="137" r="2.6" fill="#25475f"/><text x="278" y="125">Macronucleus</text>
+<path d="M176 153 L246 161H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="176" cy="153" r="2.6" fill="#25475f"/><text x="278" y="167">Oral groove</text>
+<path d="M105 187 L246 198H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="105" cy="187" r="2.6" fill="#25475f"/><text x="278" y="204">Micronucleus</text>
+<path d="M79 225 L246 238H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="79" cy="225" r="2.6" fill="#25475f"/><text x="278" y="244">Food vacuole</text>
+<path d="M119 269 L246 287H270" fill="none" stroke="#324f67" stroke-width="1.6"/><circle cx="119" cy="269" r="2.6" fill="#25475f"/><text x="278" y="293">Contractile vacuole</text>`, 'The purple structures are nuclei. The two blue stars represent contractile vacuoles that help control water balance.'),
       figure('Use the outlines of individual cells to compare these chains.', 'Chain A contains spherical cells. Chain B contains rod-shaped cells. The drawings show shape, without a common size scale.', 215, `<g text-anchor="middle"><text x="230" y="27">Chain A</text><text x="230" y="132">Chain B</text><circle cx="125" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="50" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="167" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="110" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="209" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="170" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="251" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="230" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="293" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="290" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="335" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="350" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/></g>`, 'Chain A contains spherical cells. Chain B contains rod-shaped cells. The drawings show shape, without a common size scale.'),
       figure('Compare the labelled movement and feeding structures of the three protists.',
         'Amoeba with a pseudopodium and food vacuole, Euglena with flagellum and eyespot, and Paramecium with cilia and oral groove.',
