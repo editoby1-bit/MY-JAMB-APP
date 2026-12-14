@@ -67,19 +67,29 @@ A student tests whether warmth affects germination. One group is warm and moist 
 Solution
 Temperature and water availability changed together. Use equal water, seed type and other conditions in both groups, and change temperature alone.
 
-CHALLENGE EXAMPLES
+Two seeds can absorb water and swell even if only one embryo is alive. A stronger test follows what happens after swelling. A growing root makes new cells and uses stored food. A brief increase in size can result from water entering existing material.
+
+Compare swelling and root emergence in the two groups.
 
 Example (ix)
+In two groups of 20 seeds, 18 in each group swell. Later, 15 seeds in P and 3 in Q produce roots. Compare germination and explain why counting swollen seeds is misleading.
+Solution
+Percentage germination = seeds producing roots ÷ seeds tested × 100. P gives 15 ÷ 20 × 100 = 75%. Q gives 3 ÷ 20 × 100 = 15%. Counting swollen seeds gives 90% for both groups and hides the difference. Q may include dormant seeds, so the test alone cannot show that all 17 remaining seeds are dead.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 A seed batch absorbs water, begins releasing more carbon dioxide and finally produces roots. Which observation can occur without life, and what do the later observations support?
 Solution
 The initial water uptake can be physical swelling. Increased carbon dioxide is consistent with increased respiration, especially if an appropriate comparison rules out background sources. New roots show organised growth in living cells.
 
-Example (x)
+Example (xi)
 A plant bends towards a lamp. How would you test whether the direction of light affects the direction of bending?
 Solution
 Use similar seedlings under equal watering and temperature. Light one group from the left and another from the right at the same intensity. Record the direction over several days. A group lit evenly provides a useful comparison. Opposite bends towards the respective lamps support the prediction.
 
 DEFINITION OF TERMS
+Germination percentage — Proportion of tested seeds that germinate within a stated period, expressed out of a hundred.
 Organism — An individual living thing, such as a bean plant, a goat or a single-celled alga.
 Life processes — Activities that keep organisms alive or allow their kind to continue. MRS GREN is a memory aid for movement, respiration, sensitivity, growth, reproduction, excretion and nutrition.
 Viable seed — A seed whose embryo is alive and can germinate when the conditions it needs are met.
@@ -143,6 +153,15 @@ A school microscope shows a wall and a darkly stained body near the edge of an o
 Solution
 The nucleus need not be central. The large vacuole typically pushes the cytoplasm and nucleus toward the edge. Stain can make the nucleus easier to distinguish.
 
+The cell membrane is also called the plasma membrane or plasmalemma. In a plant cell it normally lies pressed against the wall. When the cell loses enough water by osmosis, the living contents shrink and the membrane pulls away from the wall. This separation is called plasmolysis.
+
+Follow the membrane as water leaves the onion cell.
+
+Example (v)
+An onion cell in a concentrated sugar solution shows two outlines. The outer one stays rectangular while the inner one recedes. Which outline represents the plasmalemma, and what would you predict in fresh water?
+Solution
+The rigid outline is the cellulose wall. Water moved out through the selectively permeable membrane, so the receding outline marks the plasmalemma. If the cell is still healthy, water enters in fresh water and the contents expand against the wall again.
+
 3. ORGANELLES THAT MAKE, RELEASE AND MOVE MATERIALS
 Organelles are specialised structures in cells. Mitochondria are major sites of aerobic respiration and supply much of the cell’s usable energy in ATP. Aerobic means using oxygen. ATP is a molecule that transfers small amounts of energy to jobs such as muscle contraction.
 
@@ -150,12 +169,12 @@ Ribosomes make proteins. The endoplasmic reticulum is an internal membrane netwo
 
 Follow a protein that will leave the cell. The ribosome builds it. The rough ER helps move it along. The Golgi sorts and packages it, and a vesicle, a small membrane-bound sac, can carry it to the cell membrane.
 
-Example (v)
+Example (vi)
 A cell repeatedly contracts. Which organelle would you expect it to contain in large numbers, and why?
 Solution
 Mitochondria. Contraction needs energy, and many mitochondria help meet the cell’s demand for ATP.
 
-Example (vi)
+Example (vii)
 A gland cell makes a protein for release outside the cell. Name the structures that build and package it and the boundary it must cross.
 Solution
 Ribosomes on rough ER make the protein. The Golgi modifies, sorts and packages it. A delivery vesicle can fuse with the cell membrane to release it.
@@ -163,29 +182,31 @@ Ribosomes on rough ER make the protein. The Golgi modifies, sorts and packages i
 4. CHLOROPLASTS, VACUOLES AND STRUCTURAL CLUES
 Chloroplasts contain chlorophyll, which absorbs light used in photosynthesis. They are common in green leaf cells. A large central vacuole in a mature plant cell contains cell sap, a watery solution of dissolved substances. When the cell takes up water, internal pressure pushes its contents against the strong wall. This turgor helps support soft plant tissues. Picture a firm leaf after rain. Water helps keep many of its cells pressed against their walls. As cells lose water, their contents press less strongly against their walls and the leaf can droop. Animal cells may have small temporary vesicles or vacuoles. They lack cell walls and chloroplasts. Both green plant cells and typical animal cells have mitochondria.
 
-Example (vii)
+Example (viii)
 Compare a green leaf cell and a storage cell in an onion bulb. Which can carry out photosynthesis, and which can respire?
 Solution
 The leaf cell usually has chloroplasts and can photosynthesise when conditions permit. Both cells can respire because each needs usable energy.
 
-Example (viii)
+Example (ix)
 A soft young shoot droops after losing water. Explain how the vacuole and wall together normally help keep it upright.
 Solution
 Water in the vacuole helps maintain pressure of the cell contents against the wall. As water is lost, this pressure falls. Many less turgid cells together make the shoot less firm.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Three cells contain nuclei. P has a cellulose wall and chloroplasts. Q has a cellulose wall without visible chloroplasts. R lacks a wall and has many mitochondria. Identify plausible locations for P, Q and R and support each choice.
 Solution
 P could be from a leaf, where chloroplasts absorb light. Q could be from storage tissue in an onion bulb or from a root. R could be an animal muscle cell, where many mitochondria support repeated contraction. The clues indicate plausible sources rather than unique identities.
 
-Example (x)
+Example (xi)
 One structure stops making proteins while another can still package the proteins that already exist. Which structures are affected and still active?
 Solution
 The protein-building failure points to ribosomes. The Golgi may still sort and package material made earlier. The observation distinguishes synthesis from packaging.
 
 DEFINITION OF TERMS
+Plasmalemma — Another name for the cell membrane.
+Plasmolysis — Separation of the living contents from the plant cell wall after water loss.
 Cell — The smallest unit that makes up a living thing and carries out basic activities of life.
 Cell membrane — The thin layer around the cell that controls what goes in and out.
 Selectively permeable — Allows some substances to pass through more readily than others. The cell membrane has this property.
@@ -229,17 +250,26 @@ A cheek epithelial cell and a Chlamydomonas cell are both single cells when view
 Solution
 Chlamydomonas is a unicellular organism. The human epithelial cell is specialised for its role in a multicellular body and normally depends on the rest of that body.
 
+Amoeba lives as one independent cell. Volvox forms a hollow colony of coordinated cells, some specialised for reproduction. A virus has no cellular organisation and depends on a host cell to reproduce. The word microscopic tells us about size alone.
+
+Compare the two ways of arranging biological terms.
+
+Example (iii)
+A question lists species, organ, kingdom and tissue. Which two belong to classification? Which two describe the construction of an individual?
+Solution
+In the traditional school hierarchy, kingdom, phylum (division in plants), class, order, family, genus and species run from broad to narrow. Kingdom and species therefore classify organisms. Within one organism, cells form tissues and different tissues form an organ. A heart is an organ even when its owner belongs to the animal kingdom.
+
 2. TISSUES AND DIVISION OF LABOUR
 A tissue is a group of cells organised to carry out a shared function. Epithelial tissue covers surfaces and lines spaces. Think of the inside of a cheek. One cell is a small part of the lining, while a sheet of those cells forms the protective tissue. In the lining of the small intestine, epithelial cells help absorb digested nutrients. Muscle tissue contracts. Specialisation means that cells are suited to particular jobs. When jobs are shared, each kind of cell can do its part efficiently and relies on others for supplies and waste removal.
 
 Hydra is a whole animal with tissue-level organisation. Its body wall has two main cellular layers with different roles. The outer layer includes cells that aid protection and prey capture. The inner layer lines the digestive cavity and helps process food. Hydra’s tissue-level body plan provides an example of organisation simpler than the organs and systems of larger animals.
 
-Example (iii)
+Example (iv)
 What makes a sheet of cheek epithelial cells a tissue?
 Solution
 The cells are organised as a lining with a shared protective role. Their arrangement lets them do this job together.
 
-Example (iv)
+Example (v)
 Hydra is described as having tissue-level organisation. Does that description make it a tissue?
 Solution
 Hydra is the whole organism. Tissue-level describes how its cells are organised within its body.
@@ -249,12 +279,12 @@ An organ consists of different tissues that work together. The stomach uses musc
 
 An onion bulb is a specialised storage structure formed by a short stem and fleshy modified leaves. The fleshy scales store reserves, while the short stem bears the scales and buds. A bulb illustrates organ-level specialisation in the syllabus. A thin peel from one of its scales is a layer of plant cells called epidermal tissue. Follow the scale of the example from a single epidermal cell to the whole peel, then to the fleshy scale that the peel covers.
 
-Example (v)
+Example (vi)
 Why is the stomach an organ even though much of its wall contains muscle?
 Solution
 It also contains epithelial and other tissues. The tissues act together to churn food, support the wall and provide secretions, so the entire stomach is an organ.
 
-Example (vi)
+Example (vii)
 A student labels a bulb peel, a fleshy scale and the bulb as identical structures. Explain their relationship.
 Solution
 The peel is epidermal tissue on a modified leaf. The fleshy scale is the modified leaf that stores reserves. The bulb brings several scales together around a short stem, forming a specialised storage structure.
@@ -264,30 +294,32 @@ Read from smaller units to larger coordinated units.
 
 A cell can contribute to a tissue. Tissues form an organ. Organs work as a system. Systems support an organism. This full hierarchy applies to a complex multicellular individual. Some organisms have a simpler body plan, and unicellular organisms complete their life processes without tissues or organs. To classify an example, inspect what it contains and what job it performs.
 
-Example (vii)
+Example (viii)
 Place a stomach, a human, a muscle cell, stomach muscle tissue and the digestive system in increasing order of organisation.
 Solution
 Muscle cell → stomach muscle tissue → stomach → digestive system → human.
 At each step ask what has been added. Cells working together form muscle tissue. Muscle and other tissues form the stomach. The stomach and other organs form the digestive system. The human body includes that system and several others.
 
-Example (viii)
+Example (ix)
 Food can still reach the stomach, but a damaged region of the small intestine absorbs fewer nutrients. Which tissue and broader system are involved?
 Solution
 The absorptive epithelial tissue of the intestine is involved. The intestine is an organ of the digestive system. The system’s efficiency can fall even if movement of food to the stomach still works.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Compare a feeding groove in a Paramecium and the human mouth. Why do different names for their organisation make sense even though they both help obtain food?
 Solution
 The feeding groove is a feature of one cell in a unicellular organism. The mouth is part of a multicellular digestive system and contains different tissues and organs. Similar roles can be carried out at different levels of organisation.
 
-Example (x)
+Example (xi)
 A microscope image shows cells in a lining. The lining is in a muscular chamber. The chamber joins two other organs along the path food takes. Identify the three levels represented.
 Solution
 The organised lining is tissue. The entire muscular chamber is an organ. The connected organs that handle food form an organ system.
 
 DEFINITION OF TERMS
+Colony — A group of associated individuals or cells that live together.
+Taxonomy — The science of naming and classifying organisms.
 Cell and organism — A cell is the basic unit of living things. An organism is one complete living individual. A Paramecium is both one cell and a whole organism.
 Unicellular and multicellular — A unicellular organism has one cell. A multicellular organism has many cells, which often do different jobs.
 Cilia and oral groove — Cilia are tiny beating structures. In Paramecium they help sweep food to the oral groove, a channel that guides food into the cell.
@@ -329,23 +361,32 @@ A micrograph shows spherical cells dividing into pairs. Can you identify their s
 Solution
 The spherical forms are cocci. The image may support a description of shape and division, but it does not show what the cells do in a particular environment.
 
+Describe bacteria in two steps. Shape tells you whether a cell is spherical (a coccus), rod-shaped (a bacillus) or spiral. Arrangement tells you whether the cells occur singly, in pairs, in chains or in clusters. These patterns alone cannot identify a particular species.
+
+Use the outlines of individual cells to compare these chains.
+
+Example (iii)
+A drawing shows a chain of round cells beside a row of elongated cells. A student calls both groups streptococci because they form chains. Is that sufficient?
+Solution
+No. Strepto- describes a chain and -cocci describes spheres. Only the first group has both clues. The second shows rods in a chain. In both groups the DNA lies in a nucleoid without a surrounding nuclear membrane.
+
 2. AMOEBA: TEMPORARY PROJECTIONS FOR MOVEMENT AND FEEDING
 Amoeba is a unicellular eukaryote. Its nucleus is enclosed by a membrane. Its outline changes as part of the cytoplasm extends into a pseudopodium, a temporary projection. Pseudopodia help movement and can enclose food particles. A food vacuole forms around captured food, and digestion takes place inside it.
 
 Water tends to enter the cell from its freshwater surroundings by osmosis. The water moves through the selectively permeable membrane from the more dilute surroundings into the cell, which contains more dissolved substances.
 
-A contractile vacuole collects and expels that excess water. Follow what enters each vacuole to remember the difference. A food particle goes into a food vacuole. Extra water goes into the contractile vacuole. Amoeba commonly reproduces asexually by binary fission.
+A contractile vacuole collects and expels that excess water. This regulation of water balance is part of osmoregulation. In a medium with the same effective solute concentration as the cytoplasm, there is no net entry of water by osmosis, so there is less work for the vacuole. Follow what enters each vacuole to remember the difference. A food particle goes into a food vacuole. Extra water goes into the contractile vacuole. Amoeba commonly reproduces asexually by binary fission.
 
 Compare the labelled movement and feeding structures of the three protists.
 
 On the Amoeba drawing, trace the outer edge to find the temporary projection. Then find the round food vacuole inside. Use the Euglena and Paramecium drawings as you read the next two sections.
 
-Example (iii)
+Example (iv)
 What temporary extension helps Amoeba surround a food particle?
 Solution
 A pseudopodium. Extensions surround the particle so it can be enclosed in a food vacuole.
 
-Example (iv)
+Example (v)
 An Amoeba contains a vacuole with a food particle and another that repeatedly fills and empties. How do their jobs differ?
 Solution
 The food vacuole holds material for digestion. The contractile vacuole collects and expels excess water to help maintain water balance.
@@ -353,44 +394,48 @@ The food vacuole holds material for digestion. The contractile vacuole collects 
 3. EUGLENA: A FLAGELLUM AND LIGHT-SENSING STRUCTURES
 A typical photosynthetic Euglena has a flexible outer covering called a pellicle, a long visible flagellum, chloroplasts, a nucleus and a red eyespot. The flagellum moves the cell. The eyespot works with a light-sensitive region to help the organism respond to the direction of light. Chloroplasts enable photosynthesis. In the drawing, find the eyespot near the end that bears the flagellum. Think of the three jobs separately. The light-sensing structures guide the response, the flagellum moves the cell, and chloroplasts use light to make sugars. Some Euglena can also use dissolved organic nutrients when light is limited. They illustrate why appearance and nutrition alone can be weak grounds for classification. Euglena commonly divides lengthwise by binary fission.
 
-Example (v)
+Example (vi)
 Which feature of Euglena uses light to make food, and which feature helps the cell respond to the direction of light?
 Solution
 Chloroplasts carry out photosynthesis. The eyespot and associated light-sensitive region help the cell respond to light direction.
 
-Example (vi)
+Example (vii)
 A single green cell changes its swimming direction when light moves and divides lengthwise. Give one clue in support of Euglena and one observation that helps rule out cyanobacteria.
 Solution
 Directed swimming together with a flagellum and eyespot supports Euglena. A visible membrane-bound nucleus or chloroplasts would rule out cyanobacteria, which lack both.
 
 4. PARAMECIUM AND COMPARING SINGLE-CELLED ORGANISMS
+Protists obtain food in different ways. Chlamydomonas uses flagella to swim and chloroplasts to make food. Plasmodium lives as a parasite and obtains nutrients from its host. Movement alone therefore tells us little about how a protist feeds.
+
 Paramecium’s surface bears many tiny cilia. Beating cilia move the cell and help sweep food into the oral groove, where food is directed inward and food vacuoles form. Contractile vacuoles expel excess water. The cell usually divides across its long axis during asexual reproduction. Picture a slipper-shaped Paramecium splitting crosswise into front and back parts. In Euglena, the division runs along the length. Both divisions start with one cell and end with two. In conjugation, two cells temporarily join and exchange genetic material. This exchange does not immediately increase the number of individuals.
 
 For classification, compare the same feature across organisms. Amoeba changes shape and moves with pseudopodia. Euglena has a flagellum and a flexible, more regular form. Paramecium has cilia, an oral groove and a characteristic slipper-like outline. Each is eukaryotic. Compare that with prokaryotes, which have ribosomes but lack a membrane-bound nucleus.
 
-Example (vii)
+Example (viii)
 A cell has many short beating structures and a visible oral groove. Identify a likely organism and explain the structures’ roles.
 Solution
 Paramecium is likely. Cilia move the cell and help direct food toward the oral groove. The groove guides the food inward.
 
-Example (viii)
+Example (ix)
 A pair of paramecia joins temporarily and later separates as two individuals. Why is this different from a pair produced by binary fission?
 Solution
 In conjugation, two existing individuals exchange genetic material and separate. In binary fission, one individual divides and produces two.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Record A shows one cell with diffuse DNA, ribosomes and photosynthetic pigments. Record B shows one cell with a nucleus, green chloroplasts and a flagellum. Classify each using two clues.
 Solution
 A could be a cyanobacterium because it is photosynthetic and lacks a membrane-bound nucleus. B could be Euglena because it is a flagellated eukaryote with chloroplasts.
 
-Example (x)
+Example (xi)
 One freshwater organism uses pseudopodia and another uses cilia. Both have vacuoles that fill with clear water and periodically empty. Identify likely organisms and explain what the shared feature achieves.
 Solution
 The first could be Amoeba and the second Paramecium. Both use contractile vacuoles to collect and expel excess water. This shared function is independent of how each organism moves.
 
 DEFINITION OF TERMS
+Streptococci — Spherical bacteria arranged in chains.
+Osmoregulation — Control of water and dissolved substances in an organism.
 Classification — Grouping organisms according to shared features, such as how their cells are built.
 Prokaryote and eukaryote — A prokaryote has no nucleus enclosed by a membrane. A eukaryote typically has cells with that kind of nucleus.
 Nucleoid — The area of a prokaryotic cell where most of its DNA is found. There is no nuclear membrane around this area.
@@ -488,19 +533,27 @@ A life-cycle diagram shows two compatible Rhizopus hyphae joining before a thick
 Solution
 The sexual pathway is shown. The decisive clue is the joining of compatible hyphae. The thick wall is a clue to the resting stage.
 
-CHALLENGE EXAMPLES
+The cap of a typical gilled mushroom is the pileus. Beneath it are thin plates called gills. Their folds provide a large surface for spore production. Most of the fungus may remain hidden as a network of hyphae in the material on which it feeds.
 
 Example (ix)
+After a mushroom cap is removed, more mushrooms appear nearby. How can the fungus survive the loss of its spore-producing structure?
+Solution
+Removing the pileus takes away the gills on that fruiting body. The mycelium below can continue secreting enzymes and absorbing soluble food. It can form other fruiting bodies when conditions favour reproduction.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 A mushroom cap is removed but its stalk and the network of threads in the soil remain. Which activities could continue, and what would you expect if you placed the detached cap gill-side down on paper?
 Solution
 The surviving mycelium can keep absorbing nutrients and growing. A mature detached cap can still release spores from its gills. They fall onto the paper and form a spore print. The stalk alone lacks the gill surface that produces those spores.
 
-Example (x)
+Example (xi)
 Specimen A has downward rhizoids and raised round spore cases. Specimen B has a cap with gills and underground threads. Identify likely specimens and give one shared feature.
 Solution
 A fits Rhizopus and B fits a gilled mushroom. Both are fungi with hyphae and both reproduce by spores. Their spore-bearing structures are different.
 
 DEFINITION OF TERMS
+Pileus — The cap of a mushroom.
 Fungus — An organism that obtains ready-made nutrients, usually by absorbing them. Fungal cells have nuclei and their walls commonly contain chitin.
 Chitin — A tough material that helps strengthen fungal cell walls.
 Hypha and mycelium — A hypha is one fine fungal thread. Hyphae is the plural. A mycelium is the network those threads form.
@@ -592,19 +645,28 @@ A moss capsule releases spores on a dry day. Does that observation mean its sexu
 Solution
 No. Spore release and fertilisation are separate events. A film of water is needed for sperm to reach the egg at fertilisation.
 
-CHALLENGE EXAMPLES
+Alternation of generations means that two multicellular stages follow each other. The gametophyte produces gametes. Its male organ, the antheridium, produces sperm, while the archegonium contains an egg. Fertilisation starts the sporophyte generation. Meiosis in its capsule produces spores.
 
 Example (ix)
+A moss shoot bears an unopened capsule on a stalk. Which generation would lose its immediate output if the capsule were destroyed? Could the green shoot still produce gametes?
+Solution
+The capsule belongs to the sporophyte, so the spores in that capsule are lost. The green shoot belongs to the gametophyte. Its reproductive organs can still produce gametes if they remain intact.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 Spirogyra and Marchantia both have bodies called thalli. Would that term alone place them in the same group?
 Solution
 No. Thallus describes the body form. Spirogyra has a freshwater filament of cells with spiral chloroplasts. Marchantia is a bryophyte with a flat thallus and rhizoids. Its sexual life cycle includes an attached sporophyte.
 
-Example (x)
+Example (xi)
 A diagram shows two kinds of small bodies. One leaves a moss capsule and germinates. The other swims to the egg. Name each and say which generation produces it.
 Solution
 The capsule releases a spore produced by the sporophyte. The swimming cell is a sperm, a gamete produced by the gametophyte.
 
 DEFINITION OF TERMS
+Antheridium — Male reproductive organ that produces sperm in mosses and ferns.
+Archegonium — Female reproductive organ that contains the egg in mosses and ferns.
 Alga and filament — An alga is a photosynthetic organism without the true roots, stems and leaves of land plants. A filament is a thread formed by a row of cells, as in Spirogyra.
 Thallus — A body without true roots, stems and leaves. A filament of Spirogyra and the flat body of Marchantia are both examples of this body form.
 Thallophyta — An older school classification term for simple organisms with a thallus. Spirogyra is a green alga used as an example.
@@ -681,34 +743,42 @@ A heart-shaped green body develops from a spore. A young fern later appears on i
 Solution
 The heart-shaped body is a gametophyte called the prothallus. Sperm and egg fuse there during fertilisation. The zygote grows into the young sporophyte.
 
+A fern prothallus and a green moss shoot look different but do the same reproductive job. Each is a gametophyte. To match generations across species, ask what the structure produces. A gamete must fuse with another gamete. A spore can begin growth without fusion.
+
+Example (vii)
+A small heart-shaped plant carries rhizoids and antheridia. A leafy plant nearby carries sori. Which one corresponds to the green shoot of a moss, and why?
+Solution
+The heart-shaped prothallus has antheridia, so it produces male gametes. This matches the moss gametophyte. The leafy fern produces spores in sporangia grouped into sori and corresponds to the stalk and capsule generation of moss.
+
 4. WHAT FERNS GAINED FOR LIFE ON LAND
 True roots absorb water and anchor the fern. Vascular tissues carry materials between the roots and fronds. Those features let the large fern body live and grow on land. At fertilisation, however, the sperm still need water to swim to the egg. Compare how the adult gets water with how the sperm reach the egg. A plant can solve one problem while still depending on surface water for the other.
 
 In seed plants, pollen transfers the male stage to a reproductive structure and the pollen tube brings the male cells close to the egg. Most seed plants can therefore fertilise without an external film of water. Comparing mosses, ferns and seed plants shows different adaptations for living and reproducing on land.
 
-Example (vii)
+Example (viii)
 Name two features that help a fern transport water and minerals.
 Solution
 True roots take up water and minerals. Xylem carries them from the roots through the stem to the fronds.
 
-Example (viii)
+Example (ix)
 A mature fern stays green during a short dry spell, but fertilisation on the ground slows. How can both observations be correct?
 Solution
 The adult can still obtain water through its roots. Fertilisation occurs on the prothallus, where sperm need a film of water to swim. The ground surface can be too dry for this to happen.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A specimen has true roots, vascular tissue and sori, but no flowers or seeds. Give the most likely group and explain which clues distinguish it from both moss and seed plants.
 Solution
 It is a fern. True roots and well-developed vascular tissue distinguish it from moss. Sori on fronds and reproduction by spores fit a fern, while the lack of seeds distinguishes it from seed plants.
 
-Example (x)
+Example (xi)
 A label calls both a moss capsule stalk and a mature fern frond-bearing plant gametophytes. Which stage does each actually represent?
 Solution
 The attached moss stalk and capsule form the sporophyte because the capsule produces spores. The mature fern is also the sporophyte. Its sporangia produce spores. The gametophytes are the leafy moss shoot and, in the fern, the small prothallus.
 
 DEFINITION OF TERMS
+Alternation of generations — A life cycle in which a gamete-producing generation alternates with a spore-producing generation.
 Frond and leaflet — A frond is one whole fern leaf. In a divided frond, a leaflet is one of its smaller parts.
 Rhizome — A stem that usually grows sideways at or below the soil surface. In a fern, it gives rise to roots and fronds.
 Pteridophyta — The traditional school name for a group of seedless vascular plants, including ferns such as Dryopteris.
@@ -766,6 +836,13 @@ A plant produces dry pods with seeds inside. Which part of the flower produced t
 Solution
 The ovary developed into the pod. Each seed developed from an ovule within that ovary.
 
+Spermatophyta is a traditional collective name for seed plants. Both major groups form pollen and ovules. The decisive difference appears before the seed matures. In flowering plants the ovule develops inside an ovary. In gymnosperms the ovule is exposed, often on a cone scale.
+
+Example (v)
+A pine and a mango both form seeds. A fern and a pine both lack flowers. Which pair shares the more specific evidence of reproduction by seed?
+Solution
+Pine and mango both form ovules that can become seeds. Pine has exposed ovules, while mango encloses them in an ovary. The fern shares the absence of flowers with pine but releases spores and never forms seeds.
+
 3. MONOCOTS AND DICOTS
 A cotyledon is a seed leaf, part of the embryo. A monocot has one cotyledon. A typical dicot such as a bean has two. Maize is a monocot. Waterleaf and bean are familiar dicot examples. Several visible features often go together. Monocots commonly have parallel leaf veins, fibrous roots and flower parts in threes or multiples of three. Dicots often have branching, net-like veins, a taproot system and flower parts in fours or fives or their multiples.
 
@@ -773,12 +850,12 @@ Compare the likely leaf-vein patterns of a monocot and a dicot.
 
 A single clue can mislead because these patterns have exceptions. When several features are given, combine them. If a reliable seed section shows the cotyledons clearly, use their number first.
 
-Example (v)
+Example (vi)
 A plant has parallel leaf veins and fibrous roots. Which group is a likely match?
 Solution
 It is likely a monocot. Both features are common in monocots, including maize.
 
-Example (vi)
+Example (vii)
 A question gives a seed section with two cotyledons and a leaf sketch whose veins are hard to read. Which evidence should carry more weight?
 Solution
 The clearly visible cotyledons are more useful. Two seed leaves support classification as a dicot. The indistinct veins provide little evidence.
@@ -788,29 +865,30 @@ Life-span groups tell you how long a plant takes to complete its life cycle or h
 
 When looking at a plant in one season, ask what happens after it flowers. A perennial can lose leaves, or its shoots may die back, while living roots, stems or buds persist. One plant can carry both a life-span label and a structural label. Maize is a monocot by its seed structure and an annual by its life span.
 
-Example (vii)
+Example (viii)
 A plant grows leaves and a storage root in its first season. It flowers and dies after setting seed in its second. Which life-span group fits?
 Solution
 Biennial. It completes its life cycle over two growing seasons, with vegetative growth first and seed production in the next.
 
-Example (viii)
+Example (ix)
 Maize and a mango tree are both flowering plants. Why do they belong to different life-span groups?
 Solution
 Maize is an annual because it completes its life cycle in one growing season. A mango tree is a perennial because it lives for many years and can fruit again.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A seed plant has net-like veins, two cotyledons and seeds enclosed in a dry fruit. Classify it at two levels and identify the strongest clue at each.
 Solution
 It is an angiosperm because its seeds are enclosed in a fruit formed from the ovary. It is a dicot because its embryo has two cotyledons. Net-like veins are supporting evidence.
 
-Example (x)
+Example (xi)
 Two plants survive on land. One has sori and swimming sperm. The other has flowers, pollen and seeds. Which plant can carry fertilisation through without a film of water, and what structure helps it do so?
 Solution
 The flowering plant can fertilise without an outside film of water. A pollen tube delivers the male cells towards the egg. The plant with sori is a fern, whose sperm swim to the egg in a surface film of water.
 
 DEFINITION OF TERMS
+Spermatophyta — Traditional name for the group comprising gymnosperms and angiosperms.
 Ovule and seed — An ovule is a structure that contains the female reproductive stage. After fertilisation it can develop into a seed.
 Embryo and seed coat — The embryo is the young plant inside a seed. The seed coat is its protective outer covering.
 Pollen, pollination and stigma — Pollen carries the male reproductive stage. Pollination is the transfer of pollen to a receptive place. In flowering plants that place is the stigma.
@@ -886,34 +964,42 @@ Why can Taenia feed without a mouth while a free-living flatworm often takes foo
 Solution
 Taenia lives in an environment where its host has already digested much of the food. Dissolved nutrients can pass through the tapeworm’s surface. A free-living flatworm has to obtain and digest its own food.
 
+A tapeworm lives in the small intestine of its host, surrounded by products of digestion. Its outer covering absorbs these small soluble molecules. A long flattened body exposes a large area to the intestinal contents. The suckers hold it in place as the host’s gut contracts.
+
+Example (vii)
+Two worms have no legs. One has suckers and many flattened units but no gut. The other is cylindrical with a mouth and anus. Which depends directly on food already digested by its host?
+Solution
+The first fits Taenia. Its suckers secure it, and nutrients enter through the body surface. The second fits a roundworm such as Ascaris. Food enters its mouth and passes along its own gut. Both may be parasites, so the feeding route is the better clue.
+
 4. ROUNDWORMS: A TUBE WITH A MOUTH AND AN ANUS
 Roundworms belong to Nematoda. Their bodies are usually cylindrical, taper at the ends and show no series of true segments. A roundworm has a complete digestive tract. Food enters a mouth and undigested material leaves through an anus. Different sections of that one-way tube can handle different tasks. The body cavity of a nematode is a pseudocoelom, a fluid-filled space that is only partly lined with tissue derived from the middle embryonic layer.
 
 Ascaris is a textbook example. Adults live in the intestine. Eggs pass out in faeces and develop in the environment. After infective eggs are swallowed, larvae hatch and migrate through the body before returning to the intestine to mature. This life cycle helps explain why sanitation and handwashing matter.
 
-Example (vii)
+Example (viii)
 A specimen is cylindrical, tapered and unsegmented. Its digestive tract has two openings. Which group fits?
 Solution
 Nematoda fits the combination of a round, unsegmented body and a complete digestive tract.
 
-Example (viii)
+Example (ix)
 Hydra and a roundworm both digest food. How would the route of undigested food differ?
 Solution
 In Hydra, undigested food leaves through the opening where food entered. In the roundworm, material travels along the gut and leaves through a separate anus.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 An attached freshwater animal has tentacles and one digestive opening. A flattened animal in the intestine has suckers and no gut. Identify each and explain why its food-handling method suits its surroundings.
 Solution
 The first is Hydra. Tentacles catch prey and the digestive cavity breaks it down. The second is Taenia. Suckers hold it in place where it can absorb dissolved nutrients from its host’s gut.
 
-Example (x)
+Example (xi)
 A student assumes that every worm has a one-way gut. Use one flatworm and one roundworm to test the claim.
 Solution
 Taenia is a flatworm with no gut. Ascaris is a roundworm with a separate mouth and anus. The word worm describes a general shape, so it cannot establish how an animal feeds.
 
 DEFINITION OF TERMS
+Tegument — The outer covering through which a tapeworm absorbs nutrients.
 Invertebrate — An animal without a backbone.
 Cnidarian (coelenterate) — A member of a group of animals with stinging cells, including Hydra.
 Radial symmetry — A body arrangement in which several planes through a central axis can divide it into similar halves.
@@ -986,34 +1072,43 @@ Why can a dry surface disrupt the earthworm’s respiration even when oxygen is 
 Solution
 Oxygen must dissolve in the moisture on the skin before it can diffuse into the body. A dry skin surface makes that transfer less effective.
 
+Dead leaves mixed into soil supply organic material. Earthworms break the litter into smaller pieces and mix it with soil. Decomposers continue breaking it down. The dark, relatively stable organic material left in soil is called humus. Burrows also provide channels for air and water.
+
+Example (vii)
+Rainwater enters one soil sample faster after earthworms have burrowed through it. Does this prove that its humus content increased?
+Solution
+The observation shows faster infiltration. Open burrows alone could explain the result. To test the humus claim, compare organic matter in similar soils before and after the same period, keeping the supply of leaf litter alike.
+
 4. REPRODUCTION AND THE CLITELLUM
 A mature earthworm has a thickened band called the clitellum. Earthworms are hermaphrodites, so each individual has both male and female reproductive organs. They usually mate with another worm and exchange sperm. Later the clitellum produces a mucus ring that becomes a cocoon containing the eggs. Young worms develop inside and emerge resembling small adults.
 
 Think of the sequence as mating and exchange, cocoon formation, development, and hatching. The band you see on the adult and the cocoon the adult leaves behind are different structures.
 
-Example (vii)
+Example (viii)
 What structure makes the mucus ring that becomes the cocoon?
 Solution
 The clitellum, the thickened band visible on a mature worm.
 
-Example (viii)
+Example (ix)
 A student thinks hermaphrodite means an earthworm normally reproduces on its own. What does the word actually tell you?
 Solution
 It describes having both male and female reproductive organs. Earthworms usually still mate and exchange sperm with another individual.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A worm has a complete gut, a round cross-section and bristles. Which additional observation would best confirm an annelid body plan?
 Solution
 Look for repeated body segments. A complete gut and a round cross-section are also possible in nematodes. Repeated segments together with bristles support identification as an earthworm.
 
-Example (x)
+Example (xi)
 A worm is active when soil is moist, and its buried leaf fragments are later found mixed with mineral soil. Explain both observations using different functions.
 Solution
 Moist skin supports gas exchange, helping the worm stay active. Burrowing, swallowing organic material and passing castings help mix the leaf material into the soil.
 
 DEFINITION OF TERMS
+Humus — Relatively stable organic matter formed during decomposition in soil.
+Infiltration — Entry of water into soil.
 Annelid — A segmented worm, such as an earthworm.
 Segmentation — Division of the body into a series of repeated units.
 Coelom — A fluid-filled body cavity fully lined by tissue from the middle embryonic layer.
@@ -1041,6 +1136,8 @@ For a question about movement, identify which part grips, which muscles contract
     title: 'Arthropods: Insects and Their Life Cycles',
     body: `1. WHAT MAKES AN ARTHROPOD AN INSECT?
 A cockroach, a spider and a crab all have jointed limbs and an outer skeleton. These features place them among the arthropods. The tough outer skeleton, or exoskeleton, contains chitin. It protects the body and provides a firm surface for muscles to pull against. Because it cannot expand enough to allow continuous growth, a growing arthropod sheds it in a process called moulting.
+
+Water fleas, woodlice and barnacles are crustaceans. Most crustaceans have two pairs of antennae at some stage in their lives. An adult insect has one pair, which can detect chemicals and touch. In a chewing insect, the smaller maxillary palps beside the mouth help examine food.
 
 Insects are one group of arthropods. An adult insect normally has a head, thorax and abdomen, one pair of antennae and three pairs of legs on the thorax. Wings may be present. A spider has four pairs of walking legs and lacks antennae. Count the legs and find where they attach before relying on wings.
 
@@ -1073,17 +1170,24 @@ Young insects resemble small adults and moult several times. No pupal stage is o
 Solution
 This is incomplete metamorphosis. The young stage is a nymph. Its resemblance to the adult and the absence of a pupa support the answer.
 
+Ecdysis is the shedding of an old outer covering. A growing insect may moult several times within the same stage. Metamorphosis describes a change of body form during development. A mosquito larva is a wriggler, and its pupa is a tumbler.
+
+Example (v)
+An aquatic insect sheds its covering twice while it remains a wriggler. Later it forms a tumbler. How many of those first two events prove that the pupal stage has begun?
+Solution
+Neither. Both show ecdysis within the larval stage. The later change from wriggler to tumbler marks the start of the pupal stage. The sequence egg, larva, pupa and adult identifies complete metamorphosis.
+
 3. MOUTHPARTS MATCH THE FOOD
 A cockroach uses strong jaws, called mandibles, to bite and chew solid food. An adult butterfly commonly uncoils a long tube, called a proboscis, to sip nectar. An adult housefly takes up liquid food with sponging mouthparts. In many mosquito species, the female can pierce skin and take a blood meal. Adult mosquitoes can also take plant sugars. A bee uses mouthparts suited to taking up nectar and jaws that help handle materials such as wax.
 
 Compare the action required. To chew a solid piece, mouthparts must grip and break it. To take up nectar, a tube can reach the liquid. To feed from a moist surface, sponging mouthparts can soak up liquid. The shape gives a clue to the job.
 
-Example (v)
+Example (vi)
 Which adult is better suited to chewing a dry crumb, a cockroach or a butterfly? Why?
 Solution
 The cockroach has mandibles for biting and chewing solids. The butterfly usually uses a proboscis to draw up liquids such as nectar.
 
-Example (vi)
+Example (vii)
 Two insects use liquid food. One inserts a long tube into a flower and the other takes up liquid from a moist surface. Which insects best fit the clues?
 Solution
 The first fits a butterfly with a siphoning proboscis. The second fits a housefly with sponging mouthparts. Feeding on liquid alone would not distinguish them.
@@ -1093,29 +1197,31 @@ Bees and butterflies can carry pollen between flowers while visiting them for fo
 
 An insect’s role can change as it develops. A caterpillar may eat leaves and damage a crop. An adult butterfly may help pollinate flowers. When a question asks for economic importance, explain the action and its effect, such as carrying pollen and helping fruit set.
 
-Example (vii)
+Example (viii)
 Why can a bee visiting flowers benefit a farmer?
 Solution
 The bee can transfer pollen between flowers. Effective pollination can allow more flowers to form seeds or fruits in crops that rely on insect pollination.
 
-Example (viii)
+Example (ix)
 A caterpillar feeds heavily on leaves, but the adult visits flowers. Why can the same species have different effects on a farm?
 Solution
 Its body and food change during complete metamorphosis. The larva can damage leaves, while the adult can move pollen during visits to flowers.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Specimen P has egg, maggot, pupa and adult stages. Its adult has sponging mouthparts. Specimen Q hatches as a small adult-like form and has chewing jaws. Identify each using development and feeding clues.
 Solution
 P fits the housefly. The maggot and pupa show complete metamorphosis, and the adult sponges up liquids. Q fits the cockroach. It develops through a nymph stage without a pupa and uses jaws to chew.
 
-Example (x)
+Example (xi)
 A learner says all insects with complete metamorphosis must have adults that feed in the same way. Use two examples to evaluate the claim.
 Solution
 A butterfly and a housefly both develop from egg to larva to pupa to adult. The adult butterfly commonly sips nectar through a tube. The adult housefly takes up liquids with sponging mouthparts. The shared development pattern does not tell you how the adults feed.
 
 DEFINITION OF TERMS
+Ecdysis — Shedding of an old exoskeleton.
+Wriggler — The aquatic larva of a mosquito.
 Arthropod — An invertebrate with jointed limbs and an exoskeleton, such as an insect, spider or crab.
 Exoskeleton and chitin — An exoskeleton supports and protects the animal from the outside. Chitin is one of its main structural materials.
 Moulting — Shedding the old outer covering so the animal can grow.
@@ -1157,17 +1263,24 @@ A soft-bodied animal has no visible shell, but it has a muscular foot and a mant
 Solution
 A foot and mantle are important parts of the mollusc body plan. A visible external shell can be reduced or absent, as in many slugs.
 
+In a snail the muscular foot forms a broad creeping sole. In a squid the foot is modified into arms, tentacles and a funnel. The squid forces water out through this funnel and moves in the opposite direction. Its shell is reduced to an internal support called a pen.
+
+Example (iii)
+A squid lacks a conspicuous outer shell. A crab has a hard covering. Which animal belongs with a snail, and which features settle the question?
+Solution
+The squid has a mantle and a modified muscular foot, linking it to the snail. The crab has jointed limbs and a jointed external skeleton, placing it among arthropods. A hard outer covering alone would group the animals incorrectly.
+
 2. HOW A LAND SNAIL FEEDS AND BREATHES
 Many snails scrape food with a radula. It is a ribbon-like feeding structure with rows of tiny teeth. Imagine the surface of a leaf being scraped little by little. The radula prepares material for swallowing. In a typical air-breathing land snail, the mantle cavity acts as a lung. Air enters through a small opening, and exchange occurs over the moist surface inside. Many aquatic molluscs use gills instead.
 
 The foot, radula and mantle cavity solve three different problems: moving, feeding and exchanging gases. A name may sound unfamiliar, but looking at where a structure sits and what it touches makes its job easier to remember.
 
-Example (iii)
+Example (iv)
 Which structure scrapes soft plant tissue from a surface?
 Solution
 The radula. Its many small teeth scrape food before it is swallowed.
 
-Example (iv)
+Example (v)
 A student says that a snail moves on its radula because the radula is rough. Use structure and location to correct the explanation.
 Solution
 The radula is inside the mouth and scrapes food. The muscular foot is beneath the body, where it presses against the surface and moves the animal.
@@ -1177,12 +1290,12 @@ Many land snails have both male and female reproductive organs and usually mate 
 
 Some snails are reared or collected as food. In other settings, snails may feed on seedlings and damage crops. Some help break down dead plant material. The economic importance depends on the species and what it does in that setting.
 
-Example (v)
+Example (vi)
 A land snail hatches from an egg looking like a miniature adult. What term describes this development?
 Solution
 Direct development. The young has the main features of the adult and grows without passing through a distinct larval form.
 
-Example (vi)
+Example (vii)
 A farmer finds snails eating young leaves, while another farmer raises edible snails. Why can both consider the animals economically important?
 Solution
 Feeding damage can reduce the first farmer’s crop yield. Edible snails can provide food or income for the second farmer. The effects depend on the species and how it interacts with each farm.
@@ -1194,29 +1307,30 @@ These features show different ways invertebrates solve problems such as movement
 
 Compare four invertebrates by the structures they use to move.
 
-Example (vii)
+Example (viii)
 Two animals have a segmented body. One has jointed legs and a hard outer skeleton, and the other has bristles and no jointed legs. Classify both.
 Solution
 The jointed legs and exoskeleton indicate an arthropod. Repeated true segments and bristles fit an earthworm in Annelida.
 
-Example (viii)
+Example (ix)
 An animal is unsegmented and has a broad muscular foot. Another is unsegmented and cylindrical with a tapered end. Why does the absence of segments tell you too little?
 Solution
 The first is likely a snail because of its foot. The second is more likely a roundworm given its cylindrical, tapered body. The body shape and method of movement distinguish them.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A specimen has a spiral shell, a soft body and tentacles on its head. Another has tentacles around a single opening but no shell. What further feature would help identify each?
 Solution
 A broad muscular foot and mantle support identification of the shelled specimen as a snail. A basal disc below the body tube and tentacles around the mouth support identification of the second as Hydra. The term tentacle describes a projection and does not by itself show that the animals belong to the same group.
 
-Example (x)
+Example (xi)
 A test question asks you to distinguish an earthworm, a snail and a cockroach from photographs showing only their undersides. Give one visible clue for each.
 Solution
 Look for repeated body segments and, if clear enough, tiny bristles on the earthworm. Look for the broad muscular foot on the snail. Look for three pairs of jointed legs attached to the thorax on the cockroach.
 
 DEFINITION OF TERMS
+Mantle cavity — Space between the mantle and body that houses the gills in a squid.
 Mollusc — A soft-bodied invertebrate with a mantle and typically a muscular foot, such as a snail.
 Muscular foot — The part a snail uses to grip and glide over surfaces.
 Mantle and mantle cavity — The mantle is a tissue layer covering the main organs and producing the shell in a snail. The space it encloses can serve as a breathing chamber in a land snail.
@@ -1292,34 +1406,42 @@ Two fish have similar gill surface areas. One has a thicker barrier between wate
 Solution
 Oxygen and carbon dioxide must diffuse across the barrier. A thicker barrier makes that distance longer and can slow diffusion.
 
+In tilapia, the mouth and gill covers act like a pump. As the floor of the mouth drops, water enters. As the mouth closes and the floor rises, water passes over the gill surfaces and leaves through the openings under the opercula. This flow refreshes the water beside the blood vessels.
+
+Example (vii)
+A tilapia moves its mouth and gill covers while remaining in one place. What is moving, and how does this help oxygen enter its blood?
+Solution
+Water moves from the mouth across the gills and out beneath the covers. Fresh water replaces water that has lost some oxygen. This maintains a difference in oxygen concentration across the thin gill surface, allowing diffusion into blood even when the fish is stationary.
+
 4. USING SEVERAL CLUES TO COMPARE FISH
 A tilapia has a bony skeleton and an operculum on each side. Many bony fish have a gas-filled swim bladder that helps control buoyancy. Buoyancy is the upward push of water. A fish stays at a level when that push balances its weight. Sharks and rays have skeletons made mainly of cartilage. In a typical shark, several gill slits are visible on each side without one bony cover. Sharks lack a swim bladder. Depending on the species, a large oily liver and lift during swimming help with buoyancy.
 
 Many bony fish reproduce by laying eggs, with sperm meeting the eggs in water. Other patterns occur. Sharks and rays use internal fertilisation. Some lay eggs and others give birth to live young. These animals are also important to people and to water habitats. Fisheries and fish farming supply food and income, while predatory fish affect the numbers of other animals in food webs.
 
-Example (vii)
+Example (viii)
 A fish has a gill cover, and an examination shows that most of its skeleton is bone, with cartilage around some joints. Which group does it belong to? Which clue settles the question?
 Solution
 It is a bony fish. Bone makes up most of its internal skeleton. Finding cartilage in one area does not change that. The gill cover is another feature seen in a typical bony fish.
 
-Example (viii)
+Example (ix)
 A fish stays near a chosen depth with little fin movement. Which structure in many bony fish helps and what does it do?
 Solution
 A swim bladder helps the fish control buoyancy. By changing the amount of gas in the bladder, a fish can adjust its tendency to rise or sink.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Three aquatic animals are described. A has exposed gill slits and a cartilage skeleton. B has a bony backbone and a gill cover. C has fins but must reach the surface to breathe with lungs. Identify the first two and explain why C needs different evidence.
 Solution
 A fits a cartilaginous fish such as a shark. B fits a bony fish such as tilapia. C could be a dolphin or another aquatic animal that breathes air. Fins identify a way of moving through water, so the breathing organs and other features should be checked.
 
-Example (x)
+Example (xi)
 Some fish spend more time near the surface when dissolved oxygen falls. Explain why moving closer to the surface may help without changing how the gills work.
 Solution
 Water near the surface can contain more dissolved oxygen, depending on the conditions. Water still flows across the same gill surfaces, but it brings more oxygen that can diffuse into the blood.
 
 DEFINITION OF TERMS
+Ventilation — Movement of water or air over a gas exchange surface.
 Vertebrate and vertebra — A vertebrate has a backbone. A vertebra is one unit of the backbone. The plural is vertebrae.
 Cartilage — Firm supporting tissue that is more flexible than bone. It forms most of the skeleton in sharks and rays.
 Bony fish — A fish whose internal skeleton is made mainly of bone, such as tilapia.
@@ -1362,6 +1484,13 @@ An adult animal seen on land has moist, permeable skin and lays jelly-coated egg
 Solution
 Amphibia fits. Adult activity on land is compatible with an aquatic early life. Moist gas-exchanging skin and unshelled eggs in water are stronger clues than where the adult was seen.
 
+In many frogs, the male clasps the female during egg laying. This embrace is called amplexus. It brings the release of sperm close in time and position to the release of eggs. The adult frog can also exchange gases through its moist skin, a process called cutaneous respiration.
+
+Example (iii)
+A photograph shows one frog clasping another in a pond. Does the contact prove that fertilisation happens inside the female?
+Solution
+The contact shows amplexus. In many frogs the eggs enter the water as the male releases sperm over them. Fusion occurs outside the female. The site where the gametes fuse determines the type of fertilisation.
+
 2. THE TADPOLE DOES NOT SIMPLY GROW BIGGER
 In a typical frog life cycle, eggs are laid in water, and fertilisation often occurs outside the female’s body. The embryo develops in a jelly-coated egg. A tadpole hatches and swims with a tail, using gills in its early aquatic stages. As it grows, the hind limbs usually appear before the forelimbs. Lungs develop, the tail becomes shorter, and the froglet eventually has the adult body plan. This change in body form is metamorphosis.
 
@@ -1369,12 +1498,12 @@ Follow the stages from the frog’s eggs to the froglet.
 
 The adult still uses moist skin as well as lungs for gas exchange. Compare the jobs of each stage. A tadpole’s tail helps it swim. The froglet’s legs help it move on land and, in many species, in water.
 
-Example (iii)
+Example (iv)
 A tadpole develops legs and its tail shrinks. What process is taking place?
 Solution
 Metamorphosis. The animal is changing the form of its body as it develops towards the adult stage.
 
-Example (iv)
+Example (v)
 If a pond dries before tadpoles have developed functional lungs and limbs, why can the adults leave while many young do not survive?
 Solution
 The adults can use their limbs to move over land and can breathe air with lungs. Early tadpoles still depend on water for movement and gill-based gas exchange.
@@ -1384,12 +1513,12 @@ A reptile is a vertebrate that breathes with lungs and typically has dry skin co
 
 Most reptiles depend strongly on heat from their surroundings for body temperature. This is called ectothermy. A lizard may bask in sunlight to warm up and move into shade when it gets too warm. Both movements help it keep functioning within a suitable temperature range. A basking animal is not taking in food energy from sunlight.
 
-Example (v)
+Example (vi)
 Why is a sea turtle still a reptile even though it swims?
 Solution
 It breathes with lungs, has a reptilian body covering and has internal fertilisation. Its ability to swim describes its habitat and movement.
 
-Example (vi)
+Example (vii)
 A lizard spends the morning in sunlight, then moves to shade at midday. Give a reason why both behaviours can be beneficial.
 Solution
 Sunlight helps raise its body temperature when the surroundings are cool. Shade reduces heat gain when the ground and air become warmer.
@@ -1401,29 +1530,31 @@ Compare the jelly-coated frog egg and the shelled reptile egg.
 
 In a typical frog, early development takes place in water. In a land-laid reptile egg, the embryo has a protected watery space inside the egg. The embryo still needs water. The difference is where it gets that protection and moisture. Frogs and reptiles also help shape ecosystems by feeding on other animals. Some frogs and lizards eat insects.
 
-Example (vii)
+Example (viii)
 What keeps a developing reptile embryo surrounded by fluid inside the egg?
 Solution
 The amnion encloses the embryo in a fluid-filled space.
 
-Example (viii)
+Example (ix)
 A shelled egg prevents much water loss. Why must its covering still allow some gases to pass?
 Solution
 The embryo needs oxygen for respiration and produces carbon dioxide. These gases must be able to move across the covering.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Animal A has moist skin and a gill-breathing larva. Animal B breathes with lungs and lays shelled eggs on land. Both are found at the edge of water. Which features are most useful for classification?
 Solution
 A fits a typical amphibian because of its moist skin and aquatic larva. B fits a reptile if its dry scaly covering and reproductive features also agree. The shared location is weaker evidence than the body covering and life cycle.
 
-Example (x)
+Example (xi)
 Explain two different ways a land-living lizard can reduce its dependence on an open pond compared with a typical frog.
 Solution
 The lizard’s scaly covering reduces water loss from the adult. Internal fertilisation and development in a protected amniotic egg allow the embryo to develop without being laid directly in pond water.
 
 DEFINITION OF TERMS
+Amplexus — Mating embrace seen in many frogs and toads.
+Cutaneous respiration — Gas exchange through the skin.
 Amphibian — A vertebrate with moist, permeable skin that can help it breathe. Many, including frogs and toads, begin life in water.
 Tadpole and froglet — The tadpole is the larval stage of a frog. A froglet is a young frog near the end of metamorphosis.
 Metamorphosis — A marked change in body form during development.
@@ -1481,7 +1612,7 @@ Solution
 It needs wings and feathers to work against the air, muscles to supply force, and a breathing and circulatory system that supplies enough oxygen to those muscles.
 
 3. USING BEAKS AND FEET TO INFER A WAY OF LIFE
-A short, sturdy beak, such as that of a finch, can help crack seeds. A sharp hooked beak, such as that of a hawk, suits tearing food. In a duck, a broad bill helps handle food in water. Webbed toes push a larger area of water during swimming. A bird of prey has curved claws called talons that grip prey. A perching bird has toes that can grasp a branch.
+A short, sturdy beak, such as that of a finch, can help crack seeds. A sharp hooked beak, such as that of a hawk, suits tearing food. In a duck, a broad bill scoops up water and food, and comb-like edges help sieve out small food particles. Webbed toes push a larger area of water during swimming. A bird of prey has curved claws called talons that grip prey. A perching bird has toes that can grasp a branch.
 
 Compare each beak shape with a feeding action.
 
@@ -1491,6 +1622,8 @@ Example (v)
 Why are webbed toes useful to a swimming bird?
 Solution
 The webbing spreads out the foot. On a backward stroke, it pushes against more water, helping move the bird forward.
+
+A bird can crush seeds with its beak before swallowing. Inside the digestive tract, a muscular gizzard grinds food, sometimes with the help of swallowed grit. A crop, where present, stores food temporarily.
 
 Example (vi)
 A bird has a curved, sharp beak and grasping feet with long claws. What interpretation best fits both clues?
@@ -1512,19 +1645,30 @@ A bird eats fruit and passes intact seeds later in another location. How might t
 Solution
 It can disperse seeds away from the parent. If seeds reach a suitable place, they may grow there and face less competition from the parent.
 
-CHALLENGE EXAMPLES
+The germinal disc is a small patch on the surface of the yolk. In a fertilised egg, development begins there. The yolk supplies nutrients. The albumen, or egg white, supplies water and protein and cushions the contents. Two twisted cords called chalazae help keep the yolk centred.
+
+Locate the small disc on the yolk and the cords on either side.
 
 Example (ix)
+In the egg diagram, identify the structure from which the chick develops, its main food reserve and the cords that steady that reserve. Why are these different answers?
+Solution
+Development begins at the germinal disc. The much larger yolk feeds the developing embryo. The chalazae extend from opposite sides of the yolk and help hold it in place. The three clues concern development, nutrition and support respectively.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 A bat and a pigeon both have wings. Which external feature identifies the pigeon as a bird, and what features would help you identify the bat?
 Solution
 Feathers identify the pigeon. Hair and milk production identify the bat as a mammal. Wings are useful for flight in both groups.
 
-Example (x)
+Example (xi)
 A bird has shortened flight feathers after damage but can still keep warm. Explain how these observations fit the different roles of its feathers.
 Solution
 Damage to the long wing feathers can reduce the surfaces that work against the air, making flight harder. Down on the body may still trap air and limit heat loss.
 
 DEFINITION OF TERMS
+Germinal disc — Small region on the yolk where an embryo begins developing after fertilisation.
+Chalazae — Twisted strands of albumen that help suspend the yolk.
 Aves — The class of vertebrates called birds.
 Flight feathers and down — Flight feathers form strong surfaces on the wings and tail. Down is soft and traps air near the skin.
 Endotherm — An animal that relies largely on heat produced by its body to maintain its temperature.
@@ -1614,19 +1758,28 @@ Why is a platypus still a mammal even though it lays eggs?
 Solution
 It has mammalian features, including hair and milk-producing glands. Egg-laying is the reproductive pattern in this group of mammals.
 
-CHALLENGE EXAMPLES
+Viviparous animals give birth to live young. Oviparous animals lay eggs. Most mammals are viviparous, but some reptiles also bear live young. Mammary glands provide the stronger clue. Another common mammalian skin gland is the sebaceous gland, which releases oil onto the skin and hair.
 
 Example (ix)
+Animal P gives birth to live young but has no mammary glands. Animal Q lays eggs and feeds its young with milk. Which observation carries more weight for classification?
+Solution
+Milk production identifies Q as a mammal, consistent with a monotreme. Live birth alone cannot establish that P is a mammal because the same reproductive pattern occurs in other vertebrate groups.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 Animal A lays shelled eggs and has feathers. Animal B lays eggs and has hair and milk-producing glands. Which group does each belong to and which clues carry the most weight?
 Solution
 A is a bird because it has feathers. B is a mammal because it has hair and produces milk. Egg-laying cannot distinguish them in this case.
 
-Example (x)
+Example (xi)
 A swimmer has flippers, a streamlined body, a thick insulating fat layer and lungs. Explain how the clues help identify its likely class and how it lives.
 Solution
 The streamlined body and flippers help it move through water. Insulating fat slows heat loss, and lungs require it to reach the surface for air. Those clues fit an aquatic mammal such as a whale. Milk production would give stronger evidence of mammalian identity.
 
 DEFINITION OF TERMS
+Viviparity — Giving birth to live young.
+Sebaceous gland — Skin gland that produces an oily secretion called sebum.
 Mammal — A vertebrate with hair at some stage of life. Female mammals produce milk to feed their young.
 Mammary glands — Glands that make milk to feed the young.
 Endotherm and blubber — An endotherm relies largely on body-generated heat. Blubber is a thick layer of fat that helps some aquatic mammals retain heat.
@@ -1671,17 +1824,24 @@ A desert mammal rests in shade at midday and produces concentrated urine. Classi
 Solution
 Resting in shade is behavioural. It reduces direct heating and can reduce the need for cooling by evaporation. Producing concentrated urine is functional. The kidneys remove dissolved wastes using less water.
 
+Feeding adaptations can separate food from a large volume of water. A baleen whale forces water past fringed plates that retain small animals. A bladderwort is a green aquatic plant with tiny suction traps. Captured animals supply mineral nutrients while photosynthesis supplies sugars.
+
+Example (iii)
+A whale and a bladderwort both capture small animals in water. Would removing light directly stop the main way each one obtains organic food?
+Solution
+Bladderwort needs light to make sugars from carbon dioxide and water. A baleen whale obtains organic food by filtering prey. Darkness does not directly prevent that filtering action, although it can affect the food chain over time.
+
 2. HOW A BIRD’S BEAK AND FEET WORK TOGETHER
 The beak is the hard mouth covering used to pick up and handle food. Different shapes suit different jobs. A finch has a short, sturdy beak that can crack seeds. A hawk has a hooked beak that tears flesh. Its talons, or curved claws, grip prey. The feet secure the food first, then the beak breaks it into pieces.
 
 A heron’s long legs let it stand or walk through shallow water. Its long, pointed beak helps it seize prey such as small fish. A duck’s webbed toes help it swim, and many ducks have a broad bill with ridges that help strain small food particles from water. Use the beak and legs together to explain how each bird reaches and handles its food.
 
-Example (iii)
+Example (iv)
 What food-handling action fits a short, sturdy beak on a seed-eating bird?
 Solution
 Cracking. The sturdy beak can press against a hard seed coat and break it open.
 
-Example (iv)
+Example (v)
 Two birds eat fish. One waits in shallow water and strikes with its bill. The other swims and takes food from the water. Which feet or legs would you expect to help each bird?
 Solution
 Long legs help the first bird wade and keep its body above the water. Webbing helps the second bird push water backwards so it can swim forward. Diet alone gives limited information because the birds reach their food in different ways.
@@ -1693,12 +1853,12 @@ Compare chewing jaws with a nectar-feeding tube.
 
 Many adult moths also have a siphoning proboscis. Some adult moths do not feed and have reduced mouthparts. Which type fits an insect depends on what the insect takes in and how it reaches that food.
 
-Example (v)
+Example (vi)
 Which mouthpart helps a butterfly reach nectar at the base of a flower?
 Solution
 The proboscis. It uncoils into the flower and provides a tube through which the butterfly draws up nectar.
 
-Example (vi)
+Example (vii)
 A caterpillar cuts pieces from a leaf. The adult butterfly visits flowers for a liquid meal. Predict the mouthparts useful at each stage.
 Solution
 The caterpillar needs chewing mandibles that cut and crush solid plant tissue. The adult needs a siphoning proboscis that reaches into the flower and draws up nectar. The change in diet is matched by a change in mouthparts.
@@ -1708,29 +1868,30 @@ Piercing means making a small opening through a surface. In many mosquito specie
 
 A butterfly and a female mosquito both take liquid food, but the food is in different places. The butterfly can reach nectar through the opening of a flower. A mosquito taking a blood meal must first pierce a barrier. Inspect how the mouthpart reaches the food before choosing its feeding type.
 
-Example (vii)
+Example (viii)
 What feature lets a female mosquito take a blood meal through skin?
 Solution
 It has slender piercing stylets that enter the skin and allow the insect to draw up liquid.
 
-Example (viii)
+Example (ix)
 An insect has a coiled feeding tube and is seen drawing liquid from open flowers. Should it be grouped with insects that pierce skin just because both take liquid?
 Solution
 Its observed method is siphoning. The tube uncoils to reach liquid already accessible inside the flower. To classify piercing and sucking, look for mouthparts that first penetrate a surface.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Bird A has a hooked beak and strong curved claws. Bird B has a similar-looking beak but mainly uses its feet to climb and hold fruit. A student assigns both birds the same diet. What further evidence would you use?
 Solution
 Check what each bird catches or picks up and what the beak does with it. Claws that hold prey and a hook that tears flesh support the inference for A. Climbing and holding fruit suggest a different use of the feet in B. A single curved shape can serve different purposes.
 
-Example (x)
+Example (xi)
 At dusk a moth uncoils a long tube to feed. A desert mammal becomes active after sunset and its kidneys produce concentrated urine. Identify a structure, an action and a process, and connect each to its benefit.
 Solution
 The moth’s tube is a structure that reaches nectar. The mammal’s night-time activity is an action that avoids some heat. Making concentrated urine is a body process that conserves water while carrying away wastes.
 
 DEFINITION OF TERMS
+Filter feeding — Straining suspended food particles or small organisms from water.
 Adaptation — A feature that helps an organism survive or reproduce in its usual surroundings.
 Habitat — The place where an organism lives.
 Structural adaptation — A body part or physical feature that helps the organism.
@@ -1774,6 +1935,13 @@ Two insects have orange markings. One disappears visually against orange petals.
 Solution
 In the first insect the markings help it blend with the petals. That is camouflage. In the second the markings are linked to an unpleasant experience and provide a warning signal. The observation of what predators do helps identify the function.
 
+Cryptic colouration makes an organism hard to detect. Background matching helps it blend into its surroundings. Disruptive markings break up its visible outline. Mimicry involves resemblance to another organism or its features. Chromatophores are specialised cells involved in producing colour patterns.
+
+Example (iii)
+A harmless fly resembles a stinging wasp. Stripes on another insect make its edges hard to follow among grass stems. Which protection can still work after a predator clearly sees the insect?
+Solution
+The fly can benefit from mimicry even after detection if the predator mistakes it for a wasp and avoids it. The striped insect gains protection mainly because disruptive colouration makes its outline harder to recognise.
+
 2. COUNTERSHADING FROM ABOVE AND BELOW
 Countershading is a pattern in which the upper surface is darker and the lower surface is lighter. In many fish, this helps the body blend with different backgrounds from different directions. Seen from above, a dark back can blend with deeper or darker water. Seen from below, a pale underside can be harder to distinguish against light coming from the surface. This can reduce the chance that the fish is noticed by a predator or by prey.
 
@@ -1781,12 +1949,12 @@ Trace the background seen by an observer above and below the fish.
 
 Some toads and snakes also have a darker upper surface and a paler underside. That pattern can reduce the contrast between the upper part receiving light and the lower part in shadow, making the shape less obvious. Identify countershading from the arrangement of colours. Explain its benefit using the animal’s surroundings and the direction of viewing.
 
-Example (iii)
+Example (iv)
 Which part of a countershaded fish is usually paler?
 Solution
 Its underside. This can help it blend with the brighter water surface when seen from below.
 
-Example (iv)
+Example (v)
 A pond fish with a pale back swims over a dark bottom. A bird looks down from above. How might a dark back change what the bird sees?
 Solution
 A dark back would be closer in shade to the bottom and could make the fish harder to pick out. The back is the main coloured surface seen from above. The underside matters more to a viewer below.
@@ -1796,12 +1964,12 @@ A stick insect has a long, narrow body and slender legs. Together with its colou
 
 A praying mantis may blend into leaves or stems and wait for prey to come close. This way of hunting is called ambush. Spines on the mantis’s grasping front legs help hold prey once it strikes. The same camouflage may also make the mantis harder for its own predators to detect. One structure or pattern can benefit an animal in several ways.
 
-Example (v)
+Example (vi)
 Which two physical features make a stick insect resemble a twig?
 Solution
 Its long, narrow body and slender legs give it a twig-like outline. Its colour may also match the twigs.
 
-Example (vi)
+Example (vii)
 A mantis still has strong grasping legs but is moved from green foliage to a bare, pale surface. Predict what changes when it hunts and what stays effective.
 Solution
 It may become easier for prey to see before it strikes because its colour stands out. Its grasping legs can still hold prey that comes close. Blending in and gripping the prey solve different problems.
@@ -1811,29 +1979,31 @@ A defensive adaptation reduces the chance that an animal is caught, injured or e
 
 Some toads inflate their bodies when disturbed. This can make them look larger and harder to swallow. Consider what happens at each stage of an encounter. Blending in can prevent detection. Inflating may make handling harder. A distasteful secretion may cause a predator to let go after contact.
 
-Example (vii)
+Example (viii)
 Which toad body structures produce a defensive secretion?
 Solution
 Skin glands produce it, including the large glands behind the eyes in many toads.
 
-Example (viii)
+Example (ix)
 A predator spots a well-hidden toad and takes it into its mouth, then drops it. Which defence is most likely to explain the release?
 Solution
 A distasteful secretion is the most likely explanation. Camouflage helped before discovery. The predator’s response after contact fits a chemical defence.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A green mantis is difficult to spot on a leaf. A dark-backed fish is difficult to spot from above and has a pale belly. Explain both cases and name the more specific colour pattern in the fish.
 Solution
 The mantis’s colour matches the leaf. The fish has countershading. Its darker back can match the view from above, and its paler underside helps from below. Both reduce detection, with the fish using different colours on opposite surfaces.
 
-Example (x)
+Example (xi)
 A prey animal resembles bark while at rest. When disturbed it spreads its wings and exposes a bright pattern. What evidence would help establish whether the visible pattern acts as a warning?
 Solution
 Look for a defence, such as an unpleasant taste, and observe whether predators associate the pattern with that experience and avoid it later. The bark-like covering helps before detection. A bright display alone can also startle a predator, so the response and the defence give better evidence of a warning.
 
 DEFINITION OF TERMS
+Mimicry — Resemblance to another organism or its features that gives an advantage.
+Disruptive colouration — Markings that make a body outline difficult to distinguish.
 Adaptive colouration — A colour or pattern that helps an organism survive or reproduce in a particular situation.
 Camouflage — Colour, shape or pattern that makes an organism harder to notice.
 Background matching — Camouflage in which an organism resembles its surroundings.
@@ -1873,17 +2043,24 @@ A termite colony still has a queen and soldiers, but loses many workers. Predict
 Solution
 Food collection and feeding can fall, affecting dependent soldiers and young. Repairs can also slow, leaving damaged tunnels exposed. The queen can still lay eggs for a time, but raising new termites depends on the work of the colony.
 
+During a nuptial flight, winged reproductive termites leave established colonies. A surviving pair can shed their wings and start a new colony. Many are eaten before they settle. In honeybees the male, called a drone, mates with a queen. Female workers gather food and care for the brood.
+
+Example (iii)
+Out of 1,000 winged termites, 40 survive to pair. Assuming equal numbers of each sex and one pair per new colony, what is the largest possible number of new colonies?
+Solution
+Maximum pairs = number of surviving individuals ÷ 2. With 40 survivors, 40 ÷ 2 = 20 pairs. Even these pairs must find suitable sites. A large flight increases the chance that some colonies become established despite heavy losses.
+
 2. BASKING AND DEFENDING SPACE
 Basking means spending time in a warm place, often in sunlight, to gain heat. A cool lizard may move onto a sunny rock. As it warms, its muscles can work more effectively. When it is hot enough, it can leave the sun. This is a behavioural adaptation. The action changes how much heat the animal receives from its surroundings.
 
 A territory is an area that an animal or group defends against others. Territorial behaviour includes actions such as chasing intruders or displaying at the boundary. A lizard may defend access to a sunny perch, food or mates. A territory can bring benefits, and defending it takes time and energy. An animal can use an area regularly without defending it.
 
-Example (iii)
+Example (iv)
 Why might an agama lizard sit in direct sunlight early in the day?
 Solution
 Basking raises its body temperature when it is cool, helping it become more active.
 
-Example (iv)
+Example (v)
 Lizard A returns to the same sunny wall each morning. Lizard B uses a patch of rocks and drives away other lizards that approach. Which provides stronger evidence of territorial behaviour?
 Solution
 B provides stronger evidence because it defends access by chasing intruders. A shows repeated use and possibly basking, which can occur without territorial defence.
@@ -1895,12 +2072,12 @@ Aestivation is dormancy during hot or dry conditions. A land snail may withdraw 
 
 Match each kind of dormancy to the conditions it helps an animal survive.
 
-Example (v)
+Example (vi)
 A land snail stays withdrawn behind a seal during a long dry spell. What is this response called?
 Solution
 Aestivation. Reduced activity and the seal help the snail survive dry conditions and conserve water.
 
-Example (vi)
+Example (vii)
 A lizard hides at noon and returns in the evening. Nearby snails remain sealed in their shells for weeks. Which case provides stronger evidence of aestivation, and why?
 Solution
 The snails show the stronger evidence. They enter a prolonged period of reduced activity linked to dry conditions. The lizard changes its daily activity to avoid midday heat and resumes it the same day.
@@ -1910,29 +2087,31 @@ Courtship is behaviour that helps individuals recognise, attract or assess a pot
 
 In some birds, a male spreads showy feathers in front of a potential mate. A peacock’s long patterned train is a physical feature. Spreading and shaking it are actions. The pattern and the actions together make a display easy to see.
 
-Example (vii)
+Example (viii)
 In a peacock display, which part is structural and which part is behavioural?
 Solution
 The long patterned feathers are structural. Spreading or shaking the train is behavioural.
 
-Example (viii)
+Example (ix)
 An agama raises its body and shows its bright head. What observation would help decide whether the display concerns courtship or defence of territory?
 Solution
 Observe who receives the display and what follows. Repeated display toward a female in a mating context supports courtship. Challenging and chasing a male away from a defended site supports territorial behaviour.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Two colonies have fertile queens. Colony A loses many soldiers and experiences frequent attacks. Colony B keeps its soldiers but loses many workers and its tunnels begin to collapse. Use the division of labour to explain both outcomes.
 Solution
 Colony A loses much of its defence at entrances and tunnels. Colony B loses much of its building and repair capacity. Egg production alone cannot make up for either task in the short term.
 
-Example (x)
+Example (xi)
 An animal enters a long inactive period as cold weather arrives. On the same day in a warm habitat, a lizard moves from sun to shade. How do the responses differ in purpose and duration?
 Solution
 The first fits hibernation. It reduces energy use through a cold period. Moving to shade is a short behavioural response that reduces heat gain and can be reversed when the surroundings cool.
 
 DEFINITION OF TERMS
+Nuptial flight — Flight associated with mating or dispersal of reproductive insects.
+Drone — A male honeybee.
 Colony — A group of social organisms living and working together.
 Caste — A group in a social insect colony with characteristic jobs.
 Division of labour — Sharing different jobs among different members of a group.
@@ -1972,6 +2151,13 @@ A bird moves out of cold wind and fluffs its feathers. Explain the benefit of ea
 Solution
 Moving into shelter reduces exposure to moving cold air. Fluffed feathers hold more still air near the skin. Both actions can slow heat loss from the bird.
 
+A homeotherm maintains a relatively constant body temperature. An endotherm generates much of its heat internally. The first term describes how steady the temperature is, while the second describes the source of heat. A basking lizard can temporarily keep a steady temperature by moving between sun and shade.
+
+Example (iii)
+As air temperature rises from 18°C to 30°C, animal P changes from 37°C to 38°C and Q from 19°C to 29°C. Which shows better temperature stability? What further observation would help explain it?
+Solution
+Temperature change = final value − initial value. P changes by 1°C and Q by 10°C. P is steadier over this interval. Observing whether P moved into shade or changed its metabolic activity would help distinguish behavioural control from internal heat production.
+
 2. HOW SKIN, FEATHERS AND HAIR CHANGE HEAT LOSS
 Insulation is anything that slows the transfer of heat. Fur and down feathers can trap still air next to the body. Still air conducts heat poorly, so a thicker trapped layer can help a warm animal retain heat. Wet or flattened fur may trap less air. This helps explain why a soaked mammal can cool faster in cold weather.
 
@@ -1979,29 +2165,31 @@ Skin can also help an animal release heat. When more warm blood flows through ve
 
 Compare trapped air with cooling by evaporation.
 
-Example (iii)
+Example (iv)
 Why does fluffy fur often insulate better than flattened fur?
 Solution
 Fluffy fur can hold a deeper layer of still air near the skin. That layer slows heat transfer out of the body.
 
-Example (iv)
+Example (v)
 A person sweats in hot weather, but on a very humid day the skin stays wet for longer. Why can cooling be less effective?
 Solution
 Humid air already contains a lot of water vapour. Sweat evaporates more slowly, so less heat is carried away each minute. How much sweat is visible gives limited evidence of how much cooling has occurred.
 
 3. HOW PLANTS REDUCE WATER LOSS
+A xerophyte is a plant adapted to places where water is scarce. In a rolled grass leaf, inward-facing stomata open into a humid space. This reduces the difference in water vapour concentration between the leaf and the surrounding air, slowing transpiration.
+
 Water conservation means reducing the amount of water an organism loses. In plants, transpiration is the loss of water vapour from above-ground parts, mainly through tiny openings called stomata. A typical broad leaf exposes a large surface. In many cacti, the leaves are modified into small spines, and the green stem makes sugars by photosynthesis. Replacing large leaves with spines reduces the area of broad leaf surfaces from which water could escape. The spines can also deter animals from feeding on the plant.
 
 See where the cactus makes food, stores water and limits water loss.
 
 A waxy outer layer called the cuticle slows water loss through the plant surface. A thick, fleshy cactus stem can store water. Storing water gives the plant a supply between rains. A waxy covering and a smaller area of exposed leaf tissue help the supply last.
 
-Example (v)
+Example (vi)
 Which part of many cacti carries out most photosynthesis?
 Solution
 The green stem. It contains chlorophyll and makes sugars while the leaves are reduced to spines.
 
-Example (vi)
+Example (vii)
 Plant A stores a lot of water but has wide leaves. Plant B stores water and has reduced leaves and a thick cuticle. Which features help B keep its stored water longer during a dry spell?
 Solution
 The reduced leaves provide less leaf surface for water loss. The thick cuticle slows loss through the surface. Storing water supplies both plants, while these extra features slow the rate at which B loses it.
@@ -2011,29 +2199,31 @@ The outer layer of a mammal’s skin forms a barrier to water loss. Its surface 
 
 Water can also leave the body in urine or by evaporation. Concentrated urine removes dissolved wastes while carrying away less water. A desert animal may stay in a cool burrow during the day and forage at night. Changing its shelter and time of activity are behavioural adaptations. Both reduce exposure to daytime heat and can reduce the need for evaporative cooling. Each adaptation acts on a different route by which water could be lost.
 
-Example (vii)
+Example (viii)
 How does concentrated urine help a mammal conserve water?
 Solution
 The animal can remove dissolved wastes in a smaller volume of urine. Less water leaves the body by that route.
 
-Example (viii)
+Example (ix)
 An animal in a shelter stays cool, and its kidneys make a small volume of concentrated urine. Which water-loss route does each response affect?
 Solution
 Staying cool may reduce the need to lose water through evaporative cooling. Producing concentrated urine reduces the water lost with dissolved wastes.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A dry, fluffed bird and a wet bird are equally warm when first exposed to cool air. Which is likely to cool faster, and what would you need to keep the same for a fair comparison?
 Solution
 The wet bird is likely to cool faster because its feathers can trap less still air. Evaporation of water can also remove heat. Use birds of similar size and compare them at the same air temperature, wind speed and starting body temperature.
 
-Example (x)
+Example (xi)
 A cactus has narrow spines and a waxy stem. A desert mammal stays in a cool burrow by day and produces concentrated urine. Explain one structural, one behavioural and one functional adaptation from these examples.
 Solution
 The waxy layer is structural and slows water loss through the cactus surface. Staying in a cool burrow is behavioural and can reduce the need for evaporative cooling. Making concentrated urine is functional and reduces water lost with dissolved wastes.
 
 DEFINITION OF TERMS
+Homeotherm — Animal that keeps its body temperature within a relatively narrow range.
+Xerophyte — Plant with adaptations for surviving where water is scarce.
 Temperature regulation — Keeping body temperature within a range in which the body can work well.
 Endotherm — An animal that relies largely on body-generated heat.
 Ectotherm — An animal that relies mainly on heat from its surroundings.
@@ -2107,34 +2297,42 @@ Two sections both show a broad cortex. One has a solid-looking xylem star and th
 Solution
 The transport pattern distinguishes them. The xylem star fits a typical young dicot root. The alternating groups around a pith fit a typical monocot root. A broad cortex can occur in both.
 
+A large central pith can occur in a monocot root and a typical young dicot stem. To distinguish them, look at the arrangement of xylem and phloem. In the root they alternate around the pith. In the stem they occur together in bundles, with xylem facing inwards.
+
+Example (vii)
+Section P has a large pith with alternating xylem and phloem around it. Section Q also has a pith but each bundle has phloem facing outwards. Can both be identified from pith size alone?
+Solution
+No. The alternating strands suggest a monocot root in P. Paired tissues in a ring of bundles suggest a dicot stem in Q. A root hair on P or a bud at a node on Q would provide further evidence.
+
 4. HOW ROOT TISSUES HELP WITH TRANSPORT AND SUPPORT
 Parenchyma is a common plant tissue made of living cells with relatively thin walls. Much of a young root’s cortex is parenchyma. It can store materials, and water can move through this region toward the centre. In xylem, the water-conducting cells have strong walls reinforced by lignin, a material that makes walls stiff. Those walls help keep the water passages open while also strengthening the root.
 
 Fibres are long supporting cells with thick walls. Xylem fibres or other thick-walled supporting cells occur in the vascular region of many plants, especially as organs mature. Their exact positions vary with the species and age of the root. In a typical young root, use the central transport pattern and endodermis to identify the organ. The presence of thick walls alone gives insufficient evidence because stems and leaves also contain strengthening tissue.
 
-Example (vii)
+Example (viii)
 How do strong xylem walls help a root do more than one job?
 Solution
 They help the xylem passages keep their shape while water moves through them, and they strengthen the surrounding organ.
 
-Example (viii)
+Example (ix)
 One tissue has thin-walled cells with stored starch. Another has thick, lignified tubes carrying water. Suggest a likely region for each.
 Solution
 The first fits parenchyma in the cortex, where living cells may store starch. The second fits xylem in the central vascular region, where the reinforced walls support the tubes.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 An unknown section has fine hairs on the outside, a cortex and a central pith. Around the pith, xylem and phloem alternate. Identify the organ and the group that best fits, giving separate evidence for each decision.
 Solution
 It is a root. Root hairs and a broad cortex around central transport tissues support that identification. It fits a monocot root because the xylem and phloem alternate around a clear central pith.
 
-Example (x)
+Example (xi)
 A root loses many root hairs but its xylem tubes remain open. Why can less water still reach the shoot?
 Solution
 The damaged root has less absorbing surface in contact with the soil. Less water can enter the root and reach the xylem. Open xylem can only carry the water that reaches it.
 
 DEFINITION OF TERMS
+Radial arrangement — Pattern in which xylem and phloem occupy alternating positions on different radii of a root.
 Transverse section — A section cut across an organ.
 Longitudinal section — A section cut along the length of an organ.
 Epidermis and root hair — The epidermis is the outer cell layer. A root hair is an extension of one of its cells.
@@ -2207,6 +2405,13 @@ A stem grows taller through the season, but its bundles have no vascular cambium
 Solution
 Yes. Regions of growth elsewhere in the shoot can add length. Vascular cambium usually adds transport tissue that increases width. Length and width can increase through different regions of growth.
 
+Find the node where a leaf joins a stem. The upper angle between them is the leaf axil, where a bud may form. In an older woody stem, vascular cambium produces secondary xylem inwards and secondary phloem outwards. Cork cambium forms protective cork towards the outside as the stem widens.
+
+Example (vii)
+One dividing layer adds wood. A second, nearer the surface, forms protective cells. Which layer would you examine to count annual wood rings in a tree that forms one ring each year?
+Solution
+Examine the secondary xylem laid down by vascular cambium. Differences in the wood formed during a growing season produce the ring pattern. Cork cambium contributes to the outer covering, so its cork layers are the wrong tissue to count.
+
 4. FLEXIBLE SUPPORT AND FIRM SUPPORT
 Collenchyma is support tissue made of living cells whose walls are unevenly thickened, often at their corners. It supports young parts while allowing them to bend. In many young dicot stems it is found just below the epidermis, sometimes concentrated in ridges or corners. This position helps support parts that still grow and flex.
 
@@ -2214,29 +2419,31 @@ Sclerenchyma provides firmer support. Many of its mature cells are dead and have
 
 Compare the positions and wall thickness of two supporting tissues.
 
-Example (vii)
+Example (viii)
 Which support tissue in a young dicot stem lets the stem bend while it is still growing?
 Solution
 Collenchyma. Its living cells have unevenly thick walls that support the stem while allowing flexibility.
 
-Example (viii)
+Example (ix)
 A student finds long, thick-walled cells beside phloem and concludes the cells must carry sugar. How would you check the conclusion?
 Solution
 Check the shape and walls of the cells. Long, very thick-walled cells in that position may be phloem fibres. They strengthen the area. The conducting cells of phloem do most of the sugar transport.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Section A has bundles scattered through ground tissue. Section B has bundles in a ring with cambium between the conducting tissues. Which is more likely to gain width by adding layers of xylem, and what other tissue would be added?
 Solution
 B fits a typical dicot stem with vascular cambium. It can add xylem inward and phloem outward. A fits a typical monocot stem, whose bundles generally lack that cambium.
 
-Example (x)
+Example (xi)
 An unknown section has a central pith. What would help you tell whether it is a typical young dicot stem or a young monocot root?
 Solution
 In the stem, look for a ring of distinct bundles, with xylem on the inner side of each bundle and phloem on its outer side. In the root, look for alternating separate xylem and phloem groups around the pith, with an endodermis marking the inner edge of the cortex. Pith alone fits both.
 
 DEFINITION OF TERMS
+Axil — Upper angle between a leaf and its stem.
+Cork cambium — Dividing tissue that produces cork towards the outside.
 Node and internode — A node is a point of leaf or bud attachment. An internode lies between two nodes.
 Ground tissue — Tissue that fills much of a plant organ and can store materials or provide support.
 Vascular bundle — A strand of transport tissue containing xylem and phloem.
@@ -2310,34 +2517,42 @@ A plant closes many stomata on a dry afternoon while there is still strong sunli
 Solution
 Less water vapour escapes, which helps the plant conserve water. Less carbon dioxide can enter, which can reduce photosynthesis even though light is available.
 
+When guard cells take up dissolved ions, their water potential falls. Water enters by osmosis. The swollen cells bend because their walls stretch unevenly, widening the pore. A sunken pore also traps a pocket of humid air, slowing the movement of water vapour out of the leaf.
+
+Example (vii)
+Two leaves have the same number of equally open stomata. One has sunken stomata sheltered by hairs. Why might it lose less water on a windy day?
+Solution
+Wind removes moist air more readily from exposed pores. The hairs and pits shelter humid air around the sunken pores. The smaller difference in water vapour concentration slows diffusion even when the openings are the same size.
+
 4. TRANSPORT AND SUPPORT IN LEAF VEINS
 A leaf vein is a strand containing xylem and phloem, often with supporting tissue. The largest central vein in a broad leaf is called the midrib. In a typical broad dicot leaf section, xylem in a vein is nearer the upper surface and phloem nearer the lower surface. Xylem supplies water to the leaf. Phloem carries sugars from a mature leaf to places where they will be used or stored.
 
 Collenchyma can provide flexible support around the midrib or in the leaf stalk of many dicots. Sclerenchyma fibres can strengthen some veins and may occur beside the phloem, in the xylem or around the bundle, depending on the plant. A strong network of veins helps keep the blade spread as well as moving materials through it.
 
-Example (vii)
+Example (viii)
 In a typical broad dicot leaf, which part of the midrib bundle is nearer the upper surface?
 Solution
 The xylem. It delivers water and dissolved minerals to the leaf.
 
-Example (viii)
+Example (ix)
 The phloem carrying sugar away from a mature leaf is damaged, but water can still reach the leaf. Why can sugars build up in that leaf?
 Solution
 The xylem route can still supply water for photosynthesis. If phloem export is reduced, sugars made in the leaf may leave more slowly and accumulate.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A section has been turned upside down. The long, closely packed mesophyll cells now appear at the bottom of the drawing. Work out which edge is the actual upper surface and explain what clue could confirm it.
 Solution
 In a typical broad dicot leaf the surface nearer the palisade cells is the upper surface. The xylem side of a vein should also face that edge. Both clues depend on the tissue arrangement and can be used even when the drawing is rotated.
 
-Example (x)
+Example (xi)
 Two similar leaves receive the same light. Leaf A has open stomata, and leaf B has mostly closed stomata. Explain what can happen to water loss and carbon dioxide entry in B.
 Solution
 B can lose less water vapour because many pores are smaller. The smaller pores also slow carbon dioxide entry. If carbon dioxide becomes limiting, the rate of photosynthesis can fall.
 
 DEFINITION OF TERMS
+Sunken stoma — A stomatal pore lying in a depression below the surrounding leaf surface.
 Leaf blade — The broad, usually flat part of a leaf.
 Cuticle — A waxy protective layer that slows water loss from exposed plant surfaces.
 Mesophyll — The tissue between the upper and lower leaf epidermis.
@@ -2395,6 +2610,13 @@ A student draws a continuous route from the stomach through the liver to the sma
 Solution
 Draw food passing directly from the stomach into the small intestine. Show bile from the liver reaching that intestine by a duct. The diagram should distinguish the route of food from the route of the secretion.
 
+The pericardium is a sac around the heart in the thorax. Each lung has a separate pleural covering. Below the diaphragm, the duodenum curves around the head of the pancreas. A diagram may show these organs from the front, so use neighbouring structures before relying on left and right.
+
+Example (v)
+A label points inside the loop of the duodenum. Another points to a muscular organ inside the pericardium. Which organ supplies digestive enzymes and which pumps blood?
+Solution
+The head of the pancreas sits in the duodenal loop. Pancreatic enzymes travel through a duct to the small intestine. The heart lies inside the pericardium above the diaphragm and pumps blood. Neither organ is part of the tube that swallowed food passes through.
+
 3. THE URINARY SYSTEM AND THE PATH OF URINE
 Excretion is removal of wastes made by the body’s activities. The kidneys are paired, bean-shaped organs high at the back of the abdomen on either side of the backbone. They remove wastes such as urea from the blood and regulate water and salts. The resulting liquid is urine. In a front view, the kidneys lie behind abdominal organs such as the intestines.
 
@@ -2402,12 +2624,12 @@ Follow urine from a kidney to the outside of the body.
 
 A narrow tube called a ureter runs from each kidney to the urinary bladder. The bladder is a muscular storage sac low in the pelvis. When it empties, urine leaves by one outlet called the urethra. To distinguish the similar names, follow what each tube connects. Ureters connect kidneys to bladder. The urethra leads from the bladder to the outside.
 
-Example (v)
+Example (vi)
 Which tube carries urine from a kidney to the bladder?
 Solution
 A ureter. There is one from each kidney.
 
-Example (vi)
+Example (vii)
 A diagram has lost the labels for two tubes entering a sac and a single tube leaving it. Identify the tubes and sac using their connections.
 Solution
 The two tubes are ureters, one from each kidney. They enter the bladder, which stores urine. The single outlet is the urethra.
@@ -2419,29 +2641,31 @@ In a male human, the testes are a pair of oval organs in a skin sac called the s
 
 Compare the positions of the organs that make sex cells and the tubes that lead away from them.
 
-Example (vii)
+Example (viii)
 What paired organs lie to either side of the uterus, and what cells do they release?
 Solution
 The ovaries. They release egg cells.
 
-Example (viii)
+Example (ix)
 A tube starts at the epididymis and travels up into the pelvis. Is it more likely to be a ureter or a sperm duct? Give a reason from its position.
 Solution
 It fits a sperm duct, which starts at the epididymis. A ureter starts at a kidney and connects it to the bladder.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A front-view diagram shows a large solid organ under the right side of the diaphragm and two smaller bean-shaped organs behind the intestines. Identify them and give one function for each type.
 Solution
 The large organ is the liver, which makes bile. The paired organs are the kidneys, which remove wastes and regulate water and salts to form urine. Shape, number and position provide separate clues.
 
-Example (x)
+Example (xi)
 A diagram shows the urinary bladder and uterus close together. A student labels a tube from a kidney as an oviduct. Which connections should settle the label?
 Solution
 Trace the tube from the kidney to the bladder. That is a ureter. An oviduct runs from near an ovary to the uterus. Organs can be neighbours without belonging to the same pathway.
 
 DEFINITION OF TERMS
+Pericardium — Sac surrounding the heart.
+Duodenum — First part of the small intestine after the stomach.
 Thorax and abdomen — The thorax is the chest region. The abdomen lies below it.
 Diaphragm — A sheet of muscle separating the chest cavity from the abdominal cavity.
 Alimentary canal — The continuous tube through which food passes.
@@ -2516,34 +2740,43 @@ A sheep and a fungus both use enzymes and absorb small molecules. Which observat
 Solution
 Follow the food before digestion. The sheep takes it into its digestive tract and processes it there. The fungus releases enzymes onto the food outside its body and then takes up the soluble products.
 
+To locate digestion, use the cell membrane as your boundary. A food vacuole in Amoeba lies inside the cell. The gut cavity of Hydra lies outside the cells lining it. Hydra begins digestion in that cavity, then its cells take in small particles and finish digestion inside vacuoles.
+
+Example (vii)
+A fungus releases enzymes onto bread. A mammal releases enzymes into its intestine. How can both processes be extracellular when the intestine is inside the animal?
+Solution
+Extracellular means outside cells. Enzymes act on bread beyond the fungal hyphae and on food inside the intestinal space beyond the lining cells. The mammal takes food in first, whereas the fungus absorbs the soluble products directly from its surroundings.
+
 4. FEEDING FROM A LIVING HOST OR TRAPPING ANIMALS
 A parasite obtains resources from a living organism called a host, often causing it harm. A tapeworm in the intestine absorbs digested nutrients through its body surface. A parasitic roundworm may take food inside a host. A green mistletoe such as Loranthus can draw water and mineral ions from a host plant. It still makes sugars by photosynthesis. A parasite can depend on a host for some resources while making its own sugars.
 
 Carnivorous plants capture animals and obtain nutrients from them. A sundew uses sticky leaf surfaces to trap small insects. Bladderwort uses small underwater traps that draw in tiny animals. The plants still photosynthesise. The captured animals supply mineral nutrients, including nitrogen, which can be scarce where these plants grow.
 
-Example (vii)
+Example (viii)
 A tapeworm absorbs nutrients in the intestine of a living animal. Which animal is the host?
 Solution
 The animal whose intestine contains the tapeworm is the host. The tapeworm obtains nutrients from it.
 
-Example (viii)
+Example (ix)
 A sundew growing in poor soil catches many insects but is kept without light for a long time. Explain why catching insects cannot replace light for this plant.
 Solution
 The prey supplies useful nutrients such as nitrogen. The sundew relies primarily on photosynthesis to make sugars. Without light, it cannot keep running the light-dependent process that supports sugar production.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Organism X absorbs food from dead wood. Organism Y obtains ready-digested food in a living host’s intestine. Both absorb dissolved organic substances. How do you classify them?
 Solution
 X is saprotrophic because it feeds from dead material. Y is parasitic because it obtains resources from a living host. Absorption occurs in both, so use the condition of the food source to separate them.
 
-Example (x)
+Example (xi)
 A green Loranthus plant and a sundew both photosynthesise. Why can one be described as parasitic and the other as carnivorous?
 Solution
 Loranthus draws resources from a living plant that stays attached as its host. The sundew captures and digests small animals for nutrients. Both can make sugars using light, and each has a different way of obtaining additional resources.
 
 DEFINITION OF TERMS
+Extracellular digestion — Breakdown of food by enzymes outside cells.
+Intracellular digestion — Breakdown of food inside a cell.
 Nutrition — How an organism obtains and uses materials it needs for energy, growth and repair.
 Autotroph — An organism that makes organic food from simple inorganic materials.
 Heterotroph — An organism that gets organic food already made by other organisms.
@@ -2599,6 +2832,13 @@ A change prevents a chloroplast from producing enough ATP and NADPH. Predict wha
 Solution
 The reactions that make carbohydrate depend on ATP and NADPH. They can slow because they lack the supplies that normally come from the light-dependent stage.
 
+Chlorophyll and carotenoids are photosynthetic pigments. They absorb different parts of visible light. Some carotenoids pass captured energy to chlorophyll and help protect the leaf from excess light. The oxygen released during photosynthesis comes from water split in the light-dependent reactions.
+
+Example (v)
+A diagram shows carbon dioxide entering a leaf and oxygen leaving. A student concludes that the released oxygen must come from carbon dioxide. How could labelled oxygen atoms settle this?
+Solution
+Trace the atoms in a model where only the water contains labelled oxygen. The label appears in the oxygen gas released. The carbon from carbon dioxide enters organic compounds during carbon fixation. Arrows show overall movement, while labels reveal the source of individual atoms.
+
 3. THE LIGHT-INDEPENDENT REACTIONS
 The stroma is the fluid region around the thylakoids inside a chloroplast. It is where the light-independent reactions, also called the Calvin cycle, take place. Carbon fixation means incorporating carbon from carbon dioxide into an organic molecule. The cycle uses ATP and NADPH to build small sugar molecules. The cell can use these to make glucose and other carbohydrates.
 
@@ -2606,12 +2846,12 @@ Follow the exchange of materials between the thylakoid and the stroma.
 
 The older name dark reactions refers to the fact that this stage does not absorb light directly. The reactions can take place during daylight and rely on the supplies made in the light-dependent stage. If the plant is left in darkness, those supplies are not continually renewed by photosynthesis. Over time, carbon fixation slows or stops.
 
-Example (v)
+Example (vi)
 Where in a chloroplast does the Calvin cycle take place?
 Solution
 In the stroma, the fluid region around the thylakoids.
 
-Example (vi)
+Example (vii)
 A learner says a plant could keep fixing carbon dioxide all night because this stage is called the dark reactions. Which link has the learner missed?
 Solution
 The cycle needs ATP and NADPH from the light-dependent stage. The name refers to its lack of a direct light requirement. Without continued light-dependent production of these supplies, sustained carbon fixation cannot continue normally.
@@ -2623,29 +2863,30 @@ Several reactions depend on enzymes. Cool conditions often slow their activity. 
 
 Read the rate graph before deciding which factor is limiting.
 
-Example (vii)
+Example (viii)
 A plant receives dim light and enough carbon dioxide. The rate rises when the lamp is moved closer. What was probably limiting before the change?
 Solution
 Light intensity. Providing more light raised the rate when the supply of carbon dioxide was already adequate.
 
-Example (viii)
+Example (ix)
 Increasing light no longer raises the rate. Adding more carbon dioxide at that same light level raises it. What does the second observation show?
 Solution
 Carbon dioxide supply was limiting the rate at that light level. The flat response to extra light suggested another factor was involved. The response to extra carbon dioxide identifies that factor in this test.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A plant receives light and water, but carbon dioxide is removed from the surrounding air. Predict what becomes harder to make and explain why.
 Solution
 Making new sugars becomes harder because carbon fixation loses its carbon dioxide supply. Absorbing light can provide energy, but it cannot supply the carbon atoms that go into sugar.
 
-Example (x)
+Example (xi)
 Two plant samples receive equal light and carbon dioxide. One is very cold and forms carbohydrate slowly. Which stage is most directly affected by slow enzymes involved in carbon fixation, and what should be kept constant to test the idea?
 Solution
 Slow carbon fixation directly affects the light-independent reactions in the stroma. Compare the same plant type and leaf area at different temperatures while holding light and carbon dioxide constant. That makes the effect of temperature easier to interpret.
 
 DEFINITION OF TERMS
+Carotenoids — Yellow, orange or related pigments that help absorb light and protect photosynthetic tissues.
 Chlorophyll — The green pigment that absorbs light for photosynthesis.
 Chloroplast — A structure in green plant cells where photosynthesis occurs.
 Thylakoid — A flattened sac whose membrane contains the machinery for the light-dependent reactions.
@@ -2735,19 +2976,27 @@ The carbon dioxide comparison chamber also gives a negative starch result. Why i
 Solution
 Neither specimen formed detectable starch. The positive comparison should show that starch can form under the shared conditions. Without it, another problem such as inadequate light could account for both outcomes.
 
-CHALLENGE EXAMPLES
+A leaf enclosed in a transparent flask can become warmer or more humid than an exposed leaf. A second transparent flask with ordinary air helps separate the effect of enclosure from the effect of removing carbon dioxide. Start with comparable destarched leaves receiving similar light.
 
 Example (ix)
+Leaf A is in a flask with carbon dioxide removed. B is in a similar flask with ordinary air. C is outside. Only C turns blue-black with iodine. Can the result for A be attributed to carbon dioxide removal alone?
+Solution
+B also failed to show detectable starch despite having ordinary air. Enclosure or another shared condition could explain both negative results. C shows that an exposed leaf made starch. A stronger comparison would have B and C positive and A negative.
+
+CHALLENGE EXAMPLES
+
+Example (x)
 A destarched variegated leaf has an opaque strip crossing both green and cream areas. It is then exposed to light. Predict the iodine pattern.
 Solution
 The uncovered areas that were green should turn blue-black because they have chlorophyll and receive light. Covered areas should stay yellow-brown because light was blocked. Uncovered cream areas should also stay yellow-brown where they lack chlorophyll. Both conditions are needed in the same area.
 
-Example (x)
+Example (xi)
 One plant with carbon dioxide is placed by a bright window. A second plant without carbon dioxide is kept in a dim room. Only the first makes starch. How should the experiment change?
 Solution
 Keep light similar in both chambers and change only carbon dioxide availability. In the original comparison, both light and carbon dioxide changed, so either could explain the difference.
 
 DEFINITION OF TERMS
+Experimental variable — The factor deliberately changed to test its effect.
 Starch — A storage carbohydrate made of many glucose units.
 Iodine test — A test in which iodine solution turns blue-black where starch is detected.
 Destarching — Letting a plant use stored leaf starch in darkness before a test.
@@ -2788,6 +3037,13 @@ Growth can still slow. Sugars provide energy and carbon, while nitrogen is neede
 
 Some roots form a mycorrhiza, a partnership with a fungus. The fungus sends fine threads beyond the root surface and helps the plant take up mineral ions such as phosphate. The plant supplies the fungus with sugars.
 
+Mineral requirements depend on the job an element performs. A plant needs substantial nitrogen for amino acids and proteins. It needs only traces of elements such as molybdenum for particular enzymes. In mineral-poor habitats, a pitcher plant can obtain extra nitrogen from trapped animals.
+
+Example (iii)
+A pitcher plant receives ample light, water and carbon dioxide but grows slowly in nitrogen-poor soil. Why could capturing insects improve growth even when the plant already makes sugar?
+Solution
+Sugar supplies carbon and energy. Amino acids also require nitrogen. Nitrogen compounds from digested insects can support protein formation and new tissue growth. The plant still relies on light for photosynthesis.
+
 2. WHAT NITROGEN, PHOSPHORUS AND POTASSIUM DO
 A deficiency occurs when too little of a required element is available to the plant. Nitrogen is needed for amino acids, the building blocks of proteins, and is also part of chlorophyll. Nitrogen deficiency often causes slow growth and pale or yellow older leaves. In many plants, some nitrogen can move from older leaves to young growing tissues.
 
@@ -2795,12 +3051,12 @@ Phosphorus is part of DNA and ATP, the molecule that carries usable energy in ce
 
 Compare three patterns on older leaves.
 
-Example (iii)
+Example (iv)
 A plant grows slowly and older leaves are pale over most of their surface. Which deficiency best fits?
 Solution
 Nitrogen deficiency is a likely explanation. Look for general yellowing of older leaves together with poor growth. Other conditions can cause yellowing, so use the pattern as a clue.
 
-Example (iv)
+Example (v)
 Two groups are stunted. Older leaves in A show purple colouring, while older leaves in B have yellow margins that turn brown. Which shortages fit the two groups?
 Solution
 A fits the usual phosphorus deficiency pattern. B fits potassium deficiency because the damage is concentrated at the margins. Stunting is shared, so use the position and type of discolouration to distinguish them.
@@ -2810,12 +3066,12 @@ Magnesium forms part of the chlorophyll molecule. A shortage often produces yell
 
 The age of the first affected leaves can reflect whether the element moves easily within the plant. A plant may move magnesium from old leaves to new growth. Iron is less readily moved, so new leaves often show shortage first. Check whether the whole leaf, its margins or the areas between veins change colour. Similar patterns can also result from other stresses.
 
-Example (v)
+Example (vi)
 Which mineral is part of the chlorophyll molecule itself?
 Solution
 Magnesium. Iron is also important for making chlorophyll, but magnesium is the element found at its centre.
 
-Example (vi)
+Example (vii)
 Two plants show yellow areas between veins. In one plant it begins on the oldest leaves. In the other it begins on the youngest leaves. What comparison would you make?
 Solution
 The older-leaf pattern fits magnesium shortage. The younger-leaf pattern fits iron shortage. The location between veins is shared, so the age of the first affected leaves helps distinguish them.
@@ -2825,29 +3081,30 @@ A culture solution is water containing dissolved nutrients for growing plants. I
 
 Use similar seedlings and keep light, temperature, aeration and water supply similar. Each solution should contain the same other essential elements. If the salt used to provide a nutrient also contains another needed element, provide that other element in a different suitable salt. Compare leaf symptoms and growth after the same time. Seed reserves can delay the appearance of a deficiency.
 
-Example (vii)
+Example (viii)
 Why include a group given a complete mineral solution?
 Solution
 It shows how seedlings grow when the required elements are supplied under the shared conditions. This gives a baseline for judging changes in the omission group.
 
-Example (viii)
+Example (ix)
 The only supply of nitrogen and potassium in a trial comes from potassium nitrate. A student removes it to test nitrogen alone. What is wrong with that comparison?
 Solution
 Removing potassium nitrate also removes potassium. A growth change could be due to lack of either element. The nitrogen-omission group needs an alternative potassium supply so nitrogen is the intended difference.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 In an omission experiment the complete group and the phosphorus-free group both become stunted. What should you check before concluding that phosphorus has no effect?
 Solution
 Check the shared conditions and the complete solution. For example, weak light or poor aeration could restrict both groups. A healthy complete group gives a baseline for identifying the additional effect of leaving out phosphorus.
 
-Example (x)
+Example (xi)
 An old leaf is yellow between green veins, and a young leaf on the same plant remains green. Another plant has brown edges on old leaves. What evidence would you record and what would you investigate first?
 Solution
 Record which leaves became affected first and where the colour changed. The first pattern suggests magnesium shortage, and the second suggests potassium shortage. Compare each with healthy plants of the same type and use controlled nutrient comparisons to check the explanation.
 
 DEFINITION OF TERMS
+Trace element — Essential element required in very small quantities.
 Mineral nutrition — The way a plant obtains and uses mineral elements.
 Ion — A particle carrying an electric charge.
 Macronutrient — An element required in relatively large amounts.
@@ -2890,19 +3147,28 @@ Two meals supply the same amount of energy. One contains rice alone, and the oth
 Solution
 The meals provide equal energy in the comparison, but the beans can contribute more protein. Digestion releases amino acids from that protein for growth and repair. Energy content and nutrient content answer different questions.
 
+One gram of fat supplies about 9 kilocalories (kcal). A gram of digestible carbohydrate or protein supplies about 4 kcal. To compare meals, multiply each nutrient mass by the energy per gram and add the results. Water contributes mass but supplies no energy.
+
+Example (iii)
+Portion P contains 10 g of fat and 5 g of digestible carbohydrate. Q contains 25 g of digestible carbohydrate. Ignore other energy sources. Which supplies more energy and by how much?
+Solution
+Energy = mass × energy per gram. P supplies (10 × 9) + (5 × 4) = 110 kcal. Q supplies 25 × 4 = 100 kcal. P supplies 10 kcal more. Comparing mass alone overlooks the greater energy supplied by each gram of fat.
+
 2. VITAMINS, MINERALS, WATER AND FIBRE
-Vitamins are organic substances needed in small amounts to keep body processes working. Vitamin C from foods such as oranges and guava helps the body make collagen, a protein that supports tissues. Vitamin D helps the body absorb calcium. Oily fish and certain fortified foods can supply vitamin D, and the skin can make it when exposed to sunlight.
+Vitamins are organic substances needed in small amounts to keep body processes working. Vitamin C from foods such as oranges and guava helps the body make collagen, a protein that supports tissues. Vitamin D, also called calciferol, helps the body absorb calcium. Oily fish and certain fortified foods can supply vitamin D, and the skin can make it when exposed to sunlight.
 
 Minerals are elements the body needs. Calcium helps build bones and teeth. Iron is part of haemoglobin, the protein in red blood cells that carries oxygen. Sources include dairy foods for calcium and meat, beans or leafy greens for iron. Water is a solvent and transport medium. It also helps regulate temperature through sweating.
 
 Dietary fibre is material from plant foods that human digestive enzymes do not fully break down. Whole grains, vegetables, fruit and beans supply fibre. Some fibre helps increase the bulk of stool and supports its movement along the gut.
 
-Example (iii)
+Vitamin A supports sight in dim light. A shortage can cause night blindness. A shortage of iron can reduce haemoglobin production and lead to iron-deficiency anaemia. Too little roughage can contribute to constipation.
+
+Example (iv)
 Which mineral is needed to make the oxygen-carrying part of haemoglobin?
 Solution
 Iron. It forms part of haemoglobin and helps red blood cells carry oxygen.
 
-Example (iv)
+Example (v)
 A learner says that drinking fruit juice and eating whole fruit always have the same effect on stool bulk. What detail would help assess the claim?
 Solution
 Compare their fibre content. Whole fruit usually supplies more fibre than strained juice. Even if both supply water and some vitamins, the amount of fibre can differ.
@@ -2912,12 +3178,12 @@ A balanced diet supplies enough energy and suitable amounts of the nutrients a p
 
 A meal of rice, beans, leafy vegetables and fish can supply several nutrients. Rice contributes starch. Beans and fish contribute protein. Beans and vegetables contribute fibre, and the vegetables supply vitamins and minerals. The food names give clues, while the portion sizes and the rest of the diet affect how much each nutrient supplies.
 
-Example (v)
+Example (vi)
 How could adding leafy vegetables change a meal made only of plain rice?
 Solution
 The vegetables can provide additional vitamins, minerals and fibre. The rice remains a source of carbohydrate.
 
-Example (vi)
+Example (vii)
 Two learners each eat from the same six food classes in a day. Can you conclude that their diets are equally balanced?
 Solution
 Check the amounts and each learner’s needs. Very small servings may supply too little of a nutrient, and someone who is more active may need more energy. A list of food classes cannot show whether the amounts are suitable.
@@ -2931,29 +3197,31 @@ Kwashiorkor is a form of severe malnutrition associated with nutritional depriva
 
 Compare the textbook clues for three nutrition-related conditions.
 
-Example (vii)
+Example (viii)
 Which vitamin shortage is linked to scurvy?
 Solution
 Vitamin C deficiency. Vitamin C is needed for normal collagen formation.
 
-Example (viii)
+Example (ix)
 A question describes poor mineralisation of growing bones in a child who has severely low vitamin D. Explain the link in two steps.
 Solution
 Vitamin D helps the intestine absorb calcium. When vitamin D is very low, calcium absorption can fall and growing bones may fail to mineralise properly.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Diet A supplies plenty of energy, but it contains very few protein sources. Diet B supplies protein and adequate energy but very little vitamin C over a long period. Name the risk most directly linked to each shortage in a school question.
 Solution
 Severe protein deficiency in A is classically linked with kwashiorkor. A severe vitamin C shortage in B can lead to scurvy. Both energy intake and specific nutrients matter.
 
-Example (x)
+Example (xi)
 A student compares two meals using only their energy values. What additional information would help assess which provides more support for bone development and tissue repair?
 Solution
 Compare calcium and vitamin D for bones and protein for tissue repair. Consider serving sizes because they determine the amounts actually supplied.
 
 DEFINITION OF TERMS
+Kilocalorie — A unit used to express food energy.
+Roughage — Another name for dietary fibre.
 Nutrient — A substance in food used by the body.
 Carbohydrate — A nutrient class including sugars and starch, which can supply energy.
 Protein — A substance made of amino acids that supports processes such as growth and repair.
@@ -3008,17 +3276,24 @@ A sample stays blue in the ordinary test but turns brick-red after hydrolysis an
 Solution
 The original sample had no detectable reducing sugar. Hydrolysis released reducing sugars from a substance such as sucrose, giving a positive result in the second test. Compare fresh portions so the treatments are distinct.
 
+Fehling’s solution and Benedict’s reagent test for reducing sugars. Glucose and maltose give positive results under suitable conditions. Sucrose normally gives a negative result until hydrolysis splits it into glucose and fructose. Both products can give a positive result in these alkaline tests.
+
+Example (v)
+Two labelled results for the same sample show blue before hydrolysis and an orange precipitate after hydrolysis and neutralisation. A water control stays blue. What can you infer?
+Solution
+The first result shows no detectable reducing sugar. The second shows that hydrolysis released reducing sugars. This fits a non-reducing sugar such as sucrose. Other substances can also yield reducing sugars, so the colour change alone cannot identify sucrose uniquely.
+
 3. THE BIURET TEST FOR PROTEIN
 Proteins are chains of amino acids joined by peptide bonds. In the Biuret test, copper ions in an alkaline mixture interact with these bonds. A lilac or purple colour is a positive result. The mixture stays blue when no such colour develops. Use the unheated Biuret test for protein, and use Benedict’s with warming for reducing sugar.
 
 If the starting food mixture is already coloured, compare it with an untreated portion as well as the controls. Look for the new colour produced by the test, and record the test and observation together.
 
-Example (v)
+Example (vi)
 A food mixture turns lilac with Biuret reagent. What has been detected?
 Solution
 Protein or sufficiently long chains containing peptide bonds. Lilac is the usual positive result.
 
-Example (vi)
+Example (vii)
 Two tubes start blue. One turns purple without heating and the other forms an orange precipitate after warming. Link each result to the correct test and substance.
 Solution
 Purple in the unheated Biuret test indicates protein. The orange precipitate after warming with Benedict’s indicates reducing sugar. The starting colour alone cannot distinguish the two tests.
@@ -3030,29 +3305,30 @@ View the clear and milky tubes side by side.
 
 Use a suitable extract so that bits of food do not make both tubes cloudy from the start. Run a known lipid sample as a positive control and water as a negative control. In a school paper, another test for lipids is the lasting translucent mark that oil leaves on paper after a water spot has dried.
 
-Example (vii)
+Example (viii)
 What result indicates lipid in the ethanol emulsion test?
 Solution
 A white, cloudy emulsion forms when the ethanol extract is added to water.
 
-Example (viii)
+Example (ix)
 A student adds ethanol and water directly to a food mixture that is already cloudy. How would you make the observation easier to interpret?
 Solution
 Use a clearer ethanol extract in a fresh comparison and run the controls. Look for new milkiness that forms when the extract meets water, so particles already present are less likely to be confused with a positive result.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Fresh portions of one food turn blue-black with iodine, stay blue with warmed Benedict’s and turn lilac with Biuret. Which nutrients do the results support?
 Solution
 Iodine detects starch and Biuret detects protein. The Benedict’s test gives no evidence of detectable reducing sugar. Starch is a carbohydrate, so its presence is compatible with the negative Benedict’s result.
 
-Example (x)
+Example (xi)
 A group wants to compare reducing sugar in two fruit extracts using Benedict’s. One uses twice as much extract and a longer heating time. How can it make the comparison fairer?
 Solution
 Use the same amount of extract and Benedict’s solution, heat both at the same temperature for the same time, and compare them with controls. Differences in sample amount and heating can change the colour independently of sugar concentration.
 
 DEFINITION OF TERMS
+Non-reducing sugar — Sugar that gives a negative result in a standard Benedict’s test before hydrolysis.
 Reagent — A substance used to produce a result in a chemical test.
 Positive control — A known positive sample that checks whether the test can show its expected change.
 Negative control — A comparison expected to give no positive result.
@@ -3122,6 +3398,13 @@ An adult human has all the teeth in the usual formula except the four wisdom tee
 Solution
 There are 32 − 4 = 28 teeth. Losing one third molar on each side of each jaw leaves M 2/2. The other tooth counts stay the same.
 
+Homodont dentition means the teeth are broadly similar in form, as in many lizards. Heterodont dentition means there are distinct tooth types, as in humans. In a dental formula, each fraction gives the counts for one side of the upper and lower jaws. A zero records the absence of a tooth type.
+
+Example (vii)
+An animal has I 2/1, C 0/0, P 3/2 and M 3/3. Calculate the total and use two clues to suggest a diet.
+Solution
+Total teeth = 2 × (upper count per side + lower count per side). The upper count is 2 + 0 + 3 + 3 = 8. The lower count is 1 + 0 + 2 + 3 = 6. Total = 2 × (8 + 6) = 28. Absent canines and numerous cheek teeth suggest plant feeding. Broad ridged grinding surfaces would strengthen that inference.
+
 4. COMPARING HUMAN, SHEEP AND DOG
 A typical adult sheep has no upper incisors or upper canines. At the front it presses its lower teeth against a tough dental pad to crop plants. Its cheek teeth grind plant matter. In anatomical notation its formula is I 0/3, C 0/1, P 3/3, M 3/3. The lower canine resembles and acts like an incisor. School or veterinary tables that count it as a fourth lower incisor write I 0/4, C 0/0 instead. Both conventions count the same 32 teeth.
 
@@ -3129,29 +3412,31 @@ A typical adult dog has I 3/3, C 1/1, P 4/4, M 2/3. The upper row totals 10 on o
 
 Compare the upper and lower tooth counts for the three mammals.
 
-Example (vii)
+Example (viii)
 Which structure does a sheep use in place of upper incisors to crop food?
 Solution
 The dental pad. It provides a firm surface against which the lower front teeth press.
 
-Example (viii)
+Example (ix)
 How many more molars does a typical adult dog have in its lower jaw than its upper jaw?
 Solution
 Per side the numbers are three below and two above. Both sides give six lower molars and four upper molars. The lower jaw has two more molars.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 Two tables list sheep as I 0/3, C 0/1 and I 0/4, C 0/0. Does the second table describe an extra lower tooth on each side?
 Solution
 Each table counts four lower front teeth per side. The first names one of them a canine. The second counts that incisor-like canine with the incisors. The total stays the same.
 
-Example (x)
+Example (xi)
 An unknown adult formula is I 3/3, C 1/1, P 4/4, M 2/3. Identify the mammal in this lesson, calculate its total and give two ways the teeth handle food.
 Solution
 The formula fits a dog. The upper sum is 10 and the lower sum is 11 per side, giving 2 × (10 + 11) = 42. The canines help grip prey or tear food, and the carnassial teeth shear it.
 
 DEFINITION OF TERMS
+Homodont — Having teeth of broadly similar form.
+Heterodont — Having teeth of different forms.
 Crown and root — The crown is above the gum and the root anchors the tooth in the jaw.
 Enamel — A hard outer covering of the tooth crown.
 Dentine — Strong tissue forming most of a tooth.
@@ -3175,6 +3460,8 @@ When calculating from a formula, add the upper and lower counts for one side, th
     id: 'biology-mammalian-digestion-and-absorption',
     title: 'Mammalian Digestion, Absorption and Assimilation',
     body: `1. HOW FOOD MOVES THROUGH THE ALIMENTARY CANAL
+A cow swallows grass after limited chewing. Microorganisms in its rumen help break down cellulose. Partly processed food returns to the mouth as cud and is chewed again, increasing the area exposed to microbes. This return and rechewing of food is called rumination.
+
 The alimentary canal is a continuous tube from the mouth to the anus. Ingestion takes food into the mouth. Mechanical digestion breaks it into smaller pieces. Chemical digestion uses enzymes to break large molecules into smaller molecules the body can absorb. Food moves down the oesophagus by peristalsis, waves of muscle contraction in the wall of the tube.
 
 Follow food from the mouth through the canal.
@@ -3208,51 +3495,65 @@ An enzyme digests egg protein best in acid. A second enzyme acts on starch. Whic
 Solution
 The acid-working protein enzyme is consistent with pepsin. Test separate samples from the starch mixture with iodine. As starch is used up, the blue-black result becomes weaker or disappears. Iodine checks for remaining starch.
 
+Ptyalin is salivary amylase. It acts on starch and becomes much less active as stomach acid lowers the pH. The stomach releases inactive pepsinogen, which becomes pepsin in acidic conditions. In the small intestine, sucrase (also called invertase in school questions) splits sucrose into glucose and fructose. Intestinal peptidases, traditionally grouped as erepsin, complete the breakdown of small peptides into amino acids.
+
+Compare the two sugars and the products of their digestion.
+
+Example (v)
+A meal contains starch, sucrose and protein. Why can the digestion of one carbohydrate begin in the mouth while the other reaches the small intestine largely unchanged? What changes in the stomach?
+Solution
+Ptyalin acts on starch, forming smaller sugars including maltose. Sucrose needs a different enzyme, sucrase. In the acidic stomach ptyalin loses activity while pepsin starts breaking protein into peptides. In the small intestine maltase produces glucose from maltose and sucrase produces glucose and fructose from sucrose.
+
 3. HOW ACCESSORY ORGANS HELP THE SMALL INTESTINE
 The duodenum is the first part of the small intestine. It receives bile made by the liver and stored in the gall bladder. Bile emulsifies fats, meaning it disperses large fat drops into smaller ones. This increases the surface area available to lipase. Bile helps prepare the fat physically. Lipase breaks fat molecules down chemically.
 
 The pancreas releases digestive enzymes into the duodenum through a duct. Its secretion also contains bicarbonate, which helps neutralise acid in the mixture arriving from the stomach. This provides conditions that suit many intestinal and pancreatic enzymes.
 
-Example (v)
+Example (vi)
 Which organ makes bile and which stores it?
 Solution
 The liver makes bile. The gall bladder stores it and releases it when needed.
 
-Example (vi)
+Example (vii)
 Suppose a fat mixture receives bile but no working lipase. What can still happen, and which result would be reduced?
 Solution
 Bile can still disperse large fat drops into smaller droplets. Chemical breakdown of the fat molecules into products such as fatty acids is reduced because active lipase is missing.
 
 4. WHERE DIGESTED NUTRIENTS GO
-Absorption is the movement of digested nutrients across the gut wall into blood or lymph. A villus is a finger-like projection of the small intestine lining. Many villi increase the surface area. Each has a thin surface over a network of blood capillaries and a central lymph vessel called a lacteal.
+Absorption is the movement of digested nutrients across the gut wall into blood or lymph. The ileum is the final part of the small intestine. Like the jejunum before it, it has numerous villi for absorption. At the junction of the small and large intestines is a pouch called the caecum. Unabsorbed material continues into the colon, then the rectum and finally out through the anus.
+
+A villus is a finger-like projection of the small intestine lining. Many villi increase the surface area. Each has a thin surface over a network of blood capillaries and a central lymph vessel called a lacteal.
 
 Trace the two main routes out of a villus.
 
 Glucose and amino acids enter blood capillaries. Much of the absorbed fat is rebuilt and packaged in intestinal cells, then enters lacteals. Lymph carries those fat packages to the bloodstream. Assimilation happens when cells use absorbed nutrients for energy, growth or storage. For example, muscles can use glucose in respiration, and the liver can store some glucose as glycogen.
 
-Example (vii)
+Example (viii)
 Why do many villi make absorption more effective?
 Solution
 They increase the surface in contact with the digested food. Capillaries and lacteals then carry absorbed materials away.
 
-Example (viii)
+Example (ix)
 Glucose passes from the intestine into blood and later becomes glycogen in liver cells. Name the two processes.
 Solution
 Crossing the gut wall into blood is absorption. Converting the absorbed glucose into a storage substance in liver cells is assimilation.
 
 CHALLENGE EXAMPLES
 
-Example (ix)
+Example (x)
 A sample from the small intestine contains little starch, but an injured intestinal lining absorbs glucose poorly. Explain how both can be true.
 Solution
 Enzymes can still break down starch in the intestinal contents. Absorption is a later step that depends on transfer across the lining. Poor absorption can occur even when digestion has produced glucose.
 
-Example (x)
+Example (xi)
 Food is digested normally, but the lacteals in a section of the intestine carry away very little material. Which nutrient route is especially affected?
 Solution
 Transport of much of the absorbed fat is affected because fat packages normally enter the lacteals. Glucose and amino acids mainly use the blood capillaries, which form a different route.
 
 DEFINITION OF TERMS
+Ptyalin — Another name for salivary amylase.
+Pepsinogen — Inactive precursor of pepsin.
+Sucrase — Enzyme that splits sucrose into glucose and fructose.
 Alimentary canal — The continuous tube through which food passes from mouth to anus.
 Ingestion — Taking food into the body.
 Peristalsis — Waves of muscle contraction that move contents along a tube.
@@ -14808,6 +15109,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The sheep row counts its incisor-like lower canine as a canine. Double the sum of each row’s upper and lower counts to get the total.')
     ],
     'biology-mammalian-digestion-and-absorption': [
+      figure('Compare the two sugars and the products of their digestion.', 'One molecule of each sugar yields two simple sugar molecules in the small intestine.', 215, `<g text-anchor="middle"><g fill="#dceef9"><rect x="8" y="10" width="209" height="48" rx="10"/><rect x="243" y="10" width="209" height="48" rx="10"/></g><text x="112" y="40">Maltose</text><text x="348" y="40">Sucrose</text><g stroke="#25445d" stroke-width="2" fill="none"><path d="M112 61V84M112 112V141l-7 -7m7 7 7 -7M348 61V84M348 112V141l-7 -7m7 7 7 -7"/></g><text x="112" y="104">Maltase</text><text x="348" y="104">Sucrase</text><g fill="#dcf2e5"><rect x="8" y="148" width="209" height="50" rx="10"/><rect x="243" y="148" width="209" height="50" rx="10"/></g><text x="112" y="179">Glucose + glucose</text><text x="348" y="179">Glucose + fructose</text></g>`, 'One molecule of each sugar yields two simple sugar molecules in the small intestine.'),
       figure('Follow food from the mouth through the canal.',
         'Food passes from the mouth to the oesophagus, stomach, small intestine, large intestine, rectum and anus. Pancreatic juice and bile enter the first part of the small intestine from the side.',
         271, `
@@ -15215,6 +15517,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The diagrams are not to scale. The reptile’s amnion encloses fluid around the embryo, while the shell helps reduce water loss.')
     ],
     'biology-birds': [
+      figure('Locate the small disc on the yolk and the cords on either side.', 'Section of a bird egg. Each twisted cord is a chalaza. Together they are the chalazae.', 215, `<g text-anchor="middle"><path d="M56 107C56 -10 389 9 401 107C389 205 56 224 56 107Z" stroke="#9c7143" stroke-width="5" fill="#fbf0d5"/><g stroke="#896444" stroke-width="3" fill="none"><path d="M61 107q14 -20 28 0t28 0t28 0t28 0M272 107q15 -20 30 0t30 0t30 0t35 0"/></g><circle cx="222" cy="109" r="55" fill="#f4bd45" stroke="#b97710"/><ellipse cx="222" cy="57" rx="12" ry="5" fill="white" stroke="#684022"/><text x="222" y="115">Yolk</text><g stroke="#334b60" stroke-width="1.6" fill="none"><path d="M222 51V25M89 105L34 166V180M340 106L399 164V180M134 70L76 35H51M312 60L370 27"/></g><g font-size="16"><text x="222" y="19">Germinal disc</text><text x="49" y="28">Albumen</text><text x="387" y="21">Shell</text><text x="49" y="200">Chalaza</text><text x="399" y="200">Chalaza</text></g></g>`, 'Section of a bird egg. Each twisted cord is a chalaza. Together they are the chalazae.'),
       figure('Locate the wing, tail and keel in the flight diagram.',
         'Schematic side view of a flying bird with the wing above the body, tail feathers behind and the keel shown as a ridge on the breastbone inside the chest.',
         235, `
@@ -15450,6 +15753,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'Leaf veins are a helpful clue. Compare roots or count cotyledons when more evidence is available.')
     ],
     'biology-characteristics-of-life': [
+      figure('Compare swelling and root emergence in the two groups.', 'Practice counts. Both groups have 18 swollen seeds. Roots emerge in 15 seeds in P and 3 in Q.', 215, `<g text-anchor="middle"><text x="230" y="26">Seeds out of 20</text><g font-size="16"><text x="82" y="64">P swollen</text><text x="82" y="102">P rooted</text><text x="82" y="150">Q swollen</text><text x="82" y="188">Q rooted</text></g><path d="M140 39V202" stroke="#24465f"/><rect x="140" y="46" width="252" height="24" fill="#4478a1"/><text x="412" y="64">18</text><rect x="140" y="84" width="210" height="24" fill="#19805d"/><text x="370" y="102">15</text><rect x="140" y="132" width="252" height="24" fill="#4478a1"/><text x="412" y="150">18</text><rect x="140" y="170" width="42" height="24" fill="#19805d"/><text x="202" y="188">3</text></g>`, 'Practice counts. Both groups have 18 swollen seeds. Roots emerge in 15 seeds in P and 3 in Q.'),
       figure('Later production of a root and shoot is stronger evidence of growth.',
         'Two beans after soaking. The first is swollen with an unbroken coat. The second has a new root emerging through the coat.',
         175, `
@@ -15461,6 +15765,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'A soaked bean can swell by taking up water. A new root shows living tissue developing.')
     ],
     'biology-plant-and-animal-cells': [
+      figure('Follow the membrane as water leaves the onion cell.', 'The green wall keeps its shape. The blue membrane pulls away from it as the living contents shrink.', 215, `<g text-anchor="middle"><g fill="#e9f2da" stroke="#486a42" stroke-width="5"><rect x="24" y="42" width="174" height="116" rx="8"/><rect x="262" y="42" width="174" height="116" rx="8"/></g><g fill="#b7deed" stroke="#145e92" stroke-width="3"><rect x="30" y="48" width="162" height="104" rx="7"/><ellipse cx="349" cy="100" rx="58" ry="37"/></g><text x="111" y="26">Before water loss</text><text x="349" y="26">After water loss</text><path d="M213 100h33l-8 -7m8 7-8 7M110 158v21M349 137v42" fill="none" stroke="#254259" stroke-width="2"/><text x="110" y="199">Cell wall</text><text x="349" y="199">Cell membrane</text></g>`, 'The green wall keeps its shape. The blue membrane pulls away from it as the living contents shrink.'),
       figure('Compare the labelled plant and animal cells.',
         'Typical green plant cell with wall, membrane, chloroplast and large vacuole. Typical animal cell without a wall or chloroplast. Both show nucleus, cytoplasm and mitochondrion.',
         295, `
@@ -15482,6 +15787,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'Both cells have a membrane, cytoplasm, a nucleus and mitochondria. The figure shows a green plant cell with chloroplasts and a large vacuole. Shapes and sizes are schematic.')
     ],
     'biology-levels-of-organisation': [
+      figure('Compare the two ways of arranging biological terms.', 'Read down each column. The left moves from parts to a whole individual. The right moves from broad to narrow traditional groups.', 215, `<g text-anchor="middle"><g fill="#e0f0fa"><rect x="8" y="4" width="212" height="204" rx="14"/><rect x="240" y="4" width="212" height="204" rx="14" fill="#dfefdc"/></g><text x="114" y="32" font-weight="bold">Organisation</text><text x="346" y="32" font-weight="bold">Classification</text><text x="114" y="63">Cell</text><text x="114" y="95">Tissue</text><text x="114" y="127">Organ</text><text x="114" y="159">Organ system</text><text x="114" y="191">Organism</text><text x="346" y="63">Kingdom</text><text x="346" y="95">Phylum → Class</text><text x="346" y="127">Order → Family</text><text x="346" y="159">Genus</text><text x="346" y="191">Species</text></g>`, 'Read down each column. The left moves from parts to a whole individual. The right moves from broad to narrow traditional groups.'),
       figure('Read from smaller units to larger coordinated units.',
         'Cell, then tissue, then organ, then organ system, then organism. The example follows a stomach muscle cell to a human.',
         260, `
@@ -15499,6 +15805,7 @@ Compare each feature across the organisms in the question. Use branch points to 
         'A stomach muscle cell is one part of a tissue, which works with other tissues in the stomach.')
     ],
     'biology-prokaryotes-and-protists': [
+      figure('Use the outlines of individual cells to compare these chains.', 'Chain A contains spherical cells. Chain B contains rod-shaped cells. The drawings show shape, without a common size scale.', 215, `<g text-anchor="middle"><text x="230" y="27">Chain A</text><text x="230" y="132">Chain B</text><circle cx="125" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="50" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="167" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="110" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="209" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="170" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="251" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="230" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="293" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="290" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/><circle cx="335" cy="66" r="21" fill="#a7dfd4" stroke="#226358" stroke-width="2"/><rect x="350" y="155" width="60" height="25" rx="12" fill="#f6d397" stroke="#8a4d24" stroke-width="2"/></g>`, 'Chain A contains spherical cells. Chain B contains rod-shaped cells. The drawings show shape, without a common size scale.'),
       figure('Compare the labelled movement and feeding structures of the three protists.',
         'Amoeba with a pseudopodium and food vacuole, Euglena with flagellum and eyespot, and Paramecium with cilia and oral groove.',
         386, `
