@@ -1835,17 +1835,41 @@
   /* ── Key Points: the topic lessons, browsable on their own ── */
   const SCIENCE_KEY_POINTS = new Set(['physics', 'chemistry', 'biology']);
   const KP_FREE_TOPICS = 3; // free users can open this many topics per subject
+  function showKeyPointSubjects() {
+    ++kpRenderGeneration;
+    const sel = document.getElementById('kpSubjectSelect');
+    const topic = document.getElementById('kpTopicSelect');
+    const body = document.getElementById('jambKeyPointsBody');
+    const back = document.getElementById('kpSubjectBack');
+    sel.value = '';
+    sel.hidden = true;
+    topic.hidden = true;
+    topic.disabled = true;
+    topic.onchange = null;
+    topic.innerHTML = '<option value="">Choose a lesson topic…</option>';
+    topic.removeAttribute('aria-busy');
+    if (back) back.hidden = true;
+    kpSelectedRange = null;
+    const dock = document.getElementById('kpSelectionDock');
+    if (dock) dock.hidden = true;
+    const subjects = Object.entries(JambContent.manifest.subjects).filter(([, info]) => info.lessons);
+    body.innerHTML = '<p class="jqc-sub">Choose a subject to explore its Key Points.</p><div class="kp-subject-grid">' + subjects.map(([id, info]) => '<button type="button" class="kp-subject-tile" data-kp-subject="' + escHtml(id) + '"><strong>' + escHtml(fmt(id)) + '</strong><span>' + Number(info.lessons) + ' lessons</span></button>').join('') + '</div>';
+    body.querySelectorAll('[data-kp-subject]').forEach(button => button.onclick = () => {
+      sel.value = button.dataset.kpSubject;
+      renderKeyPoints();
+    });
+  }
   async function openKeyPoints() {
     const sel = document.getElementById('kpSubjectSelect');
     const subjects = Object.keys(JambContent.manifest.subjects).filter(s => JambContent.manifest.subjects[s].lessons);
-    sel.innerHTML = subjects.map(s => `<option value="${s}">${fmt(s)}</option>`).join('');
-    if (subjects.includes(el.subjectSelect?.value)) sel.value = el.subjectSelect.value;
+    sel.innerHTML = '<option value="">Choose a subject…</option>' + subjects.map(s => `<option value="${s}">${fmt(s)}</option>`).join('');
     sel.onchange = renderKeyPoints;
     refreshSavedSubjectLabels();
-    renderKeyPoints();
+    document.getElementById('kpSubjectBack').onclick = showKeyPointSubjects;
+    showKeyPointSubjects();
     document.getElementById('jambKeyPointsModal')?.classList.remove('hidden');
   }
-  function closeKeyPoints() { kpSelectedRange = null; const dock = document.getElementById('kpSelectionDock'); if (dock) dock.hidden = true; document.getElementById('jambKeyPointsModal')?.classList.add('hidden'); }
+  function closeKeyPoints() { ++kpRenderGeneration; kpSelectedRange = null; const dock = document.getElementById('kpSelectionDock'); if (dock) dock.hidden = true; document.getElementById('jambKeyPointsModal')?.classList.add('hidden'); }
   // Load the Economics visual module on demand as well as from the page shell.
   // This covers installed PWAs with an older cached index.html.
   let economicsVisualsPromise;
@@ -1932,7 +1956,10 @@
   async function renderKeyPoints() {
     const generation = ++kpRenderGeneration;
     const subject = document.getElementById('kpSubjectSelect').value;
+    if (!subject) { showKeyPointSubjects(); return; }
+    document.getElementById('kpSubjectBack').hidden = false;
     const topicPicker = document.getElementById('kpTopicSelect');
+    topicPicker.hidden = false;
     // Immediately discard stale lesson options before any asynchronous loading.
     if (topicPicker) {
       topicPicker.disabled = true;
