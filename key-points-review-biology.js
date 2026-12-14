@@ -500,7 +500,7 @@ When you see a label on a vacuole, check the contents. A food particle suggests 
     body: `1. WHAT MAKES AN ORGANISM A FUNGUS?
 A mushroom can appear above the soil while most of the fungus remains out of sight. In many fungi, the main body is a network of fine threads. One thread is a hypha. Several threads are hyphae, and the whole network is a mycelium. A mushroom is usually the fruiting body, the structure that produces and releases spores.
 
-Fungi are eukaryotes. Their cells have nuclei, and their cell walls commonly contain chitin. Fungi obtain ready-made organic nutrients. They lack chloroplasts. A mushroom may stand upright like a small plant, but the way it feeds is a stronger clue than its shape. Some fungi, such as yeast, are single-celled, so a thread-like body is common among fungi but does not define the whole kingdom.
+A fungus is an organism that obtains organic food by absorbing nutrients from its surroundings. Fungi are eukaryotes. Their cells have nuclei, and their cell walls commonly contain chitin. They lack chlorophyll and chloroplasts. Like animals, they depend on organic food made by other organisms. This mode of nutrition is called heterotrophic nutrition. A mushroom may stand upright like a small plant, but the way it feeds is a stronger clue than its shape. Some fungi, such as yeast, are single-celled, so a thread-like body is common among fungi but does not define the whole kingdom.
 
 Example (i)
 What is the difference between a hypha and a mycelium?
@@ -515,7 +515,7 @@ It is a fungus. Nuclei show that it is eukaryotic. Chitin walls and digestion ou
 2. HOW FUNGI GET THEIR FOOD
 A fungus growing on dead material releases digestive enzymes onto its food. The enzymes break large food molecules into smaller, soluble ones. The hyphae absorb those products. For example, when a fungus feeds on a fallen branch, the wood is the food source. The hyphae are the structures that release enzymes and take up the products.
 
-A saprotroph obtains nutrients from dead organic matter. Fungi that feed on dead leaves help return nutrients to the environment. Other fungi obtain nutrients from a living host. A parasite benefits while harming its host. In some partnerships both organisms benefit. For example, some fungi associated with roots help plants obtain mineral nutrients while receiving sugars from the plant.
+The material on which a fungus lives is its substrate. A saprotroph obtains nutrients from dead organic matter. Older questions may use the word saprophyte for a saprotroph. Fungi that feed on dead leaves help return nutrients to the environment. Other fungi obtain nutrients from a living host. A parasite benefits while harming its host. For example, a rust fungus takes nutrients from a living plant and damages its leaves. In some partnerships both organisms benefit. This relationship is called mutualism. For example, some fungi associated with roots help plants obtain mineral nutrients while receiving sugars from the plant.
 
 Example (iii)
 Why is a fungus feeding on a dead leaf described as a saprotroph?
@@ -545,7 +545,9 @@ Solution
 The downward branches are rhizoids, which anchor the fungus and help absorb food. The round tip is a sporangium. It holds many spores, so it should be labelled as a spore case.
 
 4. SPORES IN RHIZOPUS AND MUSHROOMS
-In asexual reproduction in Rhizopus, a sporangium releases spores. A spore that germinates can grow into new hyphae, which form a mycelium. In sexual reproduction, compatible hyphae fuse and form a thick-walled resting structure. The school life cycle often labels the resting stage a zygospore. Fusion is the clue that this is the sexual pathway.
+In asexual reproduction in Rhizopus, a sporangium releases spores. A spore that germinates can grow into new hyphae, which form a mycelium. In sexual reproduction, compatible hyphae fuse and form a thick-walled resting structure. The school life cycle often labels the resting stage a zygospore. Fusion is the clue that this is the sexual pathway. Two rounded structures can look alike in a drawing, so trace each one back to the hyphae.
+
+Compare the stalked spore case with the thick-walled structure between two hyphae.
 
 In a typical gilled mushroom, spores develop on specialised surfaces of the gills beneath the cap. The stalk supports the cap.
 
@@ -559,16 +561,16 @@ Solution
 Under the cap, on the gills. The stalk raises the cap. The gills provide surface area where spores develop.
 
 Example (viii)
-A life-cycle diagram shows two compatible Rhizopus hyphae joining before a thick-walled structure appears. Which pathway is shown, and what is the decisive clue?
+In the drawing, a student calls both rounded structures sporangia. Which observation would make you reject that label for B?
 Solution
-The sexual pathway is shown. The decisive clue is the joining of compatible hyphae. The thick wall is a clue to the resting stage.
+A sits on one upright stalk and contains many spores. B lies between two opposed hyphae at the point of fusion. Its thick wall and position identify the resting zygospore in this school diagram. A round outline by itself cannot distinguish them.
 
-The cap of a typical gilled mushroom is the pileus. Beneath it are thin plates called gills. Their folds provide a large surface for spore production. Most of the fungus may remain hidden as a network of hyphae in the material on which it feeds.
+The cap is also called the pileus. Imagine two caps of equal diameter. One has a smooth underside and the other has many thin gills. Each gill exposes two faces, so many more spore-producing cells can fit beneath the second cap.
 
 Example (ix)
-After a mushroom cap is removed, more mushrooms appear nearby. How can the fungus survive the loss of its spore-producing structure?
+A mushroom has 60 gills. Count both broad faces of each gill. If 15 whole gills are damaged, what percentage of the original faces remain intact? Can this tell us the exact number of spores released?
 Solution
-Removing the pileus takes away the gills on that fruiting body. The mycelium below can continue secreting enzymes and absorbing soluble food. It can form other fruiting bodies when conditions favour reproduction.
+Total faces = number of gills × 2 = 60 × 2 = 120. Intact faces = (60 − 15) × 2 = 90. Percentage intact = intact faces ÷ total faces × 100 = 90 ÷ 120 × 100 = 75%. This counts faces. Actual spore output also depends on their area and maturity.
 
 CHALLENGE EXAMPLES
 
@@ -583,6 +585,9 @@ Solution
 A fits Rhizopus and B fits a gilled mushroom. Both are fungi with hyphae and both reproduce by spores. Their spore-bearing structures are different.
 
 DEFINITION OF TERMS
+Heterotroph — Organism that obtains organic nutrients from other organisms or their remains.
+Substrate — Material on or in which an organism lives or grows.
+Mutualism — An association in which both partners benefit.
 Pileus — The cap of a mushroom.
 Fungus — An organism that obtains ready-made nutrients, usually by absorbing them. Fungal cells have nuclei and their walls commonly contain chitin.
 Chitin — A tough material that helps strengthen fungal cell walls.
@@ -602,8 +607,8 @@ QUICK UNDERSTANDING CHECK
 1. What is a network of hyphae called? Answer: A mycelium.
 2. How does a saprotrophic fungus obtain nutrients from dead material? Answer: It releases enzymes onto the material and absorbs the soluble products.
 3. What do rhizoids do in Rhizopus? Answer: Anchor the fungus and help absorb nutrients.
-4. What does a sporangium contain? Answer: Spores.
-5. Where do spores form in a typical gilled mushroom? Answer: On the gills beneath the cap.
+4. What feature suggests a zygospore in a Rhizopus diagram? Answer: A thick-walled structure at the junction of two compatible hyphae.
+5. What is the pileus, and where are the gills? Answer: The pileus is the cap. The gills are the thin plates on its underside.
 
 PRACTICE CONNECTION
 When identifying fungi from a diagram, give the structure, what it does and where it sits. Use feeding and cell features when the question asks for the kingdom.`
@@ -614,7 +619,7 @@ When identifying fungi from a diagram, give the structure, what it does and wher
     body: `1. SPIROGYRA AND THE MEANING OF A THALLUS
 The slippery green threads in some freshwater ponds may contain Spirogyra. Under a microscope, one thread looks like a chain of cells. It is called a filament. A thallus is a body without true roots, stems and leaves. Older school classification uses the name Thallophyta for simple thallus-forming groups such as Spirogyra. Here, identify Spirogyra as a filamentous green alga.
 
-The clearest clue is the spiral chloroplast. Picture a green ribbon curling along the inside of a cell. The ribbon is a structure inside the cell. The whole strand consists of many cells joined end to end. Cell walls separate the cells, and the chloroplasts make sugars in light.
+The clearest clue is the spiral chloroplast. Picture a green ribbon curling along the inside of a cell. The ribbon is a structure inside the cell. The whole strand consists of many cells joined end to end. Cross walls separate neighbouring cells. Each green ribbon contains small bodies called pyrenoids. Starch collects around them. A label pointing at the whole green band therefore has a different answer from one pointing at a small body on the band.
 
 Trace the spiral chloroplast inside one cell of the filament.
 
@@ -624,14 +629,16 @@ Solution
 It is a chloroplast. It contains chlorophyll, which absorbs light used in photosynthesis.
 
 Example (ii)
-A pond sample shows a green strand with repeated cross walls and a ribbon coiling within each compartment. Which two features support identification as Spirogyra?
+A diagram shows many compartments along one green thread. Label P ends on a coiled green band. Q ends on a small rounded body on that band. Identify P and Q. What proves that the thread is multicellular?
 Solution
-The cross walls show a filament made of cells in a row. The coiled ribbon inside each cell is the characteristic spiral chloroplast.
+P is a spiral chloroplast, where photosynthesis occurs. Q is a pyrenoid, around which starch accumulates. Cross walls divide the thread into separate cells. Counting turns of the chloroplast would give the wrong cell count.
 
 2. HOW SPIROGYRA REPRODUCES
 If a filament breaks into pieces and each piece grows into a new filament, the process is fragmentation. It is asexual because no gametes fuse. During conjugation, two adjacent filaments may form connecting tubes. The contents of a cell in one filament pass through a tube and fuse with the contents of a cell in the other. The fused cell forms a thick-walled zygospore, which can later germinate and give rise to a new filament.
 
-Sketch the two filaments as rows and the tubes as short bridges between them. In a conjugation diagram, empty cells on one side and thick-walled zygospores on the other help you work out the direction in which the contents moved.
+Follow the bridges between the two Spirogyra filaments.
+
+The bridges are conjugation tubes. The ladder-like arrangement is called scalariform conjugation. In a conjugation diagram, empty cells on one side and thick-walled zygospores on the other help you work out the direction in which the contents moved.
 
 Example (iii)
 A filament breaks into three pieces and each develops into a new filament. What process has taken place?
@@ -639,12 +646,12 @@ Solution
 Fragmentation. The pieces grow into filaments without fusion of gametes.
 
 Example (iv)
-One row in a conjugation diagram has empty cells, while the other row has zygospores. What happened between the rows?
+Three cells in the upper filament are empty. Each is joined by a tube to a lower cell containing a thick-walled body. Which way did the contents move? How many original cells contributed to the three bodies?
 Solution
-Cell contents left the cells that now look empty. They crossed the tubes and fused with the contents of cells in the other row, where the zygospores formed.
+Contents moved down through the tubes. Each lower cell supplied its own contents as well. Number of contributing cells = number of zygospores × 2 = 3 × 2 = 6. Fusion of two cell contents distinguishes conjugation from a broken filament growing into new pieces.
 
 3. HOW TO RECOGNISE A MOSS OR A LIVERWORT
-Mosses and liverworts are bryophytes. A moss such as Brachymenium has a leafy-looking green shoot. A common liverwort such as Marchantia has a flat, branching thallus. Both have rhizoids for anchorage. Their green bodies lack true roots and the well-developed vascular tissue for conducting water and food found in a fern. Small, thin bodies can absorb water across their surfaces. These features help explain why many bryophytes grow in moist places.
+Mosses and liverworts are bryophytes. A moss such as Brachymenium has a leafy-looking green shoot. A common liverwort such as Marchantia has a flat, branching thallus. Both have rhizoids for anchorage. Rhizoids can also help take up water, but much of the water enters across the exposed plant surface. Their green bodies lack true roots and the well-developed vascular tissue for conducting water and food found in a fern. Water has only a short distance to travel in a thin shoot. Without the long conducting tubes of a fern, supplying the top of a tall shoot would be difficult. This helps explain the small size of most mosses.
 
 Moss leaf-like parts can look like the leaves of a fern from a distance. Check the whole body plan. A fern has true roots and conducting tissues in its organs. A moss has rhizoids and a much simpler conducting system.
 
@@ -659,7 +666,7 @@ Solution
 The leafy appearance alone is insufficient. A moss can have leafy shoots, rhizoids and a stalked capsule that releases spores. A seed plant produces seeds.
 
 4. BRYOPHYTE LIFE CYCLE AND THE NEED FOR WATER
-The green moss shoot or liverwort body is the gametophyte, the stage that produces gametes. For fertilisation, sperm swim through a film of water to the egg. The fertilised egg grows into a sporophyte attached to the gametophyte. In a moss, the sporophyte is often visible as a stalk with a capsule. The capsule produces spores. A spore can germinate into a thread-like early stage, from which leafy shoots develop. In Marchantia, some asexual reproduction also occurs through small bodies called gemmae, produced in cups on the thallus.
+The green moss shoot or liverwort body is the gametophyte, the stage that produces gametes. For fertilisation, sperm swim through a film of water to the egg. The fertilised egg grows into a sporophyte attached to the gametophyte. In a moss, the sporophyte is often visible as a stalk with a capsule. The capsule produces spores. A moss spore can grow into a branching green thread called a protonema. Buds on this thread grow into new leafy shoots. In Marchantia, small cups on the thallus contain multicellular buds called gemmae. A raindrop can splash a gemma out of its cup. It can grow into another thallus without fertilisation. This is asexual reproduction.
 
 Start with the green moss shoot and locate the capsule it supports.
 
@@ -675,7 +682,7 @@ A moss capsule releases spores on a dry day. Does that observation mean its sexu
 Solution
 No. Spore release and fertilisation are separate events. A film of water is needed for sperm to reach the egg at fertilisation.
 
-Alternation of generations means that two multicellular stages follow each other. The gametophyte produces gametes. Its male organ, the antheridium, produces sperm, while the archegonium contains an egg. Fertilisation starts the sporophyte generation. Meiosis in its capsule produces spores.
+Alternation of generations means that a gamete-producing plant and a spore-producing plant follow each other in a life cycle. The dominant generation is the more conspicuous, longer-lived one. In a moss it is the green gametophyte. The sporophyte stays attached and depends on it for nourishment. The gametophyte produces gametes. Its male organ, the antheridium, produces sperm, while the archegonium contains an egg. Fertilisation starts the sporophyte generation. Meiosis in its capsule produces spores.
 
 Example (ix)
 A moss shoot bears an unopened capsule on a stalk. Which generation would lose its immediate output if the capsule were destroyed? Could the green shoot still produce gametes?
@@ -695,6 +702,10 @@ Solution
 The capsule releases a spore produced by the sporophyte. The swimming cell is a sperm, a gamete produced by the gametophyte.
 
 DEFINITION OF TERMS
+Pyrenoid — A body within the chloroplast around which starch accumulates in Spirogyra.
+Protonema — The early thread-like stage that develops from a moss spore and bears buds.
+Dominant generation — The more conspicuous, longer-lived generation in the life cycle being compared.
+Meiosis — Cell division that halves the number of chromosome sets when spores form in mosses.
 Antheridium — Male reproductive organ that produces sperm in mosses and ferns.
 Archegonium — Female reproductive organ that contains the egg in mosses and ferns.
 Alga and filament — An alga is a photosynthetic organism without the true roots, stems and leaves of land plants. A filament is a thread formed by a row of cells, as in Spirogyra.
@@ -712,10 +723,10 @@ Capsule — The case on the moss stalk where spores form and from which they are
 Gemmae and gemma cups — Gemmae are small bodies that can grow into new liverworts without fertilisation. In Marchantia, the cups on the thallus hold the gemmae.
 
 QUICK UNDERSTANDING CHECK
-1. What shape is the chloroplast of Spirogyra? Answer: Spiral or ribbon-like.
+1. Where does starch accumulate in Spirogyra? Answer: Around pyrenoids on the spiral chloroplast.
 2. Which asexual process occurs when pieces of a Spirogyra filament grow separately? Answer: Fragmentation.
-3. Name a thalloid liverwort in the syllabus. Answer: Marchantia.
-4. What is the function of a moss capsule? Answer: It produces and releases spores.
+3. A small bud splashes out of a cup on a Marchantia thallus. What is it? Answer: A gemma. It can grow into another thallus without fertilisation.
+4. Which generation dominates in moss, and what does the attached capsule produce? Answer: The leafy gametophyte dominates. The capsule belongs to the sporophyte and produces spores.
 5. Why is a film of water important at fertilisation in mosses? Answer: Sperm swim through it to reach an egg.
 
 PRACTICE CONNECTION
@@ -744,7 +755,9 @@ On the underside of many mature fern fronds, small brown clusters are called sor
 
 Find a sorus on the frond, then look for a single sporangium in the close-up.
 
-Spores form by meiosis in the sporangia. Meiosis reduces the chromosome number from two sets to one. A released spore can germinate and grow into the small gametophyte.
+A chromosome is a structure containing DNA. In a typical fern, cells of the adult sporophyte have two sets of chromosomes. This is the diploid condition, written 2n. Inside a sporangium, a spore mother cell divides by meiosis. Each spore receives one set, the haploid condition written n.
+
+A spore germinates and grows by mitosis, a type of cell division that preserves the number of chromosome sets. The small plant it forms is therefore haploid too. It can make gametes by mitosis. Fertilisation brings two sets together again when a sperm nucleus fuses with an egg nucleus.
 
 Example (iii)
 What is the difference between a sorus and a sporangium?
@@ -752,28 +765,32 @@ Solution
 A sorus is a group of sporangia. Each sporangium is a case in which spores form.
 
 Example (iv)
-A fern frond has six sori. In a simplified diagram each sorus contains four sporangia. How many spore cases are shown, and why is this not the number of spores?
+A diagram shows six sori, each with four sporangia. In this model each sporangium releases 32 spores. How many cases and how many individual spores are represented?
 Solution
-There are 6 × 4 = 24 sporangia. Each sporangium is a case that can hold many spores, so counting cases does not count individual spores.
+Number of cases = number of sori × cases per sorus = 6 × 4 = 24. Total spores = cases × spores per case = 24 × 32 = 768. The diagram gives the number per case. You cannot calculate the spore total from the number of sori alone.
 
 3. FROM SPORE TO PROTHALLUS TO YOUNG FERN
 A fern spore grows into a small, green, often heart-shaped gametophyte called a prothallus. Its underside has rhizoids and reproductive organs. Antheridia produce sperm, and archegonia contain eggs. A film of water allows sperm to swim to an egg. After fertilisation the zygote grows into a young sporophyte on the prothallus. The young fern eventually grows independently.
+
+Read the underside of the fern prothallus from the notch to the rhizoids.
+
+In the drawing, the notch is the indentation between the two rounded lobes. The archegonia lie close to this notch. The antheridia lie nearer the fine rhizoids. Each rhizoid is a thread that anchors the prothallus. A rounded reproductive organ near a thread and the thread itself have different functions.
 
 Follow the fern through both generations.
 
 In a fern, the plant you usually see is the sporophyte. The gametophyte is the small prothallus. In a moss, the leafy green plant you usually see is the gametophyte. An attached stalk and capsule form the moss sporophyte. The name of each generation comes from what it produces. A gametophyte produces gametes, and a sporophyte produces spores. Follow the cycle from either point: a spore grows into a gametophyte, while the fusion of gametes starts a new sporophyte.
 
 Example (v)
-Where are gametes made in the fern life cycle?
+A label near the notch points to an organ containing an egg. Another near the rhizoids points to a rounded organ producing swimming cells. Name both organs. Which way must the swimming cells travel?
 Solution
-They are made on the prothallus, the gametophyte. Sperm form in antheridia and eggs are found in archegonia.
+The egg lies in an archegonium near the notch. The rounded organ is an antheridium. Sperm leave the antheridium and swim through a film of water towards the archegonium. The neighbouring rhizoids anchor the prothallus.
 
 Example (vi)
 A heart-shaped green body develops from a spore. A young fern later appears on it. Identify the two stages and the event between them.
 Solution
 The heart-shaped body is a gametophyte called the prothallus. Sperm and egg fuse there during fertilisation. The zygote grows into the young sporophyte.
 
-A fern prothallus and a green moss shoot look different but do the same reproductive job. Each is a gametophyte. To match generations across species, ask what the structure produces. A gamete must fuse with another gamete. A spore can begin growth without fusion.
+To compare two plants, look at what each stage produces. The leafy moss shoot and the fern prothallus both produce gametes. The attached moss sporophyte and the independent adult fern both produce spores. A moss and a fern therefore share alternation of generations even though different stages dominate.
 
 Example (vii)
 A small heart-shaped plant carries rhizoids and antheridia. A leafy plant nearby carries sori. Which one corresponds to the green shoot of a moss, and why?
@@ -803,11 +820,15 @@ Solution
 It is a fern. True roots and well-developed vascular tissue distinguish it from moss. Sori on fronds and reproduction by spores fit a fern, while the lack of seeds distinguishes it from seed plants.
 
 Example (xi)
-A label calls both a moss capsule stalk and a mature fern frond-bearing plant gametophytes. Which stage does each actually represent?
+In a model fern, a frond cell has 48 chromosomes. Find the numbers in a spore, a prothallus cell, a sperm and the first cell of the new fern. At which stage is the original number restored?
 Solution
-The attached moss stalk and capsule form the sporophyte because the capsule produces spores. The mature fern is also the sporophyte. Its sporangia produce spores. The gametophytes are the leafy moss shoot and, in the fern, the small prothallus.
+Haploid number = diploid number ÷ 2 = 48 ÷ 2 = 24. Meiosis produces spores with 24 chromosomes each. Mitosis maintains 24 in the prothallus and in its sperm and eggs. At fertilisation the sperm and egg nuclei unite. The zygote has 24 + 24 = 48 chromosomes and grows into the new sporophyte.
 
 DEFINITION OF TERMS
+Haploid (n) — Having one set of chromosomes, as in a fern spore.
+Diploid (2n) — Having two sets of chromosomes, as in a typical fern zygote.
+Mitosis — Division of a nucleus that normally preserves chromosome number.
+Rhizoid — Fine thread that helps anchor a fern prothallus.
 Alternation of generations — A life cycle in which a gamete-producing generation alternates with a spore-producing generation.
 Frond and leaflet — A frond is one whole fern leaf. In a divided frond, a leaflet is one of its smaller parts.
 Rhizome — A stem that usually grows sideways at or below the soil surface. In a fern, it gives rise to roots and fronds.
@@ -824,8 +845,8 @@ Fertilisation and zygote — Fertilisation is the joining of a sperm and an egg.
 QUICK UNDERSTANDING CHECK
 1. What is the horizontal stem of a fern called? Answer: The rhizome.
 2. What does a sorus contain? Answer: A group of sporangia.
-3. What is the fern gametophyte called? Answer: The prothallus.
-4. Which generation is the large fern that you usually see? Answer: The sporophyte.
+3. Which structure near the notch on a fern prothallus contains an egg? Answer: An archegonium.
+4. Which stage of a moss corresponds to the fern prothallus? Answer: The green moss gametophyte. Both produce gametes.
 5. Why does fern fertilisation need a film of water? Answer: Sperm swim through the water to reach an egg.
 
 PRACTICE CONNECTION
@@ -836,6 +857,8 @@ In a life-cycle question, follow the arrows and identify the event. A spore germ
     title: 'Seed Plants: Gymnosperms, Angiosperms and Life Spans',
     body: `1. WHY POLLEN AND SEEDS MATTER
 A bean seed has a young plant inside it. This embryo is protected by a seed coat and is supplied with food stored in the seed. A seed develops from an ovule after fertilisation, and it can carry the embryo through a period when growth is difficult. When conditions suit it, the seed may germinate. In many seeds, the water, oxygen and suitable temperature needed for germination are available only at certain times.
+
+A seed coat protects the embryo. Stored food supports the seedling before it has enough green leaf area to feed itself. Dispersal carries seeds away from the parent, reducing competition for light, space and water. A winged seed may travel in air. A fleshy fruit can attract an animal that carries its seeds elsewhere.
 
 Pollination is the transfer of pollen to a receptive part of a plant. In flowering plants that part is the stigma. A pollen tube can grow and deliver male cells so that fertilisation can occur. Fertilisation is the joining of gametes. Keep these events in order. Pollen arrives first, gametes join later, and the fertilised ovule develops into a seed.
 
@@ -866,7 +889,7 @@ A plant produces dry pods with seeds inside. Which part of the flower produced t
 Solution
 The ovary developed into the pod. Each seed developed from an ovule within that ovary.
 
-Spermatophyta is a traditional collective name for seed plants. Both major groups form pollen and ovules. The decisive difference appears before the seed matures. In flowering plants the ovule develops inside an ovary. In gymnosperms the ovule is exposed, often on a cone scale.
+Spermatophyta is a traditional name for all seed plants. Like mosses and ferns, seed plants have alternating generations. The large plant is the sporophyte. The tiny male gametophyte is the pollen grain, and the female gametophyte develops within the ovule. In flowering plants it is called the embryo sac. A plant can therefore show alternation of generations even when you see only one large plant.
 
 Example (v)
 A pine and a mango both form seeds. A fern and a pine both lack flowers. Which pair shares the more specific evidence of reproduction by seed?
@@ -881,9 +904,9 @@ Compare the likely leaf-vein patterns of a monocot and a dicot.
 A single clue can mislead because these patterns have exceptions. When several features are given, combine them. If a reliable seed section shows the cotyledons clearly, use their number first.
 
 Example (vi)
-A plant has parallel leaf veins and fibrous roots. Which group is a likely match?
+A specimen has six petals, parallel leaf veins and numerous fine roots of similar size. What does each clue suggest, and what would you expect to see in its embryo?
 Solution
-It is likely a monocot. Both features are common in monocots, including maize.
+Six is a multiple of three. Parallel veins and a fibrous root system also fit a monocot. The three clues agree, so expect one cotyledon in the embryo. A long narrow leaf on its own would be weaker evidence.
 
 Example (vii)
 A question gives a seed section with two cotyledons and a leaf sketch whose veins are hard to read. Which evidence should carry more weight?
@@ -893,6 +916,12 @@ The clearly visible cotyledons are more useful. Two seed leaves support classifi
 4. ANNUALS, BIENNIALS AND PERENNIALS
 Life-span groups tell you how long a plant takes to complete its life cycle or how long it persists. An annual, such as maize, generally completes germination, growth, flowering and seed production in one growing season, then dies. A biennial such as a typical carrot grows and stores food during its first growing season. It commonly flowers and produces seeds in the second season, then dies. A perennial such as a mango tree lives through more than two years and may flower in many seasons after maturity.
 
+Roots, stems and leaves are vegetative organs. Flowers are reproductive organs. A vegetative organ can help a plant survive a difficult season. This survival from one growing season to the next is called perennation.
+
+Locate the buds, nodes and roots of the ginger rhizome.
+
+The ginger you buy in a market is a rhizome, a horizontal underground stem. Look for nodes, the points where leaves attach and buds may occur. Buds can grow into new shoots using food stored in the stem. True roots grow from the rhizome. Its position underground tells you where it grows, while the nodes and buds tell you which organ it is.
+
 When looking at a plant in one season, ask what happens after it flowers. A perennial can lose leaves, or its shoots may die back, while living roots, stems or buds persist. One plant can carry both a life-span label and a structural label. Maize is a monocot by its seed structure and an annual by its life span.
 
 Example (viii)
@@ -901,9 +930,9 @@ Solution
 Biennial. It completes its life cycle over two growing seasons, with vegetative growth first and seed production in the next.
 
 Example (ix)
-Maize and a mango tree are both flowering plants. Why do they belong to different life-span groups?
+After a dry season, maize seedlings and ginger shoots appear in the same garden. The maize seedlings are attached to grains while the ginger shoots arise from old underground stems. Did both parent plants survive?
 Solution
-Maize is an annual because it completes its life cycle in one growing season. A mango tree is a perennial because it lives for many years and can fruit again.
+The maize plant completed its life cycle and died. Its seed contains a new individual. The ginger rhizome remained alive and produced shoots from existing buds. That survival is perennation. If separate pieces with buds grow into independent plants, the same type of stem also allows vegetative reproduction.
 
 CHALLENGE EXAMPLES
 
@@ -918,6 +947,11 @@ Solution
 The flowering plant can fertilise without an outside film of water. A pollen tube delivers the male cells towards the egg. The plant with sori is a fern, whose sperm swim to the egg in a surface film of water.
 
 DEFINITION OF TERMS
+Dispersal — Movement of seeds or fruits away from the parent plant.
+Perennation — Survival of a plant through an unfavourable season into another growing season.
+Rhizome — Horizontal stem usually growing at or below ground level, with nodes and buds.
+Node — Point on a stem where a leaf is or was attached.
+Embryo sac — Female gametophyte inside the ovule of a flowering plant.
 Spermatophyta — Traditional name for the group comprising gymnosperms and angiosperms.
 Ovule and seed — An ovule is a structure that contains the female reproductive stage. After fertilisation it can develop into a seed.
 Embryo and seed coat — The embryo is the young plant inside a seed. The seed coat is its protective outer covering.
@@ -937,9 +971,9 @@ Annual, biennial and perennial — An annual completes its life cycle in one gro
 QUICK UNDERSTANDING CHECK
 1. What is pollination in a flowering plant? Answer: Transfer of pollen to the stigma.
 2. What does a fertilised ovule develop into? Answer: A seed.
-3. Where are the ovules of a pine held? Answer: On the scales of a seed cone.
+3. What separates a pine ovule from a mango ovule in classification? Answer: The pine ovule is exposed on a cone scale. The mango ovule is enclosed in an ovary.
 4. How many cotyledons does a maize embryo have? Answer: One.
-5. What is a plant that completes its life cycle in one growing season called? Answer: An annual.
+5. How can you recognise an underground ginger stem? Answer: It bears nodes and buds that can produce shoots. Its true roots arise from the stem.
 
 PRACTICE CONNECTION
 Classify by a feature that answers the question. Use the ovary for gymnosperm versus angiosperm, the cotyledons for monocot versus dicot, and the number of growing seasons for life span.`
@@ -15691,6 +15725,12 @@ Compare each feature across the organisms in the question. Use branch points to 
         'Similar tasks can be performed by different structures. Compare body parts as well as the movement itself.')
     ],
     'biology-fungi': [
+      figure('Compare the stalked spore case with the thick-walled structure between two hyphae.', 'A stalked sporangium holding spores and a zygospore between two opposed hyphae.', 247, `<g text-anchor="middle" font-weight="bold"><text x="108" y="26">A · Sporangium</text><text x="335" y="26">B · Zygospore</text></g>
+<g stroke="#64416c" stroke-width="4" fill="none"><path d="M34 188H179M109 188V117"/><circle cx="109" cy="88" r="36" fill="#e9d9ee"/></g>
+<g fill="#653a68"><circle cx="109" cy="88" r="5"/><circle cx="128" cy="92" r="5"/><circle cx="91" cy="94" r="5"/><circle cx="112" cy="108" r="5"/><circle cx="100" cy="72" r="5"/><circle cx="122" cy="74" r="5"/></g>
+<path d="M230 180Q248 176 270 126L298 97L315 132L283 144Q256 186 230 193M440 180Q421 176 400 126L372 97L355 132L387 144Q414 186 440 193" fill="#e2c6b1" stroke="#915f44" stroke-width="2"/>
+<circle cx="335" cy="106" r="36" fill="#a36e42" stroke="#593628" stroke-width="7"/><circle cx="335" cy="106" r="28" fill="#edc694" stroke="#62381c" stroke-width="2"/>
+<g text-anchor="middle"><text x="108" y="225">One upright stalk</text><text x="335" y="225">Two hyphae meet</text></g>`, 'A contains many small spores. B is a thick-walled resting structure at the point of fusion.'),
       figure('Follow each structure from the surface to the spore case.',
         'Rhizopus with a round sporangium above and a vertical sporangiophore joining a horizontal stolon on the substrate surface. Rhizoids branch down into the substrate.',
         259, `
@@ -15715,15 +15755,14 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The stalk supports the cap. The gills underneath are spore-producing surfaces. The network of hyphae continues below the surface.')
     ],
     'biology-spirogyra-and-bryophytes': [
-      figure('Trace the spiral chloroplast inside one cell of the filament.',
-        'Three joined Spirogyra cells with cross walls between them and visible bands of a spiral chloroplast inside each cell.',
-        179, `
-        <rect x="28" y="65" width="404" height="65" rx="15" fill="#e9f4de" stroke="#466948" stroke-width="3"/>
-        <path d="M160 65V130 M297 65V130" stroke="#466948" stroke-width="3"/>
-        <path d="M38 106Q52 70 68 106T98 106T128 106T153 89 M168 106Q182 70 198 106T228 106T258 106T289 90 M304 106Q318 70 334 106T364 106T394 106T423 90" stroke="#418554" stroke-width="5" fill="none"/>
-        <path d="M160 65L141 32H75 M254 113L275 151H409" fill="none" stroke="#29495d" stroke-width="1.5"/>
-        <text x="74" y="27">Cross wall</text><text x="267" y="173">Spiral chloroplast</text>`,
-        'The filament consists of many cells. The cross walls separate neighbouring cells. A ribbon-like chloroplast coils inside each cell.'),
+      figure('Follow the bridges between the two Spirogyra filaments.', 'Three paired cells joined by conjugation tubes. Arrows show the earlier movement into the lower cells.', 270, `<g text-anchor="middle"><text x="230" y="23">Upper filament after transfer</text>
+<g transform="translate(0 0)"><path d="M20 38H160V98H103V158H160V225H20V158H77V98H20Z" fill="#e2f5db" stroke="#496847" stroke-width="2"/><path d="M90 79V143l-8 -10m8 10 8 -10" stroke="#1c5884" stroke-width="3" fill="none"/><ellipse cx="90" cy="191" rx="33" ry="24" fill="#dfb264" stroke="#7c4e26" stroke-width="5"/></g><g transform="translate(140 0)"><path d="M20 38H160V98H103V158H160V225H20V158H77V98H20Z" fill="#e2f5db" stroke="#496847" stroke-width="2"/><path d="M90 79V143l-8 -10m8 10 8 -10" stroke="#1c5884" stroke-width="3" fill="none"/><ellipse cx="90" cy="191" rx="33" ry="24" fill="#dfb264" stroke="#7c4e26" stroke-width="5"/></g><g transform="translate(280 0)"><path d="M20 38H160V98H103V158H160V225H20V158H77V98H20Z" fill="#e2f5db" stroke="#496847" stroke-width="2"/><path d="M90 79V143l-8 -10m8 10 8 -10" stroke="#1c5884" stroke-width="3" fill="none"/><ellipse cx="90" cy="191" rx="33" ry="24" fill="#dfb264" stroke="#7c4e26" stroke-width="5"/></g>
+<text x="230" y="254">Lower filament with three zygospores</text></g>`, 'Each bridge connects two cells. The arrows show the direction in which the upper cell contents moved before fusion.'),
+      figure('Trace the spiral chloroplast inside one cell of the filament.', 'Two adjacent Spirogyra cells with a cross wall, spiral chloroplast and pyrenoids.', 234, `<rect x="12" y="68" width="436" height="104" rx="10" fill="#edf7de" stroke="#476942" stroke-width="3"/>
+<path d="M230 68V172" stroke="#476942" stroke-width="4"/>
+<g transform="translate(0 0)"><path d="M26 120Q49 53 73 120T120 120T167 120T214 120" fill="none" stroke="#30805c" stroke-width="12"/><g fill="#ffe8a8" stroke="#74532b" stroke-width="2"><circle cx="49" cy="87" r="7"/><circle cx="96" cy="153" r="7"/><circle cx="143" cy="87" r="7"/><circle cx="190" cy="153" r="7"/></g></g><g transform="translate(218 0)"><path d="M26 120Q49 53 73 120T120 120T167 120T214 120" fill="none" stroke="#30805c" stroke-width="12"/><g fill="#ffe8a8" stroke="#74532b" stroke-width="2"><circle cx="49" cy="87" r="7"/><circle cx="96" cy="153" r="7"/><circle cx="143" cy="87" r="7"/><circle cx="190" cy="153" r="7"/></g></g>
+<path d="M49 87V39H23M230 69V39H334M338 120L369 194H425" stroke="#2c4b64" fill="none" stroke-width="2"/>
+<text x="20" y="29">Pyrenoid</text><text x="239" y="29">Cross wall</text><text x="252" y="219">Spiral chloroplast</text>`, 'Each green band represents a coiled chloroplast. The small pale circles mark pyrenoids. Starch accumulates around them.'),
       figure('Start with the green moss shoot and locate the capsule it supports.',
         'A moss with a green leafy shoot and rhizoids below, and a raised capsule on an attached stalk. The shoot is the gametophyte. The stalk and capsule are the sporophyte.',
         264, `
@@ -15737,6 +15776,12 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The capsule and stalk make up the attached sporophyte. The green leafy shoot is the gametophyte.')
     ],
     'biology-ferns': [
+      figure('Read the underside of the fern prothallus from the notch to the rhizoids.', 'Heart-shaped fern gametophyte with egg-bearing organs near the notch, male organs lower down and rhizoids at its base.', 342, `<path d="M131 80C95 -23 -35 56 39 149Q93 209 131 278Q164 213 226 149C301 57 170 -25 131 80Z" fill="#cde8bc" stroke="#3c7547" stroke-width="3"/>
+<g fill="#f0be69" stroke="#7f5129" stroke-width="2"><path d="M101 100h6v14a9 9 0 1 1 -6 0Z"/><path d="M127 100h6v14a9 9 0 1 1 -6 0Z"/><path d="M153 100h6v14a9 9 0 1 1 -6 0Z"/></g>
+<g fill="#8976b7" stroke="#493a77" stroke-width="2"><circle cx="106" cy="193" r="8"/><circle cx="131" cy="193" r="8"/><circle cx="156" cy="193" r="8"/></g>
+<path d="M115 219Q76 245 59 303M122 225Q95 276 99 316M131 230Q146 288 127 324M143 224Q184 254 205 314M150 216Q213 239 222 284" fill="none" stroke="#80532e" stroke-width="2"/>
+<path d="M131 79L260 36H282M157 122H282M157 193H282M215 269H282" stroke="#26475d" stroke-width="1.8" fill="none"/>
+<text x="291" y="42">Notch</text><text x="291" y="127">Archegonia</text><text x="291" y="198">Antheridia</text><text x="291" y="274">Rhizoids</text>`, 'Orange structures contain eggs. Purple structures produce sperm. The brown threads provide anchorage.'),
       figure('Find a sorus on the frond, then look for a single sporangium in the close-up.',
         'An underside leaflet dotted with sori. A close-up of one sorus contains several sporangia.',
         204, `
@@ -15762,6 +15807,14 @@ Compare each feature across the organisms in the question. Use branch points to 
         'The young sporophyte grows into the adult fern. The spore links the adult sporophyte to the gametophyte. Fertilisation starts the next sporophyte.')
     ],
     'biology-seed-plants': [
+      figure('Locate the buds, nodes and roots of the ginger rhizome.', 'Ginger with a horizontal underground stem, buds, nodes, true roots and a leafy shoot.', 291, `<rect x="10" y="103" width="440" height="178" rx="9" fill="#faf0dd"/><path d="M10 103H450" stroke="#996837" stroke-width="2"/>
+<path d="M83 161Q64 91 85 22Q105 74 95 160M84 90Q24 74 25 32Q81 52 84 90M89 77Q101 25 158 17Q127 67 89 77" fill="#92c480" stroke="#387645" stroke-width="2"/>
+<path d="M81 185Q51 218 43 269M82 185Q92 226 62 254M151 194Q120 227 113 266M155 187Q165 221 178 257M217 180Q214 224 248 252M223 180Q259 217 268 241" stroke="#81502b" stroke-width="3" fill="none"/>
+<path d="M38 155Q54 130 85 144Q113 126 151 146Q181 125 218 141Q280 118 280 158Q283 183 220 186Q177 208 151 193Q119 204 84 188Q28 204 38 155Z" fill="#eabc71" stroke="#915827" stroke-width="3"/>
+<path d="M85 144Q65 161 84 188M151 146Q138 168 151 193M218 141Q205 163 220 186" stroke="#905a34" stroke-width="4" fill="none"/>
+<path d="M203 141Q205 124 222 116L224 141Z" fill="#99cc73" stroke="#42754a" stroke-width="2"/>
+<path d="M92 77H287M217 125L269 112H287M145 165L268 151H287M235 170L273 193H287M237 242H287" fill="none" stroke="#2a4b64" stroke-width="1.8"/>
+<text x="295" y="82">Leafy shoot</text><text x="295" y="118">Bud</text><text x="295" y="156">Node</text><text x="295" y="199">Rhizome</text><text x="295" y="248">True roots</text>`, 'The swollen horizontal stem stores reserves. Buds give rise to shoots, while the thinner roots grow down into the soil.'),
       figure('Compare where the ovules are held in a pine cone and in a flower.',
         'A pine cone scale supports an ovule on its surface. A flower ovary encloses ovules within its wall.',
         220, `
