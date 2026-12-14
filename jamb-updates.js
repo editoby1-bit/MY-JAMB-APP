@@ -23,19 +23,19 @@
     const news=document.getElementById('bsNewsText');
     if(news && !items.length)news.textContent=(notices.find(([until])=>today<=until)||[0,'Check JAMB for the latest examination and admission updates.'])[1];
   }
-  let items=[], index=0, paused=false, sliding=false;
+  let items=[{title:'Check JAMB for official UTME registration and examination updates.'},{title:'Prepare with topic lessons and timed practice on Better Scores.'},{title:'Visit the official JAMB website for examination and admission notices.'}], index=0, paused=false, sliding=false;
   const news=document.getElementById('bsNewsText');
   const strip=news?.closest('.bs-news');
   if(news){const viewport=document.createElement('div');viewport.className='bs-news-viewport';news.before(viewport);viewport.append(news);}
   const key='bs-official-news-v1';
-  function accept(data){if(!Array.isArray(data?.items))return;const next=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,8);if(next.length){items=next;index=0;show();}}
+  function accept(data){if(!Array.isArray(data?.items))return;const next=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,8);if(next.length){items=[...next,...(next.length<2?[{title:'Visit the official JAMB website for examination and admission notices.'}]:[])];index=0;show();}}
   function show(){if(!news||!items.length)return;news.textContent=items[index].title;news.classList.remove('bs-news-flip');void news.offsetWidth;news.classList.add('bs-news-flip');}
   function advance(){if(items.length<2||sliding)return;const next=()=>{index=(index+1)%items.length;news?.classList.remove('bs-news-exit');show();sliding=false;};if(!news||matchMedia('(prefers-reduced-motion: reduce)').matches){next();return;}sliding=true;news.classList.remove('bs-news-flip');news.classList.add('bs-news-exit');setTimeout(next,400);}
   try{accept(JSON.parse(localStorage.getItem(key)||'null'));}catch{}
   async function load(){try{const r=await fetch('https://editoby-api.vercel.app/api/jamb-news',{signal:AbortSignal.timeout(12000)});if(!r.ok)return;const data=await r.json();accept(data);try{localStorage.setItem(key,JSON.stringify(data));}catch{}}catch{}}
   if(strip){const btn=document.createElement('button');btn.type='button';btn.className='bs-news-pause';btn.textContent='Pause';btn.onclick=()=>{paused=!paused;btn.textContent=paused?'Play':'Pause';};strip.append(btn);const next=document.createElement('button');next.type='button';next.className='bs-news-pause';next.textContent='›';next.setAttribute('aria-label','Next headline');next.onclick=advance;strip.append(next);}
-  load();setInterval(load,1800000);
-  setInterval(()=>{if(!paused&&!document.hidden&&!strip?.matches(':hover,:focus-within')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)advance();},9500);
+  show();load();setInterval(load,1800000);
+  setInterval(()=>{if(!paused&&!document.hidden&&!strip?.matches(':hover'))advance();},9500);
   refresh();
   setInterval(refresh,60000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
