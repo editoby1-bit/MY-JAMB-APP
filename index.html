@@ -96,8 +96,8 @@
 @media(max-width:600px){.bs-today{font-size:11px}.bs-news{flex-wrap:wrap}.bs-news #bsNewsText{flex:1;min-width:130px}.bs-news a{margin-left:0}}
 body:has(#quizScreen.active) .bs-today{display:none}
 </style>
-<script defer src="jamb-updates.js?v=live-feed-20261214"></script>
-<style>.bs-news #bsNewsText{flex:1;overflow-wrap:anywhere}.bs-news-flip{animation:bsNewsIn .35s ease-out}@keyframes bsNewsIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.bs-news-pause{background:transparent;border:1px solid #d8dfd4;border-radius:6px;padding:4px 7px;color:#145c49;cursor:pointer;font:inherit}@media(prefers-reduced-motion:reduce){.bs-news-flip{animation:none}}</style></head>
+<script defer src="jamb-updates.js?v=horizontal-news-20261214"></script>
+<style>.bs-news #bsNewsText{flex:1;overflow-wrap:anywhere}.bs-news-flip{animation:bsNewsIn .65s cubic-bezier(.2,.75,.25,1)}@keyframes bsNewsIn{from{opacity:0;transform:translateX(100%)}to{opacity:1;transform:translateX(0)}}.bs-news-pause{background:transparent;border:1px solid #d8dfd4;border-radius:6px;padding:4px 7px;color:#145c49;cursor:pointer;font:inherit}@media(prefers-reduced-motion:reduce){.bs-news-flip{animation:none}}</style><style>.bs-news-viewport{flex:1;min-width:0;overflow:hidden}.bs-news-viewport #bsNewsText{display:block}.bs-news-exit{animation:bsNewsOut .4s ease-in forwards!important}@keyframes bsNewsOut{to{transform:translateX(-100%);opacity:0}}@media(prefers-reduced-motion:reduce){.bs-news-exit{animation:none!important}}</style></head>
 <body>
   <div id="app">
 
