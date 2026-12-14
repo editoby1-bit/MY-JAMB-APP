@@ -1853,7 +1853,10 @@
     const dock = document.getElementById('kpSelectionDock');
     if (dock) dock.hidden = true;
     const subjects = Object.entries(JambContent.manifest.subjects).filter(([, info]) => info.lessons);
-    body.innerHTML = '<p class="jqc-sub">Choose a subject to explore its Key Points.</p><div class="kp-subject-grid">' + subjects.map(([id, info]) => '<button type="button" class="kp-subject-tile" data-kp-subject="' + escHtml(id) + '"><strong>' + escHtml(fmt(id)) + '</strong><span>' + Number(info.lessons) + ' lessons</span></button>').join('') + '</div>';
+    const order = ['english','mathematics','biology','chemistry','physics','government','literature','crs','economics','accounting','commerce'];
+    const symbols = {english:'Aa',mathematics:'∑',biology:'🧬',chemistry:'⚗',physics:'⚛',government:'⚖',literature:'📖',crs:'✝',economics:'↗',accounting:'▤',commerce:'◇'};
+    subjects.sort(([a],[b]) => (order.includes(a)?order.indexOf(a):99)-(order.includes(b)?order.indexOf(b):99));
+    body.innerHTML = '<div class="kp-library-intro"><div><small>YOUR STUDY LIBRARY</small><h3>Master one topic at a time.</h3><p>Choose a subject and start learning.</p></div><div class="kp-library-total"><strong>' + subjects.reduce((n,[,info])=>n+Number(info.lessons),0) + '</strong><span>lessons</span></div></div><div class="kp-subject-grid">' + subjects.map(([id, info]) => '<button type="button" class="kp-subject-tile" data-kp-subject="' + escHtml(id) + '"><span class="kp-tile-symbol" aria-hidden="true">' + escHtml(symbols[id] || '▧') + '</span><strong>' + escHtml(id === 'crs' ? 'CRS' : fmt(id)) + '</strong><span class="kp-tile-count">' + Number(info.lessons) + ' lessons</span></button>').join('') + '</div>';
     body.querySelectorAll('[data-kp-subject]').forEach(button => button.onclick = () => {
       sel.value = button.dataset.kpSubject;
       renderKeyPoints();
