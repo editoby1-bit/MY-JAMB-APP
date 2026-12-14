@@ -132,3 +132,9 @@ Review one batch at a time and wait for the user to check it before starting the
 [Batch 1, lessons 1–4](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=1&v=batch1-depth-20261214) covers germination and dormancy, plant and animal cells, levels of organisation, and the traditional Monera and Protista groups. Follow the coverage from each explanation to the labelled figure, worked problem, glossary and quick checks. Lesson 4 begins syllabus topic A2 even though it is in review Batch 1.
 
 Checked the 6, 23, 16 and 34 mapped practice records respectively, retaining existing scoring rulings. The four lessons have 44 worked examples, 20 quick checks and 10 figures. The other 104 lessons and their diagrams were unchanged. Compare rendered example counts with the authored examples in each lesson, as some lessons have more than ten.
+
+### Biology lesson-by-lesson review · Batch 2 · 14 December 2026
+
+[Batch 2, lessons 5–8](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=2&v=batch2-depth-20261214) covers fungi, Spirogyra and bryophytes, ferns and seed plants. The second review counted 42 practice records (11, 14, 6 and 11 respectively). This supersedes the earlier count of 41 for Batch 2. Count from TEACH_TOPICS.biology.of using the question key so that Biology 2010 Q4 is included even without an inline lesson ID.
+
+Revised the worked solutions and checks. Added four figures showing Rhizopus reproductive structures, Spirogyra conjugation, the underside of a fern prothallus and the ginger rhizome. Redrew the Spirogyra filament with pyrenoids. Verified 44 examples, 12 figures and 20 quick checks. Preserve the existing multiple-answer and corrected rulings. Wait for the user's review before starting Batch 3.
