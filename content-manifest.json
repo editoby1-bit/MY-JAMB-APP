@@ -2798,8 +2798,8 @@
       "bytes": 1560
     },
     "key-points-review-biology.js": {
-      "sha256": "43007f73ce9636029ba87cc1e01234dc11edb0bd7eebce4b38a18b8a8b0378be",
-      "bytes": 1517892
+      "sha256": "fb0b6765f7d081e7b88047d2f39ddc6ceeab62a953e0591da87f47e88aa984d0",
+      "bytes": 1530180
     },
     "teach/biology-topics.js": {
       "sha256": "81b98b6f7d83baa4e2983eaceb616c2137e0601ad74914962c85a153a4579f44",
@@ -3814,5 +3814,5 @@
       "bytes": 767
     }
   },
-  "version": "249493c78faed480"
+  "version": "03f7b21cfc8588d0"
 }
