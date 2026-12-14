@@ -4178,6 +4178,27 @@ function accountingFinancialQuestionHtml(value) {
 
   // Staged server validation: advisory only until legacy and offline migration
   // is complete. Never revoke access on a network or deployment failure.
+  // The verification key must be pinned in the shipped application, never
+  // accepted from the credential response. Empty until deployment provisioning.
+  const PASS_PUBLIC_KEY_JWK = null;
+  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK) {
+    if (!publicKey || typeof token !== 'string' || token.length > 4096) return null;
+    try {
+      const parts = token.split('.');
+      if (parts.length !== 3 || parts.some(p => !/^[A-Za-z0-9_-]+$/.test(p))) return null;
+      const decode = p => Uint8Array.from(atob(p.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
+      const header = JSON.parse(new TextDecoder().decode(decode(parts[0])));
+      if (header.alg !== 'ES256' || header.kid !== 'pass-v1' || header.typ !== 'JWT') return null;
+      const key = await crypto.subtle.importKey('jwk', publicKey, {name:'ECDSA',namedCurve:'P-256'}, false, ['verify']);
+      const signature = decode(parts[2]);
+      if (signature.length !== 64 || !await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'}, key, signature, new TextEncoder().encode(parts[0]+'.'+parts[1]))) return null;
+      const claims = JSON.parse(new TextDecoder().decode(decode(parts[1])));
+      const now = Math.floor(Date.now()/1000);
+      if (claims.iss !== 'editoby-api' || claims.aud !== 'jamb' || claims.tier !== 'jamb' || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
+      return claims;
+    } catch { return null; }
+  }
+
   async function refreshPaidPassStatus() {
     const credentials = loadPref('jamb-paid-pass-credentials-v1');
     if (!credentials?.email || !credentials?.snapToken) return;
@@ -4192,7 +4213,12 @@ function accountingFinancialQuestionHtml(value) {
       const current = loadPref('jamb-paid-pass-credentials-v1');
       if (current?.email !== credentials.email || current?.snapToken !== credentials.snapToken) return;
       if (typeof status.active !== 'boolean') return;
+      const claims = status.active ? await verifyOfflinePass(status.credential) : null;
+      const latest = loadPref('jamb-paid-pass-credentials-v1');
+      if (latest?.email !== credentials.email || latest?.snapToken !== credentials.snapToken) return;
       savePref('jamb-paid-pass-status-v1', { active: status.active, expires: status.active ? status.expires : null, checkedAt: Date.now() });
+      if (claims) savePref('jamb-offline-pass-v1', status.credential);
+      else if (!status.active) savePref('jamb-offline-pass-v1', null);
     } catch { /* Offline and older backend deployments remain supported. */ }
   }
 
