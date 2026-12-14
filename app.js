@@ -4176,7 +4176,34 @@ function accountingFinancialQuestionHtml(value) {
     }
   }
 
+  // Staged server validation: advisory only until legacy and offline migration
+  // is complete. Never revoke access on a network or deployment failure.
+  async function refreshPaidPassStatus() {
+    const credentials = loadPref('jamb-paid-pass-credentials-v1');
+    if (!credentials?.email || !credentials?.snapToken) return;
+    try {
+      const response = await fetch(API_BASE + '/api/pass-status', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        cache: 'no-store', signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({ app: 'jamb', email: credentials.email, snapToken: credentials.snapToken })
+      });
+      if (!response.ok && response.status !== 401) return;
+      const status = await response.json();
+      const current = loadPref('jamb-paid-pass-credentials-v1');
+      if (current?.email !== credentials.email || current?.snapToken !== credentials.snapToken) return;
+      if (typeof status.active !== 'boolean') return;
+      savePref('jamb-paid-pass-status-v1', { active: status.active, expires: status.active ? status.expires : null, checkedAt: Date.now() });
+    } catch { /* Offline and older backend deployments remain supported. */ }
+  }
+
+  function rememberPaidPass(email, snapToken) {
+    if (typeof email !== 'string' || !email.trim() || typeof snapToken !== 'string' || !snapToken) return;
+    savePref('jamb-paid-pass-credentials-v1', { email: email.trim().toLowerCase(), snapToken });
+    void refreshPaidPassStatus();
+  }
+
   function initPaywall() {
+    void refreshPaidPassStatus();
     document.getElementById('jambPaywallClose')?.addEventListener('click', () => {
       document.getElementById('jambPaywall')?.classList.add('hidden');
     });
@@ -4302,7 +4329,7 @@ function accountingFinancialQuestionHtml(value) {
         const d = await res.json().catch(() => ({}));
         if (!d.restored) return fail(d.error || 'Could not restore. Please try again.');
         savePref(SK_ACCESS, { expires: d.expires, start: Date.parse(d.paidAt) || Date.now() });
-        if (d.snapToken) setSnapPass(d.snapToken, d.snapsLeft);
+        if (d.snapToken) { setSnapPass(d.snapToken, d.snapsLeft); rememberPaidPass(email, d.snapToken); }
         savePref(SK_TIER, d.tier || 'jamb');
         close();
         document.getElementById('jambPaywall')?.classList.add('hidden');
@@ -4347,6 +4374,7 @@ function accountingFinancialQuestionHtml(value) {
             return;
           }
           grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
+          rememberPaidPass(email, data.snapToken);
         })();
       }
     });
