@@ -138,3 +138,10 @@ Checked the 6, 23, 16 and 34 mapped practice records respectively, retaining exi
 [Batch 2, lessons 5–8](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=2&v=batch2-depth-20261214) covers fungi, Spirogyra and bryophytes, ferns and seed plants. The second review counted 42 practice records (11, 14, 6 and 11 respectively). This supersedes the earlier count of 41 for Batch 2. Count from TEACH_TOPICS.biology.of using the question key so that Biology 2010 Q4 is included even without an inline lesson ID.
 
 Revised the worked solutions and checks. Added four figures showing Rhizopus reproductive structures, Spirogyra conjugation, the underside of a fern prothallus and the ginger rhizome. Redrew the Spirogyra filament with pyrenoids. Verified 44 examples, 12 figures and 20 quick checks. Preserve the existing multiple-answer and corrected rulings. Wait for the user's review before starting Batch 3.
+
+
+### Biology lesson-by-lesson review · Batch 3 · 14 December 2026
+
+[Batch 3, lessons 9–12](https://editoby1-bit.github.io/MY-JAMB-APP/key-points-review-v2.html?subject=biology&batch=3&v=batch3-depth-20261214) covers Hydra and worms, annelids, arthropods and molluscs. The four lessons link to 51 practice records (12, 3, 33 and 3 respectively). Existing mappings and answer rulings remain unchanged.
+
+Revised definitions, worked solutions and quick checks. Added diagrams of tapeworm development along the body, the earthworm digestive tract, cockroach mouthparts and a four-animal identification key. Checked 44 examples, 12 figures and 20 quick checks. Wait for the user's review before starting Batch 4.
