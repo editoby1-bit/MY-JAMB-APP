@@ -1014,7 +1014,7 @@ Solution
 Follow the swelling over time. Development of a mouth and tentacles, followed by separation and independent activity, provides stronger evidence that it is a bud.
 
 3. FLATWORMS: WHY TAENIA HAS A HEAD WITH SUCKERS
-Flatworms belong to Platyhelminthes. They are flattened from back to belly and typically have bilateral symmetry. One main plane divides the body into left and right halves. In a tapeworm such as Taenia, the head-like end is the scolex. It anchors the worm to the host’s intestinal wall using suckers. In the pork tapeworm, Taenia solium, the scolex also has a crown of hooks. The body behind it has a chain of reproductive units called proglottids. These units look like segments but have a different organisation from an earthworm’s body rings.
+Flatworms belong to Platyhelminthes. Planaria is a free-living example, unlike the parasitic Taenia. Flatworms have three embryonic tissue layers but no fluid-filled body cavity between the gut and body wall; they are acoelomates. Flame cells help remove excess water and soluble wastes. They are flattened from back to belly and typically have bilateral symmetry. One main plane divides the body into left and right halves. In a tapeworm such as Taenia, the head-like end is the scolex. It anchors the worm to the host’s intestinal wall using suckers. In the pork tapeworm, Taenia solium, the scolex also has a crown of hooks. The body behind it has a chain of reproductive units called proglottids. These units look like segments but have a different organisation from an earthworm’s body rings.
 
 Trace the tapeworm from its scolex to the older proglottids.
 
@@ -1023,6 +1023,8 @@ Immediately behind the scolex is a narrow neck. New proglottids form there. As m
 Compare the feeding structures of Taenia and a roundworm.
 
 An endoparasite is a parasite that lives inside its host. In the usual life cycle of Taenia solium, the adult lives in the human small intestine. The pig usually carries the larval stage in its muscles. The human is the definitive host because the worm reaches sexual maturity there. The pig is an intermediate host because it supports a developing larval stage. In a question about the host, check which stage is being described.
+
+Eating undercooked pork containing larval cysts can lead to an adult intestinal tapeworm. Swallowing T. solium eggs from faecal contamination can instead cause cysticercosis, in which larvae develop in human tissues. Humans can therefore also act as accidental intermediate hosts. Cooking pork thoroughly and practising good sanitation address different routes of infection.
 
 The adult tapeworm has no mouth or gut. Its host has already broken food into small soluble molecules. These pass across the outer covering, called the tegument. The flattened body provides a large surface for absorption. The suckers and hooks hold the animal in place while the intestinal wall contracts.
 
@@ -1105,7 +1107,7 @@ When two animals look like worms, compare body shape, openings, segments and fee
     body: `1. RECOGNISING A SEGMENTED WORM
 An annelid is a worm whose body is divided into a series of segments. Earthworms and leeches belong to this group. Look along an earthworm from the mouth to the anus. The body has a repeated series of rings from front to back. Many of these external rings correspond to internal divisions. This repeated arrangement is segmentation, a key feature of Annelida. A roundworm may look similar at first because both bodies are long, but a roundworm lacks these repeated segment divisions.
 
-The gut has a space inside it through which food travels. Between the gut and the body wall lies a different space, the coelom. It is called a true body cavity because tissue derived from the middle embryonic layer lines it completely. Partitions divide it into compartments through much of the body. Fluid in the cavity supports the body and helps transfer the force of muscles. A closed circulatory system carries blood in vessels. The coelomic fluid helps with support and movement, while the blood transports materials around the body.
+The gut has a space inside it through which food travels. Between the gut and the body wall lies a different space, the coelom. It is called a true body cavity because tissue derived from the middle embryonic layer lines it completely. Partitions divide it into compartments through much of the body. Fluid in the cavity supports the body and helps transfer the force of muscles. A closed circulatory system carries blood in vessels. The coelomic fluid helps with support and movement, while the blood transports materials around the body. Muscular vessels and aortic arches help circulate blood through vessels to deliver oxygen and nutrients. Nephridia in many segments remove metabolic wastes and help regulate water and salts.
 
 The end with the mouth is the anterior end. The end with the anus is the posterior end. In a mature earthworm the thickened reproductive band, or clitellum, usually lies nearer the mouth. A leech also has a segmented body, but a typical leech uses suckers at the ends for attachment and movement.
 
@@ -1165,7 +1167,7 @@ Solution
 The observation shows faster infiltration. Open burrows alone could explain the result. To test the humus claim, compare organic matter in similar soils before and after the same period, keeping the supply of leaf litter alike.
 
 4. REPRODUCTION AND THE CLITELLUM
-A mature earthworm has a thickened band called the clitellum. Earthworms are hermaphrodites, so each individual has both male and female reproductive organs. They usually mate with another worm and exchange sperm. Later the clitellum produces a mucus ring that becomes a cocoon containing the eggs. Young worms develop inside and emerge resembling small adults.
+A mature earthworm has a thickened band called the clitellum. Earthworms are hermaphrodites, so each individual has both male and female reproductive organs. They usually mate with another worm and exchange sperm. Later the clitellum produces a mucus ring that becomes a cocoon containing the eggs. As the ring moves forward, eggs and stored sperm received from the partner enter it; fertilisation takes place in the cocoon. Young worms develop inside and emerge resembling small adults.
 
 Think of the sequence as mating and exchange, cocoon formation, development, and hatching. The band you see on the adult and the cocoon the adult leaves behind are different structures.
 
@@ -1232,6 +1234,15 @@ Water fleas, woodlice and barnacles are crustaceans. Most crustaceans have two p
 
 Insects are one group of arthropods. An adult insect normally has a head, thorax and abdomen, one pair of antennae and three pairs of legs on the thorax. Wings may be present. A spider has four pairs of walking legs and lacks antennae. Count the legs and find where they attach before relying on wings.
 
+Compare the major groups: insects have three pairs of legs and one pair of antennae; arachnids such as spiders and scorpions have four pairs of walking legs and no antennae; crustaceans such as crabs and crayfish usually have two pairs of antennae and variable numbers of legs. Centipedes have one pair of legs per leg-bearing trunk segment, while millipedes have two pairs on most trunk segments. Both have one pair of antennae.
+
+Insects exchange gases through spiracles, openings that lead into branching tracheae and fine tracheoles delivering oxygen to tissues. Malpighian tubules remove nitrogenous wastes from the body fluid into the gut and help conserve water.
+
+Example (additional)
+A specimen has two pairs of antennae and five pairs of walking legs. Is it an insect or a crustacean?
+Solution
+It fits a decapod crustacean such as a crayfish. An adult insect has only one pair of antennae and three pairs of legs.
+
 Trace the three body regions and the legs of an insect.
 
 Example (i)
@@ -1292,7 +1303,7 @@ Insects occupy many habitats for several reasons. A waxy outer layer reduces wat
 
 To tell a typical adult butterfly from a moth, look at the antennae first. Most butterflies have a small club at each tip. Many moths have tapering or feathery antennae. Many butterflies rest with wings together above the body, while many moths spread or fold theirs over the back. Exceptions occur, so use several clues.
 
-Bees and butterflies can carry pollen between flowers while visiting them for food. This helps many plants form seeds and fruits. Honey bees also produce honey and wax. Some flies help break down organic matter during their larval stage. Adult houseflies can contaminate exposed food. Some mosquitoes can transmit disease, and their immature stages also form part of freshwater food webs. Cockroaches can spoil stored food, while many wild species help break down dead material.
+Bees and butterflies can carry pollen between flowers while visiting them for food. This helps many plants form seeds and fruits. Honey bees also produce honey and wax. Some flies help break down organic matter during their larval stage. Adult houseflies can contaminate exposed food. Some mosquitoes can transmit disease, and their immature stages also form part of freshwater food webs. Infected female Anopheles mosquitoes transmit malaria parasites; some Aedes mosquitoes transmit yellow fever and dengue viruses. Houseflies can mechanically transfer disease-causing organisms from waste to food. The insect is a vector, not the pathogen itself. Cockroaches can spoil stored food, while many wild species help break down dead material.
 
 Ants, termites and honeybees live in organised colonies. In a honeybee colony, workers gather food and care for young, the queen lays eggs and males called drones mate with queens. Sharing these tasks is division of labour. Some bees and wasps live alone, so the name of the group alone cannot establish social behaviour.
 
@@ -1379,7 +1390,7 @@ Solution
 The squid has a mantle and a modified muscular foot, linking it to the snail. The crab has jointed limbs and a jointed external skeleton, placing it among arthropods. A hard outer covering alone would group the animals incorrectly.
 
 2. HOW A LAND SNAIL FEEDS AND BREATHES
-Many snails scrape food with a radula. It is a ribbon-like feeding structure with rows of tiny teeth. Imagine the surface of a leaf being scraped little by little. The radula prepares material for swallowing. In a typical air-breathing land snail, the mantle cavity acts as a lung. Air enters through a small opening, and exchange occurs over the moist surface inside. Many aquatic molluscs use gills instead. A mussel has two hinged shell halves called valves. It belongs to the bivalves. Its gills exchange gases and help collect suspended food particles. A mussel has no radula.
+Many snails scrape food with a radula. It is a ribbon-like feeding structure with rows of tiny teeth. Imagine the surface of a leaf being scraped little by little. The radula prepares material for swallowing. In a typical air-breathing land snail, the mantle cavity acts as a lung. Air enters through a small opening, and exchange occurs over the moist surface inside. Many aquatic molluscs use gills instead. A mussel has two hinged shell halves called valves. It belongs to the bivalves. Its gills exchange gases and help collect suspended food particles. A mussel has no radula. Snails and slugs belong to Gastropoda, mussels and oysters to Bivalvia, and squids and octopuses to Cephalopoda. Most molluscs have an open circulatory system, in which circulating fluid bathes organs in body spaces; cephalopods have a closed system with blood confined to vessels.
 
 The foot, radula and mantle cavity solve three different problems: moving, feeding and exchanging gases. A name may sound unfamiliar, but looking at where a structure sits and what it touches makes its job easier to remember.
 
@@ -1398,7 +1409,7 @@ Many land snails are hermaphrodites. Each has both male and female reproductive 
 
 In common land snails, young that hatch from fertilised eggs resemble small adults. This is direct development. Some marine molluscs pass through a free-swimming larval stage, so avoid applying the land snail’s life history to every mollusc.
 
-Some snails are reared or collected as food. In other settings, snails may feed on seedlings and damage crops. Some help break down dead plant material. The economic importance depends on the species and what it does in that setting.
+Some snails are reared or collected as food. In other settings, snails may feed on seedlings and damage crops. Some help break down dead plant material. The economic importance depends on the species and what it does in that setting. Certain freshwater snails act as intermediate hosts of Schistosoma, the parasitic flatworm responsible for schistosomiasis. Infective larvae released by these snails can penetrate human skin during contact with contaminated freshwater.
 
 Example (vi)
 A land snail hatches from an egg looking like a miniature adult. What term describes this development?
@@ -1412,6 +1423,8 @@ Feeding damage can reduce the first farmer’s crop yield. Edible snails can pro
 
 4. COMPARE BODY PLANS FEATURE BY FEATURE
 A useful comparison asks the same questions of each animal. Is the body radially or bilaterally arranged? Are there segments? How does the animal move and feed? Hydra has tentacles and one digestive opening. Taenia is flattened and absorbs food without a gut. A roundworm has a complete gut and an unsegmented, cylindrical body. An earthworm has true segments and a complete gut. A cockroach combines segmentation with a jointed exoskeleton and appendages. A snail has a mantle and muscular foot.
+
+Compare internal organisation as well: Hydra has radial symmetry and a digestive cavity with one opening; flatworms are bilaterally symmetrical acoelomates (Taenia lacks a gut, but Planaria has an incomplete gut); roundworms have a pseudocoelom and a complete gut; earthworms have a true coelom, segmentation and a complete gut. Arthropods and molluscs also have a true coelom, although it is reduced and the main body space in most is a haemocoel. These comparisons show increasing structural specialisation in particular features, not a single ladder of living species.
 
 These features show different ways invertebrates solve problems such as movement or feeding. Some groups have more specialised structures for a particular job. The examples are comparisons of living groups, not a sequence of one named modern animal turning into another.
 
