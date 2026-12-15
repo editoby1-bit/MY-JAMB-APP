@@ -5508,12 +5508,20 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       }
 
       const requestProfile = state.currentUser;
-      const res = await fetch(API_BASE + '/api/challenge', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'join', code, student: requestProfile, participantAuth: true, participantToken: challengeCredentials(code, requestProfile).participantToken }),
-      });
-      const data = await res.json().catch(() => ({}));
+      const payload = JSON.stringify({ action: 'join', code, student: requestProfile, participantAuth: true, participantToken: challengeCredentials(code, requestProfile).participantToken });
+      let res, data;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        if (state.currentUser !== requestProfile) return;
+        res = await fetch(API_BASE + '/api/challenge', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          signal: AbortSignal.timeout(8000),
+        });
+        data = await res.json().catch(() => ({}));
+        if (res.status !== 409 || data.alreadyCompleted || data.error !== 'Challenge changed. Refresh and retry.') break;
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1) + Math.random() * 200));
+      }
       if (res.ok && data.ok) rememberChallengeCredentials(code, requestProfile, data);
       if (state.currentUser !== requestProfile) return; // do not apply a response to a different active profile
       if (!res.ok || !data.ok) {
@@ -5533,7 +5541,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         showInfoToast(res.status === 410 ? 'This challenge has ended.'
           : data.error === 'Challenge not found or expired'
           ? 'Challenge not found — check the code and try again.'
-          : 'Could not join challenge — check your connection and try again.');
+          : (data.error || 'Could not join challenge — check your connection and try again.'));
         return;
       }
       _currentChallengeCode = code;
