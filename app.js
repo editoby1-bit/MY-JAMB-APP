@@ -5303,19 +5303,28 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function deleteJambChallenge(code, silent = false) {
     if (!silent) {
       const ok = await showConfirmModal(`Delete challenge ${code}? Anyone with the code will no longer be able to join.`, 'Delete', 'Cancel');
-      if (!ok) return;
+      if (!ok) return false;
     }
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'end_challenge', code, hostSecret: challengeCredentials(code, state.currentUser).hostSecret }),
+        signal: AbortSignal.timeout(8000),
       });
-    } catch (err) { /* still remove locally even if the network call fails */ }
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.error || 'Could not end challenge. Please retry.');
+      }
+    } catch (err) {
+      showInfoToast(err.message || 'Could not end challenge. Please retry.');
+      return false;
+    }
     const challenges = loadPref(QC_STORE, {});
     if (challenges[code]) { challenges[code].ended = true; savePref(QC_STORE, challenges); }
     renderJambPendingChallenges();
     refreshJambChallengeBadgeState();
+    return true;
   }
 
   // Credentials are scoped to the local profile and challenge, not shared challenge data.
@@ -5369,7 +5378,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const mine = getMyChallenges();
     if (mine.length >= MAX_PENDING_CHALLENGES) {
       const oldest = mine[mine.length - 1];
-      await deleteJambChallenge(oldest.code, true);
+      if (!await deleteJambChallenge(oldest.code, true)) return;
     }
 
     const subjectBoxes = [...document.querySelectorAll('#jambQcSubjects input:checked')].map(i => i.value);
@@ -5668,7 +5677,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (!_currentChallengeCode) return;
     const ok = await showConfirmModal('End this challenge for everyone? Nobody will be able to join or continue it.', 'End Challenge', 'Cancel');
     if (!ok) return;
-    await deleteJambChallenge(_currentChallengeCode);
+    if (!await deleteJambChallenge(_currentChallengeCode, true)) return;
     clearInterval(_waitingRoomTimer);
     clearInterval(_waitingRoomCountdownTicker);
     document.getElementById('jambQuizModal')?.classList.add('hidden');
