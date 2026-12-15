@@ -511,7 +511,9 @@ body:has(#quizScreen.active) .bs-today{display:none}
                 <p class="sw-instruction">📌 <strong>Write your solution on paper, then tap Snap.</strong> Answer options unlock after AI checks your method.</p>
                 <div class="sw-subjects-note" id="swSubjectsNote"></div>
                 <button class="sw-snap-btn" id="swSnapBtn">📸 Snap My Working</button>
+                <button type="button" class="sw-snap-btn" id="swGalleryBtn">Choose existing photo</button>
                 <input type="file" id="swFileInput" accept="image/*" capture="environment" style="display:none"/>
+                <input type="file" id="swGalleryInput" accept="image/*" style="display:none"/>
                 <div class="sw-result hidden" id="swResult">
                   <div class="sw-result-head" id="swResultHead"></div>
                   <div class="sw-result-feedback" id="swResultFeedback"></div>
@@ -882,7 +884,7 @@ body:has(#quizScreen.active) .bs-today{display:none}
     </div>
 
     <!-- SHOW WORKING PROCESSING -->
-    <div id="swProcessing" class="sw-processing hidden">
+    <div id="swProcessing" class="sw-processing hidden" role="status" aria-live="polite">
       <div class="sw-processing-inner">
         <div class="sw-spinner"></div>
         <div class="sw-processing-title">Checking your working...</div>
