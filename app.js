@@ -215,7 +215,7 @@
     if (!token) return 0;
     try {
       const r = await fetch(SNAP_API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ checkSnaps: true, snapToken: token }) });
+        body: JSON.stringify({ checkSnaps: true, snapToken: token }), signal: AbortSignal.timeout(10000) });
       const d = await r.json();
       if (typeof d.snapsLeft === 'number') { setSWLeft(d.snapsLeft); return d.snapsLeft; }
     } catch {}
@@ -6061,7 +6061,10 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       } catch { retryMessage = 'Connection interrupted. Your assessment may still be processing.'; }
       finally { if (proc) proc.classList.add('hidden'); }
       if (state.currentQuestions[state.currentIndex] !== q || Date.now()-started > 15*60*1000) return;
-      if (!confirm(retryMessage + '\n\nRetry the exact same photo?')) return;
+      if (!confirm(retryMessage + '\n\nRetry the exact same photo? This avoids another deduction for an already completed assessment. If you cancel, your balance will be checked again.')) {
+        void syncSWCredits();
+        return;
+      }
       await new Promise(resolve=>setTimeout(resolve,3000));
     }
     } finally {
