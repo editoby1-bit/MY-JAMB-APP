@@ -18,6 +18,19 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
       });
     }
     await open();
+    assert.equal(await page.evaluate(() => document.querySelectorAll('script:not([src])').length), 0);
+    assert.equal(await page.evaluate(async () => {
+      const names = await caches.keys();
+      for (const name of names.filter(n => n.startsWith('jamb-app-'))) {
+        if (await (await caches.open(name)).match(new URL('startup-recovery.js?v=1', document.baseURI))) return true;
+      }
+      return false;
+    }), true, 'Startup recovery must be precached');
+    assert.equal(await page.evaluate(() => {
+      const meta = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
+      return meta?.content.includes("object-src 'none'") && meta.content.includes("base-uri 'self'");
+    }), true);
+    console.log('PASS external recovery script is precached and baseline CSP is present');
     await page.locator('#subjectSelect').selectOption('mathematics');
     assert.match(await page.locator('#subjectOfflineStatus').textContent(), /downloaded and saved for offline use/);
     assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), false);
