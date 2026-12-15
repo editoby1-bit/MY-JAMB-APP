@@ -5417,6 +5417,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'create', code, subject: subjectLabel, subjects: subjectBoxes, subjectRanges,
+          participantAuth: loadPref('jamb-secure-challenges-preview-v1', false) === true,
           count: selected.length, questions: selected, creator: state.currentUser,
           time: duration, syncMode, scheduledStartAt,
         }),
