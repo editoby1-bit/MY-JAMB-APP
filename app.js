@@ -5640,13 +5640,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function removeJambParticipant(name) {
     if (!_currentChallengeCode) return;
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'remove_participant', code: _currentChallengeCode, student: name, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not remove participant — check your connection.');
+      showInfoToast(err.message || 'Could not remove participant — check your connection.');
     }
   }
 
@@ -5665,13 +5669,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const btn = document.getElementById('jambReadyBtn');
     if (btn) { btn.disabled = true; btn.textContent = '✅ Waiting for others…'; }
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'mark_ready', code: _currentChallengeCode, student: state.currentUser, participantToken: challengeCredentials(_currentChallengeCode, state.currentUser).participantToken }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not mark ready — check your connection.');
+      showInfoToast(err.message || 'Could not mark ready — check your connection.');
       if (btn) { btn.disabled = false; btn.textContent = "✅ I'm Ready"; }
     }
   }
@@ -5679,13 +5687,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function forceStartJambChallenge() {
     if (!_currentChallengeCode) return;
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'force_start', code: _currentChallengeCode, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not start — check your connection.');
+      showInfoToast(err.message || 'Could not start — check your connection.');
     }
   }
 
