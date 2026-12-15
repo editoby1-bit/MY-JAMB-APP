@@ -5959,38 +5959,59 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     handler.openIframe();
   }
 
-  function handleSWFile(e) {
+  let swBusy = false;
+  async function handleSWFile(e) {
     const file = e.target.files?.[0];
-    if (!file) return;
     e.target.value = '';
-    compressForSW(file).then(sendWorkingToMark).catch(err => {
-      console.error(err);
-      alert('Could not process image. Please try again.');
+    if (!file || swBusy) return;
+    const q = state.currentQuestions[state.currentIndex];
+    if (!q) return;
+    swBusy = true;
+    try {
+      if (file.size > 25 * 1024 * 1024) throw Error('Choose a photo smaller than 25 MB.');
+      const photo = await compressForSW(file);
+      if (state.currentQuestions[state.currentIndex] !== q) return;
+      if (await confirmSWPhoto(photo) && state.currentQuestions[state.currentIndex] === q) await sendWorkingToMark(photo);
+    } catch(err) { alert(err.message || 'Could not process image. Please try again.'); }
+    finally { swBusy = false; }
+  }
+
+  function confirmSWPhoto(photo) {
+    return new Promise(resolve => {
+      const dialog = document.createElement('dialog');
+      dialog.style.cssText = 'max-width:min(92vw,460px);width:100%;border:0;border-radius:16px;padding:16px;color:inherit;background:var(--card-bg,#fff)';
+      dialog.innerHTML = '<h3>Review your working</h3><p>Make sure every step is readable. Submitting uses one snap if successfully assessed.</p><img alt="Your working preview" style="width:100%;max-height:55vh;object-fit:contain"><div style="display:flex;gap:12px;margin-top:12px"><button type="button">Retake</button><button type="button">Submit working</button></div>';
+      dialog.querySelector('img').src = 'data:image/jpeg;base64,' + photo.base64;
+      const finish = value => { dialog.close(); dialog.remove(); resolve(value); };
+      const buttons = dialog.querySelectorAll('button');
+      buttons[0].onclick = () => finish(false);
+      buttons[1].onclick = () => finish(true);
+      dialog.addEventListener('cancel', e => { e.preventDefault(); finish(false); });
+      document.body.append(dialog);
+      dialog.showModal();
     });
   }
 
-  function compressForSW(file) {
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onerror = reject;
-      reader.onload = ev => {
-        const img = new Image();
-        img.onerror = reject;
-        img.onload = () => {
-          const canvas = document.createElement('canvas');
-          let w = img.width, h = img.height;
-          if (w > 900) { h = Math.round(h * 900/w); w = 900; }
-          canvas.width = w; canvas.height = h;
-          const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#fff';
-          ctx.fillRect(0, 0, w, h);
-          ctx.drawImage(img, 0, 0, w, h);
-          resolve({ base64: canvas.toDataURL('image/jpeg', 0.8).split(',')[1], mediaType: 'image/jpeg' });
-        };
-        img.src = ev.target.result;
-      };
-      reader.readAsDataURL(file);
-    });
+  async function compressForSW(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      if (Math.min(img.naturalWidth,img.naturalHeight) < 320) throw Error('Photo is too small. Take a clearer photo.');
+      const scale = Math.min(1, 1800 / Math.max(img.naturalWidth,img.naturalHeight));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(img.naturalWidth * scale);
+      canvas.height = Math.round(img.naturalHeight * scale);
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#fff'; ctx.fillRect(0,0,canvas.width,canvas.height);
+      ctx.drawImage(img,0,0,canvas.width,canvas.height);
+      for (const quality of [0.9,0.8,0.7,0.6,0.5]) {
+        const base64 = canvas.toDataURL('image/jpeg',quality).split(',')[1];
+        if (base64 && base64.length <= 1300000) return {base64,mediaType:'image/jpeg'};
+      }
+      throw Error('Photo is too detailed to upload. Crop to your working and try again.');
+    } finally { URL.revokeObjectURL(url); }
   }
 
   async function sendWorkingToMark({ base64, mediaType }) {
@@ -6027,9 +6048,9 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
 
       if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
       if (data.code === 'NO_PASS') { alert(data.error || 'Snaps are linked to your pass. Tap "Restore access" on the payment screen.'); return; }
-      if (!res.ok || !data.working) { alert(data.error || 'Could not mark your working. Your snap was not used — please try again.'); return; }
+      if (!res.ok || !data.working) { alert(data.error || 'Could not confirm your assessment. Please check your snap balance before retrying.'); return; }
 
-      showSWResult(data.working, data);
+      if (state.currentQuestions[state.currentIndex] === q) showSWResult(data.working, data);
 
     } catch(err) {
       if (proc) proc.classList.add('hidden');
