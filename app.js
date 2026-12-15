@@ -1326,11 +1326,20 @@
     const m = getClassMembership();
     if (!m) return;
     try {
-      await dashApi('record_session', {
-        classCode: m.classCode, name: m.name, pin: m.pin,
-        subject, mode, score, total, missed, timestamp: Date.now(),
-      });
-    } catch (e) { /* offline or class removed — not worth surfacing */ }
+      const sessionId = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join('');
+      const payload = { action:'record_session', classCode:m.classCode, name:m.name, pin:m.pin,
+        subject, mode, score, total, missed, timestamp:Date.now(), sessionId };
+      for (let attempt=0; attempt<2; attempt++) {
+        try {
+          const res = await fetch(API_BASE+'/api/dashboard', {
+            method:'POST', headers:{'Content-Type':'application/json'},
+            signal:AbortSignal.timeout(8000), body:JSON.stringify(payload)
+          });
+          if (res.ok || res.status < 500) return;
+        } catch { /* Retry once with the same session identifier. */ }
+        if (attempt===0) await new Promise(resolve=>setTimeout(resolve,1000));
+      }
+    } catch { /* Never block the student's result screen. */ }
   }
 
   let _dashTab = null; // 'student' | 'teacher' | 'parent'
