@@ -4362,10 +4362,22 @@ function accountingFinancialQuestionHtml(value) {
       if (!email.includes('@') || !reference) return fail('Enter both the email and the reference.');
       go.disabled = true; go.textContent = 'Checking…';
       try {
+        const restoreKey = 'jamb-restore-retry-v1';
+        const previous = loadPref(restoreKey, null);
+        const identity = JSON.stringify([email.toLowerCase(), reference]);
+        let restoreId;
+        if (previous?.identity === identity && /^[a-f0-9]{64}$/.test(previous.id || '') &&
+            Number.isFinite(previous.createdAt) && Date.now() >= previous.createdAt && Date.now() - previous.createdAt < 540000) {
+          restoreId = previous.id;
+        } else {
+          restoreId = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
+          savePref(restoreKey, {identity,id:restoreId,createdAt:Date.now()});
+        }
         const res = await fetch(API_BASE + '/api/verify-payment', {
+          signal: AbortSignal.timeout(20000),
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ restore: true, app: 'jamb', email, reference })
+          body: JSON.stringify({ restore: true, app: 'jamb', email, reference, restoreId })
         });
         const d = await res.json().catch(() => ({}));
         if (!d.restored) return fail(d.error || 'Could not restore. Please try again.');
