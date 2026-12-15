@@ -5300,7 +5300,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'end_challenge', code }),
+        body: JSON.stringify({ action: 'end_challenge', code, hostSecret: challengeCredentials(code, state.currentUser).hostSecret }),
       });
     } catch (err) { /* still remove locally even if the network call fails */ }
     const challenges = loadPref(QC_STORE, {});
@@ -5643,7 +5643,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'remove_participant', code: _currentChallengeCode, student: name }),
+        body: JSON.stringify({ action: 'remove_participant', code: _currentChallengeCode, student: name, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
     } catch (err) {
       showInfoToast('Could not remove participant — check your connection.');
@@ -5682,7 +5682,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'force_start', code: _currentChallengeCode }),
+        body: JSON.stringify({ action: 'force_start', code: _currentChallengeCode, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
     } catch (err) {
       showInfoToast('Could not start — check your connection.');
