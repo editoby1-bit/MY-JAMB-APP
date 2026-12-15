@@ -22,7 +22,17 @@ jobs:
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1
           npx playwright install --with-deps chromium
+      - name: Start local application server
+        run: |
+          python3 -m http.server 8001 --bind 127.0.0.1 > /tmp/jamb-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8001/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/jamb-http.log
+          exit 1
       - name: Content loading regression
         run: node tests/content-loading.cjs
       - name: Offline status regression
+        if: ${{ !cancelled() }}
         run: node tests/offline-status.cjs
