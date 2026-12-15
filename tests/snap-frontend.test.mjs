@@ -20,3 +20,11 @@ test('retry reuses payload and clears processing indicator',()=>{
  assert.match(code,/body:payload/);
  assert.match(code,/finally \{ if \(proc\) proc.classList.add\('hidden'\)/);
 });
+
+test('assessment exit warning is scoped to request lifecycle',()=>{
+ const code=js.slice(js.indexOf('async function sendWorkingToMark'),js.indexOf('function showSWResult'));
+ assert.ok(code.includes("window.addEventListener('beforeunload', warnBeforeUnload)"));
+ assert.ok(code.includes("window.removeEventListener('beforeunload', warnBeforeUnload)"));
+ assert.match(code,/finally\s*\{\s*window.removeEventListener/);
+ assert.ok(code.includes('void syncSWCredits()'));
+});
