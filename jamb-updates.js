@@ -26,9 +26,17 @@
   if(news&&strip){
     const viewport=document.createElement('div');viewport.className='bs-crawl-window';news.before(viewport);viewport.append(news);news.className='bs-crawl-track';
     const button=document.createElement('button');button.type='button';button.className='bs-news-pause';button.textContent='Pause';strip.append(button);
-    function render(){animation?.cancel();news.replaceChildren();for(const item of items){const a=document.createElement('a');a.textContent=(item.source||'JAMB')+' • '+item.title;try{const u=new URL(item.url);if(u.protocol==='https:'&&['jamb.gov.ng','www.jamb.gov.ng','myschool.ng'].includes(u.hostname))a.href=u.href;}catch{}a.target='_blank';a.rel='noopener noreferrer';news.append(a);}const width=news.scrollWidth;const distance=viewport.clientWidth+width;if(!distance)return;animation=news.animate([{transform:'translateX('+viewport.clientWidth+'px)'},{transform:'translateX(-'+width+'px)'}],{duration:distance/25*1000,iterations:Infinity,easing:'linear'});if(paused||matchMedia('(prefers-reduced-motion: reduce)').matches)animation.pause();}
+    function render(){
+      animation?.cancel();news.replaceChildren();
+      if(!items.length)items=[{title:'Check the official JAMB portal for examination updates.',source:'JAMB',url:'https://jamb.gov.ng/news'}];
+      function group(copy){const g=document.createElement('span');g.style.cssText='display:inline-flex;flex:none;align-items:center;gap:24px;padding-right:24px';if(copy)g.setAttribute('aria-hidden','true');for(const item of items){const a=document.createElement('a');a.textContent=(item.source||'JAMB')+' • '+item.title;try{const u=new URL(item.url);if(u.protocol==='https:'&&['jamb.gov.ng','www.jamb.gov.ng','myschool.ng'].includes(u.hostname))a.href=u.href;}catch{}a.target='_blank';a.rel='noopener noreferrer';if(copy)a.tabIndex=-1;g.append(a);}return g;}
+      news.style.gap='0';const first=group(false);news.append(first);const width=first.getBoundingClientRect().width;if(!width||!viewport.clientWidth)return;
+      for(let i=0;i<Math.ceil(viewport.clientWidth/width)+1;i++)news.append(group(true));
+      animation=news.animate([{transform:'translateX(0px)'},{transform:'translateX(-'+width+'px)'}],{duration:width/25*1000,iterations:Infinity,easing:'linear'});
+      if(paused||matchMedia('(prefers-reduced-motion: reduce)').matches)animation.pause();
+    }
     button.onclick=()=>{paused=!paused;button.textContent=paused?'Play':'Pause';if(paused)animation?.pause();else animation?.play();};
-    function accept(data){if(Array.isArray(data?.items)&&data.items.length){items=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,12);if(items.length)render();}}
+    function accept(data){if(Array.isArray(data?.items)&&data.items.length){const next=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,12);if(next.length&&JSON.stringify(next)!==JSON.stringify(items)){items=next;render();}}}
     try{accept(JSON.parse(localStorage.getItem(key)||'null'));}catch{}
     async function load(){try{const r=await fetch('https://editoby-api.vercel.app/api/jamb-news',{signal:AbortSignal.timeout(12000)});if(!r.ok)return;const data=await r.json();accept(data);try{localStorage.setItem(key,JSON.stringify(data));}catch{}}catch{}}
     render();load();setInterval(load,900000);new ResizeObserver(()=>render()).observe(viewport);
