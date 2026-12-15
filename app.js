@@ -3752,19 +3752,28 @@ function accountingFinancialQuestionHtml(value) {
       savePref(QC_STORE, challenges);
     }
     refreshJambChallengeBadgeState();
-    try {
-      const res = await fetch(API_BASE + '/api/challenge', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        // The server grades the picked options itself; it never trusts a sent score.
-        body: JSON.stringify({ action: 'submit', code, student, participantToken: challengeCredentials(code, student).participantToken, answers: answers || [] }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) renderJambLeaderboard(code, mergeScores(data.scores, code));
-    } catch (err) {
-      // Non-fatal — the student's own result screen already showed their
-      // score; the shared leaderboard just won't update this time.
+    if (!Array.isArray(answers)) return;
+    const payload = JSON.stringify({ action: 'submit', code, student, participantToken: challengeCredentials(code, student).participantToken, answers });
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetch(API_BASE + '/api/challenge', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          signal: AbortSignal.timeout(8000),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.ok) {
+          renderJambLeaderboard(code, mergeScores(data.scores, code));
+          return;
+        }
+        if (res.status !== 409 || data.alreadyCompleted) break;
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1) + Math.random() * 200));
+      } catch (err) {
+        break; // local answers remain available for leaderboard recovery
+      }
     }
+    showInfoToast('Your result is saved on this device. Open the leaderboard to retry syncing.');
   }
 
   // Server scores plus any this device recorded that the server lacks (e.g.
