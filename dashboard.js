@@ -18,8 +18,8 @@
   const links = [
     ['Dashboard','#homeScreen','M3 10L12 2L21 10V21H15V14H9V21H3Z'],
     ['Past questions','.setup-card','M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21'],
-    ['Key Points','#jambKeyPointsBanner','M5 3H19V22L12 17L5 22Z'],
-    ['Study collections','.collection-panel','M2 7L12 2L22 7L12 12ZM2 12L12 17L22 12M2 17L12 22L22 17'],
+    ['Study Library','#bs-collection-0','M5 3H19V22L12 17L5 22Z'],
+    ['Exam Intelligence','.collection-panel','M2 7L12 2L22 7L12 12ZM2 12L12 17L22 12M2 17L12 22L22 17'],
     ['My progress','.progress-panel','M3 3V21H22M8 16V11M13 16V5M18 16V8'],
     ['Session history','.history-card','M3 10A9 9 0 1 1 4 17M2 4V10H8M12 7V12L16 14'],
     ['Games','#jambGamesBanner','M3 9Q4 4 9 6H15Q20 4 21 9L23 18Q22 22 17 16H7Q2 22 1 18ZM6 11H10M8 9V13M16 12H17M18 10H19'],
@@ -34,7 +34,8 @@
     if (i === 0) button.setAttribute('aria-current', 'page');
     button.onclick = () => {
       setNavigation(false);
-      if(target.endsWith('Banner')) find(target).click();
+      if(target==='#bs-collection-0') find(target).showModal();
+      else if(target.endsWith('Banner')) find(target).click();
       else if(!i) window.scrollTo(0,0);
       else find(target).scrollIntoView({block:'start'});
     };
