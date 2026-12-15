@@ -586,10 +586,12 @@
 
     // Main "Snap My Working" button (it had no handler, so only the lock
     // bar's Snap button worked).
-    document.getElementById('swSnapBtn')?.addEventListener('click', triggerSWSnap);
+    document.getElementById('swSnapBtn')?.addEventListener('click', () => triggerSWSnap(false));
     // The chosen photo goes to handleSWFile (this was never wired either, so
     // a snapped photo was silently dropped).
     document.getElementById('swFileInput')?.addEventListener('change', handleSWFile);
+    document.getElementById('swGalleryBtn')?.addEventListener('click', () => triggerSWSnap(true));
+    document.getElementById('swGalleryInput')?.addEventListener('change', handleSWFile);
 
     // SW lock bar snap button
     const swLockSnapBtn = document.getElementById('swLockSnapBtn');
@@ -5882,7 +5884,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (lockBar) lockBar.classList.toggle('hidden', unlock);
   }
 
-  async function triggerSWSnap() {
+  async function triggerSWSnap(gallery = false) {
+    if (swBusy) return;
     if (!checkAccess()) { showPaywall('feature'); return; }
     if (!snapToken()) {
       alert('Snaps are linked to your pass. If you paid on another phone, tap "Restore access" on the payment screen to use your snaps here.');
@@ -5890,7 +5893,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     }
     // Open the camera straight away (browsers only allow it from the tap
     // itself); the server makes the final check when the photo is sent.
-    if (getSWCredits() > 0) { document.getElementById('swFileInput')?.click(); syncSWCredits(); return; }
+    if (getSWCredits() > 0) { document.getElementById(gallery ? 'swGalleryInput' : 'swFileInput')?.click(); syncSWCredits(); return; }
     const left = await syncSWCredits();
     if (left > 0) { alert(`You have ${left} snaps — tap Snap again.`); return; }
     showSWTopUp();
@@ -6026,7 +6029,11 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     });
     const started = Date.now();
     while (state.currentQuestions[state.currentIndex] === q) {
-      if (proc) proc.classList.remove('hidden');
+      if (proc) {
+        proc.classList.remove('hidden');
+        const sub = proc.querySelector('.sw-processing-sub');
+        if (sub) sub.textContent = 'Uploading your photo and checking each step. This may take a minute.';
+      }
       let retryMessage = '';
       try {
         const res = await fetch(SNAP_API_URL, {
