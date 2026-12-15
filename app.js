@@ -3819,13 +3819,13 @@ function accountingFinancialQuestionHtml(value) {
   // a submit that failed offline), so a result never vanishes from the list.
   function mergeScores(serverScores, code) {
     const local = loadPref(QC_STORE, {})[code]?.scores || {};
-    return Object.assign({}, local, serverScores || {});
+    return Object.assign(Object.create(null), local, serverScores || {});
   }
 
   function renderJambLeaderboard(code, scores) {
     const list = document.getElementById('jambLeaderboardList');
     if (!list) return;
-    const entries = Object.entries(scores || {}).sort((a, b) => b[1].pct - a[1].pct);
+    const entries = Object.entries(scores || {}).filter(([name,s]) => name && !Object.hasOwn(Object.prototype,name) && name !== 'prototype' && s && Number.isSafeInteger(s.score) && Number.isSafeInteger(s.total) && s.total > 0 && s.score >= 0 && s.score <= s.total && Number.isFinite(s.pct) && s.pct >= 0 && s.pct <= 100).sort((a, b) => b[1].pct - a[1].pct);
     list.innerHTML = entries.map(([name, s], i) => `
       <div class="jqc-score-row ${name === state.currentUser ? 'jqc-score-me' : ''}">
         <span class="jqc-rank">${i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : '#' + (i+1)}</span>
@@ -5268,7 +5268,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     wrap.classList.toggle('hidden', mine.length === 0 && joined.length === 0);
 
     const renderRow = (c, isOwner) => {
-      const completed = !!(c.scores && c.scores[state.currentUser]);
+      const completed = !!(c.scores && Object.hasOwn(c.scores,state.currentUser) && c.scores[state.currentUser]);
       const isDone = c.ended || completed;
       let statusLabel;
       if (c.ended)      statusLabel = '⏹ Ended';
@@ -5642,7 +5642,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   function renderJambWaitingList(participants) {
     const list = document.getElementById('jambWaitingList');
     if (!list) return;
-    const entries = Object.entries(participants || {});
+    const entries = Object.entries(participants || {}).filter(([name,p]) => name && !Object.hasOwn(Object.prototype,name) && name !== 'prototype' && p && typeof p === 'object');
     list.innerHTML = entries.map(([name, p]) => `
       <div class="jqc-score-row">
         <span class="jqc-rank">${p.ready ? '✅' : '⏳'}</span>
