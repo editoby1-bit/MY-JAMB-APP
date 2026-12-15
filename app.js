@@ -5332,14 +5332,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     return 'jamb-challenge-auth-v1:' + JSON.stringify([code, name]);
   }
   function challengeCredentials(code, name) {
-    return loadPref(challengeCredentialKey(code, name), {}) || {};
+    const stored = loadPref(challengeCredentialKey(code, name), {});
+    const credentials = {};
+    if (typeof stored?.participantToken === 'string' && /^[a-f0-9]{64}$/.test(stored.participantToken)) credentials.participantToken = stored.participantToken;
+    if (typeof stored?.hostSecret === 'string' && /^[a-f0-9]{48}$/.test(stored.hostSecret)) credentials.hostSecret = stored.hostSecret;
+    return credentials;
   }
   function rememberChallengeCredentials(code, name, data) {
     const credentials = challengeCredentials(code, name);
-    for (const field of ['participantToken', 'hostSecret']) {
-      if (typeof data[field] === 'string' && /^[a-f0-9]{48,64}$/.test(data[field])) credentials[field] = data[field];
-    }
-    savePref(challengeCredentialKey(code, name), credentials);
+    if (typeof data?.participantToken === 'string' && /^[a-f0-9]{64}$/.test(data.participantToken)) credentials.participantToken = data.participantToken;
+    if (typeof data?.hostSecret === 'string' && /^[a-f0-9]{48}$/.test(data.hostSecret)) credentials.hostSecret = data.hostSecret;
+    if (Object.keys(credentials).length) savePref(challengeCredentialKey(code, name), credentials);
   }
 
   const RECENT_QS_STORE = 'jamb-challenge-recent-qs-v1';
