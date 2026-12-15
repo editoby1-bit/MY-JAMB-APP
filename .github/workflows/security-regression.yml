@@ -18,6 +18,8 @@ jobs:
           node-version: '22'
       - name: Syntax checks
         run: node --check app.js && node --check sw.js && node --check content-loader.js
+      - name: Signed offline pass regression
+        run: node --test tests/offline-pass.test.cjs
       - name: Install browser test dependencies
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1
