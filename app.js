@@ -6031,6 +6031,10 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       subject:SW_SUBJECTS_LBL[subjectKey] || state.subject
     });
     const started = Date.now();
+    // Warn only while an assessment is unresolved; never persist the photo.
+    const warnBeforeUnload = event => { event.preventDefault(); event.returnValue = ''; };
+    window.addEventListener('beforeunload', warnBeforeUnload);
+    try {
     while (state.currentQuestions[state.currentIndex] === q) {
       if (proc) {
         proc.classList.remove('hidden');
@@ -6059,6 +6063,12 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       if (state.currentQuestions[state.currentIndex] !== q || Date.now()-started > 15*60*1000) return;
       if (!confirm(retryMessage + '\n\nRetry the exact same photo?')) return;
       await new Promise(resolve=>setTimeout(resolve,3000));
+    }
+    } finally {
+      window.removeEventListener('beforeunload', warnBeforeUnload);
+      if (proc) proc.classList.add('hidden');
+      // Reconcile abandoned reservations when connectivity permits.
+      if (state.currentQuestions[state.currentIndex] !== q) void syncSWCredits().catch(()=>{});
     }
   }
 
