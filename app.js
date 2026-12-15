@@ -10,7 +10,10 @@
   // just the last balance the server reported, for display.
   const SK_SNAP_TOKEN  = 'jamb-snap-token-v1';
   const MEA_SNAP_TOKEN = 'mea-snap-token-v1';
-  const SNAP_API_URL   = 'https://editoby-api.vercel.app/api/mark';
+  // Build-time staging configuration only; never accept an endpoint from URL parameters.
+  const SNAP_API_URL = 'https://editoby-api.vercel.app/api/mark';
+  // Staging builds must replace this constant and use a separate origin and test pass.
+
   // Same Vercel project as My Exams App — /api/verify-payment and /api/teach
   // are shared across both apps.
   const API_BASE = 'https://editoby-api.vercel.app';
