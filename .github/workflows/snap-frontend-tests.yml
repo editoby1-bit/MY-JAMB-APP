@@ -1,0 +1,14 @@
+name: SNAP frontend checks
+on:
+  push:
+    branches: [integration/snap-frontend-readiness]
+  pull_request:
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/snap-frontend.test.mjs
