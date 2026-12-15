@@ -4408,7 +4408,7 @@ function accountingFinancialQuestionHtml(value) {
       key: PAYSTACK_KEY,
       email, amount,
       currency: 'NGN',
-      ref: 'JAMB-' + Date.now(),
+      ref: 'JAMB-' + Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join(''),
       metadata: { custom_fields: [
         { display_name: 'Plan', variable_name: 'plan', value: `My JAMB App — until ${passUntilLabel()}${isEA ? ' (early access)' : ''}` },
         { display_name: 'App',  variable_name: 'app',  value: 'My JAMB App' },
@@ -4419,11 +4419,12 @@ function accountingFinancialQuestionHtml(value) {
           const res = await fetch(API_BASE + '/api/verify-payment', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            signal: AbortSignal.timeout(20000),
             body: JSON.stringify({ reference: response.reference })
           }).catch(() => null);
           const data = res ? await res.json().catch(() => ({})) : {};
           if (!res || !res.ok || !data.verified) {
-            alert('We could not confirm this payment yet. If you were charged, please contact support with reference: ' + response.reference);
+            alert('We could not confirm this payment yet. If you were charged, do not pay again. Use Restore with your payment email and receipt reference, or contact support: ' + response.reference);
             return;
           }
           grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
