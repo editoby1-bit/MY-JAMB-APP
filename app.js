@@ -3757,7 +3757,7 @@ function accountingFinancialQuestionHtml(value) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         // The server grades the picked options itself; it never trusts a sent score.
-        body: JSON.stringify({ action: 'submit', code, student, answers: answers || [] }),
+        body: JSON.stringify({ action: 'submit', code, student, participantToken: challengeCredentials(code, student).participantToken, answers: answers || [] }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) renderJambLeaderboard(code, mergeScores(data.scores, code));
@@ -5309,6 +5309,21 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     refreshJambChallengeBadgeState();
   }
 
+  // Credentials are scoped to the local profile and challenge, not shared challenge data.
+  function challengeCredentialKey(code, name) {
+    return 'jamb-challenge-auth-v1:' + JSON.stringify([code, name]);
+  }
+  function challengeCredentials(code, name) {
+    return loadPref(challengeCredentialKey(code, name), {}) || {};
+  }
+  function rememberChallengeCredentials(code, name, data) {
+    const credentials = challengeCredentials(code, name);
+    for (const field of ['participantToken', 'hostSecret']) {
+      if (typeof data[field] === 'string' && /^[a-f0-9]{48,64}$/.test(data[field])) credentials[field] = data[field];
+    }
+    savePref(challengeCredentialKey(code, name), credentials);
+  }
+
   const RECENT_QS_STORE = 'jamb-challenge-recent-qs-v1';
   const RECENT_QS_CAP = 80;
 
@@ -5399,6 +5414,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Could not create challenge');
+      rememberChallengeCredentials(code, state.currentUser, data);
 
       // Also keep a local copy so the creator's own attempt works instantly
       // without waiting on a second network round trip.
@@ -5470,9 +5486,10 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       const res = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'join', code, student: state.currentUser }),
+        body: JSON.stringify({ action: 'join', code, student: state.currentUser, participantAuth: true, participantToken: challengeCredentials(code, state.currentUser).participantToken }),
       });
       const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) rememberChallengeCredentials(code, state.currentUser, data);
       if (!res.ok || !data.ok) {
         if (res.status === 409 && data.alreadyCompleted) {
           showInfoToast("You've already completed this challenge — check the leaderboard for your result.");
@@ -5651,7 +5668,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'mark_ready', code: _currentChallengeCode, student: state.currentUser }),
+        body: JSON.stringify({ action: 'mark_ready', code: _currentChallengeCode, student: state.currentUser, participantToken: challengeCredentials(_currentChallengeCode, state.currentUser).participantToken }),
       });
     } catch (err) {
       showInfoToast('Could not mark ready — check your connection.');
