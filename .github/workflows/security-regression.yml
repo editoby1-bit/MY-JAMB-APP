@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: '22'
       - name: Syntax checks
-        run: node --check app.js && node --check sw.js && node --check content-loader.js
+        run: node --check app.js && node --check sw.js && node --check content-loader.js && node --check startup-recovery.js
       - name: Signed offline pass regression
         run: node --test tests/offline-pass.test.cjs
       - name: Install browser test dependencies
@@ -38,3 +38,7 @@ jobs:
       - name: Offline status regression
         if: ${{ !cancelled() }}
         run: node tests/offline-status.cjs
+
+      - name: Browser injection regression
+        if: ${{ !cancelled() }}
+        run: node tests/browser-injection.cjs
