@@ -20,23 +20,26 @@
     if(date){date.textContent=fmt.format(now);date.dateTime=p.year+'-'+p.month+'-'+p.day;}
     const countdown=document.getElementById('bsCountdown');
     if(countdown)countdown.textContent=today<exam?(exam-today)+' days to UTME 2027':today===exam?'UTME 2027 begins today':'UTME 2027 • Check official schedule';
-    const news=document.getElementById('bsNewsText');
-    if(news && !items.length)news.textContent=(notices.find(([until])=>today<=until)||[0,'Check JAMB for the latest examination and admission updates.'])[1];
   }
-  let items=[{title:'Check JAMB for official UTME registration and examination updates.'},{title:'Prepare with topic lessons and timed practice on Better Scores.'},{title:'Visit the official JAMB website for examination and admission notices.'}], index=0, paused=false, sliding=false;
-  const news=document.getElementById('bsNewsText');
-  const strip=news?.closest('.bs-news');
-  if(news){const viewport=document.createElement('div');viewport.className='bs-news-viewport';news.before(viewport);viewport.append(news);}
-  const key='bs-official-news-v1';
-  function accept(data){if(!Array.isArray(data?.items))return;const next=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,8);if(next.length){items=[...next,...(next.length<2?[{title:'Visit the official JAMB website for examination and admission notices.'}]:[])];index=0;show();}}
-  function show(){if(!news||!items.length)return;news.textContent=items[index].title;news.classList.remove('bs-news-flip');if(news.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)news.animate([{transform:'translateX(100%)',opacity:0},{transform:'translateX(0)',opacity:1}],{duration:3200,easing:'ease-out'});}
-  function advance(){if(items.length<2||sliding)return;const next=()=>{index=(index+1)%items.length;news?.classList.remove('bs-news-exit');show();sliding=false;};if(!news||matchMedia('(prefers-reduced-motion: reduce)').matches){next();return;}sliding=true;news.classList.remove('bs-news-flip');if(news.animate)news.animate([{transform:'translateX(0)',opacity:1},{transform:'translateX(-100%)',opacity:0}],{duration:2500,easing:'ease-in'});setTimeout(next,2500);}
-  try{accept(JSON.parse(localStorage.getItem(key)||'null'));}catch{}
-  async function load(){try{const r=await fetch('https://editoby-api.vercel.app/api/jamb-news',{signal:AbortSignal.timeout(12000)});if(!r.ok)return;const data=await r.json();accept(data);try{localStorage.setItem(key,JSON.stringify(data));}catch{}}catch{}}
-  if(strip){const btn=document.createElement('button');btn.type='button';btn.className='bs-news-pause';btn.textContent='Pause';btn.onclick=()=>{paused=!paused;btn.textContent=paused?'Play':'Pause';};strip.append(btn);const next=document.createElement('button');next.type='button';next.className='bs-news-pause';next.textContent='›';next.setAttribute('aria-label','Next headline');next.onclick=advance;strip.append(next);}
-  show();load();setInterval(load,1800000);
-  setInterval(()=>{if(!paused&&!document.hidden)advance();},16000);
-  refresh();
-  setInterval(refresh,60000);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+  const news=document.getElementById('bsNewsText'), strip=news?.closest('.bs-news');
+  const key='bs-news-v2';let paused=false, animation, items=notices.filter(n=>n[0]>=Math.floor(Date.now()/86400000)).map(n=>({title:n[1],source:'JAMB schedule',url:'https://jamb.gov.ng/news'}));
+  if(news&&strip){
+    const viewport=document.createElement('div');viewport.className='bs-crawl-window';news.before(viewport);viewport.append(news);news.className='bs-crawl-track';
+    const button=document.createElement('button');button.type='button';button.className='bs-news-pause';button.textContent='Pause';strip.append(button);
+    function render(){animation?.cancel();news.replaceChildren();for(const item of items){const a=document.createElement('a');a.textContent=(item.source||'JAMB')+' • '+item.title;try{const u=new URL(item.url);if(u.protocol==='https:'&&['jamb.gov.ng','www.jamb.gov.ng','myschool.ng'].includes(u.hostname))a.href=u.href;}catch{}a.target='_blank';a.rel='noopener noreferrer';news.append(a);}const width=news.scrollWidth;const distance=viewport.clientWidth+width;if(!distance)return;animation=news.animate([{transform:'translateX('+viewport.clientWidth+'px)'},{transform:'translateX(-'+width+'px)'}],{duration:distance/25*1000,iterations:Infinity,easing:'linear'});if(paused||matchMedia('(prefers-reduced-motion: reduce)').matches)animation.pause();}
+    button.onclick=()=>{paused=!paused;button.textContent=paused?'Play':'Pause';if(paused)animation?.pause();else animation?.play();};
+    function accept(data){if(Array.isArray(data?.items)&&data.items.length){items=data.items.filter(x=>typeof x.title==='string'&&x.title.length<=350).slice(0,12);if(items.length)render();}}
+    try{accept(JSON.parse(localStorage.getItem(key)||'null'));}catch{}
+    async function load(){try{const r=await fetch('https://editoby-api.vercel.app/api/jamb-news',{signal:AbortSignal.timeout(12000)});if(!r.ok)return;const data=await r.json();accept(data);try{localStorage.setItem(key,JSON.stringify(data));}catch{}}catch{}}
+    render();load();setInterval(load,900000);new ResizeObserver(()=>render()).observe(viewport);
+  }
+  refresh();setInterval(refresh,60000);
+  const photo=document.querySelector('.cover-photo');
+  if(photo){
+    const cards=[['YOUR FUTURE STARTS TODAY','Small steps today. Big results tomorrow.','Start practising','target'],['100 QUESTIONS. ONE DAY.','Build your confidence, one question at a time.','Start the challenge','trophy'],['STOP PUTTING IT OFF','Make time to study today, with regular breaks.','Start studying','clock'],['YOUR DREAM SCORE IS POSSIBLE','Every practice session takes you closer.','Take a mock exam','chart']];
+    const art={target:'<circle cx="60" cy="60" r="46"/><circle cx="60" cy="60" r="30"/><circle cx="60" cy="60" r="13"/><path d="M60 60L108 12M90 12h18v18"/>',trophy:'<path d="M36 20h48v35a24 24 0 0 1-48 0zM36 30H15v12q0 25 24 25M84 30h21v12q0 25-24 25M60 79v24M38 104h44"/>',clock:'<circle cx="60" cy="60" r="45"/><path d="M60 30v32l22 13"/>',chart:'<path d="M15 15v90h95M25 85l30-30 20 10 35-45M88 20h22v22"/>'};
+    const img=photo.querySelector('img');const panel=document.createElement('div');panel.className='bs-motivation';panel.hidden=true;photo.append(panel);let index=0,showing=false,busy=false;
+    function flip(){if(busy||document.hidden||photo.contains(document.activeElement))return;busy=true;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const swap=()=>{showing=!showing;img.style.visibility=showing?'hidden':'';panel.hidden=!showing;if(showing){const [title,copy,cta,icon]=cards[index++%cards.length];panel.innerHTML='<div><small>BETTER SCORES • DAILY BOOST</small><h2>'+title+'</h2><p>'+copy+'</p><button type="button">'+cta+'</button></div><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">'+art[icon]+'</svg>';panel.querySelector('button').onclick=()=>document.getElementById(icon==='chart'?'mock':'quick')?.click();}if(reduced){busy=false;return;}photo.animate([{transform:'rotateY(90deg)'},{transform:'rotateY(0deg)'}],{duration:550,easing:'ease-out'}).finished.then(()=>busy=false,()=>busy=false);};if(reduced)swap();else photo.animate([{transform:'rotateY(0deg)'},{transform:'rotateY(90deg)'}],{duration:550,easing:'ease-in'}).finished.then(swap,()=>busy=false);}
+    const control=document.createElement('button');control.type='button';control.className='bs-banner-control';control.textContent='Pause';photo.append(control);let stopped=false;control.onclick=()=>{stopped=!stopped;control.textContent=stopped?'Play':'Pause';};setInterval(()=>{if(!stopped)flip();},10000);
+  }
 })();
