@@ -5424,19 +5424,21 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (btn) { btn.disabled = true; btn.textContent = 'Creating…'; }
 
     try {
+      const requestProfile = state.currentUser;
       const res = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'create', code, subject: subjectLabel, subjects: subjectBoxes, subjectRanges,
           participantAuth: loadPref('jamb-secure-challenges-preview-v1', false) === true,
-          count: selected.length, questions: selected, creator: state.currentUser,
+          count: selected.length, questions: selected, creator: requestProfile,
           time: duration, syncMode, scheduledStartAt,
         }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Could not create challenge');
-      rememberChallengeCredentials(code, state.currentUser, data);
+      rememberChallengeCredentials(code, requestProfile, data);
+      if (state.currentUser !== requestProfile) return; // do not apply a response to a different active profile
 
       // Also keep a local copy so the creator's own attempt works instantly
       // without waiting on a second network round trip.
@@ -5505,13 +5507,15 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         return;
       }
 
+      const requestProfile = state.currentUser;
       const res = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'join', code, student: state.currentUser, participantAuth: true, participantToken: challengeCredentials(code, state.currentUser).participantToken }),
+        body: JSON.stringify({ action: 'join', code, student: requestProfile, participantAuth: true, participantToken: challengeCredentials(code, requestProfile).participantToken }),
       });
       const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) rememberChallengeCredentials(code, state.currentUser, data);
+      if (res.ok && data.ok) rememberChallengeCredentials(code, requestProfile, data);
+      if (state.currentUser !== requestProfile) return; // do not apply a response to a different active profile
       if (!res.ok || !data.ok) {
         if (res.status === 409 && data.alreadyCompleted) {
           showInfoToast("You've already completed this challenge — check the leaderboard for your result.");
