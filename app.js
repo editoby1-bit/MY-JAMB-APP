@@ -212,7 +212,7 @@
     if (!token) return 0;
     try {
       const r = await fetch(SNAP_API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ checkSnaps: true, snapToken: token }) });
+        body: JSON.stringify({ checkSnaps: true, snapToken: token }), signal: AbortSignal.timeout(10000) });
       const d = await r.json();
       if (typeof d.snapsLeft === 'number') { setSWLeft(d.snapsLeft); return d.snapsLeft; }
     } catch {}
@@ -590,6 +590,8 @@
     // The chosen photo goes to handleSWFile (this was never wired either, so
     // a snapped photo was silently dropped).
     document.getElementById('swFileInput')?.addEventListener('change', handleSWFile);
+    document.getElementById('swGalleryBtn')?.addEventListener('click', () => triggerSWSnap(true));
+    document.getElementById('swGalleryInput')?.addEventListener('change', handleSWFile);
 
     // SW lock bar snap button
     const swLockSnapBtn = document.getElementById('swLockSnapBtn');
@@ -5882,7 +5884,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (lockBar) lockBar.classList.toggle('hidden', unlock);
   }
 
-  async function triggerSWSnap() {
+  async function triggerSWSnap(gallery = false) {
+    if (swBusy) return;
     if (!checkAccess()) { showPaywall('feature'); return; }
     if (!snapToken()) {
       alert('Snaps are linked to your pass. If you paid on another phone, tap "Restore access" on the payment screen to use your snaps here.');
@@ -5890,7 +5893,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     }
     // Open the camera straight away (browsers only allow it from the tap
     // itself); the server makes the final check when the photo is sent.
-    if (getSWCredits() > 0) { document.getElementById('swFileInput')?.click(); syncSWCredits(); return; }
+    if (getSWCredits() > 0) { document.getElementById(gallery ? 'swGalleryInput' : 'swFileInput')?.click(); syncSWCredits(); return; }
     const left = await syncSWCredits();
     if (left > 0) { alert(`You have ${left} snaps — tap Snap again.`); return; }
     showSWTopUp();
@@ -5959,81 +5962,113 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     handler.openIframe();
   }
 
-  function handleSWFile(e) {
+  let swBusy = false;
+  async function handleSWFile(e) {
     const file = e.target.files?.[0];
-    if (!file) return;
     e.target.value = '';
-    compressForSW(file).then(sendWorkingToMark).catch(err => {
-      console.error(err);
-      alert('Could not process image. Please try again.');
+    if (!file || swBusy) return;
+    const q = state.currentQuestions[state.currentIndex];
+    if (!q) return;
+    swBusy = true;
+    try {
+      if (file.size > 25 * 1024 * 1024) throw Error('Choose a photo smaller than 25 MB.');
+      const photo = await compressForSW(file);
+      if (state.currentQuestions[state.currentIndex] !== q) return;
+      if (await confirmSWPhoto(photo) && state.currentQuestions[state.currentIndex] === q) await sendWorkingToMark(photo);
+    } catch(err) { alert(err.message || 'Could not process image. Please try again.'); }
+    finally { swBusy = false; }
+  }
+
+  function confirmSWPhoto(photo) {
+    return new Promise(resolve => {
+      const dialog = document.createElement('dialog');
+      dialog.style.cssText = 'max-width:min(92vw,460px);width:100%;border:0;border-radius:16px;padding:16px;color:inherit;background:var(--card-bg,#fff)';
+      dialog.innerHTML = '<h3>Review your working</h3><p>Make sure every step is readable. Submitting uses one snap if successfully assessed.</p><img alt="Your working preview" style="width:100%;max-height:55vh;object-fit:contain"><div style="display:flex;gap:12px;margin-top:12px"><button type="button">Retake</button><button type="button">Submit working</button></div>';
+      dialog.querySelector('img').src = 'data:image/jpeg;base64,' + photo.base64;
+      const finish = value => { dialog.close(); dialog.remove(); resolve(value); };
+      const buttons = dialog.querySelectorAll('button');
+      buttons[0].onclick = () => finish(false);
+      buttons[1].onclick = () => finish(true);
+      dialog.addEventListener('cancel', e => { e.preventDefault(); finish(false); });
+      document.body.append(dialog);
+      dialog.showModal();
     });
   }
 
-  function compressForSW(file) {
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onerror = reject;
-      reader.onload = ev => {
-        const img = new Image();
-        img.onerror = reject;
-        img.onload = () => {
-          const canvas = document.createElement('canvas');
-          let w = img.width, h = img.height;
-          if (w > 900) { h = Math.round(h * 900/w); w = 900; }
-          canvas.width = w; canvas.height = h;
-          const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#fff';
-          ctx.fillRect(0, 0, w, h);
-          ctx.drawImage(img, 0, 0, w, h);
-          resolve({ base64: canvas.toDataURL('image/jpeg', 0.8).split(',')[1], mediaType: 'image/jpeg' });
-        };
-        img.src = ev.target.result;
-      };
-      reader.readAsDataURL(file);
-    });
+  async function compressForSW(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      if (Math.min(img.naturalWidth,img.naturalHeight) < 320) throw Error('Photo is too small. Take a clearer photo.');
+      const scale = Math.min(1, 1800 / Math.max(img.naturalWidth,img.naturalHeight));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(img.naturalWidth * scale);
+      canvas.height = Math.round(img.naturalHeight * scale);
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#fff'; ctx.fillRect(0,0,canvas.width,canvas.height);
+      ctx.drawImage(img,0,0,canvas.width,canvas.height);
+      for (const quality of [0.9,0.8,0.7,0.6,0.5]) {
+        const base64 = canvas.toDataURL('image/jpeg',quality).split(',')[1];
+        if (base64 && base64.length <= 1300000) return {base64,mediaType:'image/jpeg'};
+      }
+      throw Error('Photo is too detailed to upload. Crop to your working and try again.');
+    } finally { URL.revokeObjectURL(url); }
   }
 
   async function sendWorkingToMark({ base64, mediaType }) {
     const q = state.currentQuestions[state.currentIndex];
     if (!q) return;
-
     const proc = document.getElementById('swProcessing');
-    if (proc) proc.classList.remove('hidden');
-
-
-    const subjectKey  = (el.subjectSelect?.value||state.subject||'').toLowerCase();
-    const subjectName = SW_SUBJECTS_LBL[subjectKey] || state.subject;
-
+    const subjectKey = (el.subjectSelect?.value||state.subject||'').toLowerCase();
+    const payload = JSON.stringify({
+      snapToken: snapToken(), mode:'working', image:base64, mediaType,
+      question:q.question, options:q.options, answer:q.answer,
+      subject:SW_SUBJECTS_LBL[subjectKey] || state.subject
+    });
+    const started = Date.now();
+    // Warn only while an assessment is unresolved; never persist the photo.
+    const warnBeforeUnload = event => { event.preventDefault(); event.returnValue = ''; };
+    window.addEventListener('beforeunload', warnBeforeUnload);
     try {
-      // The server builds the examiner prompt from these fields and takes
-      // one snap from the pass's shared balance (refunded if marking fails).
-      const res = await fetch(SNAP_API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          snapToken: snapToken(),
-          mode: 'working',
-          image: base64, mediaType,
-          question: q.question,
-          options: q.options,
-          answer: q.answer,
-          subject: subjectName,
-        }),
-      });
-
+    while (state.currentQuestions[state.currentIndex] === q) {
+      if (proc) {
+        proc.classList.remove('hidden');
+        const sub = proc.querySelector('.sw-processing-sub');
+        if (sub) sub.textContent = 'Uploading your photo and checking each step. This may take a minute.';
+      }
+      let retryMessage = '';
+      try {
+        const res = await fetch(SNAP_API_URL, {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:payload, signal:AbortSignal.timeout(90000)
+        });
+        const data = await res.json().catch(()=>({}));
+        if (typeof data.snapsLeft === 'number') setSWLeft(data.snapsLeft);
+        if (res.ok && data.working) {
+          if (state.currentQuestions[state.currentIndex] === q) showSWResult(data.working,data);
+          return;
+        }
+        if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
+        if (data.code === 'NO_PASS') { alert(data.error || 'Restore your pass to use snaps.'); return; }
+        if (data.code === 'RETAKE_IMAGE') { alert(data.error || 'Please take a clearer photo.'); return; }
+        if (res.status === 409 || res.status >= 500 || !data.error) retryMessage = data.error || 'Assessment could not be confirmed.';
+        else { alert(data.error); return; }
+      } catch { retryMessage = 'Connection interrupted. Your assessment may still be processing.'; }
+      finally { if (proc) proc.classList.add('hidden'); }
+      if (state.currentQuestions[state.currentIndex] !== q || Date.now()-started > 15*60*1000) return;
+      if (!confirm(retryMessage + '\n\nRetry the exact same photo? This avoids another deduction for an already completed assessment. If you cancel, your balance will be checked again.')) {
+        void syncSWCredits();
+        return;
+      }
+      await new Promise(resolve=>setTimeout(resolve,3000));
+    }
+    } finally {
+      window.removeEventListener('beforeunload', warnBeforeUnload);
       if (proc) proc.classList.add('hidden');
-      const data = await res.json().catch(() => ({}));
-      if (typeof data.snapsLeft === 'number') setSWLeft(data.snapsLeft);
-
-      if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
-      if (data.code === 'NO_PASS') { alert(data.error || 'Snaps are linked to your pass. Tap "Restore access" on the payment screen.'); return; }
-      if (!res.ok || !data.working) { alert(data.error || 'Could not mark your working. Your snap was not used — please try again.'); return; }
-
-      showSWResult(data.working, data);
-
-    } catch(err) {
-      if (proc) proc.classList.add('hidden');
-      alert('Could not reach marking server. Check your connection.');
+      // Reconcile abandoned reservations when connectivity permits.
+      if (state.currentQuestions[state.currentIndex] !== q) void syncSWCredits().catch(()=>{});
     }
   }
 
