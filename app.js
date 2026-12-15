@@ -1606,9 +1606,9 @@
           <div class="jqc-pending-row" style="flex-direction:column; align-items:stretch;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
               <span class="jqc-score-name">${escHtml(s.name)}</span>
-              <span class="jqc-score-val">${s.avgPct == null ? '—' : s.avgPct + '%'}</span>
+              <span class="jqc-score-val">${escHtml(s.avgPct == null ? '—' : s.avgPct + '%')}</span>
             </div>
-            <p class="jqc-pending-sub">${s.sessionCount} session${s.sessionCount === 1 ? '' : 's'} · ${s.practiceCount || 0} practice · ${s.challengeCount || 0} challenge${(s.challengeCount || 0) === 1 ? '' : 's'}</p>
+            <p class="jqc-pending-sub">${escHtml(s.sessionCount)} session${s.sessionCount === 1 ? '' : 's'} · ${escHtml(s.practiceCount || 0)} practice · ${escHtml(s.challengeCount || 0)} challenge${(s.challengeCount || 0) === 1 ? '' : 's'}</p>
             ${renderSubjectBreakdown(s.bySubject)}
           </div>`).join('')}
       </div>
@@ -1625,10 +1625,10 @@
       return `
         <div class="jqc-pending-row" style="flex-direction:column; align-items:stretch; border:1px solid rgba(245,166,35,.4); margin-bottom:1rem;">
           <div style="display:flex; justify-content:space-between; align-items:center;">
-            <span class="jqc-score-name">${tierLabel} Bundle — Active</span>
+            <span class="jqc-score-name">${escHtml(tierLabel)} Bundle — Active</span>
             <span class="jqc-pending-sub" style="margin:0;">Expires ${expDate}</span>
           </div>
-          <p class="jqc-pending-sub">${bundle.seatsUsed} of ${bundle.tier === 'standard' ? bundle.seatLimit : 'unlimited'} seats used · students who join get full Student Pass access automatically</p>
+          <p class="jqc-pending-sub">${escHtml(bundle.seatsUsed)} of ${escHtml(bundle.tier === 'standard' ? bundle.seatLimit : 'unlimited')} seats used · students who join get full Student Pass access automatically</p>
           ${nearExpiry ? `<button class="jqc-btn jqc-secondary" id="bundleRenewBtn" style="margin-top:.5rem;">Renew Bundle</button>` : ''}
         </div>
         <div id="bundlePickerOut"></div>
@@ -1736,7 +1736,7 @@
     return entries.sort((a, b) => a[1].avgPct - b[1].avgPct).map(([subj, d]) => `
       <div style="display:flex; justify-content:space-between; font-size:.78rem; padding:.15rem 0; color:rgba(255,255,255,.6);">
         <span>${escHtml(subj)} ${d.weakQuestions.length ? '⚠️' : ''}</span>
-        <span>${d.avgPct}% avg · ${d.sessions}x</span>
+        <span>${escHtml(d.avgPct)}% avg · ${escHtml(d.sessions)}x</span>
       </div>`).join('');
   }
 
@@ -1747,7 +1747,7 @@
       <p style="font-weight:700; margin-bottom:.2rem;">${escHtml(data.name)}</p>
       <p class="jqc-sub" style="margin-bottom:.5rem;">${escHtml(data.schoolName || '')}</p>
       <div style="display:flex; gap:1.5rem; margin-bottom:1rem;">
-        <div><span style="font-weight:700; font-size:1.3rem;">${data.avgPct == null ? '—' : data.avgPct + '%'}</span><br><span class="jqc-pending-sub">Average</span></div>
+        <div><span style="font-weight:700; font-size:1.3rem;">${escHtml(data.avgPct == null ? '—' : data.avgPct + '%')}</span><br><span class="jqc-pending-sub">Average</span></div>
         <div><span style="font-weight:700; font-size:1.3rem;">${data.sessions.length}</span><br><span class="jqc-pending-sub">Sessions</span></div>
       </div>
       <p class="jqc-pending-title" style="margin-top:0;">By Subject</p>
@@ -1760,7 +1760,7 @@
               <span class="jqc-score-name" style="font-weight:600;">${escHtml(s.subject)} ${s.mode === 'challenge' ? '🏆' : ''}</span>
               <p class="jqc-pending-sub">${new Date(s.at).toLocaleDateString()}</p>
             </div>
-            <span class="jqc-score-val">${s.score}/${s.total}</span>
+            <span class="jqc-score-val">${escHtml(s.score)}/${escHtml(s.total)}</span>
           </div>`).join('') || '<p class="jqc-sub">No sessions yet.</p>'}
       </div>
     `;
