@@ -4232,14 +4232,20 @@ function accountingFinancialQuestionHtml(value) {
       const latest = loadPref('jamb-paid-pass-credentials-v1');
       if (latest?.email !== credentials.email || latest?.snapToken !== credentials.snapToken) return;
       savePref('jamb-paid-pass-status-v1', { active: status.active, expires: status.active ? status.expires : null, checkedAt: Date.now() });
-      if (claims) savePref('jamb-offline-pass-v1', status.credential);
+      if (claims && Number.isFinite(Date.parse(status.expires)) && claims.exp === Math.floor(Date.parse(status.expires)/1000)) savePref('jamb-offline-pass-v1', status.credential);
       else if (!status.active) savePref('jamb-offline-pass-v1', null);
     } catch { /* Offline and older backend deployments remain supported. */ }
   }
 
   function rememberPaidPass(email, snapToken) {
     if (typeof email !== 'string' || !email.trim() || typeof snapToken !== 'string' || !snapToken) return;
-    savePref('jamb-paid-pass-credentials-v1', { email: email.trim().toLowerCase(), snapToken });
+    const normalizedEmail = email.trim().toLowerCase();
+    const previous = loadPref('jamb-paid-pass-credentials-v1');
+    if (previous?.email !== normalizedEmail || previous?.snapToken !== snapToken) {
+      savePref('jamb-offline-pass-v1', null);
+      savePref('jamb-paid-pass-status-v1', null);
+    }
+    savePref('jamb-paid-pass-credentials-v1', { email: normalizedEmail, snapToken });
     void refreshPaidPassStatus();
   }
 
