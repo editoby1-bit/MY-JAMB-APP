@@ -3707,7 +3707,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function renderCommunitySubjectPicker() {
     const body = document.getElementById('communityPracticeBody');
-    const subjectOptions = Object.keys(QUESTION_BANK).map(key => `<button class="game-subject-btn" data-subject="${key}">${fmt(key)}</button>`).join('');
+    const subjectOptions = Object.keys(QUESTION_BANK).map(key => `<button class="game-subject-btn" data-subject="${escHtml(key)}">${escHtml(fmt(key))}</button>`).join('');
     body.innerHTML = `
       <h2 class="jqc-title" style="margin-bottom:1rem;">Practice Community Questions</h2>
       <div class="game-subject-grid">${subjectOptions}</div>
@@ -3723,13 +3723,20 @@ function accountingFinancialQuestionHtml(value) {
     let items;
     try {
       const r = await contribApi('get_community_questions', { app: 'jamb', subject });
-      items = (r.items || []).filter(it => it.type === 'question');
+      items = (Array.isArray(r.items) ? r.items : []).filter(it => {
+        const p = it?.payload;
+        return it?.type === 'question' && typeof p?.question === 'string' &&
+          p.question.trim().length > 0 && p.question.length <= 20000 &&
+          Array.isArray(p.options) && p.options.length === 4 &&
+          p.options.every(opt => typeof opt === 'string' && opt.trim().length > 0 && opt.length <= 10000) &&
+          Number.isInteger(p.answer) && p.answer >= 0 && p.answer < p.options.length;
+      });
     } catch (e) {
       body.innerHTML = `<p style="color:var(--red); font-size:.85rem;">Couldn't load — please try again.</p>`;
       return;
     }
     if (!items.length) {
-      body.innerHTML = `<p class="jqc-sub">No community questions yet for ${fmt(subject)}. Be the first to contribute one!</p>`;
+      body.innerHTML = `<p class="jqc-sub">No community questions yet for ${escHtml(fmt(subject))}. Be the first to contribute one!</p>`;
       return;
     }
     CP = { subject, items: shuffleArr(items), idx: 0, score: 0 };
