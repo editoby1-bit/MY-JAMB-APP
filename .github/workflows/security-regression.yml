@@ -1,0 +1,24 @@
+name: Frontend security regression
+on:
+  push:
+    branches: [security/prelaunch-hardening]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax checks
+        run: node --check app.js && node --check sw.js && node --check content-loader.js
+      - name: Content loading regression
+        run: node tests/content-loading.cjs
+      - name: Offline status regression
+        run: node tests/offline-status.cjs
