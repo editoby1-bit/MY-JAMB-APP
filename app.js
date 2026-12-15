@@ -1403,6 +1403,8 @@
         <span class="jqc-sub" style="margin:0;">Your practice sessions and challenges are now shared with your teacher's class dashboard.</span></p>
         <button class="jqc-btn jqc-primary" id="genParentLinkBtn" style="width:100%;">Generate Parent Link</button>
         <div id="parentLinkOut" style="margin-top:.75rem;"></div>
+        <div class="jqc-field" style="margin-top:1rem;"><input class="jqc-code-input" id="revokeParentCode" placeholder="Parent code to revoke" maxlength="10" style="width:100%;text-transform:uppercase;"></div>
+        <button class="jqc-btn jqc-ghost" id="revokeParentBtn" style="width:100%;">Revoke Parent Access</button>
         <button class="jqc-btn jqc-ghost" id="leaveClassBtn" style="margin-top:1rem;">Leave Class</button>
       `;
       document.getElementById('genParentLinkBtn').addEventListener('click', async () => {
@@ -1417,6 +1419,27 @@
           showInfoToast(e.message || 'Could not generate link');
         }
         btn.disabled = false; btn.textContent = 'Generate Parent Link';
+      });
+      document.getElementById('revokeParentBtn').addEventListener('click', async () => {
+        const btn = document.getElementById('revokeParentBtn');
+        const input = document.getElementById('revokeParentCode');
+        const parentCode = input.value.trim().toUpperCase();
+        if (!/^P-[A-Z0-9]{8}$/.test(parentCode)) { showInfoToast('Enter a valid parent code'); return; }
+        btn.disabled = true;
+        try {
+          if (!await showConfirmModal('Revoke access for this parent code?', 'Revoke', 'Cancel')) return;
+          const current = getClassMembership();
+          if (!current || current.classCode !== m.classCode || current.name !== m.name || current.pin !== m.pin || !btn.isConnected) return;
+          const result = await dashApi('revoke_parent', {classCode:m.classCode,name:m.name,pin:m.pin,parentCode});
+          if (result.ok !== true) throw new Error('Revocation could not be confirmed');
+          if (btn.isConnected) {
+            input.value = '';
+            const out = document.getElementById('parentLinkOut');
+            if (out?.querySelector('input')?.value === parentCode) out.textContent = '';
+            showInfoToast('Parent access revoked');
+          }
+        } catch(e) { if (btn.isConnected) showInfoToast(e.message || 'Could not revoke access'); }
+        finally { btn.disabled = false; }
       });
       document.getElementById('leaveClassBtn').addEventListener('click', () => {
         showConfirmModal('Leave this class? You can rejoin any time with the class code.', 'Leave', 'Cancel')
