@@ -6017,44 +6017,38 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function sendWorkingToMark({ base64, mediaType }) {
     const q = state.currentQuestions[state.currentIndex];
     if (!q) return;
-
     const proc = document.getElementById('swProcessing');
-    if (proc) proc.classList.remove('hidden');
-
-
-    const subjectKey  = (el.subjectSelect?.value||state.subject||'').toLowerCase();
-    const subjectName = SW_SUBJECTS_LBL[subjectKey] || state.subject;
-
-    try {
-      // The server builds the examiner prompt from these fields and takes
-      // one snap from the pass's shared balance (refunded if marking fails).
-      const res = await fetch(SNAP_API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          snapToken: snapToken(),
-          mode: 'working',
-          image: base64, mediaType,
-          question: q.question,
-          options: q.options,
-          answer: q.answer,
-          subject: subjectName,
-        }),
-      });
-
-      if (proc) proc.classList.add('hidden');
-      const data = await res.json().catch(() => ({}));
-      if (typeof data.snapsLeft === 'number') setSWLeft(data.snapsLeft);
-
-      if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
-      if (data.code === 'NO_PASS') { alert(data.error || 'Snaps are linked to your pass. Tap "Restore access" on the payment screen.'); return; }
-      if (!res.ok || !data.working) { alert(data.error || 'Could not confirm your assessment. Please check your snap balance before retrying.'); return; }
-
-      if (state.currentQuestions[state.currentIndex] === q) showSWResult(data.working, data);
-
-    } catch(err) {
-      if (proc) proc.classList.add('hidden');
-      alert('Could not reach marking server. Check your connection.');
+    const subjectKey = (el.subjectSelect?.value||state.subject||'').toLowerCase();
+    const payload = JSON.stringify({
+      snapToken: snapToken(), mode:'working', image:base64, mediaType,
+      question:q.question, options:q.options, answer:q.answer,
+      subject:SW_SUBJECTS_LBL[subjectKey] || state.subject
+    });
+    const started = Date.now();
+    while (state.currentQuestions[state.currentIndex] === q) {
+      if (proc) proc.classList.remove('hidden');
+      let retryMessage = '';
+      try {
+        const res = await fetch(SNAP_API_URL, {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:payload, signal:AbortSignal.timeout(90000)
+        });
+        const data = await res.json().catch(()=>({}));
+        if (typeof data.snapsLeft === 'number') setSWLeft(data.snapsLeft);
+        if (res.ok && data.working) {
+          if (state.currentQuestions[state.currentIndex] === q) showSWResult(data.working,data);
+          return;
+        }
+        if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
+        if (data.code === 'NO_PASS') { alert(data.error || 'Restore your pass to use snaps.'); return; }
+        if (data.code === 'RETAKE_IMAGE') { alert(data.error || 'Please take a clearer photo.'); return; }
+        if (res.status === 409 || res.status >= 500 || !data.error) retryMessage = data.error || 'Assessment could not be confirmed.';
+        else { alert(data.error); return; }
+      } catch { retryMessage = 'Connection interrupted. Your assessment may still be processing.'; }
+      finally { if (proc) proc.classList.add('hidden'); }
+      if (state.currentQuestions[state.currentIndex] !== q || Date.now()-started > 15*60*1000) return;
+      if (!confirm(retryMessage + '\n\nRetry the exact same photo?')) return;
+      await new Promise(resolve=>setTimeout(resolve,3000));
     }
   }
 
