@@ -1,9 +1,14 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 const url=new URL(process.env.SNAP_STAGING_URL||'');
-if(url.protocol!=='https:'||url.hostname==='editoby-api.vercel.app'||url.pathname!=='/api/mark'||url.username||url.password||url.search||url.hash) throw Error('Dedicated staging HTTPS endpoint required');
+const target='https://editoby-snap-staging.vercel.app/api/mark';
+if(url.href!==target || url.username || url.password) throw Error('Exact isolated staging HTTPS endpoint required');
 const source=await readFile(new URL('../app.js',import.meta.url),'utf8');
-const old="const SNAP_API_URL = 'https://editoby-api.vercel.app/api/mark';";
-if(!source.includes(old)) throw Error('Endpoint marker missing');
+const marker=/(\bconst SNAP_API_URL[ \t]*=[ \t]*)'https:\/\/editoby-api\.vercel\.app\/api\/mark';/g;
+if([...source.matchAll(marker)].length!==1) throw Error('Expected exactly one production SNAP endpoint marker');
+// Endpoint substitution alone does NOT isolate other student app services.
+// This artifact is for offline/mock regression verification only. The separate
+// same-origin staging harness is the only approved live test interface.
+const built=source.replace(marker,(_,prefix)=>prefix+JSON.stringify(url.href)+';');
 await mkdir('snap-staging-output',{recursive:true});
-await writeFile('snap-staging-output/app.js',source.replace(old,'const SNAP_API_URL = '+JSON.stringify(url.href)+';'));
-console.log('Staging JS generated; deploy only on isolated test origin. Other app APIs are unchanged; do not use real payment or login flows.');
+await writeFile('snap-staging-output/app.js',built);
+console.log('Endpoint-only offline regression artifact generated. Do not deploy the full app: login/payment and other APIs are not isolated.');

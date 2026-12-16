@@ -350,6 +350,7 @@
     users: loadUsers(),
     currentUser: loadCurrentUser(),
     currentQuestions: [],
+    swAssessments: new Map(), // Session-local results; never store photos.
     answers: [],
     currentIndex: 0,
     mode: 'practice',
@@ -382,6 +383,7 @@
       sessionStorage.setItem(ACTIVE_PAPER_KEY, JSON.stringify({
         student: state.currentUser, questions: state.currentQuestions,
         answers: state.answers, index: state.currentIndex,
+        swCompleted: state.currentQuestions.flatMap((q,i) => state.swAssessments.has(q) ? [i] : []),
         mode: state.mode, subject: state.subject, subjects: state.subjects,
         sessionType: state.sessionType, paperYear: state.paperYear,
         paperLength: state.paperLength, paperStart: state.paperStart,
@@ -402,6 +404,11 @@
       return false;
     }
     state.currentQuestions = saved.questions;
+    state.swAssessments = new Map();
+    // Restore only completion indexes, never photos or assessment content.
+    for (const idx of Array.isArray(saved.swCompleted) ? saved.swCompleted : []) {
+      if (Number.isInteger(idx) && idx >= 0 && idx < saved.questions.length) state.swAssessments.set(saved.questions[idx], {dismissed:true});
+    }
     state.answers = saved.answers;
     state.currentIndex = Math.max(0, Math.min(saved.questions.length - 1, Number(saved.index) || 0));
     state.mode = saved.mode;
@@ -586,7 +593,8 @@
 
     // Main "Snap My Working" button (it had no handler, so only the lock
     // bar's Snap button worked).
-    document.getElementById('swSnapBtn')?.addEventListener('click', triggerSWSnap);
+    document.getElementById('swSnapBtn')?.addEventListener('click', () => triggerSWSnap(false));
+    document.getElementById('swProceedBtn')?.addEventListener('click', swProceed);
     // The chosen photo goes to handleSWFile (this was never wired either, so
     // a snapped photo was silently dropped).
     document.getElementById('swFileInput')?.addEventListener('change', handleSWFile);
@@ -688,6 +696,7 @@
 
       if (!checkAccess()) savePref(SK_FREE, { n: getFreeUsed() + 1 });
       state.currentQuestions = selection.questions;
+      state.swAssessments = new Map();
       state.answers = new Array(state.currentQuestions.length).fill(null);
       state.subject = selection.sessionLabel;
       state.subjects = selection.subjects;
@@ -984,30 +993,9 @@
     else if (state.mode === 'practice' || state.reviewMode) showAIButton();
     else showAITeaserButton();
 
-    // Show Working mode panel
-    const swPanel = document.getElementById('showWorkingPanel');
-    const isCalcSubject = SW_SUBJECTS.includes((el.subjectSelect?.value||state.subject||'').toLowerCase());
-    if (state.mode === 'showworking' && isCalcSubject) {
-      if (swPanel) swPanel.classList.remove('hidden');
-      // Reset for new question
-      state.swDone = false;
-      const swResult = document.getElementById('swResult');
-      if (swResult) swResult.classList.add('hidden');
-      const swCredits = document.getElementById('swCredits');
-      if (swCredits) swCredits.textContent = getSWCredits() + ' snaps left';
-      // Lock options until working is snapped
-      // Show SW panel inline and lock bar
-      const swPanel2 = document.getElementById('showWorkingPanel');
-      if (swPanel2) swPanel2.classList.remove('hidden');
-      lockOptionsUntilWorking(false);
-      const lockBar = document.getElementById('swLockBar');
-      if (lockBar) lockBar.classList.remove('hidden');
-    } else {
-      if (swPanel) swPanel.classList.add('hidden');
-      lockOptionsUntilWorking(true);
-      const lockBar = document.getElementById('swLockBar');
-      if (lockBar) lockBar.classList.add('hidden');
-    }
+    // Restore a completed assessment on rerender/revisit; only supported
+    // questions in an active Show Working session need to be assessed.
+    renderSWPanel(q);
 
     const printedNo = originalPaperNumber(state.currentIndex);
     const selectionSize = state.currentQuestions.length;
@@ -1091,7 +1079,7 @@
 
       btn.addEventListener('click', (e) => {
         // Show Working mode — if not yet snapped, show warning near clicked option
-        if (state.mode === 'showworking' && !state.swDone) {
+        if (swNeedsAssessment(q)) {
           showGentlePopup('✍️ Snap your working first to unlock answers', e.currentTarget);
           const panel = document.getElementById('showWorkingPanel');
           if (panel) panel.classList.remove('hidden');
@@ -1104,7 +1092,7 @@
     });
 
     // Apply visual lock after options are built
-    if (state.mode === 'showworking' && !state.swDone) {
+    if (swNeedsAssessment(q)) {
       lockOptionsUntilWorking(false);
     } else {
       lockOptionsUntilWorking(true);
@@ -1144,7 +1132,7 @@
   }
 
   function selectAnswer(idx) {
-    if (state.reviewMode) return;
+    if (state.reviewMode || swNeedsAssessment(state.currentQuestions[state.currentIndex])) return;
     state.answers[state.currentIndex] = idx;
     renderQuestion();
   }
@@ -5884,8 +5872,33 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (lockBar) lockBar.classList.toggle('hidden', unlock);
   }
 
+  function swSubjectKey(q) {
+    return String(q?.sourceSubject || state.subjects?.[0] || '').toLowerCase();
+  }
+
+  function swNeedsAssessment(q) {
+    return Boolean(q && !state.reviewMode && state.mode === 'showworking' &&
+      SW_SUBJECTS.includes(swSubjectKey(q)) &&
+      !state.swAssessments.has(q) && state.answers[state.currentIndex] == null);
+  }
+
+  function renderSWPanel(q) {
+    const needed = swNeedsAssessment(q);
+    const stored = state.mode === 'showworking' && !state.reviewMode ? state.swAssessments.get(q) : null;
+    const panel = document.getElementById('showWorkingPanel');
+    const result = document.getElementById('swResult');
+    const credits = document.getElementById('swCredits');
+    if (credits) credits.textContent = getSWCredits() + ' snaps left';
+    if (result) result.classList.add('hidden');
+    const showResult = Boolean(stored?.working && !stored.dismissed);
+    for (const id of ['swSnapBtn','swGalleryBtn']) document.getElementById(id)?.classList.toggle('hidden', !needed);
+    if (panel) panel.classList.toggle('hidden', !(needed || showResult));
+    if (showResult) showSWResult(stored.working, stored.raw);
+    lockOptionsUntilWorking(!needed);
+  }
+
   async function triggerSWSnap(gallery = false) {
-    if (swBusy) return;
+    if (swBusy || !swNeedsAssessment(state.currentQuestions[state.currentIndex])) return;
     if (!checkAccess()) { showPaywall('feature'); return; }
     if (!snapToken()) {
       alert('Snaps are linked to your pass. If you paid on another phone, tap "Restore access" on the payment screen to use your snaps here.');
@@ -5968,7 +5981,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     e.target.value = '';
     if (!file || swBusy) return;
     const q = state.currentQuestions[state.currentIndex];
-    if (!q) return;
+    if (!swNeedsAssessment(q)) return;
     swBusy = true;
     try {
       if (file.size > 25 * 1024 * 1024) throw Error('Choose a photo smaller than 25 MB.');
@@ -6021,7 +6034,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const q = state.currentQuestions[state.currentIndex];
     if (!q) return;
     const proc = document.getElementById('swProcessing');
-    const subjectKey = (el.subjectSelect?.value||state.subject||'').toLowerCase();
+    const subjectKey = swSubjectKey(q);
+    const assessments = state.swAssessments;
     const payload = JSON.stringify({
       snapToken: snapToken(), mode:'working', image:base64, mediaType,
       question:q.question, options:q.options, answer:q.answer,
@@ -6032,7 +6046,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const warnBeforeUnload = event => { event.preventDefault(); event.returnValue = ''; };
     window.addEventListener('beforeunload', warnBeforeUnload);
     try {
-    while (state.currentQuestions[state.currentIndex] === q) {
+    while (state.swAssessments === assessments && state.currentQuestions[state.currentIndex] === q && swNeedsAssessment(q)) {
       if (proc) {
         proc.classList.remove('hidden');
         const sub = proc.querySelector('.sw-processing-sub');
@@ -6047,12 +6061,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         const data = await res.json().catch(()=>({}));
         if (typeof data.snapsLeft === 'number') setSWLeft(data.snapsLeft);
         if (res.ok && data.working) {
-          if (state.currentQuestions[state.currentIndex] === q) showSWResult(data.working,data);
+          if (state.swAssessments === assessments) {
+            assessments.set(q, {working:data.working, raw:data, dismissed:false});
+            if (!state.reviewMode && el.quizScreen?.classList.contains('active')) saveActivePaper();
+            if (!state.reviewMode && state.currentQuestions[state.currentIndex] === q && el.quizScreen?.classList.contains('active')) showSWResult(data.working,data);
+          }
           return;
         }
         if (data.code === 'NO_SNAPS') { showSWTopUp(); return; }
         if (data.code === 'NO_PASS') { alert(data.error || 'Restore your pass to use snaps.'); return; }
         if (data.code === 'RETAKE_IMAGE') { alert(data.error || 'Please take a clearer photo.'); return; }
+        if (data.code?.startsWith('STAGING_')) { alert(data.error || 'Staging assessment unavailable.'); return; }
         if (res.status === 409 || res.status >= 500 || !data.error) retryMessage = data.error || 'Assessment could not be confirmed.';
         else { alert(data.error); return; }
       } catch { retryMessage = 'Connection interrupted. Your assessment may still be processing.'; }
@@ -6090,6 +6109,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
 
     swResultFeedback.textContent = feedback;
 
+    swResultSteps.innerHTML = '';
     if (steps.length) {
       swResultSteps.innerHTML = steps.map(s => `
         <div class="sw-step ${s.correct||s.awarded>0 ? 'sw-step-ok' : 'sw-step-err'}">
@@ -6105,8 +6125,8 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
       swResultFeedback.innerHTML += `<div class="sw-hint">💡 ${escHtml(hint)}</div>`;
     }
 
-    state.swDone = true;
     swResult.classList.remove('hidden');
+    for (const id of ['swSnapBtn','swGalleryBtn']) document.getElementById(id)?.classList.add('hidden');
     lockOptionsUntilWorking(true);
     const lockBar = document.getElementById('swLockBar');
     if (lockBar) lockBar.classList.add('hidden');
@@ -6117,6 +6137,10 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   }
 
   function swProceed() {
+    // Hide feedback only after assessment; keep completion on revisit.
+    const entry = state.swAssessments.get(state.currentQuestions[state.currentIndex]);
+    if (!entry) return;
+    entry.dismissed = true;
     // Hide the panel and let student select answer
     const swPanel = document.getElementById('showWorkingPanel');
     if (swPanel) swPanel.classList.add('hidden');
