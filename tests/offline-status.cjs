@@ -17,6 +17,15 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
         if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }));
       });
     }
+    // Exercise a candidate policy only in an isolated test context. Production
+    // checkout destinations must still be verified before enforcing it.
+    if (process.env.JAMB_TEST_STRICT_CSP === '1') {
+      await context.route(base, async route => {
+        const response = await route.fetch();
+        await route.fulfill({response, headers: {...response.headers(),
+          'content-security-policy': "script-src 'self' blob: https://js.paystack.co; object-src 'none'; base-uri 'self'; script-src-attr 'none'"}});
+      });
+    }
     await open();
     assert.equal(await page.evaluate(() => document.querySelectorAll('script:not([src])').length), 0);
     assert.equal(await page.evaluate(async () => {
