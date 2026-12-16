@@ -1480,12 +1480,13 @@
       btn.disabled = true; btn.textContent = 'Joining…';
       try {
         const result = await dashApi('join_class', { classCode, name, pin });
-        saveClassMembership({ classCode, name, pin });
+        const seat = {classCode:result.classCode || classCode,name:result.name || name};
+        saveClassMembership({...seat,pin});
         if (result.entitlement) {
-          // Backend speaks My Exams App's tier vocabulary ('student'/'plus')
-          // since that's shared across both apps' bundle logic.
-          // Every school bundle gives students the full Student Pass.
-          grantAccess(result.entitlement.days, 'plus', null, result);
+          const applied = applyNonpurchaseAccess({...result,...result.entitlement},'school',seat);
+          showInfoToast(applied === 'applied' ? 'School pass activated.' : applied === 'preserved' ? 'Joined class. Your longer existing pass is unchanged.' : 'Joined class. School pass could not be saved; retry joining.');
+        } else if (result.entitlementReview) {
+          showInfoToast('Joined class. Ask your teacher or support to review your school seat.');
         } else {
           showInfoToast('Joined class!');
         }
@@ -4292,6 +4293,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function existingPaidPassCandidate() {
     const access = loadPref(SK_ACCESS);
+    if (['school','demo'].includes(access?.source)) return null;
     const app = access?.fromExamsApp ? 'mea' : 'jamb';
     const token = loadPref(app === 'mea' ? MEA_SNAP_TOKEN : SK_SNAP_TOKEN);
     return typeof token === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(token) ? {app,snapToken:token} : null;
@@ -4309,9 +4311,17 @@ function accountingFinancialQuestionHtml(value) {
   function teachPassForApi() {
     const paid = paidPassForApi();
     if (paid) return paid;
-    const membership = loadPref(SK_CLASS);
+    const access = loadPref(SK_ACCESS);
     const token = snapToken();
-    if (membership?.classCode && membership?.name && token && !loadPref(SK_ACCESS)?.fromExamsApp) {
+    if (access?.source === 'demo') {
+      const demo = loadPref('jamb-demo-entitlement-v1');
+      if (demo?.snapToken === token && /^[a-f0-9]{64}$/.test(demo.credential || '') && Date.parse(demo.expires) > Date.now()) {
+        return {app:'demo',demoCredential:demo.credential,snapToken:token};
+      }
+      return undefined;
+    }
+    const membership = access?.schoolSeat || loadPref(SK_CLASS);
+    if (membership?.classCode && membership?.name && token && !access?.fromExamsApp) {
       return {app:'school',classCode:membership.classCode,name:membership.name,snapToken:token};
     }
     return undefined;
@@ -4834,20 +4844,66 @@ function accountingFinancialQuestionHtml(value) {
 
   // Access codes for testers are checked on the server (they used to be
   // listed here, readable by anyone who viewed the page source).
+  // Apply exact server-issued non-purchase expiry without extending it on
+  // repeat redemption/rejoin or overwriting a longer existing entitlement.
+  function applyNonpurchaseAccess(grant, source, identity) {
+    if (!['school','demo'].includes(source) || !Number.isFinite(Date.parse(grant?.expires)) ||
+        Date.parse(grant.expires) <= Date.now() || !/^[A-Za-z0-9_-]{20,64}$/.test(grant.snapToken || '') ||
+        !Number.isSafeInteger(grant.snapsLeft) || grant.snapsLeft < 0 ||
+        !(source === 'school' ? ['student','plus'].includes(grant.tier) && identity?.classCode && identity?.name :
+          ['jamb','plus'].includes(grant.tier) && /^[a-f0-9]{64}$/.test(identity || ''))) return false;
+    const prev = loadPref(SK_ACCESS), previousToken=loadPref(SK_SNAP_TOKEN);
+    const sameSchool = source === 'school' && prev?.source === 'school' && prev.schoolSeat?.classCode === identity.classCode &&
+      prev.schoolSeat?.name === identity.name && previousToken === grant.snapToken;
+    if (!sameSchool && Date.parse(prev?.expires) >= Date.parse(grant.expires)) return 'preserved';
+    const keys=[SK_ACCESS,SK_TIER,SK_SNAP_TOKEN,SK_SW_CREDITS,'jamb-demo-entitlement-v1'];
+    const before=keys.map(k=>[k,loadPref(k)]);
+    const rollback=()=>{for(const [k,value] of before)savePref(k,value);return false;};
+    if(source==='demo'){
+      const demo={credential:identity,snapToken:grant.snapToken,expires:grant.expires};
+      savePref('jamb-demo-entitlement-v1',demo);
+      if(JSON.stringify(loadPref('jamb-demo-entitlement-v1'))!==JSON.stringify(demo))return rollback();
+    }
+    setSnapPass(grant.snapToken,grant.snapsLeft);
+    if(loadPref(SK_SNAP_TOKEN)!==grant.snapToken)return rollback();
+    savePref(SK_TIER,grant.tier);
+    if(loadPref(SK_TIER)!==grant.tier)return rollback();
+    const access={expires:grant.expires,start:sameSchool?prev.start||Date.now():Date.parse(grant.issuedAt)||Date.now(),source,
+      ...(source==='school'?{schoolSeat:{classCode:identity.classCode,name:identity.name}}:{})};
+    savePref(SK_ACCESS,access);
+    if(JSON.stringify(loadPref(SK_ACCESS))!==JSON.stringify(access))return rollback();
+    document.getElementById('jambPaywall')?.classList.add('hidden');
+    refreshChallengeBtn();
+    refreshUpgradeBar();
+    return 'applied';
+  }
+
   async function redeemJambCode() {
     const input = document.getElementById('jambCodeInput');
     const code = (input?.value || '').trim().toUpperCase();
-    if (!code) return;
+    if (!code || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
     const btn = document.getElementById('jambRedeemBtn');
     if (btn) { btn.disabled = true; btn.textContent = 'Checking…'; }
     try {
-      const r = await fetch(API_BASE + '/api/verify-payment', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ redeemCode: true, code }) });
+      const profile=state.currentUser;
+      const key='jamb-demo-redemption-pending-v1';
+      let credential=loadPref(key);
+      if (!/^[a-f0-9]{64}$/.test(credential || '')) {
+        credential=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');
+        savePref(key,credential);
+        if(loadPref(key)!==credential)throw new Error('Could not store redemption credential');
+      }
+      const r = await fetch(API_BASE + '/api/verify-payment', { method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',
+        signal:AbortSignal.timeout(20000),body:JSON.stringify({redeemCode:true,code,app:'jamb',demoCredential:credential}) });
       const d = await r.json().catch(() => ({}));
-      if (d.ok) grantAccess(d.days, d.tier, null, d);
-      else alert(d.error || 'Invalid or expired code.');
+      if (!r.ok || !d.ok || d.demoEntitlement!==true) { alert(d.error || 'Could not verify the demo code. Retry on the updated service.'); return; }
+      if (state.currentUser!==profile || loadPref(key)!==credential || loadPref(JAMB_PENDING_CHECKOUT)) return;
+      const result=applyNonpurchaseAccess(d,'demo',credential);
+      if (!result) { alert('Demo pass could not be saved. Retry the same code.'); return; }
+      savePref(key,null);
+      showInfoToast(result==='preserved'?'Your longer existing access is unchanged.':'Demo pass activated.');
     } catch {
-      alert('No connection. Check your internet and try again.');
+      alert('Could not verify the code. Retry the same code when online.');
     } finally {
       if (btn) { btn.disabled = false; btn.textContent = 'Redeem'; }
     }
