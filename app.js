@@ -4459,6 +4459,35 @@ function accountingFinancialQuestionHtml(value) {
     window.location.assign(url.href);
   }
 
+  // Return recovery is restricted to the locally saved checkout, never a
+  // reference supplied solely by a URL. Retain pending details on failure.
+  async function recoverServerJambCheckout() {
+    const pending = loadPref('jamb-pending-checkout-v1');
+    if (!pending || !/^JAMB-S-[a-f0-9]{48}$/.test(pending.reference) || typeof pending.email !== 'string') return false;
+    const profile = state.currentUser;
+    const params = new URLSearchParams(window.location.search);
+    const returned = params.get('reference') || params.get('trxref');
+    if (returned && returned !== pending.reference) return false;
+    try {
+      const response = await fetch(API_BASE + '/api/verify-payment', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        cache:'no-store', signal:AbortSignal.timeout(20000),
+        body:JSON.stringify({reference:pending.reference})
+      });
+      const data = await response.json();
+      if (!response.ok || data.verified !== true || data.tier !== 'jamb' || !Number.isSafeInteger(data.days) || data.days < 1 || data.days > 400) return false;
+      if (state.currentUser !== profile || loadPref('jamb-pending-checkout-v1')?.reference !== pending.reference) return false;
+      grantAccess(data.days, data.tier, pending.reference, data);
+      rememberPaidPass(pending.email, data.snapToken);
+      if (!checkAccess()) return false;
+      savePref('jamb-pending-checkout-v1', null);
+      const clean = new URL(window.location.href);
+      for (const key of ['jambCheckoutReturn','reference','trxref']) clean.searchParams.delete(key);
+      window.history.replaceState(null, '', clean.href);
+      return true;
+    } catch { return false; }
+  }
+
   async function handleJambPayment() {
     const email = await getEmailViaModal();
     if (!email) return; // cancelled
