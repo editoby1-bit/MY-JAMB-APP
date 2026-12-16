@@ -74,6 +74,27 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
     });
     assert.equal(baseBlocked, true, 'Cross-origin base URL injection must be blocked');
     console.log('PASS CSP prevents cross-origin base URL redirection');
+    if (process.env.JAMB_TEST_STRICT_CSP === '1') {
+      const probe = await page.evaluate(async () => {
+        const violations = [];
+        const listener = e => violations.push(e.effectiveDirective);
+        document.addEventListener('securitypolicyviolation', listener);
+        const script = document.createElement('script');
+        script.textContent = 'window.__strictInlineExecuted = true';
+        document.head.append(script);
+        try {
+          await new Promise(resolve => setTimeout(resolve, 200));
+          return {executed: window.__strictInlineExecuted === true,
+            blocked: violations.includes('script-src-elem')};
+        } finally {
+          script.remove();
+          delete window.__strictInlineExecuted;
+          document.removeEventListener('securitypolicyviolation', listener);
+        }
+      });
+      assert.deepEqual(probe, {executed:false, blocked:true});
+      console.log('PASS candidate strict CSP blocks injected inline scripts');
+    }
     await page.locator('#subjectSelect').selectOption('mathematics');
     assert.match(await page.locator('#subjectOfflineStatus').textContent(), /downloaded and saved for offline use/);
     assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), false);
