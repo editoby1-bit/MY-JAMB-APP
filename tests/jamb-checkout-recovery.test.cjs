@@ -12,12 +12,12 @@ function make({pending=true,protectedCheckout=true,search='',profile='Sam',previ
    state:{currentUser:profile},window:{location:loc,history:{replaceState(){}}},navigator:{locks:{async request(n,o,fn){if(locked)return fn(null);locked=true;try{return await fn({})}finally{locked=false}}}},
    document:{getElementById:()=>null},JAMB_PENDING_CHECKOUT:'pending',JAMB_CHECKOUT_PREVIEW:'preview',API_BASE:'https://api.test',
    SK_ACCESS:'access',SK_TIER:'tier',SK_SNAP_TOKEN:'token',JAMB_EA_PRICE:200000,JAMB_PRICE:249900,PAYSTACK_KEY:'test',
-   bootCheckoutParams:new URLSearchParams(search),checkoutBusy:false,recoveryInFlight:null,unpaidCheckoutReference:null,
+   bootCheckoutParams:new URLSearchParams(search),checkoutBusy:false,recoveryInFlight:null,checkoutReconciliation:null,JAMB_CHECKOUT_HISTORY:'history',
    savePref:(k,v)=>{if(k!==failKey)store.set(k,structuredClone(v))},loadPref:(k,d=null)=>store.get(k)??d,
    fetch:async(url,o)=>{calls.push({url,body:JSON.parse(o.body)});let a=answers.shift();if(typeof a==='function')a=await a();if(!a)throw Error('offline');return {ok:a.ok??true,json:async()=>a.data}},
-   checkAccess:()=>Date.parse(store.get('access')?.expires)>Date.now(),setSnapPass:t=>{if(failKey!=='token')store.set('token',t)},
+   hasLocalJambAccess:()=>Date.parse(store.get('access')?.expires)>Date.now(),setSnapPass:t=>{if(failKey!=='token')store.set('token',t)},
    rememberPaidPass:(e,t)=>{if(failKey!=='credentials')store.set('jamb-paid-pass-credentials-v1',{email:e,snapToken:t})},
-   refreshChallengeBtn(){},refreshUpgradeBar(){},showInfoToast(){},alert:m=>alerts.push(m),confirm:()=>confirm,
+   refreshChallengeBtn(){},refreshUpgradeBar(){},updateJambPriceUi:async()=>{},showInfoToast(){},alert:m=>alerts.push(m),confirm:()=>confirm,
    getEmailViaModal:()=>emailPromise||Promise.resolve(email),fetchJambEarlyStatus:async()=>({sold:100,cap:100}),passUntilLabel:()=>'',grantAccess(){}
  };
  cx.window.PaystackPop={setup(config){legacy++;return {openIframe(){config.onClose()}}}};
@@ -27,7 +27,7 @@ function make({pending=true,protectedCheckout=true,search='',profile='Sam',previ
 const good={data:{verified:true,tier:'jamb',days:90,expires:'2099-01-01T00:00:00.000Z',paidAt:'2026-01-01T00:00:00.000Z',snapToken:token,snapsLeft:20}};
 const used={data:{verified:false,error:'This payment reference has already been used. Restore your pass using your receipt.'}};
 const restored={data:{restored:true,tier:'jamb',expires:new Date(Date.now()+86400000).toISOString(),paidAt:new Date().toISOString(),snapToken:token}};
-const unpaid={data:{verified:false,error:'Payment not successful',paymentState:'unpaid'}};
+const unpaid={data:{verified:false,error:'Payment not successful',paymentState:'unpaid',providerState:'failed'}};
 (async()=>{
  let n=0;async function test(name,fn){await fn();console.log('PASS',name);n++}
  await test('default flag off and legacy checkout available',async()=>{const x=make({pending:false});assert.equal(x.cx.serverJambCheckoutEnabled(),false);await x.cx.handleJambPayment();assert.equal(x.legacy(),1);assert.equal(x.calls.length,0)});
@@ -47,5 +47,9 @@ const unpaid={data:{verified:false,error:'Payment not successful',paymentState:'
  await test('protected replay succeeds without restore slot',async()=>{const x=make({answers:[{data:{...good.data,recovered:true,days:undefined}}]});assert.equal(await x.cx.recoverServerJambCheckout(),true);assert.equal(x.calls.length,1);assert.equal(x.calls[0].body.recoverySecret,secret)});
  await test('missing server expiry retains pending',async()=>{const x=make({answers:[{data:{...good.data,expires:undefined}}]});assert.equal(await x.cx.recoverServerJambCheckout(),false);assert.ok(x.store.get('pending'));assert.equal(x.store.has('access'),false)});
  await test('ambiguous verify response never resumes checkout',async()=>{const x=make({preview:true,confirm:true,answers:[{data:{verified:false,error:'Payment not successful'}}]});await x.cx.handleJambPayment();assert.equal(x.navigations.length,0);assert.equal(x.calls.length,1)});
+ await test('processing payment cannot be resumed or closed',async()=>{const x=make({preview:true,confirm:true,answers:[{data:{verified:false,paymentState:'pending',providerState:'pending'}}]});await x.cx.handleJambPayment();assert.equal(x.navigations.length,0);assert.ok(x.store.get('pending'));assert.match(x.alerts[0],/still processing/)});
+ await test('failed checkout explicitly closed only after confirmation and keeps reference without secrets',async()=>{const x=make({preview:false,confirm:true,answers:[unpaid]});await x.cx.handleJambPayment();assert.equal(x.store.get('pending'),null);assert.equal(x.store.get('history')[0].reference,ref);assert.equal(x.store.get('history')[0].recoverySecret,undefined);assert.equal(x.calls.length,1);assert.equal(x.navigations.length,0)});
+ await test('reversed checkout remains pending for support',async()=>{const x=make({preview:true,confirm:true,answers:[{ok:false,data:{verified:false,paymentState:'review',providerState:'reversed'}}]});await x.cx.handleJambPayment();assert.ok(x.store.get('pending'));assert.match(x.alerts[0],/needs review/);assert.equal(x.navigations.length,0)});
+ await test('failed closure storage failure leaves checkout pending',async()=>{const x=make({confirm:true,answers:[unpaid],failKey:'history'});await x.cx.handleJambPayment();assert.ok(x.store.get('pending'));assert.equal(x.navigations.length,0)});
  console.log(n+' tests passed');
 })().catch(e=>{console.error(e);process.exitCode=1});

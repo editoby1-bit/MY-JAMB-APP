@@ -19,7 +19,8 @@
   const bootCheckoutParams = new URLSearchParams(window.location.search);
   let checkoutBusy = false;
   let recoveryInFlight = null;
-  let unpaidCheckoutReference = null;
+  let checkoutReconciliation = null;
+  const JAMB_CHECKOUT_HISTORY = 'jamb-checkout-history-v1';
 
   /* ════════ PASSAGE-GROUPED QUESTIONS ════════
      Comprehension / cloze content is stored in questions.js as ONE entry:
@@ -253,7 +254,12 @@
 
   function savePref(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   function loadPref(k,d=null){try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):d;}catch(e){return d;}}
-  function checkAccess(){const d=loadPref(SK_ACCESS);return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function checkAccess(){
+    // Test-build enforcement only. Production retains compatibility with
+    // existing passes, demos and My Exams App shared access during migration.
+    return SIGNED_JAMB_ACCESS_REQUIRED ? hasVerifiedJambAccess() : hasLocalJambAccess();
+  }
   function getFreeUsed(){return loadPref(SK_FREE)?.n||0;}
   function getFreeUsedCount(){return loadPref(SK_FREE)?.n||0;}
   function getCurrentQuarter(){const d=new Date();return `${d.getFullYear()}-Q${Math.ceil((d.getMonth()+1)/3)}`;}
@@ -4231,6 +4237,7 @@ function accountingFinancialQuestionHtml(value) {
       if (eaEl) eaEl.classList.add('hidden');
       if (btn) btn.textContent = 'Get Access — ₦2,499 →';
     }
+    if (btn && loadPref(JAMB_PENDING_CHECKOUT)) btn.textContent = 'Check previous payment →';
   }
 
   // Staged server validation: advisory only until legacy and offline migration
@@ -4238,7 +4245,25 @@ function accountingFinancialQuestionHtml(value) {
   // The verification key must be pinned in the shipped application, never
   // accepted from the credential response. Empty until deployment provisioning.
   const PASS_PUBLIC_KEY_JWK = null;
-  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK) {
+  const SIGNED_JAMB_ACCESS_REQUIRED = false;
+  let verifiedOfflinePass = null;
+  let passStatusGeneration = 0;
+
+  function samePaidPass(a,b) {
+    return !!a && !!b && typeof a.email === 'string' && typeof a.snapToken === 'string' &&
+      a.email === b.email && a.snapToken === b.snapToken;
+  }
+
+  function hasVerifiedJambAccess() {
+    const cached = verifiedOfflinePass;
+    const current = paidPassForApi();
+    const now = Math.floor(Date.now()/1000);
+    return !!(PASS_PUBLIC_KEY_JWK && cached && samePaidPass(cached.credentials,current) &&
+      cached.token === loadPref('jamb-offline-pass-v1') && cached.claims.iat <= now+60 &&
+      cached.claims.exp > now && cached.claims.offlineUntil > now);
+  }
+
+  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK, credentials = paidPassForApi()) {
     if (!publicKey || typeof token !== 'string' || token.length > 4096) return null;
     try {
       const parts = token.split('.');
@@ -4252,6 +4277,13 @@ function accountingFinancialQuestionHtml(value) {
       const claims = JSON.parse(new TextDecoder().decode(decode(parts[1])));
       const now = Math.floor(Date.now()/1000);
       if (claims.iss !== 'editoby-api' || claims.aud !== 'jamb' || claims.tier !== 'jamb' || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
+      if (!credentials || typeof credentials.email !== 'string' || typeof credentials.snapToken !== 'string' ||
+          !/^[A-Za-z0-9_-]{20,64}$/.test(credentials.snapToken) || !/^[a-f0-9]{64}$/.test(claims.sub || '') ||
+          !Number.isSafeInteger(claims.offlineUntil) || claims.offlineUntil <= now ||
+          claims.offlineUntil > claims.exp || claims.offlineUntil <= claims.iat || claims.offlineUntil-claims.iat > 7*86400) return null;
+      const binding = new TextEncoder().encode(JSON.stringify(['jamb',credentials.email.trim().toLowerCase(),credentials.snapToken]));
+      const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',binding)), b=>b.toString(16).padStart(2,'0')).join('');
+      if (digest !== claims.sub) return null;
       return claims;
     } catch { return null; }
   }
@@ -4262,27 +4294,40 @@ function accountingFinancialQuestionHtml(value) {
     return { app: 'jamb', email: credentials.email, snapToken: credentials.snapToken };
   }
 
+  async function restoreCachedPaidPass() {
+    const credentials = paidPassForApi(), token = loadPref('jamb-offline-pass-v1'), generation = passStatusGeneration;
+    const claims = await verifyOfflinePass(token,PASS_PUBLIC_KEY_JWK,credentials);
+    if (generation !== passStatusGeneration || !samePaidPass(credentials,paidPassForApi()) || token !== loadPref('jamb-offline-pass-v1')) return;
+    verifiedOfflinePass = claims ? {credentials,token,claims} : null;
+    if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
+  }
+
   async function refreshPaidPassStatus() {
-    const credentials = loadPref('jamb-paid-pass-credentials-v1');
-    if (!credentials?.email || !credentials?.snapToken) return;
+    const credentials = paidPassForApi();
+    if (!credentials) return;
+    const generation = ++passStatusGeneration;
+    const stillCurrent = () => generation === passStatusGeneration && samePaidPass(credentials,paidPassForApi());
     try {
       const response = await fetch(API_BASE + '/api/pass-status', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         cache: 'no-store', signal: AbortSignal.timeout(8000),
-        body: JSON.stringify({ app: 'jamb', email: credentials.email, snapToken: credentials.snapToken })
+        body: JSON.stringify(credentials)
       });
       if (!response.ok && response.status !== 401) return;
       const status = await response.json();
-      const current = loadPref('jamb-paid-pass-credentials-v1');
-      if (current?.email !== credentials.email || current?.snapToken !== credentials.snapToken) return;
-      if (typeof status.active !== 'boolean') return;
-      const claims = status.active ? await verifyOfflinePass(status.credential) : null;
-      const latest = loadPref('jamb-paid-pass-credentials-v1');
-      if (latest?.email !== credentials.email || latest?.snapToken !== credentials.snapToken) return;
-      savePref('jamb-paid-pass-status-v1', { active: status.active, expires: status.active ? status.expires : null, checkedAt: Date.now() });
-      if (claims && Number.isFinite(Date.parse(status.expires)) && claims.exp === Math.floor(Date.parse(status.expires)/1000)) savePref('jamb-offline-pass-v1', status.credential);
-      else if (!status.active) savePref('jamb-offline-pass-v1', null);
-    } catch { /* Offline and older backend deployments remain supported. */ }
+      if (!stillCurrent() || typeof status.active !== 'boolean' || (!response.ok && status.active)) return;
+      const claims = status.active ? await verifyOfflinePass(status.credential,PASS_PUBLIC_KEY_JWK,credentials) : null;
+      if (!stillCurrent()) return;
+      savePref('jamb-paid-pass-status-v1', {active:status.active,expires:status.active?status.expires:null,checkedAt:Date.now()});
+      if (claims && Number.isFinite(Date.parse(status.expires)) && claims.exp === Math.floor(Date.parse(status.expires)/1000)) {
+        savePref('jamb-offline-pass-v1', status.credential);
+        if (loadPref('jamb-offline-pass-v1') === status.credential) verifiedOfflinePass = {credentials,token:status.credential,claims};
+      } else if (!status.active) {
+        verifiedOfflinePass = null;
+        savePref('jamb-offline-pass-v1', null);
+      }
+      if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
+    } catch { /* Keep already validated, unexpired offline credentials on network failure. */ }
   }
 
   function rememberPaidPass(email, snapToken) {
@@ -4290,6 +4335,8 @@ function accountingFinancialQuestionHtml(value) {
     const normalizedEmail = email.trim().toLowerCase();
     const previous = loadPref('jamb-paid-pass-credentials-v1');
     if (previous?.email !== normalizedEmail || previous?.snapToken !== snapToken) {
+      verifiedOfflinePass = null;
+      passStatusGeneration++;
       savePref('jamb-offline-pass-v1', null);
       savePref('jamb-paid-pass-status-v1', null);
     }
@@ -4298,7 +4345,8 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   function initPaywall() {
-    void refreshPaidPassStatus();
+    void restoreCachedPaidPass().then(refreshPaidPassStatus);
+    window.addEventListener('online', () => { void refreshPaidPassStatus(); });
     document.getElementById('jambPaywallClose')?.addEventListener('click', () => {
       document.getElementById('jambPaywall')?.classList.add('hidden');
     });
@@ -4490,6 +4538,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function recoverServerJambCheckout() {
     if (recoveryInFlight) return recoveryInFlight;
+    checkoutReconciliation = null;
     if (!loadPref(JAMB_PENDING_CHECKOUT)) return Promise.resolve(false);
     recoveryInFlight = Promise.resolve().then(() => withJambCheckoutLock(recoverPendingJambCheckout))
       .catch(() => false).finally(() => { recoveryInFlight = null; });
@@ -4497,7 +4546,7 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   async function recoverPendingJambCheckout() {
-    unpaidCheckoutReference = null;
+    checkoutReconciliation = null;
     const pending = loadPref(JAMB_PENDING_CHECKOUT);
     if (!pending || !/^JAMB-S-[a-f0-9]{48}$/.test(pending.reference) ||
         typeof pending.email !== 'string' || !pending.email || typeof pending.profile !== 'string' ||
@@ -4538,7 +4587,11 @@ function accountingFinancialQuestionHtml(value) {
         pass = await restored.json();
         if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb') return false;
       } else {
-        if (response.ok && data.verified === false && data.paymentState === 'unpaid') unpaidCheckoutReference = pending.reference;
+        if (data.verified === false) {
+          const confirmed = response.ok && protectedCheckout && data.paymentState === 'unpaid' && ['failed','abandoned'].includes(data.providerState);
+          const status = confirmed ? data.providerState : data.paymentState === 'pending' && response.ok ? 'pending' : data.paymentState === 'review' ? 'review' : 'unknown';
+          checkoutReconciliation = {reference:pending.reference, profile, status, checkedAt:Date.now()};
+        }
         return false;
       }
       if (!stillCurrent() || !Number.isFinite(Date.parse(pass.paidAt)) || Date.parse(pass.paidAt) >= Date.parse(pass.expires) || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() ||
@@ -4551,21 +4604,52 @@ function accountingFinancialQuestionHtml(value) {
       savePref(SK_TIER, 'jamb');
       if (loadPref(SK_TIER) !== 'jamb') return false;
       savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt)});
-      if (!checkAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
+      if (!hasLocalJambAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
       savePref(JAMB_PENDING_CHECKOUT, null);
       if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
-      const clean = new URL(window.location.href);
-      for (const key of ['jambCheckoutReturn','reference','trxref']) {
-        clean.searchParams.delete(key);
-        bootCheckoutParams.delete(key);
-      }
-      window.history.replaceState(null, '', clean.href);
+      clearJambCheckoutReturn();
       document.getElementById('jambPaywall')?.classList.add('hidden');
       refreshChallengeBtn();
       refreshUpgradeBar();
       showInfoToast('Payment confirmed. Your JAMB pass is active.');
       return true;
     } catch { return false; }
+  }
+
+  function clearJambCheckoutReturn() {
+    const clean = new URL(window.location.href);
+    for (const key of ['jambCheckoutReturn','reference','trxref']) {
+      clean.searchParams.delete(key);
+      bootCheckoutParams.delete(key);
+    }
+    window.history.replaceState(null, '', clean.href);
+  }
+
+  // Explicitly close a verified failed checkout only after the student
+  // confirms no debit. Keep its reference and date for receipt/support.
+  // Never automatically discard pending, reversed or ambiguous payments.
+  async function closeFailedJambCheckout(pending, result) {
+    if (!navigator.locks?.request || result?.status !== 'failed') return false;
+    return withJambCheckoutLock(async () => {
+      const latest = loadPref(JAMB_PENDING_CHECKOUT);
+      if (checkoutReconciliation !== result || Date.now()-result.checkedAt > 30000 ||
+          latest?.reference !== pending.reference || latest?.recoverySecret !== pending.recoverySecret ||
+          latest.profile !== state.currentUser || result.profile !== state.currentUser) return false;
+      const history = loadPref(JAMB_CHECKOUT_HISTORY, []);
+      if (!Array.isArray(history) || history.length >= 50) return false;
+      // No recovery secret, hosted authorization URL or pass token in history.
+      const entry = {reference:latest.reference, createdAt:latest.createdAt, closedAt:Date.now(), status:'failed'};
+      const next = history.some(item => item?.reference === entry.reference) ? history : [...history,entry];
+      savePref(JAMB_CHECKOUT_HISTORY,next);
+      if (JSON.stringify(loadPref(JAMB_CHECKOUT_HISTORY)) !== JSON.stringify(next)) return false;
+      savePref(JAMB_PENDING_CHECKOUT,null);
+      if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
+      checkoutReconciliation = null;
+      clearJambCheckoutReturn();
+      alert('Failed checkout closed. Keep this reference in case a debit appears: '+entry.reference+'\nContact support before paying again if you see a debit.');
+      void updateJambPriceUi();
+      return true;
+    });
   }
 
   async function handleJambPayment() {
@@ -4575,20 +4659,27 @@ function accountingFinancialQuestionHtml(value) {
       if (loadPref(JAMB_PENDING_CHECKOUT)) {
         if (!await recoverServerJambCheckout()) {
           const pending = loadPref(JAMB_PENDING_CHECKOUT);
-          // An explicitly unsuccessful payment can resume its existing hosted
-          // checkout, not initialize another reference. No resume on outage.
-          if (serverJambCheckoutEnabled() && navigator.locks?.request && pending?.profile === state.currentUser &&
-              pending.reference === unpaidCheckoutReference && pending.authorizationUrl &&
-              confirm('This checkout is not confirmed as paid. If you were debited, choose Cancel and use Restore. Otherwise resume the same checkout?')) {
-            await withJambCheckoutLock(async () => {
-              const latest = loadPref(JAMB_PENDING_CHECKOUT);
-              if (latest?.reference !== pending.reference || latest.profile !== state.currentUser) return false;
-              window.location.assign(validCheckoutUrl(latest.authorizationUrl).href);
-              return true;
-            });
-            return;
+          const result = checkoutReconciliation;
+          const owns = pending?.profile === state.currentUser && result?.profile === state.currentUser && result?.reference === pending?.reference;
+          const ref = pending?.profile === state.currentUser && /^JAMB-S-[a-f0-9]{48}$/.test(pending?.reference) ? '\nReference: '+pending.reference : '';
+          if (owns && ['failed','abandoned'].includes(result.status)) {
+            if (serverJambCheckoutEnabled() && navigator.locks?.request && pending.authorizationUrl &&
+                confirm('Paystack has not confirmed this payment. If you were debited, choose Cancel. Otherwise resume the same checkout?')) {
+              const resumed = await withJambCheckoutLock(async () => {
+                const latest = loadPref(JAMB_PENDING_CHECKOUT);
+                if (checkoutReconciliation !== result || Date.now()-result.checkedAt > 30000 ||
+                    latest?.reference !== pending.reference || latest.recoverySecret !== pending.recoverySecret || latest.profile !== state.currentUser) return false;
+                window.location.assign(validCheckoutUrl(latest.authorizationUrl).href);
+                return true;
+              });
+              if (resumed) return;
+            } else if (result.status === 'failed' && confirm('Only if you were NOT debited: close this failed attempt and retain its reference? You can start a new checkout on your next tap. If unsure, choose Cancel.')) {
+              if (await closeFailedJambCheckout(pending,result)) return;
+            }
           }
-          alert('A previous checkout is still unresolved. If you were charged, do not pay again. Retry when online or use Restore with your receipt email and reference. Contact support if it remains unresolved.');
+          if (owns && result.status === 'pending') alert('Your payment is still processing. Do not pay again. Check this payment later.'+ref);
+          else if (owns && result.status === 'review') alert('This payment needs review. Do not pay again. Keep your receipt and contact support.'+ref);
+          else alert('A previous checkout is unresolved. If you were charged, do not pay again. Retry when online or use Restore with your receipt email and reference. Contact support if it remains unresolved.'+ref);
         }
         return;
       }
