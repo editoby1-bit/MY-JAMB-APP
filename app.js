@@ -196,7 +196,11 @@
   // The pass's snap token: its own, or a My Exams App Student Pass's (same
   // origin storage) when access comes from there.
   function snapToken() {
-    return loadPref(SK_ACCESS)?.fromExamsApp ? loadPref(MEA_SNAP_TOKEN) : loadPref(SK_SNAP_TOKEN);
+    if (loadPref(SK_ACCESS)?.fromExamsApp) {
+      const shared=loadPref('mea-access-v1');
+      return shared?.source!=='demo' && Date.parse(shared?.expires)>Date.now() ? loadPref(MEA_SNAP_TOKEN) : null;
+    }
+    return loadPref(SK_SNAP_TOKEN);
   }
   function setSnapPass(token, left) {
     if (token) savePref(SK_SNAP_TOKEN, token);
@@ -254,7 +258,7 @@
 
   function savePref(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   function loadPref(k,d=null){try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):d;}catch(e){return d;}}
-  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);if(d?.fromExamsApp){const shared=loadPref('mea-access-v1');return shared?.source!=='demo'&&Date.parse(shared?.expires)>Date.now()&&Date.parse(d.expires)>Date.now();}return !!(d?.expires&&new Date(d.expires)>new Date());}
   function checkAccess(){
     // Test-build enforcement only. Production retains compatibility with
     // existing passes, demos and My Exams App shared access during migration.
@@ -4307,15 +4311,16 @@ function accountingFinancialQuestionHtml(value) {
 
   function existingPaidPassCandidate() {
     const access = loadPref(SK_ACCESS);
-    if (['school','demo'].includes(access?.source)) return null;
+    if (['school','demo'].includes(access?.source) || (access?.fromExamsApp && ['school','demo'].includes(loadPref('mea-access-v1')?.source))) return null;
     const app = access?.fromExamsApp ? 'mea' : 'jamb';
-    const token = loadPref(app === 'mea' ? MEA_SNAP_TOKEN : SK_SNAP_TOKEN);
+    const token = snapToken();
     return typeof token === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(token) ? {app,snapToken:token} : null;
   }
 
   function paidPassForApi() {
-    const credentials = loadPref('jamb-paid-pass-credentials-v1');
     const candidate = existingPaidPassCandidate();
+    const shared=candidate?.app==='mea' ? loadPref('mea-paid-pass-credentials-v1') : null;
+    const credentials = shared?.app==='mea' && shared.snapToken===candidate?.snapToken ? shared : loadPref('jamb-paid-pass-credentials-v1');
     const app = credentials?.app ?? 'jamb'; // existing JAMB records have no app field
     if (!candidate || candidate.app !== app || candidate.snapToken !== credentials?.snapToken ||
         typeof credentials?.email !== 'string' || !credentials.email.trim()) return undefined;
@@ -4327,6 +4332,12 @@ function accountingFinancialQuestionHtml(value) {
     if (paid) return paid;
     const access = loadPref(SK_ACCESS);
     const token = snapToken();
+    if (access?.fromExamsApp) {
+      const shared=loadPref('mea-access-v1'), seat=shared?.schoolSeat, member=loadPref('mea-class-v1');
+      if (shared?.source==='school' && seat?.classCode && seat?.name && seat.classCode===member?.classCode && seat.name===member?.name && token)
+        return {app:'school',classCode:seat.classCode,name:seat.name,snapToken:token};
+      return undefined;
+    }
     if (access?.source === 'demo') {
       const demo = loadPref('jamb-demo-entitlement-v1');
       if (demo?.snapToken === token && /^[a-f0-9]{64}$/.test(demo.credential || '') && Date.parse(demo.expires) > Date.now()) {
@@ -4448,7 +4459,12 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   function initPaywall() {
-    window.addEventListener('online', () => { void refreshPaidPassStatus(); });
+    window.addEventListener('online', () => { grantJambFromExamsApp(); void refreshPaidPassStatus(); });
+    window.addEventListener('storage', event => {
+      if (['mea-access-v1','mea-snap-token-v1','mea-paid-pass-credentials-v1','mea-class-v1'].includes(event.key)) {
+        grantJambFromExamsApp(); refreshExistingPassLink(); void refreshPaidPassStatus();
+      }
+    });
     document.getElementById('jambLinkExistingPassBtn')?.addEventListener('click', handleExistingPassLink);
     document.getElementById('jambPaywallClose')?.addEventListener('click', () => {
       document.getElementById('jambPaywall')?.classList.add('hidden');
@@ -4474,7 +4490,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function grantJambFromExamsApp() {
     const examsAccess = loadPref('mea-access-v1');
-    if (!Number.isFinite(Date.parse(examsAccess?.expires)) || Date.parse(examsAccess.expires) <= Date.now()) return;
+    if (examsAccess?.source==='demo' || !Number.isFinite(Date.parse(examsAccess?.expires)) || Date.parse(examsAccess.expires) <= Date.now()) return;
     const mine = loadPref(SK_ACCESS);
     if (!mine?.fromExamsApp && Date.parse(mine?.expires) >= Date.parse(examsAccess.expires)) return;
     savePref(SK_ACCESS, { expires: examsAccess.expires, fromExamsApp: true,
