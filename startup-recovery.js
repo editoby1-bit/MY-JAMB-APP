@@ -2,7 +2,7 @@
     window.addEventListener('load', () => {
       setTimeout(async () => {
         if (window.__myJambMainBooted) return;
-        const key = 'my-jamb-boot-recovery-20261107';
+        const key = 'my-jamb-boot-recovery-security-159';
         // One automatic repair, only when online and an old service worker
         // could be intercepting fresh scripts. Never delete downloaded content.
         try {
@@ -12,7 +12,13 @@
             const path = new URL('./', location.href).href;
             const registrations = await navigator.serviceWorker.getRegistrations();
             await Promise.all(registrations.filter(reg => reg.scope === path).map(reg => reg.unregister()));
-            location.replace(new URL('index.html?recover=20261107b', path).href);
+            // Preserve payment return parameters (including mismatches) and
+            // other deep-link parameters so recovery can validate them.
+            const destination = new URL('index.html', path);
+            destination.search = location.search;
+            destination.hash = location.hash;
+            destination.searchParams.set('recover', 'security-159');
+            location.replace(destination.href);
             return;
           }
         } catch (err) { console.warn('App repair unavailable', err); }

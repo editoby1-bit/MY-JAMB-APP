@@ -1,4 +1,6 @@
 (() => {
+  // Release marker is checked by the service worker before installing this shell.
+  const JAMB_SHELL_RELEASE = 'security-159';
   // Show Working mode constants
   const SW_SUBJECTS    = ['mathematics','physics','chemistry','economics','accounting'];
   const SW_SUBJECTS_LBL = { mathematics:'Mathematics', physics:'Physics', chemistry:'Chemistry', economics:'Economics', accounting:'Accounting' };
@@ -6749,22 +6751,27 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
-        .then(registration => registration.update().catch(() => {}))
-        .catch(() => {});
+        .then(registration => {
+          let announced = false;
+          const announce = () => {
+            if (announced || !navigator.serviceWorker.controller) return;
+            announced = true;
+            showInfoToast('App update ready. After finishing your session, close all Better Scores tabs and reopen the app.');
+          };
+          if (registration.waiting) announce();
+          registration.addEventListener('updatefound', () => {
+            const worker = registration.installing;
+            worker?.addEventListener('statechange', () => {
+              if (worker.state === 'installed' && registration.waiting) announce();
+            });
+          });
+          return registration.update().catch(() => {});
+        }).catch(() => {});
     });
-    // A first visit already loaded the network shell. Claim it without
-    // reloading, so activation cannot erase the student's in-progress setup.
-    let hasShellController = !!navigator.serviceWorker.controller;
-    let shellReloaded = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (!hasShellController) {
-        hasShellController = !!navigator.serviceWorker.controller;
-        return;
-      }
-      if (shellReloaded || !navigator.serviceWorker.controller) return;
-      shellReloaded = true;
-      location.reload();
-    });
+    // Do not force a reload on controllerchange: an exam, challenge or
+    // payment modal may be open. Normal worker activation waits for old
+    // clients to close; the first visit can be claimed without reloading.
+
   }
 
 })();

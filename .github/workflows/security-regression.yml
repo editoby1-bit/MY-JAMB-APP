@@ -35,6 +35,8 @@ jobs:
           exit 1
       - name: Receipt restoration browser regression (mock network)
         run: node tests/jamb-receipt-restore-browser.cjs
+      - name: Cached shell release transition
+        run: node tests/shell-transition.cjs
       - name: Content loading regression
         run: node tests/content-loading.cjs
       - name: Offline status regression

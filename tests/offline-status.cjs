@@ -31,7 +31,7 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
     assert.equal(await page.evaluate(async () => {
       const names = await caches.keys();
       for (const name of names.filter(n => n.startsWith('jamb-app-'))) {
-        if (await (await caches.open(name)).match(new URL('startup-recovery.js?v=1', document.baseURI))) return true;
+        if (await (await caches.open(name)).match(new URL('startup-recovery.js?v=2', document.baseURI))) return true;
       }
       return false;
     }), true, 'Startup recovery must be precached');
