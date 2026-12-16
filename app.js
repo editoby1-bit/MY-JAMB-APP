@@ -4473,9 +4473,9 @@ function accountingFinancialQuestionHtml(value) {
     const data = await response.json();
     if (!response.ok) throw new Error('Checkout unavailable');
     const url = validCheckoutUrl(data.authorizationUrl);
-    if (!/^JAMB-S-[a-f0-9]{48}$/.test(data.reference)) throw new Error('Invalid checkout response');
+    if (!/^JAMB-S-[a-f0-9]{48}$/.test(data.reference) || typeof data.recoverySecret !== 'string' || !/^[a-f0-9]{64}$/.test(data.recoverySecret)) throw new Error('Invalid checkout response');
     if (state.currentUser !== profile || loadPref(JAMB_PENDING_CHECKOUT)) throw new Error('Checkout state changed');
-    const pending = {email, profile, reference:data.reference, authorizationUrl:url.href, createdAt:Date.now()};
+    const pending = {email, profile, reference:data.reference, recoverySecret:data.recoverySecret, authorizationUrl:url.href, createdAt:Date.now()};
     savePref(JAMB_PENDING_CHECKOUT, pending);
     if (JSON.stringify(loadPref(JAMB_PENDING_CHECKOUT)) !== JSON.stringify(pending)) throw new Error('Could not save checkout');
     window.location.assign(url.href);
@@ -4510,20 +4510,24 @@ function accountingFinancialQuestionHtml(value) {
     const stillCurrent = () => {
       const latest = loadPref(JAMB_PENDING_CHECKOUT);
       return state.currentUser === profile && latest?.reference === pending.reference &&
-        latest.email === pending.email && latest.profile === profile;
+        latest.email === pending.email && latest.profile === profile && latest.recoverySecret === pending.recoverySecret;
     };
     const request = body => fetch(API_BASE + '/api/verify-payment', {
       method:'POST', headers:{'Content-Type':'application/json'},
       cache:'no-store', signal:AbortSignal.timeout(20000), body:JSON.stringify(body)
     });
     try {
-      const response = await request({reference:pending.reference});
+      const protectedCheckout = Object.hasOwn(pending,'recoverySecret');
+      if (protectedCheckout && (typeof pending.recoverySecret !== 'string' || !/^[a-f0-9]{64}$/.test(pending.recoverySecret))) return false;
+      const response = await request({reference:pending.reference, ...(protectedCheckout ? {recoverySecret:pending.recoverySecret} : {})});
       const data = await response.json();
       if (!stillCurrent()) return false;
       let pass;
-      if (response.ok && data.verified === true && data.tier === 'jamb' && Number.isSafeInteger(data.days) && data.days >= 1 && data.days <= 400) {
-        pass = {...data, expires: new Date(Date.now() + data.days * 86400000).toISOString(), paidAt: new Date().toISOString()};
-      } else if (response.ok && data.verified === false && typeof data.error === 'string' && data.error.startsWith('This payment reference has already been used')) {
+      if (response.ok && data.verified === true && data.tier === 'jamb') {
+        // Both first verification and idempotent recovery return the exact
+        // committed server timestamps. Never recreate a pass from client time.
+        pass = data;
+      } else if (!protectedCheckout && response.ok && data.verified === false && typeof data.error === 'string' && data.error.startsWith('This payment reference has already been used')) {
         // Only replay acknowledgement needs restore. Unpaid or ambiguous
         // responses stay pending; never spend restore slots on unpaid attempts.
         const restoreId = /^[a-f0-9]{64}$/.test(pending.restoreId || '') ? pending.restoreId :
@@ -4534,10 +4538,10 @@ function accountingFinancialQuestionHtml(value) {
         pass = await restored.json();
         if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb') return false;
       } else {
-        if (response.ok && data.verified === false && data.error === 'Payment not successful') unpaidCheckoutReference = pending.reference;
+        if (response.ok && data.verified === false && data.paymentState === 'unpaid') unpaidCheckoutReference = pending.reference;
         return false;
       }
-      if (!stillCurrent() || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() ||
+      if (!stillCurrent() || !Number.isFinite(Date.parse(pass.paidAt)) || Date.parse(pass.paidAt) >= Date.parse(pass.expires) || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() ||
           typeof pass.snapToken !== 'string' || !pass.snapToken) return false;
       setSnapPass(pass.snapToken, pass.snapsLeft);
       rememberPaidPass(pending.email, pass.snapToken);
@@ -4546,7 +4550,7 @@ function accountingFinancialQuestionHtml(value) {
           credentials?.snapToken !== pass.snapToken || !stillCurrent()) return false;
       savePref(SK_TIER, 'jamb');
       if (loadPref(SK_TIER) !== 'jamb') return false;
-      savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt) || Date.now()});
+      savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt)});
       if (!checkAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
       savePref(JAMB_PENDING_CHECKOUT, null);
       if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
