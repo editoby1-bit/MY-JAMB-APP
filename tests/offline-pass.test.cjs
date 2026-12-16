@@ -1,19 +1,21 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {webcrypto,generateKeyPairSync,sign} = require('node:crypto');
+const {webcrypto,generateKeyPairSync,sign,createHash} = require('node:crypto');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const source = fs.readFileSync(require('node:path').join(__dirname,'../app.js'),'utf8');
 const start = source.indexOf('  async function verifyOfflinePass(');
 const end = source.indexOf('  function paidPassForApi(',start);
 assert.ok(start>=0 && end>start);
-const verify = vm.runInNewContext(source.slice(start,end)+'\nverifyOfflinePass',{crypto:webcrypto,atob,TextDecoder,TextEncoder,PASS_PUBLIC_KEY_JWK:null});
+const identity={app:"jamb",email:"student@example.test",snapToken:"a".repeat(24)};
+const sub=createHash("sha256").update(JSON.stringify(["jamb",identity.email,identity.snapToken])).digest("hex");
+const verify = vm.runInNewContext(source.slice(start,end)+'\nverifyOfflinePass',{crypto:webcrypto,atob,TextDecoder,TextEncoder,PASS_PUBLIC_KEY_JWK:null,teachPassForApi:()=>identity});
 const {privateKey,publicKey}=generateKeyPairSync('ec',{namedCurve:'prime256v1'});
 const jwk=publicKey.export({format:'jwk'});
 const now=Math.floor(Date.now()/1000);
 const encode=x=>Buffer.from(JSON.stringify(x)).toString('base64url');
 function token(overrides={},header={alg:'ES256',typ:'JWT',kid:'pass-v1'},key=privateKey){
-  const input=encode(header)+'.'+encode({iss:'editoby-api',aud:'jamb',tier:'jamb',iat:now-10,exp:now+3600,...overrides});
+  const input=encode(header)+'.'+encode({iss:'editoby-api',aud:'jamb',tier:'jamb',iat:now-10,exp:now+3600,offlineUntil:now+1800,sub,...overrides});
   return input+'.'+sign('sha256',Buffer.from(input),{key,dsaEncoding:'ieee-p1363'}).toString('base64url');
 }
 test('valid signed JAMB credential accepted',async()=>assert.equal((await verify(token(),jwk)).aud,'jamb'));

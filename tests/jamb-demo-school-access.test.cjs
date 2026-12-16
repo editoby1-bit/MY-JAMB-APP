@@ -7,7 +7,7 @@ const initial={expires:date,issuedAt:new Date().toISOString(),snapToken:token,sn
 function fixture({previous=null,fail='',answers=[]}={}){
  const store=new Map(previous?[['access',previous],['snap','z'.repeat(24)]]:[]),calls=[];
  let input={value:'MOCK_CODE'},btn={disabled:false,textContent:''};
- const cx={Date,AbortSignal,crypto:require('node:crypto').webcrypto,state:{currentUser:'Ada'},checkoutBusy:false,SK_ACCESS:'access',SK_TIER:'tier',SK_SNAP_TOKEN:'snap',SK_SW_CREDITS:'credits',SK_CLASS:'class',JAMB_PENDING_CHECKOUT:'pending',API_BASE:'https://api.test',
+ const cx={Date,AbortSignal,crypto:require('node:crypto').webcrypto,state:{currentUser:'Ada'},checkoutBusy:false,manualRestoreBusy:false,SK_ACCESS:'access',SK_TIER:'tier',SK_SNAP_TOKEN:'snap',SK_SW_CREDITS:'credits',SK_CLASS:'class',JAMB_PENDING_CHECKOUT:'pending',API_BASE:'https://api.test',
  loadPref:(k,d=null)=>store.get(k)??d,savePref:(k,v)=>{if(k!==fail)store.set(k,v)},setSnapPass:(t,n)=>{if(fail!=='snap')store.set('snap',t);store.set('credits',{n})},snapToken:()=>store.get('snap'),paidPassForApi:()=>undefined,
  document:{getElementById:id=>id==='jambCodeInput'?input:id==='jambRedeemBtn'?btn:null},refreshChallengeBtn(){},refreshUpgradeBar(){},refreshPaidPassStatus:async()=>{},showInfoToast(){},alert(){},
  fetch:async(url,o)=>{calls.push({url,body:JSON.parse(o.body)});const a=answers.shift();if(!a)throw Error('offline');return {ok:a.ok??true,json:async()=>a.data}}};

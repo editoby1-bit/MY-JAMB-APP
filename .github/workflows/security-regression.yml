@@ -18,8 +18,8 @@ jobs:
           node-version: '22'
       - name: Syntax checks
         run: node --check app.js && node --check sw.js && node --check content-loader.js && node --check startup-recovery.js
-      - name: Signed offline pass regression
-        run: node --test tests/offline-pass.test.cjs
+      - name: All security unit regressions
+        run: node --test tests/*.test.cjs
       - name: Install browser test dependencies
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1
@@ -33,6 +33,8 @@ jobs:
           done
           cat /tmp/jamb-http.log
           exit 1
+      - name: Receipt restoration browser regression (mock network)
+        run: node tests/jamb-receipt-restore-browser.cjs
       - name: Content loading regression
         run: node tests/content-loading.cjs
       - name: Offline status regression

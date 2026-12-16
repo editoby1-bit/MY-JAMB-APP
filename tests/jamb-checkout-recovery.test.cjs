@@ -12,7 +12,7 @@ function make({pending=true,protectedCheckout=true,search='',profile='Sam',previ
    state:{currentUser:profile},window:{location:loc,history:{replaceState(){}}},navigator:{locks:{async request(n,o,fn){if(locked)return fn(null);locked=true;try{return await fn({})}finally{locked=false}}}},
    document:{getElementById:()=>null},JAMB_PENDING_CHECKOUT:'pending',JAMB_CHECKOUT_PREVIEW:'preview',API_BASE:'https://api.test',
    SK_ACCESS:'access',SK_TIER:'tier',SK_SNAP_TOKEN:'token',JAMB_EA_PRICE:200000,JAMB_PRICE:249900,PAYSTACK_KEY:'test',
-   bootCheckoutParams:new URLSearchParams(search),checkoutBusy:false,existingPassLinkBusy:false,recoveryInFlight:null,checkoutReconciliation:null,JAMB_CHECKOUT_HISTORY:'history',
+   bootCheckoutParams:new URLSearchParams(search),checkoutBusy:false,manualRestoreBusy:false,existingPassLinkBusy:false,recoveryInFlight:null,checkoutReconciliation:null,JAMB_CHECKOUT_HISTORY:'history',
    savePref:(k,v)=>{if(k!==failKey)store.set(k,structuredClone(v))},loadPref:(k,d=null)=>store.get(k)??d,
    fetch:async(url,o)=>{calls.push({url,body:JSON.parse(o.body)});let a=answers.shift();if(typeof a==='function')a=await a();if(!a)throw Error('offline');return {ok:a.ok??true,json:async()=>a.data}},
    hasLocalJambAccess:()=>Date.parse(store.get('access')?.expires)>Date.now(),setSnapPass:t=>{if(failKey!=='token')store.set('token',t)},

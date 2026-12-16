@@ -258,7 +258,7 @@
 
   function savePref(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   function loadPref(k,d=null){try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):d;}catch(e){return d;}}
-  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);if(d?.fromExamsApp){const shared=loadPref('mea-access-v1');return shared?.source!=='demo'&&Date.parse(shared?.expires)>Date.now()&&Date.parse(d.expires)>Date.now();}return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);if(d?.fromExamsApp){const shared=loadPref('mea-access-v1');if (shared?.source==='school'){const seat=shared.schoolSeat, member=loadPref('mea-class-v1');if(!seat?.classCode||!seat?.name||seat.classCode!==member?.classCode||seat.name!==member?.name)return false;}return shared?.source!=='demo'&&Date.parse(shared?.expires)>Date.now()&&Date.parse(d.expires)>Date.now();}return !!(d?.expires&&new Date(d.expires)>new Date());}
   function checkAccess(){
     // Test-build enforcement only. Production retains compatibility with
     // existing passes, demos and My Exams App shared access during migration.
@@ -4312,14 +4312,14 @@ function accountingFinancialQuestionHtml(value) {
   function existingPaidPassCandidate() {
     const access = loadPref(SK_ACCESS);
     if (['school','demo'].includes(access?.source) || (access?.fromExamsApp && ['school','demo'].includes(loadPref('mea-access-v1')?.source))) return null;
-    const app = access?.fromExamsApp ? 'mea' : 'jamb';
+    const app = access?.fromExamsApp || access?.source==='mea-restored' ? 'mea' : 'jamb';
     const token = snapToken();
     return typeof token === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(token) ? {app,snapToken:token} : null;
   }
 
   function paidPassForApi() {
     const candidate = existingPaidPassCandidate();
-    const shared=candidate?.app==='mea' ? loadPref('mea-paid-pass-credentials-v1') : null;
+    const shared=candidate?.app==='mea' && loadPref(SK_ACCESS)?.fromExamsApp ? loadPref('mea-paid-pass-credentials-v1') : null;
     const credentials = shared?.app==='mea' && shared.snapToken===candidate?.snapToken ? shared : loadPref('jamb-paid-pass-credentials-v1');
     const app = credentials?.app ?? 'jamb'; // existing JAMB records have no app field
     if (!candidate || candidate.app !== app || candidate.snapToken !== credentials?.snapToken ||
@@ -4345,6 +4345,7 @@ function accountingFinancialQuestionHtml(value) {
       }
       return undefined;
     }
+    if (access?.source==='mea-restored') return undefined;
     const membership = access?.schoolSeat || loadPref(SK_CLASS);
     if (membership?.classCode && membership?.name && token && !access?.fromExamsApp) {
       return {app:'school',classCode:membership.classCode,name:membership.name,snapToken:token};
@@ -4386,14 +4387,14 @@ function accountingFinancialQuestionHtml(value) {
     const credentials = paidPassForApi();
     if (!samePaidPass(credentials,{app:candidate.app,email:normalizedEmail,snapToken:candidate.snapToken})) return false;
     savePref(SK_TIER,candidate.app === 'mea' ? status.tier : 'jamb');
-    savePref(SK_ACCESS,{expires:status.expires,start,...(candidate.app === 'mea' ? {fromExamsApp:true} : {})});
+    savePref(SK_ACCESS,{expires:status.expires,start,...(candidate.app === 'mea' ? (prior?.fromExamsApp ? {fromExamsApp:true} : {source:'mea-restored'}) : {})});
     if (loadPref(SK_ACCESS)?.expires !== status.expires) return false;
     refreshUpgradeBar();
     return true;
   }
 
   async function handleExistingPassLink() {
-    if (existingPassLinkBusy || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
+    if (existingPassLinkBusy || manualRestoreBusy || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
     const candidate = existingPaidPassCandidate();
     if (!candidate) return;
     existingPassLinkBusy = true;
@@ -4492,7 +4493,8 @@ function accountingFinancialQuestionHtml(value) {
     const examsAccess = loadPref('mea-access-v1');
     if (examsAccess?.source==='demo' || !Number.isFinite(Date.parse(examsAccess?.expires)) || Date.parse(examsAccess.expires) <= Date.now()) return;
     const mine = loadPref(SK_ACCESS);
-    if (!mine?.fromExamsApp && Date.parse(mine?.expires) >= Date.parse(examsAccess.expires)) return;
+    // Do not overwrite a still-active locally held pass with a different token.
+    if (!mine?.fromExamsApp && Date.parse(mine?.expires)>Date.now() && (loadPref(SK_SNAP_TOKEN) || Date.parse(mine.expires)>=Date.parse(examsAccess.expires))) return;
     savePref(SK_ACCESS, { expires: examsAccess.expires, fromExamsApp: true,
       start: examsAccess.start || (mine?.fromExamsApp ? mine.start : undefined) || Date.now() });
     refreshChallengeBtn();
@@ -4551,9 +4553,61 @@ function accountingFinancialQuestionHtml(value) {
     });
   }
 
+  let manualRestoreBusy=false;
+
+  async function restoreReceiptPass(app,email,reference,profile,stillOpen) {
+    if (!['jamb','mea'].includes(app) || typeof email!=='string' || email.length>254 ||
+        !email.includes('@') || !/^[A-Za-z0-9.=-]{1,128}$/.test(reference)) throw Error('Enter the payment email and valid receipt reference.');
+    if (manualRestoreBusy || checkoutBusy || existingPassLinkBusy || loadPref(JAMB_PENDING_CHECKOUT)) throw Error('Resolve the pending payment before restoring.');
+    const current=()=>stillOpen() && state.currentUser===profile && !loadPref(JAMB_PENDING_CHECKOUT);
+    const prior=loadPref(SK_ACCESS), existing=existingPaidPassCandidate();
+    if (!current()) throw Error('Restore was cancelled or the profile changed.');
+    if (Date.parse(prior?.expires)>Date.now() && existing && existing.app!==app) throw Error('A different paid pass is already active. Keep it, or ask support to switch passes safely.');
+    manualRestoreBusy=true;
+    try {
+      email=email.trim().toLowerCase();
+      const restoreKey='jamb-restore-retry-v1', prev=loadPref(restoreKey);
+      const identity=JSON.stringify([app,email,reference]);
+      let retry=prev;
+      if (prev?.identity!==identity || !/^[a-f0-9]{64}$/.test(prev?.id||'') ||
+          !Number.isFinite(prev.createdAt) || Date.now()<prev.createdAt || Date.now()-prev.createdAt>=540000) {
+        retry={identity,id:Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join(''),createdAt:Date.now()};
+        savePref(restoreKey,retry);
+      }
+      if (loadPref(restoreKey)?.id!==retry.id || !current()) throw Error('Unable to save the restoration request. No request was sent.');
+      const r=await fetch(API_BASE+'/api/verify-payment',{signal:AbortSignal.timeout(20000),method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({restore:true,app,email,reference,restoreId:retry.id})});
+      const d=await r.json();
+      if(!r.ok || d.restored!==true) throw Error(typeof d.error==='string'?d.error:'Could not restore the pass.');
+      if(d.app!==app || !(app==='jamb'?d.tier==='jamb':['student','plus'].includes(d.tier)) ||
+        !Number.isFinite(Date.parse(d.paidAt)) || Date.parse(d.paidAt)>=Date.parse(d.expires) || !(Date.parse(d.expires)>Date.now()) ||
+        !/^[A-Za-z0-9_-]{20,64}$/.test(d.snapToken||'') || !Number.isSafeInteger(d.snapsLeft) || d.snapsLeft<0 || !current()) throw Error('Incomplete or mismatched restoration. Keep the receipt and retry.');
+      const statusResponse=await fetch(API_BASE+'/api/pass-status',{signal:AbortSignal.timeout(8000),method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({app,email,snapToken:d.snapToken})});
+      const status=await statusResponse.json();
+      if(!statusResponse.ok || status.active!==true || status.tier!==d.tier || status.expires!==d.expires || !current()) throw Error('The pass could not be authenticated. Keep the receipt and retry.');
+      // Do not mutate stale storage if another tab has changed the active pass.
+      if(JSON.stringify(loadPref(SK_ACCESS))!==JSON.stringify(prior)) throw Error('The active pass changed; check it before retrying.');
+      const keys=[SK_ACCESS,SK_TIER,SK_SNAP_TOKEN,SK_SW_CREDITS,'jamb-paid-pass-credentials-v1'];
+      const before=keys.map(k=>loadPref(k));
+      const access={expires:d.expires,start:Date.parse(d.paidAt),...(app==='mea'?{source:'mea-restored'}:{})};
+      const creds={app,email,snapToken:d.snapToken};
+      const after=[access,d.tier,d.snapToken,{n:d.snapsLeft},creds];
+      keys.forEach((k,i)=>savePref(k,after[i]));
+      if(keys.some((k,i)=>JSON.stringify(loadPref(k))!==JSON.stringify(after[i]))) {
+        keys.forEach((k,i)=>savePref(k,before[i]));
+        throw Error('Unable to save access on this device. Retry with the same receipt.');
+      }
+      verifiedOfflinePass=null;passStatusGeneration++;
+      savePref('jamb-offline-pass-v1',null);savePref('jamb-paid-pass-status-v1',null);
+      savePref(restoreKey,null);
+      void refreshPaidPassStatus();
+      return d;
+    } finally { manualRestoreBusy=false; }
+  }
+
   // Restore a pass on another phone: the email it was paid with plus the
   // reference from the Paystack receipt email (see verify-payment.js).
   function openRestoreModal() {
+    if (manualRestoreBusy || checkoutBusy || existingPassLinkBusy || loadPref(JAMB_PENDING_CHECKOUT)) { showInfoToast('Resolve the pending payment before restoring.'); return; }
     document.getElementById('restoreModalOverlay')?.remove();
     const overlay = document.createElement('div');
     overlay.id = 'restoreModalOverlay';
@@ -4568,6 +4622,9 @@ function accountingFinancialQuestionHtml(value) {
           Paid on another phone, or a parent paid? Enter the email used to pay and the
           <strong>reference</strong> from the Paystack receipt email.
         </p>
+        <label for="restoreApp" style="color:#fff;font-size:.85rem;">Which pass did you buy?</label>
+        <select id="restoreApp" style="${field}"><option value="jamb">Better Scores / JAMB Pass</option><option value="mea">My Exams App Student Pass</option></select>
+        <p style="color:var(--text-dim,#9aa5b1);font-size:.8rem;">Restoring uses an existing device restoration slot, not a new purchase.</p>
         <input id="restoreEmail" type="email" inputmode="email" autocomplete="email" placeholder="Email used to pay" style="${field}" />
         <input id="restoreRef" type="text" autocomplete="off" placeholder="Reference, e.g. JAMB-1730000000000" style="${field}" />
         <p id="restoreMsg" style="display:none; color:var(--red,#e55); font-size:.8rem; margin:.5rem 0 0; line-height:1.4;"></p>
@@ -4583,42 +4640,21 @@ function accountingFinancialQuestionHtml(value) {
     overlay.querySelector('#restoreCancel').addEventListener('click', close);
     overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
     go.addEventListener('click', async () => {
-      const email = overlay.querySelector('#restoreEmail').value.trim();
-      const reference = overlay.querySelector('#restoreRef').value.trim();
-      const fail = t => { msg.textContent = t; msg.style.display = 'block'; go.disabled = false; go.textContent = 'Restore'; };
-      if (!email.includes('@') || !reference) return fail('Enter both the email and the reference.');
-      go.disabled = true; go.textContent = 'Checking…';
+      const app=overlay.querySelector('#restoreApp').value;
+      const email=overlay.querySelector('#restoreEmail').value.trim();
+      const reference=overlay.querySelector('#restoreRef').value.trim();
+      const profile=state.currentUser;
+      const fail=t=>{msg.textContent=t;msg.style.display='block';go.disabled=false;go.textContent='Restore';};
+      if (go.disabled) return;
+      go.disabled=true;go.textContent='Checking…';
       try {
-        const restoreKey = 'jamb-restore-retry-v1';
-        const previous = loadPref(restoreKey, null);
-        const identity = JSON.stringify([email.toLowerCase(), reference]);
-        let restoreId;
-        if (previous?.identity === identity && /^[a-f0-9]{64}$/.test(previous.id || '') &&
-            Number.isFinite(previous.createdAt) && Date.now() >= previous.createdAt && Date.now() - previous.createdAt < 540000) {
-          restoreId = previous.id;
-        } else {
-          restoreId = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
-          savePref(restoreKey, {identity,id:restoreId,createdAt:Date.now()});
-        }
-        const res = await fetch(API_BASE + '/api/verify-payment', {
-          signal: AbortSignal.timeout(20000),
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ restore: true, app: 'jamb', email, reference, restoreId })
-        });
-        const d = await res.json().catch(() => ({}));
-        if (!d.restored) return fail(d.error || 'Could not restore. Please try again.');
-        savePref(SK_ACCESS, { expires: d.expires, start: Date.parse(d.paidAt) || Date.now() });
-        if (d.snapToken) { setSnapPass(d.snapToken, d.snapsLeft); rememberPaidPass(email, d.snapToken); }
-        savePref(SK_TIER, d.tier || 'jamb');
+        const d=await withJambCheckoutLock(()=>restoreReceiptPass(app,email,reference,profile,()=>overlay.isConnected));
+        if (!d) throw Error('Another payment or restoration is in progress. Retry shortly.');
         close();
         document.getElementById('jambPaywall')?.classList.add('hidden');
-        refreshChallengeBtn();
-        const until = new Date(d.expires).toLocaleDateString('en-NG', { day: 'numeric', month: 'short', year: 'numeric' });
-        alert(`✅ Pass restored on this phone. Access until ${until}.`);
-      } catch {
-        fail('No connection. Check your internet and try again.');
-      }
+        refreshChallengeBtn();refreshUpgradeBar();
+        alert('Pass restored on this phone. Access until '+new Date(d.expires).toLocaleDateString('en-NG')+'.');
+      } catch (e) { fail(e.message || 'Could not restore. Keep your receipt and retry.'); }
     });
   }
 
@@ -4776,7 +4812,7 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   async function handleJambPayment() {
-    if (checkoutBusy || existingPassLinkBusy) return;
+    if (checkoutBusy || existingPassLinkBusy || manualRestoreBusy) return;
     checkoutBusy = true;
     try {
       if (loadPref(JAMB_PENDING_CHECKOUT)) {
@@ -4912,7 +4948,7 @@ function accountingFinancialQuestionHtml(value) {
   async function redeemJambCode() {
     const input = document.getElementById('jambCodeInput');
     const code = (input?.value || '').trim().toUpperCase();
-    if (!code || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
+    if (!code || checkoutBusy || manualRestoreBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
     const btn = document.getElementById('jambRedeemBtn');
     if (btn) { btn.disabled = true; btn.textContent = 'Checking…'; }
     try {
