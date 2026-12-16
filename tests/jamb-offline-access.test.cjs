@@ -21,8 +21,8 @@ function token(patch={}){
  return h+'.'+p+'.'+sign('sha256',Buffer.from(h+'.'+p),{key:privateKey,dsaEncoding:'ieee-p1363'}).toString('base64url');
 }
 function make({strict=true,pinned=true,credential=token(),stored=identity,answers=[]}={}){
- const store=new Map([['jamb-paid-pass-credentials-v1',stored],['jamb-offline-pass-v1',credential],['access',{expires:new Date(Date.now()+86400*1000).toISOString()}]]);
- const cx={Date,TextEncoder,TextDecoder,Uint8Array,atob,crypto:webcrypto,AbortSignal,API_BASE:'https://api.test',SK_ACCESS:'access',
+ const store=new Map([['jamb-paid-pass-credentials-v1',stored],['jamb-offline-pass-v1',credential],['access',{expires:new Date(Date.now()+86400*1000).toISOString()}],['snap',snapToken],['mea-snap',snapToken]]);
+ const cx={Date,TextEncoder,TextDecoder,Uint8Array,atob,crypto:webcrypto,AbortSignal,API_BASE:'https://api.test',SK_ACCESS:'access',SK_SNAP_TOKEN:'snap',MEA_SNAP_TOKEN:'mea-snap',document:{getElementById:()=>null},
    loadPref:(k,d=null)=>store.get(k)??d,savePref:(k,v)=>store.set(k,v),refreshUpgradeBar(){},
    fetch:async()=>{let a=answers.shift();if(!a)throw Error('offline');if(typeof a==='function')a=await a();return {ok:a.ok??true,status:a.status??200,json:async()=>a.data};}};
  vm.createContext(cx);
@@ -65,3 +65,5 @@ test('stale server response cannot reactivate pass after more recent inactive re
  const pending=x.cx.refreshPaidPassStatus();await x.cx.refreshPaidPassStatus();release({data:{active:true,expires,credential}});await pending;
  assert.equal(x.cx.checkAccess(),false);
 });
+
+test('authenticated My Exams App student pass can authorize JAMB offline pilot',async()=>{const shared={app:'mea',email,snapToken};const binding=createHash('sha256').update(JSON.stringify(['mea',email,snapToken])).digest('hex');const x=make({stored:shared,credential:token({aud:'mea',tier:'student',sub:binding})});x.store.set('access',{fromExamsApp:true,expires:new Date(Date.now()+86400000).toISOString()});await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),true);x.store.set('mea-snap',otherToken);assert.equal(x.cx.checkAccess(),false);});

@@ -196,7 +196,7 @@
   // The pass's snap token: its own, or a My Exams App Student Pass's (same
   // origin storage) when access comes from there.
   function snapToken() {
-    return loadPref(SK_SNAP_TOKEN) || (loadPref(SK_ACCESS)?.fromExamsApp ? loadPref(MEA_SNAP_TOKEN) : null);
+    return loadPref(SK_ACCESS)?.fromExamsApp ? loadPref(MEA_SNAP_TOKEN) : loadPref(SK_SNAP_TOKEN);
   }
   function setSnapPass(token, left) {
     if (token) savePref(SK_SNAP_TOKEN, token);
@@ -276,6 +276,7 @@
     const bar=document.getElementById('jambUpgradeBar');
     const txt=document.getElementById('jambUpgradeText');
     const card=document.getElementById('jambUpgradeCard');
+    refreshExistingPassLink();
     if(!bar)return;
     if(checkAccess()){
       bar.classList.add('hidden');
@@ -4185,7 +4186,8 @@ function accountingFinancialQuestionHtml(value) {
   function grantAccess(days, tier, reference, snap) {
     const exp = new Date();
     exp.setDate(exp.getDate() + days);
-    savePref(SK_ACCESS, { expires: exp.toISOString(), start: Date.now() });
+    if (reference && tier === 'jamb' && Number.isFinite(Date.parse(snap?.expires)) && Date.parse(snap.expires) > Date.now()) exp.setTime(Date.parse(snap.expires));
+    savePref(SK_ACCESS, { expires: exp.toISOString(), start: reference && Number.isFinite(Date.parse(snap?.paidAt)) ? Date.parse(snap.paidAt) : Date.now() });
     if (snap?.snapToken) setSnapPass(snap.snapToken, snap.snapsLeft);
     savePref(SK_TIER, tier || 'jamb');
     document.getElementById('jambPaywall')?.classList.add('hidden');
@@ -4251,7 +4253,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function samePaidPass(a,b) {
     return !!a && !!b && typeof a.email === 'string' && typeof a.snapToken === 'string' &&
-      a.email === b.email && a.snapToken === b.snapToken;
+      a.app === b.app && a.email === b.email && a.snapToken === b.snapToken;
   }
 
   function hasVerifiedJambAccess() {
@@ -4276,22 +4278,98 @@ function accountingFinancialQuestionHtml(value) {
       if (signature.length !== 64 || !await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'}, key, signature, new TextEncoder().encode(parts[0]+'.'+parts[1]))) return null;
       const claims = JSON.parse(new TextDecoder().decode(decode(parts[1])));
       const now = Math.floor(Date.now()/1000);
-      if (claims.iss !== 'editoby-api' || claims.aud !== 'jamb' || claims.tier !== 'jamb' || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
+      if (claims.iss !== 'editoby-api' || claims.aud !== credentials?.app || !(claims.aud === 'jamb' ? claims.tier === 'jamb' : claims.aud === 'mea' && ['plus','student'].includes(claims.tier)) || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
       if (!credentials || typeof credentials.email !== 'string' || typeof credentials.snapToken !== 'string' ||
           !/^[A-Za-z0-9_-]{20,64}$/.test(credentials.snapToken) || !/^[a-f0-9]{64}$/.test(claims.sub || '') ||
           !Number.isSafeInteger(claims.offlineUntil) || claims.offlineUntil <= now ||
           claims.offlineUntil > claims.exp || claims.offlineUntil <= claims.iat || claims.offlineUntil-claims.iat > 7*86400) return null;
-      const binding = new TextEncoder().encode(JSON.stringify(['jamb',credentials.email.trim().toLowerCase(),credentials.snapToken]));
+      const binding = new TextEncoder().encode(JSON.stringify([credentials.app,credentials.email.trim().toLowerCase(),credentials.snapToken]));
       const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',binding)), b=>b.toString(16).padStart(2,'0')).join('');
       if (digest !== claims.sub) return null;
       return claims;
     } catch { return null; }
   }
 
+  function existingPaidPassCandidate() {
+    const access = loadPref(SK_ACCESS);
+    const app = access?.fromExamsApp ? 'mea' : 'jamb';
+    const token = loadPref(app === 'mea' ? MEA_SNAP_TOKEN : SK_SNAP_TOKEN);
+    return typeof token === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(token) ? {app,snapToken:token} : null;
+  }
+
   function paidPassForApi() {
     const credentials = loadPref('jamb-paid-pass-credentials-v1');
-    if (typeof credentials?.email !== 'string' || typeof credentials?.snapToken !== 'string') return undefined;
-    return { app: 'jamb', email: credentials.email, snapToken: credentials.snapToken };
+    const candidate = existingPaidPassCandidate();
+    const app = credentials?.app ?? 'jamb'; // existing JAMB records have no app field
+    if (!candidate || candidate.app !== app || candidate.snapToken !== credentials?.snapToken ||
+        typeof credentials?.email !== 'string' || !credentials.email.trim()) return undefined;
+    return { app, email: credentials.email, snapToken: credentials.snapToken };
+  }
+
+  function teachPassForApi() {
+    const paid = paidPassForApi();
+    if (paid) return paid;
+    const membership = loadPref(SK_CLASS);
+    const token = snapToken();
+    if (membership?.classCode && membership?.name && token && !loadPref(SK_ACCESS)?.fromExamsApp) {
+      return {app:'school',classCode:membership.classCode,name:membership.name,snapToken:token};
+    }
+    return undefined;
+  }
+
+  let existingPassLinkBusy = false;
+  function refreshExistingPassLink() {
+    const btn = document.getElementById('jambLinkExistingPassBtn');
+    if (!btn) return;
+    const candidate = existingPaidPassCandidate();
+    const credentials = paidPassForApi();
+    const status = loadPref('jamb-paid-pass-status-v1');
+    btn.classList.toggle('hidden',!candidate || (!!credentials && status?.active !== false));
+  }
+
+  // Re-use the device's existing opaque SNAP credential with the payment
+  // email. This calls pass-status only: no new grant, charge or restore slot.
+  async function linkExistingPaidPass(email, candidate, profile) {
+    const stillCurrent = () => {
+      const current = existingPaidPassCandidate();
+      return state.currentUser === profile && current?.app === candidate?.app && current?.snapToken === candidate?.snapToken &&
+        !loadPref(JAMB_PENDING_CHECKOUT);
+    };
+    if (!candidate || typeof email !== 'string' || !email.trim() || email.length > 254 || !stillCurrent()) return false;
+    const normalizedEmail = email.trim().toLowerCase();
+    const response = await fetch(API_BASE+'/api/pass-status',{
+      method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:AbortSignal.timeout(8000),
+      body:JSON.stringify({app:candidate.app,email:normalizedEmail,snapToken:candidate.snapToken})
+    });
+    const status = await response.json();
+    if (!response.ok || status.active !== true || !stillCurrent() ||
+        !(candidate.app === 'jamb' ? status.tier === 'jamb' : ['plus','student'].includes(status.tier)) ||
+        !Number.isFinite(Date.parse(status.expires)) || Date.parse(status.expires) <= Date.now()) return false;
+    const prior = loadPref(SK_ACCESS);
+    const start = Number.isFinite(Date.parse(status.paidAt)) ? Date.parse(status.paidAt) : prior?.start || Date.now();
+    rememberPaidPass(normalizedEmail,candidate.snapToken,candidate.app);
+    const credentials = paidPassForApi();
+    if (!samePaidPass(credentials,{app:candidate.app,email:normalizedEmail,snapToken:candidate.snapToken})) return false;
+    savePref(SK_TIER,candidate.app === 'mea' ? status.tier : 'jamb');
+    savePref(SK_ACCESS,{expires:status.expires,start,...(candidate.app === 'mea' ? {fromExamsApp:true} : {})});
+    if (loadPref(SK_ACCESS)?.expires !== status.expires) return false;
+    refreshUpgradeBar();
+    return true;
+  }
+
+  async function handleExistingPassLink() {
+    if (existingPassLinkBusy || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
+    const candidate = existingPaidPassCandidate();
+    if (!candidate) return;
+    existingPassLinkBusy = true;
+    const profile = state.currentUser;
+    try {
+      const email = await getEmailViaModal(true);
+      if (!email) return;
+      if (await linkExistingPaidPass(email,candidate,profile)) showInfoToast('Existing purchase verified. No payment or restoration used.');
+      else alert('Could not verify this purchase. Your current access has not been cancelled. Check the payment email, use Restore with your receipt, or contact support.');
+    } catch { alert('Could not verify right now. Your current access has not been cancelled. Try again when online.'); }
+    finally { existingPassLinkBusy = false; refreshExistingPassLink(); }
   }
 
   async function restoreCachedPaidPass() {
@@ -4326,27 +4404,28 @@ function accountingFinancialQuestionHtml(value) {
         verifiedOfflinePass = null;
         savePref('jamb-offline-pass-v1', null);
       }
+      refreshExistingPassLink();
       if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
     } catch { /* Keep already validated, unexpired offline credentials on network failure. */ }
   }
 
-  function rememberPaidPass(email, snapToken) {
+  function rememberPaidPass(email, snapToken, app = 'jamb') {
     if (typeof email !== 'string' || !email.trim() || typeof snapToken !== 'string' || !snapToken) return;
     const normalizedEmail = email.trim().toLowerCase();
     const previous = loadPref('jamb-paid-pass-credentials-v1');
-    if (previous?.email !== normalizedEmail || previous?.snapToken !== snapToken) {
+    if (previous?.email !== normalizedEmail || previous?.snapToken !== snapToken || (previous?.app ?? 'jamb') !== app) {
       verifiedOfflinePass = null;
       passStatusGeneration++;
       savePref('jamb-offline-pass-v1', null);
       savePref('jamb-paid-pass-status-v1', null);
     }
-    savePref('jamb-paid-pass-credentials-v1', { email: normalizedEmail, snapToken });
+    savePref('jamb-paid-pass-credentials-v1', { email: normalizedEmail, snapToken, app });
     void refreshPaidPassStatus();
   }
 
   function initPaywall() {
-    void restoreCachedPaidPass().then(refreshPaidPassStatus);
     window.addEventListener('online', () => { void refreshPaidPassStatus(); });
+    document.getElementById('jambLinkExistingPassBtn')?.addEventListener('click', handleExistingPassLink);
     document.getElementById('jambPaywallClose')?.addEventListener('click', () => {
       document.getElementById('jambPaywall')?.classList.add('hidden');
     });
@@ -4359,6 +4438,8 @@ function accountingFinancialQuestionHtml(value) {
       // Student Pass on Exams App grants JAMB access
       grantJambFromExamsApp();
     }
+    refreshExistingPassLink();
+    void restoreCachedPaidPass().then(refreshPaidPassStatus);
     // Recovery remains available even if preview checkout is switched off.
     void recoverServerJambCheckout();
     window.addEventListener('online', () => { void recoverServerJambCheckout(); });
@@ -4369,15 +4450,16 @@ function accountingFinancialQuestionHtml(value) {
 
   function grantJambFromExamsApp() {
     const examsAccess = loadPref('mea-access-v1');
-    if (!examsAccess?.expires) return;
+    if (!Number.isFinite(Date.parse(examsAccess?.expires)) || Date.parse(examsAccess.expires) <= Date.now()) return;
     const mine = loadPref(SK_ACCESS);
+    if (!mine?.fromExamsApp && Date.parse(mine?.expires) >= Date.parse(examsAccess.expires)) return;
     savePref(SK_ACCESS, { expires: examsAccess.expires, fromExamsApp: true,
       start: examsAccess.start || (mine?.fromExamsApp ? mine.start : undefined) || Date.now() });
     refreshChallengeBtn();
   }
 
   /* ════════ EMAIL MODAL (replaces native prompt() for payment email) ════════ */
-  function getEmailViaModal() {
+  function getEmailViaModal(existingPurchase = false) {
     return new Promise((resolve) => {
       let overlay = document.getElementById('emailModalOverlay');
       if (overlay) overlay.remove();
@@ -4394,7 +4476,7 @@ function accountingFinancialQuestionHtml(value) {
                     padding:1.75rem 1.5rem; max-width:340px; width:100%; box-shadow:0 10px 40px rgba(0,0,0,.5);">
           <h3 style="margin:0 0 .5rem; color:#fff; font-size:1.05rem; font-weight:700;">Enter your email</h3>
           <p style="margin:0 0 1rem; color:var(--text-dim,#9aa5b1); font-size:.85rem; line-height:1.4;">
-            We'll send your payment receipt here.
+            ${existingPurchase ? 'Enter the email used to pay. This checks your existing purchase without charging you.' : "We'll send your payment receipt here."}
           </p>
           <input id="emailModalInput" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com"
                  style="width:100%; box-sizing:border-box; padding:.7rem .85rem; border-radius:9px;
@@ -4605,6 +4687,7 @@ function accountingFinancialQuestionHtml(value) {
       if (loadPref(SK_TIER) !== 'jamb') return false;
       savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt)});
       if (!hasLocalJambAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
+      void refreshPaidPassStatus();
       savePref(JAMB_PENDING_CHECKOUT, null);
       if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
       clearJambCheckoutReturn();
@@ -4653,7 +4736,7 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   async function handleJambPayment() {
-    if (checkoutBusy) return;
+    if (checkoutBusy || existingPassLinkBusy) return;
     checkoutBusy = true;
     try {
       if (loadPref(JAMB_PENDING_CHECKOUT)) {
@@ -4953,7 +5036,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         // the updated backend build the prompt itself and cache by content.
         body: JSON.stringify({
           prompt,
-          paidPass: paidPassForApi(),
+          paidPass: teachPassForApi(),
           teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                    answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                    alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
@@ -5091,7 +5174,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             followUp: true, snapToken: token, ask: text, history: hist.slice(-2),
-            paidPass: paidPassForApi(),
+            paidPass: teachPassForApi(),
             teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                      answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                      alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
