@@ -1,6 +1,6 @@
 (() => {
   // Release marker is checked by the service worker before installing this shell.
-  const JAMB_SHELL_RELEASE = 'integration-163';
+  const JAMB_SHELL_RELEASE = 'integration-164';
   // Show Working mode constants
   const SW_SUBJECTS    = ['mathematics','physics','chemistry','economics','accounting'];
   const SW_SUBJECTS_LBL = { mathematics:'Mathematics', physics:'Physics', chemistry:'Chemistry', economics:'Economics', accounting:'Accounting' };

@@ -1,8 +1,8 @@
 // Cache only the app shell at install. Subject packages are saved by
 // content-loader.js after integrity checks; keep them across shell updates.
-const CACHE = 'jamb-app-v28-integration-163';
+const CACHE = 'jamb-app-v28-integration-164';
 const PREVIOUS_SHELL_CACHE = 'jamb-app-v27-seamless-news-20261215';
-const SHELL_RELEASE = 'integration-163';
+const SHELL_RELEASE = 'integration-164';
 const CONTENT_CACHE = 'jamb-content-v1';
 const FONT_CACHE = 'jamb-fonts-v1';
 

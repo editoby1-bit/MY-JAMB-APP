@@ -41,6 +41,11 @@
     };
     rail.append(button);
   });
+  // Preserve the Study Library's dashboard-return and modal handoff behavior
+  // without an inline script, including with the candidate strict CSP.
+  const library = find('#bs-collection-0');
+  library.querySelector('[data-bs-close]').addEventListener('click', () => library.close());
+  library.querySelectorAll('.jamb-dash-banner').forEach(button => button.addEventListener('click', () => library.close(), true));
   const cardIcons = {
     jambRepeatBanner: 'M4 10a8 8 0 0 1 14-3l2 2M20 4v5h-5M20 14a8 8 0 0 1-14 3l-2-2M4 20v-5h5',
     jambTrickyBanner: 'M9 9a3 3 0 1 1 4 2.8c-.7.3-1 1-1 2.2M12 17v.1M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z',

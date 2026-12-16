@@ -117,7 +117,16 @@ const passed = name => console.log('PASS ' + name);
       ['jambTrapsBanner', 'jambTrapsModal', 'jambTrapsBody'],
       ['jambBookletBanner', 'jambBookletModal', 'jambBookletBody']
     ]) {
+      if (banner === 'jambKeyPointsBanner') {
+        // The redesigned app intentionally places Key Points inside Study Library.
+        const libraryLink = hub.getByRole('button', { name: 'Study Library', exact: true });
+        if (!await libraryLink.isVisible()) await hub.locator('#navigationToggle').click();
+        await libraryLink.click();
+        await hub.locator('#bs-collection-0[open]').waitFor();
+        assert.equal(await hub.locator('#bs-resource-flashcards').isVisible(), true);
+      }
       await hub.locator('#' + banner).click();
+      if (banner === 'jambKeyPointsBanner') assert.equal(await hub.locator('#bs-collection-0').evaluate(d => d.open), false);
       await hub.locator('#' + body + ' details').first().waitFor();
       assert(await hub.evaluate(() => JambContent.isLoaded('economics')));
       assert.equal(await hub.evaluate(() => JambContent.isLoaded('english')), false);
