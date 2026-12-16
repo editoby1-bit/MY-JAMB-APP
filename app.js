@@ -4475,10 +4475,31 @@ function accountingFinancialQuestionHtml(value) {
         body:JSON.stringify({reference:pending.reference})
       });
       const data = await response.json();
-      if (!response.ok || data.verified !== true || data.tier !== 'jamb' || !Number.isSafeInteger(data.days) || data.days < 1 || data.days > 400) return false;
-      if (state.currentUser !== profile || loadPref('jamb-pending-checkout-v1')?.reference !== pending.reference) return false;
-      grantAccess(data.days, data.tier, pending.reference, data);
-      rememberPaidPass(pending.email, data.snapToken);
+      const stillCurrent = () => state.currentUser === profile && loadPref('jamb-pending-checkout-v1')?.reference === pending.reference;
+      if (!stillCurrent()) return false;
+      if (response.ok && data.verified === true && data.tier === 'jamb' && Number.isSafeInteger(data.days) && data.days >= 1 && data.days <= 400) {
+        grantAccess(data.days, data.tier, pending.reference, data);
+        rememberPaidPass(pending.email, data.snapToken);
+      } else {
+        // A committed payment may have lost its original response. Restore
+        // the existing entitlement instead of issuing another grant.
+        const restoreId = /^[a-f0-9]{64}$/.test(pending.restoreId || '') ? pending.restoreId :
+          Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
+        savePref('jamb-pending-checkout-v1', {...pending, restoreId});
+        if (loadPref('jamb-pending-checkout-v1')?.restoreId !== restoreId) return false;
+        const restored = await fetch(API_BASE + '/api/verify-payment', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          cache:'no-store', signal:AbortSignal.timeout(20000),
+          body:JSON.stringify({restore:true, app:'jamb', email:pending.email, reference:pending.reference, restoreId})
+        });
+        const pass = await restored.json();
+        if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb' || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() || !stillCurrent()) return false;
+        savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt) || Date.now()});
+        savePref(SK_TIER, 'jamb');
+        if (pass.snapToken) { setSnapPass(pass.snapToken, pass.snapsLeft); rememberPaidPass(pending.email, pass.snapToken); }
+        document.getElementById('jambPaywall')?.classList.add('hidden');
+        refreshChallengeBtn();
+      }
       if (!checkAccess()) return false;
       savePref('jamb-pending-checkout-v1', null);
       const clean = new URL(window.location.href);
