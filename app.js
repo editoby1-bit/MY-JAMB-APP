@@ -14,6 +14,12 @@
   // Same Vercel project as My Exams App — /api/verify-payment and /api/teach
   // are shared across both apps.
   const API_BASE = 'https://editoby-api.vercel.app';
+  const JAMB_PENDING_CHECKOUT = 'jamb-pending-checkout-v1';
+  const JAMB_CHECKOUT_PREVIEW = 'jamb-server-checkout-preview-v1';
+  const bootCheckoutParams = new URLSearchParams(window.location.search);
+  let checkoutBusy = false;
+  let recoveryInFlight = null;
+  let unpaidCheckoutReference = null;
 
   /* ════════ PASSAGE-GROUPED QUESTIONS ════════
      Comprehension / cloze content is stored in questions.js as ONE entry:
@@ -623,6 +629,7 @@
     renderHistory();
     checkForStartedJambChallenges();
     checkScheduledChallengeReminders();
+    void recoverServerJambCheckout();
   }
 
   let sessionStarting = false;
@@ -3917,11 +3924,13 @@ function accountingFinancialQuestionHtml(value) {
     // Hash-based back-button support — mirrors My Exams App's approach so
     // the phone/browser back button doesn't just yank the student out of
     // an in-progress session with no warning.
-    if (name === 'quiz' || name === 'result') {
-      history.pushState(null, '', window.location.pathname + '#' + name);
-    } else {
-      history.pushState(null, '', window.location.pathname);
+    const checkoutQuery = new URLSearchParams();
+    const currentQuery = new URLSearchParams(window.location.search);
+    for (const key of ['jambCheckoutReturn','reference','trxref']) {
+      for (const value of currentQuery.getAll(key)) checkoutQuery.append(key, value);
     }
+    const path = window.location.pathname + (checkoutQuery.size ? '?' + checkoutQuery.toString() : '');
+    history.pushState(null, '', path + (name === 'quiz' || name === 'result' ? '#' + name : ''));
   }
 
   // Double-back-to-exit — first back press shows a toast, second confirms exit.
@@ -4302,6 +4311,9 @@ function accountingFinancialQuestionHtml(value) {
       // Student Pass on Exams App grants JAMB access
       grantJambFromExamsApp();
     }
+    // Recovery remains available even if preview checkout is switched off.
+    void recoverServerJambCheckout();
+    window.addEventListener('online', () => { void recoverServerJambCheckout(); });
     // Check URL for shared session
     const params = new URLSearchParams(window.location.search);
     if (params.get('session')) checkForSharedSession();
@@ -4440,9 +4452,19 @@ function accountingFinancialQuestionHtml(value) {
     });
   }
 
-  // Preview-only checkout initializer. Do not enable until return recovery is tested.
-  async function startServerJambCheckout(email, plan) {
-    const profile = state.currentUser;
+  // Explicit opt-in on a test device only. The backend has a separate switch.
+  function serverJambCheckoutEnabled() {
+    return loadPref(JAMB_CHECKOUT_PREVIEW, false) === true;
+  }
+
+  function validCheckoutUrl(value) {
+    const url = new URL(value);
+    if (url.origin !== 'https://checkout.paystack.com' || url.username || url.password) throw new Error('Invalid checkout URL');
+    return url;
+  }
+
+  async function startServerJambCheckout(email, plan, profile) {
+    if (loadPref(JAMB_PENDING_CHECKOUT) || state.currentUser !== profile) throw new Error('Checkout already pending or profile changed');
     const response = await fetch(API_BASE + '/api/jamb-checkout', {
       method: 'POST', headers: {'Content-Type':'application/json'},
       cache: 'no-store', signal: AbortSignal.timeout(20000),
@@ -4450,103 +4472,186 @@ function accountingFinancialQuestionHtml(value) {
     });
     const data = await response.json();
     if (!response.ok) throw new Error('Checkout unavailable');
-    const url = new URL(data.authorizationUrl);
-    if (url.origin !== 'https://checkout.paystack.com' || !/^JAMB-S-[a-f0-9]{48}$/.test(data.reference)) throw new Error('Invalid checkout response');
-    if (state.currentUser !== profile) throw new Error('Profile changed');
-    savePref('jamb-pending-checkout-v1', {email, reference:data.reference, createdAt:Date.now()});
-    const pending = loadPref('jamb-pending-checkout-v1');
-    if (pending?.reference !== data.reference) throw new Error('Could not save checkout');
+    const url = validCheckoutUrl(data.authorizationUrl);
+    if (!/^JAMB-S-[a-f0-9]{48}$/.test(data.reference)) throw new Error('Invalid checkout response');
+    if (state.currentUser !== profile || loadPref(JAMB_PENDING_CHECKOUT)) throw new Error('Checkout state changed');
+    const pending = {email, profile, reference:data.reference, authorizationUrl:url.href, createdAt:Date.now()};
+    savePref(JAMB_PENDING_CHECKOUT, pending);
+    if (JSON.stringify(loadPref(JAMB_PENDING_CHECKOUT)) !== JSON.stringify(pending)) throw new Error('Could not save checkout');
     window.location.assign(url.href);
   }
 
-  // Return recovery is restricted to the locally saved checkout, never a
-  // reference supplied solely by a URL. Retain pending details on failure.
-  async function recoverServerJambCheckout() {
-    const pending = loadPref('jamb-pending-checkout-v1');
-    if (!pending || !/^JAMB-S-[a-f0-9]{48}$/.test(pending.reference) || typeof pending.email !== 'string') return false;
+  // Cross-tab exclusion on supported browsers. Preview purchases require this
+  // lock; recovery still has a same-tab guard on older browsers.
+  function withJambCheckoutLock(fn) {
+    if (!navigator.locks?.request) return fn();
+    return navigator.locks.request('jamb-checkout-v1', {ifAvailable:true}, lock => lock ? fn() : false);
+  }
+
+  function recoverServerJambCheckout() {
+    if (recoveryInFlight) return recoveryInFlight;
+    if (!loadPref(JAMB_PENDING_CHECKOUT)) return Promise.resolve(false);
+    recoveryInFlight = Promise.resolve().then(() => withJambCheckoutLock(recoverPendingJambCheckout))
+      .catch(() => false).finally(() => { recoveryInFlight = null; });
+    return recoveryInFlight;
+  }
+
+  async function recoverPendingJambCheckout() {
+    unpaidCheckoutReference = null;
+    const pending = loadPref(JAMB_PENDING_CHECKOUT);
+    if (!pending || !/^JAMB-S-[a-f0-9]{48}$/.test(pending.reference) ||
+        typeof pending.email !== 'string' || !pending.email || typeof pending.profile !== 'string' ||
+        pending.profile !== state.currentUser) return false;
     const profile = state.currentUser;
     const params = new URLSearchParams(window.location.search);
-    const returned = params.get('reference') || params.get('trxref');
-    if (returned && returned !== pending.reference) return false;
+    const returned = [...bootCheckoutParams.getAll('reference'), ...bootCheckoutParams.getAll('trxref'),
+      ...params.getAll('reference'), ...params.getAll('trxref')];
+    if (returned.some(ref => ref !== pending.reference)) return false;
+    const stillCurrent = () => {
+      const latest = loadPref(JAMB_PENDING_CHECKOUT);
+      return state.currentUser === profile && latest?.reference === pending.reference &&
+        latest.email === pending.email && latest.profile === profile;
+    };
+    const request = body => fetch(API_BASE + '/api/verify-payment', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      cache:'no-store', signal:AbortSignal.timeout(20000), body:JSON.stringify(body)
+    });
     try {
-      const response = await fetch(API_BASE + '/api/verify-payment', {
-        method:'POST', headers:{'Content-Type':'application/json'},
-        cache:'no-store', signal:AbortSignal.timeout(20000),
-        body:JSON.stringify({reference:pending.reference})
-      });
+      const response = await request({reference:pending.reference});
       const data = await response.json();
-      const stillCurrent = () => state.currentUser === profile && loadPref('jamb-pending-checkout-v1')?.reference === pending.reference;
       if (!stillCurrent()) return false;
+      let pass;
       if (response.ok && data.verified === true && data.tier === 'jamb' && Number.isSafeInteger(data.days) && data.days >= 1 && data.days <= 400) {
-        grantAccess(data.days, data.tier, pending.reference, data);
-        rememberPaidPass(pending.email, data.snapToken);
-      } else {
-        // A committed payment may have lost its original response. Restore
-        // the existing entitlement instead of issuing another grant.
+        pass = {...data, expires: new Date(Date.now() + data.days * 86400000).toISOString(), paidAt: new Date().toISOString()};
+      } else if (response.ok && data.verified === false && typeof data.error === 'string' && data.error.startsWith('This payment reference has already been used')) {
+        // Only replay acknowledgement needs restore. Unpaid or ambiguous
+        // responses stay pending; never spend restore slots on unpaid attempts.
         const restoreId = /^[a-f0-9]{64}$/.test(pending.restoreId || '') ? pending.restoreId :
           Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
-        savePref('jamb-pending-checkout-v1', {...pending, restoreId});
-        if (loadPref('jamb-pending-checkout-v1')?.restoreId !== restoreId) return false;
-        const restored = await fetch(API_BASE + '/api/verify-payment', {
-          method:'POST', headers:{'Content-Type':'application/json'},
-          cache:'no-store', signal:AbortSignal.timeout(20000),
-          body:JSON.stringify({restore:true, app:'jamb', email:pending.email, reference:pending.reference, restoreId})
-        });
-        const pass = await restored.json();
-        if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb' || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() || !stillCurrent()) return false;
-        savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt) || Date.now()});
-        savePref(SK_TIER, 'jamb');
-        if (pass.snapToken) { setSnapPass(pass.snapToken, pass.snapsLeft); rememberPaidPass(pending.email, pass.snapToken); }
-        document.getElementById('jambPaywall')?.classList.add('hidden');
-        refreshChallengeBtn();
+        savePref(JAMB_PENDING_CHECKOUT, {...pending, restoreId});
+        if (!stillCurrent() || loadPref(JAMB_PENDING_CHECKOUT)?.restoreId !== restoreId) return false;
+        const restored = await request({restore:true, app:'jamb', email:pending.email, reference:pending.reference, restoreId});
+        pass = await restored.json();
+        if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb') return false;
+      } else {
+        if (response.ok && data.verified === false && data.error === 'Payment not successful') unpaidCheckoutReference = pending.reference;
+        return false;
       }
-      if (!checkAccess()) return false;
-      savePref('jamb-pending-checkout-v1', null);
+      if (!stillCurrent() || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() ||
+          typeof pass.snapToken !== 'string' || !pass.snapToken) return false;
+      setSnapPass(pass.snapToken, pass.snapsLeft);
+      rememberPaidPass(pending.email, pass.snapToken);
+      const credentials = loadPref('jamb-paid-pass-credentials-v1');
+      if (loadPref(SK_SNAP_TOKEN) !== pass.snapToken || credentials?.email !== pending.email ||
+          credentials?.snapToken !== pass.snapToken || !stillCurrent()) return false;
+      savePref(SK_TIER, 'jamb');
+      if (loadPref(SK_TIER) !== 'jamb') return false;
+      savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt) || Date.now()});
+      if (!checkAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
+      savePref(JAMB_PENDING_CHECKOUT, null);
+      if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
       const clean = new URL(window.location.href);
-      for (const key of ['jambCheckoutReturn','reference','trxref']) clean.searchParams.delete(key);
+      for (const key of ['jambCheckoutReturn','reference','trxref']) {
+        clean.searchParams.delete(key);
+        bootCheckoutParams.delete(key);
+      }
       window.history.replaceState(null, '', clean.href);
+      document.getElementById('jambPaywall')?.classList.add('hidden');
+      refreshChallengeBtn();
+      refreshUpgradeBar();
+      showInfoToast('Payment confirmed. Your JAMB pass is active.');
       return true;
     } catch { return false; }
   }
 
   async function handleJambPayment() {
-    const email = await getEmailViaModal();
-    if (!email) return; // cancelled
-    // The server holds the first-100 count (by email), so an early-access
-    // student keeps ₦2,000 on any device.
-    const ea = await fetchJambEarlyStatus(email);
-    const isEA = !!ea && (ea.member || ea.sold < ea.cap);
-    const amount = isEA ? JAMB_EA_PRICE : JAMB_PRICE;
-
-    const handler = window.PaystackPop.setup({
-      key: PAYSTACK_KEY,
-      email, amount,
-      currency: 'NGN',
-      ref: 'JAMB-' + Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join(''),
-      metadata: { custom_fields: [
-        { display_name: 'Plan', variable_name: 'plan', value: `My JAMB App — until ${passUntilLabel()}${isEA ? ' (early access)' : ''}` },
-        { display_name: 'App',  variable_name: 'app',  value: 'My JAMB App' },
-      ]},
-      onClose() {},
-      callback(response) {
-        (async () => {
-          const res = await fetch(API_BASE + '/api/verify-payment', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            signal: AbortSignal.timeout(20000),
-            body: JSON.stringify({ reference: response.reference })
-          }).catch(() => null);
-          const data = res ? await res.json().catch(() => ({})) : {};
-          if (!res || !res.ok || !data.verified) {
-            alert('We could not confirm this payment yet. If you were charged, do not pay again. Use Restore with your payment email and receipt reference, or contact support: ' + response.reference);
+    if (checkoutBusy) return;
+    checkoutBusy = true;
+    try {
+      if (loadPref(JAMB_PENDING_CHECKOUT)) {
+        if (!await recoverServerJambCheckout()) {
+          const pending = loadPref(JAMB_PENDING_CHECKOUT);
+          // An explicitly unsuccessful payment can resume its existing hosted
+          // checkout, not initialize another reference. No resume on outage.
+          if (serverJambCheckoutEnabled() && navigator.locks?.request && pending?.profile === state.currentUser &&
+              pending.reference === unpaidCheckoutReference && pending.authorizationUrl &&
+              confirm('This checkout is not confirmed as paid. If you were debited, choose Cancel and use Restore. Otherwise resume the same checkout?')) {
+            await withJambCheckoutLock(async () => {
+              const latest = loadPref(JAMB_PENDING_CHECKOUT);
+              if (latest?.reference !== pending.reference || latest.profile !== state.currentUser) return false;
+              window.location.assign(validCheckoutUrl(latest.authorizationUrl).href);
+              return true;
+            });
             return;
           }
-          grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
-          rememberPaidPass(email, data.snapToken);
-        })();
+          alert('A previous checkout is still unresolved. If you were charged, do not pay again. Retry when online or use Restore with your receipt email and reference. Contact support if it remains unresolved.');
+        }
+        return;
       }
+      const profile = state.currentUser;
+      const email = (await getEmailViaModal())?.trim().toLowerCase();
+      if (!email || state.currentUser !== profile) return;
+      const ea = await fetchJambEarlyStatus(email);
+      if (state.currentUser !== profile || loadPref(JAMB_PENDING_CHECKOUT)) return;
+      const isEA = !!ea && (ea.member || ea.sold < ea.cap);
+      if (serverJambCheckoutEnabled()) {
+        if (!navigator.locks?.request) throw new Error('Preview checkout requires browser locking');
+        const started = await withJambCheckoutLock(async () => {
+          await startServerJambCheckout(email, isEA ? 'early' : 'standard', profile);
+          return true;
+        });
+        if (!started) throw new Error('Checkout already in progress');
+        return;
+      }
+      await openLegacyJambCheckout(email, isEA, profile);
+    } catch {
+      alert('Checkout could not be opened. If you were charged, do not pay again. Use Restore or contact support.');
+    } finally {
+      checkoutBusy = false;
+    }
+  }
+
+  function openLegacyJambCheckout(email, isEA, profile) {
+    return new Promise((resolve, reject) => {
+        let callbackStarted = false;
+        const amount = isEA ? JAMB_EA_PRICE : JAMB_PRICE;
+    
+        const handler = window.PaystackPop.setup({
+          key: PAYSTACK_KEY,
+          email, amount,
+          currency: 'NGN',
+          ref: 'JAMB-' + Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join(''),
+          metadata: { custom_fields: [
+            { display_name: 'Plan', variable_name: 'plan', value: `My JAMB App — until ${passUntilLabel()}${isEA ? ' (early access)' : ''}` },
+            { display_name: 'App',  variable_name: 'app',  value: 'My JAMB App' },
+          ]},
+          onClose() { if (!callbackStarted) resolve(); },
+          callback(response) {
+            if (callbackStarted) return;
+            callbackStarted = true;
+            (async () => {
+              const res = await fetch(API_BASE + '/api/verify-payment', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                signal: AbortSignal.timeout(20000),
+                body: JSON.stringify({ reference: response.reference })
+              }).catch(() => null);
+              const data = res ? await res.json().catch(() => ({})) : {};
+              if (!res || !res.ok || !data.verified) {
+                alert('We could not confirm this payment yet. If you were charged, do not pay again. Use Restore with your payment email and receipt reference, or contact support: ' + response.reference);
+                return;
+              }
+              if (state.currentUser !== profile) {
+                alert('Payment confirmed. Return to your original profile and use Restore with your receipt.');
+                return;
+              }
+              grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
+              rememberPaidPass(email, data.snapToken);
+            })().catch(reject).finally(resolve);
+          }
+        });
+        handler.openIframe();
     });
-    handler.openIframe();
   }
 
   // Access codes for testers are checked on the server (they used to be
