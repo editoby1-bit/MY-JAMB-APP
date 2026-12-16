@@ -31,6 +31,30 @@ const base = process.env.JAMB_TEST_URL || 'http://127.0.0.1:8001/';
       return meta?.content.includes("object-src 'none'") && meta.content.includes("base-uri 'self'");
     }), true);
     console.log('PASS external recovery script is precached and baseline CSP is present');
+    const blocked = await page.evaluate(async () => {
+      const button = document.createElement('button');
+      let executed = false;
+      let normal = false;
+      const eventName = 'securitypolicyviolation';
+      const violations = [];
+      const listener = e => violations.push(e.effectiveDirective);
+      document.addEventListener(eventName, listener);
+      window.__jambCspProbe = () => { executed = true; };
+      button.setAttribute('onclick', 'window.__jambCspProbe()');
+      button.addEventListener('click', () => { normal = true; });
+      document.body.append(button);
+      try {
+        button.click();
+        await new Promise(resolve => setTimeout(resolve, 200));
+        return { executed, normal, violation: violations.includes('script-src-attr') };
+      } finally {
+        button.remove();
+        delete window.__jambCspProbe;
+        document.removeEventListener(eventName, listener);
+      }
+    });
+    assert.deepEqual(blocked, { executed: false, normal: true, violation: true });
+    console.log('PASS CSP blocks inline event handlers while normal listeners work');
     await page.locator('#subjectSelect').selectOption('mathematics');
     assert.match(await page.locator('#subjectOfflineStatus').textContent(), /downloaded and saved for offline use/);
     assert.equal(await page.evaluate(() => JambContent.isSaved('mathematics')), false);
