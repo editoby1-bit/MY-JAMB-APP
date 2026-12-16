@@ -1,0 +1,53 @@
+name: Frontend security regression
+on:
+  push:
+    branches: [security/prelaunch-hardening, integration/prelaunch-release-candidate]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax checks
+        run: node --check app.js && node --check sw.js && node --check content-loader.js && node --check startup-recovery.js
+      - name: All security unit regressions
+        run: node --test tests/*.test.cjs
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Start local application server
+        run: |
+          python3 -m http.server 8001 --bind 127.0.0.1 > /tmp/jamb-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8001/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/jamb-http.log
+          exit 1
+      - name: Receipt restoration browser regression (mock network)
+        run: node tests/jamb-receipt-restore-browser.cjs
+      - name: Cached shell release transition
+        run: node tests/shell-transition.cjs
+      - name: Content loading regression
+        run: node tests/content-loading.cjs
+      - name: Offline status regression
+        if: ${{ !cancelled() }}
+        run: node tests/offline-status.cjs
+
+      - name: Candidate strict CSP offline regression
+        if: ${{ !cancelled() }}
+        env:
+          JAMB_TEST_STRICT_CSP: '1'
+        run: node tests/offline-status.cjs
+      - name: Browser injection regression
+        if: ${{ !cancelled() }}
+        run: node tests/browser-injection.cjs

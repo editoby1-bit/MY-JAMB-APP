@@ -1,7 +1,7 @@
 name: SNAP frontend checks
 on:
   push:
-    branches: [integration/snap-frontend-readiness]
+    branches: [integration/snap-frontend-readiness, integration/prelaunch-release-candidate]
   pull_request:
 jobs:
   frontend:

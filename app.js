@@ -1,4 +1,6 @@
 (() => {
+  // Release marker is checked by the service worker before installing this shell.
+  const JAMB_SHELL_RELEASE = 'integration-163';
   // Show Working mode constants
   const SW_SUBJECTS    = ['mathematics','physics','chemistry','economics','accounting'];
   const SW_SUBJECTS_LBL = { mathematics:'Mathematics', physics:'Physics', chemistry:'Chemistry', economics:'Economics', accounting:'Accounting' };
@@ -14,6 +16,13 @@
   // Same Vercel project as My Exams App — /api/verify-payment and /api/teach
   // are shared across both apps.
   const API_BASE = 'https://editoby-api.vercel.app';
+  const JAMB_PENDING_CHECKOUT = 'jamb-pending-checkout-v1';
+  const JAMB_CHECKOUT_PREVIEW = 'jamb-server-checkout-preview-v1';
+  const bootCheckoutParams = new URLSearchParams(window.location.search);
+  let checkoutBusy = false;
+  let recoveryInFlight = null;
+  let checkoutReconciliation = null;
+  const JAMB_CHECKOUT_HISTORY = 'jamb-checkout-history-v1';
 
   /* ════════ PASSAGE-GROUPED QUESTIONS ════════
      Comprehension / cloze content is stored in questions.js as ONE entry:
@@ -189,7 +198,11 @@
   // The pass's snap token: its own, or a My Exams App Student Pass's (same
   // origin storage) when access comes from there.
   function snapToken() {
-    return loadPref(SK_SNAP_TOKEN) || (loadPref(SK_ACCESS)?.fromExamsApp ? loadPref(MEA_SNAP_TOKEN) : null);
+    if (loadPref(SK_ACCESS)?.fromExamsApp) {
+      const shared=loadPref('mea-access-v1');
+      return shared?.source!=='demo' && Date.parse(shared?.expires)>Date.now() ? loadPref(MEA_SNAP_TOKEN) : null;
+    }
+    return loadPref(SK_SNAP_TOKEN);
   }
   function setSnapPass(token, left) {
     if (token) savePref(SK_SNAP_TOKEN, token);
@@ -247,7 +260,12 @@
 
   function savePref(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   function loadPref(k,d=null){try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):d;}catch(e){return d;}}
-  function checkAccess(){const d=loadPref(SK_ACCESS);return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function hasLocalJambAccess(){const d=loadPref(SK_ACCESS);if(d?.fromExamsApp){const shared=loadPref('mea-access-v1');if (shared?.source==='school'){const seat=shared.schoolSeat, member=loadPref('mea-class-v1');if(!seat?.classCode||!seat?.name||seat.classCode!==member?.classCode||seat.name!==member?.name)return false;}return shared?.source!=='demo'&&Date.parse(shared?.expires)>Date.now()&&Date.parse(d.expires)>Date.now();}return !!(d?.expires&&new Date(d.expires)>new Date());}
+  function checkAccess(){
+    // Test-build enforcement only. Production retains compatibility with
+    // existing passes, demos and My Exams App shared access during migration.
+    return SIGNED_JAMB_ACCESS_REQUIRED ? hasVerifiedJambAccess() : hasLocalJambAccess();
+  }
   function getFreeUsed(){return loadPref(SK_FREE)?.n||0;}
   function getFreeUsedCount(){return loadPref(SK_FREE)?.n||0;}
   function getCurrentQuarter(){const d=new Date();return `${d.getFullYear()}-Q${Math.ceil((d.getMonth()+1)/3)}`;}
@@ -264,6 +282,7 @@
     const bar=document.getElementById('jambUpgradeBar');
     const txt=document.getElementById('jambUpgradeText');
     const card=document.getElementById('jambUpgradeCard');
+    refreshExistingPassLink();
     if(!bar)return;
     if(checkAccess()){
       bar.classList.add('hidden');
@@ -633,6 +652,7 @@
     renderHistory();
     checkForStartedJambChallenges();
     checkScheduledChallengeReminders();
+    void recoverServerJambCheckout();
   }
 
   let sessionStarting = false;
@@ -1316,11 +1336,20 @@
     const m = getClassMembership();
     if (!m) return;
     try {
-      await dashApi('record_session', {
-        classCode: m.classCode, name: m.name, pin: m.pin,
-        subject, mode, score, total, missed, timestamp: Date.now(),
-      });
-    } catch (e) { /* offline or class removed — not worth surfacing */ }
+      const sessionId = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join('');
+      const payload = { action:'record_session', classCode:m.classCode, name:m.name, pin:m.pin,
+        subject, mode, score, total, missed, timestamp:Date.now(), sessionId };
+      for (let attempt=0; attempt<2; attempt++) {
+        try {
+          const res = await fetch(API_BASE+'/api/dashboard', {
+            method:'POST', headers:{'Content-Type':'application/json'},
+            signal:AbortSignal.timeout(8000), body:JSON.stringify(payload)
+          });
+          if (res.ok || res.status < 500) return;
+        } catch { /* Retry once with the same session identifier. */ }
+        if (attempt===0) await new Promise(resolve=>setTimeout(resolve,1000));
+      }
+    } catch { /* Never block the student's result screen. */ }
   }
 
   let _dashTab = null; // 'student' | 'teacher' | 'parent'
@@ -1384,6 +1413,8 @@
         <span class="jqc-sub" style="margin:0;">Your practice sessions and challenges are now shared with your teacher's class dashboard.</span></p>
         <button class="jqc-btn jqc-primary" id="genParentLinkBtn" style="width:100%;">Generate Parent Link</button>
         <div id="parentLinkOut" style="margin-top:.75rem;"></div>
+        <div class="jqc-field" style="margin-top:1rem;"><input class="jqc-code-input" id="revokeParentCode" placeholder="Parent code to revoke" maxlength="10" style="width:100%;text-transform:uppercase;"></div>
+        <button class="jqc-btn jqc-ghost" id="revokeParentBtn" style="width:100%;">Revoke Parent Access</button>
         <button class="jqc-btn jqc-ghost" id="leaveClassBtn" style="margin-top:1rem;">Leave Class</button>
       `;
       document.getElementById('genParentLinkBtn').addEventListener('click', async () => {
@@ -1398,6 +1429,27 @@
           showInfoToast(e.message || 'Could not generate link');
         }
         btn.disabled = false; btn.textContent = 'Generate Parent Link';
+      });
+      document.getElementById('revokeParentBtn').addEventListener('click', async () => {
+        const btn = document.getElementById('revokeParentBtn');
+        const input = document.getElementById('revokeParentCode');
+        const parentCode = input.value.trim().toUpperCase();
+        if (!/^P-[A-Z0-9]{8}$/.test(parentCode)) { showInfoToast('Enter a valid parent code'); return; }
+        btn.disabled = true;
+        try {
+          if (!await showConfirmModal('Revoke access for this parent code?', 'Revoke', 'Cancel')) return;
+          const current = getClassMembership();
+          if (!current || current.classCode !== m.classCode || current.name !== m.name || current.pin !== m.pin || !btn.isConnected) return;
+          const result = await dashApi('revoke_parent', {classCode:m.classCode,name:m.name,pin:m.pin,parentCode});
+          if (result.ok !== true) throw new Error('Revocation could not be confirmed');
+          if (btn.isConnected) {
+            input.value = '';
+            const out = document.getElementById('parentLinkOut');
+            if (out?.querySelector('input')?.value === parentCode) out.textContent = '';
+            showInfoToast('Parent access revoked');
+          }
+        } catch(e) { if (btn.isConnected) showInfoToast(e.message || 'Could not revoke access'); }
+        finally { btn.disabled = false; }
       });
       document.getElementById('leaveClassBtn').addEventListener('click', () => {
         showConfirmModal('Leave this class? You can rejoin any time with the class code.', 'Leave', 'Cancel')
@@ -1424,12 +1476,13 @@
       btn.disabled = true; btn.textContent = 'Joining…';
       try {
         const result = await dashApi('join_class', { classCode, name, pin });
-        saveClassMembership({ classCode, name, pin });
+        const seat = {classCode:result.classCode || classCode,name:result.name || name};
+        saveClassMembership({...seat,pin});
         if (result.entitlement) {
-          // Backend speaks My Exams App's tier vocabulary ('student'/'plus')
-          // since that's shared across both apps' bundle logic.
-          // Every school bundle gives students the full Student Pass.
-          grantAccess(result.entitlement.days, 'plus', null, result);
+          const applied = applyNonpurchaseAccess({...result,...result.entitlement},'school',seat);
+          showInfoToast(applied === 'applied' ? 'School pass activated.' : applied === 'preserved' ? 'Joined class. Your longer existing pass is unchanged.' : 'Joined class. School pass could not be saved; retry joining.');
+        } else if (result.entitlementReview) {
+          showInfoToast('Joined class. Ask your teacher or support to review your school seat.');
         } else {
           showInfoToast('Joined class!');
         }
@@ -1564,9 +1617,9 @@
           <div class="jqc-pending-row" style="flex-direction:column; align-items:stretch;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
               <span class="jqc-score-name">${escHtml(s.name)}</span>
-              <span class="jqc-score-val">${s.avgPct == null ? '—' : s.avgPct + '%'}</span>
+              <span class="jqc-score-val">${escHtml(s.avgPct == null ? '—' : s.avgPct + '%')}</span>
             </div>
-            <p class="jqc-pending-sub">${s.sessionCount} session${s.sessionCount === 1 ? '' : 's'} · ${s.practiceCount || 0} practice · ${s.challengeCount || 0} challenge${(s.challengeCount || 0) === 1 ? '' : 's'}</p>
+            <p class="jqc-pending-sub">${escHtml(s.sessionCount)} session${s.sessionCount === 1 ? '' : 's'} · ${escHtml(s.practiceCount || 0)} practice · ${escHtml(s.challengeCount || 0)} challenge${(s.challengeCount || 0) === 1 ? '' : 's'}</p>
             ${renderSubjectBreakdown(s.bySubject)}
           </div>`).join('')}
       </div>
@@ -1583,10 +1636,10 @@
       return `
         <div class="jqc-pending-row" style="flex-direction:column; align-items:stretch; border:1px solid rgba(245,166,35,.4); margin-bottom:1rem;">
           <div style="display:flex; justify-content:space-between; align-items:center;">
-            <span class="jqc-score-name">${tierLabel} Bundle — Active</span>
+            <span class="jqc-score-name">${escHtml(tierLabel)} Bundle — Active</span>
             <span class="jqc-pending-sub" style="margin:0;">Expires ${expDate}</span>
           </div>
-          <p class="jqc-pending-sub">${bundle.seatsUsed} of ${bundle.tier === 'standard' ? bundle.seatLimit : 'unlimited'} seats used · students who join get full Student Pass access automatically</p>
+          <p class="jqc-pending-sub">${escHtml(bundle.seatsUsed)} of ${escHtml(bundle.tier === 'standard' ? bundle.seatLimit : 'unlimited')} seats used · students who join get full Student Pass access automatically</p>
           ${nearExpiry ? `<button class="jqc-btn jqc-secondary" id="bundleRenewBtn" style="margin-top:.5rem;">Renew Bundle</button>` : ''}
         </div>
         <div id="bundlePickerOut"></div>
@@ -1694,7 +1747,7 @@
     return entries.sort((a, b) => a[1].avgPct - b[1].avgPct).map(([subj, d]) => `
       <div style="display:flex; justify-content:space-between; font-size:.78rem; padding:.15rem 0; color:rgba(255,255,255,.6);">
         <span>${escHtml(subj)} ${d.weakQuestions.length ? '⚠️' : ''}</span>
-        <span>${d.avgPct}% avg · ${d.sessions}x</span>
+        <span>${escHtml(d.avgPct)}% avg · ${escHtml(d.sessions)}x</span>
       </div>`).join('');
   }
 
@@ -1705,7 +1758,7 @@
       <p style="font-weight:700; margin-bottom:.2rem;">${escHtml(data.name)}</p>
       <p class="jqc-sub" style="margin-bottom:.5rem;">${escHtml(data.schoolName || '')}</p>
       <div style="display:flex; gap:1.5rem; margin-bottom:1rem;">
-        <div><span style="font-weight:700; font-size:1.3rem;">${data.avgPct == null ? '—' : data.avgPct + '%'}</span><br><span class="jqc-pending-sub">Average</span></div>
+        <div><span style="font-weight:700; font-size:1.3rem;">${escHtml(data.avgPct == null ? '—' : data.avgPct + '%')}</span><br><span class="jqc-pending-sub">Average</span></div>
         <div><span style="font-weight:700; font-size:1.3rem;">${data.sessions.length}</span><br><span class="jqc-pending-sub">Sessions</span></div>
       </div>
       <p class="jqc-pending-title" style="margin-top:0;">By Subject</p>
@@ -1718,7 +1771,7 @@
               <span class="jqc-score-name" style="font-weight:600;">${escHtml(s.subject)} ${s.mode === 'challenge' ? '🏆' : ''}</span>
               <p class="jqc-pending-sub">${new Date(s.at).toLocaleDateString()}</p>
             </div>
-            <span class="jqc-score-val">${s.score}/${s.total}</span>
+            <span class="jqc-score-val">${escHtml(s.score)}/${escHtml(s.total)}</span>
           </div>`).join('') || '<p class="jqc-sub">No sessions yet.</p>'}
       </div>
     `;
@@ -3695,7 +3748,7 @@ function accountingFinancialQuestionHtml(value) {
 
   function renderCommunitySubjectPicker() {
     const body = document.getElementById('communityPracticeBody');
-    const subjectOptions = Object.keys(QUESTION_BANK).map(key => `<button class="game-subject-btn" data-subject="${key}">${fmt(key)}</button>`).join('');
+    const subjectOptions = Object.keys(QUESTION_BANK).map(key => `<button class="game-subject-btn" data-subject="${escHtml(key)}">${escHtml(fmt(key))}</button>`).join('');
     body.innerHTML = `
       <h2 class="jqc-title" style="margin-bottom:1rem;">Practice Community Questions</h2>
       <div class="game-subject-grid">${subjectOptions}</div>
@@ -3711,13 +3764,20 @@ function accountingFinancialQuestionHtml(value) {
     let items;
     try {
       const r = await contribApi('get_community_questions', { app: 'jamb', subject });
-      items = (r.items || []).filter(it => it.type === 'question');
+      items = (Array.isArray(r.items) ? r.items : []).filter(it => {
+        const p = it?.payload;
+        return it?.type === 'question' && typeof p?.question === 'string' &&
+          p.question.trim().length > 0 && p.question.length <= 20000 &&
+          Array.isArray(p.options) && p.options.length === 4 &&
+          p.options.every(opt => typeof opt === 'string' && opt.trim().length > 0 && opt.length <= 10000) &&
+          Number.isInteger(p.answer) && p.answer >= 0 && p.answer < p.options.length;
+      });
     } catch (e) {
       body.innerHTML = `<p style="color:var(--red); font-size:.85rem;">Couldn't load — please try again.</p>`;
       return;
     }
     if (!items.length) {
-      body.innerHTML = `<p class="jqc-sub">No community questions yet for ${fmt(subject)}. Be the first to contribute one!</p>`;
+      body.innerHTML = `<p class="jqc-sub">No community questions yet for ${escHtml(fmt(subject))}. Be the first to contribute one!</p>`;
       return;
     }
     CP = { subject, items: shuffleArr(items), idx: 0, score: 0 };
@@ -3772,32 +3832,41 @@ function accountingFinancialQuestionHtml(value) {
       savePref(QC_STORE, challenges);
     }
     refreshJambChallengeBadgeState();
-    try {
-      const res = await fetch(API_BASE + '/api/challenge', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        // The server grades the picked options itself; it never trusts a sent score.
-        body: JSON.stringify({ action: 'submit', code, student, answers: answers || [] }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) renderJambLeaderboard(code, mergeScores(data.scores, code));
-    } catch (err) {
-      // Non-fatal — the student's own result screen already showed their
-      // score; the shared leaderboard just won't update this time.
+    if (!Array.isArray(answers)) return;
+    const payload = JSON.stringify({ action: 'submit', code, student, participantToken: challengeCredentials(code, student).participantToken, answers });
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetch(API_BASE + '/api/challenge', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          signal: AbortSignal.timeout(8000),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.ok) {
+          renderJambLeaderboard(code, mergeScores(data.scores, code));
+          return;
+        }
+        if (res.status !== 409 || data.alreadyCompleted) break;
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1) + Math.random() * 200));
+      } catch (err) {
+        break; // local answers remain available for leaderboard recovery
+      }
     }
+    showInfoToast('Your result is saved on this device. Open the leaderboard to retry syncing.');
   }
 
   // Server scores plus any this device recorded that the server lacks (e.g.
   // a submit that failed offline), so a result never vanishes from the list.
   function mergeScores(serverScores, code) {
     const local = loadPref(QC_STORE, {})[code]?.scores || {};
-    return Object.assign({}, local, serverScores || {});
+    return Object.assign(Object.create(null), local, serverScores || {});
   }
 
   function renderJambLeaderboard(code, scores) {
     const list = document.getElementById('jambLeaderboardList');
     if (!list) return;
-    const entries = Object.entries(scores || {}).sort((a, b) => b[1].pct - a[1].pct);
+    const entries = Object.entries(scores || {}).filter(([name,s]) => name && !Object.hasOwn(Object.prototype,name) && name !== 'prototype' && s && Number.isSafeInteger(s.score) && Number.isSafeInteger(s.total) && s.total > 0 && s.score >= 0 && s.score <= s.total && Number.isFinite(s.pct) && s.pct >= 0 && s.pct <= 100).sort((a, b) => b[1].pct - a[1].pct);
     list.innerHTML = entries.map(([name, s], i) => `
       <div class="jqc-score-row ${name === state.currentUser ? 'jqc-score-me' : ''}">
         <span class="jqc-rank">${i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : '#' + (i+1)}</span>
@@ -3889,11 +3958,13 @@ function accountingFinancialQuestionHtml(value) {
     // Hash-based back-button support — mirrors My Exams App's approach so
     // the phone/browser back button doesn't just yank the student out of
     // an in-progress session with no warning.
-    if (name === 'quiz' || name === 'result') {
-      history.pushState(null, '', window.location.pathname + '#' + name);
-    } else {
-      history.pushState(null, '', window.location.pathname);
+    const checkoutQuery = new URLSearchParams();
+    const currentQuery = new URLSearchParams(window.location.search);
+    for (const key of ['jambCheckoutReturn','reference','trxref']) {
+      for (const value of currentQuery.getAll(key)) checkoutQuery.append(key, value);
     }
+    const path = window.location.pathname + (checkoutQuery.size ? '?' + checkoutQuery.toString() : '');
+    history.pushState(null, '', path + (name === 'quiz' || name === 'result' ? '#' + name : ''));
   }
 
   // Double-back-to-exit — first back press shows a toast, second confirms exit.
@@ -4142,7 +4213,8 @@ function accountingFinancialQuestionHtml(value) {
   function grantAccess(days, tier, reference, snap) {
     const exp = new Date();
     exp.setDate(exp.getDate() + days);
-    savePref(SK_ACCESS, { expires: exp.toISOString(), start: Date.now() });
+    if (reference && tier === 'jamb' && Number.isFinite(Date.parse(snap?.expires)) && Date.parse(snap.expires) > Date.now()) exp.setTime(Date.parse(snap.expires));
+    savePref(SK_ACCESS, { expires: exp.toISOString(), start: reference && Number.isFinite(Date.parse(snap?.paidAt)) ? Date.parse(snap.paidAt) : Date.now() });
     if (snap?.snapToken) setSnapPass(snap.snapToken, snap.snapsLeft);
     savePref(SK_TIER, tier || 'jamb');
     document.getElementById('jambPaywall')?.classList.add('hidden');
@@ -4194,9 +4266,229 @@ function accountingFinancialQuestionHtml(value) {
       if (eaEl) eaEl.classList.add('hidden');
       if (btn) btn.textContent = 'Get Access — ₦2,499 →';
     }
+    if (btn && loadPref(JAMB_PENDING_CHECKOUT)) btn.textContent = 'Check previous payment →';
+  }
+
+  // Staged server validation: advisory only until legacy and offline migration
+  // is complete. Never revoke access on a network or deployment failure.
+  // The verification key must be pinned in the shipped application, never
+  // accepted from the credential response. Empty until deployment provisioning.
+  const PASS_PUBLIC_KEY_JWK = null;
+  const SIGNED_JAMB_ACCESS_REQUIRED = false;
+  let verifiedOfflinePass = null;
+  let passStatusGeneration = 0;
+
+  function samePaidPass(a,b) {
+    if (!a || !b || a.app !== b.app || typeof a.snapToken !== 'string' || a.snapToken !== b.snapToken) return false;
+    if (a.app === 'school') return typeof a.classCode === 'string' && typeof a.name === 'string' && a.classCode === b.classCode && a.name === b.name;
+    if (a.app === 'demo') return typeof a.demoCredential === 'string' && a.demoCredential === b.demoCredential;
+    return ['jamb','mea'].includes(a.app) && typeof a.email === 'string' && a.email === b.email;
+  }
+
+  function hasVerifiedJambAccess() {
+    const cached = verifiedOfflinePass;
+    const current = teachPassForApi();
+    const now = Math.floor(Date.now()/1000);
+    return !!(PASS_PUBLIC_KEY_JWK && cached && samePaidPass(cached.credentials,current) &&
+      cached.token === loadPref('jamb-offline-pass-v1') && cached.claims.iat <= now+60 &&
+      cached.claims.exp > now && cached.claims.offlineUntil > now);
+  }
+
+  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK, credentials = teachPassForApi()) {
+    if (!publicKey || typeof token !== 'string' || token.length > 4096) return null;
+    try {
+      const parts = token.split('.');
+      if (parts.length !== 3 || parts.some(p => !/^[A-Za-z0-9_-]+$/.test(p))) return null;
+      const decode = p => Uint8Array.from(atob(p.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
+      const header = JSON.parse(new TextDecoder().decode(decode(parts[0])));
+      if (header.alg !== 'ES256' || header.kid !== 'pass-v1' || header.typ !== 'JWT') return null;
+      const key = await crypto.subtle.importKey('jwk', publicKey, {name:'ECDSA',namedCurve:'P-256'}, false, ['verify']);
+      const signature = decode(parts[2]);
+      if (signature.length !== 64 || !await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'}, key, signature, new TextEncoder().encode(parts[0]+'.'+parts[1]))) return null;
+      const claims = JSON.parse(new TextDecoder().decode(decode(parts[1])));
+      const now = Math.floor(Date.now()/1000);
+      const tierAllowed = claims.aud==='jamb' ? claims.tier==='jamb' : ['mea','school'].includes(claims.aud) ? ['plus','student'].includes(claims.tier) : claims.aud==='demo' && claims.scope==='jamb' && ['jamb','plus'].includes(claims.tier);
+      if (claims.iss !== 'editoby-api' || claims.aud !== credentials?.app || !tierAllowed || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
+      if (!credentials || typeof credentials.snapToken !== 'string' ||
+          !/^[A-Za-z0-9_-]{20,64}$/.test(credentials.snapToken) || !/^[a-f0-9]{64}$/.test(claims.sub || '') ||
+          !Number.isSafeInteger(claims.offlineUntil) || claims.offlineUntil <= now ||
+          claims.offlineUntil > claims.exp || claims.offlineUntil <= claims.iat || claims.offlineUntil-claims.iat > 7*86400) return null;
+      let identity;
+      if (credentials.app==='school') {
+        if (typeof credentials.classCode!=='string'||!/^[A-Z0-9-]{4,20}$/.test(credentials.classCode)||typeof credentials.name!=='string'||!credentials.name||credentials.name.length>40||credentials.name.trim()!==credentials.name) return null;
+        identity=['school',credentials.classCode,credentials.name,credentials.snapToken];
+      } else if (credentials.app==='demo') {
+        if (typeof credentials.demoCredential!=='string'||!/^[a-f0-9]{64}$/.test(credentials.demoCredential)) return null;
+        identity=['demo','jamb',credentials.demoCredential,credentials.snapToken];
+      } else {
+        if (typeof credentials.email!=='string'||!credentials.email.trim()||credentials.email.length>254) return null;
+        identity=[credentials.app,credentials.email.trim().toLowerCase(),credentials.snapToken];
+      }
+      const binding = new TextEncoder().encode(JSON.stringify(identity));
+      const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',binding)), b=>b.toString(16).padStart(2,'0')).join('');
+      if (digest !== claims.sub) return null;
+      return claims;
+    } catch { return null; }
+  }
+
+  function existingPaidPassCandidate() {
+    const access = loadPref(SK_ACCESS);
+    if (['school','demo'].includes(access?.source) || (access?.fromExamsApp && ['school','demo'].includes(loadPref('mea-access-v1')?.source))) return null;
+    const app = access?.fromExamsApp || access?.source==='mea-restored' ? 'mea' : 'jamb';
+    const token = snapToken();
+    return typeof token === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(token) ? {app,snapToken:token} : null;
+  }
+
+  function paidPassForApi() {
+    const candidate = existingPaidPassCandidate();
+    const shared=candidate?.app==='mea' && loadPref(SK_ACCESS)?.fromExamsApp ? loadPref('mea-paid-pass-credentials-v1') : null;
+    const credentials = shared?.app==='mea' && shared.snapToken===candidate?.snapToken ? shared : loadPref('jamb-paid-pass-credentials-v1');
+    const app = credentials?.app ?? 'jamb'; // existing JAMB records have no app field
+    if (!candidate || candidate.app !== app || candidate.snapToken !== credentials?.snapToken ||
+        typeof credentials?.email !== 'string' || !credentials.email.trim()) return undefined;
+    return { app, email: credentials.email, snapToken: credentials.snapToken };
+  }
+
+  function teachPassForApi() {
+    const paid = paidPassForApi();
+    if (paid) return paid;
+    const access = loadPref(SK_ACCESS);
+    const token = snapToken();
+    if (access?.fromExamsApp) {
+      const shared=loadPref('mea-access-v1'), seat=shared?.schoolSeat, member=loadPref('mea-class-v1');
+      if (shared?.source==='school' && seat?.classCode && seat?.name && seat.classCode===member?.classCode && seat.name===member?.name && token)
+        return {app:'school',classCode:seat.classCode,name:seat.name,snapToken:token};
+      return undefined;
+    }
+    if (access?.source === 'demo') {
+      const demo = loadPref('jamb-demo-entitlement-v1');
+      if (demo?.snapToken === token && /^[a-f0-9]{64}$/.test(demo.credential || '') && Date.parse(demo.expires) > Date.now()) {
+        return {app:'demo',demoCredential:demo.credential,snapToken:token};
+      }
+      return undefined;
+    }
+    if (access?.source==='mea-restored') return undefined;
+    const membership = access?.schoolSeat || loadPref(SK_CLASS);
+    if (membership?.classCode && membership?.name && token && !access?.fromExamsApp) {
+      return {app:'school',classCode:membership.classCode,name:membership.name,snapToken:token};
+    }
+    return undefined;
+  }
+
+  let existingPassLinkBusy = false;
+  function refreshExistingPassLink() {
+    const btn = document.getElementById('jambLinkExistingPassBtn');
+    if (!btn) return;
+    const candidate = existingPaidPassCandidate();
+    const credentials = paidPassForApi();
+    const status = loadPref('jamb-paid-pass-status-v1');
+    btn.classList.toggle('hidden',!candidate || (!!credentials && status?.active !== false));
+  }
+
+  // Re-use the device's existing opaque SNAP credential with the payment
+  // email. This calls pass-status only: no new grant, charge or restore slot.
+  async function linkExistingPaidPass(email, candidate, profile) {
+    const stillCurrent = () => {
+      const current = existingPaidPassCandidate();
+      return state.currentUser === profile && current?.app === candidate?.app && current?.snapToken === candidate?.snapToken &&
+        !loadPref(JAMB_PENDING_CHECKOUT);
+    };
+    if (!candidate || typeof email !== 'string' || !email.trim() || email.length > 254 || !stillCurrent()) return false;
+    const normalizedEmail = email.trim().toLowerCase();
+    const response = await fetch(API_BASE+'/api/pass-status',{
+      method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:AbortSignal.timeout(8000),
+      body:JSON.stringify({app:candidate.app,email:normalizedEmail,snapToken:candidate.snapToken})
+    });
+    const status = await response.json();
+    if (!response.ok || status.active !== true || !stillCurrent() ||
+        !(candidate.app === 'jamb' ? status.tier === 'jamb' : ['plus','student'].includes(status.tier)) ||
+        !Number.isFinite(Date.parse(status.expires)) || Date.parse(status.expires) <= Date.now()) return false;
+    const prior = loadPref(SK_ACCESS);
+    const start = Number.isFinite(Date.parse(status.paidAt)) ? Date.parse(status.paidAt) : prior?.start || Date.now();
+    rememberPaidPass(normalizedEmail,candidate.snapToken,candidate.app);
+    const credentials = paidPassForApi();
+    if (!samePaidPass(credentials,{app:candidate.app,email:normalizedEmail,snapToken:candidate.snapToken})) return false;
+    savePref(SK_TIER,candidate.app === 'mea' ? status.tier : 'jamb');
+    savePref(SK_ACCESS,{expires:status.expires,start,...(candidate.app === 'mea' ? (prior?.fromExamsApp ? {fromExamsApp:true} : {source:'mea-restored'}) : {})});
+    if (loadPref(SK_ACCESS)?.expires !== status.expires) return false;
+    refreshUpgradeBar();
+    return true;
+  }
+
+  async function handleExistingPassLink() {
+    if (existingPassLinkBusy || manualRestoreBusy || checkoutBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
+    const candidate = existingPaidPassCandidate();
+    if (!candidate) return;
+    existingPassLinkBusy = true;
+    const profile = state.currentUser;
+    try {
+      const email = await getEmailViaModal(true);
+      if (!email) return;
+      if (await linkExistingPaidPass(email,candidate,profile)) showInfoToast('Existing purchase verified. No payment or restoration used.');
+      else alert('Could not verify this purchase. Your current access has not been cancelled. Check the payment email, use Restore with your receipt, or contact support.');
+    } catch { alert('Could not verify right now. Your current access has not been cancelled. Try again when online.'); }
+    finally { existingPassLinkBusy = false; refreshExistingPassLink(); }
+  }
+
+  async function restoreCachedPaidPass() {
+    const credentials = teachPassForApi(), token = loadPref('jamb-offline-pass-v1'), generation = passStatusGeneration;
+    const claims = await verifyOfflinePass(token,PASS_PUBLIC_KEY_JWK,credentials);
+    if (generation !== passStatusGeneration || !samePaidPass(credentials,teachPassForApi()) || token !== loadPref('jamb-offline-pass-v1')) return;
+    verifiedOfflinePass = claims ? {credentials,token,claims} : null;
+    if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
+  }
+
+  async function refreshPaidPassStatus() {
+    const credentials = teachPassForApi();
+    if (!credentials) return;
+    const generation = ++passStatusGeneration;
+    const stillCurrent = () => generation === passStatusGeneration && samePaidPass(credentials,teachPassForApi());
+    try {
+      const response = await fetch(API_BASE + '/api/pass-status', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        cache: 'no-store', signal: AbortSignal.timeout(8000),
+        body: JSON.stringify(credentials)
+      });
+      if (!response.ok && response.status !== 401) return;
+      const status = await response.json();
+      if (!stillCurrent() || typeof status.active !== 'boolean' || (!response.ok && status.active)) return;
+      const claims = status.active ? await verifyOfflinePass(status.credential,PASS_PUBLIC_KEY_JWK,credentials) : null;
+      if (!stillCurrent()) return;
+      if (['jamb','mea'].includes(credentials.app)) savePref('jamb-paid-pass-status-v1', {active:status.active,expires:status.active?status.expires:null,checkedAt:Date.now()});
+      if (claims && Number.isFinite(Date.parse(status.expires)) && claims.exp === Math.floor(Date.parse(status.expires)/1000)) {
+        savePref('jamb-offline-pass-v1', status.credential);
+        if (loadPref('jamb-offline-pass-v1') === status.credential) verifiedOfflinePass = {credentials,token:status.credential,claims};
+      } else if (!status.active || PASS_PUBLIC_KEY_JWK) {
+        verifiedOfflinePass = null;
+        savePref('jamb-offline-pass-v1', null);
+      }
+      refreshExistingPassLink();
+      if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
+    } catch { /* Keep already validated, unexpired offline credentials on network failure. */ }
+  }
+
+  function rememberPaidPass(email, snapToken, app = 'jamb') {
+    if (typeof email !== 'string' || !email.trim() || typeof snapToken !== 'string' || !snapToken) return;
+    const normalizedEmail = email.trim().toLowerCase();
+    const previous = loadPref('jamb-paid-pass-credentials-v1');
+    if (previous?.email !== normalizedEmail || previous?.snapToken !== snapToken || (previous?.app ?? 'jamb') !== app) {
+      verifiedOfflinePass = null;
+      passStatusGeneration++;
+      savePref('jamb-offline-pass-v1', null);
+      savePref('jamb-paid-pass-status-v1', null);
+    }
+    savePref('jamb-paid-pass-credentials-v1', { email: normalizedEmail, snapToken, app });
+    void refreshPaidPassStatus();
   }
 
   function initPaywall() {
+    window.addEventListener('online', () => { grantJambFromExamsApp(); void refreshPaidPassStatus(); });
+    window.addEventListener('storage', event => {
+      if (['mea-access-v1','mea-snap-token-v1','mea-paid-pass-credentials-v1','mea-class-v1'].includes(event.key)) {
+        grantJambFromExamsApp(); refreshExistingPassLink(); void refreshPaidPassStatus();
+      }
+    });
+    document.getElementById('jambLinkExistingPassBtn')?.addEventListener('click', handleExistingPassLink);
     document.getElementById('jambPaywallClose')?.addEventListener('click', () => {
       document.getElementById('jambPaywall')?.classList.add('hidden');
     });
@@ -4209,6 +4501,11 @@ function accountingFinancialQuestionHtml(value) {
       // Student Pass on Exams App grants JAMB access
       grantJambFromExamsApp();
     }
+    refreshExistingPassLink();
+    void restoreCachedPaidPass().then(refreshPaidPassStatus);
+    // Recovery remains available even if preview checkout is switched off.
+    void recoverServerJambCheckout();
+    window.addEventListener('online', () => { void recoverServerJambCheckout(); });
     // Check URL for shared session
     const params = new URLSearchParams(window.location.search);
     if (params.get('session')) checkForSharedSession();
@@ -4216,15 +4513,17 @@ function accountingFinancialQuestionHtml(value) {
 
   function grantJambFromExamsApp() {
     const examsAccess = loadPref('mea-access-v1');
-    if (!examsAccess?.expires) return;
+    if (examsAccess?.source==='demo' || !Number.isFinite(Date.parse(examsAccess?.expires)) || Date.parse(examsAccess.expires) <= Date.now()) return;
     const mine = loadPref(SK_ACCESS);
+    // Do not overwrite a still-active locally held pass with a different token.
+    if (!mine?.fromExamsApp && Date.parse(mine?.expires)>Date.now() && (loadPref(SK_SNAP_TOKEN) || Date.parse(mine.expires)>=Date.parse(examsAccess.expires))) return;
     savePref(SK_ACCESS, { expires: examsAccess.expires, fromExamsApp: true,
       start: examsAccess.start || (mine?.fromExamsApp ? mine.start : undefined) || Date.now() });
     refreshChallengeBtn();
   }
 
   /* ════════ EMAIL MODAL (replaces native prompt() for payment email) ════════ */
-  function getEmailViaModal() {
+  function getEmailViaModal(existingPurchase = false) {
     return new Promise((resolve) => {
       let overlay = document.getElementById('emailModalOverlay');
       if (overlay) overlay.remove();
@@ -4241,7 +4540,7 @@ function accountingFinancialQuestionHtml(value) {
                     padding:1.75rem 1.5rem; max-width:340px; width:100%; box-shadow:0 10px 40px rgba(0,0,0,.5);">
           <h3 style="margin:0 0 .5rem; color:#fff; font-size:1.05rem; font-weight:700;">Enter your email</h3>
           <p style="margin:0 0 1rem; color:var(--text-dim,#9aa5b1); font-size:.85rem; line-height:1.4;">
-            We'll send your payment receipt here.
+            ${existingPurchase ? 'Enter the email used to pay. This checks your existing purchase without charging you.' : "We'll send your payment receipt here."}
           </p>
           <input id="emailModalInput" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com"
                  style="width:100%; box-sizing:border-box; padding:.7rem .85rem; border-radius:9px;
@@ -4276,9 +4575,61 @@ function accountingFinancialQuestionHtml(value) {
     });
   }
 
+  let manualRestoreBusy=false;
+
+  async function restoreReceiptPass(app,email,reference,profile,stillOpen) {
+    if (!['jamb','mea'].includes(app) || typeof email!=='string' || email.length>254 ||
+        !email.includes('@') || !/^[A-Za-z0-9.=-]{1,128}$/.test(reference)) throw Error('Enter the payment email and valid receipt reference.');
+    if (manualRestoreBusy || checkoutBusy || existingPassLinkBusy || loadPref(JAMB_PENDING_CHECKOUT)) throw Error('Resolve the pending payment before restoring.');
+    const current=()=>stillOpen() && state.currentUser===profile && !loadPref(JAMB_PENDING_CHECKOUT);
+    const prior=loadPref(SK_ACCESS), existing=existingPaidPassCandidate();
+    if (!current()) throw Error('Restore was cancelled or the profile changed.');
+    if (Date.parse(prior?.expires)>Date.now() && existing && existing.app!==app) throw Error('A different paid pass is already active. Keep it, or ask support to switch passes safely.');
+    manualRestoreBusy=true;
+    try {
+      email=email.trim().toLowerCase();
+      const restoreKey='jamb-restore-retry-v1', prev=loadPref(restoreKey);
+      const identity=JSON.stringify([app,email,reference]);
+      let retry=prev;
+      if (prev?.identity!==identity || !/^[a-f0-9]{64}$/.test(prev?.id||'') ||
+          !Number.isFinite(prev.createdAt) || Date.now()<prev.createdAt || Date.now()-prev.createdAt>=540000) {
+        retry={identity,id:Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join(''),createdAt:Date.now()};
+        savePref(restoreKey,retry);
+      }
+      if (loadPref(restoreKey)?.id!==retry.id || !current()) throw Error('Unable to save the restoration request. No request was sent.');
+      const r=await fetch(API_BASE+'/api/verify-payment',{signal:AbortSignal.timeout(20000),method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({restore:true,app,email,reference,restoreId:retry.id})});
+      const d=await r.json();
+      if(!r.ok || d.restored!==true) throw Error(typeof d.error==='string'?d.error:'Could not restore the pass.');
+      if(d.app!==app || !(app==='jamb'?d.tier==='jamb':['student','plus'].includes(d.tier)) ||
+        !Number.isFinite(Date.parse(d.paidAt)) || Date.parse(d.paidAt)>=Date.parse(d.expires) || !(Date.parse(d.expires)>Date.now()) ||
+        !/^[A-Za-z0-9_-]{20,64}$/.test(d.snapToken||'') || !Number.isSafeInteger(d.snapsLeft) || d.snapsLeft<0 || !current()) throw Error('Incomplete or mismatched restoration. Keep the receipt and retry.');
+      const statusResponse=await fetch(API_BASE+'/api/pass-status',{signal:AbortSignal.timeout(8000),method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({app,email,snapToken:d.snapToken})});
+      const status=await statusResponse.json();
+      if(!statusResponse.ok || status.active!==true || status.tier!==d.tier || status.expires!==d.expires || !current()) throw Error('The pass could not be authenticated. Keep the receipt and retry.');
+      // Do not mutate stale storage if another tab has changed the active pass.
+      if(JSON.stringify(loadPref(SK_ACCESS))!==JSON.stringify(prior)) throw Error('The active pass changed; check it before retrying.');
+      const keys=[SK_ACCESS,SK_TIER,SK_SNAP_TOKEN,SK_SW_CREDITS,'jamb-paid-pass-credentials-v1'];
+      const before=keys.map(k=>loadPref(k));
+      const access={expires:d.expires,start:Date.parse(d.paidAt),...(app==='mea'?{source:'mea-restored'}:{})};
+      const creds={app,email,snapToken:d.snapToken};
+      const after=[access,d.tier,d.snapToken,{n:d.snapsLeft},creds];
+      keys.forEach((k,i)=>savePref(k,after[i]));
+      if(keys.some((k,i)=>JSON.stringify(loadPref(k))!==JSON.stringify(after[i]))) {
+        keys.forEach((k,i)=>savePref(k,before[i]));
+        throw Error('Unable to save access on this device. Retry with the same receipt.');
+      }
+      verifiedOfflinePass=null;passStatusGeneration++;
+      savePref('jamb-offline-pass-v1',null);savePref('jamb-paid-pass-status-v1',null);
+      savePref(restoreKey,null);
+      void refreshPaidPassStatus();
+      return d;
+    } finally { manualRestoreBusy=false; }
+  }
+
   // Restore a pass on another phone: the email it was paid with plus the
   // reference from the Paystack receipt email (see verify-payment.js).
   function openRestoreModal() {
+    if (manualRestoreBusy || checkoutBusy || existingPassLinkBusy || loadPref(JAMB_PENDING_CHECKOUT)) { showInfoToast('Resolve the pending payment before restoring.'); return; }
     document.getElementById('restoreModalOverlay')?.remove();
     const overlay = document.createElement('div');
     overlay.id = 'restoreModalOverlay';
@@ -4293,6 +4644,9 @@ function accountingFinancialQuestionHtml(value) {
           Paid on another phone, or a parent paid? Enter the email used to pay and the
           <strong>reference</strong> from the Paystack receipt email.
         </p>
+        <label for="restoreApp" style="color:#fff;font-size:.85rem;">Which pass did you buy?</label>
+        <select id="restoreApp" style="${field}"><option value="jamb">Better Scores / JAMB Pass</option><option value="mea">My Exams App Student Pass</option></select>
+        <p style="color:var(--text-dim,#9aa5b1);font-size:.8rem;">Restoring uses an existing device restoration slot, not a new purchase.</p>
         <input id="restoreEmail" type="email" inputmode="email" autocomplete="email" placeholder="Email used to pay" style="${field}" />
         <input id="restoreRef" type="text" autocomplete="off" placeholder="Reference, e.g. JAMB-1730000000000" style="${field}" />
         <p id="restoreMsg" style="display:none; color:var(--red,#e55); font-size:.8rem; margin:.5rem 0 0; line-height:1.4;"></p>
@@ -4308,87 +4662,337 @@ function accountingFinancialQuestionHtml(value) {
     overlay.querySelector('#restoreCancel').addEventListener('click', close);
     overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
     go.addEventListener('click', async () => {
-      const email = overlay.querySelector('#restoreEmail').value.trim();
-      const reference = overlay.querySelector('#restoreRef').value.trim();
-      const fail = t => { msg.textContent = t; msg.style.display = 'block'; go.disabled = false; go.textContent = 'Restore'; };
-      if (!email.includes('@') || !reference) return fail('Enter both the email and the reference.');
-      go.disabled = true; go.textContent = 'Checking…';
+      const app=overlay.querySelector('#restoreApp').value;
+      const email=overlay.querySelector('#restoreEmail').value.trim();
+      const reference=overlay.querySelector('#restoreRef').value.trim();
+      const profile=state.currentUser;
+      const fail=t=>{msg.textContent=t;msg.style.display='block';go.disabled=false;go.textContent='Restore';};
+      if (go.disabled) return;
+      go.disabled=true;go.textContent='Checking…';
       try {
-        const res = await fetch(API_BASE + '/api/verify-payment', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ restore: true, app: 'jamb', email, reference })
-        });
-        const d = await res.json().catch(() => ({}));
-        if (!d.restored) return fail(d.error || 'Could not restore. Please try again.');
-        savePref(SK_ACCESS, { expires: d.expires, start: Date.parse(d.paidAt) || Date.now() });
-        if (d.snapToken) setSnapPass(d.snapToken, d.snapsLeft);
-        savePref(SK_TIER, d.tier || 'jamb');
+        const d=await withJambCheckoutLock(()=>restoreReceiptPass(app,email,reference,profile,()=>overlay.isConnected));
+        if (!d) throw Error('Another payment or restoration is in progress. Retry shortly.');
         close();
         document.getElementById('jambPaywall')?.classList.add('hidden');
-        refreshChallengeBtn();
-        const until = new Date(d.expires).toLocaleDateString('en-NG', { day: 'numeric', month: 'short', year: 'numeric' });
-        alert(`✅ Pass restored on this phone. Access until ${until}.`);
-      } catch {
-        fail('No connection. Check your internet and try again.');
+        refreshChallengeBtn();refreshUpgradeBar();
+        alert('Pass restored on this phone. Access until '+new Date(d.expires).toLocaleDateString('en-NG')+'.');
+      } catch (e) { fail(e.message || 'Could not restore. Keep your receipt and retry.'); }
+    });
+  }
+
+  // Explicit opt-in on a test device only. The backend has a separate switch.
+  function serverJambCheckoutEnabled() {
+    return loadPref(JAMB_CHECKOUT_PREVIEW, false) === true;
+  }
+
+  function validCheckoutUrl(value) {
+    const url = new URL(value);
+    if (url.origin !== 'https://checkout.paystack.com' || url.username || url.password) throw new Error('Invalid checkout URL');
+    return url;
+  }
+
+  async function startServerJambCheckout(email, plan, profile) {
+    if (loadPref(JAMB_PENDING_CHECKOUT) || state.currentUser !== profile) throw new Error('Checkout already pending or profile changed');
+    const response = await fetch(API_BASE + '/api/jamb-checkout', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      cache: 'no-store', signal: AbortSignal.timeout(20000),
+      body: JSON.stringify({email, plan})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error('Checkout unavailable');
+    const url = validCheckoutUrl(data.authorizationUrl);
+    if (!/^JAMB-S-[a-f0-9]{48}$/.test(data.reference) || typeof data.recoverySecret !== 'string' || !/^[a-f0-9]{64}$/.test(data.recoverySecret)) throw new Error('Invalid checkout response');
+    if (state.currentUser !== profile || loadPref(JAMB_PENDING_CHECKOUT)) throw new Error('Checkout state changed');
+    const pending = {email, profile, reference:data.reference, recoverySecret:data.recoverySecret, authorizationUrl:url.href, createdAt:Date.now()};
+    savePref(JAMB_PENDING_CHECKOUT, pending);
+    if (JSON.stringify(loadPref(JAMB_PENDING_CHECKOUT)) !== JSON.stringify(pending)) throw new Error('Could not save checkout');
+    window.location.assign(url.href);
+  }
+
+  // Cross-tab exclusion on supported browsers. Preview purchases require this
+  // lock; recovery still has a same-tab guard on older browsers.
+  function withJambCheckoutLock(fn) {
+    if (!navigator.locks?.request) return fn();
+    return navigator.locks.request('jamb-checkout-v1', {ifAvailable:true}, lock => lock ? fn() : false);
+  }
+
+  function recoverServerJambCheckout() {
+    if (recoveryInFlight) return recoveryInFlight;
+    checkoutReconciliation = null;
+    if (!loadPref(JAMB_PENDING_CHECKOUT)) return Promise.resolve(false);
+    recoveryInFlight = Promise.resolve().then(() => withJambCheckoutLock(recoverPendingJambCheckout))
+      .catch(() => false).finally(() => { recoveryInFlight = null; });
+    return recoveryInFlight;
+  }
+
+  async function recoverPendingJambCheckout() {
+    checkoutReconciliation = null;
+    const pending = loadPref(JAMB_PENDING_CHECKOUT);
+    if (!pending || !/^JAMB-S-[a-f0-9]{48}$/.test(pending.reference) ||
+        typeof pending.email !== 'string' || !pending.email || typeof pending.profile !== 'string' ||
+        pending.profile !== state.currentUser) return false;
+    const profile = state.currentUser;
+    const params = new URLSearchParams(window.location.search);
+    const returned = [...bootCheckoutParams.getAll('reference'), ...bootCheckoutParams.getAll('trxref'),
+      ...params.getAll('reference'), ...params.getAll('trxref')];
+    if (returned.some(ref => ref !== pending.reference)) return false;
+    const stillCurrent = () => {
+      const latest = loadPref(JAMB_PENDING_CHECKOUT);
+      return state.currentUser === profile && latest?.reference === pending.reference &&
+        latest.email === pending.email && latest.profile === profile && latest.recoverySecret === pending.recoverySecret;
+    };
+    const request = body => fetch(API_BASE + '/api/verify-payment', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      cache:'no-store', signal:AbortSignal.timeout(20000), body:JSON.stringify(body)
+    });
+    try {
+      const protectedCheckout = Object.hasOwn(pending,'recoverySecret');
+      if (protectedCheckout && (typeof pending.recoverySecret !== 'string' || !/^[a-f0-9]{64}$/.test(pending.recoverySecret))) return false;
+      const response = await request({reference:pending.reference, ...(protectedCheckout ? {recoverySecret:pending.recoverySecret} : {})});
+      const data = await response.json();
+      if (!stillCurrent()) return false;
+      let pass;
+      if (response.ok && data.verified === true && data.tier === 'jamb') {
+        // Both first verification and idempotent recovery return the exact
+        // committed server timestamps. Never recreate a pass from client time.
+        pass = data;
+      } else if (!protectedCheckout && response.ok && data.verified === false && typeof data.error === 'string' && data.error.startsWith('This payment reference has already been used')) {
+        // Only replay acknowledgement needs restore. Unpaid or ambiguous
+        // responses stay pending; never spend restore slots on unpaid attempts.
+        const restoreId = /^[a-f0-9]{64}$/.test(pending.restoreId || '') ? pending.restoreId :
+          Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
+        savePref(JAMB_PENDING_CHECKOUT, {...pending, restoreId});
+        if (!stillCurrent() || loadPref(JAMB_PENDING_CHECKOUT)?.restoreId !== restoreId) return false;
+        const restored = await request({restore:true, app:'jamb', email:pending.email, reference:pending.reference, restoreId});
+        pass = await restored.json();
+        if (!restored.ok || pass.restored !== true || pass.tier !== 'jamb') return false;
+      } else {
+        if (data.verified === false) {
+          const confirmed = response.ok && protectedCheckout && data.paymentState === 'unpaid' && ['failed','abandoned'].includes(data.providerState);
+          const status = confirmed ? data.providerState : data.paymentState === 'pending' && response.ok ? 'pending' : data.paymentState === 'review' ? 'review' : 'unknown';
+          checkoutReconciliation = {reference:pending.reference, profile, status, checkedAt:Date.now()};
+        }
+        return false;
       }
+      if (!stillCurrent() || !Number.isFinite(Date.parse(pass.paidAt)) || Date.parse(pass.paidAt) >= Date.parse(pass.expires) || !Number.isFinite(Date.parse(pass.expires)) || Date.parse(pass.expires) <= Date.now() ||
+          typeof pass.snapToken !== 'string' || !pass.snapToken) return false;
+      setSnapPass(pass.snapToken, pass.snapsLeft);
+      rememberPaidPass(pending.email, pass.snapToken);
+      const credentials = loadPref('jamb-paid-pass-credentials-v1');
+      if (loadPref(SK_SNAP_TOKEN) !== pass.snapToken || credentials?.email !== pending.email ||
+          credentials?.snapToken !== pass.snapToken || !stillCurrent()) return false;
+      savePref(SK_TIER, 'jamb');
+      if (loadPref(SK_TIER) !== 'jamb') return false;
+      savePref(SK_ACCESS, {expires:pass.expires, start:Date.parse(pass.paidAt)});
+      if (!hasLocalJambAccess() || loadPref(SK_ACCESS)?.expires !== pass.expires || !stillCurrent()) return false;
+      void refreshPaidPassStatus();
+      savePref(JAMB_PENDING_CHECKOUT, null);
+      if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
+      clearJambCheckoutReturn();
+      document.getElementById('jambPaywall')?.classList.add('hidden');
+      refreshChallengeBtn();
+      refreshUpgradeBar();
+      showInfoToast('Payment confirmed. Your JAMB pass is active.');
+      return true;
+    } catch { return false; }
+  }
+
+  function clearJambCheckoutReturn() {
+    const clean = new URL(window.location.href);
+    for (const key of ['jambCheckoutReturn','reference','trxref']) {
+      clean.searchParams.delete(key);
+      bootCheckoutParams.delete(key);
+    }
+    window.history.replaceState(null, '', clean.href);
+  }
+
+  // Explicitly close a verified failed checkout only after the student
+  // confirms no debit. Keep its reference and date for receipt/support.
+  // Never automatically discard pending, reversed or ambiguous payments.
+  async function closeFailedJambCheckout(pending, result) {
+    if (!navigator.locks?.request || result?.status !== 'failed') return false;
+    return withJambCheckoutLock(async () => {
+      const latest = loadPref(JAMB_PENDING_CHECKOUT);
+      if (checkoutReconciliation !== result || Date.now()-result.checkedAt > 30000 ||
+          latest?.reference !== pending.reference || latest?.recoverySecret !== pending.recoverySecret ||
+          latest.profile !== state.currentUser || result.profile !== state.currentUser) return false;
+      const history = loadPref(JAMB_CHECKOUT_HISTORY, []);
+      if (!Array.isArray(history) || history.length >= 50) return false;
+      // No recovery secret, hosted authorization URL or pass token in history.
+      const entry = {reference:latest.reference, createdAt:latest.createdAt, closedAt:Date.now(), status:'failed'};
+      const next = history.some(item => item?.reference === entry.reference) ? history : [...history,entry];
+      savePref(JAMB_CHECKOUT_HISTORY,next);
+      if (JSON.stringify(loadPref(JAMB_CHECKOUT_HISTORY)) !== JSON.stringify(next)) return false;
+      savePref(JAMB_PENDING_CHECKOUT,null);
+      if (loadPref(JAMB_PENDING_CHECKOUT)) return false;
+      checkoutReconciliation = null;
+      clearJambCheckoutReturn();
+      alert('Failed checkout closed. Keep this reference in case a debit appears: '+entry.reference+'\nContact support before paying again if you see a debit.');
+      void updateJambPriceUi();
+      return true;
     });
   }
 
   async function handleJambPayment() {
-    const email = await getEmailViaModal();
-    if (!email) return; // cancelled
-    // The server holds the first-100 count (by email), so an early-access
-    // student keeps ₦2,000 on any device.
-    const ea = await fetchJambEarlyStatus(email);
-    const isEA = !!ea && (ea.member || ea.sold < ea.cap);
-    const amount = isEA ? JAMB_EA_PRICE : JAMB_PRICE;
-
-    const handler = window.PaystackPop.setup({
-      key: PAYSTACK_KEY,
-      email, amount,
-      currency: 'NGN',
-      ref: 'JAMB-' + Date.now(),
-      metadata: { custom_fields: [
-        { display_name: 'Plan', variable_name: 'plan', value: `My JAMB App — until ${passUntilLabel()}${isEA ? ' (early access)' : ''}` },
-        { display_name: 'App',  variable_name: 'app',  value: 'My JAMB App' },
-      ]},
-      onClose() {},
-      callback(response) {
-        (async () => {
-          const res = await fetch(API_BASE + '/api/verify-payment', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ reference: response.reference })
-          }).catch(() => null);
-          const data = res ? await res.json().catch(() => ({})) : {};
-          if (!res || !res.ok || !data.verified) {
-            alert('We could not confirm this payment yet. If you were charged, please contact support with reference: ' + response.reference);
-            return;
+    if (checkoutBusy || existingPassLinkBusy || manualRestoreBusy) return;
+    checkoutBusy = true;
+    try {
+      if (loadPref(JAMB_PENDING_CHECKOUT)) {
+        if (!await recoverServerJambCheckout()) {
+          const pending = loadPref(JAMB_PENDING_CHECKOUT);
+          const result = checkoutReconciliation;
+          const owns = pending?.profile === state.currentUser && result?.profile === state.currentUser && result?.reference === pending?.reference;
+          const ref = pending?.profile === state.currentUser && /^JAMB-S-[a-f0-9]{48}$/.test(pending?.reference) ? '\nReference: '+pending.reference : '';
+          if (owns && ['failed','abandoned'].includes(result.status)) {
+            if (serverJambCheckoutEnabled() && navigator.locks?.request && pending.authorizationUrl &&
+                confirm('Paystack has not confirmed this payment. If you were debited, choose Cancel. Otherwise resume the same checkout?')) {
+              const resumed = await withJambCheckoutLock(async () => {
+                const latest = loadPref(JAMB_PENDING_CHECKOUT);
+                if (checkoutReconciliation !== result || Date.now()-result.checkedAt > 30000 ||
+                    latest?.reference !== pending.reference || latest.recoverySecret !== pending.recoverySecret || latest.profile !== state.currentUser) return false;
+                window.location.assign(validCheckoutUrl(latest.authorizationUrl).href);
+                return true;
+              });
+              if (resumed) return;
+            } else if (result.status === 'failed' && confirm('Only if you were NOT debited: close this failed attempt and retain its reference? You can start a new checkout on your next tap. If unsure, choose Cancel.')) {
+              if (await closeFailedJambCheckout(pending,result)) return;
+            }
           }
-          grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
-        })();
+          if (owns && result.status === 'pending') alert('Your payment is still processing. Do not pay again. Check this payment later.'+ref);
+          else if (owns && result.status === 'review') alert('This payment needs review. Do not pay again. Keep your receipt and contact support.'+ref);
+          else alert('A previous checkout is unresolved. If you were charged, do not pay again. Retry when online or use Restore with your receipt email and reference. Contact support if it remains unresolved.'+ref);
+        }
+        return;
       }
+      const profile = state.currentUser;
+      const email = (await getEmailViaModal())?.trim().toLowerCase();
+      if (!email || state.currentUser !== profile) return;
+      const ea = await fetchJambEarlyStatus(email);
+      if (state.currentUser !== profile || loadPref(JAMB_PENDING_CHECKOUT)) return;
+      const isEA = !!ea && (ea.member || ea.sold < ea.cap);
+      if (serverJambCheckoutEnabled()) {
+        if (!navigator.locks?.request) throw new Error('Preview checkout requires browser locking');
+        const started = await withJambCheckoutLock(async () => {
+          await startServerJambCheckout(email, isEA ? 'early' : 'standard', profile);
+          return true;
+        });
+        if (!started) throw new Error('Checkout already in progress');
+        return;
+      }
+      await openLegacyJambCheckout(email, isEA, profile);
+    } catch {
+      alert('Checkout could not be opened. If you were charged, do not pay again. Use Restore or contact support.');
+    } finally {
+      checkoutBusy = false;
+    }
+  }
+
+  function openLegacyJambCheckout(email, isEA, profile) {
+    return new Promise((resolve, reject) => {
+        let callbackStarted = false;
+        const amount = isEA ? JAMB_EA_PRICE : JAMB_PRICE;
+    
+        const handler = window.PaystackPop.setup({
+          key: PAYSTACK_KEY,
+          email, amount,
+          currency: 'NGN',
+          ref: 'JAMB-' + Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join(''),
+          metadata: { custom_fields: [
+            { display_name: 'Plan', variable_name: 'plan', value: `My JAMB App — until ${passUntilLabel()}${isEA ? ' (early access)' : ''}` },
+            { display_name: 'App',  variable_name: 'app',  value: 'My JAMB App' },
+          ]},
+          onClose() { if (!callbackStarted) resolve(); },
+          callback(response) {
+            if (callbackStarted) return;
+            callbackStarted = true;
+            (async () => {
+              const res = await fetch(API_BASE + '/api/verify-payment', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                signal: AbortSignal.timeout(20000),
+                body: JSON.stringify({ reference: response.reference })
+              }).catch(() => null);
+              const data = res ? await res.json().catch(() => ({})) : {};
+              if (!res || !res.ok || !data.verified) {
+                alert('We could not confirm this payment yet. If you were charged, do not pay again. Use Restore with your payment email and receipt reference, or contact support: ' + response.reference);
+                return;
+              }
+              if (state.currentUser !== profile) {
+                alert('Payment confirmed. Return to your original profile and use Restore with your receipt.');
+                return;
+              }
+              grantAccess(data.days || 90, data.tier || 'jamb', response.reference, data);
+              rememberPaidPass(email, data.snapToken);
+            })().catch(reject).finally(resolve);
+          }
+        });
+        handler.openIframe();
     });
-    handler.openIframe();
   }
 
   // Access codes for testers are checked on the server (they used to be
   // listed here, readable by anyone who viewed the page source).
+  // Apply exact server-issued non-purchase expiry without extending it on
+  // repeat redemption/rejoin or overwriting a longer existing entitlement.
+  function applyNonpurchaseAccess(grant, source, identity) {
+    if (!['school','demo'].includes(source) || !Number.isFinite(Date.parse(grant?.expires)) ||
+        Date.parse(grant.expires) <= Date.now() || !/^[A-Za-z0-9_-]{20,64}$/.test(grant.snapToken || '') ||
+        !Number.isSafeInteger(grant.snapsLeft) || grant.snapsLeft < 0 ||
+        !(source === 'school' ? ['student','plus'].includes(grant.tier) && identity?.classCode && identity?.name :
+          ['jamb','plus'].includes(grant.tier) && /^[a-f0-9]{64}$/.test(identity || ''))) return false;
+    const prev = loadPref(SK_ACCESS), previousToken=loadPref(SK_SNAP_TOKEN);
+    const sameSchool = source === 'school' && prev?.source === 'school' && prev.schoolSeat?.classCode === identity.classCode &&
+      prev.schoolSeat?.name === identity.name && previousToken === grant.snapToken;
+    if (!sameSchool && Date.parse(prev?.expires) >= Date.parse(grant.expires)) return 'preserved';
+    const keys=[SK_ACCESS,SK_TIER,SK_SNAP_TOKEN,SK_SW_CREDITS,'jamb-demo-entitlement-v1'];
+    const before=keys.map(k=>[k,loadPref(k)]);
+    const rollback=()=>{for(const [k,value] of before)savePref(k,value);return false;};
+    if(source==='demo'){
+      const demo={credential:identity,snapToken:grant.snapToken,expires:grant.expires};
+      savePref('jamb-demo-entitlement-v1',demo);
+      if(JSON.stringify(loadPref('jamb-demo-entitlement-v1'))!==JSON.stringify(demo))return rollback();
+    }
+    setSnapPass(grant.snapToken,grant.snapsLeft);
+    if(loadPref(SK_SNAP_TOKEN)!==grant.snapToken)return rollback();
+    savePref(SK_TIER,grant.tier);
+    if(loadPref(SK_TIER)!==grant.tier)return rollback();
+    const access={expires:grant.expires,start:sameSchool?prev.start||Date.now():Date.parse(grant.issuedAt)||Date.now(),source,
+      ...(source==='school'?{schoolSeat:{classCode:identity.classCode,name:identity.name}}:{})};
+    savePref(SK_ACCESS,access);
+    if(JSON.stringify(loadPref(SK_ACCESS))!==JSON.stringify(access))return rollback();
+    document.getElementById('jambPaywall')?.classList.add('hidden');
+    refreshChallengeBtn();
+    refreshUpgradeBar();
+    void refreshPaidPassStatus();
+    return 'applied';
+  }
+
   async function redeemJambCode() {
     const input = document.getElementById('jambCodeInput');
     const code = (input?.value || '').trim().toUpperCase();
-    if (!code) return;
+    if (!code || checkoutBusy || manualRestoreBusy || loadPref(JAMB_PENDING_CHECKOUT)) return;
     const btn = document.getElementById('jambRedeemBtn');
     if (btn) { btn.disabled = true; btn.textContent = 'Checking…'; }
     try {
-      const r = await fetch(API_BASE + '/api/verify-payment', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ redeemCode: true, code }) });
+      const profile=state.currentUser;
+      const key='jamb-demo-redemption-pending-v1';
+      let credential=loadPref(key);
+      if (!/^[a-f0-9]{64}$/.test(credential || '')) {
+        credential=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');
+        savePref(key,credential);
+        if(loadPref(key)!==credential)throw new Error('Could not store redemption credential');
+      }
+      const r = await fetch(API_BASE + '/api/verify-payment', { method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',
+        signal:AbortSignal.timeout(20000),body:JSON.stringify({redeemCode:true,code,app:'jamb',demoCredential:credential}) });
       const d = await r.json().catch(() => ({}));
-      if (d.ok) grantAccess(d.days, d.tier, null, d);
-      else alert(d.error || 'Invalid or expired code.');
+      if (!r.ok || !d.ok || d.demoEntitlement!==true) { alert(d.error || 'Could not verify the demo code. Retry on the updated service.'); return; }
+      if (state.currentUser!==profile || loadPref(key)!==credential || loadPref(JAMB_PENDING_CHECKOUT)) return;
+      const result=applyNonpurchaseAccess(d,'demo',credential);
+      if (!result) { alert('Demo pass could not be saved. Retry the same code.'); return; }
+      savePref(key,null);
+      showInfoToast(result==='preserved'?'Your longer existing access is unchanged.':'Demo pass activated.');
     } catch {
-      alert('No connection. Check your internet and try again.');
+      alert('Could not verify the code. Retry the same code when online.');
     } finally {
       if (btn) { btn.disabled = false; btn.textContent = 'Redeem'; }
     }
@@ -4577,6 +5181,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         // the updated backend build the prompt itself and cache by content.
         body: JSON.stringify({
           prompt,
+          paidPass: teachPassForApi(),
           teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                    answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                    alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
@@ -4714,6 +5319,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             followUp: true, snapToken: token, ask: text, history: hist.slice(-2),
+            paidPass: teachPassForApi(),
             teach: { app: 'jamb', v: 1, subject, question: q.question, options: q.options,
                      answer: q.answer, passage: q.passage || null, passageTitle: q.passageTitle || null,
                      alsoAccept: q.alsoAccept || null, note: q.keyVerdict ? (q.answerNote || null) : null }
@@ -5159,7 +5765,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     wrap.classList.toggle('hidden', mine.length === 0 && joined.length === 0);
 
     const renderRow = (c, isOwner) => {
-      const completed = !!(c.scores && c.scores[state.currentUser]);
+      const completed = !!(c.scores && Object.hasOwn(c.scores,state.currentUser) && c.scores[state.currentUser]);
       const isDone = c.ended || completed;
       let statusLabel;
       if (c.ended)      statusLabel = '⏹ Ended';
@@ -5252,19 +5858,46 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function deleteJambChallenge(code, silent = false) {
     if (!silent) {
       const ok = await showConfirmModal(`Delete challenge ${code}? Anyone with the code will no longer be able to join.`, 'Delete', 'Cancel');
-      if (!ok) return;
+      if (!ok) return false;
     }
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'end_challenge', code }),
+        body: JSON.stringify({ action: 'end_challenge', code, hostSecret: challengeCredentials(code, state.currentUser).hostSecret }),
+        signal: AbortSignal.timeout(8000),
       });
-    } catch (err) { /* still remove locally even if the network call fails */ }
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.error || 'Could not end challenge. Please retry.');
+      }
+    } catch (err) {
+      showInfoToast(err.message || 'Could not end challenge. Please retry.');
+      return false;
+    }
     const challenges = loadPref(QC_STORE, {});
     if (challenges[code]) { challenges[code].ended = true; savePref(QC_STORE, challenges); }
     renderJambPendingChallenges();
     refreshJambChallengeBadgeState();
+    return true;
+  }
+
+  // Credentials are scoped to the local profile and challenge, not shared challenge data.
+  function challengeCredentialKey(code, name) {
+    return 'jamb-challenge-auth-v1:' + JSON.stringify([code, name]);
+  }
+  function challengeCredentials(code, name) {
+    const stored = loadPref(challengeCredentialKey(code, name), {});
+    const credentials = {};
+    if (typeof stored?.participantToken === 'string' && /^[a-f0-9]{64}$/.test(stored.participantToken)) credentials.participantToken = stored.participantToken;
+    if (typeof stored?.hostSecret === 'string' && /^[a-f0-9]{48}$/.test(stored.hostSecret)) credentials.hostSecret = stored.hostSecret;
+    return credentials;
+  }
+  function rememberChallengeCredentials(code, name, data) {
+    const credentials = challengeCredentials(code, name);
+    if (typeof data?.participantToken === 'string' && /^[a-f0-9]{64}$/.test(data.participantToken)) credentials.participantToken = data.participantToken;
+    if (typeof data?.hostSecret === 'string' && /^[a-f0-9]{48}$/.test(data.hostSecret)) credentials.hostSecret = data.hostSecret;
+    if (Object.keys(credentials).length) savePref(challengeCredentialKey(code, name), credentials);
   }
 
   const RECENT_QS_STORE = 'jamb-challenge-recent-qs-v1';
@@ -5303,7 +5936,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const mine = getMyChallenges();
     if (mine.length >= MAX_PENDING_CHALLENGES) {
       const oldest = mine[mine.length - 1];
-      await deleteJambChallenge(oldest.code, true);
+      if (!await deleteJambChallenge(oldest.code, true)) return;
     }
 
     const subjectBoxes = [...document.querySelectorAll('#jambQcSubjects input:checked')].map(i => i.value);
@@ -5346,17 +5979,21 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (btn) { btn.disabled = true; btn.textContent = 'Creating…'; }
 
     try {
+      const requestProfile = state.currentUser;
       const res = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'create', code, subject: subjectLabel, subjects: subjectBoxes, subjectRanges,
-          count: selected.length, questions: selected, creator: state.currentUser,
+          participantAuth: loadPref('jamb-secure-challenges-preview-v1', false) === true,
+          count: selected.length, questions: selected, creator: requestProfile,
           time: duration, syncMode, scheduledStartAt,
         }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Could not create challenge');
+      rememberChallengeCredentials(code, requestProfile, data);
+      if (state.currentUser !== requestProfile) return; // do not apply a response to a different active profile
 
       // Also keep a local copy so the creator's own attempt works instantly
       // without waiting on a second network round trip.
@@ -5425,12 +6062,23 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         return;
       }
 
-      const res = await fetch(API_BASE + '/api/challenge', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'join', code, student: state.currentUser }),
-      });
-      const data = await res.json().catch(() => ({}));
+      const requestProfile = state.currentUser;
+      const payload = JSON.stringify({ action: 'join', code, student: requestProfile, participantAuth: true, participantToken: challengeCredentials(code, requestProfile).participantToken });
+      let res, data;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        if (state.currentUser !== requestProfile) return;
+        res = await fetch(API_BASE + '/api/challenge', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          signal: AbortSignal.timeout(8000),
+        });
+        data = await res.json().catch(() => ({}));
+        if (res.status !== 409 || data.alreadyCompleted || data.error !== 'Challenge changed. Refresh and retry.') break;
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1) + Math.random() * 200));
+      }
+      if (res.ok && data.ok) rememberChallengeCredentials(code, requestProfile, data);
+      if (state.currentUser !== requestProfile) return; // do not apply a response to a different active profile
       if (!res.ok || !data.ok) {
         if (res.status === 409 && data.alreadyCompleted) {
           showInfoToast("You've already completed this challenge — check the leaderboard for your result.");
@@ -5448,7 +6096,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
         showInfoToast(res.status === 410 ? 'This challenge has ended.'
           : data.error === 'Challenge not found or expired'
           ? 'Challenge not found — check the code and try again.'
-          : 'Could not join challenge — check your connection and try again.');
+          : (data.error || 'Could not join challenge — check your connection and try again.'));
         return;
       }
       _currentChallengeCode = code;
@@ -5491,7 +6139,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   function renderJambWaitingList(participants) {
     const list = document.getElementById('jambWaitingList');
     if (!list) return;
-    const entries = Object.entries(participants || {});
+    const entries = Object.entries(participants || {}).filter(([name,p]) => name && !Object.hasOwn(Object.prototype,name) && name !== 'prototype' && p && typeof p === 'object');
     list.innerHTML = entries.map(([name, p]) => `
       <div class="jqc-score-row">
         <span class="jqc-rank">${p.ready ? '✅' : '⏳'}</span>
@@ -5581,13 +6229,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function removeJambParticipant(name) {
     if (!_currentChallengeCode) return;
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'remove_participant', code: _currentChallengeCode, student: name }),
+        body: JSON.stringify({ action: 'remove_participant', code: _currentChallengeCode, student: name, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not remove participant — check your connection.');
+      showInfoToast(err.message || 'Could not remove participant — check your connection.');
     }
   }
 
@@ -5595,7 +6247,7 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     if (!_currentChallengeCode) return;
     const ok = await showConfirmModal('End this challenge for everyone? Nobody will be able to join or continue it.', 'End Challenge', 'Cancel');
     if (!ok) return;
-    await deleteJambChallenge(_currentChallengeCode);
+    if (!await deleteJambChallenge(_currentChallengeCode, true)) return;
     clearInterval(_waitingRoomTimer);
     clearInterval(_waitingRoomCountdownTicker);
     document.getElementById('jambQuizModal')?.classList.add('hidden');
@@ -5606,13 +6258,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
     const btn = document.getElementById('jambReadyBtn');
     if (btn) { btn.disabled = true; btn.textContent = '✅ Waiting for others…'; }
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'mark_ready', code: _currentChallengeCode, student: state.currentUser }),
+        body: JSON.stringify({ action: 'mark_ready', code: _currentChallengeCode, student: state.currentUser, participantToken: challengeCredentials(_currentChallengeCode, state.currentUser).participantToken }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not mark ready — check your connection.');
+      showInfoToast(err.message || 'Could not mark ready — check your connection.');
       if (btn) { btn.disabled = false; btn.textContent = "✅ I'm Ready"; }
     }
   }
@@ -5620,13 +6276,17 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   async function forceStartJambChallenge() {
     if (!_currentChallengeCode) return;
     try {
-      await fetch(API_BASE + '/api/challenge', {
+      const response = await fetch(API_BASE + '/api/challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'force_start', code: _currentChallengeCode }),
+        body: JSON.stringify({ action: 'force_start', code: _currentChallengeCode, hostSecret: challengeCredentials(_currentChallengeCode, state.currentUser).hostSecret }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        throw new Error(response.status === 409 ? 'Challenge updated — please try again.' : (result.error || 'Challenge request failed. Please try again.'));
+      }
     } catch (err) {
-      showInfoToast('Could not start — check your connection.');
+      showInfoToast(err.message || 'Could not start — check your connection.');
     }
   }
 
@@ -6180,22 +6840,27 @@ Use plain English. Be encouraging. Keep it brief — students are studying under
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
-        .then(registration => registration.update().catch(() => {}))
-        .catch(() => {});
+        .then(registration => {
+          let announced = false;
+          const announce = () => {
+            if (announced || !navigator.serviceWorker.controller) return;
+            announced = true;
+            showInfoToast('App update ready. After finishing your session, close all Better Scores tabs and reopen the app.');
+          };
+          if (registration.waiting) announce();
+          registration.addEventListener('updatefound', () => {
+            const worker = registration.installing;
+            worker?.addEventListener('statechange', () => {
+              if (worker.state === 'installed' && registration.waiting) announce();
+            });
+          });
+          return registration.update().catch(() => {});
+        }).catch(() => {});
     });
-    // A first visit already loaded the network shell. Claim it without
-    // reloading, so activation cannot erase the student's in-progress setup.
-    let hasShellController = !!navigator.serviceWorker.controller;
-    let shellReloaded = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (!hasShellController) {
-        hasShellController = !!navigator.serviceWorker.controller;
-        return;
-      }
-      if (shellReloaded || !navigator.serviceWorker.controller) return;
-      shellReloaded = true;
-      location.reload();
-    });
+    // Do not force a reload on controllerchange: an exam, challenge or
+    // payment modal may be open. Normal worker activation waits for old
+    // clients to close; the first visit can be claimed without reloading.
+
   }
 
 })();
