@@ -22,7 +22,7 @@ function token(patch={}){
 }
 function make({strict=true,pinned=true,credential=token(),stored=identity,answers=[]}={}){
  const store=new Map([['jamb-paid-pass-credentials-v1',stored],['jamb-offline-pass-v1',credential],['access',{expires:new Date(Date.now()+86400*1000).toISOString()}],['snap',snapToken],['mea-snap',snapToken]]);
- const cx={Date,TextEncoder,TextDecoder,Uint8Array,atob,crypto:webcrypto,AbortSignal,API_BASE:'https://api.test',SK_ACCESS:'access',SK_SNAP_TOKEN:'snap',MEA_SNAP_TOKEN:'mea-snap',document:{getElementById:()=>null},
+ const cx={Date,TextEncoder,TextDecoder,Uint8Array,atob,crypto:webcrypto,AbortSignal,API_BASE:'https://api.test',SK_ACCESS:'access',SK_SNAP_TOKEN:'snap',MEA_SNAP_TOKEN:'mea-snap',SK_CLASS:'class',snapToken:()=>store.get(store.get('access')?.fromExamsApp?'mea-snap':'snap'),document:{getElementById:()=>null},
    loadPref:(k,d=null)=>store.get(k)??d,savePref:(k,v)=>store.set(k,v),refreshUpgradeBar(){},
    fetch:async()=>{let a=answers.shift();if(!a)throw Error('offline');if(typeof a==='function')a=await a();return {ok:a.ok??true,status:a.status??200,json:async()=>a.data};}};
  vm.createContext(cx);
@@ -67,3 +67,34 @@ test('stale server response cannot reactivate pass after more recent inactive re
 });
 
 test('authenticated My Exams App student pass can authorize JAMB offline pilot',async()=>{const shared={app:'mea',email,snapToken};const binding=createHash('sha256').update(JSON.stringify(['mea',email,snapToken])).digest('hex');const x=make({stored:shared,credential:token({aud:'mea',tier:'student',sub:binding})});x.store.set('access',{fromExamsApp:true,expires:new Date(Date.now()+86400000).toISOString()});await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),true);x.store.set('mea-snap',otherToken);assert.equal(x.cx.checkAccess(),false);});
+test('signed school lease is bound to exact class seat and allocated token',async()=>{
+ const school={classCode:'C-TEST',name:'Ada'};
+ const binding=createHash('sha256').update(JSON.stringify(['school',school.classCode,school.name,snapToken])).digest('hex');
+ const x=make({stored:null,credential:token({aud:'school',tier:'student',sub:binding})});
+ x.store.set('access',{source:'school',schoolSeat:school,expires:new Date(Date.now()+86400000).toISOString()});
+ await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),true);
+ x.store.set('access',{source:'school',schoolSeat:{...school,name:'Other'},expires:new Date(Date.now()+86400000).toISOString()});
+ assert.equal(x.cx.checkAccess(),false);await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),false);
+});
+test('demo lease is bound to original application and redemption credential',async()=>{
+ const secret='c'.repeat(64),binding=createHash('sha256').update(JSON.stringify(['demo','jamb',secret,snapToken])).digest('hex');
+ const x=make({stored:null,credential:token({aud:'demo',tier:'jamb',scope:'jamb',sub:binding})});
+ x.store.set('access',{source:'demo',expires:new Date(Date.now()+86400000).toISOString()});
+ x.store.set('jamb-demo-entitlement-v1',{credential:secret,snapToken,expires:new Date(Date.now()+86400000).toISOString()});
+ await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),true);
+ x.store.set('jamb-demo-entitlement-v1',{credential:'d'.repeat(64),snapToken,expires:new Date(Date.now()+86400000).toISOString()});
+ assert.equal(x.cx.checkAccess(),false);
+ x.store.set('jamb-demo-entitlement-v1',{credential:secret,snapToken,expires:new Date(Date.now()+86400000).toISOString()});
+ x.store.set('jamb-offline-pass-v1',token({aud:'demo',tier:'plus',scope:'mea',sub:binding}));
+ await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),false);
+});
+test('school signed lease stays valid on outage but explicit inactive invalidates; unsigned renewal cannot extend',async()=>{
+ const school={classCode:'C-TEST',name:'Ada'};
+ const binding=createHash('sha256').update(JSON.stringify(['school',school.classCode,school.name,snapToken])).digest('hex');
+ const x=make({stored:null,credential:token({aud:'school',tier:'plus',sub:binding}),answers:[null,{data:{active:true,expires:new Date(Date.now()+86400000*30).toISOString()}},{ok:false,status:401,data:{active:false}}]});
+ x.store.set('access',{source:'school',schoolSeat:school,expires:new Date(Date.now()+86400000).toISOString()});
+ await x.cx.restoreCachedPaidPass();assert.equal(x.cx.checkAccess(),true);
+ await x.cx.refreshPaidPassStatus();assert.equal(x.cx.checkAccess(),true);
+ await x.cx.refreshPaidPassStatus();assert.equal(x.cx.checkAccess(),false);
+ await x.cx.refreshPaidPassStatus();assert.equal(x.cx.checkAccess(),false);
+});

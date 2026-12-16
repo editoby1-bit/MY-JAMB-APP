@@ -4253,20 +4253,22 @@ function accountingFinancialQuestionHtml(value) {
   let passStatusGeneration = 0;
 
   function samePaidPass(a,b) {
-    return !!a && !!b && typeof a.email === 'string' && typeof a.snapToken === 'string' &&
-      a.app === b.app && a.email === b.email && a.snapToken === b.snapToken;
+    if (!a || !b || a.app !== b.app || typeof a.snapToken !== 'string' || a.snapToken !== b.snapToken) return false;
+    if (a.app === 'school') return typeof a.classCode === 'string' && typeof a.name === 'string' && a.classCode === b.classCode && a.name === b.name;
+    if (a.app === 'demo') return typeof a.demoCredential === 'string' && a.demoCredential === b.demoCredential;
+    return ['jamb','mea'].includes(a.app) && typeof a.email === 'string' && a.email === b.email;
   }
 
   function hasVerifiedJambAccess() {
     const cached = verifiedOfflinePass;
-    const current = paidPassForApi();
+    const current = teachPassForApi();
     const now = Math.floor(Date.now()/1000);
     return !!(PASS_PUBLIC_KEY_JWK && cached && samePaidPass(cached.credentials,current) &&
       cached.token === loadPref('jamb-offline-pass-v1') && cached.claims.iat <= now+60 &&
       cached.claims.exp > now && cached.claims.offlineUntil > now);
   }
 
-  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK, credentials = paidPassForApi()) {
+  async function verifyOfflinePass(token, publicKey = PASS_PUBLIC_KEY_JWK, credentials = teachPassForApi()) {
     if (!publicKey || typeof token !== 'string' || token.length > 4096) return null;
     try {
       const parts = token.split('.');
@@ -4279,12 +4281,24 @@ function accountingFinancialQuestionHtml(value) {
       if (signature.length !== 64 || !await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'}, key, signature, new TextEncoder().encode(parts[0]+'.'+parts[1]))) return null;
       const claims = JSON.parse(new TextDecoder().decode(decode(parts[1])));
       const now = Math.floor(Date.now()/1000);
-      if (claims.iss !== 'editoby-api' || claims.aud !== credentials?.app || !(claims.aud === 'jamb' ? claims.tier === 'jamb' : claims.aud === 'mea' && ['plus','student'].includes(claims.tier)) || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
-      if (!credentials || typeof credentials.email !== 'string' || typeof credentials.snapToken !== 'string' ||
+      const tierAllowed = claims.aud==='jamb' ? claims.tier==='jamb' : ['mea','school'].includes(claims.aud) ? ['plus','student'].includes(claims.tier) : claims.aud==='demo' && claims.scope==='jamb' && ['jamb','plus'].includes(claims.tier);
+      if (claims.iss !== 'editoby-api' || claims.aud !== credentials?.app || !tierAllowed || !Number.isSafeInteger(claims.exp) || !Number.isSafeInteger(claims.iat) || claims.iat > now + 60 || claims.exp <= now || claims.exp <= claims.iat) return null;
+      if (!credentials || typeof credentials.snapToken !== 'string' ||
           !/^[A-Za-z0-9_-]{20,64}$/.test(credentials.snapToken) || !/^[a-f0-9]{64}$/.test(claims.sub || '') ||
           !Number.isSafeInteger(claims.offlineUntil) || claims.offlineUntil <= now ||
           claims.offlineUntil > claims.exp || claims.offlineUntil <= claims.iat || claims.offlineUntil-claims.iat > 7*86400) return null;
-      const binding = new TextEncoder().encode(JSON.stringify([credentials.app,credentials.email.trim().toLowerCase(),credentials.snapToken]));
+      let identity;
+      if (credentials.app==='school') {
+        if (typeof credentials.classCode!=='string'||!/^[A-Z0-9-]{4,20}$/.test(credentials.classCode)||typeof credentials.name!=='string'||!credentials.name||credentials.name.length>40||credentials.name.trim()!==credentials.name) return null;
+        identity=['school',credentials.classCode,credentials.name,credentials.snapToken];
+      } else if (credentials.app==='demo') {
+        if (typeof credentials.demoCredential!=='string'||!/^[a-f0-9]{64}$/.test(credentials.demoCredential)) return null;
+        identity=['demo','jamb',credentials.demoCredential,credentials.snapToken];
+      } else {
+        if (typeof credentials.email!=='string'||!credentials.email.trim()||credentials.email.length>254) return null;
+        identity=[credentials.app,credentials.email.trim().toLowerCase(),credentials.snapToken];
+      }
+      const binding = new TextEncoder().encode(JSON.stringify(identity));
       const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',binding)), b=>b.toString(16).padStart(2,'0')).join('');
       if (digest !== claims.sub) return null;
       return claims;
@@ -4383,18 +4397,18 @@ function accountingFinancialQuestionHtml(value) {
   }
 
   async function restoreCachedPaidPass() {
-    const credentials = paidPassForApi(), token = loadPref('jamb-offline-pass-v1'), generation = passStatusGeneration;
+    const credentials = teachPassForApi(), token = loadPref('jamb-offline-pass-v1'), generation = passStatusGeneration;
     const claims = await verifyOfflinePass(token,PASS_PUBLIC_KEY_JWK,credentials);
-    if (generation !== passStatusGeneration || !samePaidPass(credentials,paidPassForApi()) || token !== loadPref('jamb-offline-pass-v1')) return;
+    if (generation !== passStatusGeneration || !samePaidPass(credentials,teachPassForApi()) || token !== loadPref('jamb-offline-pass-v1')) return;
     verifiedOfflinePass = claims ? {credentials,token,claims} : null;
     if (SIGNED_JAMB_ACCESS_REQUIRED) refreshUpgradeBar();
   }
 
   async function refreshPaidPassStatus() {
-    const credentials = paidPassForApi();
+    const credentials = teachPassForApi();
     if (!credentials) return;
     const generation = ++passStatusGeneration;
-    const stillCurrent = () => generation === passStatusGeneration && samePaidPass(credentials,paidPassForApi());
+    const stillCurrent = () => generation === passStatusGeneration && samePaidPass(credentials,teachPassForApi());
     try {
       const response = await fetch(API_BASE + '/api/pass-status', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -4406,11 +4420,11 @@ function accountingFinancialQuestionHtml(value) {
       if (!stillCurrent() || typeof status.active !== 'boolean' || (!response.ok && status.active)) return;
       const claims = status.active ? await verifyOfflinePass(status.credential,PASS_PUBLIC_KEY_JWK,credentials) : null;
       if (!stillCurrent()) return;
-      savePref('jamb-paid-pass-status-v1', {active:status.active,expires:status.active?status.expires:null,checkedAt:Date.now()});
+      if (['jamb','mea'].includes(credentials.app)) savePref('jamb-paid-pass-status-v1', {active:status.active,expires:status.active?status.expires:null,checkedAt:Date.now()});
       if (claims && Number.isFinite(Date.parse(status.expires)) && claims.exp === Math.floor(Date.parse(status.expires)/1000)) {
         savePref('jamb-offline-pass-v1', status.credential);
         if (loadPref('jamb-offline-pass-v1') === status.credential) verifiedOfflinePass = {credentials,token:status.credential,claims};
-      } else if (!status.active) {
+      } else if (!status.active || PASS_PUBLIC_KEY_JWK) {
         verifiedOfflinePass = null;
         savePref('jamb-offline-pass-v1', null);
       }
@@ -4875,6 +4889,7 @@ function accountingFinancialQuestionHtml(value) {
     document.getElementById('jambPaywall')?.classList.add('hidden');
     refreshChallengeBtn();
     refreshUpgradeBar();
+    void refreshPaidPassStatus();
     return 'applied';
   }
 
