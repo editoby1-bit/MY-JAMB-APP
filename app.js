@@ -4440,6 +4440,25 @@ function accountingFinancialQuestionHtml(value) {
     });
   }
 
+  // Preview-only checkout initializer. Do not enable until return recovery is tested.
+  async function startServerJambCheckout(email, plan) {
+    const profile = state.currentUser;
+    const response = await fetch(API_BASE + '/api/jamb-checkout', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      cache: 'no-store', signal: AbortSignal.timeout(20000),
+      body: JSON.stringify({email, plan})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error('Checkout unavailable');
+    const url = new URL(data.authorizationUrl);
+    if (url.origin !== 'https://checkout.paystack.com' || !/^JAMB-S-[a-f0-9]{48}$/.test(data.reference)) throw new Error('Invalid checkout response');
+    if (state.currentUser !== profile) throw new Error('Profile changed');
+    savePref('jamb-pending-checkout-v1', {email, reference:data.reference, createdAt:Date.now()});
+    const pending = loadPref('jamb-pending-checkout-v1');
+    if (pending?.reference !== data.reference) throw new Error('Could not save checkout');
+    window.location.assign(url.href);
+  }
+
   async function handleJambPayment() {
     const email = await getEmailViaModal();
     if (!email) return; // cancelled
