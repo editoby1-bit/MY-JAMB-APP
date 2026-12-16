@@ -126,7 +126,12 @@ const passed = name => console.log('PASS ' + name);
         assert.equal(await hub.locator('#bs-resource-flashcards').isVisible(), true);
       }
       await hub.locator('#' + banner).click();
-      if (banner === 'jambKeyPointsBanner') assert.equal(await hub.locator('#bs-collection-0').evaluate(d => d.open), false);
+      if (banner === 'jambKeyPointsBanner') {
+        assert.equal(await hub.locator('#bs-collection-0').evaluate(d => d.open), false);
+        // Opening Key Points now shows the actual subject library, not a preselected lesson list.
+        assert.equal(await hub.evaluate(() => JambContent.isLoaded('economics')), false);
+        await hub.locator('#jambKeyPointsBody [data-kp-subject="economics"]').click();
+      }
       await hub.locator('#' + body + ' details').first().waitFor();
       assert(await hub.evaluate(() => JambContent.isLoaded('economics')));
       assert.equal(await hub.evaluate(() => JambContent.isLoaded('english')), false);
